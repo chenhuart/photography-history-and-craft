@@ -1,3 +1,5 @@
+> 说明：本贡献指南中的旧路径（`workspace/content/...`、`workspace/tools/...`）已不再对应当前仓库结构；当前目录以 README 为准。许可分层以 `LICENSE`（原创内容 CC BY 4.0）、`LICENSE-CODE`（代码 MIT）、`RIGHTS.md` 与站点 `https://chenhua.net/legal/` 为准。
+
 # 贡献指南
 
 每一条新增素材都是一次**人工权利核验**。请把它当成一次档案登记，而不是往图库里传图。
