@@ -69,7 +69,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://21century.chenhua.net/photos/2020s/auto-f0aa37fc-1f93f4b3.jpg
+image: https://photo21c.chenhua.net/photos/2020s/auto-f0aa37fc-1f93f4b3.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Astronaut_Bob_Hines_took_this_picture_of_the_waning_crescent_moon_on_May_8%2C_2022_%28waning-crescent-moon%29.jpg/960px-Astronaut_Bob_Hines_took_this_picture_of_the_waning_crescent_moon_on_May_8%2C_2022_%28waning-crescent-moon%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 06cb5236edebef8f1c8b791c5b6c0b83c4b973293b6e49108fc9a989a9eeb22e
 image_width: 960
@@ -88,7 +88,7 @@ note: |-
   看这帧影像先找月亮与地平线的角度：残月的缺口朝哪边，就是太阳方位的提示——一帧照片里的天文课。
 ---
 
-![Astronaut Bob Hines took this picture of the waning crescent moon on May 8, 2022 (waning-crescent-moon)](https://21century.chenhua.net/photos/2020s/auto-f0aa37fc-1f93f4b3.jpg)
+![Astronaut Bob Hines took this picture of the waning crescent moon on May 8, 2022 (waning-crescent-moon)](https://photo21c.chenhua.net/photos/2020s/auto-f0aa37fc-1f93f4b3.jpg)
 
 一帧 2022 年 5 月的航天影像：NASA 宇航员 Bob Hines 拍摄的残月，源站著录写明拍摄于 2022 年 5 月 8 日，国际空间站飞入轨道日出，地点在美国西北海岸外的大西洋上空 418 公里处；自 2000 年 11 月空间站运营以来，乘组持续拍摄地球与天空影像，记录署名 NASA/Bob Hines，公有领域。
 

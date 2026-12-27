@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-d97ec2db-83469576.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-d97ec2db-83469576.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Butcher%27s_shop_at_Eastry%2C_Kent%2C_England.jpg/960px-Butcher%27s_shop_at_Eastry%2C_Kent%2C_England.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 530bbf163f225d6af7555b0bb9e8618223725c461a5e265e8d1beb3ba2d17ef6
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张明信片先读著录给出的姓名：Jesse Betts 与妻子——照片里的人物有名有姓；再看店铺建筑与道路的关系：乡村商业总是沿着主干路展开。
 ---
 
-![Butcher's shop at Eastry, Kent, Englan](https://20century.chenhua.net/photos/1900s/auto-d97ec2db-83469576.jpg)
+![Butcher's shop at Eastry, Kent, Englan](https://photo20c.chenhua.net/photos/1900s/auto-d97ec2db-83469576.jpg)
 
 一张约 1900 至 1905 年的明信片：英国肯特郡伊斯特里（Eastry）村南端的肉铺，位于 Lower Road，靠近北面的 Buttsole 小村。记录作者不详，来源维基共享资源，公有领域；源站著录注明照片中的人物是肉铺老板 Jesse Betts 与妻子 Minnie Harriet（娘家姓 Goldsack），店铺如今由一家替代疗法从业者使用。
 

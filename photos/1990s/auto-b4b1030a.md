@@ -67,7 +67,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1990s/auto-b4b1030a-ea025a89.jpg
+image: https://photo20c.chenhua.net/photos/1990s/auto-b4b1030a-ea025a89.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Windows_of_Firing_Room_1_at_KSC_during_STS-31_launch.jpg/1920px-Windows_of_Firing_Room_1_at_KSC_during_STS-31_launch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 81400489f9e4fbcf2515ad4da547c7819269aa63e43f8a412b66bcc7d05b74f1
 image_width: 1600
@@ -84,7 +84,7 @@ note: |-
   补充：画面中控制室大窗口框住发射场景，晨光突出悬挂的星条旗条纹；帧出自 NASA 档案。
 ---
 
-![Windows of Firing Room 1 at KSC during STS-31 launch](https://20century.chenhua.net/photos/1990s/auto-b4b1030a-ea025a89.jpg)
+![Windows of Firing Room 1 at KSC during STS-31 launch](https://photo20c.chenhua.net/photos/1990s/auto-b4b1030a-ea025a89.jpg)
 
 一帧 1990 年 4 月 24 日的航天影像：肯尼迪航天中心 1 号发射控制室的大窗口前，发射团队成员望着「发现号」升空，STS-31 任务，记录署名 NASA，公有领域。源站著录写明：1990 年 4 月 24 日上午 8 时 34 分发现号第十次发射，开启五天的哈勃部署任务；一道晨光突出了悬挂的星条旗红白条纹。
 

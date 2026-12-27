@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1960s/auto-6fb5ef3d-7ea66a1e.jpg
+image: https://photo20c.chenhua.net/photos/1960s/auto-6fb5ef3d-7ea66a1e.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Aldrin_Apollo_11_original.jpg/960px-Aldrin_Apollo_11_original.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: e95154fbd8e908ea1711c90ad1f2d6b7e2cc4be97890a619aab84159bfead10f
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张照片先找登月舱与人的比例：舱腿的高度、宇航员的位置——第一次登月的现场，就站在这张舱腿旁边——舱外服的白色与月壤的灰，是登月影像的标准色。
 ---
 
-![Aldrin Apollo 11 original](https://20century.chenhua.net/photos/1960s/auto-6fb5ef3d-7ea66a1e.jpg)
+![Aldrin Apollo 11 original](https://photo20c.chenhua.net/photos/1960s/auto-6fb5ef3d-7ea66a1e.jpg)
 
 一张 1969 年的航天影像：阿波罗 11 号登月舱「鹰」旁，宇航员巴兹·奥尔德林站在月面上——登月舱舱腿近旁，月壤一片灰白。记录署名尼尔·阿姆斯特朗（Neil Armstrong）：任务指令长用 70 毫米月球表面相机拍下这张照片，画面里是登月舱副驾驶员奥尔德林。影像经维基共享资源开放，公有领域。
 

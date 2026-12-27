@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1860s/auto-6d276dd1-c9a8794a.jpg
+image: https://photo19c.chenhua.net/photos/1860s/auto-6d276dd1-c9a8794a.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Railroad%2C_near_Devil%27s_Slide%2C_Utah_-_NARA_-_519551.jpg/960px-Railroad%2C_near_Devil%27s_Slide%2C_Utah_-_NARA_-_519551.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: c0204847960bc25ff3dada4b7394dc26d5616cb21745ed8022845e1395382e15
 image_width: 960
@@ -78,7 +78,7 @@ note: |-
   补充：画面为魔鬼滑坡附近的铁路，工程与山地岩壁构成主体；观看时先找铁路的走向，再看岩壁的形态。
 ---
 
-![Railroad, near Devil's Slide, Utah - N](https://19century.chenhua.net/photos/1860s/auto-6d276dd1-c9a8794a.jpg)
+![Railroad, near Devil's Slide, Utah - N](https://photo19c.chenhua.net/photos/1860s/auto-6d276dd1-c9a8794a.jpg)
 
 一张 1869 年的照片：《犹他州魔鬼滑坡附近的铁路》。记录署名蒂莫西·H·奥 Sullivan（Timothy H. O Sullivan），美国国家档案馆馆藏（编号 NARA 519551），经维基共享资源开放，公有领域。源站著录只有题名与年份，画面以穿越山地岩壁的铁路工程为可见主体。
 

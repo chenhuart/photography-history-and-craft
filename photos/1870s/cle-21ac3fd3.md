@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-21ac3fd3-1f9a369c.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-21ac3fd3-1f9a369c.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1974.48/1974.48_web.jpg
 image_sha256: fbbf880096552cb257c363582631ee4ca5adeeacaefc9eca6d353185dcd9057f
 image_width: 1162
@@ -72,7 +72,7 @@ note: |-
   看这张照片先看空间：人物的栖身处如何被交代——床铺、杂物与墙面的关系；再看光线从哪里来——纪实影像的诚实，往往就在这一束光里。
 ---
 
-![A Convict's Home](https://19century.chenhua.net/photos/1870s/cle-21ac3fd3-1f9a369c.jpg)
+![A Convict's Home](https://photo19c.chenhua.net/photos/1870s/cle-21ac3fd3-1f9a369c.jpg)
 
 一张 1876 年的纪实照片：「囚犯的栖身之所」（英文原题含所有格撇号，从略不录）——囚犯的栖身之所。记录署名 John Thomson（苏格兰，1837–1921），来源克利夫兰艺术博物馆，馆藏编号 1974.48，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
 

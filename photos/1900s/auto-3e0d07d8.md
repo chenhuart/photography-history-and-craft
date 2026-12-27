@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-3e0d07d8-dd267d9e.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-3e0d07d8-dd267d9e.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/John_Sulman_on_a_horse_in_military_uniform.jpg/960px-John_Sulman_on_a_horse_in_military_uniform.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 59ab5b8bebb805106e43bff2940934bb4d551fdcf9e45c046010038fe761237c
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   看这张照片先读军装的细节：帽徽、肩章与佩剑——制服的等级语言；再看马的姿态与人的坐姿：骑术与镜头的配合，一张肖像的「体面」如何摆出来。
 ---
 
-![John Sulman on a horse in military uni](https://20century.chenhua.net/photos/1900s/auto-3e0d07d8-dd267d9e.jpg)
+![John Sulman on a horse in military uni](https://photo20c.chenhua.net/photos/1900s/auto-3e0d07d8-dd267d9e.jpg)
 
 一张约 1900 年的纪实照片：约翰·萨尔蒙（John Sulman）身着军装骑在马上。记录出自 Charlemont and Co 照相馆，属 vintage print，藏于新南威尔士州立图书馆（State Library of New South Wales），编号 PXD 963，经维基共享资源开放，公有领域。
 

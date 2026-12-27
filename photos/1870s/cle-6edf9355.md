@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-6edf9355-f92f1b7c.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-6edf9355-f92f1b7c.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.6.ll/2024.6.ll_web.jpg
 image_sha256: f741aa4bb0cfd73bba3311926edc9f845464fadc9f62ecf366ce4699d659d9ce
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先看河：喀布尔河在画面里的宽度与流向——灾难叙事的看点是「景物不动、故事已散」：河岸的平静与题名的沉重形成的落差，就是这类影像最动人的部分。
 ---
 
-![The Kabul River, Jellalabad, Scene of the Disaster](https://19century.chenhua.net/photos/1870s/cle-6edf9355-f92f1b7c.jpg)
+![The Kabul River, Jellalabad, Scene of the Disaster](https://photo19c.chenhua.net/photos/1870s/cle-6edf9355-f92f1b7c.jpg)
 
 一张 1878–80 年间的蛋白印相照片：「The Kabul River, Jellalabad, Scene of the Disaster」——喀布尔河，杰洛拉巴德，灾难现场。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号 2024.6.ll，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 

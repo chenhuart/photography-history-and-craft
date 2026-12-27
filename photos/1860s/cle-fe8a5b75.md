@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-fe8a5b75-e1bf5933.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-fe8a5b75-e1bf5933.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.5.48/2024.5.48_web.jpg
 image_sha256: d32bbb858f9e8902009501c245672a8675e33c88bf2d6ed6ed07853dd31ea5ae
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找建筑的立面：柱廊、窗的节奏与招牌，是读商业街道的基本线索；再看街道上的车辆与行人——城市照片的价值，正在于保存了日常流动的样子。
 ---
 
-![Calcutta. Old Court House Street](https://19century.chenhua.net/photos/1860s/cle-fe8a5b75-e1bf5933.jpg)
+![Calcutta. Old Court House Street](https://photo19c.chenhua.net/photos/1860s/cle-fe8a5b75-e1bf5933.jpg)
 
 一张 1863 至 1870 年间拍摄的南亚纪实照片：加尔各答（Calcutta）旧法院街（Old Court House Street）。记录署名英国摄影家 Samuel Bourne（1834–1912），现藏克利夫兰艺术博物馆（编号 2024.5.48），以 CC0 开放。
 

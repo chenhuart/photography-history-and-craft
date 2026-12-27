@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-527e60fe-674c3479.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-527e60fe-674c3479.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Kasumigaseki.jpg/960px-Kasumigaseki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: b2afd3bbfc5e3c644fe2d25975dfa0f5a05c906918b2b76b0d3d725a64b4e03d
 image_width: 960
@@ -78,7 +78,7 @@ note: |-
   霞关一带的官署建筑在世纪三十年代初已具规模，街道比商业区更规整；写真帖的编辑意识是把各区登记为城市档案，霞关照片与银座、神保町等照片互为对照，构成东京分区图谱。看这张照片先看建筑立面与街道尺度——官署区的街道比商业区更规整；一张照片里的霞关，是东京权力地理的起点。
 ---
 
-![Kasumigaseki](https://20century.chenhua.net/photos/1930s/auto-527e60fe-674c3479.jpg)
+![Kasumigaseki](https://photo20c.chenhua.net/photos/1930s/auto-527e60fe-674c3479.jpg)
 
 一张 1930 年的东京街景照片：霞关（Kasumigaseki）左侧街景。影像出自《大東京写真帖》（1930 年）。记录未详署名，经维基共享资源开放，公有领域。
 

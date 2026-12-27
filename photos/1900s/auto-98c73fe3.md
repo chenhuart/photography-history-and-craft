@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-98c73fe3-ed9af2eb.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-98c73fe3-ed9af2eb.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Aboriginal_Australian_women_and_children%2C_Maloga%2C_N.S.W.jpg/960px-Aboriginal_Australian_women_and_children%2C_Maloga%2C_N.S.W.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 2b9b6dffb568100fa0370306d175aa9f63381214a27441ee26be9c4d3f341aa8
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   公有领域意味着可自由引用，观看时应保留著录的警示。看这张照片先看服饰与棚屋的细节，再读图注的措辞变化——一张明信片上的语言，比图像更能说明时代。
 ---
 
-![Aboriginal Australian women and childr](https://20century.chenhua.net/photos/1900s/auto-98c73fe3-ed9af2eb.jpg)
+![Aboriginal Australian women and childr](https://photo20c.chenhua.net/photos/1900s/auto-98c73fe3-ed9af2eb.jpg)
 
 一张明信片：澳大利亚新南威尔士州 Maloga 的澳大利亚原住民妇女与儿童，作者不详，经维基共享资源开放，公有领域。源站著录描述：画面为一群妇女在灌木环境中，两人站在树皮棚屋旁，另有两人坐在棚屋入口，其中三人抱着婴儿；所有妇女都穿着欧洲服饰，左侧妇女还裹着动物毛皮；图注为「Lubras Camp, Maloga」。源站特别注明：「Lubra」是十九世纪澳大利亚使用的冒犯性词汇。
 

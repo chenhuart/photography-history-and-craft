@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-ddd283a7-633c7d5f.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-ddd283a7-633c7d5f.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/A_T_Rooswinkel%2C_Afb_OSIM00001004444.jpg/960px-A_T_Rooswinkel%2C_Afb_OSIM00001004444.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 8f3c84af64ef792c3fd74e51a829460bcfb6e287537dbf971b6ff15ba8928861
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   看这张照片先找 Rokin 与 Dam 的方向关系：朝西北看的视角就是老城的地理课；再看两侧的巷道名字——Enge 与 Wijde Kapelsteeg 是老城街名里少数保留下来的历史记忆。
 ---
 
-![A T Rooswinkel, Afb OSIM00001004444](https://20century.chenhua.net/photos/1900s/auto-ddd283a7-633c7d5f.jpg)
+![A T Rooswinkel, Afb OSIM00001004444](https://photo20c.chenhua.net/photos/1900s/auto-ddd283a7-633c7d5f.jpg)
 
 一张约 1900 年的纪实照片：阿姆斯特丹罗金（Rokin）84 至 80 号一带，由 A. T. Rooswinkel 拍摄，方向朝西北看向 Dam 广场；画面左侧为 Enge Kapelsteeg、右侧为 Wijde Kapelsteeg。记录署名 A. T. Rooswinkel，来源维基共享资源，公有领域，藏于阿姆斯特丹市档案馆照片部。
 

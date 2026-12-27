@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-b4dee0fb-50230fc8.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-b4dee0fb-50230fc8.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/The_Damascus_Gate%2C_Jerusalem%2C_Holy_Land-LCCN2002725014.jpg/960px-The_Damascus_Gate%2C_Jerusalem%2C_Holy_Land-LCCN2002725014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 3fef75bd3471c3557910c8462a049c4bfbf6991101605830d14a715715f7183d
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   看这张照片先找门洞与门楣：大马士革门是双层防御结构，塔楼与拱券的形制是判断年代的入口；再看门前的车马与行人——城门是城市的呼吸口，人流的方向就是经济的方向；最后看城墙上的旗帜或标识，那是奥斯曼统治的可见痕迹。
 ---
 
-![The Damascus Gate, Jerusalem, Holy Lan](https://19century.chenhua.net/photos/1890s/auto-b4dee0fb-50230fc8.jpg)
+![The Damascus Gate, Jerusalem, Holy Lan](https://photo19c.chenhua.net/photos/1890s/auto-b4dee0fb-50230fc8.jpg)
 
 一张约 1890 至 1900 年的照片：耶路撒冷的大马士革门（Damascus Gate）。记录出自美国国会图书馆（Library of Congress），编号 LCCN2002725014，经维基共享资源开放，公有领域；源站著录仅此一句，无更多描述。
 

@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-b3feeb33-ca2c3947.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-b3feeb33-ca2c3947.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2022.58.19/2022.58.19_web.jpg
 image_sha256: 69bbc72a483849458ed69cb58745c919d3e28f7bc25a0345faad64744e6eb3c1
 image_width: 900
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找柱列的透视：柱子如何把视线带向深处；再看光从哪一侧进来——内部照片的光影，就是空间的方向标。
 ---
 
-![Colonnades of Pirthi Raj, Interior View, Delhi](https://19century.chenhua.net/photos/1860s/cle-b3feeb33-ca2c3947.jpg)
+![Colonnades of Pirthi Raj, Interior View, Delhi](https://photo19c.chenhua.net/photos/1860s/cle-b3feeb33-ca2c3947.jpg)
 
 一帧摄于 1865 至 1868 年间、并于 1869 至 1870 年出版的印度建筑照片：《德里， Pirthi Raj 的柱廊内部》（Colonnades of Pirthi Raj, Interior View, Delhi）。记录署名路易–泰奥菲尔·玛丽·卢梭（Louis-Théophile Marie Rousselet，1845–1929，法国人）。现藏克利夫兰艺术博物馆，馆藏编号 2022.58.19，以 CC0 开放。
 

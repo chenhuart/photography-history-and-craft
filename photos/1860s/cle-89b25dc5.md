@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-89b25dc5-5c607e4f.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-89b25dc5-5c607e4f.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.5.37/2024.5.37_web.jpg
 image_sha256: e85fcc27543159deef7a4ef9535c03020dc0a1e5e3680db353fc0849458e9e6b
 image_width: 900
@@ -77,7 +77,7 @@ note: |-
   看这张照片先找陵墓与水面的关系：河面视角带来的倒影或距离感；再读题名——「世界之光」的传说名与照片的实景之间，正是 19 世纪观看印度的两种方式。
 ---
 
-![Agra. View of the Taj in Front of Nootkan (The Light of the World), Wi](https://19century.chenhua.net/photos/1860s/cle-89b25dc5-5c607e4f.jpg)
+![Agra. View of the Taj in Front of Nootkan (The Light of the World), Wi](https://photo19c.chenhua.net/photos/1860s/cle-89b25dc5-5c607e4f.jpg)
 
 一帧摄于 1863 至 1870 年间的阿格拉照片：《阿格拉。从河面望泰姬陵与 Nootkan》（View of the Taj in Front of Nootkan (The Light of the World), Wife of the Emperor Akbar, View from the River）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.37，以 CC0 开放。
 

@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-2977eaf4-919c5435.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-2977eaf4-919c5435.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2021.205/2021.205_web.jpg
 image_sha256: d06ff8399e2d5a709c9676850b697cd8678ba0340f4d3fbc4f06f19bb0fbbc59
 image_width: 752
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找服饰与姿态的等级符号：一位伯爵的肖像在 1855 年要「摆」出身份——照片里的勋爵不是个人，而是一个头衔的载体；Fenton 后来拍战争，正是把镜头从沙龙转向战场的过程。
 ---
 
-![Lord Burghersh, Earl of Westmorland](https://19century.chenhua.net/photos/1850s/cle-2977eaf4-919c5435.jpg)
+![Lord Burghersh, Earl of Westmorland](https://photo19c.chenhua.net/photos/1850s/cle-2977eaf4-919c5435.jpg)
 
 一张 1855 年的照片，源站题名「Lord Burghersh, Earl of Westmorland」——威斯特摩兰伯爵伯什勋爵的肖像。记录署名 Roger Fenton（英国，1819–1869），他是克里米亚战争官方摄影师、英国摄影界的先驱，现藏克利夫兰艺术博物馆（编号 2021.205），CC0 开放。
 

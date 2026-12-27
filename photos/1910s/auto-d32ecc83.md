@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-d32ecc83-461d9cca.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-d32ecc83-461d9cca.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Baseball_game_-_1908_%2821449833746%29.jpg/960px-Baseball_game_-_1908_%2821449833746%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 48bd9b944f428ed9e753daea63985c1679d0a7d3b934ee5bd21e125088f58b96
 image_width: 960
@@ -77,7 +77,7 @@ note: |-
   来源为多伦多市档案收藏，公有领域。看这张照片先找球员的装备与场地条件：手套、球棒与土场的质感，能判断这是正式比赛还是业余聚会——档案照片的价值正在于记录『非著名』的比赛；注意观众的衣着与位置，那是社区体育的社交结构。
 ---
 
-![Baseball game - 1908 (21449833746)](https://20century.chenhua.net/photos/1910s/auto-d32ecc83-461d9cca.jpg)
+![Baseball game - 1908 (21449833746)](https://photo20c.chenhua.net/photos/1910s/auto-d32ecc83-461d9cca.jpg)
 
 一张约 1910 年的纪实照片：一场棒球赛（源站题名标注 1908，档案日期标注 1910 年）。记录关联 Roman Boldyrev（加拿大安大略省 Oakville），出自多伦多市档案 Fonds 1244（编号 1057），经维基共享资源开放，公有领域。
 

@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1980s/auto-467b70cd-1cddb6c4.jpg
+image: https://photo20c.chenhua.net/photos/1980s/auto-467b70cd-1cddb6c4.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Space_Shuttle_Columbia_lands_at_the_end_of_STS-1.jpg/960px-Space_Shuttle_Columbia_lands_at_the_end_of_STS-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 298ae5d68df349b01b065a3efb57badb11dbe65b16fa355b93fc945df3cdd042
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   补充：画面中航天飞机位于跑道，周围拖车与人员环绕，机身色深、背景开阔；帧出自 John W. Young 照片档案，NASA，摄于 1981 年 4 月 14 日，记录的是 STS-1 降落当日。
 ---
 
-![Space Shuttle Columbia lands at the en](https://20century.chenhua.net/photos/1980s/auto-467b70cd-1cddb6c4.jpg)
+![Space Shuttle Columbia lands at the en](https://photo20c.chenhua.net/photos/1980s/auto-467b70cd-1cddb6c4.jpg)
 
 一帧 1981 年 4 月 14 日的航天影像：「哥伦比亚号」在 STS-1 任务末端降落，源站著录写明它在加州爱德华兹空军基地着陆，此前 54 小时内绕地球 36 圈，记录署名 John W. Young 的照片档案，NASA，公有领域。
 

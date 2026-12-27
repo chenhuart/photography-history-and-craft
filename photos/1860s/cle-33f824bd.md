@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-33f824bd-a696be6c.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-33f824bd-a696be6c.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2002.42/2002.42_web.jpg
 image_sha256: 24deac220a57d4d70bd4e081edf364c0b338e6cb7b28e2508b2935201c4c0440
 image_width: 750
@@ -71,7 +71,7 @@ note: |-
   补充：画面为斜面升船机，机械与运河构成主体；观看时先找升船机的结构，再看运河的走向。
 ---
 
-![Inclined Plane F, Delaware and Hudson Canal Co.](https://19century.chenhua.net/photos/1860s/cle-33f824bd-a696be6c.jpg)
+![Inclined Plane F, Delaware and Hudson Canal Co.](https://photo19c.chenhua.net/photos/1860s/cle-33f824bd-a696be6c.jpg)
 
 一张约 1860 年的照片：《特拉华与哈得孙运河公司 F 号斜面升船机》。记录署名美国摄影师托马斯·H·约翰逊（Thomas H. Johnson，约 1821 年生），藏克利夫兰艺术博物馆（编号 2002.42），CC0 开放。源站未附著录描述，画面以题名为准。
 

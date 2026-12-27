@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-be4c5c6d-313de02e.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-be4c5c6d-313de02e.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.8/2024.8_web.jpg
 image_sha256: 886e4da514ca250faabb4ea04851baa4861ee7eae86eddeb5ff1b3bf38634c60
 image_width: 900
@@ -74,7 +74,7 @@ note: |-
   看这张照片先看衣料、首饰与坐姿排位——人物关系与身份多半都写在细节里；再想这家工作室的镜头如何同时服务殖民时代与本地社会。
 ---
 
-![Three of Sri Tung Bahadur's Favorite Wives and His Youngest Son](https://19century.chenhua.net/photos/1870s/cle-be4c5c6d-313de02e.jpg)
+![Three of Sri Tung Bahadur's Favorite Wives and His Youngest Son](https://photo19c.chenhua.net/photos/1870s/cle-be4c5c6d-313de02e.jpg)
 
 一张约 1870 年的摄影影像，题名《Three of Sri Tung Bahadur Favorite Wives and His Youngest Son》（斯里·冬·巴哈杜尔的三位宠妻与幼子），作者为印度摄影世家鲍恩-谢泼德工作室（Bourne & Shepherd，英国人，1868 年起活跃于印度）；来源为克利夫兰艺术博物馆（馆藏编号 2024.8），CC0 1.0 开放。
 

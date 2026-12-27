@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-70b9fdc1-375dbb7b.png
+image: https://photo20c.chenhua.net/photos/1940s/auto-70b9fdc1-375dbb7b.png
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Near_Sand%C5%8D_of_San%27n%C5%8D_Jinja_in_Iwakawa-machi%2C_Nagasaki_City_-_10_August_1945_-_Yamahata_Y%C5%8Dsuke.png/960px-Near_Sand%C5%8D_of_San%27n%C5%8D_Jinja_in_Iwakawa-machi%2C_Nagasaki_City_-_10_August_1945_-_Yamahata_Y%C5%8Dsuke.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 8b4f694a4ab1590534589e710b4304221c74fe7e17b275079eb2f626ebd3a7cf
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张照片先找神社的构件：鸟居、石阶与参道两旁的屋舍损毁程度——一座神社的残骸，是长崎废墟里最沉默的证词——信仰的空间也被卷入爆炸。
 ---
 
-![Near Sandō of San'nō Jinja in Iwakawa-](https://20century.chenhua.net/photos/1940s/auto-70b9fdc1-375dbb7b.png)
+![Near Sandō of San'nō Jinja in Iwakawa-](https://photo20c.chenhua.net/photos/1940s/auto-70b9fdc1-375dbb7b.png)
 
 一张 1945 年 8 月 10 日的长崎纪实照片：长崎市岩川町，三王神社（San’nō Jinja）参道一带的街景。记录署名山端庸介（Yamahata Yōsuke），源站著录引自岩波书店《日本の写真家 23 山端庸介》（1998 年 7 月 28 日，ISBN 4-00-008363-5），影像经维基共享资源开放，公有领域。
 

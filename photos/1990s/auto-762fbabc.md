@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1990s/auto-762fbabc-be75700a.jpg
+image: https://photo20c.chenhua.net/photos/1990s/auto-762fbabc-be75700a.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/NASA_Hubble_Space_Telescope_Photographs_Jupiter_Aurora_%281992-13-62%29.jpg/960px-NASA_Hubble_Space_Telescope_Photographs_Jupiter_Aurora_%281992-13-62%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 36e105f8f07846a4aea29137a51eb0737fc8ba2f39cbf414a838816f636330f1
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   补充：画面中极光呈环状结构，色调偏紫，亮度分布不均；帧编号 1992-13-62，出自 NASA 档案，摄于 1992 年 2 月 8 日，为紫外波段影像。
 ---
 
-![NASA Hubble Space Telescope Photograph](https://20century.chenhua.net/photos/1990s/auto-762fbabc-be75700a.jpg)
+![NASA Hubble Space Telescope Photograph](https://photo20c.chenhua.net/photos/1990s/auto-762fbabc-be75700a.jpg)
 
 一帧 1992 年的航天影像：哈勃空间望远镜拍摄的木星极光，源站著录写明这是欧洲空间局暗弱天体相机（FOC）在 1992 年 2 月 8 日于哈勃上获得的观测，是首张紫外波段（1600 埃）直接拍摄的极光影像，编号 1992-13-62，NASA 作品，公有领域。记录署名 John Caldwell 等与 NASA/ESA。
 

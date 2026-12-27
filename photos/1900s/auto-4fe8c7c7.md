@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-4fe8c7c7-7ba5949f.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-4fe8c7c7-7ba5949f.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Miami_and_Erie_Canal%2C_Defiance%2C_Ohio_%28approximately_1900%29_-_DPLA_-_0deb840b88941ed4f532bc0170b2b6a3.jpg/960px-Miami_and_Erie_Canal%2C_Defiance%2C_Ohio_%28approximately_1900%29_-_DPLA_-_0deb840b88941ed4f532bc0170b2b6a3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 45fc85ad200477e30b4c17d1f6a46efaa4dd3790a913431b0d810c63d6533466
 image_width: 960
@@ -86,7 +86,7 @@ note: |-
   看这张照片先找船闸的闸门与水位差：运河船过闸，靠的是水的重力——这是前铁路时代工程最直观的一课。
 ---
 
-![Miami and Erie Canal, Defiance, Ohio (approximately 1900) - DPLA - 0deb840b88941ed4f532bc0170b2b6a3](https://20century.chenhua.net/photos/1900s/auto-4fe8c7c7-7ba5949f.jpg)
+![Miami and Erie Canal, Defiance, Ohio (approximately 1900) - DPLA - 0deb840b88941ed4f532bc0170b2b6a3](https://photo20c.chenhua.net/photos/1900s/auto-4fe8c7c7-7ba5949f.jpg)
 
 一张约 1900 年的上色纪实照片：俄亥俄州代顿（Defiance）的迈阿密—伊利运河（Miami and Erie Canal），一艘 canal boat 正通过 13 号船闸，经数字公共图书馆（DPLA）开放，公有领域。源站著录给出的关键词是：船闸、运河船、迈阿密—伊利运河（代顿）。
 

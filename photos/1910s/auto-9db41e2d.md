@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-9db41e2d-a1b55fe2.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-9db41e2d-a1b55fe2.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Captain_Robert_F._Scott%27s_party_%22at_the_south_pole%22%2C_1911_%28exbt-iceberg-46%29.jpg/960px-Captain_Robert_F._Scott%27s_party_%22at_the_south_pole%22%2C_1911_%28exbt-iceberg-46%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 904850e8ebae98321b67e0e9d12c9e129cf659ba5de218300afed2da509d5155
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   来源为维基共享资源，公有领域。看这张照片先注意五人的站位与风雪中的衣着：毛皮与护目镜的包裹方式说明了极地的严酷，而旗帜与标语的缺席让画面显得克制——这是一张关于『人』而非『风景』的照片；注意每个人的面部，五张脸之后是五种不同的死亡方式。
 ---
 
-![Captain Robert F. Scott's party "at th](https://20century.chenhua.net/photos/1910s/auto-9db41e2d-a1b55fe2.jpg)
+![Captain Robert F. Scott's party "at th](https://photo20c.chenhua.net/photos/1910s/auto-9db41e2d-a1b55fe2.jpg)
 
 一张约 1911 至 1912 年的照片：Scott 船长的南极点队伍，自左至右为 Oates、Bowers、Scott、Wilson 医生与 Evans。记录关联 H. R. Bowers（1883–1912）与 Herbert Ponting 的南极影像出版，刊于 Ponting《The Great White South》第 280 页，经维基共享资源开放，公有领域。
 

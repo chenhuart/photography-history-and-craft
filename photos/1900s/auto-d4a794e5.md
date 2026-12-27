@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-d4a794e5-c425a18d.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-d4a794e5-c425a18d.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Circus_on_Market_at_Powell_San_Francisco.jpg/960px-Circus_on_Market_at_Powell_San_Francisco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 5359525009c52467b562312c27301e94044df28109a1295e27f97c889357760c
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   看这张照片先找马戏团元素——帐篷尖顶或乐队彩车；再看街道两侧的建筑立面：1900 年的市场街是木构与砖石混建的城市景观；最后想时间差：9 月的游行距离 4 月的地震只隔数月。
 ---
 
-![Circus on Market at Powell San Francis](https://20century.chenhua.net/photos/1900s/auto-d4a794e5-c425a18d.jpg)
+![Circus on Market at Powell San Francis](https://photo20c.chenhua.net/photos/1900s/auto-d4a794e5-c425a18d.jpg)
 
 一张 1900 年 9 月的纪实照片：旧金山市场街（Market Street）上的林林兄弟马戏团（Ringling Brothers Circus）游行，拍摄于鲍威尔街（Powell）一带。记录署名摄影师不详，来源维基共享资源，公有领域。
 

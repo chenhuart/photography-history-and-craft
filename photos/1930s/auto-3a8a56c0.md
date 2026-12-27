@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-3a8a56c0-b048ee8b.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-3a8a56c0-b048ee8b.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Shanghai_Bund_seen_from_the_French_Concession.jpg/960px-Shanghai_Bund_seen_from_the_French_Concession.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 74e8d658cc60ef12e7ec61a3d9b155892971c357196200dbc0461797eb8d3d2f
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张明信片先找拱券与信号塔——租界边界的标志物；一张明信片里的视角，是半殖民地城市空间政治的图像化。
 ---
 
-![Shanghai Bund seen from the French Con](https://20century.chenhua.net/photos/1930s/auto-3a8a56c0-b048ee8b.jpg)
+![Shanghai Bund seen from the French Con](https://photo20c.chenhua.net/photos/1930s/auto-3a8a56c0-b048ee8b.jpg)
 
 一张约 1934 年的上海明信片：从法租界望外滩。源站著录：画面左侧的三座拱券与法国信号塔分隔法租界（前景）与公共租界；明信片约 1920 年代末制作，影像经 eBay 流通，著录约 1934 年。记录未详署名，经维基共享资源开放，公有领域。
 

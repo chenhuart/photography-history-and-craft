@@ -63,7 +63,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1930s/auto-7a30fe9c-65026804.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-7a30fe9c-65026804.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Double-decked_coach_used_in_transporting_Six_Companies%2C_Inc.%2C_workmen_from_Boulder_City_to_dam%2C_Capacity_150_men_-_NARA_-_293924.jpg/1920px-Double-decked_coach_used_in_transporting_Six_Companies%2C_Inc.%2C_workmen_from_Boulder_City_to_dam%2C_Capacity_150_men_-_NARA_-_293924.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: eb168faf5d94ac7b844d5aabfb258d5d255c617e7e6607e37be25defd92d3db9
 image_width: 1600
@@ -83,7 +83,7 @@ note: |-
   看这张照片先找巴士的容量标识与路线——一张照片里的班车，是万人工程的后勤史；大萧条时期最大工程的运转，靠的就是这类不起眼的记录。
 ---
 
-![Double-decked coach used in transporting Six Companies, Inc., workmen from Boulder City to dam, Capacity 150 men - NARA - 293924](https://20century.chenhua.net/photos/1930s/auto-7a30fe9c-65026804.jpg)
+![Double-decked coach used in transporting Six Companies, Inc., workmen from Boulder City to dam, Capacity 150 men - NARA - 293924](https://photo20c.chenhua.net/photos/1930s/auto-7a30fe9c-65026804.jpg)
 
 一张 1930 年代的施工纪实照片：双层巴士，用于把 Six Companies, Inc. 的工人从 Boulder City 运往坝区工地，容量 150 人。影像出自美国国家档案馆（编号 NARA 293924），属记录水坝建设相册系列。记录未详署名，经维基共享资源开放，公有领域。
 

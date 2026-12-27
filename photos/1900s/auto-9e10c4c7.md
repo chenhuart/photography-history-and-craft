@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-9e10c4c7-8963c215.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-9e10c4c7-8963c215.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Stevens_Blacksmith_Shop%2C_Grand_Rapids%2C_Ohio_%28approximately_1900%29_-_DPLA_-_aa32d418c7bcecb3896536232a5e6c86.jpg/960px-Stevens_Blacksmith_Shop%2C_Grand_Rapids%2C_Ohio_%28approximately_1900%29_-_DPLA_-_aa32d418c7bcecb3896536232a5e6c86.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 580b478f5f476c0df88c34936ceecfcefd74d6d8e0c3bc4d61d45ccee5659723
 image_width: 960
@@ -90,7 +90,7 @@ note: |-
   看这张照片先找铁匠的手部动作与马的状态，再想一个细节：照片里没有人看镜头——这才是真正的作业现场，不是摆拍的手艺展示。
 ---
 
-![Stevens Blacksmith Shop, Grand Rapids, Ohio (approximately 1900) - DPLA - aa32d418c7bcecb3896536232a5e6c86](https://20century.chenhua.net/photos/1900s/auto-9e10c4c7-8963c215.jpg)
+![Stevens Blacksmith Shop, Grand Rapids, Ohio (approximately 1900) - DPLA - aa32d418c7bcecb3896536232a5e6c86](https://photo20c.chenhua.net/photos/1900s/auto-9e10c4c7-8963c215.jpg)
 
 一张约 1900 年的纪实照片：俄亥俄州大急流城（Grand Rapids）的史蒂文斯铁匠铺（Stevens Blacksmith Shop），出自数字公共图书馆（DPLA）联合目录，编号 aa32d418c7bcecb3896536232a5e6c86，作者不详，经维基共享资源开放，公有领域。源站著录描述：一匹马正在被钉蹄铁，铁匠穿着深色衬衫、浅色裤子与围裙，左手握的马蹄、右手持铁匠工具；另一名穿深色衣服的男子在旁。
 

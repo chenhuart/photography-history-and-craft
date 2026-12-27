@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-f8f928c6-373d8447.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-f8f928c6-373d8447.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Dunkirk%29_-_%28Marshall_Plan_Helps_Revive_Dunkirk_-_DPLA_-_34dc23f017de2c166afb154380a4487b.jpg/960px-Dunkirk%29_-_%28Marshall_Plan_Helps_Revive_Dunkirk_-_DPLA_-_34dc23f017de2c166afb154380a4487b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 331e9b40780ca7d66bdd50eb0f7471689b37c71934f3da979215d403adc645bb
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   看这张照片先看重建的迹象：港口的设施、作业的场面——一座城市的复兴，从码头开始装卸——援助的物资先上岸，生活才回到岸上——码头重启之日，就是城市重生之时。
 ---
 
-![Dunkirk) - (Marshall Plan Helps Revive](https://20century.chenhua.net/photos/1940s/auto-f8f928c6-373d8447.jpg)
+![Dunkirk) - (Marshall Plan Helps Revive](https://photo20c.chenhua.net/photos/1940s/auto-f8f928c6-373d8447.jpg)
 
 一张 1948 年的纪实照片：马歇尔计划帮助敦刻尔克（Dunkirk）复兴的场景。记录署名美国国务院，影像由美国国家档案馆转出（经数字公共图书馆 DPLA 合作项目数字化），经维基共享资源开放，公有领域。
 

@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-0213c3fa-66b1adb1.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-0213c3fa-66b1adb1.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Mosqu%C3%A9e_de_Paris%2C_la_salle_du_caf%C3%A9_et_le_fourneau_-_btv1b531772910.jpg/960px-Mosqu%C3%A9e_de_Paris%2C_la_salle_du_caf%C3%A9_et_le_fourneau_-_btv1b531772910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 0cb5956dbb3491f34a0e6b590e6638817e93678448414b548e34d969063bfc32
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   来源为法国国家图书馆 Rol 影像档案，公有领域。看这张照片先注意空间装饰的元素：瓷砖、拱券与水烟座椅的布置，说明这是北非建筑传统在巴黎的移植——一张咖啡馆照片，拍下的是一座清真寺的公共生活面；注意顾客的位置与姿态，那是社交空间的日常使用。
 ---
 
-![Mosquée de Paris, la salle du café et le fourneau : \[photographie de presse\] / \[Agence Rol\]](https://20century.chenhua.net/photos/1920s/auto-0213c3fa-66b1adb1.jpg)
+![Mosquée de Paris, la salle du café et le fourneau : \[photographie de presse\] / \[Agence Rol\]](https://photo20c.chenhua.net/photos/1920s/auto-0213c3fa-66b1adb1.jpg)
 
 一张 1927 年 4 月的新闻照片：巴黎清真寺（Mosquée de Paris）内的咖啡馆大厅与水烟（fourneau）区域。记录署名 Agence Rol 新闻摄影社，藏法国国家图书馆（编号 Rol, 118078），公有领域；主题词为巴黎咖啡馆与清真寺。
 

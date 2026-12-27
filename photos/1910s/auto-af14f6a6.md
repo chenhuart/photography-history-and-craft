@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-af14f6a6-247732da.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-af14f6a6-247732da.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Ferdinand_Graf_von_Zeppelin_um_1915.jpg/960px-Ferdinand_Graf_von_Zeppelin_um_1915.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: e0ef4fecd03e11218827e70f877e6a0b549947f28a61e7c49ff09444a99d88ae
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   来源为德国照片文献库（Deutschefotothek）/SLUB 藏，公有领域。看这张照片先注意他手中的家庭照：一张公开展览的肖像里夹着一张私密影像，这种公私的并置是世纪之交名人肖像的常用修辞——人物被同时塑造成公众符号与家庭成员。
 ---
 
-![Ferdinand Graf von Zeppelin um 1915](https://20century.chenhua.net/photos/1910s/auto-af14f6a6-247732da.jpg)
+![Ferdinand Graf von Zeppelin um 1915](https://photo20c.chenhua.net/photos/1910s/auto-af14f6a6-247732da.jpg)
 
 一张约 1915 年的银盐照片：齐柏林伯爵（Ferdinand Graf von Zeppelin，1838–1917）的坐姿半身像，手中持一张家庭照片。记录署名慕尼黑摄影师 Theodor Hilsdorf，藏德国萨克森州立与普鲁士国家图书馆（SLUB），21.3×17.2 厘米，棕调半亚光银盐照片附纸板，公有领域。
 

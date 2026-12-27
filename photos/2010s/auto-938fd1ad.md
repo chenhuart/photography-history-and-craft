@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://21century.chenhua.net/photos/2010s/auto-938fd1ad-8c0b2c7a.jpg
+image: https://photo21c.chenhua.net/photos/2010s/auto-938fd1ad-8c0b2c7a.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Curiosity_rover_selfie_at_Namib_Dune_Sol_1128_%2853678107023%29.jpg/960px-Curiosity_rover_selfie_at_Namib_Dune_Sol_1128_%2853678107023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: c87c81b5bcf72dd79da0dd7bb95ddc2ad685d6c44846b4160090b8df45f160c9
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这帧影像先找自拍里的机械臂：一台机器人给自己拍照——这张照片的「作者」是一台相机与一条手臂。
 ---
 
-![Curiosity rover selfie at Namib Dune S](https://21century.chenhua.net/photos/2010s/auto-938fd1ad-8c0b2c7a.jpg)
+![Curiosity rover selfie at Namib Dune S](https://photo21c.chenhua.net/photos/2010s/auto-938fd1ad-8c0b2c7a.jpg)
 
 一帧 2016 年的影像：好奇号火星车在「纳米布沙丘」（Namib Dune）的自拍，源站著录写明背景右侧是夏普山（Mount Sharp）的显著坡面；MAHLI 源图像经色彩处理以接近人眼所见，天空在 Photoshop 中延伸，记录署名 NASA/JPL-加州理工/马尔文空间科学系统，公有领域。
 

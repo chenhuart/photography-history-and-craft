@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-950da06f-3f9601f3.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-950da06f-3f9601f3.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.6.mm/2024.6.mm_web.jpg
 image_sha256: 455af0fdc0fd142eafac2eedd1837db3ac6db102a0d2163890fd4101466f31bf
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找两个营地：它们在画面里的位置与间距——这类「营望营」影像的看点是部署关系：距离交代了呼应与警戒；再看地形把它们如何分隔，山脊与谷地决定了营地的选择。
 ---
 
-![Safed Sang Camp from 51st Camp](https://19century.chenhua.net/photos/1870s/cle-950da06f-3f9601f3.jpg)
+![Safed Sang Camp from 51st Camp](https://photo19c.chenhua.net/photos/1870s/cle-950da06f-3f9601f3.jpg)
 
 一张 1878–80 年间的蛋白印相照片：「Safed Sang Camp from 51st Camp」——自第 51 团营地望萨菲德桑营地。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号 2024.6.mm，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 

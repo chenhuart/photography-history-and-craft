@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-d3ffdadb-6ab638a8.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-d3ffdadb-6ab638a8.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/F_a_steam_locomotive%2C_%27Burrawa%27.jpg/960px-F_a_steam_locomotive%2C_%27Burrawa%27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 13e60cbec4d2a2f3fb648b84ca76fc2a71ba476291f5f1db3b4b7a1eb075dc74
 image_width: 960
@@ -78,7 +78,7 @@ note: |-
   1900 年前后，澳大利亚铁路网仍在扩张，本地制造厂承担机车供应；这张照片经 Flickr 上的 Powerhouse Museum 相册流出，公有领域开放。看这张照片先数动轮：动轮数量与排布决定机车的速度与牵引力分配；再找烟囱与汽包——蒸汽机车的标志性轮廓都在画面上半部。
 ---
 
-![F a steam locomotive, 'Burrawa'](https://20century.chenhua.net/photos/1900s/auto-d3ffdadb-6ab638a8.jpg)
+![F a steam locomotive, 'Burrawa'](https://photo20c.chenhua.net/photos/1900s/auto-d3ffdadb-6ab638a8.jpg)
 
 一张约 1900 年的纪实照片：蒸汽机车「Burrawa」号。记录署名澳大利亚新南威尔士州格兰维尔（Granville, NSW）的 Clyde Works——即 Clyde Engineering 工厂，来源维基共享资源，公有领域；源站著录只标注了机车名称与年代。
 

@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-de35a345-06693677.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-de35a345-06693677.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2022.58.18/2022.58.18_web.jpg
 image_sha256: 266688f6c477644d06f0816e4fd1a6874f2d42e7bd9b2a845e1328510e190247
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先数柱子：柱距、柱头形制与拱的叠涩方式，是读一座建筑年代与风格的基本功；再看光影——柱廊的纵深靠明暗拉开，这是照片比图纸更能保存的部分。
 ---
 
-![Colonnades of Pirthi Raj, Delhi](https://19century.chenhua.net/photos/1860s/cle-de35a345-06693677.jpg)
+![Colonnades of Pirthi Raj, Delhi](https://photo19c.chenhua.net/photos/1860s/cle-de35a345-06693677.jpg)
 
 一张 1865 至 1868 年间拍摄、1869 至 1870 年间刊行的摄影影像：德里普里特维·拉杰（Pirthi Raj）的柱廊。记录署名法国摄影家 Louis-Théophile Marie Rousselet（1845–1929），现藏克利夫兰艺术博物馆（编号 2022.58.18），以 CC0 开放。
 

@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-a6d1ead3-26a3dc4f.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-a6d1ead3-26a3dc4f.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2026.68/2026.68_web.jpg
 image_sha256: f34077620d557a48d7eebc6e683e5bd9152488bc2fea48d223222e70f53f38f1
 image_width: 661
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找茶客的姿态与桌面的器具：茶碗、水烟与闲谈如何构成公共空间；再看店堂的光线与进深——室内照片的层次，往往来自门外的光。
 ---
 
-![Teahouse in Shanghai](https://19century.chenhua.net/photos/1860s/cle-a6d1ead3-26a3dc4f.jpg)
+![Teahouse in Shanghai](https://photo19c.chenhua.net/photos/1860s/cle-a6d1ead3-26a3dc4f.jpg)
 
 一帧约 1860 年代的中国照片：《上海的茶馆》（Teahouse in Shanghai）。记录署名威廉·托马斯·桑德斯（William Thomas Saunders，1832–1892，英国人）——最早系统拍摄中国风土的外籍摄影师之一，1850 至 60 年代在口岸与内地活动。现藏克利夫兰艺术博物馆，馆藏编号 2026.68，以 CC0 开放。
 

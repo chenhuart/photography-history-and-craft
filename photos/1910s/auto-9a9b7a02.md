@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-9a9b7a02-f0bbb810.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-9a9b7a02-f0bbb810.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Machupicchu_hb10.jpg/960px-Machupicchu_hb10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 00e182d115a99b9d9d39ead027d1eadf3664b0716ff2fea4aa0893d1ad6c9e4f
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   来源为维基共享资源，公有领域。看这张照片先按著录的顺序找三样东西：梯田、广场、神庙——照片的阅读方式就是报告的阅读方式，图像在这里承担的是空间说明，而非审美展示；对照 1911 年的照片，你能直观看到清理工作改变了多少。
 ---
 
-![Machupicchu hb10](https://20century.chenhua.net/photos/1910s/auto-9a9b7a02-f0bbb810.jpg)
+![Machupicchu hb10](https://photo20c.chenhua.net/photos/1910s/auto-9a9b7a02-f0bbb810.jpg)
 
 一张约 1912 年的照片：马丘比丘全景，约半数城址入画。记录关联 Hiram Bingham III 的 1912 年秘鲁考察（耶鲁大学与国家地理学会资助），刊于考察报告《Work Accomplished by the Peruvian Expedition of 1912》，经维基共享资源开放，公有领域。
 

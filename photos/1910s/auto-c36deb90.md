@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-c36deb90-0da605bf.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-c36deb90-0da605bf.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Terra_Nova_expedition_at_the_South_Pole_-_LOC_3a18826u.jpg/960px-Terra_Nova_expedition_at_the_South_Pole_-_LOC_3a18826u.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 8f73b0482fe769d0fef803212e337fbde2dd049372ac163ea6e96ad2a943ca96
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先注意五人在雪原上的站位与装备：拖橇、雪橇犬与毛皮服装构成极地探险的标准形象——照片拍下的不是风景，而是人类向极点最后的一次集体抵达；五个人站成一排的姿态，是这次探险最著名的画面之一。
 ---
 
-![Terra Nova expedition at the South Pol](https://20century.chenhua.net/photos/1910s/auto-c36deb90-0da605bf.jpg)
+![Terra Nova expedition at the South Pol](https://photo20c.chenhua.net/photos/1910s/auto-c36deb90-0da605bf.jpg)
 
 一张约 1912 年的纪实照片：新西兰『新发现号』（Terra Nova）探险队在南极点——Robert F. Scott、Lawrence Oates、Henry R. Bowers、Edward A. Wilson 与 Edgar Evans 五人。记录署名 Henry Bowers（1883–1912），藏美国国会图书馆（数字号 cph.3a18826），公有领域。
 

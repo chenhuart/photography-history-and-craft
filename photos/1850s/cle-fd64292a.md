@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-fd64292a-9a04aa8b.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-fd64292a-9a04aa8b.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1999.7/1999.7_web.jpg
 image_sha256: 7bc901b33c3897018928d877a4b1ed985d80f4246bad6d5fc1fe1b3cacbf5f0f
 image_width: 661
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找石膏表面的明暗过渡：如何在二维照片里表现三维的白——布光决定体积感，这是石膏静物给摄影的「考试」。
 ---
 
-![Plaster Cast from the Depaulis Collection](https://19century.chenhua.net/photos/1850s/cle-fd64292a-9a04aa8b.jpg)
+![Plaster Cast from the Depaulis Collection](https://photo19c.chenhua.net/photos/1850s/cle-fd64292a-9a04aa8b.jpg)
 
 一张约 1854 至 1855 年的照片：题名「德保利斯收藏的石膏模型」（Plaster Cast from the Depaulis Collection），画面主体是一件石膏雕塑模型。记录署名 Henri Le Secq（1818–1882），法国摄影师，现藏克利夫兰艺术博物馆，编号 1999.7，CC0 开放。
 

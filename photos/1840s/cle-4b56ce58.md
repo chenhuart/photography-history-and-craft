@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1840s/cle-4b56ce58-eb85f894.jpg
+image: https://photo19c.chenhua.net/photos/1840s/cle-4b56ce58-eb85f894.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1987.19/1987.19_web.jpg
 image_sha256: b8e3bd936bf31f8c3c81b7221b9d038abc822d7a419843a20cbe92562a42a923
 image_width: 657
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找人物的手势与背景：1840 年代的人物像多为半身、素背景，像一张被光雕刻的「名片」——纳斯密斯的身份不在头衔里，而在镜头前那个安稳的坐姿里。
 ---
 
-![James Nasmyth (1808-1890)](https://19century.chenhua.net/photos/1840s/cle-4b56ce58-eb85f894.jpg)
+![James Nasmyth (1808-1890)](https://photo19c.chenhua.net/photos/1840s/cle-4b56ce58-eb85f894.jpg)
 
 一张 1843–47 年的照片：源站题名「James Nasmyth (1808–1890)」——英国工程师、发明家詹姆斯·纳斯密斯的肖像。记录署名 David Octavius Hill（英国，1802–1870），现藏克利夫兰艺术博物馆（编号 1987.19），CC0 开放。
 

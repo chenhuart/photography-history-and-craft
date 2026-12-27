@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-0b3c133d-4a7d35cf.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-0b3c133d-4a7d35cf.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2019.54/2019.54_web.jpg
 image_sha256: 58a588805924f0bb8e36c2df8ecb391940314546b0640bfddc9ce4606a2d4dfb
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先看寺庙的塔门与雕刻层次：印度寺庙被 19 世纪的镜头拍成「异教建筑奇观」，这张照片既是记录，也是观看方式的产物——看时不妨多想一层「谁在拍、拍给谁」——一张照片里的观看，从来不只是观看。
 ---
 
-![Kirwuttee, A Temple, India](https://19century.chenhua.net/photos/1850s/cle-0b3c133d-4a7d35cf.jpg)
+![Kirwuttee, A Temple, India](https://photo19c.chenhua.net/photos/1850s/cle-0b3c133d-4a7d35cf.jpg)
 
 一张约 1857 年的照片，源站题名「Kirwuttee, A Temple, India」——印度的 Kirwuttee 寺庙。记录署名 William Henry Pigou（英国，1818–1858），现藏克利夫兰艺术博物馆（编号 2019.54），CC0 开放。
 

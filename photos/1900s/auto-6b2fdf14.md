@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-6b2fdf14-0f58b273.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-6b2fdf14-0f58b273.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Photograph_of_the_Old_Bridge_%26_Oat_Meal_Mill_in_Wroxeter%2C_Ontario%2C_Canada%2C_ca.1900%27s.jpg/960px-Photograph_of_the_Old_Bridge_%26_Oat_Meal_Mill_in_Wroxeter%2C_Ontario%2C_Canada%2C_ca.1900%27s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: f8b49b5863aa3eb5512924f6af3bb2a2dce1d58d2ac8bf13373b08b3e5c84b5d
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先找桥与磨坊的位置关系：一座乡村磨坊的生命线，就是河上的那座桥——水路与陆路在这里交汇。
 ---
 
-![Photograph of the Old Bridge & Oat Mea](https://20century.chenhua.net/photos/1900s/auto-6b2fdf14-0f58b273.jpg)
+![Photograph of the Old Bridge & Oat Mea](https://photo20c.chenhua.net/photos/1900s/auto-6b2fdf14-0f58b273.jpg)
 
 一张约 1900 年的黑白纪实照片：加拿大安大略州 Wroxeter 的旧桥（Old Bridge）与燕麦粉厂（Oat Meal Mill），作者不详，出自地方 Facebook 页面「All Things Howick - Wroxeter, Gorrie, Fordwich & More」的转引，公有领域。源站著录写明：旧桥为钢／铁结构，在 1929 年洪水中被毁。
 

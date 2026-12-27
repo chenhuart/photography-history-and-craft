@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-7498ab8d-52797b19.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-7498ab8d-52797b19.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Remains_of_the_Portuguese_prison_c._1900.jpg/960px-Remains_of_the_Portuguese_prison_c._1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 550c14986be469e6f1853c3c70ed20499edd40ad5047a203dce1e723e8290ab4
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先看残存墙体的砌法与残损程度，再想「殖民神话」这个书名——遗迹既是被记录的对象，也是城市叙事的一部分。
 ---
 
-![Remains of the Portuguese prison c. 19](https://20century.chenhua.net/photos/1900s/auto-7498ab8d-52797b19.jpg)
+![Remains of the Portuguese prison c. 19](https://photo20c.chenhua.net/photos/1900s/auto-7498ab8d-52797b19.jpg)
 
 一张约 1900 年的纪实照片：摩洛哥卡萨布兰卡（Casablanca）的葡萄牙式监狱遗迹，作者不详，图像经维基共享资源开放，公有领域。源站著录注明其出处为 Cohen 与 Eleb 合著的《卡萨布兰卡：殖民神话与建筑事业》（Casablanca: Colonial Myths and Architectural Ventures）。
 

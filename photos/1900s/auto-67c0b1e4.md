@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-67c0b1e4-e6a911d1.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-67c0b1e4-e6a911d1.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/StateLibQld_1_46091_Family_portrait%2C_1900-1910.jpg/960px-StateLibQld_1_46091_Family_portrait%2C_1900-1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 9f5ee238d791a018b38b5d61cb5fbf3ff38b7055c4c8a37facdfdce1e912500d
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   看这张照片先找布景布的折痕与门廊的木柱：家庭照的背景不是装饰，是「我们家」这三个字的空间声明。
 ---
 
-![StateLibQld 1 46091 Family portrait, 1](https://20century.chenhua.net/photos/1900s/auto-67c0b1e4-e6a911d1.jpg)
+![StateLibQld 1 46091 Family portrait, 1](https://photo20c.chenhua.net/photos/1900s/auto-67c0b1e4-e6a911d1.jpg)
 
 一张约 1900 至 1910 年的黑白纪实照片：一个家庭在自家门廊前、布景布前摆拍的全家福，现藏昆士兰州立图书馆约翰·奥克斯利图书馆（John Oxley Library），编号 StateLibQld 1 46091，公有领域。源站著录写明：20 世纪初，一个家庭在住宅门廊的织物背景前合影。
 

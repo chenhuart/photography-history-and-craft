@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-2ccbed34-995d2a99.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-2ccbed34-995d2a99.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Madagascar-Groupe_d%27Antaimoro.jpg/960px-Madagascar-Groupe_d%27Antaimoro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 8022f092c3c1d981905edd2ea785e0c92825b83e6c3f64d186c95e42349638eb
 image_width: 960
@@ -78,7 +78,7 @@ note: |-
   看这张照片先读服饰与姿态：安坦莫罗人的衣着、发型与随身之物各自承载什么意义；再想镜头的位置：殖民者与被摄者之间，合影的秩序本身就是一种权力表述。
 ---
 
-![Madagascar-Groupe d'Antaimoro](https://20century.chenhua.net/photos/1900s/auto-2ccbed34-995d2a99.jpg)
+![Madagascar-Groupe d'Antaimoro](https://photo20c.chenhua.net/photos/1900s/auto-2ccbed34-995d2a99.jpg)
 
 一张约 1900 年的纪实照片：马达加斯加东部的安坦莫罗（Antaimoro）人群像。记录出自保罗·库阿杜（Paul Couadou，1863–1929）——法国殖民时期的摄影者，影像藏于私人收藏（Collection particulière），经维基共享资源开放，公有领域。
 

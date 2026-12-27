@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-98dc004f-acd89a3a.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-98dc004f-acd89a3a.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/OldSamarkand3.JPG/960px-OldSamarkand3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 7066260f98b7a1caa741cb0870d36d03875bf7cad3470228dd25099c0ab2445e
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   看这张照片先找穹顶与拱门的轮廓，再对照同系列的兀鲁伯经学院一帧——两座建筑，相差半个世纪，同在一座城里。
 ---
 
-![OldSamarkand3](https://20century.chenhua.net/photos/1900s/auto-98dc004f-acd89a3a.jpg)
+![OldSamarkand3](https://photo20c.chenhua.net/photos/1900s/auto-98dc004f-acd89a3a.jpg)
 
 一张 1900 年前后摄于中亚的老照片：撒马尔罕（Samarkand）比比哈努姆清真寺（Bibi-Khanim mosque），源站著录标明为「1900 年前」的老照片（Old photograph before 1900），作者不详（源站未著录），经维基共享资源开放，公有领域。这是 Old Samarkand 系列的第三帧，与兀鲁伯经学院一帧（auto-6e54b361）同属一组旧城影像。
 

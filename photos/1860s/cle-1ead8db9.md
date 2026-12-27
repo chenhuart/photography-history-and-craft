@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-1ead8db9-289771c6.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-1ead8db9-289771c6.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2002.31/2002.31_web.jpg
 image_sha256: 155713af31fb124a52067bf83f10db8d6f5d7111570e3331d8ed175127c57dcd
 image_width: 783
@@ -71,7 +71,7 @@ note: |-
   补充：画面为母亲与孩子，人物亲密姿态构成主体；观看时先找两人的位置关系，再看背景处理。
 ---
 
-![Mother and Child](https://19century.chenhua.net/photos/1860s/cle-1ead8db9-289771c6.jpg)
+![Mother and Child](https://photo19c.chenhua.net/photos/1860s/cle-1ead8db9-289771c6.jpg)
 
 一张约 1860–65 年的照片：《母亲与孩子》（Mother and Child）。记录作者不详，藏克利夫兰艺术博物馆（编号 2002.31），CC0 开放。源站未附著录描述，画面以题名为准。
 

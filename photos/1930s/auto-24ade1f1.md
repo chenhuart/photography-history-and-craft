@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-24ade1f1-cd82344b.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-24ade1f1-cd82344b.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/a5/Primary_school_photo_Schaan%2C_1930.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: 970774a76d893dfcb1bb49eb6a7a07892add44f91fee63634639d55c719f172d
 image_width: 911
@@ -80,7 +80,7 @@ note: |-
   教室合影的拍摄者是校方或流动摄影师；1930 年代列支敦士登的学校规模小，一张合影即覆盖全校，照片因此具有村落人口档案的价值。看这张照片先数学生与排位——教室合影的秩序是班级结构的图谱；一张照片里的学校，是小国教育史的底层档案。
 ---
 
-![Primary school photo Schaan, 1930](https://20century.chenhua.net/photos/1930s/auto-24ade1f1-cd82344b.jpg)
+![Primary school photo Schaan, 1930](https://photo20c.chenhua.net/photos/1930s/auto-24ade1f1-cd82344b.jpg)
 
 一张约 1930 年的列支敦士登纪实照片：沙恩（Schaan）小学的教室合影。源站著录：这是约 1930 年拍摄的沙恩小学教室照片，影像出自伊莱·利希滕施泰因数字图书馆（eliechtensteinensia.li）。记录未详署名，经维基共享资源开放，公有领域。
 

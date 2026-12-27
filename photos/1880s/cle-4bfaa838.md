@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1880s/cle-4bfaa838-c53537d6.jpg
+image: https://photo19c.chenhua.net/photos/1880s/cle-4bfaa838-c53537d6.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2023.121.4.1/2023.121.4.1_web.jpg
 image_sha256: f38caddd63dc82f8c129286a560203cba9f9b687e99797f86b6721ffc6431861
 image_width: 589
@@ -70,7 +70,7 @@ note: |-
   19 世纪的印度驻地教堂多为教会或驻军资助兴建，内部陈设——长椅、讲坛、圣坛——是殖民社群信仰生活的核心场所；Deen Dayal 拍摄驻地建筑时连同内部一并记录，教堂影像因此兼具建筑史与社群史价值，而宗教建筑是驻地欧裔社群凝聚力的象征。室内弱光是 1880 年代摄影的难题，曝光不足与暗角常使画面偏暗，这反而成为辨认那个年代室内照的特征。看这张照片先找光从哪扇窗进来：内景影像的纵深全靠自然光，暗部里藏着的结构比亮部更多——暗处的细节是检验老照片的入口。暗处的细节，正是检验那个年代室内照的入口。
 ---
 
-![Interior of Church, Neemuch (recto, right)](https://19century.chenhua.net/photos/1880s/cle-4bfaa838-c53537d6.jpg)
+![Interior of Church, Neemuch (recto, right)](https://photo19c.chenhua.net/photos/1880s/cle-4bfaa838-c53537d6.jpg)
 
 一张约 1882 至 1887 年间的纪实照片：内穆奇（Neemuch）教堂的内部，位于相片正面右侧。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.4.1），CC0 开放。
 

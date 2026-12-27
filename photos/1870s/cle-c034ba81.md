@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-c034ba81-279c25ec.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-c034ba81-279c25ec.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2026.69.a/2026.69.a_web.jpg
 image_sha256: e6a74800a958d29467a3f22cee27fcac171806ab7faa5786c4dba8db06fdb740
 image_width: 900
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找神道石刻的体量与风化的表面，再看构图里有没有人物入镜——早期中国风景照常以人为尺度，也常为外销市场而拍。
 ---
 
-![Portrait of a Man at Nanking Tombs/Stone Warriors](https://19century.chenhua.net/photos/1870s/cle-c034ba81-279c25ec.jpg)
+![Portrait of a Man at Nanking Tombs/Stone Warriors](https://photo19c.chenhua.net/photos/1870s/cle-c034ba81-279c25ec.jpg)
 
 一张约 1870 年的摄影影像，题名《Portrait of a Man at Nanking Tombs / Stone Warriors》（明孝陵的石人与石兽），记录署名 Lai Fong（黎芳，阿芳照相馆主人，约 1839–1890），为活跃于广州、香港的华人摄影师；来源为克利夫兰艺术博物馆（馆藏编号 2026.69.a），CC0 1.0 开放。
 

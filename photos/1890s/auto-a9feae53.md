@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-a9feae53-00dd05a9.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-a9feae53-00dd05a9.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/b/bd/Elephant_Hunting%2C_Antique_Glass_Lantern_Slide%2C_c._1890.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: 4b64478c89049f950112a08398a24fac7efa99bb5d21dd6421500878add5c94d
 image_width: 736
@@ -80,7 +80,7 @@ note: |-
   看这张幻灯先找画面中的象与人的关系：围猎、驱赶还是近距离射击，动作决定场景性质；再看地形与植被——热带丛林或草原的暗示；最后找玻璃板的边缘：卡纸框与编号是幻灯作为商品的身份证，也是它流通史的痕迹。
 ---
 
-![Elephant Hunting, Antique Glass Lanter](https://19century.chenhua.net/photos/1890s/auto-a9feae53-00dd05a9.jpg)
+![Elephant Hunting, Antique Glass Lanter](https://photo19c.chenhua.net/photos/1890s/auto-a9feae53-00dd05a9.jpg)
 
 一张约 1890 年的玻璃幻灯正片：猎象场景（Elephant Hunting）。记录作者不详（源站未著录），经维基共享资源开放，公有领域；源站著录仅标「Antique Glass Lantern Slide」与年代，无拍摄地点与人物信息。
 

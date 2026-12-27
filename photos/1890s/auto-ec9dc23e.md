@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-ec9dc23e-7e267143.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-ec9dc23e-7e267143.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Spanish_Government_Building_-_Chicago_World%27s_Fair_1893.jpg/960px-Spanish_Government_Building_-_Chicago_World%27s_Fair_1893.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: c07ee2747e37ce4e3da95239b12b3921e3f0b7a4e17da007f8702e383400fd6a
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先注意馆体的立面语言：拱券、瓷砖与塔楼的组合是西班牙风情的舞台化表达；再看它与周边展馆的尺度关系——在一排「白城」建筑里，西班牙馆如何让自己被认出来。 ——国家馆的照片因此不只是建筑记录，也是一份外交影像：馆子是给观众看的，照片是给历史看的。
 ---
 
-![Spanish Government Building - Chicago World's Fair 1893](https://19century.chenhua.net/photos/1890s/auto-ec9dc23e-7e267143.jpg)
+![Spanish Government Building - Chicago World's Fair 1893](https://photo19c.chenhua.net/photos/1890s/auto-ec9dc23e-7e267143.jpg)
 
 一张 1893 年的纪实照片：「Spanish Government Building – Chicago World’s Fair」——芝加哥世博会上的西班牙政府馆。出自 1894 年 1 月 Historical Publishing Company 出版、J. W. Buel 所著的世博会图录，经维基共享资源开放，公有领域。
 

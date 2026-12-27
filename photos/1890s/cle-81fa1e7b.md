@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1890s/cle-81fa1e7b-e3166dce.jpg
+image: https://photo19c.chenhua.net/photos/1890s/cle-81fa1e7b-e3166dce.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2022.15/2022.15_web.jpg
 image_sha256: 2481841f9018a0d1be2b1eb41590b412aaeab6a921cf92e3a1ab53dc0ad40f32
 image_width: 707
@@ -72,7 +72,7 @@ note: |-
   看这张照片先注意花的姿态与人物视线的方向：持花的手放低、花头朝外，是画意肖像的规约姿势——道具的位置，决定了人物被如何观看；这张照片的看点就在道具与人的配合上。
 ---
 
-![Young Woman Holding Roses](https://19century.chenhua.net/photos/1890s/cle-81fa1e7b-e3166dce.jpg)
+![Young Woman Holding Roses](https://photo19c.chenhua.net/photos/1890s/cle-81fa1e7b-e3166dce.jpg)
 
 一张 1897 年的照片：「Young Woman Holding Roses」——手持玫瑰的年轻女子。记录署名詹姆斯·亚瑟（James Arthur），藏克利夫兰艺术博物馆，编号 2022.15，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 

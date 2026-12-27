@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-7f62a63c-997787e0.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-7f62a63c-997787e0.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2010.7/2010.7_web.jpg
 image_sha256: 84a625038844aeb8b1ffc69bd2723115250ea7d9fed0b508baa44a7bda6d3827
 image_width: 582
@@ -72,7 +72,7 @@ note: |-
   看这张照片先读手杖：它如何被握持、点在何处——道具在类型片里是「身份句」；再看人物的站姿与视线：是摆定的姿态还是瞬间的抓取，决定了这是档案还是观察。
 ---
 
-![Man with Walking Stick](https://19century.chenhua.net/photos/1870s/cle-7f62a63c-997787e0.jpg)
+![Man with Walking Stick](https://photo19c.chenhua.net/photos/1870s/cle-7f62a63c-997787e0.jpg)
 
 一张 1870 年代末的蛋白印相照片：「Man with Walking Stick」——持手杖的男子。记录署名 Auguste Giraudon 工作室的创作者（法国），来源克利夫兰艺术博物馆，馆藏编号 2010.7，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
 

@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-9dceed6b-01cf9835.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-9dceed6b-01cf9835.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/%C3%89mile_Bernard_-_Confirmand%27s_Procession_%281891%29_Google_Art_Project.jpg/960px-%C3%89mile_Bernard_-_Confirmand%27s_Procession_%281891%29_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 92ad1f6532d5df7f171e8473b0a4e3d4da882ee5f3fb869ecbebc0516288d311
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这张照片先找游行的队列：神职人员、旗帜与信众的次序是仪式的语法；再看服饰——白色坚振衣与乡村日常服装的对比；最后找建筑背景：圣布里亚克的教堂与石墙是布列塔尼的标准布景。
 ---
 
-![Émile Bernard - Confirmand's Processio](https://19century.chenhua.net/photos/1890s/auto-9dceed6b-01cf9835.jpg)
+![Émile Bernard - Confirmand's Processio](https://photo19c.chenhua.net/photos/1890s/auto-9dceed6b-01cf9835.jpg)
 
 一张 1891 年的照片：法国圣布里亚克（Saint-Briac）的坚振礼游行（Procession à Saint-Briac / Confirmand’s Procession）。记录署名埃米尔·贝尔纳（Émile Bernard），经 Google Arts & Culture 数字化（编号 cQEswkefpRCJww），现经维基共享资源开放，公有领域；源站著录仅标年份与法文题名。
 

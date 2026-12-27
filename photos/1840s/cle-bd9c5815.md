@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1840s/cle-bd9c5815-2e294009.jpg
+image: https://photo19c.chenhua.net/photos/1840s/cle-bd9c5815-2e294009.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1998.72/1998.72_web.jpg
 image_sha256: 9bdfc2faff5d646b2eeee38f7d29062f25302aaa9031eec42c96cde0c164282b
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找西塔的轮廓与立面细节：一块版把千年建筑的重量压成平面——1844 年的照片是这座教堂最早的影像之一，此后它每被拍一次，就多一层时间的沉积。
 ---
 
-![Westminster Abbey](https://19century.chenhua.net/photos/1840s/cle-bd9c5815-2e294009.jpg)
+![Westminster Abbey](https://photo19c.chenhua.net/photos/1840s/cle-bd9c5815-2e294009.jpg)
 
 一张 1844 年之前的照片：源站题名「Westminster Abbey」——伦敦威斯敏斯特教堂。记录署名 Nicholas Henneman（英国，1813–1898），现藏克利夫兰艺术博物馆（编号 1998.72），CC0 开放。
 

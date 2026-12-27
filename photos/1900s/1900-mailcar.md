@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://20century.chenhua.net/photos/1900s/1900-mailcar-671827ea.jpg
+image: https://photo20c.chenhua.net/photos/1900s/1900-mailcar-671827ea.jpg
 source_image: https://ids.si.edu/ids/deliveryService?id=NPM-a.2006-63
 image_sha256: 5d4efa627887a31aa5ebcf204c02f5ec02edd130ef69b453f7b23732e565f746
 image_width: 900
@@ -76,7 +76,7 @@ note: |-
   我们收它，是因为「现代生活」最早的形状，常常藏在这种不起眼的设施里。看这张照片先找车厢上的邮政标识与轨道，再想那年的城市邮件流：城市的速度，就是这样一格一格被运走的。
 ---
 
-![波士顿的邮政有轨车](https://20century.chenhua.net/photos/1900s/1900-mailcar-671827ea.jpg)
+![波士顿的邮政有轨车](https://photo20c.chenhua.net/photos/1900s/1900-mailcar-671827ea.jpg)
 
 一张约 1900 年的照片：波士顿街头一辆会分拣信件的邮政有轨车。记录出自史密森尼国家邮政博物馆，经 Smithsonian Open Access 开放，CC0 1.0，作者不详。画面里，信件在车上被盖戳、分格，车沿着轨道往前走——一座城市怎么运转，往往比任何宣言都诚实。
 

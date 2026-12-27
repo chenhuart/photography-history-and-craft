@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-aae55a51-a67e6455.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-aae55a51-a67e6455.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Crowds_of_French_patriots_line_the_Champs_Elysees.jpg/960px-Crowds_of_French_patriots_line_the_Champs_Elysees.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 798fbac1cee8faac4ae27193d5d710a1be6641d9f435ad9e9590918faa9311ce
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   看这张照片先看队伍与人群：坦克的行进方向、香榭丽舍两旁的密度——一条大街的欢呼，就是城市解放的高潮镜头——凯旋门到协和广场，一路都是人。
 ---
 
-![Crowds of French patriots line the Cha](https://20century.chenhua.net/photos/1940s/auto-aae55a51-a67e6455.jpg)
+![Crowds of French patriots line the Cha](https://photo20c.chenhua.net/photos/1940s/auto-aae55a51-a67e6455.jpg)
 
 一张 1944 年 8 月 26 日的巴黎纪实照片：巴黎解放当天，法国爱国者群众挤满香榭丽舍大街，观看自由法国将领勒克莱尔的部队——第 2 装甲师的坦克与半履带车通过凯旋门。记录署名杰克·唐尼（Jack Downey），美国战时新闻局（OWI）摄影记者，影像由美国国会图书馆藏（数字编号 fsac.1a 系列），经维基共享资源开放，公有领域。
 

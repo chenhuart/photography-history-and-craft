@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-3f249e7b-ba7a2964.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-3f249e7b-ba7a2964.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.5.32/2024.5.32_web.jpg
 image_sha256: 9d7109514057c30f3b39abfc01cb7296a24dee3071f6966591bd63d94a0936fa
 image_width: 900
@@ -74,7 +74,7 @@ note: |-
   补充：画面为库特卜高塔旁大拱门与铁柱，高塔与遗迹构成主体；观看时先找高塔的体量，再看铁柱的形态。
 ---
 
-![Delhi. Great Arch and Iron Pillar Near the Kootub Minar, Ruin of Old D](https://19century.chenhua.net/photos/1860s/cle-3f249e7b-ba7a2964.jpg)
+![Delhi. Great Arch and Iron Pillar Near the Kootub Minar, Ruin of Old D](https://photo19c.chenhua.net/photos/1860s/cle-3f249e7b-ba7a2964.jpg)
 
 一张 1863–70 年间的照片：《德里：库特卜高塔旁的大拱门与铁柱，旧德里废址》。记录署名塞缪尔·博恩（Samuel Bourne，1834–1912），藏克利夫兰艺术博物馆（编号 2024.5.32），CC0 开放。源站未附著录描述，画面以题名为准。
 

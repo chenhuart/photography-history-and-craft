@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-514faacd-cc1c4ee7.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-514faacd-cc1c4ee7.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/-Ships_Dockside_in_a_Harbor-_MET_DP114600.jpg/960px--Ships_Dockside_in_a_Harbor-_MET_DP114600.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 61bdc3fd0c3936fcb3ee539e74387f296a58f05ae3f7dac9b33b0c37af643fe9
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   看这张照片先找影调的层次：画意摄影不追求清晰度，追求的是空气感——船与桅杆在雾气里的明度递进，就是它的语言。
 ---
 
-![-Ships Dockside in a Harbor- MET DP114](https://20century.chenhua.net/photos/1900s/auto-514faacd-cc1c4ee7.jpg)
+![-Ships Dockside in a Harbor- MET DP114](https://photo20c.chenhua.net/photos/1900s/auto-514faacd-cc1c4ee7.jpg)
 
 一张约 1900 年的黑白纪实照片：港口边停靠的船只，记录署名小鲁道夫·艾克迈耶（Rudolf Eickemeyer, Jr，1863–1933），现藏大都会艺术博物馆（编号 DP114600），以 CC0 开放。源站著录标明由大都会艺术博物馆依其开放政策捐赠。
 

@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-e171ecd4-c8986534.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-e171ecd4-c8986534.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Sheep_wash_place_at_Guajome_Ranch%2C_ca.1890-1901_%28CHS-750%29.jpg/960px-Sheep_wash_place_at_Guajome_Ranch%2C_ca.1890-1901_%28CHS-750%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 6078d6d6706789ab4448c2bc9d8382a0a43feff06044f9f1c8b067835a0ffc2f
 image_width: 960
@@ -86,7 +86,7 @@ note: |-
   看这张照片先找石阶与水池的关系，再看栅栏与大树的位置——一张没有羊的照片，牧场的水电木石都在里面，这就是它的价值。
 ---
 
-![Sheep wash place at Guajome Ranch, ca.](https://19century.chenhua.net/photos/1890s/auto-e171ecd4-c8986534.jpg)
+![Sheep wash place at Guajome Ranch, ca.](https://photo19c.chenhua.net/photos/1890s/auto-e171ecd4-c8986534.jpg)
 
 一张约 1890 至 1901 年间的纪实照片：「Sheep wash place at Guajome Ranch」——瓜霍姆牧场（今加州圣迭戈县境内）的羊只洗浴场。记录署名 C.C. Pierce（1861–1946），经维基共享资源开放，公有领域。源站著录写得很具体：一组低矮的石阶坡道伸入水中，一小段木栅栏把水池的一部分与低堤隔开，堤上长着一棵大树，水池周围环绕着木栅栏。
 

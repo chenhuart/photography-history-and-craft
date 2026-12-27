@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1960s/auto-0d8a5e5a-53bd7538.jpg
+image: https://photo20c.chenhua.net/photos/1960s/auto-0d8a5e5a-53bd7538.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Nof_Yam_Herzliya_kindergarten_1960_Beit_HaRishonim_37959.jpg/960px-Nof_Yam_Herzliya_kindergarten_1960_Beit_HaRishonim_37959.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 92b8fc4e951ad42a2d128ec14c50f57ef63c53c3ac33e43905de71639f540198
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   看这张照片先看幼儿园场景：孩子的活动、成人的位置——一间 1960 年的街区幼儿园，就是以色列托育史的社区切片；劳动母亲组织的参与说明托育是公共政策议题，照片存于市档案馆。
 ---
 
-![Nof Yam Herzliya kindergarten 1960 Bei](https://20century.chenhua.net/photos/1960s/auto-0d8a5e5a-53bd7538.jpg)
+![Nof Yam Herzliya kindergarten 1960 Bei](https://photo20c.chenhua.net/photos/1960s/auto-0d8a5e5a-53bd7538.jpg)
 
 一张 1960 年 11 月的纪实照片：以色列赫尔兹利亚（Herzliya）诺夫亚姆（Nof Yam）街区的幼儿园，画面中有劳动母亲组织（Working Mothers organisation）的泽哈瓦·莱恩（Zehava Len）。记录作者不详（源站未著录），影像出自赫尔兹利亚市 Beit HaRishonim 档案馆（编号 37959），经维基共享资源开放，公有领域。
 

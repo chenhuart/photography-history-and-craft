@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-ba41ec3b-ed78d77e.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-ba41ec3b-ed78d77e.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.6.r/2024.6.r_web.jpg
 image_sha256: 86a16e2bfb8bb917f16bb6e7f61aa99eeb83902afc02e4e90c40c1f751a1b585
 image_width: 900
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找山口的走向与道路痕迹，再看托尔唐村舍的位置——山口题材的价值，在于把「扼守」二字看得见的呈现出来。山口与村镇的相对位置，是这类照片最直接的地理信息。
 ---
 
-![Pass Near Ali Musjid, Showing Tortang](https://19century.chenhua.net/photos/1870s/cle-ba41ec3b-ed78d77e.jpg)
+![Pass Near Ali Musjid, Showing Tortang](https://photo19c.chenhua.net/photos/1870s/cle-ba41ec3b-ed78d77e.jpg)
 
 一张 1878 至 1880 年的蛋白印相照片，题名《Pass Near Ali Musjid, Showing Tortang》（阿里Masjid附近的山口，显示托尔唐），记录署名 John Burke；来源为克利夫兰艺术博物馆（馆藏编号 2024.6.r），CC0 1.0 开放。
 

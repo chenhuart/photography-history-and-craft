@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1950s/auto-e909a8b1-157ca00d.jpg
+image: https://photo20c.chenhua.net/photos/1950s/auto-e909a8b1-157ca00d.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Priory_Street_School_for_boys%2C_class_of_1956.jpg/960px-Priory_Street_School_for_boys%2C_class_of_1956.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 5ed29d6d68822d92b8f146921c035d467c6582762f38bfeb0c37036a82f77f32
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   看这张照片先看排座：前排坐姿、后排站位、教师的居中——一张 1956 年的班级合影，就是战后英国校园生活的标准切片；照片出自家族档案，说明它被保存了几代人，是家庭记忆与公共档案的交汇，照片因此有了双重身份，家族与档案馆各存一份记忆，班级合影因此进入公共流通，一张 1956 年的合影成了地方档案，蒙矛斯的小学校史因此多了一页。
 ---
 
-![Priory Street School for boys, class o](https://20century.chenhua.net/photos/1950s/auto-e909a8b1-157ca00d.jpg)
+![Priory Street School for boys, class o](https://photo20c.chenhua.net/photos/1950s/auto-e909a8b1-157ca00d.jpg)
 
 一张 1956 年的纪实照片：英国蒙矛斯（Monmouth）的 Priory Street 男子学校班级合影。记录出自 Gardiner & James 家族档案（Family Archive），影像经维基共享资源开放，公有领域。
 

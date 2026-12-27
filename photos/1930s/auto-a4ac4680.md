@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-a4ac4680-eb04a18d.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-a4ac4680-eb04a18d.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/O027261_Untitled_fashion_model_Te_Papa_592853_82902.jpg/960px-O027261_Untitled_fashion_model_Te_Papa_592853_82902.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: ce19838f450d515dbe89677f1970eb18c59dfd574224683cb022fd47bd2e294e
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这张照片先找道具与姿态的关系——靠垫、台灯如何服务时尚叙事；一张照片里的影室，是时尚摄影的布景学。
 ---
 
-![O027261 Untitled fashion model Te Papa](https://20century.chenhua.net/photos/1930s/auto-a4ac4680-eb04a18d.jpg)
+![O027261 Untitled fashion model Te Papa](https://photo20c.chenhua.net/photos/1930s/auto-a4ac4680-eb04a18d.jpg)
 
 一张约 1930 年的时尚摄影照片：无题时尚模特。摄影出自 Gordon Burt；影像出自新西兰蒂帕帕国家博物馆（Te Papa）收藏（编号 O027261 / 592853）。经维基共享资源开放，公有领域。
 

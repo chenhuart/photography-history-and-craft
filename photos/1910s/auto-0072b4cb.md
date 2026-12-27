@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-0072b4cb-bc0e1302.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-0072b4cb-bc0e1302.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Agust%C3%ADn_Liz%C3%A1rraga_signature_on_Temple_of_Three_Windows_of_Machu_Picchu.jpg/960px-Agust%C3%ADn_Liz%C3%A1rraga_signature_on_Temple_of_Three_Windows_of_Machu_Picchu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 4481369c52863389f2efbfe6840a8f733cf6de35e68cd0b30664bed3def1a7aa
 image_width: 960
@@ -80,6 +80,6 @@ note: |-
   一张 1911 年 7 月 24 日拍摄的纪实照片：秘鲁马丘比丘的「三窗庙」内部，一块顶部刻有凹槽的石碑，凹槽显然用于承托木梁。作者为耶鲁大学探险队长海勒姆·宾厄姆，来源为维基共享资源，公有领域。文件名提到庙内石壁上有阿古斯丁·利萨拉加的刻名。宾厄姆在 1911 年春沿当地山间小径首次抵达这片遗址并把消息带回，同年七月带队重返，照片即拍于这次考察期间；1911 至 1915 年间的数次考察由耶鲁大学与国家地理学会资助，照片与文书一起构成马丘比丘面向世界的最早档案。三窗庙是三扇窗洞的石构建筑，凹槽石梁是印加石工与木构结合的做法——凹槽承托木梁，说明屋顶早已不存，留下的是石头的骨架。看这张照片先看三窗庙的内部结构：三扇窗洞、石墙的砌法，以及顶部凹槽石梁的构造细节，那是印加建筑工艺的实物证据。
 ---
 
-![Agustín Lizárraga signature on Temple](https://20century.chenhua.net/photos/1910s/auto-0072b4cb-bc0e1302.jpg)
+![Agustín Lizárraga signature on Temple](https://photo20c.chenhua.net/photos/1910s/auto-0072b4cb-bc0e1302.jpg)
 
 一张 1911 年 7 月 24 日拍摄的纪实照片：秘鲁马丘比丘的「三窗庙」内部，一块顶部刻有凹槽的石碑，凹槽显然用于承托木梁。作者为耶鲁大学探险队长海勒姆·宾厄姆，来源为维基共享资源，公有领域。文件名提到庙内石壁上有阿古斯丁·利萨拉加的刻名。宾厄姆在 1911 年春沿当地山间小径首次抵达这片遗址并把消息带回，同年七月带队重返，照片即拍于这次考察期间；1911 至 1915 年间的数次考察由耶鲁大学与国家地理学会资助，照片与文书一起构成马丘比丘面向世界的最早档案。三窗庙是三扇窗洞的石构建筑，凹槽石梁是印加石工与木构结合的做法——凹槽承托木梁，说明屋顶早已不存，留下的是石头的骨架。看这张照片先看三窗庙的内部结构：三扇窗洞、石墙的砌法，以及顶部凹槽石梁的构造细节，那是印加建筑工艺的实物证据。

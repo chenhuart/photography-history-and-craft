@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-7ea844fe-aa822408.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-7ea844fe-aa822408.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Printing_with_printing_presses_at_Claflin_University%2C_Orangeburg%2C_S.C._LCCN93506648.jpg/960px-Printing_with_printing_presses_at_Claflin_University%2C_Orangeburg%2C_S.C._LCCN93506648.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: a335ff9c96bd66398c1ecca258c6c668c7b72d1cebd2809945ea5dfe183147eb
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先找印刷机的形制：手动压印机与活字盘是 1890 年代的标准配置；再看操作者的姿势与分工——印刷是协作劳动，站位即工序；最后找纸页与墨迹——成品是「技能」的最直接证明。
 ---
 
-![Printing with printing presses at Claf](https://19century.chenhua.net/photos/1890s/auto-7ea844fe-aa822408.jpg)
+![Printing with printing presses at Claf](https://photo19c.chenhua.net/photos/1890s/auto-7ea844fe-aa822408.jpg)
 
 一张 1899 年的照片：南卡罗来纳州奥兰治堡（Orangeburg, S.C.）克拉夫林大学（Claflin University）的印刷车间。记录作者不详（源站未著录），出自「为 1900 年巴黎博览会收集的非洲裔美国人照片」（African American Photographs Assembled for 1900 Paris Exposition）藏系，藏美国国会图书馆，编号 LCCN93506648，经维基共享资源开放，公有领域。
 

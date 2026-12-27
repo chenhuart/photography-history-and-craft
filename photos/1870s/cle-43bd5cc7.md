@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-43bd5cc7-01aa45fc.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-43bd5cc7-01aa45fc.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2017.9/2017.9_web.jpg
 image_sha256: a8b2dc61cad210d06defbe3f1dfc11f30f1f264a0fd28848d325f2595b6eec2c
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先看「盒」：肖像与发饰在盒中的摆放关系——这类影像的看点不是单张照片，而是照片作为「物」的收藏方式；再看男女肖像的并置：他们是否是同一对人物、何种关系的线索只剩画面本身。
 ---
 
-![Untitled (Case with portraits of a man and woman and hair ornaments)](https://19century.chenhua.net/photos/1870s/cle-43bd5cc7-01aa45fc.jpg)
+![Untitled (Case with portraits of a man and woman and hair ornaments)](https://photo19c.chenhua.net/photos/1870s/cle-43bd5cc7-01aa45fc.jpg)
 
 一张约 1870 年代的照片：「未题名：置于一盒中的一男一女肖像与发饰」——未题名的影像。记录作者不详（源站未著录），来源克利夫兰艺术博物馆，馆藏编号 2017.9，CC0 1.0 开放。源站著录为简式，画面依题名收敛描述。
 

@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-f54a3e93-9ebc1987.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-f54a3e93-9ebc1987.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Yard_of_a_tenement_at_Park_Ave._LOC_det.4a28182.jpg/960px-Yard_of_a_tenement_at_Park_Ave._LOC_det.4a28182.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 38f7ce8bd92b784c4f72ab19ac6d7337b057f52be8720105bf18bd8edb52ba68
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先找晒衣绳与衣物：后院生活的日常证据；再看建筑密度——公寓后院的拥挤程度就是城市住房压力的注脚。
 ---
 
-![Yard of a tenement at Park Ave. LOC de](https://20century.chenhua.net/photos/1900s/auto-f54a3e93-9ebc1987.jpg)
+![Yard of a tenement at Park Ave. LOC de](https://photo20c.chenhua.net/photos/1900s/auto-f54a3e93-9ebc1987.jpg)
 
 一张约 1900 年的纪实照片：纽约帕克大道（Park Avenue）与东 107 街一间公寓的后院。记录署名底特律出版公司（Detroit Publishing Co.），来源维基共享资源，公有领域，藏于美国国会图书馆（编号 det.4a28182）；源站著录注明画面为公寓后院（yard of a tenement）。
 

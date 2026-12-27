@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1960s/auto-f50ae1d5-f1daf1d5.jpg
+image: https://photo20c.chenhua.net/photos/1960s/auto-f50ae1d5-f1daf1d5.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/MERCURY_CAPSULE_-_WATER_EGRESS_TRAINING_%28s61-03256%29.jpg/960px-MERCURY_CAPSULE_-_WATER_EGRESS_TRAINING_%28s61-03256%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: b44cc9c7b289ebd535b012c6aa48e2d48c972d5e2648a79a9f7b404db3575e57
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   补充：画面中舱体漂浮水面，宇航员正在离舱动作，舱顶天线伸出；帧编号 s61-03256，出自约翰逊航天中心档案。
 ---
 
-![MERCURY CAPSULE - WATER EGRESS TRAININ](https://20century.chenhua.net/photos/1960s/auto-f50ae1d5-f1daf1d5.jpg)
+![MERCURY CAPSULE - WATER EGRESS TRAININ](https://photo20c.chenhua.net/photos/1960s/auto-f50ae1d5-f1daf1d5.jpg)
 
 一帧 1961 年 9 月的航天影像：水星太空舱的水上离舱训练，源站著录把它归在「水星-宇宙神 4 号」（MA-4）任务末端的水上回收环节，编号 s61-03256，由约翰逊航天中心编目，NASA 作品，公有领域。
 

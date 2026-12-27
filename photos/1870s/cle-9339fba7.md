@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-9339fba7-e6f2d9b3.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-9339fba7-e6f2d9b3.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.6.l/2024.6.l_web.jpg
 image_sha256: 821de22e957368cf758656e11be9fefdcc41d8fa8ed1583c95c745e9ae674959
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先辨方向：从高地望去，阿里清真寺在视野的哪个位置——瞰视影像的看点是「距离与高差」：画面里每一道山脊都是行军的界碑；再看前景的坡地，那是拍摄者立足的代价。
 ---
 
-![Shergai Heights, Looking Towards Ali Musjid](https://19century.chenhua.net/photos/1870s/cle-9339fba7-e6f2d9b3.jpg)
+![Shergai Heights, Looking Towards Ali Musjid](https://photo19c.chenhua.net/photos/1870s/cle-9339fba7-e6f2d9b3.jpg)
 
 一张 1878–80 年间的蛋白印相照片：「Shergai Heights, Looking Towards Ali Musjid」——谢尔盖高地，望阿里清真寺方向。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号 2024.6.l，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 

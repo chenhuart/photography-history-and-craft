@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1990s/auto-dba461fe-7b5b5302.jpg
+image: https://photo20c.chenhua.net/photos/1990s/auto-dba461fe-7b5b5302.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Hubble_Space_Telescope_Deployment_from_Shuttle_Discovery_%2827512135784%29.jpg/960px-Hubble_Space_Telescope_Deployment_from_Shuttle_Discovery_%2827512135784%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 2453beb8326b6cb0b574b79cd43d7df5abfffb485aac9ff4091925be87d368bf
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   补充：画面中机械臂抓持望远镜，背景为下方地球，一块太阳翼已展开；帧出自 NASA 档案影像。
 ---
 
-![Hubble Space Telescope Deployment from Shuttle Discovery (27512135784)](https://20century.chenhua.net/photos/1990s/auto-dba461fe-7b5b5302.jpg)
+![Hubble Space Telescope Deployment from Shuttle Discovery (27512135784)](https://photo20c.chenhua.net/photos/1990s/auto-dba461fe-7b5b5302.jpg)
 
 一帧 1990 年的航天影像：哈勃空间望远镜仍被「发现号」机械臂抓持，背景是下方 332 海里处的地球，源站著录写明此时望远镜已展开一块太阳翼、第二块尚未展开，影像以 35 毫米相机透过舷窗拍摄，记录署名 NASA，公有领域。
 

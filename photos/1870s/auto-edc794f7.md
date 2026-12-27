@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1870s/auto-edc794f7-73802807.jpg
+image: https://photo19c.chenhua.net/photos/1870s/auto-edc794f7-73802807.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Commune_de_Paris_barricade_rue_de_Castiglione_2.jpg/960px-Commune_de_Paris_barricade_rue_de_Castiglione_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: a4b74bb797e67a118cfd2dc9a3893fe6eef5415ac052608f84b4f5eec2f39d70
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这张照片先找街垒与广场的关系：封锁的角度与材料；再看周边建筑的体量——中心区的街垒，比边缘区更壮观，也更说明冲突的规模。
 ---
 
-![Commune de Paris barricade rue de Cast](https://19century.chenhua.net/photos/1870s/auto-edc794f7-73802807.jpg)
+![Commune de Paris barricade rue de Cast](https://photo19c.chenhua.net/photos/1870s/auto-edc794f7-73802807.jpg)
 
 一张 1871 年的欧洲纪实照片：巴黎公社期间卡斯蒂廖内街（rue de Castiglione）的街垒，旺多姆广场方向。记录署名 Bruno Braquehais，经维基共享资源开放，公有领域；出自巴黎市历史图书馆，曾被用于 2011 年巴黎市政厅「巴黎公社」展览。
 

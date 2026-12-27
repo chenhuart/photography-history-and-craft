@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-4a68fce2-c9aa68f8.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-4a68fce2-c9aa68f8.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Some_of_the_Hindenburg_crew_after_the_disaster_1937.jpg/960px-Some_of_the_Hindenburg_crew_after_the_disaster_1937.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: fd2abc7c41c0c24ffc2ff5e63a8105d5f1611c21f6d2fa6fef621df6f74178a2
 image_width: 960
@@ -86,7 +86,7 @@ note: |-
   看这张照片先找船员制服的混杂——海军陆战队制服与原服装的并置，是逃生的物证；一张照片里的服装史，比文字更诚实。
 ---
 
-![Some of the Hindenburg crew after the disaster 1937](https://20century.chenhua.net/photos/1930s/auto-4a68fce2-c9aa68f8.jpg)
+![Some of the Hindenburg crew after the disaster 1937](https://photo20c.chenhua.net/photos/1930s/auto-4a68fce2-c9aa68f8.jpg)
 
 一张 1937 年的新闻照片：兴登堡号部分船员在灾难后聚集。美联社记录：幸存的兴登堡军官与船员于灾难后三天在莱克赫斯特航空站集合；部分人穿着美国海军陆战队制服，因为他们的私人物品在火灾中尽毁——许多人逃生时不得不脱去燃烧的衣物。影像经维基共享资源开放，公有领域。
 

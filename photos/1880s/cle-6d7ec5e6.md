@@ -55,7 +55,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1880s/cle-6d7ec5e6-b676402f.jpg
+image: https://photo19c.chenhua.net/photos/1880s/cle-6d7ec5e6-b676402f.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2023.121.15/2023.121.15_web.jpg
 image_sha256: 687f79cdcfd9db6ff89574d77b4056dab76850abe17fd82d840b34bf0660728b
 image_width: 654
@@ -74,7 +74,7 @@ note: |-
   英属印度驻军中，德文郡团这类英军团队定期换防，团队合影随军官携带流转；工作室同时承接军事团体与企业职员的订单，两种顾客在页上并置，一张相册的页面因此常混载不同社群——军人、文员、工程公司同页，正是驻地社会的全景切片。看这张照片先比较正背两帧：军人的队列与文员的排布，两种组织的影像语言在同一页纸上并行——队列的间距、坐姿的规整度，都是各自组织纪律的体现；这是驻地社会结构的微缩标本，一页纸读出两种组织——队列与坐姿，都是各自纪律的投影。
 ---
 
-![B. c/o Devonshire Regiment, Jhansi (recto); Staff of Messrs. Glover &](https://19century.chenhua.net/photos/1880s/cle-6d7ec5e6-b676402f.jpg)
+![B. c/o Devonshire Regiment, Jhansi (recto); Staff of Messrs. Glover &](https://photo19c.chenhua.net/photos/1880s/cle-6d7ec5e6-b676402f.jpg)
 
 一张约 1882 至 1887 年间的多帧拼页相片：正面为德文郡团（Devonshire Regiment）驻占西（Jhansi）部队，背面另载格洛弗公司（Messrs. Glover）职员影像。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.15），CC0 开放。
 

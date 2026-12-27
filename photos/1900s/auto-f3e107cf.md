@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-f3e107cf-ddcd2832.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-f3e107cf-ddcd2832.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Fiji_natives_drinking_LCCN2014703184.jpg/960px-Fiji_natives_drinking_LCCN2014703184.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 1040ef990b4d0bc1d0bdbf38858cc8c94a91ee367652aa5559e9e5120e8c4996
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   看这张照片先找器物与姿势：饮酒场景的具体细节；再看标题与画面的关系——一个殖民者视角的命名如何框定画面。
 ---
 
-![Fiji natives drinking LCCN2014703184](https://20century.chenhua.net/photos/1900s/auto-f3e107cf-ddcd2832.jpg)
+![Fiji natives drinking LCCN2014703184](https://photo20c.chenhua.net/photos/1900s/auto-f3e107cf-ddcd2832.jpg)
 
 一张约 1900 年的纪实照片：斐济人饮酒（Fiji natives drinking）。记录署名 Bain News Service（贝因新闻社），来源维基共享资源，公有领域；源站著录注明这是一张玻璃底片，尺寸不超过 5×7 英寸，编号 LCCN2014703184。
 

@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://21century.chenhua.net/photos/2010s/auto-e237a73d-b9fc1eab.jpg
+image: https://photo21c.chenhua.net/photos/2010s/auto-e237a73d-b9fc1eab.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/PIA16239_High-Resolution_Self-Portrait_by_Curiosity_Rover_Arm_Camera.jpg/960px-PIA16239_High-Resolution_Self-Portrait_by_Curiosity_Rover_Arm_Camera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 3c99f3145c4f6139d33fe32761006c967bbd13c9158dc5ab399605bb97ab6e55
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   看这帧自拍先找机械臂与刷子的位置：一把刷子、一个铲子、一台相机——好奇号的「手」就是它的工具箱。
 ---
 
-![PIA16239 High-Resolution Self-Portrait](https://21century.chenhua.net/photos/2010s/auto-e237a73d-b9fc1eab.jpg)
+![PIA16239 High-Resolution Self-Portrait](https://photo21c.chenhua.net/photos/2010s/auto-e237a73d-b9fc1eab.jpg)
 
 一帧 2012 年 10 月的影像：好奇号火星车以火星手持透镜成像仪（MAHLI）拍摄的高分辨率自拍，源站著录写明火星太阳日 84（2012 年 10 月 31 日）由 55 帧高分辨率影像拼接成彩色自画像，地点是盖尔撞击坑的「Rocknest」——任务首次 scoop 采样处，记录署名 NASA/JPL-加州理工/马尔文空间科学系统（含调色与畸变校正的衍生处理），公有领域。
 

@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-2ecf085c-d2eb30fe.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-2ecf085c-d2eb30fe.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2021.207/2021.207_web.jpg
 image_sha256: 9909d1e19df8ff8ede6d433c0ff0198c99ee534beb2fb50e080e9c58a4f70b9d
 image_width: 699
@@ -71,7 +71,7 @@ note: |-
   补充：画面为贝鲁特穆斯林妇女城市装束，服饰与人物构成主体；观看时先找服饰的形制，再看人物的姿态。
 ---
 
-![Femmes musulmanes Syriennes à Beyrouth, Costume de Ville](https://19century.chenhua.net/photos/1860s/cle-2ecf085c-d2eb30fe.jpg)
+![Femmes musulmanes Syriennes à Beyrouth, Costume de Ville](https://photo19c.chenhua.net/photos/1860s/cle-2ecf085c-d2eb30fe.jpg)
 
 一张约 1867–78 年的照片：《贝鲁特的穆斯林妇女：城市装束》。记录署名费利克斯·邦菲尔斯（Félix Bonfils，1831–1885），藏克利夫兰艺术博物馆（编号 2021.207），CC0 开放。源站未附著录描述，画面以题名为准。
 

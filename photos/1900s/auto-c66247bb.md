@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-c66247bb-45579358.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-c66247bb-45579358.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/StateLibQld_1_252421_Harvesting_a_sorghum_crop_near_Ipswich_ca._1900.jpg/960px-StateLibQld_1_252421_Harvesting_a_sorghum_crop_near_Ipswich_ca._1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 382f53194d40a35f758bd2389514ef91a0c7e14e0e9aca31aac2f41330b9bbb2
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   源站著录交代了作物背景：谷类高粱（grain sorghum，又名 milo）是类似玉米的草本植物，主要用作牲畜饲料。昆士兰的粮食作物收割影像是农业史的基层记录：收割方式、人力与畜力的配比，都是研究农业史的实证材料。看这张照片先注意收割的工具与动作，再找田地里作物的排布——高粱收割的场景在今天的农业影像里已难再见。高粱收割是昆士兰谷物的基层记录：镰刀、捆扎与堆垛，每一步都是人力密集的作业。这类照片在农业史研究里常与气象记录配合使用，重建作物的年景。谷物收割的影像在农业史里常与气象记录配合使用：收割的早晚与作物的长势对应着当年的雨水。这张照片里的高粱与工具，为重建世纪之交昆士兰的农业年景提供了物证。
 ---
 
-![StateLibQld 1 252421 Harvesting a sorg](https://20century.chenhua.net/photos/1900s/auto-c66247bb-45579358.jpg)
+![StateLibQld 1 252421 Harvesting a sorg](https://photo20c.chenhua.net/photos/1900s/auto-c66247bb-45579358.jpg)
 
 一张约 1900 年的纪实照片：伊普斯维奇（Ipswich）附近的高粱（sorghum）作物收割。记录出自昆士兰州立图书馆 John Oxley 图书馆，经维基共享资源开放，公有领域，编号 StateLibQld 1 252421。
 

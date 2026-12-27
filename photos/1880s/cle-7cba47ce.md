@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1880s/cle-7cba47ce-a110cc81.jpg
+image: https://photo19c.chenhua.net/photos/1880s/cle-7cba47ce-a110cc81.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2016.266.20/2016.266.20_web.jpg
 image_sha256: c486413eb0003ac675ddd9727eb9ef0889f4decb5cea37027315376a564695ff
 image_width: 900
@@ -70,7 +70,7 @@ note: |-
   雷瓦土邦的朝臣（sardars）体系在 19 世纪末仍保持完整，王公与首领的合影是土邦政治的常规档案——与 1886 年王公肖像、祈祷像、同学合影同年成组，说明 Deen Dayal 那一年为雷瓦宫廷做了一次系统拍摄，整套影像构成一份王权关系的视觉名录。看这张照片先找王公与群臣的位置差：王公居中的构图、首领环绕的排布，土邦权力结构在这张合影里一目了然；每个人的位置都是他的职位——合影即权力地图。每个人的位置都是他的职位——合影即权力地图，朝臣体系一目了然。王公居中的构图、首领环绕的排布，土邦权力结构在这张合影里一目了然——每个人的位置都是他的职位。
 ---
 
-![Maharaja of Rewa and Sardars](https://19century.chenhua.net/photos/1880s/cle-7cba47ce-a110cc81.jpg)
+![Maharaja of Rewa and Sardars](https://photo19c.chenhua.net/photos/1880s/cle-7cba47ce-a110cc81.jpg)
 
 一张 1886 年的纪实照片「Maharaja of Rewa and Sardars」：雷瓦（Rewa）土邦王公与萨达尔（Sardars，首领、贵族）们的合影。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2016.266.20），CC0 开放。
 

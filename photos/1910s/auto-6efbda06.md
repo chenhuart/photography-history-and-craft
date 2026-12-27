@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-6efbda06-ca6768da.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-6efbda06-ca6768da.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Les_bombes_du_zeppelin_L-Z_br%C3%BBl%C3%A9_sur_l%27%C3%AEle_de_Fan%C3%B6%C3%A9_%28Fan%C3%B8%2C_Danemark%29_-_btv1b69335166.jpg/960px-Les_bombes_du_zeppelin_L-Z_br%C3%BBl%C3%A9_sur_l%27%C3%AEle_de_Fan%C3%B6%C3%A9_%28Fan%C3%B8%2C_Danemark%29_-_btv1b69335166.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 768ba7081fe27266d9997f2ca711fd163bd9b9997df37e350a928e8ee5b1fa32
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   来源为法国国家图书馆藏 Rol 影像档案（编号 Rol, 44114），公有领域。看这张照片先看炸弹的形制与周围围观的人群：一枚枚巨型航弹摊开在地，说明这不是一次战术行动，而是空战新武器第一次落到中立国土地上的实物证据。
 ---
 
-![Les bombes du zeppelin L-Z brûlé sur l](https://20century.chenhua.net/photos/1910s/auto-6efbda06-ca6768da.jpg)
+![Les bombes du zeppelin L-Z brûlé sur l](https://photo20c.chenhua.net/photos/1910s/auto-6efbda06-ca6768da.jpg)
 
 一张 1915 年 2 月的新闻照片：落在丹麦 Fanø 岛上的齐柏林飞艇炸弹。记录署名 Agence Rol（法国新闻摄影社），藏法国国家图书馆，经维基共享资源开放，公有领域；源站著录将其归入第一次世界大战（1914–1918）德国军备影像。
 

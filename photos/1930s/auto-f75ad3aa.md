@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-f75ad3aa-41ea40b2.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-f75ad3aa-41ea40b2.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Miss_Universe_1930_Winners.jpg/960px-Miss_Universe_1930_Winners.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: ee425388ddafd67be3835918d46aa349acae03aa0721885ac7ea31228aae2fc6
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   看这张照片先找戴冠者与名单排位——选美赛事的等级秩序；一张照片里的舞台，是二十世纪大众文化的出生证明，世界地图背景是它的全球化宣言。
 ---
 
-![Miss Universe 1930 Winners](https://20century.chenhua.net/photos/1930s/auto-f75ad3aa-41ea40b2.jpg)
+![Miss Universe 1930 Winners](https://photo20c.chenhua.net/photos/1930s/auto-f75ad3aa-41ea40b2.jpg)
 
 一张 1930 年的选美纪实照片：Universal 小姐 1930 获胜者。摄影出自 Joseph M. Maurer；源站著录：照片显示居中戴冠的 Universal 小姐立于台阶上，与九位参赛佳丽同框（Miss Pittsburgh、Miss New York、Miss Detroit、Miss Russia、Miss Roumania、Miss New Jersey、Miss Kentucky、Miss Brooklyn 与 Miss Pennsylvania）；背景为大型世界地图剪影与云朵。影像摄于 1930 年 International Pageant of Pulchritude（国际健美竞赛）。经维基共享资源开放，公有领域。
 

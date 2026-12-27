@@ -58,7 +58,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://19century.chenhua.net/photos/1880s/auto-cbe05d5a-9bca85e0.jpg
+image: https://photo19c.chenhua.net/photos/1880s/auto-cbe05d5a-9bca85e0.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/1/19/Decauville_railway_on_the_construction_site_of_the_Eiffel_Tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: e1572eefbc9ca4dde7a462c084e382c65349620727c9baf494591f1f7ef6f12e
 image_width: 1200
@@ -80,7 +80,7 @@ note: |-
   看这张照片先找轻便铁路的轨道与机车位置，再看它与塔身钢架的关系——工地的「血管」，就藏在这些细轨里。工地的「血管」，就藏在这些细轨里，它们是工程史的另一半。
 ---
 
-![Decauville railway on the construction site of the Eiffel Tower](https://19century.chenhua.net/photos/1880s/auto-cbe05d5a-9bca85e0.jpg)
+![Decauville railway on the construction site of the Eiffel Tower](https://photo19c.chenhua.net/photos/1880s/auto-cbe05d5a-9bca85e0.jpg)
 
 一张 1888 年的摄影影像：埃菲尔铁塔施工工地上的 Decauville 轻便铁路，巴黎，作者不详；来源维基共享资源，公有领域。
 

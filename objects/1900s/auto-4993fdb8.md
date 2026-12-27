@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/objects/1900s/auto-4993fdb8-d06a63b2.jpg
+image: https://photo20c.chenhua.net/objects/1900s/auto-4993fdb8-d06a63b2.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Ceylon_telegraph_stamp_halfs.jpg/960px-Ceylon_telegraph_stamp_halfs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 955ad37d6827b0712de23ad7f8d1fa1e117ab8c7eea5865d8c99f1d62827979d
 image_width: 960
@@ -75,7 +75,7 @@ note: |-
   补充：画面为锡兰电报票的原件扫描，票面资费信息可见；观看时先找票面文字，再看票形。
 ---
 
-![Ceylon telegraph stamp halfs](https://20century.chenhua.net/objects/1900s/auto-4993fdb8-d06a63b2.jpg)
+![Ceylon telegraph stamp halfs](https://photo20c.chenhua.net/objects/1900s/auto-4993fdb8-d06a63b2.jpg)
 
 一组约 1900 年的锡兰电报票（telegraph stamps）原件扫描：票面是英国殖民当局发行的电报资费凭证，记录署名英国政府，经维基共享资源开放，公有领域；源站只著录了一句「Ceylon telegraph stamp halfs」。
 

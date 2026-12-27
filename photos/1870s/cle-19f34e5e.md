@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-19f34e5e-2b50cb1b.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-19f34e5e-2b50cb1b.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2026.69/2026.69_web.jpg
 image_sha256: 6dba0f648cb30e7bf643bd61dbc77478ae39adddd51e77190dd3fad728bbc372
 image_width: 587
@@ -72,7 +72,7 @@ note: |-
   看这张照片先数石刻：人物身前身后的石人与石马如何排列，再看人物与石刻的尺度关系——这类影像的看点，是人被放进历史的队列里，而不是站在历史前面。
 ---
 
-![Portrait of a Man at Nanking Tombs/Stone Warriors; Stone Horses](https://19century.chenhua.net/photos/1870s/cle-19f34e5e-2b50cb1b.jpg)
+![Portrait of a Man at Nanking Tombs/Stone Warriors; Stone Horses](https://photo19c.chenhua.net/photos/1870s/cle-19f34e5e-2b50cb1b.jpg)
 
 一张约 1870 年的纪实照片：「Portrait of a Man at Nanking Tombs/Stone Warriors; Stone Horses」——一名男子立于明孝陵的石人石马之间。记录署名 Lai Fong（阿芳工作室，中国，约 1839–1890），来源克利夫兰艺术博物馆，馆藏编号 2026.69，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
 

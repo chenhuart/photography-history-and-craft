@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1870s/auto-a25d297e-1ce02d32.jpg
+image: https://photo19c.chenhua.net/photos/1870s/auto-a25d297e-1ce02d32.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Mac_Guckin_de_Slane%2C_William._Ch.Reutlinger._BNF_Gallica.jpg/960px-Mac_Guckin_de_Slane%2C_William._Ch.Reutlinger._BNF_Gallica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: b4ba83a7db6fd14e624d2071f2b29e099c369dbab8dd2b6d9d982394858b30c7
 image_width: 958
@@ -80,7 +80,7 @@ note: |-
   看这张照片先看面部与姿态：1873 年的 de Slane 已年逾七旬，照片记录的是学者的晚年；再看服装与背景——东方学家肖像常见的书斋元素，是身份布置的一部分；Reutlinger 的肖像，因此也是学术史与出版史的注脚。
 ---
 
-![Mac Guckin de Slane, William. Ch.Reutl](https://19century.chenhua.net/photos/1870s/auto-a25d297e-1ce02d32.jpg)
+![Mac Guckin de Slane, William. Ch.Reutl](https://photo19c.chenhua.net/photos/1870s/auto-a25d297e-1ce02d32.jpg)
 
 一张 1873 年的肖像照片：法国东方学家与阿拉伯语翻译家 William Mac Guckin de Slane（1801–1878）。记录署名 Charles Reutlinger 工作室，现藏法国国家图书馆（Gallica），经维基共享资源开放，公有领域。
 

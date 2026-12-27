@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-1627fbef-8af51cf1.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-1627fbef-8af51cf1.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Mrs._Arlene_Corbin%2C_time_checker_in_a_Richmond%2C_California_shipyard_8b09929v.jpg/960px-Mrs._Arlene_Corbin%2C_time_checker_in_a_Richmond%2C_California_shipyard_8b09929v.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 24c94f283e1a708dfdfff9b53f24070b8bb0c46277acf878ef3e3607837431d0
 image_width: 960
@@ -88,7 +88,7 @@ note: |-
   看这张照片先看这对母女的时间：早晨送托、母亲回家补眠——一天的作息表被船坞的汽笛改写，这是战时后方最真实的分工。
 ---
 
-![Mrs. Arlene Corbin, time checker in a Richmond, California shipyard 8b09929v](https://20century.chenhua.net/photos/1940s/auto-1627fbef-8af51cf1.jpg)
+![Mrs. Arlene Corbin, time checker in a Richmond, California shipyard 8b09929v](https://photo20c.chenhua.net/photos/1940s/auto-1627fbef-8af51cf1.jpg)
 
 一张 1943 年的美国战时纪实照片：加州里士满船坞的考勤员阿琳·科宾太太（Mrs Arlene Corbin），每天早晨把两岁半的女儿阿琳送进托儿所，然后回家睡觉——她做的是午夜到清晨七点半的夜班。记录署名安·罗森纳（Ann Rosener），属美国农场安全管理局（FSA）战时纪实项目，影像由美国国会图书馆藏（数字编号 fsa.8b09929），经维基共享资源开放，公有领域。
 

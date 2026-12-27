@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-aec75c7a-00ba0b8f.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-aec75c7a-00ba0b8f.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2022.58.10/2022.58.10_web.jpg
 image_sha256: 7b0a076fb638be6f22975c3dd953f755fa80eedccdee122935d5d831eea88858
 image_width: 900
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找楼层的收分与开窗的节奏：上层如何比下层收窄；再看石作的接缝与装饰带——细部特写照片的价值，就在于让石材的岁月显形。
 ---
 
-![Upper Stories of Akber's Tomb, Secundra](https://19century.chenhua.net/photos/1860s/cle-aec75c7a-00ba0b8f.jpg)
+![Upper Stories of Akber's Tomb, Secundra](https://photo19c.chenhua.net/photos/1860s/cle-aec75c7a-00ba0b8f.jpg)
 
 一帧摄于 1865 至 1868 年间、并于 1869 至 1870 年出版的印度建筑照片：《Secundra 阿克巴陵的上层》（Upper Stories of 阿克巴陵, Secundra）。记录署名路易–泰奥菲尔·玛丽·卢梭（Louis-Théophile Marie Rousselet，1845–1929，法国人）。现藏克利夫兰艺术博物馆，馆藏编号 2022.58.10，以 CC0 开放。
 

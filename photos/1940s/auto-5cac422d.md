@@ -69,7 +69,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-5cac422d-6791d572.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-5cac422d-6791d572.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Portrait_of_Billie_Holiday_and_Mister%2C_Downbeat%2C_New_York%2C_N.Y.%2C_ca._Feb._1947_%28LOC%2C_5020400274%2C_cropped%29.jpg/960px-Portrait_of_Billie_Holiday_and_Mister%2C_Downbeat%2C_New_York%2C_N.Y.%2C_ca._Feb._1947_%28LOC%2C_5020400274%2C_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: efc61b6016a7717224fa80416b322eeaf1c51e96dbc94caf9e2af4b77cf09339
 image_width: 960
@@ -89,7 +89,7 @@ note: |-
   看这张肖像先看人物的姿态与眼神：霍利迪的神情、画面裁切后的构图——爵士歌手肖像的魔力，全在她的表情里——那是 1947 年的霍利迪，也是爵士史的定格。
 ---
 
-![Portrait of Billie Holiday and Mister, Downbeat, New York, N.Y., ca. Feb. 1947 (LOC, 5020400274, cropped)](https://20century.chenhua.net/photos/1940s/auto-5cac422d-6791d572.jpg)
+![Portrait of Billie Holiday and Mister, Downbeat, New York, N.Y., ca. Feb. 1947 (LOC, 5020400274, cropped)](https://photo20c.chenhua.net/photos/1940s/auto-5cac422d-6791d572.jpg)
 
 一张约 1947 年 2 月的爵士乐肖像照：歌手比莉·霍利迪（Billie Holiday）与一位「先生」（Mister）在纽约 Downbeat 俱乐部的合影。记录署名为国会图书馆藏，属威廉·P·戈特利布（William P. Gottlieb）爵士摄影集，底片为黑白、规格 2¼×2¼ 英寸，经维基共享资源开放，公有领域。
 

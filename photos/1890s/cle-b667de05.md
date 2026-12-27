@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1890s/cle-b667de05-051b1606.jpg
+image: https://photo19c.chenhua.net/photos/1890s/cle-b667de05-051b1606.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2018.217/2018.217_web.jpg
 image_sha256: 8005405cfee78a9b262778724d7930622ef38ae8de68017045c280ff6e7d51d3
 image_width: 900
@@ -73,7 +73,7 @@ note: |-
   看这张照片先注意雪线的位置与山脊的层次：Photoglob 的工艺里，空气的远近靠色调的深浅交代——远景的雪山因此有了温度；这张图的价值，是让喜马拉雅在客厅里可见。
 ---
 
-![Darjeeling. Kinchinjunga and the Snows from Beechwood Park](https://19century.chenhua.net/photos/1890s/cle-b667de05-051b1606.jpg)
+![Darjeeling. Kinchinjunga and the Snows from Beechwood Park](https://photo19c.chenhua.net/photos/1890s/cle-b667de05-051b1606.jpg)
 
 一张约 1890 年的照片：「Darjeeling. Kinchinjunga and the Snows from Beechwood Park」——大吉岭，从山毛榉园望干城章嘉雪山。记录出自苏黎世 Photoglob 公司，藏克利夫兰艺术博物馆，编号 2018.217，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 

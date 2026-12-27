@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-c387f5be-108ef740.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-c387f5be-108ef740.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Estacion_constitucion_pasajeros_c1900.jpg/960px-Estacion_constitucion_pasajeros_c1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 7b95cc9022e05798304461b0f03140d61e3e964a612f0bed17df6488d0789818
 image_width: 960
@@ -75,7 +75,7 @@ note: |-
   源站著录很简短：Constitución 火车站，约 1900 年。与同批次另一张站台影像同属一组记录：车站、乘客、月台，构成布宜诺斯艾利斯铁路交通的日常档案。Constitución 车站自 19 世纪末启用以来就是阿根廷铁路网的重要节点。看这张照片先注意乘客与列车的关系，再找车站建筑的细节——同一车站的不同瞬间，拼合起来就是铁路时代的城市记忆。与同组的站台影像相对，这张照片的记录角度略有不同。成组的同类影像让研究者可以做对比阅读：同一车站、不同瞬间，拼合起来就是一部车站微历史。成组的车站影像让研究者可以做对比阅读：同一站台、不同瞬间，人群与列车的关系各有不同。这类组照的价值正在它的重复性——重复中藏着车站的日常节奏。
 ---
 
-![Estacion constitucion pasajeros c1900](https://20century.chenhua.net/photos/1900s/auto-c387f5be-108ef740.jpg)
+![Estacion constitucion pasajeros c1900](https://photo20c.chenhua.net/photos/1900s/auto-c387f5be-108ef740.jpg)
 
 一张约 1900 年的纪实照片：Constitución 车站的乘客。记录署名作者不详，经维基共享资源开放，公有领域。
 

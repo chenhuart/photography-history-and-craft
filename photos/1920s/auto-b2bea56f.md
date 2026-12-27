@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-b2bea56f-fa645af1.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-b2bea56f-fa645af1.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Mosqu%C3%A9e_de_Paris%2C_le_caf%C3%A9%2C_au_fond_le_fourneau_-_btv1b53177293w.jpg/960px-Mosqu%C3%A9e_de_Paris%2C_le_caf%C3%A9%2C_au_fond_le_fourneau_-_btv1b53177293w.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: d5d1e5330bb49e196089fefaa7367a3771f7db09af4ac8e368ce1f7679cf5af7
 image_width: 960
@@ -86,7 +86,7 @@ note: |-
   看这张照片先看前景咖啡座与背景炉灶构成的层次——新闻摄影记「空间」的方式，就是让读者看见一个地方如何被使用；炉灶在背景里，是这张照片最诚实的细节。
 ---
 
-![Mosquée de Paris, le café, au fond le fourneau : \[photographie de presse\] / \[Agence Rol\]](https://20century.chenhua.net/photos/1920s/auto-b2bea56f-fa645af1.jpg)
+![Mosquée de Paris, le café, au fond le fourneau : \[photographie de presse\] / \[Agence Rol\]](https://photo20c.chenhua.net/photos/1920s/auto-b2bea56f-fa645af1.jpg)
 
 一张 1927 年 4 月的新闻照片：巴黎大清真寺内的咖啡馆场景，画面深处可见炉灶（fourneau）。影像由法国 Rol 通讯社（Agence Rol）拍摄，属法国国家图书馆新闻照片档案（编号 Rol 118080，属 Pho20Rol 文档集），经维基共享资源开放，公有领域。
 

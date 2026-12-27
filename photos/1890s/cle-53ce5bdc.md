@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1890s/cle-53ce5bdc-e607a1be.jpg
+image: https://photo19c.chenhua.net/photos/1890s/cle-53ce5bdc-e607a1be.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2018.214/2018.214_web.jpg
 image_sha256: 4a80a9e2c953388998985a6e1f87e0cc3e649907ca2c25bd7331ea816dafc6a0
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先注意厅堂的拱券与柱列：Photoglob 的建筑影像取的是文献角度——结构清楚、细节可辨，为的是「记录」而非「风景」；这张图因此是阿格拉堡的一份图像档案。
 ---
 
-![Agra. Diwan-i-Chas](https://19century.chenhua.net/photos/1890s/cle-53ce5bdc-e607a1be.jpg)
+![Agra. Diwan-i-Chas](https://photo19c.chenhua.net/photos/1890s/cle-53ce5bdc-e607a1be.jpg)
 
 一张约 1890 年的照片：「Agra. Diwan-i-Chas」——阿格拉的「Diwan-i-Chas」厅。记录出自苏黎世的 Photoglob 公司，藏克利夫兰艺术博物馆，编号 2018.214，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 

@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-28412eaa-53667caf.png
+image: https://photo20c.chenhua.net/photos/1940s/auto-28412eaa-53667caf.png
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Photo-TokyoAirRaids-1945-8-2-Hachi%C5%8Dji-View-1.png/960px-Photo-TokyoAirRaids-1945-8-2-Hachi%C5%8Dji-View-1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: f7d4d75ac5637fcb3966dedec8f0aca20f9a7d22ade8951181714db02b16eebc
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这张照片先看烧毁区的边界：黑与灰的连片程度、还完好的屋顶在哪里——一座城市的损毁范围，要这样从高处才看得全。
 ---
 
-![Photo-TokyoAirRaids-1945-8-2-Hachiōji-](https://20century.chenhua.net/photos/1940s/auto-28412eaa-53667caf.png)
+![Photo-TokyoAirRaids-1945-8-2-Hachiōji-](https://photo20c.chenhua.net/photos/1940s/auto-28412eaa-53667caf.png)
 
 一张 1945 年 8 月 4 日的东京空袭纪实照片：从八王子（Hachiōji）的一座塔楼俯瞰，烧毁的废墟铺展在下。记录署名石川耕业（Ishikawa Kōyō），源站著录引早乙女胜元监修《決定版 東京空襲写真集：アメリカ軍の無差別爆撃による被害記録》（勉誠出版，2015 年，ISBN 978-4585270195，第 427 页），影像经维基共享资源开放，公有领域。
 

@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-9f6e13af-73d6e9f5.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-9f6e13af-73d6e9f5.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1994.19/1994.19_web.jpg
 image_sha256: 4adeec363627fbb7676ceb29c21863407652612a9e7a1f9fea5ec44e4accd8c4
 image_width: 778
@@ -72,7 +72,7 @@ note: |-
   看这张照片先看画中人身边的暗示：背景与陈设是画家肖像的自传——画室里摆什么，往往比画本身更能说明他是谁。
 ---
 
-![Daniel Maclise (1806-1870)](https://19century.chenhua.net/photos/1850s/cle-9f6e13af-73d6e9f5.jpg)
+![Daniel Maclise (1806-1870)](https://photo19c.chenhua.net/photos/1850s/cle-9f6e13af-73d6e9f5.jpg)
 
 一张 1857 年的照片：题名「丹尼尔·麦克利斯（1806–1870）」，画中人即爱尔兰历史画家麦克利斯——温莎城堡壁画与查令十字车站壁画的作者，伦敦画坛的核心人物。记录署名 William Lake Price（1810–1896），英国画家兼摄影师，现藏克利夫兰艺术博物馆，编号 1994.19，CC0 开放。
 

@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-1f9392dc-2f971bed.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-1f9392dc-2f971bed.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/The_Alps%2C_Lucerne%2C_Switzerland-LCCN2001703039.jpg/960px-The_Alps%2C_Lucerne%2C_Switzerland-LCCN2001703039.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: f58e25b927be97914c9ba86fab47adcd631d5eeebdd3a046ed0c693d2f41d3ed
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这幅印刷品先找湖面与山体的倒影关系：Photochrom 的静水常画成镜面；再看湖畔有没有码头与小船——卢塞恩的「可抵达性」正是它的卖点；最后看色彩的分层，套印网纹是工艺指纹。
 ---
 
-![The Alps, Lucerne, Switzerland-LCCN200](https://19century.chenhua.net/photos/1890s/auto-1f9392dc-2f971bed.jpg)
+![The Alps, Lucerne, Switzerland-LCCN200](https://photo19c.chenhua.net/photos/1890s/auto-1f9392dc-2f971bed.jpg)
 
 一幅约 1890 至 1900 年的 Photochrom（石印彩色）印刷品：瑞士卢塞恩（Lucerne）的阿尔卑斯山景。记录出自 Photochrom 印刷品集，编号 16558，属美国国会图书馆藏；由底特律出版公司于 1905 年编目，现经维基共享资源开放，公有领域。
 

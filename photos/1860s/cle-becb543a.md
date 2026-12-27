@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-becb543a-3dc36e81.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-becb543a-3dc36e81.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.5.36/2024.5.36_web.jpg
 image_sha256: f94ed19a539aab5165bd2b8fab581f91067b3b8078060703bdc9dbbab9d07ef0
 image_width: 900
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找穹顶与尖顶的轮廓：伊玛目巴尔的屋顶节奏如何与清真寺呼应；再看院落的开阔与人物点缀——宗教建筑的照片，空间的空旷本身就是仪式感。
 ---
 
-![Lucknow. The Great Emambara and Mosque](https://19century.chenhua.net/photos/1860s/cle-becb543a-3dc36e81.jpg)
+![Lucknow. The Great Emambara and Mosque](https://photo19c.chenhua.net/photos/1860s/cle-becb543a-3dc36e81.jpg)
 
 一帧摄于 1863 至 1870 年间的印度建筑照片：《勒克瑙。大伊玛目巴尔（Great Emambara）与清真寺》（Lucknow. The Great Emambara and Mosque）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.36，以 CC0 开放。
 

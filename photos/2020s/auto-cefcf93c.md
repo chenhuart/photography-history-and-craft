@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://21century.chenhua.net/photos/2020s/auto-cefcf93c-27e15c84.png
+image: https://photo21c.chenhua.net/photos/2020s/auto-cefcf93c-27e15c84.png
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/The_James_Webb_Space_Telescope_First_Image_Release_Broadcast_July_12%2C_2022_%28SVS14180_-_Webb_First_Image_Broadcast_Media_Briefing_Pt_5%29.png/960px-The_James_Webb_Space_Telescope_First_Image_Release_Broadcast_July_12%2C_2022_%28SVS14180_-_Webb_First_Image_Broadcast_Media_Briefing_Pt_5%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 05e1793b4e32bd374bde6a9182a8a1bcdc0eab963b019989239eeff4da34e888
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   看这帧影像先找与前一帧的连续性：同一个人、同一块屏、不同的图——系列的「连续感」，就是发布会的「节奏感」。
 ---
 
-![The James Webb Space Telescope First I](https://21century.chenhua.net/photos/2020s/auto-cefcf93c-27e15c84.png)
+![The James Webb Space Telescope First I](https://photo21c.chenhua.net/photos/2020s/auto-cefcf93c-27e15c84.png)
 
 一帧 2022 年 7 月的影像：韦布空间望远镜首批影像发布广播的媒体简报第五部分，源站著录写明 2022 年 7 月 12 日发布，上传日期 7 月 25 日，记录署名 NASA 科学可视化工作室与 KBR Wyle 服务团队，公有领域。
 

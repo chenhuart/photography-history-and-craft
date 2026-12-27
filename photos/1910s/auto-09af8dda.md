@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-09af8dda-ab6b3e59.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-09af8dda-ab6b3e59.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Count_Zeppelin_at_grave_of_airship_victims_LCCN2014694756.jpg/960px-Count_Zeppelin_at_grave_of_airship_victims_LCCN2014694756.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 41e6eab1dd51a61b3a0869571cc3ceaaa604f04041cd32f8ed0ba7f4ec287c6b
 image_width: 960
@@ -78,6 +78,6 @@ note: |-
   一张约 1910 年拍摄的纪实照片：齐伯林伯爵在飞艇遇难者墓前的影像，玻璃干版底片，尺寸 5×7 英寸或更小，出版者为贝恩新闻社，来源为美国国会图书馆，编号 LCCN2014694756，经维基共享资源开放，公有领域。贝恩新闻社是 20 世纪初主要的新闻图片社之一，为各国报纸供应新闻照片。齐伯林伯爵是德国飞艇事业的创办人，早期飞艇事故曾造成人员伤亡，这类纪念性影像记录了公众对航空安全的关注。1910 年代正是飞艇被视为「未来交通」的年代，事故随之成为新闻焦点：早期硬式飞艇在试验与客运初期多次出事，公众对这项新交通工具的安全性既好奇又担忧，纪念性影像因此成为新闻图片社的固定题材。看这张照片先找墓碑与人群的布局，再看齐伯林的位置与姿态——新闻照片的价值在于记录人物与事件的现场关系，这张正是飞艇时代公众情绪的档案。
 ---
 
-![Count Zeppelin at grave of airship vic](https://20century.chenhua.net/photos/1910s/auto-09af8dda-ab6b3e59.jpg)
+![Count Zeppelin at grave of airship vic](https://photo20c.chenhua.net/photos/1910s/auto-09af8dda-ab6b3e59.jpg)
 
 一张约 1910 年拍摄的纪实照片：齐伯林伯爵在飞艇遇难者墓前的影像，玻璃干版底片，尺寸 5×7 英寸或更小，出版者为贝恩新闻社，来源为美国国会图书馆，编号 LCCN2014694756，经维基共享资源开放，公有领域。贝恩新闻社是 20 世纪初主要的新闻图片社之一，为各国报纸供应新闻照片。齐伯林伯爵是德国飞艇事业的创办人，早期飞艇事故曾造成人员伤亡，这类纪念性影像记录了公众对航空安全的关注。1910 年代正是飞艇被视为「未来交通」的年代，事故随之成为新闻焦点：早期硬式飞艇在试验与客运初期多次出事，公众对这项新交通工具的安全性既好奇又担忧，纪念性影像因此成为新闻图片社的固定题材。看这张照片先找墓碑与人群的布局，再看齐伯林的位置与姿态——新闻照片的价值在于记录人物与事件的现场关系，这张正是飞艇时代公众情绪的档案。

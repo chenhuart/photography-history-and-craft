@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-149f37bb-9425e5b9.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-149f37bb-9425e5b9.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2003.303/2003.303_web.jpg
 image_sha256: 37097d5873c0e3129240ca39d25db5d1abb8d0f0d7c5bb2ccecb2477150f5fed
 image_width: 767
@@ -71,7 +71,7 @@ note: |-
   补充：画面为两人在棚内摆出打斗，人物动态与棚内布景构成主体；观看时先找两人的姿态，再看棚内环境。
 ---
 
-![Two Men Staging a Fight in a Studio](https://19century.chenhua.net/photos/1860s/cle-149f37bb-9425e5b9.jpg)
+![Two Men Staging a Fight in a Studio](https://photo19c.chenhua.net/photos/1860s/cle-149f37bb-9425e5b9.jpg)
 
 一张约 1860 年的照片：《两人在棚内摆出打斗》。记录作者不详，藏克利夫兰艺术博物馆（编号 2003.303），CC0 开放。源站未附著录描述，画面以题名为准。
 

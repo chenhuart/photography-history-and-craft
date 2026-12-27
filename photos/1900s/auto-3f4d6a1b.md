@@ -69,7 +69,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-3f4d6a1b-d51ae7ee.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-3f4d6a1b-d51ae7ee.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Torajir%C5%8D_Kasai%2C_Wedding_of_Crown_Prince_Yoshihito_and_Princess_Kuj%C5%8D_Sadako%2C_1900.jpg/960px-Torajir%C5%8D_Kasai%2C_Wedding_of_Crown_Prince_Yoshihito_and_Princess_Kuj%C5%8D_Sadako%2C_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 6e368bfaf74bb9fc9a14449baeaeb821e620516459e503cd7c512e0e882a9926
 image_width: 960
@@ -87,7 +87,7 @@ note: |-
   看这张照片先读场面的等级：天皇的位置、宾客的排列、新人的居处；再看服饰细节——传统礼服与西式元素如何并置，那是明治宫廷的典型样式。
 ---
 
-![Torajirō Kasai, Wedding of Crown Princ](https://20century.chenhua.net/photos/1900s/auto-3f4d6a1b-d51ae7ee.jpg)
+![Torajirō Kasai, Wedding of Crown Princ](https://photo20c.chenhua.net/photos/1900s/auto-3f4d6a1b-d51ae7ee.jpg)
 
 一张 1900 年的纪实照片：日本皇太子嘉仁亲王妃（久宫节子）婚礼的场面——皇太子与妃在婚宴上，明治天皇及其他皇室成员与宾客在场。记录出自胜海寺麟太郎（Kasai Torajirō）的摄影，藏于美国国会图书馆摄影与版画部，经维基共享资源开放，公有领域。
 

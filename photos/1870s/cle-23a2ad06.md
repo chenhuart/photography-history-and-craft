@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-23a2ad06-2b126753.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-23a2ad06-2b126753.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2026.61/2026.61_web.jpg
 image_sha256: 26a4056273801fe215254ea409164c3c4e61843fe535ddaa4a737dfa22f06b30
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先分清三层：塔、岛屿的植被与水面如何各占画面——Thomson 的宗教建筑影像从不单独拍建筑，建筑与环境的关系才是主体；再看塔的层檐与剪影，那是判断建筑形制的入口。
 ---
 
-![The Island Pagoda](https://19century.chenhua.net/photos/1870s/cle-23a2ad06-2b126753.jpg)
+![The Island Pagoda](https://photo19c.chenhua.net/photos/1870s/cle-23a2ad06-2b126753.jpg)
 
 一张 1873 年的纪实照片：「The Island Pagoda」——一座塔上的岛寺景观。记录署名 John Thomson（苏格兰，1837–1921），来源克利夫兰艺术博物馆，馆藏编号 2026.61，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
 

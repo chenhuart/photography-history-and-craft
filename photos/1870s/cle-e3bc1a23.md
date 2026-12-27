@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-e3bc1a23-fdaf3ea3.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-e3bc1a23-fdaf3ea3.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.6.ff/2024.6.ff_web.jpg
 image_sha256: bc1edd34b61aa86da0f571514b85dd53b8ee4b003dc8b3b12b67a77f8908d46e
 image_width: 900
@@ -76,7 +76,7 @@ note: |-
   看这张照片先找山体上的洞穴分布，再看坡面与植被——洞穴之山的看点，是人工凿迹与自然山势的叠合。
 ---
 
-![Bassaule, the Hill of Caves](https://19century.chenhua.net/photos/1870s/cle-e3bc1a23-fdaf3ea3.jpg)
+![Bassaule, the Hill of Caves](https://photo19c.chenhua.net/photos/1870s/cle-e3bc1a23-fdaf3ea3.jpg)
 
 一张 1878 至 1880 年的蛋白印相照片，题名《Bassaule, the Hill of Caves》（巴萨莱，洞穴之山），记录署名 John Burke；来源为克利夫兰艺术博物馆（馆藏编号 2024.6.ff），CC0 1.0 开放。
 

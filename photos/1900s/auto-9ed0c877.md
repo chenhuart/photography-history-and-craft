@@ -69,7 +69,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-9ed0c877-1ca48897.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-9ed0c877-1ca48897.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/View_of_E_Street%2C_N.W.%2C_North_side%2C_looking_East_from_13th_Street_with_barber_shop_on_the_corner_with_other_nearby_businesses_LCCN2016646806.jpg/960px-View_of_E_Street%2C_N.W.%2C_North_side%2C_looking_East_from_13th_Street_with_barber_shop_on_the_corner_with_other_nearby_businesses_LCCN2016646806.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 834809a1679789b355694d62af3fd0f99b6fba673fd552c7284be75e9ad9e9fe
 image_width: 960
@@ -89,7 +89,7 @@ note: |-
   看这张照片先找转角理发店的招牌与门面，再数同街的其他商铺——一条街的商业生态，就藏在店招的密度里。
 ---
 
-![View of E Street, N.W., North side, lo](https://20century.chenhua.net/photos/1900s/auto-9ed0c877-1ca48897.jpg)
+![View of E Street, N.W., North side, lo](https://photo20c.chenhua.net/photos/1900s/auto-9ed0c877-1ca48897.jpg)
 
 一张 1901 年的玻璃底片照片：美国华盛顿特区西北区 E 街（E Street, N.W.）北侧，自 13 街向东望的街景，转角处有一家理发店与其他商铺，出自美国国会图书馆（Library of Congress）藏，编号 LCCN2016646806，玻璃底片尺寸 13×18 厘米（5×7 格式），经维基共享资源开放，公有领域。源站著录归入「高需求杂项」（Miscellaneous Items in High Demand）收藏。
 

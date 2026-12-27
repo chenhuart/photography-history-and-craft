@@ -67,7 +67,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1970s/auto-a1f442c5-15c19b90.jpg
+image: https://photo20c.chenhua.net/photos/1970s/auto-a1f442c5-15c19b90.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Cosmonaut_Lenov_and_Astronaut_Stafford_during_ASTP_visit_%28ast-3-191%29.jpg/1920px-Cosmonaut_Lenov_and_Astronaut_Stafford_during_ASTP_visit_%28ast-3-191%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 97bc03619f3f7aa53c2ba4c16bfde665cebdb5ba0a8c96a4ce25704be217daf1
 image_width: 1600
@@ -85,7 +85,7 @@ note: |-
   看这帧影像先找舱口的宽度：两个人与一台相机，挤在两个国家飞船的接缝处——太空握手的物理尺寸。
 ---
 
-![Cosmonaut Lenov and Astronaut Stafford during ASTP visit (ast-3-191)](https://20century.chenhua.net/photos/1970s/auto-a1f442c5-15c19b90.jpg)
+![Cosmonaut Lenov and Astronaut Stafford during ASTP visit (ast-3-191)](https://photo20c.chenhua.net/photos/1970s/auto-a1f442c5-15c19b90.jpg)
 
 一帧 1975 年 7 月的航天影像：阿波罗-联盟测试计划期间，美国宇航员斯塔福德与苏联航天员列昂诺夫在舱口会面，编号 AST-03-191，拍摄于 7 月 17 至 19 日之间。源站著录写明：列昂诺夫在联盟号轨道舱内，斯塔福德在阿波罗对接舱内，列昂诺夫手里拿着相机。记录署名 NASA，公有领域。
 

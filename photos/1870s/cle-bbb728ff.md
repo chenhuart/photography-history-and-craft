@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-bbb728ff-c68c93fe.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-bbb728ff-c68c93fe.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2006.6/2006.6_web.jpg
 image_sha256: 20ea21bf05e0bfe2c5641a88a487e2885aab0108db64879084a387ef86d8f77b
 image_width: 610
@@ -76,7 +76,7 @@ note: |-
   看这张照片先看柱身与周边街景的关系，再想照片背后的双重时间——柱立起来，城正在被改造，照片同时属于两个巴黎。这类纪念柱既是街景装饰，也是王朝叙事的公共符号。
 ---
 
-![Opéra (Rostral Column)](https://19century.chenhua.net/photos/1870s/cle-bbb728ff-c68c93fe.jpg)
+![Opéra (Rostral Column)](https://photo19c.chenhua.net/photos/1870s/cle-bbb728ff-c68c93fe.jpg)
 
 一张约 1875 年的摄影影像，题名《Opéra (Rostral Column)》（歌剧院，Corso 大街的圆柱），作者为法国摄影家查尔斯·马维尔（Charles Marville，1813–1879）；记录归属跨地域，现藏克利夫兰艺术博物馆（馆藏编号 2006.6），CC0 1.0 开放。
 

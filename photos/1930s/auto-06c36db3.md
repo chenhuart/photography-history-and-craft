@@ -58,7 +58,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1930s/auto-06c36db3-18a5138f.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-06c36db3-18a5138f.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/09/Early_construction_of_the_Golden_Gate_Bridge_over_Fort_Point.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: 11f586507ff1918ad25abb8b2e6c0efb408dcee4a57b103d848b08149258d3fa
 image_width: 1024
@@ -78,7 +78,7 @@ note: |-
   画面还包含海湾水面与施工船位的细节：1933 年开工初期，桥塔基础与钢缆作业刚刚开始，照片因此记录了大桥最初始的形态。看这张照片先找 Fort Point 的拱顶与桥塔的对比——两种工程时代在同一画面里并置；一张照片里的时间差，是旧金山港最直观的层次。
 ---
 
-![Early construction of the Golden Gate Bridge over Fort Point](https://20century.chenhua.net/photos/1930s/auto-06c36db3-18a5138f.jpg)
+![Early construction of the Golden Gate Bridge over Fort Point](https://photo20c.chenhua.net/photos/1930s/auto-06c36db3-18a5138f.jpg)
 
 一张 1933 年的纪实照片：金门大桥在 Fort Point 上空的早期施工场景。影像出自美国陆军的记录体系，记录地点为旧金山。经维基共享资源开放，公有领域。
 

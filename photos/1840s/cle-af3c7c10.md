@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1840s/cle-af3c7c10-20c15599.jpg
+image: https://photo19c.chenhua.net/photos/1840s/cle-af3c7c10-20c15599.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2006.4/2006.4_web.jpg
 image_sha256: deb79a34fdbcb48452b4c766360280938371cb5c39d508fdb3b8e9db9be84378
 image_width: 750
@@ -72,7 +72,7 @@ note: |-
   看这张照片先看水面：倒影把树翻过来重画一遍，纸基上银的颗粒让暗部发暖——盐纸照片的调子是棕褐的，那种「旧纸感」就是它的皮肤。
 ---
 
-![Winter Trees Reflected in a Pond](https://19century.chenhua.net/photos/1840s/cle-af3c7c10-20c15599.jpg)
+![Winter Trees Reflected in a Pond](https://photo19c.chenhua.net/photos/1840s/cle-af3c7c10-20c15599.jpg)
 
 一张 1841–42 年的盐纸照片：源站题名「Winter Trees Reflected in a Pond」——冬季树木映在池中的倒影。记录署名 William Henry Fox Talbot（英国，1800–1877）——卡罗法（calotype）的发明人，现藏克利夫兰艺术博物馆（编号 2006.4），CC0 开放。
 

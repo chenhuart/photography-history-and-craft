@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-09be189a-52a35e09.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-09be189a-52a35e09.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Arcade-Interior%2C_1900%2C_CP00411_-_DPLA_-_fd192c89cad5dd63dca397cfd156e2bc.jpg/960px-Arcade-Interior%2C_1900%2C_CP00411_-_DPLA_-_fd192c89cad5dd63dca397cfd156e2bc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 4fad49c5129419937c701c9fc93cd7907d9780e87c00e457bf2fe4d975078330
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这张照片先注意拱廊的透视与顶棚结构：玻璃、铁架与店铺的连续立面——一座世纪末商场的内部，就是这样被一张照片定住的。
 ---
 
-![Arcade-Interior, 1900, CP00411 - DPLA - fd192c89cad5dd63dca397cfd156e2bc](https://20century.chenhua.net/photos/1900s/auto-09be189a-52a35e09.jpg)
+![Arcade-Interior, 1900, CP00411 - DPLA - fd192c89cad5dd63dca397cfd156e2bc](https://photo20c.chenhua.net/photos/1900s/auto-09be189a-52a35e09.jpg)
 
 一张约 1900 年的纪实照片：「Arcade-Interior, 1900, CP00411」——拱廊商场内部。记录出自 DPLA（数字公共图书馆联盟）编目，经维基共享资源开放，公有领域。源站著录写明：视角是从 Superior Avenue 一侧望朝 Euclid Avenue 一端——美国俄亥俄州克利夫兰的 Arcade 是当时著名的商业拱廊建筑。
 

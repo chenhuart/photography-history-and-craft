@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-d9214df6-10814fc5.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-d9214df6-10814fc5.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.6.s/2024.6.s_web.jpg
 image_sha256: 320c448692bc2258e8ae01cdd36633d87313eafeed05b5c8d6ea225832b4e8e1
 image_width: 900
@@ -76,7 +76,7 @@ note: |-
   看这张照片先找堡垒的轮廓与村舍的分布，再看地形——边境堡垒往往扼守要道，照片把「地利」看得见的呈现出来。
 ---
 
-![Kuta Kushta](https://19century.chenhua.net/photos/1870s/cle-d9214df6-10814fc5.jpg)
+![Kuta Kushta](https://photo19c.chenhua.net/photos/1870s/cle-d9214df6-10814fc5.jpg)
 
 一张 1878 至 1880 年的蛋白印相照片，题名《Kuta Kushta》，记录署名 John Burke；来源为克利夫兰艺术博物馆（馆藏编号 2024.6.s），CC0 1.0 开放。
 

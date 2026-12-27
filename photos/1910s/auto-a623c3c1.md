@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-a623c3c1-152a7d48.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-a623c3c1-152a7d48.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/On_the_balcony_childrens%27_hospital_Annedal%2C_Gothenburg%2C_Sweden.jpg/960px-On_the_balcony_childrens%27_hospital_Annedal%2C_Gothenburg%2C_Sweden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 658192fc26d5d456b2a3eca2977aa62778528d598d4ddc6df5192d9b9e19e163
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   来源为维基共享资源，公有领域。看这张照片先注意病床在阳台上的排列与护士的位置：床不在病房而在户外，这个细节本身就是医学史的物证——它说明 1910 年的治疗观念里，『空气』是一味药；再看儿童的状态，阳光下的病床是那个年代最进步的医疗景观。
 ---
 
-![On the balcony childrens' hospital Ann](https://20century.chenhua.net/photos/1910s/auto-a623c3c1-152a7d48.jpg)
+![On the balcony childrens' hospital Ann](https://photo20c.chenhua.net/photos/1910s/auto-a623c3c1-152a7d48.jpg)
 
 一张约 1910 年的纪实照片：瑞典哥德堡 Annedal 儿童医院阳台上的四名病房儿童与两名护士。记录署名 Oscar Bernader Bengtsson，藏哥德堡医学历史博物馆，经维基共享资源开放，公有领域。
 

@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-fb1963e9-1447f387.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-fb1963e9-1447f387.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2026.59/2026.59_web.jpg
 image_sha256: 381e70be3d11c77b68bc6e6a4e0eaab2f264a133105d9bc82f039805f3b00425
 image_width: 900
@@ -75,7 +75,7 @@ note: |-
   看这张照片先找城墙的构造：砖石、垛口与门的形制；再看墙头的人与旗帜——占领的记录，往往藏在这些细节里。
 ---
 
-![Top of the Wall from Anting Gate, Pekin, taken possession by English a](https://19century.chenhua.net/photos/1860s/cle-fb1963e9-1447f387.jpg)
+![Top of the Wall from Anting Gate, Pekin, taken possession by English a](https://photo19c.chenhua.net/photos/1860s/cle-fb1963e9-1447f387.jpg)
 
 一张 1860 年的纪实照片：北京安定门城墙顶部，英法军队于 10 月 21 日占领后的场景。记录署名意大利出生的英国摄影家 Felice A. Beato（1832–1909），现藏克利夫兰艺术博物馆（编号 2026.59），以 CC0 开放。
 

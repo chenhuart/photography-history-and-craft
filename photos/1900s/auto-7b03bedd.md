@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-7b03bedd-05820684.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-7b03bedd-05820684.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Electric_trams%2C_King_Street%2C_Sydney%2C_1900.jpg/960px-Electric_trams%2C_King_Street%2C_Sydney%2C_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 37c4d14f2f8d45de6d8621951f9925b56172aaaa798c28a0fb9a08ac4e947214
 image_width: 960
@@ -87,7 +87,7 @@ note: |-
   看这张照片先找电车与架空线的关系，再对比街道宽度与两侧建筑——电动交通改变街道，街道也塑造了电动交通。
 ---
 
-![Electric trams, King Street, Sydney, 1](https://20century.chenhua.net/photos/1900s/auto-7b03bedd-05820684.jpg)
+![Electric trams, King Street, Sydney, 1](https://photo20c.chenhua.net/photos/1900s/auto-7b03bedd-05820684.jpg)
 
 一张 1900 年的玻璃底片照片：澳大利亚悉尼国王街（King Street）的有轨电车，出自 Powerhouse Museum 泰瑞尔摄影收藏（Tyrrell Photographic Collection），源站著录注明格式为玻璃底片负片（Glass plate negative），无已知发表限制，公有领域。
 

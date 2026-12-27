@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-da60e8ba-28c117c0.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-da60e8ba-28c117c0.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Street_vendor%2C_Colon%2C_Panama_LCCN2002697902.jpg/960px-Street_vendor%2C_Colon%2C_Panama_LCCN2002697902.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: ab276e7b2f098863fe76f394392aabcf7c4ef667ffdba304f2f6db7ed53d86cf
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这张印刷品先找小贩的货摊与人物：街头经济的最小单元；再看色彩层次——半色调的色点让彩色立体照有了绘画般的质感。
 ---
 
-![Street vendor, Colon, Panama LCCN20026](https://20century.chenhua.net/photos/1900s/auto-da60e8ba-28c117c0.jpg)
+![Street vendor, Colon, Panama LCCN20026](https://photo20c.chenhua.net/photos/1900s/auto-da60e8ba-28c117c0.jpg)
 
 一张约 1900 年的彩色立体照片印刷品：巴拿马科隆（Colon）的街头小贩。记录署名美国国会图书馆，来源维基共享资源，公有领域；源站著录注明这是一张立体卡上的机械制版印刷品，采用半色调彩色立体照相工艺。
 

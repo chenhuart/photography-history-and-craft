@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://20century.chenhua.net/photos/1900s/commons-1900-beijing-07f10adf.jpg
+image: https://photo20c.chenhua.net/photos/1900s/commons-1900-beijing-07f10adf.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Beijing_Castle_Boxer_Rebellion_1900_FINAL.jpg/960px-Beijing_Castle_Boxer_Rebellion_1900_FINAL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: d4cb3b7e61bb3c0abc6d9e25622d59263ae7c182bb77933de3ffc9585258b750
 image_width: 960
@@ -76,6 +76,6 @@ note: |-
   一张 1900 年的纪实照片：义和团运动期间的北京城，记录了城墙、街口与行人的场景。作者为日本摄影师笠原仲二郎，来源为维基共享资源，公有领域。源站日文说明记载了北京城一带的战事，画面把城墙、街口与行人一起收进底片。1900 年是列强在华军事与外交活动最密集的年份之一，北京城内的战事与占领被多国的随军或随使摄影者记录；笠原仲二郎是日本随军摄影师，这类照片之所以散落在多国馆藏中，正是因为那个年代列强在华都有类似的活动。笠原仲二郎的日本随军摄影记录，是这批影像中少数由东亚摄影者留下的现场记录。看这张照片先找城墙与建筑的轮廓，再注意画面中人物的活动——那是那个动荡年代的现场感，也是这座城市被镜头记录的早期时刻之一。
 ---
 
-![1900 年的北京城](https://20century.chenhua.net/photos/1900s/commons-1900-beijing-07f10adf.jpg)
+![1900 年的北京城](https://photo20c.chenhua.net/photos/1900s/commons-1900-beijing-07f10adf.jpg)
 
 一张 1900 年的纪实照片：义和团运动期间的北京城，记录了城墙、街口与行人的场景。作者为日本摄影师笠原仲二郎，来源为维基共享资源，公有领域。源站日文说明记载了北京城一带的战事，画面把城墙、街口与行人一起收进底片。1900 年是列强在华军事与外交活动最密集的年份之一，北京城内的战事与占领被多国的随军或随使摄影者记录；笠原仲二郎是日本随军摄影师，这类照片之所以散落在多国馆藏中，正是因为那个年代列强在华都有类似的活动。笠原仲二郎的日本随军摄影记录，是这批影像中少数由东亚摄影者留下的现场记录。看这张照片先找城墙与建筑的轮廓，再注意画面中人物的活动——那是那个动荡年代的现场感，也是这座城市被镜头记录的早期时刻之一。

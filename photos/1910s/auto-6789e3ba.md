@@ -74,7 +74,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-6789e3ba-d3873e8b.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-6789e3ba-d3873e8b.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/American_Red_Cross_-_Ambulances_-_American_Red_Cross_Ambulances_on_the_way_to_the_Italian_Front._Here_are_seen_some_of_the_hundreds_of_Red_Cross_ambulances_that_were_in_Italy_1918%2C_helping_to_bring_back_the_wound%28...%29_-_NARA_-_20803448.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: b88f36fcfdb15c66d98003447fee527ca5e3aadf85540dd1a67e76264a82387f
 image_width: 960
@@ -89,6 +89,6 @@ note: |-
   一张 1918 年拍摄的纪实照片：美国红十字会救护车队前往意大利前线，画面记录的是数百辆红十字救护车队中的一批——1918 年它们在意大利协助把伤员从战场运回；照片拍摄于米兰，车队即将出发前往前线。作者为卡德尔与赫伯特，现藏美国国家档案馆，编号 20803448，经维基共享资源开放，公有领域。1918 年意大利前线是协约国与奥匈帝国对峙的主战场之一，红十字救护系统在米兰设立车队基地，把伤员从野战医院逐级后送。这类照片多为银盐印相，属于随军摄影与救护系统档案的交叉影像。看这张照片先找车队中救护车的数量与排列方式，再看车辆的品牌与红十字标识——那是救护系统的标准配置，也是这场战争中最庞大的民用后勤网络之一。
 ---
 
-![American Red Cross - Ambulances - Amer](https://20century.chenhua.net/photos/1910s/auto-6789e3ba-d3873e8b.jpg)
+![American Red Cross - Ambulances - Amer](https://photo20c.chenhua.net/photos/1910s/auto-6789e3ba-d3873e8b.jpg)
 
 一张 1918 年拍摄的纪实照片：美国红十字会救护车队前往意大利前线，画面记录的是数百辆红十字救护车队中的一批——1918 年它们在意大利协助把伤员从战场运回；照片拍摄于米兰，车队即将出发前往前线。作者为卡德尔与赫伯特，现藏美国国家档案馆，编号 20803448，经维基共享资源开放，公有领域。1918 年意大利前线是协约国与奥匈帝国对峙的主战场之一，红十字救护系统在米兰设立车队基地，把伤员从野战医院逐级后送。这类照片多为银盐印相，属于随军摄影与救护系统档案的交叉影像。看这张照片先找车队中救护车的数量与排列方式，再看车辆的品牌与红十字标识——那是救护系统的标准配置，也是这场战争中最庞大的民用后勤网络之一。

@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-16a8c6bf-517e09d9.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-16a8c6bf-517e09d9.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Rufe_Davis_Radio_Rube_press_photo_c.1940.jpg/960px-Rufe_Davis_Radio_Rube_press_photo_c.1940.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 9c4bb71c977b0d579c79efc5e692b79c796075de3f7c5e1d888c64d2398089fb
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这张照片先看布光与姿态：摄影室棚拍的典型打光、面对镜头的表情——一张 1940 年的明星照，就是一件为电台喇叭时代定制的视觉商品。
 ---
 
-![Rufe Davis Radio Rube press photo c.19](https://20century.chenhua.net/photos/1940s/auto-16a8c6bf-517e09d9.jpg)
+![Rufe Davis Radio Rube press photo c.19](https://photo20c.chenhua.net/photos/1940s/auto-16a8c6bf-517e09d9.jpg)
 
 一张约 1940 年的艺人宣传照：美国演员鲁夫·戴维斯（Rufe Davis）的电台肖像。源站著录写明，这是一张用于宣传的 press photo，据信已进入公有领域；记录署名「N/A studio」（未著录摄影室），影像经维基共享资源开放，公有领域。
 

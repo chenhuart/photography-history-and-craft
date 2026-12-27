@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-4beb0b11-89b11ede.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-4beb0b11-89b11ede.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Young_man_carrying_fruit_of_a_breadfruit_tree%2C_Fiji%2C_ca.1900-1930.jpg/960px-Young_man_carrying_fruit_of_a_breadfruit_tree%2C_Fiji%2C_ca.1900-1930.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 01fd8f0033c296d136835fc38329ea98872d063c0d8a888a52ade9d5f7d57168
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张明信片先数肩上的果子：七个面包果的重量与姿态，是这座群岛饮食与劳动最直观的一张名片。
 ---
 
-![Young man carrying fruit of a breadfru](https://20century.chenhua.net/photos/1900s/auto-4beb0b11-89b11ede.jpg)
+![Young man carrying fruit of a breadfru](https://photo20c.chenhua.net/photos/1900s/auto-4beb0b11-89b11ede.jpg)
 
 一张约 1900 至 1930 年代斐济明信片：一名斐济青年肩扛面包果，作者不详，公有领域。源站著录给出双语文句——「面包果的采摘——斐济群岛」（法文与英文对照）；明信片由法国天主教传教组织「Missions des Pères Maristes」（圣母圣心会）发行；画面中，青年肩上扛着七个圆形的面包果。
 

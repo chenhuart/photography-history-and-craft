@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-54fda4e8-9cf12837.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-54fda4e8-9cf12837.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Havana_-_Palacio_de_Gobierno.jpg/960px-Havana_-_Palacio_de_Gobierno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: a288ba21241153afd840ffd7a02447cb275af028b98df2311f3708f37418531e
 image_width: 960
@@ -77,7 +77,7 @@ note: |-
   看这张明信片先找广场与立面：一座政府宫的姿态，是由它与广场的关系决定的——台阶、柱廊与广场的进深，就是权力的空间语法。
 ---
 
-![Havana - Palacio de Gobierno](https://20century.chenhua.net/photos/1900s/auto-54fda4e8-9cf12837.jpg)
+![Havana - Palacio de Gobierno](https://photo20c.chenhua.net/photos/1900s/auto-54fda4e8-9cf12837.jpg)
 
 一张 1900 年的明信片：古巴哈瓦那的政府宫（Palacio de Gobierno），编号 No. 5388，由底特律摄影公司（Detroit Photographic Company）以机械版画工艺印制，未分栏背面，公有领域。源站著录标明为明信片数字扫描件。
 

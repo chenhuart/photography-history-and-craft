@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-5caee03b-61bd8d41.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-5caee03b-61bd8d41.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2010.320/2010.320_web.jpg
 image_sha256: 92aa6ca8c07c81d69f76a47755158a66d0780b9f29b12af568ca96288b1c9047
 image_width: 707
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找立面的细节：窗的排列、阳台与店招——那是改造前巴黎的日常尺度；再看画面尽头的大道方向，工程正在那边等待。
 ---
 
-![Rue Jean-de-Beauvais. Vue prise de la rue des Écoles vers la boulevard](https://19century.chenhua.net/photos/1860s/cle-5caee03b-61bd8d41.jpg)
+![Rue Jean-de-Beauvais. Vue prise de la rue des Écoles vers la boulevard](https://photo19c.chenhua.net/photos/1860s/cle-5caee03b-61bd8d41.jpg)
 
 一帧摄于 1865 至 1869 年间的巴黎街景照片：让德博维街（rue Jean-de-Beauvais），视线自理性街（rue des Écoles）一侧望向林荫大道。记录署名查尔斯·马维尔（Charles Marville，1813–1879，法国人）——奥斯曼改造巴黎时期最重要的记录摄影师之一。现藏克利夫兰艺术博物馆，馆藏编号 2010.320，以 CC0 开放。
 

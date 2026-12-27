@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://20century.chenhua.net/photos/1960s/1969-saturn-71cd375a.jpg
+image: https://photo20c.chenhua.net/photos/1960s/1969-saturn-71cd375a.jpg
 source_image: https://images-assets.nasa.gov/image/6900937/6900937~medium.jpg
 image_sha256: ea9ed04760ee72aa155f156db4f47b0e60aa0b4d2aa142f0d07abb4d8cb7abb6
 image_width: 1236
@@ -76,7 +76,7 @@ note: |-
   看这张照片先看火箭的体量：多级箭体的比例、发动机喷口的数量——一台机器的尺度，就是一个时代的野心。
 ---
 
-![土星五号](https://20century.chenhua.net/photos/1960s/1969-saturn-71cd375a.jpg)
+![土星五号](https://photo20c.chenhua.net/photos/1960s/1969-saturn-71cd375a.jpg)
 
 一张 1969 年的官方档案照片：土星五号（Saturn V）运载火箭，把人送上月球的那枚火箭。记录署名 NASA，来源同为 NASA，属美国政府作品，公有领域。
 

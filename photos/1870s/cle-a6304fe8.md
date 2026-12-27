@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-a6304fe8-09367799.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-a6304fe8-09367799.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2021.204/2021.204_web.jpg
 image_sha256: b66c8dfd4260c76e4b25b26c167769d34f673ac28811c6df4e59a10264247904
 image_width: 724
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找河：科罗拉多河的细线在峡谷里如何被崖壁夹住——这类影像的看点是「切割的深度」：河道与崖顶的高差就是地形的叙事；再看崖层的水平分界，那是拍摄角度交代地质的方式。
 ---
 
-![Canon of Kanab Wash, Looking South, Colorado River](https://19century.chenhua.net/photos/1870s/cle-a6304fe8-09367799.jpg)
+![Canon of Kanab Wash, Looking South, Colorado River](https://photo19c.chenhua.net/photos/1870s/cle-a6304fe8-09367799.jpg)
 
 一张 1872 年的照片：「Canon of Kanab Wash, Looking South, Colorado River」——卡纳布谷的峡谷，南望科罗拉多河。记录署名 William H. Bell（美国，1830–1910），来源克利夫兰艺术博物馆，馆藏编号 2021.204，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
 

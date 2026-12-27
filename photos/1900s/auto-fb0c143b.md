@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-fb0c143b-69cd34ec.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-fb0c143b-69cd34ec.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/German_Baghdad_Railway%2C_190_._Tents_of_the_Arabs_LOC_matpc.04679.jpg/960px-German_Baghdad_Railway%2C_190_._Tents_of_the_Arabs_LOC_matpc.04679.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: fb362d70795fdb17c7cb5c02ebcd88b3cc605610956c337ef05718d3e2127071
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先找帐篷与人的组合：游牧社群的居住形态；再想铁路语境——帐篷与「现代工程」的同框，是两种时间的相遇。
 ---
 
-![German Baghdad Railway, 190 . Tents of the Arabs LOC matpc.04679](https://20century.chenhua.net/photos/1900s/auto-fb0c143b-69cd34ec.jpg)
+![German Baghdad Railway, 190 . Tents of the Arabs LOC matpc.04679](https://photo20c.chenhua.net/photos/1900s/auto-fb0c143b-69cd34ec.jpg)
 
 一张 1900 至 1910 年间的纪实照片：德国巴格达铁路（German Baghdad Railway）沿线的阿拉伯帐篷。记录署名 Matson Collection（G. Eric 与 Edith Matson 摄影合集），来源维基共享资源，公有领域，藏于美国国会图书馆（编号 matpc.04679）。
 

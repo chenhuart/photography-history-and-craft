@@ -55,7 +55,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1890s/cle-5c7410ca-a5d48386.jpg
+image: https://photo19c.chenhua.net/photos/1890s/cle-5c7410ca-a5d48386.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2019.188/2019.188_web.jpg
 image_sha256: 18e99dd0508a57dbf0aeeb5984c2a8c277bd541c1d090a153e7e04188ea40173
 image_width: 900
@@ -73,7 +73,7 @@ note: |-
   看这张照片先找街道的层次：店铺、行人、车辆与临街立面的关系——街景照的价值，在于把一座港口的日常秩序留在照片里；这张图就是科伦坡的一份街头档案。
 ---
 
-![India. Ceylon. Colombo. Street Scene, after photo by Dr. Kurt Boeck](https://19century.chenhua.net/photos/1890s/cle-5c7410ca-a5d48386.jpg)
+![India. Ceylon. Colombo. Street Scene, after photo by Dr. Kurt Boeck](https://photo19c.chenhua.net/photos/1890s/cle-5c7410ca-a5d48386.jpg)
 
 一张约 1890 至 1910 年的照片：「India. Ceylon. Colombo. Street Scene」——锡兰（今斯里兰卡）科伦坡的街景，依库尔特·博克博士（Dr. Kurt Boeck）的原照制作。记录出自苏黎世 Photoglob 公司，藏克利夫兰艺术博物馆，编号 2019.188，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 

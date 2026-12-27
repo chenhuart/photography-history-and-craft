@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-9f21e83e-9dd96490.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-9f21e83e-9dd96490.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Auckland_members_of_Fourth_New_Zealand_Contingent.jpg/960px-Auckland_members_of_Fourth_New_Zealand_Contingent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 0d25a882f599250c3d2abeb6bc0d9c802fb104a387634b294ffd661943b4a370
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   布尔战争（1899–1902）期间，新西兰等殖民地自发组织 contingent 赴南非助战，这类影像多随军或就地拍摄。这张照片的价值在于记录出发前的营地状态：驻营、集结与整装，是战争影像链条里常被忽略的一段。这类营地影像多由随军记者或本地摄影师拍摄，记录的是普通人面对战争时的集体时刻。看这张照片先数人数与马匹的分布——营地的组织程度往往就体现在这些细节里；再对照图注提到的营地名，确认拍摄地点与部队序列。战争影像的价值恰在它的非英雄时刻：没有冲锋与硝烟，只有一群普通人在营地里的等待与整装。这类照片在维基共享资源上多经图书馆与档案馆馆藏数字化而来，公有领域意味着可以随意引用、翻印与再编辑。
 ---
 
-![Auckland members of Fourth New Zealand](https://20century.chenhua.net/photos/1900s/auto-9f21e83e-9dd96490.jpg)
+![Auckland members of Fourth New Zealand](https://photo20c.chenhua.net/photos/1900s/auto-9f21e83e-9dd96490.jpg)
 
 一张 1900 年的纪实照片：奥克兰的第四新西兰 contingent 队员在营地里。源站著录保留了图注原文——「波特斯帕多克营地中的第四新西兰 contingent 奥克兰 rough riders」，画面记录的是这批志愿人员在开赴南非之前的驻营情形：他们所属的第四新西兰 contingent 与被称为 rough riders 的第三师，在奥克兰本地集结，随后参加第二次布尔战争。记录署名作者不详，来源维基共享资源，公有领域。
 

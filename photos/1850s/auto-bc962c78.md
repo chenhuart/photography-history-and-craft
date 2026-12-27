@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1850s/auto-bc962c78-64cb587e.jpg
+image: https://photo19c.chenhua.net/photos/1850s/auto-bc962c78-64cb587e.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Gezicht_op_de_Taj_Mahal_in_Agra%2C_gezien_vanaf_de_Yamuna_Agra-Taj-Mahal_seen_from_river_Gumna_%28titel_op_object%29%2C_RP-F-F02431.jpg/960px-Gezicht_op_de_Taj_Mahal_in_Agra%2C_gezien_vanaf_de_Yamuna_Agra-Taj-Mahal_seen_from_river_Gumna_%28titel_op_object%29%2C_RP-F-F02431.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: ec1242412e9f400daaa2e8319ad1c5896b9e97831e244cc80eda48fb5bc1044f
 image_width: 960
@@ -88,7 +88,7 @@ note: |-
   看这张照片先找水面与建筑的边界：河面把泰姬陵切开又缝合，倒影让陵墓显得比实际更宽——一张好照片的角度选择，往往比拍摄技术更决定它后来的命运；从河里看泰姬陵，是它成为「世界景观」的第一步。
 ---
 
-![Gezicht op de Taj Mahal in Agra, gezie](https://19century.chenhua.net/photos/1850s/auto-bc962c78-64cb587e.jpg)
+![Gezicht op de Taj Mahal in Agra, gezie](https://photo19c.chenhua.net/photos/1850s/auto-bc962c78-64cb587e.jpg)
 
 一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名「Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna」——自亚穆纳河方向眺望的泰姬陵。作者不详，拍摄地点未著录，荷兰国家博物馆藏（编号 RP-F-F02431），经维基共享资源开放，CC0；载体为蛋白印相，纸与卡纸装裱。
 

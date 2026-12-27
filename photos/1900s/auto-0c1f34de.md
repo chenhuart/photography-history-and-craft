@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-0c1f34de-dd8ebb01.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-0c1f34de-dd8ebb01.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Botafogo_Bay_ca1910s_Rio_de_Janeiro_photo_from_USA_Library_of_Congress_20412u.jpg/960px-Botafogo_Bay_ca1910s_Rio_de_Janeiro_photo_from_USA_Library_of_Congress_20412u.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: ee632e6c8cf251b57a8e8b910b8209e8f6d8e67a4501bccc6ad1088c986c0fa1
 image_width: 960
@@ -86,7 +86,7 @@ note: |-
   看这张照片先注意海湾的水岸与山丘的关系：里约的城市依山海而建，BOTAFogo 湾的画面里，水面、坡地与建筑各就各位——一座城市的地理，就是它的照片构图。 里约的城市依山海而建，BOTAFogo 湾的画面里，水面、坡地与建筑各就各位——一座城市的地理，就是它的照片构图；海湾因此成为里约的名片。
 ---
 
-![Botafogo Bay ca1910s Rio de Janeiro ph](https://20century.chenhua.net/photos/1900s/auto-0c1f34de-dd8ebb01.jpg)
+![Botafogo Bay ca1910s Rio de Janeiro ph](https://photo20c.chenhua.net/photos/1900s/auto-0c1f34de-dd8ebb01.jpg)
 
 一张约 1909 至 1920 年间的照片：「Botafogo Bay, Rio de Janeiro」——里约热内卢 BOTAFogo 湾。记录出自美国国会图书馆国家照片公司（National Photo Company）藏，编号 20412u，玻璃干版底片（5×7 英寸或更小），经维基共享资源开放，公有领域；记录作者不详，年代依馆藏著录。
 

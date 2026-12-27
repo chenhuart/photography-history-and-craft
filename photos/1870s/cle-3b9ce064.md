@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-3b9ce064-e5e76a4f.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-3b9ce064-e5e76a4f.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2021.62/2021.62_web.jpg
 image_sha256: 7cd4824145187e2b785c78f2a1e96ea2c8f15d9136307e61018e2c39bb69bc21
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先读建筑的残存逻辑：哪些墙还立着、哪些只剩基址——古迹摄影的看点是「时间读出来的图」；再看取景的远近：Braun 一系的复制摄影偏爱正面、全景、无遮蔽的「档案式」构图。
 ---
 
-![Kenilworth Castle, Warwickshire, England](https://19century.chenhua.net/photos/1870s/cle-3b9ce064-e5e76a4f.jpg)
+![Kenilworth Castle, Warwickshire, England](https://photo19c.chenhua.net/photos/1870s/cle-3b9ce064-e5e76a4f.jpg)
 
 一张约 1870 年代的照片：「Kenilworth Castle, Warwickshire, England」——英格兰沃里克郡的肯尼尔沃思城堡。记录署名 Adolphe Braun（法国，1812–1877），来源克利夫兰艺术博物馆，馆藏编号 2021.62，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
 

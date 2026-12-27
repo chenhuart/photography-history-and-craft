@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-c9bb727b-30748760.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-c9bb727b-30748760.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/D-day_-_British_Forces_during_the_Invasion_of_Normandy_6_June_1944_B5102.jpg/960px-D-day_-_British_Forces_during_the_Invasion_of_Normandy_6_June_1944_B5102.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 05504d3f2f2c67b01b928b0b55c7dda65147a545a17a0d3b3a6f92ff12dafaa1
 image_width: 960
@@ -89,7 +89,7 @@ note: |-
   看这张照片先看滩头集结：DD 坦克与装甲车的排布、突击队的推进方向——登陆第一波的全部家当，都在镜头里。
 ---
 
-![D-day - British Forces during the Inva](https://20century.chenhua.net/photos/1940s/auto-c9bb727b-30748760.jpg)
+![D-day - British Forces during the Inva](https://photo20c.chenhua.net/photos/1940s/auto-c9bb727b-30748760.jpg)
 
 一张 1944 年 6 月 6 日的诺曼底纪实照片：D 日凌晨约 0840 时，英国第 1 特别陆战旅的突击队逼近剑海滩（Sword area）的「Queen Red」海滩；前方滩头上，第 13/18 皇家骠骑兵团的谢尔曼 DD 坦克与第 79 装甲师的专用装甲车辆正在集结。记录署名马勒姆下士（Sgt Mapham J），隶属英国陆军第五军电影与摄影队，影像属帝国战争博物馆馆藏（编号 B 5102），经维基共享资源开放，公有领域。
 

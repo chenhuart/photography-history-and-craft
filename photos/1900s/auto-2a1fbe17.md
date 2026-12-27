@@ -85,7 +85,7 @@ note: |-
   看这张照片先找石堆的形状与周围的岩滩地貌——没有植被的北极荒野里，石头是唯一的建材；再想石标的功能：它是一个坐标，也是一份「我们到过这里」的声明。
 ---
 
-![Vardebygging på nordspissen av Axel He](https://20century.chenhua.net/photos/1900s/auto-2a1fbe17-2704ef42.jpg)
+![Vardebygging på nordspissen av Axel He](https://photo20c.chenhua.net/photos/1900s/auto-2a1fbe17-2704ef42.jpg)
 
 一张 1900 年 5 月拍摄的纪实照片：在加拿大努纳武特地区斯瓦尔巴德群岛（Sverdrup Islands）的 Axel Heiberg 岛北端搭建的石堆地标（vardebygging，一种北极导航用的石标）。记录出自挪威国家图书馆，属「第二次 Fram 探险」影像集——1898 至 1902 年间对格陵兰西北与加拿大北极群岛的调查，经维基共享资源开放，无已知的版权限制。
 

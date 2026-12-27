@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1840s/cle-6dfde0ae-de3d7b76.jpg
+image: https://photo19c.chenhua.net/photos/1840s/cle-6dfde0ae-de3d7b76.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1987.17/1987.17_web.jpg
 image_sha256: bb176adeff971fc61f5b8db3a55accdb7926732711cbe2274610886948d42167
 image_width: 1244
@@ -72,7 +72,7 @@ note: |-
   看这张照片先数画面里的士兵与制服细节，再看城堡的石墙：一块版同时留下了人、建筑与 1846 年英国军队的一个日常瞬间——这种「日常」在当年并不比战役更常见，只是没有名字。
 ---
 
-![Scots Guards at Edinburgh Castle](https://19century.chenhua.net/photos/1840s/cle-6dfde0ae-de3d7b76.jpg)
+![Scots Guards at Edinburgh Castle](https://photo19c.chenhua.net/photos/1840s/cle-6dfde0ae-de3d7b76.jpg)
 
 一张 1846 年的照片：源站题名「Scots Guards at Edinburgh Castle」——爱丁堡城堡中的苏格兰卫队。记录署名 David Octavius Hill（英国，1802–1870），现藏克利夫兰艺术博物馆（编号 1997.17 系同批），CC0 开放。
 

@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://21century.chenhua.net/photos/2000s/auto-eac1c1e1-f1c952c7.jpg
+image: https://photo21c.chenhua.net/photos/2000s/auto-eac1c1e1-f1c952c7.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/The_International_Space_Station%27s_Expedition_1_crew.jpg/960px-The_International_Space_Station%27s_Expedition_1_crew.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 57362ea0100ae36bd31059a5d68387aa704c38135ca419f615e2b86a75a04bfa
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   看这帧合影先找身后的模拟器：三个人站在「还没建成的空间站」旁边——合影拍的是计划的形状。
 ---
 
-![The International Space Station's Expe](https://21century.chenhua.net/photos/2000s/auto-eac1c1e1-f1c952c7.jpg)
+![The International Space Station's Expe](https://photo21c.chenhua.net/photos/2000s/auto-eac1c1e1-f1c952c7.jpg)
 
 一帧 2000 年的航天影像：国际空间站第 1 期长期考察乘组在约翰逊航天中心系统集成设施训练间隙的合影，源站著录写明三人自左至右为航天员谢尔盖·克里卡列夫、指令长威廉·谢泼德与航天员尤里·吉琴科，记录署名 NASA，公有领域。
 

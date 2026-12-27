@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-96efaa79-dae6c402.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-96efaa79-dae6c402.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Cleveland_City_Hall%2C_1900-Interior%2C_CP00517_-_DPLA_-_e2eea20d2b75114b5251054ec2e06271.jpg/960px-Cleveland_City_Hall%2C_1900-Interior%2C_CP00517_-_DPLA_-_e2eea20d2b75114b5251054ec2e06271.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 344925c84b45acef1067de80aba5d0438a2a1c9f5e477a5f9997145d7e21664d
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先找讲台、楼座与议员桌册子的空间关系，再想「临时市政厅」这个细节——一座城市的权力空间，也有自己的搬家史。
 ---
 
-![Cleveland City Hall, 1900-Interior, CP](https://20century.chenhua.net/photos/1900s/auto-96efaa79-dae6c402.jpg)
+![Cleveland City Hall, 1900-Interior, CP](https://photo20c.chenhua.net/photos/1900s/auto-96efaa79-dae6c402.jpg)
 
 一张约 1900 年的纪实照片： Cleveland 市政厅内景——市议会会议进行时，出自数字公共图书馆（DPLA）联合目录，编号 CP00517，经维基共享资源开放，公有领域。源站著录描述：主层与楼座坐满穿西装的男士，面向讲台上的发言者；议员的桌上放着厚册子；此时市政厅设在 East 3rd Street 与 Superior Avenue 的 Case Building 内。
 

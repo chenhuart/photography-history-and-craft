@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-34c11ee6-54583a0c.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-34c11ee6-54583a0c.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/View_of_interior_of_grocery_store%2C_from_outside%2C_Guayaquil%2C_Ecuador_LCCN92515804.jpg/960px-View_of_interior_of_grocery_store%2C_from_outside%2C_Guayaquil%2C_Ecuador_LCCN92515804.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 8d24e000cc14715387796db92cdc4abd74cfac72106ffe9cfa40f8845e5fc734
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先找双帧的边缘与视角差——立体影像的秘密就在这里；再读店内的商品陈列：货架上有什么、柜台多深，一家热带港口城市的杂货店如何组织空间。
 ---
 
-![View of interior of grocery store, fro](https://20century.chenhua.net/photos/1900s/auto-34c11ee6-54583a0c.jpg)
+![View of interior of grocery store, fro](https://photo20c.chenhua.net/photos/1900s/auto-34c11ee6-54583a0c.jpg)
 
 一张 1907 年的立体照片（stereograph）：厄瓜多尔瓜亚基尔（Guayaquil）一家杂货店的内部，从店外望向店内。记录出自安德伍德与安德伍德公司（Underwood & Underwood），藏于美国国会图书馆，编号 LCCN92515804，单张未装裱，经维基共享资源开放，公有领域。
 

@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-a2c10c34-869eff12.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-a2c10c34-869eff12.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2002.41/2002.41_web.jpg
 image_sha256: e001b358c54076336ecf796d31ae71904e0b76f77d6e79d5f5b1cdb1dc07db10
 image_width: 721
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找立面与街道的关系：银行大楼如何统治街角——19 世纪美国城市的权力，总是先用石头说话，再用照片补一遍。
 ---
 
-![First Bank of the United States, Philadelphia](https://19century.chenhua.net/photos/1850s/cle-a2c10c34-869eff12.jpg)
+![First Bank of the United States, Philadelphia](https://photo19c.chenhua.net/photos/1850s/cle-a2c10c34-869eff12.jpg)
 
 一张 1859 年的照片：题名「合众国第一银行，费城」（First Bank of the United States, Philadelphia），画面主体是费城的历史建筑。记录署名 Frederick DeBourg Richards（1822–1903），美国摄影师，现藏克利夫兰艺术博物馆，编号 2002.41，CC0 开放。
 

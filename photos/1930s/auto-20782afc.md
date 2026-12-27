@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-20782afc-eaa25686.png
+image: https://photo20c.chenhua.net/photos/1930s/auto-20782afc-eaa25686.png
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Steam_locomotive_with_passenger_train_at_Matamata_ATLIB_338820.png/960px-Steam_locomotive_with_passenger_train_at_Matamata_ATLIB_338820.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: b18fa4a2610ecf1115e1b4f915bc277629ed22023ba1d2e8234cc658373597dc
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   看这张照片先找机车的型号与车厢编组——蒸汽时代的铁路景观；一张照片里的机车，是一个世纪前新西兰的速度。
 ---
 
-![Steam locomotive with passenger train at Matamata ATLIB 338820](https://20century.chenhua.net/photos/1930s/auto-20782afc-eaa25686.png)
+![Steam locomotive with passenger train at Matamata ATLIB 338820](https://photo20c.chenhua.net/photos/1930s/auto-20782afc-eaa25686.png)
 
 一张约 1930 年的新西兰纪实照片：马塔马塔（Matamata）的蒸汽机车与旅客列车。摄影出自 Albert Percy Godber（1875–1949）——新西兰早期重要的摄影记录者；影像为国家图书馆藏的影片拷贝负片（原件为 Godber 相册 Vol 100 第 59 页，编号 PA1-o-194），编号 ATLIB 338820。经维基共享资源开放，公有领域。
 

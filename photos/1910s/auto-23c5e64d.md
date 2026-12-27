@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-23c5e64d-486a8ef4.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-23c5e64d-486a8ef4.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Hilsdorf%2C_Jacob_-_Graf_Zeppelin_%28Zeno_Fotografie%29.jpg/960px-Hilsdorf%2C_Jacob_-_Graf_Zeppelin_%28Zeno_Fotografie%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 2af900d5aa03737982f8af430a5455180a2d5221a5cb2e24cf984c425e694620
 image_width: 960
@@ -75,6 +75,6 @@ note: |-
   一张约 1910 年的照片，题为「齐伯林伯爵」，出自齐诺数字图书馆的图像收藏，作者为雅各布·希尔多夫。来源为维基共享资源，公有领域。斐迪南·冯·齐伯林是德国飞艇事业的创办人，硬式飞艇在二十世纪初被视为未来的客运与军事工具，他的名字与这项新交通方式绑在一起，肖像也随题材进入图像库——在飞艇仍被视为奇迹的年代，创办人本人就是这项技术最成功的广告。这类照片多为银盐印相，属于人物档案摄影的常见形态——被摄者正面或四分之三侧面面向镜头，服装与姿态体现身份。看这张照片先找人物的服装与姿态，再看背景的布置方式——早期名人肖像的布景往往是身份的一部分；齐伯林的飞艇事业正是这张肖像的时代背景。
 ---
 
-![Hilsdorf, Jacob - Graf Zeppelin (Zeno Fotografie)](https://20century.chenhua.net/photos/1910s/auto-23c5e64d-486a8ef4.jpg)
+![Hilsdorf, Jacob - Graf Zeppelin (Zeno Fotografie)](https://photo20c.chenhua.net/photos/1910s/auto-23c5e64d-486a8ef4.jpg)
 
 一张约 1910 年的照片，题为「齐伯林伯爵」，出自齐诺数字图书馆的图像收藏，作者为雅各布·希尔多夫。来源为维基共享资源，公有领域。斐迪南·冯·齐伯林是德国飞艇事业的创办人，硬式飞艇在二十世纪初被视为未来的客运与军事工具，他的名字与这项新交通方式绑在一起，肖像也随题材进入图像库——在飞艇仍被视为奇迹的年代，创办人本人就是这项技术最成功的广告。这类照片多为银盐印相，属于人物档案摄影的常见形态——被摄者正面或四分之三侧面面向镜头，服装与姿态体现身份。看这张照片先找人物的服装与姿态，再看背景的布置方式——早期名人肖像的布景往往是身份的一部分；齐伯林的飞艇事业正是这张肖像的时代背景。

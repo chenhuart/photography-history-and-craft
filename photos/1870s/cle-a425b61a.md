@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-a425b61a-bad345c2.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-a425b61a-bad345c2.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.6.ddd/2024.6.ddd_web.jpg
 image_sha256: 7bcad87f39096bc2c163e487c66914d664247100fae6584f5912a50939860446
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先读站位与姿态：人物的排列是刻意的队列还是偶然的聚集——无题群像的看点恰在「没有标题」：位置、衣着与视线是仅剩的线索；不要替他们编造身份，让画面自己说话。
 ---
 
-![Untitled (Group of Men)](https://19century.chenhua.net/photos/1870s/cle-a425b61a-bad345c2.jpg)
+![Untitled (Group of Men)](https://photo19c.chenhua.net/photos/1870s/cle-a425b61a-bad345c2.jpg)
 
 一张 1878–80 年间的蛋白印相照片：「未题名：一组男子」。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号 2024.6.ddd，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 

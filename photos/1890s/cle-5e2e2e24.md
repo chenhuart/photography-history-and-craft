@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1890s/cle-5e2e2e24-dbf7e08b.jpg
+image: https://photo19c.chenhua.net/photos/1890s/cle-5e2e2e24-dbf7e08b.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2019.187/2019.187_web.jpg
 image_sha256: 24d28f177213d2ae44f7c8c7340957efca0a6c476064e69071027c1263f1a4dc
 image_width: 900
@@ -75,7 +75,7 @@ note: |-
   看这张照片先注意街道的进深与两侧立面：殖民城市的街景照常用一点透视交代道路，照片的价值在于让这条已经消失或改名的路重新可走——这张图就是它曾经存在的证据。
 ---
 
-![India. Calcutta. Upper Chitpore Road (A), after photo by Dr. Kurt Boec](https://19century.chenhua.net/photos/1890s/cle-5e2e2e24-dbf7e08b.jpg)
+![India. Calcutta. Upper Chitpore Road (A), after photo by Dr. Kurt Boec](https://photo19c.chenhua.net/photos/1890s/cle-5e2e2e24-dbf7e08b.jpg)
 
 一张约 1890 至 1910 年的照片：「India. Calcutta. Upper Chitpore Road」——印度加尔各答的 Upper Chitpore Road（上奇特波尔路），依库尔特·博克博士的原照制作。记录出自苏黎世 Photoglob 公司，藏克利夫兰艺术博物馆，编号 2019.187，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 

@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-9ff964ca-67f48204.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-9ff964ca-67f48204.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.6.xx/2024.6.xx_web.jpg
 image_sha256: 8b4784d7b590871c7a73cf1abab051cc351c487f22f70f38c4d78f098d212b57
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先读侧面：西面的城墙如何沿山势起伏、坡道开在哪里——侧视影像的看点是「防御的剖面」：墙的高度与坡的坡度共同决定攻守的难易；再看城下建筑，它们与城墙的距离是缓冲的刻度。
 ---
 
-![Upper Bala Hissar, from West](https://19century.chenhua.net/photos/1870s/cle-9ff964ca-67f48204.jpg)
+![Upper Bala Hissar, from West](https://photo19c.chenhua.net/photos/1870s/cle-9ff964ca-67f48204.jpg)
 
 一张 1878–80 年间的蛋白印相照片：「Upper Bala Hissar, from West」——自上城自西望巴拉希尔。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号 2024.6.xx，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 

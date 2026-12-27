@@ -59,7 +59,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1980s/auto-687fce3e-c1f7254e.jpg
+image: https://photo20c.chenhua.net/photos/1980s/auto-687fce3e-c1f7254e.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/STS-51-L.jpg/1920px-STS-51-L.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 8e0ae0da5e7de69ccf6ec964c0fb2486549662c6fd50702de260126de302ae9c
 image_width: 1600
@@ -76,7 +76,7 @@ note: |-
   补充：画面中发射塔与烟柱清晰，机身初离发射台，背景为晨空；帧出自 NASA 档案，摄于 1986 年 1 月 28 日发射后初期，是 STS-51-L 任务的第一帧影像。
 ---
 
-![STS-51-L](https://20century.chenhua.net/photos/1980s/auto-687fce3e-c1f7254e.jpg)
+![STS-51-L](https://photo20c.chenhua.net/photos/1980s/auto-687fce3e-c1f7254e.jpg)
 
 一帧 1986 年 1 月 28 日的航天影像：「挑战者号」从肯尼迪航天中心 39B 发射台升空，STS-51-L 任务开始，记录署名 NASA，来源维基共享资源，公有领域。
 

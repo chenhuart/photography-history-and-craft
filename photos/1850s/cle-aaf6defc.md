@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-aaf6defc-9485696f.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-aaf6defc-9485696f.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2022.350/2022.350_web.jpg
 image_sha256: 4cd7ef81de18c64d645cd50da2cb37320aceb27578a7c3636951079c0b0874d2
 image_width: 655
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找眼神：纳达尔的镜头从不躲闪，鲍德莱尔的凝视也不——两位艺术家对视的那一秒，是 19 世纪肖像最著名的一次。
 ---
 
-![Portrait of Baudelaire](https://19century.chenhua.net/photos/1850s/cle-aaf6defc-9485696f.jpg)
+![Portrait of Baudelaire](https://photo19c.chenhua.net/photos/1850s/cle-aaf6defc-9485696f.jpg)
 
 一张 1856 至 1858 年的照片：题名「鲍德莱尔像」（Portrait of Baudelaire），画中人即诗人夏尔·鲍德莱尔——《恶之花》的作者，其时正值创作盛年。记录署名纳达尔（Nadar，1820–1910），本名加斯帕尔-费利克斯·图尔纳纳雄，法国摄影师、漫画家兼航空先驱，现藏克利夫兰艺术博物馆，编号 2022.350，CC0 开放。
 

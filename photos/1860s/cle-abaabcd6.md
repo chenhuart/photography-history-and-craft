@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-abaabcd6-cc28c243.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-abaabcd6-cc28c243.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2022.58.34/2022.58.34_web.jpg
 image_sha256: c531322ae1f12f2b2a58c7491ec633b68bf5a39a07638078ba8fcba52bb57bcc
 image_width: 900
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找石阶的层叠与水面的交界：河坛如何把信仰组织成空间；再看岸上的人物活动——沐浴、祭祀或等待，河坛照片的灵魂是人与河的仪式关系。
 ---
 
-![The Ghat of Dasaswa Medh, Bénarès](https://19century.chenhua.net/photos/1860s/cle-abaabcd6-cc28c243.jpg)
+![The Ghat of Dasaswa Medh, Bénarès](https://photo19c.chenhua.net/photos/1860s/cle-abaabcd6-cc28c243.jpg)
 
 一帧摄于 1865 至 1868 年间、并于 1869 至 1870 年出版的印度宗教景观照片：贝拿勒斯的达萨瓦斯·梅达河坛（The Ghat of Dasaswa Medh, Bénarès）。记录署名路易–泰奥菲尔·玛丽·卢梭（Louis-Théophile Marie Rousselet，1845–1929，法国人）。现藏克利夫兰艺术博物馆，馆藏编号 2022.58.34，以 CC0 开放。
 

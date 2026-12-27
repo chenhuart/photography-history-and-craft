@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-e6e1b642-f48d6133.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-e6e1b642-f48d6133.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Maastricht%2C_Ambachtsschool_St_Maartenslaan%2C_autotechniek%2C_1930.jpg/960px-Maastricht%2C_Ambachtsschool_St_Maartenslaan%2C_autotechniek%2C_1930.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: d7a88041242457bc365b099d144477404a186af328236b0a50d5c0e9c8fa2306
 image_width: 960
@@ -86,7 +86,7 @@ note: |-
   看这张照片先找汽车设备与人物位置——教学空间的配置；一张照片里的教室，是汽车时代的职业教育起点，校长在场说明机构对记录的重视。
 ---
 
-![Maastricht, Ambachtsschool St Maartens](https://20century.chenhua.net/photos/1930s/auto-e6e1b642-f48d6133.jpg)
+![Maastricht, Ambachtsschool St Maartens](https://photo20c.chenhua.net/photos/1930s/auto-e6e1b642-f48d6133.jpg)
 
 一张 1930 年的荷兰纪实照片：马斯特里赫特工艺学校（Ambachtsschool St Maartenslaan）的汽车技术教室。源站著录：这是该校位于 Sint Maartenslaan 的汽车技术系实习教室；画面左侧为校长 H.R. Bus 及其继任者 I.P.H.S. Nijst。影像出自马斯特里赫特历史收藏（RHCL Maastricht，GAM 284），摄影署名 Banser。经维基共享资源开放，公有领域。
 

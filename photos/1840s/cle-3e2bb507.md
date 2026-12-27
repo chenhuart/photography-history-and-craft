@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1840s/cle-3e2bb507-d12edf6c.jpg
+image: https://photo19c.chenhua.net/photos/1840s/cle-3e2bb507-d12edf6c.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1991.38/1991.38_web.jpg
 image_sha256: 8306454881d31bccc3d40932dc36fc7f28ad1a3f6fc8916044ad461e150bafb2
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找湖岸线与最早的街屋：一座城市的童年被一块版或一张纸留住了——今天的克利夫兰是它的放大，而这张 1842 年的影像是它最初的底稿。
 ---
 
-![Cleveland](https://19century.chenhua.net/photos/1840s/cle-3e2bb507-d12edf6c.jpg)
+![Cleveland](https://photo19c.chenhua.net/photos/1840s/cle-3e2bb507-d12edf6c.jpg)
 
 一张约 1842–43 年的照片：源站题名「Cleveland」——北美城市克利夫兰的早期景观。记录署名 Louis-Auguste Bisson（法国，1814–1876），现藏克利夫兰艺术博物馆（编号 1991.38），CC0 开放。
 

@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-54e4ea1d-c9d12541.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-54e4ea1d-c9d12541.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Le_Tonkin_vers_1900_-_Ki%E1%BA%BFn_Tr%C3%BAc_Vi%E1%BB%87t-Vietnam_Architecture_16.jpg/960px-Le_Tonkin_vers_1900_-_Ki%E1%BA%BFn_Tr%C3%BAc_Vi%E1%BB%87t-Vietnam_Architecture_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 81cfba9fe1794e83e3444ee76030f32e05566e1e1769dde4d545284b3a218d2e
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先找建筑立面与街道铺面的材料差别：殖民城市的两层皮，就写在砖石与竹木的分界上。
 ---
 
-![Le Tonkin vers 1900 - Kiến Trúc Việt-V](https://20century.chenhua.net/photos/1900s/auto-54e4ea1d-c9d12541.jpg)
+![Le Tonkin vers 1900 - Kiến Trúc Việt-V](https://photo20c.chenhua.net/photos/1900s/auto-54e4ea1d-c9d12541.jpg)
 
 一张约 1900 年的黑白纪实照片：法属东京（Tonkin，今越南北部）的社会影像，作者不详，公有领域。源站著录给出系列信息：出自法国出版的一本关于北圻（Bắc Kỳ）1900 年的影像集，收录哈巴内（河内）的法国酒吧、哈巴内第一家酿酒厂、一位官员的肖像等「独特的影像」；该出版在法国刊行已逾一世纪。
 

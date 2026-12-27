@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-cb2a8c27-7aeaf688.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-cb2a8c27-7aeaf688.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Wright_brothers_first_successful_flight_Kill_Devil_Hills_North_Carolina_December_1903.jpg/960px-Wright_brothers_first_successful_flight_Kill_Devil_Hills_North_Carolina_December_1903.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: d63c532166e0f85274185d6d787dae2e3dd61f914fcfdefe890c4f5d7a5f3dba
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   源站著录交代了画面：奥维尔·莱特在操纵飞机，弟弟威尔伯·莱特在机翼尖旁跟随奔跑。这是人类历史上第一次有动力、可操纵的飞行，目击者只有救生站的五名人员与两位拍摄者之一 John T. Daniels。照片的模糊与短暂恰恰证明了它的价值：飞行只持续了 12 秒。看这张照片先注意飞机与人的相对位置，再想拍摄条件——12 秒的飞行、沙地、冷风，每一帧都是极限条件下的抓取。Daniels 当时是救生站的瞭望员，他在飞行发生的瞬间按下快门，照片因此成为人类首次动力飞行的唯一影像记录之一。模糊的机身与沙地的背景，恰好是这一刻不可复制的证物。
 ---
 
-![Wright brothers first successful fligh](https://20century.chenhua.net/photos/1900s/auto-cb2a8c27-7aeaf688.jpg)
+![Wright brothers first successful fligh](https://photo20c.chenhua.net/photos/1900s/auto-cb2a8c27-7aeaf688.jpg)
 
 一张 1903 年的纪实照片：莱特兄弟首次成功飞行，北卡罗来纳州 Kill Devil Hills，1903 年 12 月 17 日。记录署名 John T. Daniels，来自 Kill Devil Hills 救生站，经维基共享资源开放，公有领域。
 

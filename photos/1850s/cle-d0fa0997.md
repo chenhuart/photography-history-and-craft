@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-d0fa0997-6b291865.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-d0fa0997-6b291865.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2021.65/2021.65_web.jpg
 image_sha256: ca6d6ee46a5e90e7a0dcd51eda9fe99756cab4cead6ef7b7fe3a99b2b3e57d1d
 image_width: 744
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找岩石堆叠与水的关系：人工「自然」是 19 世纪园林的语法——凉洞里的每个假石头都认真地讲着真故事。
 ---
 
-![Fontaine du Jardin du Luxembourg (grotte de Marie de Médécis)](https://19century.chenhua.net/photos/1850s/cle-d0fa0997-6b291865.jpg)
+![Fontaine du Jardin du Luxembourg (grotte de Marie de Médécis)](https://photo19c.chenhua.net/photos/1850s/cle-d0fa0997-6b291865.jpg)
 
 一张约 1850 年的盐纸照片：题名「卢森堡宫喷泉（玛丽·德·美第奇凉洞）」（Fontaine du Jardin du Luxembourg, grotte de Marie de Médécis），画面主体是巴黎卢森堡公园内的喷泉景观。记录署名 Charles Marville（1813–1879），法国摄影师，以巴黎老城的系统记录闻名，现藏克利夫兰艺术博物馆，编号 2021.65，CC0 开放。
 

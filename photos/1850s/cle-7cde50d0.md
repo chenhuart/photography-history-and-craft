@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-7cde50d0-9c20214c.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-7cde50d0-9c20214c.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1989.53/1989.53_web.jpg
 image_sha256: 5f5b389a25107833c8d640e194d31473abdbe164ea4603de53888b46d6d198b3
 image_width: 1176
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找砂岩的风化面：岩凿神庙的雕刻是「减法」艺术，减了千年——你能读出减痕，就读懂了时间。
 ---
 
-![Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel](https://19century.chenhua.net/photos/1850s/cle-7cde50d0-9c20214c.jpg)
+![Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel](https://photo19c.chenhua.net/photos/1850s/cle-7cde50d0-9c20214c.jpg)
 
 一张 1850 年的照片：题名「阿布辛贝哈索尔岩凿神庙南半部」（Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel），画面主体是埃及阿布辛贝神庙雕刻立面的局部。记录署名马克西姆·迪康（Maxime Du Camp，1822–1894），法国作家，现藏克利夫兰艺术博物馆，编号 1989.53，CC0 开放。
 

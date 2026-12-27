@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-f490b9d0-ae2c1ee3.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-f490b9d0-ae2c1ee3.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2021.52/2021.52_web.jpg
 image_sha256: f37e7441fc6cdee6986f3e4ebc85af8ac586b111d15f79f5813f0a03a8af54ab
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找犬、马与猎物的队形：狩猎影像的「乱」是摆出来的秩序——构图里的每个位置都有身份，这正是它与真正的围猎现场最大的不同。
 ---
 
-![Hunting Party with Badger, Loire Valley, France](https://19century.chenhua.net/photos/1850s/cle-f490b9d0-ae2c1ee3.jpg)
+![Hunting Party with Badger, Loire Valley, France](https://photo19c.chenhua.net/photos/1850s/cle-f490b9d0-ae2c1ee3.jpg)
 
 一张约 1850 年的照片：题名「卢瓦尔河谷的狩猎队伍，附獾」（Hunting Party with Badger, Loire Valley, France），画面主体是卢瓦尔河谷的狩猎场景，猎物中包含一只獾。记录未署作者，现藏克利夫兰艺术博物馆，编号 2021.52，CC0 开放；源站未附著录。
 

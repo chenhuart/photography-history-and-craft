@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-f25c017c-1ce68d53.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-f25c017c-1ce68d53.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Photograph_with_caption_%22Lock_2%2C_Forming_N._Wall%2C_June_19%2C_%2818%2995%29._-_NARA_-_282349.jpg/960px-Photograph_with_caption_%22Lock_2%2C_Forming_N._Wall%2C_June_19%2C_%2818%2995%29._-_NARA_-_282349.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: cb2d023bae1c10ce7c6963562af6ec77b871d0ba80e38de3202cf930934b058d
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这张照片先找墙体的砌筑面与基坑，再看相邻闸号照片的机位差异——同一组档案，机位就是进度表，照片就是施工日志的图像版。
 ---
 
-![Photograph with caption "Lock 2, Formi](https://19century.chenhua.net/photos/1890s/auto-f25c017c-1ce68d53.jpg)
+![Photograph with caption "Lock 2, Formi](https://photo19c.chenhua.net/photos/1890s/auto-f25c017c-1ce68d53.jpg)
 
 一张 1895 年 6 月 19 日的工程纪实照片：图上题注为「Lock 2, Forming N. Wall」——第二号船闸、北墙正在砌筑。记录出自美国国家档案馆（NARA），编号 282349，拍摄者不详，经维基共享资源开放，公有领域。
 

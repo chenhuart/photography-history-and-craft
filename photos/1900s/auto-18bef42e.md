@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-18bef42e-76991c48.png
+image: https://photo20c.chenhua.net/photos/1900s/auto-18bef42e-76991c48.png
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Von_Ranke_Library_Interiors_circa_1900.png/960px-Von_Ranke_Library_Interiors_circa_1900.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: bdd4acb71fba5492aa3e513aeb910cc95b3561219d80d6cb5536ac01d8e37db0
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张照片先找书架与阅览座位的布局，再留意空间的高度与采光：一座十九世纪末新建的大学图书馆如何把「藏书」变成「可阅读的空间」，画面里有答案。
 ---
 
-![Von Ranke Library Interiors circa 1900](https://20century.chenhua.net/photos/1900s/auto-18bef42e-76991c48.png)
+![Von Ranke Library Interiors circa 1900](https://photo20c.chenhua.net/photos/1900s/auto-18bef42e-76991c48.png)
 
 一张约 1900 年的纪实照片：冯·兰克图书馆（von Ranke Library）的内部景象。记录出自锡拉丘兹大学照片馆藏（Syracuse University Photograph Collection），经维基共享资源开放，公有领域。
 

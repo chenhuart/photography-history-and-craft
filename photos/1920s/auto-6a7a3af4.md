@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-6a7a3af4-5a38c36d.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-6a7a3af4-5a38c36d.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/StateLibQld_1_180935_Children_playing_in_the_paddock_at_Amiens%2C_1920.jpg/960px-StateLibQld_1_180935_Children_playing_in_the_paddock_at_Amiens%2C_1920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: cc8b5e3284eed03014ca3a68aab9fe249cc21c5278a59608ba9081425a368ac7
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   来源为昆士兰州立图书馆藏照片档案，公有领域。看这张照片先注意背景中的小屋排与儿童的位置：安置区的临时性与儿童的天真相对照，说明照片记录的是重建中的日常——废墟之上，生活仍在继续；注意小屋的简朴构造，那是安置住房的典型形态。
 ---
 
-![StateLibQld 1 180935 Children playing in the paddock at Amiens, 1920](https://20century.chenhua.net/photos/1920s/auto-6a7a3af4-5a38c36d.jpg)
+![StateLibQld 1 180935 Children playing in the paddock at Amiens, 1920](https://photo20c.chenhua.net/photos/1920s/auto-6a7a3af4-5a38c36d.jpg)
 
 一张 1920 年的纪实照片：法国亚眠（Amiens）士兵安置区（Soldier Settlement），儿童在围栏空地上玩耍。记录出自昆士兰州立图书馆 John Oxley 图书馆（编号 StateLibQld 1 180935），经维基共享资源开放，公有领域；源站著录：小屋是安置区住宅后方的一排外部设施。
 

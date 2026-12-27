@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-bc8144b6-3615a5cd.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-bc8144b6-3615a5cd.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1996.19/1996.19_web.jpg
 image_sha256: ad72c634ccd4b5482392470d75656e0f52d6822f8afa6561586ebdba8f29cb04
 image_width: 1113
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找沙丘与塔尖的斜线：构图里有多少「地理」，多少「浪漫」——Frith 的作品两边都要，这正是维多利亚埃及学的表情。
 ---
 
-![The Pyramids of Saqqara, from the Northeast](https://19century.chenhua.net/photos/1850s/cle-bc8144b6-3615a5cd.jpg)
+![The Pyramids of Saqqara, from the Northeast](https://photo19c.chenhua.net/photos/1850s/cle-bc8144b6-3615a5cd.jpg)
 
 一张 1858 年的照片：题名「萨卡拉金字塔，自东北方向」（The Pyramids of Saqqara, from the Northeast），画面主体是埃及萨卡拉的金字塔群。记录署名 Francis Frith（1822–1898），英国摄影师，以尼罗河摄影图志与后来的影像出版公司闻名，现藏克利夫兰艺术博物馆，编号 1996.19，CC0 开放。
 

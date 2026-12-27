@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-482a15ab-c1c593df.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-482a15ab-c1c593df.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Teatro_La_Granja_1900.jpg/960px-Teatro_La_Granja_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 201e42b7e3ef286c0daf59b4e501ca2208ea4c148eaca4a0095c6e3a8fce2fdd
 image_width: 960
@@ -78,7 +78,7 @@ note: |-
   看这张照片先找包厢：王室包厢的位置与朝向，就是一座剧院权力地图的中心。
 ---
 
-![Teatro La Granja 1900](https://20century.chenhua.net/photos/1900s/auto-482a15ab-c1c593df.jpg)
+![Teatro La Granja 1900](https://photo20c.chenhua.net/photos/1900s/auto-482a15ab-c1c593df.jpg)
 
 一张 1900 年的黑白纪实照片：西班牙圣伊尔德丰索拉格兰哈宫（La Granja de San Ildefonso）剧院内景，作者不详（源站未著录），公有领域。源站著录写得明白：画面中波旁王室的伊莎贝尔公主（infanta Isabel de Borbón）坐在王室包厢；照片出自纪念册《回忆的时光：拉格兰哈与瓦尔萨因，1850–1950》。
 

@@ -89,7 +89,7 @@ note: |-
   看这张照片先找三脚架与相机，再看露台与建筑立面——「拍照的人」出现在照片里，是这类自反影像的看点。
 ---
 
-![Frances Benjamin Johnston on a balcony](https://19century.chenhua.net/photos/1880s/auto-a97cba5d-285cc45f.jpg)
+![Frances Benjamin Johnston on a balcony](https://photo19c.chenhua.net/photos/1880s/auto-a97cba5d-285cc45f.jpg)
 
 一张 1888 年的氰蓝照片（cyanotype）：弗朗西丝·本杰明·约翰斯顿（Frances Benjamin Johnston）在一座建筑的露台上操作三脚架相机，拍摄一名身份不明的男子；地点出自美国国会图书馆藏（编号 LOC 5890981208）；来源维基共享资源，标注为「无已知版权限制」（来源声明，非许可）。
 

@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-cc3f282a-a338b7bc.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-cc3f282a-a338b7bc.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Diapositief_glaspositief_toverlantaarnplaat_%E2%80%93_reeks_010.975_%E2%80%93_De_gelaarsde_kat_%284e_verz.%29_%E2%80%93_nr._3%2C_asset_aNrhPJgQKhVmLXmTJ8EDx6Wu.jpg/960px-Diapositief_glaspositief_toverlantaarnplaat_%E2%80%93_reeks_010.975_%E2%80%93_De_gelaarsde_kat_%284e_verz.%29_%E2%80%93_nr._3%2C_asset_aNrhPJgQKhVmLXmTJ8EDx6Wu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: b96d5d8baf8c4dde0965d99e6454d8d84154b52bc841f164dc213679d0429e98
 image_width: 960
@@ -88,7 +88,7 @@ note: |-
   看这张正片先注意玻璃的质感与边缘的片框痕迹：手指捏得住的那一小块玻璃，装着一整个童话——在屏幕时代之前，故事的「画面」是这样的物质。
 ---
 
-![Diapositief glaspositief toverlantaarn](https://19century.chenhua.net/photos/1890s/auto-cc3f282a-a338b7bc.jpg)
+![Diapositief glaspositief toverlantaarn](https://photo19c.chenhua.net/photos/1890s/auto-cc3f282a-a338b7bc.jpg)
 
 一张约 1890 至 1930 年间的玻璃干版幻灯正片：「De gelaarsde kat」系列第 3 号。源站著录写明尺寸为全幅高 8.5 厘米、宽 10 厘米，原件类型是幻灯正片（diapositief），藏荷兰 MAS 博物馆藏品的数字资产，作者不详，经维基共享资源开放，CC0。
 

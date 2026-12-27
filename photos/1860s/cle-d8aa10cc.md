@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-d8aa10cc-b65b0261.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-d8aa10cc-b65b0261.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.5.26/2024.5.26_web.jpg
 image_sha256: 5ef1c0607aeeddce58834f624949aca4ea0ed2a2c0d5c0076bdeaa84c1e75377
 image_width: 900
@@ -75,7 +75,7 @@ note: |-
   看这张照片先找城市与河流的关系：拉合尔依拉维河而生，河与城墙构成城市的骨架；再看画面里的新旧建筑——英国改造留下的痕迹与旧城的肌理同框。
 ---
 
-![View of the City of Lahore Taken from the Roof of the Palace in the Fo](https://19century.chenhua.net/photos/1860s/cle-d8aa10cc-b65b0261.jpg)
+![View of the City of Lahore Taken from the Roof of the Palace in the Fo](https://photo19c.chenhua.net/photos/1860s/cle-d8aa10cc-b65b0261.jpg)
 
 一张 1863 至 1870 年间拍摄的南亚纪实照片：从拉合尔（Lahore）城堡宫殿的屋顶俯瞰全城。记录署名英国摄影家 Samuel Bourne（1834–1912），现藏克利夫兰艺术博物馆（编号 2024.5.26），以 CC0 开放。
 

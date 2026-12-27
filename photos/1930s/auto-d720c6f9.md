@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-d720c6f9-f43da6ef.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-d720c6f9-f43da6ef.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Scott%27s_Run%2C_West_Virginia._%28Unemployed_miner.%29_-_NARA_-_518414.jpg/960px-Scott%27s_Run%2C_West_Virginia._%28Unemployed_miner.%29_-_NARA_-_518414.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 2606230cd0ed90eb76e102b09beba28cc83626f363d1e07c1cd0cd3fa928340e
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   1937 年西弗吉尼亚州采矿业受大萧条冲击严重，斯科茨朗（Scotts Run） 是矿区小镇；Hine 的劳工摄影定义了美国社会纪实摄影，这张照片因此是劳工史与摄影史的双重档案，失业矿工的面容是微观证据。看这张照片先找矿工的面容与姿态——失业者的身体语言；一张照片里的矿工，是工业城镇萧条的肖像，Hine 的镜头始终对准劳动的尊严。
 ---
 
-![Scott's Run, West Virginia. (Unemployed miner.) - NARA - 518414](https://20century.chenhua.net/photos/1930s/auto-d720c6f9-f43da6ef.jpg)
+![Scott's Run, West Virginia. (Unemployed miner.) - NARA - 518414](https://photo20c.chenhua.net/photos/1930s/auto-d720c6f9-f43da6ef.jpg)
 
 一张 1937 年 3 月 19 日的纪实照片：西弗吉尼亚州 斯科茨朗（Scotts Run） 的失业矿工。摄影出自 Lewis Hine；影像出自美国国家档案馆（编号 NARA 518414）。记录未详署名，经维基共享资源开放，公有领域。
 

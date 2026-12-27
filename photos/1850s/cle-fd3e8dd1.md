@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-fd3e8dd1-5a5a1b02.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-fd3e8dd1-5a5a1b02.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2021.214/2021.214_web.jpg
 image_sha256: 061906753d7e3b13ad0f85bbfc924ea183e722cb2e38fc841e9fa731a21f956f
 image_width: 677
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找立面的重复单元：拱廊、窗洞与屋顶线的连续节奏——鲍尔多斯拍的是「秩序感」，第二帝国的巴黎正需要这种被拍摄的秩序。这张立面记录同时是城市规划史的档案——里沃利街改造前的巴黎街景，在鲍尔多斯之后只存在于照片里。
 ---
 
-![Louvre, Façade rue de Rivoli, Paris](https://19century.chenhua.net/photos/1850s/cle-fd3e8dd1-5a5a1b02.jpg)
+![Louvre, Façade rue de Rivoli, Paris](https://photo19c.chenhua.net/photos/1850s/cle-fd3e8dd1-5a5a1b02.jpg)
 
 一张 1855 年的照片：题名「卢浮宫，里沃利街立面，巴黎」（Louvre, Façade rue de Rivoli, Paris），画面主体是巴黎卢浮宫的里沃利街立面。记录署名爱德华·鲍尔多斯（Édouard Baldus，1813–1889），现藏克利夫兰艺术博物馆，编号 2021.214，CC0 开放。
 

@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-6228c2aa-705ae093.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-6228c2aa-705ae093.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Damascus_Gate_and_environs._Damascus_Gate_from_the_north_LOC_matpc.00029.jpg/960px-Damascus_Gate_and_environs._Damascus_Gate_from_the_north_LOC_matpc.00029.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 83100d53dfca9fac26edd200f27e8323d86b9715b2b384cc5fc287f1c6f6342a
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张照片先找门洞与门外道路的关系：北侧门外是通往撒马利亚与海边雅法的下坡路——一座城门的姿态，是由它面对的方向决定的；南北两张合看，才是完整的城门。
 ---
 
-![Damascus Gate and environs. Damascus G](https://20century.chenhua.net/photos/1900s/auto-6228c2aa-705ae093.jpg)
+![Damascus Gate and environs. Damascus G](https://photo20c.chenhua.net/photos/1900s/auto-6228c2aa-705ae093.jpg)
 
 一张约 1900 年的黑白纪实照片：耶路撒冷大马士革门（Damascus Gate）北侧外观，编号 matpc.00029。记录署名 G. Eric 与 Edith Matson（Matson 收藏），美国国会图书馆藏，玻璃底片，公有领域。源站著录标明载体为一张底片。
 

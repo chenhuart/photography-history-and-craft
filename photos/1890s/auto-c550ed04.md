@@ -71,7 +71,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-c550ed04-c058ac72.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-c550ed04-c058ac72.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Blind_woman_musician_in_1890s_photograph_-_Blinde_vrouwelijke_straatmuzikant_A_Blind_Street_Musician_%28titel_op_object%29%2C_RP-F-2001-7-1570-47_%28cropped%29.jpg/960px-Blind_woman_musician_in_1890s_photograph_-_Blinde_vrouwelijke_straatmuzikant_A_Blind_Street_Musician_%28titel_op_object%29%2C_RP-F-2001-7-1570-47_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: e2b19692d6f2adcd6b74b8b0da3476396334129fe4c71b8721c5d6c9a8284338
 image_width: 960
@@ -89,7 +89,7 @@ note: |-
   看这张照片先找她的乐器与手的位置：盲眼音乐家的表演全靠听觉与触觉，乐器就是她与路人之间的全部界面——照片记录的是一个以声音谋生的人，如何被观看。
 ---
 
-![Blind woman musician in 1890s photogra](https://19century.chenhua.net/photos/1890s/auto-c550ed04-c058ac72.jpg)
+![Blind woman musician in 1890s photogra](https://photo19c.chenhua.net/photos/1890s/auto-c550ed04-c058ac72.jpg)
 
 一张约 1890 年代的摄影版画照片：「A Blind Street Musician」——一位盲眼的女街头音乐家。记录出自荷兰国家博物馆（Rijksmuseum），藏品编号 RP-F-2001-7-1570-47，源站注明是一张裁切图，经维基共享资源开放，CC0 1.0。源站著录写明原件类型为摄影机械印相（fotomechanische afdruk）的书页，物体上有印刷题字，画面题名以荷兰语与英语双语著录。
 

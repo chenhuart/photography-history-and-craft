@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1880s/cle-5024afb4-2c36b949.jpg
+image: https://photo19c.chenhua.net/photos/1880s/cle-5024afb4-2c36b949.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2023.121.1/2023.121.1_web.jpg
 image_sha256: fb34872bf22b8ff8a81233f2ef8d0c26f0e27c84f84b9a6c790eeaa5e19eac5f
 image_width: 900
@@ -70,7 +70,7 @@ note: |-
   英属印度军队的连队级合影是军事影像的基础品类：军官与军士同框，记录的是日常指挥链的实貌。1880 年代的驻地摄影棚以军官客户为主，这类合影常被军官自行购买留存，随调动带往新的驻地——合影是流动的档案，跟着人走。看这张照片先数军衔：制服与肩章区分军官与军士，合影里的位置安排本身就是军内等级的图解——连队影像的价值正在于这种「无序中的秩序」：谁挨着上尉、谁站在边缘，都是一份无声的名册。合影是流动的档案，跟着人走——连队影像的价值在无序中的秩序。合影是流动的档案，跟着人走——随调动抵达新驻地。
 ---
 
-![Captain Watkins and Non Com. officers](https://19century.chenhua.net/photos/1880s/cle-5024afb4-2c36b949.jpg)
+![Captain Watkins and Non Com. officers](https://photo19c.chenhua.net/photos/1880s/cle-5024afb4-2c36b949.jpg)
 
 一张约 1882 至 1887 年间的纪实照片「Captain Watkins and Non Com. officers」：沃特金斯上尉（Captain Watkins）与军士军官（non-commissioned officers）的合影。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.1），CC0 开放。
 

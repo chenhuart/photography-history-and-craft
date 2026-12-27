@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/objects/1870s/auto-dc10d302-3d6baa02.jpg
+image: https://photo19c.chenhua.net/objects/1870s/auto-dc10d302-3d6baa02.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Photostat_copy_of_letter_signed_Jas._B._Eads_%28James_B._Eads%29_to_Flad_%28Henry_Flad%29%2C_August_10%2C_1875.jpg/960px-Photostat_copy_of_letter_signed_Jas._B._Eads_%28James_B._Eads%29_to_Flad_%28Henry_Flad%29%2C_August_10%2C_1875.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 95eeb10d664ac9428a61a4330d610e71f1cfcc0e20fa7682340aad41ce13275b
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   伊兹是横跨造船与造桥两界的工程师：内战期间因密西西比河炮舰设计成名，战后主持圣路易依兹桥——当时世界上最长的桥，横跨密西西比河。东河桥沟通曼哈顿与布鲁克林，方案论证在 1870 年代正进行，造桥者的通信因此成为工程史的一手材料。photostat 是静电复印技术商业化初期的设备，能把文件原样翻印多份，博物馆以复制件入库是文书保管的常规。看这页复制件先读信末的日期与签名：两封信相隔不到一个月，谈的是同一座桥——一整个造桥方案，就压缩在几页纸的翻印里。
 ---
 
-![Photostat copy of letter signed Jas. B](https://19century.chenhua.net/objects/1870s/auto-dc10d302-3d6baa02.jpg)
+![Photostat copy of letter signed Jas. B](https://photo19c.chenhua.net/objects/1870s/auto-dc10d302-3d6baa02.jpg)
 
 一页 1875 年的文书复制件：photostat 光印的伊兹致弗雷德信件，落款日期 1875 年 8 月 10 日，内容是纽约东河上的桥梁及其施工方法。记录署名伊兹（1820–1887），密苏里历史博物馆藏，经维基共享资源开放，公有领域；馆方著录把它与 9 月 6 日那封信登记为两件不相重复的文书。
 

@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://20century.chenhua.net/photos/1910s/1918-redcross-station-3fc4d08d.jpg
+image: https://photo20c.chenhua.net/photos/1910s/1918-redcross-station-3fc4d08d.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Demonstration_at_the_Red_Cross_Emergency_Ambulance_Station_in_Washington%2C_D.C.%2C_during_the_influenza_pandemic_of_1918_LCCN2016844533.jpg/960px-Demonstration_at_the_Red_Cross_Emergency_Ambulance_Station_in_Washington%2C_D.C.%2C_during_the_influenza_pandemic_of_1918_LCCN2016844533.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 1b2d3ed9baa8e7c322f518860250748eb179ad844bb4e4f20a0a75b1df48f0b7
 image_width: 960
@@ -80,6 +80,6 @@ note: |-
   一张 1918 年拍摄的官方档案照片：华盛顿特区红十字会急救救护车站点内的一次救护演示，玻璃干版底片，尺寸 4×5 英寸或更小。作者为国家照片公司，来源为美国国会图书馆，编号 LCCN2016844533，经维基共享资源开放，公有领域。1918 年流感大流行期间，红十字会救护站不仅是救治场所，也是培训与演练的中心——救护动作、器材摆放、人员编组都要反复练习，以便在疫情暴发时迅速投入。国家照片公司是当时华盛顿主要的商业摄影机构，他们的玻璃底片后来成为国会图书馆摄影收藏的重要部分。看这张照片先注意队列的整齐与器材的摆放——那不是混乱的现场，而是有组织的演示；再看背景中的站点设施，那是救护车站在城市防疫体系中的位置。
 ---
 
-![红十字救护站的一次演示](https://20century.chenhua.net/photos/1910s/1918-redcross-station-3fc4d08d.jpg)
+![红十字救护站的一次演示](https://photo20c.chenhua.net/photos/1910s/1918-redcross-station-3fc4d08d.jpg)
 
 一张 1918 年拍摄的官方档案照片：华盛顿特区红十字会急救救护车站点内的一次救护演示，玻璃干版底片，尺寸 4×5 英寸或更小。作者为国家照片公司，来源为美国国会图书馆，编号 LCCN2016844533，经维基共享资源开放，公有领域。1918 年流感大流行期间，红十字会救护站不仅是救治场所，也是培训与演练的中心——救护动作、器材摆放、人员编组都要反复练习，以便在疫情暴发时迅速投入。国家照片公司是当时华盛顿主要的商业摄影机构，他们的玻璃底片后来成为国会图书馆摄影收藏的重要部分。看这张照片先注意队列的整齐与器材的摆放——那不是混乱的现场，而是有组织的演示；再看背景中的站点设施，那是救护车站在城市防疫体系中的位置。

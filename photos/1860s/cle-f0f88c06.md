@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-f0f88c06-7d6b4d9f.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-f0f88c06-7d6b4d9f.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1996.242/1996.242_web.jpg
 image_sha256: 2b74121692291238c728a95a10bc0fb2c4be705bc843b1d1625f02c6834b8fc6
 image_width: 663
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找桥的结构：拱的数量、桥墩与水流的关系；再看两岸——1860 年代的法国乡村桥照片，往往藏着最具体的生活痕迹：道路、房屋、过河的人。
 ---
 
-![Pont-de-Buis, on the Doufine, France](https://19century.chenhua.net/photos/1860s/cle-f0f88c06-7d6b4d9f.jpg)
+![Pont-de-Buis, on the Doufine, France](https://photo19c.chenhua.net/photos/1860s/cle-f0f88c06-7d6b4d9f.jpg)
 
 一张约 1865 年的欧洲纪实照片：法国杜菲尼河（Doufine）畔的桥（Pont-de-Buis）。记录署名法国摄影家 Jules DuClos（1824–1879），现藏克利夫兰艺术博物馆（编号 1996.242），以 CC0 开放。
 

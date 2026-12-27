@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://20century.chenhua.net/photos/1910s/cle-f9ffbdab-eac4ff7a.jpg
+image: https://photo20c.chenhua.net/photos/1910s/cle-f9ffbdab-eac4ff7a.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2022.115/2022.115_web.jpg
 image_sha256: 6703bf1ca74ef383ebd2d2d8271b5b8493b8225f08b1f766d9a0f9a713141f72
 image_width: 710
@@ -72,7 +72,7 @@ note: |-
   来源为克利夫兰艺术博物馆开放数据，CC0 1.0。看这张照片先注意柔焦的用光与背景处理：Käsebier 的肖像是用摄影机画的——边缘的柔和与光影的层次，把她与硬调纪实摄影区分开来；注意人物姿态与视线的方向，那是肖像的心理刻画所在。
 ---
 
-![Portrait of Honoré Willsie Morrow](https://20century.chenhua.net/photos/1910s/cle-f9ffbdab-eac4ff7a.jpg)
+![Portrait of Honoré Willsie Morrow](https://photo20c.chenhua.net/photos/1910s/cle-f9ffbdab-eac4ff7a.jpg)
 
 一张约 1917 年的肖像照片：女作家 Honoré Willsie Morrow。记录署名 Gertrude Käsebier（1852–1934，美国画意摄影代表人物、摄影分离派核心成员），藏克利夫兰艺术博物馆（编号 2022.115），以 CC0 开放；源站著录未提供画面说明，此处依题名与工艺类别展开。
 

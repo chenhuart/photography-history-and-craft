@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-79a74e5d-bfca6cba.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-79a74e5d-bfca6cba.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.6.hh/2024.6.hh_web.jpg
 image_sha256: 20b12eb84fdfb8484ab659b50ae49f887f4fbb32c200b7bfdd4862a1c419bbbb
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先排座次：卡瓦纳里与西尔达尔斯的位置关系如何安排——外交群像的看点是「距离的政治」；再看服饰的对照：军装与地方首领的装束并置，是两种身份的图像语法。
 ---
 
-![Major Cavagnari C.S.I. and Sirdars](https://19century.chenhua.net/photos/1870s/cle-79a74e5d-bfca6cba.jpg)
+![Major Cavagnari C.S.I. and Sirdars](https://photo19c.chenhua.net/photos/1870s/cle-79a74e5d-bfca6cba.jpg)
 
 一张 1878–80 年间的蛋白印相照片：「Major Cavagnari C.S.I. and Sirdars」——卡瓦纳里少校（C.S.I. 勋衔）与西尔达尔斯们。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号 2024.6.hh，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 

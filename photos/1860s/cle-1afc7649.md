@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-1afc7649-508db725.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-1afc7649-508db725.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2022.58.32/2022.58.32_web.jpg
 image_sha256: c27d5175760338b4247eea9606b2c81d4f42e624d2db634af6b1721dde73de4a
 image_width: 900
@@ -71,7 +71,7 @@ note: |-
   补充：画面为彭纳的拉吉与他的儿子们，人物群像构成主体；观看时先找人物的排布，再看服饰细节——1860 年代印度的王族影像。
 ---
 
-![The Rajah and His Sons, Punnah](https://19century.chenhua.net/photos/1860s/cle-1afc7649-508db725.jpg)
+![The Rajah and His Sons, Punnah](https://photo19c.chenhua.net/photos/1860s/cle-1afc7649-508db725.jpg)
 
 一张 1865–68 年拍摄、1869–70 年出版的照片：《彭纳的拉吉与他的儿子们》。记录署名卢梭雷（Louis-Théophile Marie Rousselet），藏克利夫兰艺术博物馆（编号 2022.58.32），CC0 开放。源站未附著录描述，画面以题名为准。
 

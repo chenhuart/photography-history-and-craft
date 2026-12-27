@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-afd8f04d-f6a7f2fc.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-afd8f04d-f6a7f2fc.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Watermelon_market._Jerusalem._approximately_1900_to_1920._matpc.05613.jpg/960px-Watermelon_market._Jerusalem._approximately_1900_to_1920._matpc.05613.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: b339b0cec66d06f6cc585f81eea0287619700d26cf77b666116d0e1c1176918d
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   源站著录把它归入「服饰、人物等」类别，题名「西瓜市场」。American Colony 是 19 世纪末在耶路撒冷建立的宗教社团，其摄影部从 1890 年代起大量拍摄耶路撒冷街景，是圣地影像最重要的收藏之一。市场是城市生活最鲜活的切片：西瓜摊、行人、交易。看这张照片先找摊位与人物的分布，再注意服饰细节——世纪之交耶路撒冷的多元人群（阿拉伯、犹太、欧洲）在同一市场里交汇。American Colony 摄影部由社团成员经营，其照片在 20 世纪初大量出售给游客与出版机构，是耶路撒冷城市形象商业化的开端之一。这批照片的价值在于记录了圣地城市的市井日常。西瓜市场在耶路撒冷的夏季影像里反复出现，因为它是城市季节性的标志。American Colony 的照片后来被大量用于出版物与明信片，圣地影像的商业流通史与这批照片几乎同步。
 ---
 
-![Watermelon market. Jerusalem. approxim](https://20century.chenhua.net/photos/1900s/auto-afd8f04d-f6a7f2fc.jpg)
+![Watermelon market. Jerusalem. approxim](https://photo20c.chenhua.net/photos/1900s/auto-afd8f04d-f6a7f2fc.jpg)
 
 一张约 1900 至 1920 年间的纪实照片：耶路撒冷的西瓜市场。记录出自 American Colony（耶路撒冷）摄影部，美国国会图书馆藏，编号 matpc.05613，公有领域。
 

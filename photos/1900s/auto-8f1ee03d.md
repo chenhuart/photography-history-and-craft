@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-8f1ee03d-67666125.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-8f1ee03d-67666125.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/StateLibQld_1_54740_Family_portrait%2C_1900-1910.jpg/960px-StateLibQld_1_54740_Family_portrait%2C_1900-1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: be47fd19b667d28ac94ddf611312098a66200a7cdee3482bf8920f0146befd28
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张照片先找夫妇与三个孩子的排位，再看三顶同样的贝雷帽——家庭肖像的细节里，藏着照片之外的家庭故事。
 ---
 
-![StateLibQld 1 54740 Family portrait, 1](https://20century.chenhua.net/photos/1900s/auto-8f1ee03d-67666125.jpg)
+![StateLibQld 1 54740 Family portrait, 1](https://photo20c.chenhua.net/photos/1900s/auto-8f1ee03d-67666125.jpg)
 
 一张约 1900 至 1910 年代的家庭肖像：一对夫妇与三个幼年的孩子合影，三个孩子都戴着贝雷帽，出自澳大利亚昆士兰州立图书馆（State Library of Queensland）John Oxley Library 收藏，编号 StateLibQld 1 54740，经维基共享资源开放，公有领域。源站著录只给出人物关系与服饰特征，拍摄地点与作者不详。
 

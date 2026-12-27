@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-7aff57aa-08e79ea1.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-7aff57aa-08e79ea1.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.5.41/2024.5.41_web.jpg
 image_sha256: 0fb6404e8be2a55ab62f5f8ab7281b0fd4d9fed5014e4100e0ab0dc663a6e0cc
 image_width: 900
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找画面边缘的墙体与地面：那是庭院的边界，提示观看的位置；再看穹顶在局部构图里的体量——少了全景的衬托，建筑反而显得更近。
 ---
 
-![Agra. View of the Taj from a Corner in the Quadrangle](https://19century.chenhua.net/photos/1860s/cle-7aff57aa-08e79ea1.jpg)
+![Agra. View of the Taj from a Corner in the Quadrangle](https://photo19c.chenhua.net/photos/1860s/cle-7aff57aa-08e79ea1.jpg)
 
 一帧摄于 1863 至 1870 年间的阿格拉照片：《阿格拉。从庭院一角望泰姬陵》（View of the Taj from a Corner in the Quadrangle）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.41，以 CC0 开放。
 

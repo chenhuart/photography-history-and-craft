@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-1709d7af-f6605194.png
+image: https://photo20c.chenhua.net/photos/1940s/auto-1709d7af-f6605194.png
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/A_scene_of_Hamaguchi-machi%2C_Nagasaki_City_-_10_August_1945_-_Yamahata_Y%C5%8Dsuke.png/960px-A_scene_of_Hamaguchi-machi%2C_Nagasaki_City_-_10_August_1945_-_Yamahata_Y%C5%8Dsuke.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: e27b463ec75b56fc533522f87e8dfe8563d500b266253e405114afd5111911d5
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张照片先找损毁与残留的界线：哪些建筑塌了、哪些还立着——次日的长崎，毁灭与幸存并存于一帧。
 ---
 
-![A scene of Hamaguchi-machi, Nagasaki C](https://20century.chenhua.net/photos/1940s/auto-1709d7af-f6605194.png)
+![A scene of Hamaguchi-machi, Nagasaki C](https://photo20c.chenhua.net/photos/1940s/auto-1709d7af-f6605194.png)
 
 一张 1945 年 8 月 10 日的长崎纪实照片：长崎市滨口町（Hamaguchi-machi）的街景，房屋与街道在灾后的状态被逐一记录。记录署名山端庸介（Yamahata Yōsuke），源站著录引自岩波书店《日本の写真家 23 山端庸介》（1998 年 7 月 28 日，ISBN 4-00-008363-5），影像经维基共享资源开放，公有领域。
 

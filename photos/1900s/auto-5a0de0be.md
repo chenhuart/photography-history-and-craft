@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-5a0de0be-ed054c49.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-5a0de0be-ed054c49.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Seamen%27s_Hospital%2C_Mens_Ward%2C_Cardiff_%284641651%29.jpg/960px-Seamen%27s_Hospital%2C_Mens_Ward%2C_Cardiff_%284641651%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: a9931d6a3a6812b04b44efee7eb7f06a8e670874db2703547038af0b26ecba7c
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张照片先找病床的排列与窗的位置：世纪之交病房的采光与通风设计，是那个年代医学观念写在空间里的句子。
 ---
 
-![Seamen's Hospital, Mens Ward, Cardiff](https://20century.chenhua.net/photos/1900s/auto-5a0de0be-ed054c49.jpg)
+![Seamen's Hospital, Mens Ward, Cardiff](https://photo20c.chenhua.net/photos/1900s/auto-5a0de0be-ed054c49.jpg)
 
 一张 1905 年的黑白纪实照片：卡迪夫海员医院的男病房，出自马丁·里德利收藏（Martin Ridley Collection）——记录南威尔士城镇与乡村约 1900 至 1910 年的影像，英国国家图书馆藏，公有领域。源站著录给出系列背景，并提示可在英国国家图书馆目录中查看原图语境。
 

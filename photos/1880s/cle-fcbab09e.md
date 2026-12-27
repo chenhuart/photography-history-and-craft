@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1880s/cle-fcbab09e-6a7134f1.jpg
+image: https://photo19c.chenhua.net/photos/1880s/cle-fcbab09e-6a7134f1.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2016.542/2016.542_web.jpg
 image_sha256: 04db3062d9fce8fa73c60f789e1ea05f3746862e138349f5b8aeeb827d4e3c25
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找地平线上的地标：圣天使堡、古罗马遗迹与广场穹顶的排列，是辨认全景方向的路标；再看画面边缘有没有拼接缝或畸变——那会泄露它是接片还是单次广角。
 ---
 
-![Panorama dalla Cupola di S. Pietro, Rome](https://19century.chenhua.net/photos/1880s/cle-fcbab09e-6a7134f1.jpg)
+![Panorama dalla Cupola di S. Pietro, Rome](https://photo19c.chenhua.net/photos/1880s/cle-fcbab09e-6a7134f1.jpg)
 
 一张约 1885 至 95 年的照片：题名「从圣彼得大教堂穹顶俯瞰罗马全景」（Panorama dalla Cupola di S. Pietro, Rome），意大利罗马的穹顶全景影像。记录作者不详（源站未著录），现藏克利夫兰艺术博物馆，编号 2016.542，以 CC0 开放。
 

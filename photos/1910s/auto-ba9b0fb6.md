@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-ba9b0fb6-daf7798f.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-ba9b0fb6-daf7798f.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Red_cross_hospital%2C_Tokyo%2C_Japan_1910.jpg/960px-Red_cross_hospital%2C_Tokyo%2C_Japan_1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 69e5c89babf6c84c314eaa7b29152140696d4fb3e584ca2395263f777f273bf5
 image_width: 960
@@ -78,7 +78,7 @@ note: |-
   来源为维基共享资源，公有领域。看这张照片先注意建筑的形制与庭院布局：西式病院建筑与日式庭院环境的结合，正是明治日本『和魂洋才』在医疗设施上的体现——一张照片拍下了一个国家的自我更新，也拍下了它希望被看见的样子。
 ---
 
-![Red cross hospital, Tokyo, Japan 1910](https://20century.chenhua.net/photos/1910s/auto-ba9b0fb6-daf7798f.jpg)
+![Red cross hospital, Tokyo, Japan 1910](https://photo20c.chenhua.net/photos/1910s/auto-ba9b0fb6-daf7798f.jpg)
 
 一张 1910 年的纪实照片：东京日本赤十字病院。记录署名望月小太郎，刊于 1910 年伦敦英日博览会纪念册《Japan to-day》，东京『The Liberal news agency』发行，经维基共享资源开放，公有领域。
 

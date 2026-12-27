@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-8d03bc71-4f1a792c.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-8d03bc71-4f1a792c.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Two_officials_of_the_New_York_City_Tenement_House_Department_inspect_a_cluttered_basement_living_room%2C_ca._1900_-_NARA_-_535469.jpg/960px-Two_officials_of_the_New_York_City_Tenement_House_Department_inspect_a_cluttered_basement_living_room%2C_ca._1900_-_NARA_-_535469.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: d6306f283a69b7b6e8f435d8a52efe9f9f1af2dbe5caf0719889f7dbd7208081
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先找两名官员与室内杂物的空间关系，再想「检查」这个动作——照片不是为居住者拍的，是为制度拍的照片。
 ---
 
-![Two officials of the New York City Ten](https://20century.chenhua.net/photos/1900s/auto-8d03bc71-4f1a792c.jpg)
+![Two officials of the New York City Ten](https://photo20c.chenhua.net/photos/1900s/auto-8d03bc71-4f1a792c.jpg)
 
 一张约 1900 年的纪实照片：纽约市公寓住房局（Tenement House Department）的两名官员检查一间杂乱的地下室起居室，出自美国国家档案馆（NARA）藏，编号 535469，作者不详，图像经维基共享资源开放，公有领域。
 

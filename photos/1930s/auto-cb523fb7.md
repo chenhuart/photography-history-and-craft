@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-cb523fb7-7f9a9ad1.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-cb523fb7-7f9a9ad1.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Horacio_Coppola_-_Buenos_Aires_1936_-_Florida_2.jpg/960px-Horacio_Coppola_-_Buenos_Aires_1936_-_Florida_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 5fb3104330d31b9845ee799990476d3137ad676d2a52563f6267c8b7a131e85a
 image_width: 960
@@ -87,7 +87,7 @@ note: |-
   看这张照片先找连续的遮阳篷与店面——商业步行街的景观；一张照片里的街，是南美城市商业史的切片，连档案的矛盾都诚实保留。
 ---
 
-![Horacio Coppola - Buenos Aires 1936 - Florida 2](https://20century.chenhua.net/photos/1930s/auto-cb523fb7-7f9a9ad1.jpg)
+![Horacio Coppola - Buenos Aires 1936 - Florida 2](https://photo20c.chenhua.net/photos/1930s/auto-cb523fb7-7f9a9ad1.jpg)
 
 一张 1936 年的布宜诺斯艾利斯街景照片：Florida 街的遮阳篷（Marquesinas sobre la calle Florida）。摄影出自 Horacio Coppola；源站说明：按原始档案名称，影像应为 Corrientes 街 900 号段，但该路段的拓宽工程在 1936 年前已完成，故存疑；画面左侧为 Florida 240 号 Lutz Ferrando 钟表眼镜店。影像出自《Buenos Aires 1936》摄影集。经维基共享资源开放，公有领域。
 

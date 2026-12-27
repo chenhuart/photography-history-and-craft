@@ -69,7 +69,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1960s/auto-1d4846df-20097905.jpg
+image: https://photo20c.chenhua.net/photos/1960s/auto-1d4846df-20097905.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Photograph_of_Ham_the_Chimpanzee_Reaching_for_an_Apple_after_Landing_Safely_inside_a_Mercury_Capsule_-_DPLA_-_2cf63f2c1265b620e70073f454aaac24.jpg/960px-Photograph_of_Ham_the_Chimpanzee_Reaching_for_an_Apple_after_Landing_Safely_inside_a_Mercury_Capsule_-_DPLA_-_2cf63f2c1265b620e70073f454aaac24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 7845cc01bd60d839b7ac5067c9d5a943dea61d0b722e9c963986947a631d2ab6
 image_width: 960
@@ -87,7 +87,7 @@ note: |-
   看这张照片先看猩猩与苹果：汉姆伸手的位置、座椅与舱内的状态——一块苹果，就是载人航天第一程的庆功；递出苹果的手属于回收舰的机组。
 ---
 
-![Photograph of Ham the Chimpanzee Reach](https://20century.chenhua.net/photos/1960s/auto-1d4846df-20097905.jpg)
+![Photograph of Ham the Chimpanzee Reach](https://photo20c.chenhua.net/photos/1960s/auto-1d4846df-20097905.jpg)
 
 一张 1961 年的纪实照片：黑猩猩汉姆（Ham）在安全溅落后，从「水星」飞船座椅上伸手去拿一块苹果——这是它 1961 年 1 月 31 日乘水星飞船、由红石火箭从卡纳维拉尔角发射、飞行 430 英里之后的第一份食物，递苹果的是 USS Donner 回收舰上的机组人员。记录出自美国参议院航空航天科学委员会档案（DPLA 编号 2cf63f2c），经维基共享资源开放，公有领域。
 

@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-ef6fd6e8-2ab4e3ca.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-ef6fd6e8-2ab4e3ca.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.6.x/2024.6.x_web.jpg
 image_sha256: 27cd8fabc41a3cc0b09aad17cffcce16b8dafc928195b89dec5b375d615e1cbb
 image_width: 900
@@ -76,7 +76,7 @@ note: |-
   看这张照片先找城墙、河湾与屋顶的天际线，再看画面里有没有船只与集市——三角洲城市的轮廓，多半在水与城的交界上。
 ---
 
-![General View of Dakka](https://19century.chenhua.net/photos/1870s/cle-ef6fd6e8-2ab4e3ca.jpg)
+![General View of Dakka](https://photo19c.chenhua.net/photos/1870s/cle-ef6fd6e8-2ab4e3ca.jpg)
 
 一张 1878 至 1880 年的蛋白印相照片，题名《General View of Dakka》（达卡全景），记录署名 John Burke；来源为克利夫兰艺术博物馆（馆藏编号 2024.6.x），CC0 1.0 开放。
 

@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-c6d67f90-4f58e854.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-c6d67f90-4f58e854.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Soldiers_in_San_Francisco_1906_ruins_DA-SN-03-00962.JPEG/960px-Soldiers_in_San_Francisco_1906_ruins_DA-SN-03-00962.JPEG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: a0be9c6fdf9885f37457f9b5791155b7bb598b27f210a4b5b0e470d4dfa482d4
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   源站著录交代了画面：来自 Presidio（普雷西迪奥）的士兵站在倒塌建筑的废墟中，背景右侧是带圆顶的 Hall of Records（档案大厦）。1906 年 4 月 18 日凌晨 5:15，里氏 8.25 级地震袭击旧金山，随后的火灾烧毁城市三天，约 490 个街区被毁。军队是最早进入废墟的组织之一，军方影像记录了秩序的重建。看这张照片先注意士兵与废墟的关系，再找背景圆顶建筑的位置——地标建筑在灾难影像里是空间坐标。Presidio 士兵是最早进入旧金山废墟的秩序力量之一，军方影像因此承担了记录与稳定民心的双重功能。背景里的档案大厦圆顶在废墟中仍然可辨，是灾难影像里罕见的地标锚点。军方影像的另一重价值在于时间戳：Presidio 士兵进驻废墟的日期可以被精确锚定，让这张照片成为灾难时间轴上的一个节点。 soldiers 与圆顶地标同框，空间关系因此可以反推拍摄位置。
 ---
 
-![Soldiers in San Francisco 1906 ruins D](https://20century.chenhua.net/photos/1900s/auto-c6d67f90-4f58e854.jpg)
+![Soldiers in San Francisco 1906 ruins D](https://photo20c.chenhua.net/photos/1900s/auto-c6d67f90-4f58e854.jpg)
 
 一张 1906 年的纪实照片：旧金山地震废墟中的士兵。记录出自美国国防部，编号 DA-SN-03-00962，经维基共享资源开放，公有领域。
 

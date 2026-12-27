@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1950s/auto-f43b787e-64dd2b90.jpg
+image: https://photo20c.chenhua.net/photos/1950s/auto-f43b787e-64dd2b90.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Ernestine_Anderson_singing_at_Fort_Lawton_service_club%2C_February_14%2C_1950_-_DPLA_-_0a87fdfd90ebb44edd835db26cefd2b5.jpg/960px-Ernestine_Anderson_singing_at_Fort_Lawton_service_club%2C_February_14%2C_1950_-_DPLA_-_0a87fdfd90ebb44edd835db26cefd2b5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: e03b53eab849e4b84b6081c10037294cfcd45b4c6b2261d1b430ea9388aa63dd
 image_width: 960
@@ -88,7 +88,7 @@ note: |-
   看这张照片先看舞台：歌手的位置、俱乐部的陈设——一场 1950 年的军营演出，就是战后美军娱乐生活的切片；劳特顿堡后来成为西雅图的公园，俱乐部早已不在；情人节日期由档案清单注明，演出属于陆军慰问体系，军营俱乐部是驻军的客厅。
 ---
 
-![Ernestine Anderson singing at Fort Law](https://20century.chenhua.net/photos/1950s/auto-f43b787e-64dd2b90.jpg)
+![Ernestine Anderson singing at Fort Law](https://photo20c.chenhua.net/photos/1950s/auto-f43b787e-64dd2b90.jpg)
 
 一张 1950 年 2 月 14 日的纪实照片：歌手欧内斯廷·安德森（Ernestine Anderson）在华盛顿州劳特顿堡（Fort Lawton）的士兵俱乐部（Service Club No. 2）演唱。记录署名美国陆军，摄影师为陆军中士威廉·L·洛根（Sgt William L. Logan），编号 9779-123-3/AM，影像由数字公共图书馆（DPLA）转出，经维基共享资源开放，公有领域。
 

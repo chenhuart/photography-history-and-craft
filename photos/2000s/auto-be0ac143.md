@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://21century.chenhua.net/photos/2000s/auto-be0ac143-508c925d.jpg
+image: https://photo21c.chenhua.net/photos/2000s/auto-be0ac143-508c925d.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Atlantis_seen_over_the_Mediterranean_Sea%2C_near_the_Algerian_coast.jpeg/960px-Atlantis_seen_over_the_Mediterranean_Sea%2C_near_the_Algerian_coast.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: e85e656ed4841f17eab017e22e1ab55fb3330f88d473de39535ea0d0ba0df235
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   看这帧影像先找飞船与空间站的距离差：一帧照片里同时缩小两个物体——告别是被拍下来的。
 ---
 
-![Atlantis seen over the Mediterranean S](https://21century.chenhua.net/photos/2000s/auto-be0ac143-508c925d.jpg)
+![Atlantis seen over the Mediterranean S](https://photo21c.chenhua.net/photos/2000s/auto-be0ac143-508c925d.jpg)
 
 一帧 2009 年的航天影像：在第 21 期长期考察乘组从国际空间站拍摄的影像中，「亚特兰蒂斯号」航天飞机出现在阿尔及利亚海岸（斯基克达市）附近的地中海上空，源站著录写明两器分离发生在中部时间凌晨 3 时 53 分，记录署名 NASA，公有领域。
 

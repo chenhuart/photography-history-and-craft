@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-a7ed8682-d608c3d5.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-a7ed8682-d608c3d5.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Broke%2C_baby_sick%2C_and_car_trouble%21_-_Dorothea_Langes_photo_of_a_Missouri_family_of_five_in_the_vicinity_of_Tracy%2C_California.jpg/960px-Broke%2C_baby_sick%2C_and_car_trouble%21_-_Dorothea_Langes_photo_of_a_Missouri_family_of_five_in_the_vicinity_of_Tracy%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: c8323a1afc80573280e3f817968efb76194d89e6ecc3d8db5cb518dca1aa27d7
 image_width: 960
@@ -90,7 +90,7 @@ note: |-
   看这张照片先找家庭与卡车的关系——逃荒者的全部家当；一张照片里的家庭，是迁徙史的单元，图注的力量在于它把无名者写成了人。
 ---
 
-![Broke, baby sick, and car trouble! - D](https://20century.chenhua.net/photos/1930s/auto-a7ed8682-d608c3d5.jpg)
+![Broke, baby sick, and car trouble! - D](https://photo20c.chenhua.net/photos/1930s/auto-a7ed8682-d608c3d5.jpg)
 
 一张 1937 年的纪实照片：加州 Tracy 附近的密苏里州五口之家。摄影出自 Dorothea Lange；源站著录：这个来自密苏里州的家庭离干旱区只有七个月路程，位于加州 99 号公路旁；美国国会图书馆的描述是「破产了，孩子病了，车也坏了！」（Broke, baby sick, and car trouble!）；卡车前部可见的路牌证实了国会图书馆版本的准确性。影像经维基共享资源开放，公有领域。
 

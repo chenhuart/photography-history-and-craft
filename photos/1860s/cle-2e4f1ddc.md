@@ -56,7 +56,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-2e4f1ddc-5492b0ce.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-2e4f1ddc-5492b0ce.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.5.14/2024.5.14_web.jpg
 image_sha256: b7787c325be395c5a826883bc683f13d46d4b07e0a9a9a8e4555cdf2440e9c26
 image_width: 727
@@ -77,7 +77,7 @@ note: |-
   补充：画面为希里湖泰姬湖与集会厅，湖泊与建筑构成主体；观看时先找湖泊的走向，再看集会厅的位置。
 ---
 
-![Hyree Lake. Hill Station in the Himmalayahs. View of the Taj Lake with Assembly Rooms, Lhutse](https://19century.chenhua.net/photos/1860s/cle-2e4f1ddc-5492b0ce.jpg)
+![Hyree Lake. Hill Station in the Himmalayahs. View of the Taj Lake with Assembly Rooms, Lhutse](https://photo19c.chenhua.net/photos/1860s/cle-2e4f1ddc-5492b0ce.jpg)
 
 一张 1863–70 年间的照片：《希里湖：喜马拉雅山地疗养地，泰姬湖与集会厅景观》。记录署名塞缪尔·博恩（Samuel Bourne，1834–1912），藏克利夫兰艺术博物馆（编号 2024.5.14），CC0 开放。源站未附著录描述，画面以题名为准。
 

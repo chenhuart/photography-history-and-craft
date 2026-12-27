@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://20century.chenhua.net/photos/1910s/commons-1912-titanic-b33c2b16.png
+image: https://photo20c.chenhua.net/photos/1910s/commons-1912-titanic-b33c2b16.png
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Titanic_departing_Southampton.png/960px-Titanic_departing_Southampton.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 5f4dcd2767c8be002ff9d2c193aaff235d7a108ec11fde17af884128d7cbe73b
 image_width: 960
@@ -76,7 +76,7 @@ note: |-
   来源为维基共享资源，公有领域。看这张照片先注意船与码头的比例：庞大船体在画面中的压迫感，是那个时代对『不可沉没之船』的集体想象；今天再看，这种平常反而成了最沉重的部分——注意画面里的每个人，他们都不知道四天后的结局。
 ---
 
-![泰坦尼克号驶离南安普敦](https://20century.chenhua.net/photos/1910s/commons-1912-titanic-b33c2b16.png)
+![泰坦尼克号驶离南安普敦](https://photo20c.chenhua.net/photos/1910s/commons-1912-titanic-b33c2b16.png)
 
 一张 1912 年 4 月 10 日的纪实照片：泰坦尼克号驶离南安普敦。记录未署作者，经维基共享资源开放，公有领域；源站著录极简，只作『Titanic departing Southampton』。
 

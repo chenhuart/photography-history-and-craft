@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-f8a0f432-3e4c4059.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-f8a0f432-3e4c4059.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/062_glass_plate_photograph_by_Sven_Gustaf_Hellstr%C3%B6m.jpg/960px-062_glass_plate_photograph_by_Sven_Gustaf_Hellstr%C3%B6m.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: beb24ac7aad64d7fae2c2ecd95da1884652d3c65a85301da0bf41477d750bc23
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   来源为维基共享资源，公有领域。看这张照片先按著录的人物顺序找位置：每个名字对应一个身体，照片的观看从这里开始最可靠——档案著录让无名者的聚会重新有了名字；注意楼梯上方身份不明男子的位置，那是著录留下的悬案。
 ---
 
-![062 glass plate photograph by Sven Gus](https://20century.chenhua.net/photos/1910s/auto-f8a0f432-3e4c4059.jpg)
+![062 glass plate photograph by Sven Gus](https://photo20c.chenhua.net/photos/1910s/auto-f8a0f432-3e4c4059.jpg)
 
 一张 1917 年 5 月 28 日的玻璃底片照片：瑞典马尔默 Villa Viking 花园中的聚会，人物包括 Märta Bergvall（摄影师 Hellström 的未婚妻）、Gustaf Lindahl（Doris Pettersson 的未婚夫）、楼梯上方一位身份不明的男子与 Gösta Pettersson（后改名 Hedander）。记录署名 Sven Gustaf Hellström，9×12 厘米玻璃底片，经维基共享资源开放，公有领域。
 

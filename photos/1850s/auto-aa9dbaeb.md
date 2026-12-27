@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1850s/auto-aa9dbaeb-e1d361a9.jpg
+image: https://photo19c.chenhua.net/photos/1850s/auto-aa9dbaeb-e1d361a9.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Toegangspoort_tot_de_Taj_Mahal_in_Agra_Agra-exterior_of_Entrancegate_to_Taj-Mahal_%28titel_op_object%29%2C_RP-F-F02435.jpg/960px-Toegangspoort_tot_de_Taj_Mahal_in_Agra_Agra-exterior_of_Entrancegate_to_Taj-Mahal_%28titel_op_object%29%2C_RP-F-F02435.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 9afa81969f9f57da991f0c60ea3eca6d8b0b35d1d87fde7ea9f3ff0bd255575d
 image_width: 960
@@ -86,7 +86,7 @@ note: |-
   看这张照片先找大门与远处穹顶的对位：门框是「画框」，穹顶是「画心」——一张照片把建筑序列压缩成单帧，看时不妨把这条中轴线在心里走一遍；入口大门在 19 世纪的图像里反复出现，因为它就是泰姬陵的「封面」。
 ---
 
-![Toegangspoort tot de Taj Mahal in Agra](https://19century.chenhua.net/photos/1850s/auto-aa9dbaeb-e1d361a9.jpg)
+![Toegangspoort tot de Taj Mahal in Agra](https://photo19c.chenhua.net/photos/1850s/auto-aa9dbaeb-e1d361a9.jpg)
 
 一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名「Toegangspoort tot de Taj Mahal in Agra」——泰姬陵的入口大门。作者不详，拍摄地点未著录，荷兰国家博物馆藏（编号 RP-F-F02435），经维基共享资源开放，CC0；载体为蛋白印相，纸与卡纸装裱。
 

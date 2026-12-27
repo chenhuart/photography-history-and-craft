@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-d5b9bac4-86f00c9c.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-d5b9bac4-86f00c9c.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2022.16/2022.16_web.jpg
 image_sha256: 8da2a52e822644626163e5884adedd9a12c5f73395775a5bc6cf2fd4497328cf
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找建筑与天空的关系：纪念性建筑的照片多取仰角或正面平视，强调体量；再看周围有没有人流与车流——城市的活力就藏在纪念碑的脚下。
 ---
 
-![Arc de Triomphe de l'Etoile, Paris](https://19century.chenhua.net/photos/1860s/cle-d5b9bac4-86f00c9c.jpg)
+![Arc de Triomphe de l'Etoile, Paris](https://photo19c.chenhua.net/photos/1860s/cle-d5b9bac4-86f00c9c.jpg)
 
 一张约 1860 年代的欧洲纪实照片：巴黎凯旋门的影像。记录署名法国摄影家 Édouard Baldus（1813–1889），现藏克利夫兰艺术博物馆（编号 2022.16），以 CC0 开放。
 

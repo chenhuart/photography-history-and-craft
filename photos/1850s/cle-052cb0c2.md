@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-052cb0c2-135125a5.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-052cb0c2-135125a5.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1987.54/1987.54_web.jpg
 image_sha256: b408e5116ae17ea2a710436e94a57e17259a0601ee14cf306c2d6acce84ab834
 image_width: 1165
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找光的方向与天空的层次：一张 1856 年的「阳光效果」照片，看的是曝光技术与构图眼光的合力——光在 19 世纪中叶的摄影师眼里，就是主角；Le Gray 的海景与天空实验，让这张诺曼底的照片成了他的另一面。看这张照片先找光的方向与天空的层次：一张 1856 年的「阳光效果」照片，看的是曝光技术与构图眼光的合力——光在 19 世纪中叶的摄影师眼里，就是主角；Le Gray 的海景与天空实验，让这张诺曼底的照片成了他的另一面。
 ---
 
-![An Effect of the Sun, Normandy](https://19century.chenhua.net/photos/1850s/cle-052cb0c2-135125a5.jpg)
+![An Effect of the Sun, Normandy](https://photo19c.chenhua.net/photos/1850s/cle-052cb0c2-135125a5.jpg)
 
 一张约 1856 年的照片，源站题名「An Effect of the Sun, Normandy」——诺曼底的阳光效果。记录署名 Gustave Le Gray（法国，1820–1884），现藏克利夫兰艺术博物馆（编号 1987.54），CC0 开放。
 

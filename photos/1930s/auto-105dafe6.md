@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-105dafe6-cc3271eb.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-105dafe6-cc3271eb.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Burning_Hindenburg_wreckage_1937.jpg/960px-Burning_Hindenburg_wreckage_1937.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 470edc240c4781a91a4cd9c992f8ef13ebd9d7d7d1ac4f76edf1dce1cb6d3824
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   看这张照片先找前景的军官——燃烧的飞艇与倒地的人，一远一近构成灾难的完整叙事；一张照片里的两个主体，是宏大与个体的并置。
 ---
 
-![Burning Hindenburg wreckage 1937](https://20century.chenhua.net/photos/1930s/auto-105dafe6-cc3271eb.jpg)
+![Burning Hindenburg wreckage 1937](https://photo20c.chenhua.net/photos/1930s/auto-105dafe6-cc3271eb.jpg)
 
 一张 1937 年 5 月 6 日的新闻照片：兴登堡号燃烧残骸。摄影出自 Wide World Photos；源站著录：飞艇残骸在新泽西州莱克赫斯特燃烧，前景地面上躺着一名看似艇上军官的男子。影像经维基共享资源开放，公有领域。
 

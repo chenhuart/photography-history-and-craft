@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-b65d5a09-e3e6e6b9.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-b65d5a09-e3e6e6b9.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1986.171/1986.171_web.jpg
 image_sha256: 3db0f49db9f3ede2c24c427af9943328b22dd83f7414f8b0961d463f183254b8
 image_width: 1197
@@ -76,7 +76,7 @@ note: |-
   看这张照片先找船身的弧线、船夫与桨，再留意水面与建筑的倒影——贡多拉题材的味道，多半在水光与拱门的组合里。19 世纪末的威尼斯影像多由本地照相馆与旅行摄影者制作，供访客带走这座城市的记忆。
 ---
 
-![Untitled (Venetian Gondola)](https://19century.chenhua.net/photos/1870s/cle-b65d5a09-e3e6e6b9.jpg)
+![Untitled (Venetian Gondola)](https://photo19c.chenhua.net/photos/1870s/cle-b65d5a09-e3e6e6b9.jpg)
 
 一张约 19 世纪末的摄影影像，馆藏题名为《Untitled (Venetian Gondola)》（无题，威尼斯贡多拉），作者不详，现藏克利夫兰艺术博物馆（馆藏编号 1986.171），CC0 1.0 开放。
 

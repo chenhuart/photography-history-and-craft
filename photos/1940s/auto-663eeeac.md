@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-663eeeac-eda21995.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-663eeeac-eda21995.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/9/9b/THE_LONDON_BLITZ%2C_1940_HU112275.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: 64b054fdc1fb899d403b5865fbe7c60ebe786fc718870dc760af522d78571d7a
 image_width: 770
@@ -80,7 +80,7 @@ note: |-
   看这张照片先看损毁的层次：塌落的屋顶、烧焦的立面、还完好的部分——一处伦敦广场的伤口，就是整座城市战时处境的缩影，广场的砖石记得 1940 年的火，损毁是动员的证词——广场的砖石记得 1940 年的火。
 ---
 
-![THE LONDON BLITZ, 1940 HU112275](https://20century.chenhua.net/photos/1940s/auto-663eeeac-eda21995.jpg)
+![THE LONDON BLITZ, 1940 HU112275](https://photo20c.chenhua.net/photos/1940s/auto-663eeeac-eda21995.jpg)
 
 一张 1940 年的伦敦纪实照片：塞西尔·比顿（Cecil Beaton）拍摄的布卢姆斯伯里广场（Bloomsbury Square）轰炸损毁场景，帝国战争博物馆藏有这张照片的印相（编号 HU 112275），经维基共享资源开放，公有领域。
 

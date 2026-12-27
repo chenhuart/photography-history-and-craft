@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-6769fa6c-0f4e2952.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-6769fa6c-0f4e2952.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Ingang_van_Hotel_des_Indes_in_Batavia%2C_RP-F-F01149-FZ.jpg/960px-Ingang_van_Hotel_des_Indes_in_Batavia%2C_RP-F-F01149-FZ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 2001455c391a5dee47bd865861bdaf196d8b316c4fed926433bf221b18bbcee6
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先找入口的门廊与招牌：殖民城市的酒店门面，就是它接待谁、如何接待的全部声明。
 ---
 
-![Ingang van Hotel des Indes in Batavia, RP-F-F01149-FZ](https://20century.chenhua.net/photos/1900s/auto-6769fa6c-0f4e2952.jpg)
+![Ingang van Hotel des Indes in Batavia, RP-F-F01149-FZ](https://photo20c.chenhua.net/photos/1900s/auto-6769fa6c-0f4e2952.jpg)
 
 一张约 1900 年的黑白纪实照片：荷属东印度（今印度尼西亚）巴达维亚（Batavia，今雅加达）印度酒店（Hotel des Indes）的入口，编号 RP-F-F01149-FZ，作者不详（源站著录「fotograaf: anoniem」），出自阿姆斯特丹国家图书馆收藏，CC0 开放。源站著录写明：这张照片属于一本旅行相册，收录苏门答腊与爪哇的活动与名胜，以及往返荷属东印度的行程。
 

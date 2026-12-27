@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-afcb74e4-bdb4e8d5.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-afcb74e4-bdb4e8d5.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Charles_Proteus_Steinmetz_by_an_unidentified_artist%2C_c._1920%2C_gelatin_silver_print%2C_from_the_National_Portrait_Gallery_-_NPG-NPG_95_88Steinmetz-000001.jpg/960px-Charles_Proteus_Steinmetz_by_an_unidentified_artist%2C_c._1920%2C_gelatin_silver_print%2C_from_the_National_Portrait_Gallery_-_NPG-NPG_95_88Steinmetz-000001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: cc82b96ebb53bd61935e3710a51d50338f7738455028dc067740f7d19fcaba7f
 image_width: 960
@@ -88,7 +88,7 @@ note: |-
   看这张照片先看人物的姿态与面部——眼镜、西装与沉静的表情，是「科学家」这一公共形象的定型样本；照片不解释成就，但它定义了成就应有的样子。
 ---
 
-![Charles Proteus Steinmetz by an uniden](https://20century.chenhua.net/photos/1920s/auto-afcb74e4-bdb4e8d5.jpg)
+![Charles Proteus Steinmetz by an uniden](https://photo20c.chenhua.net/photos/1920s/auto-afcb74e4-bdb4e8d5.jpg)
 
 一张约 1920 年的银盐肖像照片：电气工程师 Charles Proteus Steinmetz，作者不详。影像藏于美国国家肖像画廊（编号 NPG-NPG 95 88），该馆以 CC0 释出此数字影像，经维基共享资源开放。
 

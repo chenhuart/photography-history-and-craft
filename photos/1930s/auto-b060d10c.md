@@ -63,7 +63,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1930s/auto-b060d10c-a0419630.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-b060d10c-a0419630.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/PBY-1_Catalinas_of_VP-9_over_the_Golden_Gate_Bridge_in_May_1937.jpg/1920px-PBY-1_Catalinas_of_VP-9_over_the_Golden_Gate_Bridge_in_May_1937.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: ca36533090d9c990bbbeb3dff8f578ae9c3250095b72c256ddf61e2e021cb926
 image_width: 1600
@@ -83,7 +83,7 @@ note: |-
   看这张照片先找飞机编队与桥体的构图——飞越地标的仪式感；一张照片里的编队，是海军航空的力量展示，也是大桥开通的庆典注脚。
 ---
 
-![PBY-1 Catalinas of VP-9 over the Golden Gate Bridge in May 1937](https://20century.chenhua.net/photos/1930s/auto-b060d10c-a0419630.jpg)
+![PBY-1 Catalinas of VP-9 over the Golden Gate Bridge in May 1937](https://photo20c.chenhua.net/photos/1930s/auto-b060d10c-a0419630.jpg)
 
 一张 1937 年 5 月的美国海军纪实照片：第 9 巡逻中队（VP-9）的 PBY-1 Catalina 水上飞机编队飞越金门大桥南端。源站著录：另有两个三机编队在远处；注意桥面交通稀少。影像出自美国海军体系。经维基共享资源开放，公有领域。
 

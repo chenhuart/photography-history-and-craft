@@ -69,7 +69,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1960s/auto-f1e9cf1c-1ae840de.jpg
+image: https://photo20c.chenhua.net/photos/1960s/auto-f1e9cf1c-1ae840de.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/David_Ben-Gurion_dressed_in_Burmese_national_costume_during_his_visit_to_Burma._D684-059.jpg/960px-David_Ben-Gurion_dressed_in_Burmese_national_costume_during_his_visit_to_Burma._D684-059.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 120bdb64c39bff69640f0555f573f1c947d3e3a40f6ed6e6b8fb264bc01f5e6a
 image_width: 960
@@ -87,7 +87,7 @@ note: |-
   看这张照片先注意服装：一位中东欧出身、以西装形象示人的政治人物，换上了东南亚的筒裙式民族服装——衣服先说明了此行的姿态，再说明人物是谁。
 ---
 
-![David Ben-Gurion dressed in Burmese na](https://20century.chenhua.net/photos/1960s/auto-f1e9cf1c-1ae840de.jpg)
+![David Ben-Gurion dressed in Burmese na](https://photo20c.chenhua.net/photos/1960s/auto-f1e9cf1c-1ae840de.jpg)
 
 一张 1961 年的纪实照片：以色列总理本-古里安在访问缅甸期间身着缅甸民族服装，源站著录记为他在缅甸总理吴努邀请下访问仰光期间的留影。记录署名 Paul Goldman，来源维基共享资源，出自以色列政府新闻处国家摄影集（编号 D684-059），公有领域。
 

@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-cfd9f08e-f4cd4202.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-cfd9f08e-f4cd4202.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Dobbs_Ferry_station_1920_postcard.jpg/960px-Dobbs_Ferry_station_1920_postcard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: ddf324dadc27c8973ed1d388fe4412d8b65b0cfb935c5b3d5c04814c3a6d2ecf
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这张明信片先看版式：图像、题字与留白的排布，是二十年代社交通信的日用品设计；一张小卡片，承载的是地方的自我形象工程。
 ---
 
-![Dobbs Ferry station 1920 postcard](https://20century.chenhua.net/photos/1920s/auto-cfd9f08e-f4cd4202.jpg)
+![Dobbs Ferry station 1920 postcard](https://photo20c.chenhua.net/photos/1920s/auto-cfd9f08e-f4cd4202.jpg)
 
 一张约 1920 年的明信片：多布斯费里（Dobbs Ferry）火车站，背面邮戳为 1920 年。原件为「前分式背面」（divided back）早期明信片，影像经扫描自 eBay 拍卖而进入流通，记录未署名，约 1920 年，经维基共享资源开放，公有领域。
 

@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-fb56b9d4-91a5e0ea.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-fb56b9d4-91a5e0ea.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Several_people_stroll_by_the_Dance_Hall_on_the_Amusement_Pier_at_Venice_Beach%2C_ca.1900-1920.jpg/960px-Several_people_stroll_by_the_Dance_Hall_on_the_Amusement_Pier_at_Venice_Beach%2C_ca.1900-1920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 8e5665125a1391513275f0d8e98f138978c3a281cf3fbf32604307d45ade4281
 image_width: 960
@@ -87,7 +87,7 @@ note: |-
   看这张照片先找舞厅招牌：背面手写的「Dance Hall / Venice」就是它的身份证据；再看码头与海的关系——娱乐码头的空间逻辑。
 ---
 
-![Several people stroll by the Dance Hal](https://20century.chenhua.net/photos/1900s/auto-fb56b9d4-91a5e0ea.jpg)
+![Several people stroll by the Dance Hal](https://photo20c.chenhua.net/photos/1900s/auto-fb56b9d4-91a5e0ea.jpg)
 
 一张约 1900 至 1920 年的纪实照片：洛杉矶威尼斯海滩（Venice Beach）娱乐码头上的舞厅（Dance Hall），几位行人从舞厅旁走过。记录作者不详，来源维基共享资源，公有领域，藏于南加州大学数字图书馆；源站著录注明：照片背面有手写注记「Dance Hall / Venice」，画面为洛杉矶街道景观。
 

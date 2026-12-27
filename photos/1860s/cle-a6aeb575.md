@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-a6aeb575-4b04c329.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-a6aeb575-4b04c329.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2012.438/2012.438_web.jpg
 image_sha256: 67a7d3a2b8da5e601cc973cbf58b558bbf7526103be2c2c9837d4efb387f9396
 image_width: 1199
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找立面的双层结构与顶部雕像的排列：巴洛克立面的节奏感；再看广场的空旷与教堂的体量对比——城市广场如何放大一座教堂的威严。
 ---
 
-![St. Jean de Lateran, Rome](https://19century.chenhua.net/photos/1860s/cle-a6aeb575-4b04c329.jpg)
+![St. Jean de Lateran, Rome](https://photo19c.chenhua.net/photos/1860s/cle-a6aeb575-4b04c329.jpg)
 
 一帧约 1860 年的罗马建筑照片：拉特朗的圣若望大殿（St. Jean de Lateran, Rome）。记录署名托马索·库乔尼（Tommaso Cuccioni，意大利人）——19 世纪罗马的摄影师，以古城与教堂影像见长。现藏克利夫兰艺术博物馆，馆藏编号 2012.438，以 CC0 开放。
 

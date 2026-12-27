@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-bbdbb458-8ebcd45a.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-bbdbb458-8ebcd45a.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/San_Francisco_in_ruins_from_Lawrence_Captive_Airship%2C_1906_edit3.jpg/960px-San_Francisco_in_ruins_from_Lawrence_Captive_Airship%2C_1906_edit3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: ce2e1415e2006b850bec4c6459f3b6fbfa0b0c3fcbac3052c3ca54b785e463aa
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   源站著录交代了视角：从 Lawrence Captive Airship 上拍摄——1906 年地震后，摄影师乘坐系留气球升空拍摄城市损毁全貌。这类航拍影像在 1906 年是新技术的应用：气球升空，废墟尽收眼底。看这张照片先注意画面的俯瞰视角与烟雾分布，再找街道网格的轮廓——只有从空中才能读出火灾过境的完整路径。系留气球航拍在 1906 年是冒险的技术：摄影师乘气球升空，在废墟上方完成拍摄。这类影像与地面街景互为补充——只有俯瞰才能读出火灾过境的完整路径与街区尺度。俯瞰视角在灾难影像里是稀缺的：只有气球、风筝或高楼能提供。这张照片的烟迹与废墟分布因此具有情报价值——城市损毁的完整图景只有从空中才能读出。
 ---
 
-![San Francisco in ruins from Lawrence C](https://20century.chenhua.net/photos/1900s/auto-bbdbb458-8ebcd45a.jpg)
+![San Francisco in ruins from Lawrence C](https://photo20c.chenhua.net/photos/1900s/auto-bbdbb458-8ebcd45a.jpg)
 
 一张 1906 年的纪实照片：从劳伦斯 captive airship（系留气球）上俯瞰的废墟中的旧金山。记录署名作者不详，经维基共享资源开放，公有领域；图片为原始照片的数字复制或扫描。
 

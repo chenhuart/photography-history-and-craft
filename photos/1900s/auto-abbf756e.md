@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-abbf756e-dfc9d2ce.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-abbf756e-dfc9d2ce.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Salvador_Toscano%2C_22-3-1872_-_14-4-1947_%28~1900%29.jpg/960px-Salvador_Toscano%2C_22-3-1872_-_14-4-1947_%28~1900%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 1648ac463ae7e4c111e3a64ce3552a2eacedc9b4aef8c5829644d4d5a441f739
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   源站著录交代了人物：Toscano（1872–1947）是墨西哥电影先驱，出生于哈利斯科州瓜达拉哈拉，20 世纪初拍摄了大量场景，包括墨西哥革命的多个片段。这张照片记录的是他事业早期阶段的形象。世纪之交的影像是新兴职业的自我记录：工程师、摄影师、电影人，他们的肖像往往带有职业身份的痕迹。看这张照片先注意人物的姿态与服饰——那是 1900 年代墨西哥知识精英的标准形象；再想他从工程师到电影人的转身，那是拉美早期电影史的重要一页。Toscano 从工程师转向电影，是拉美早期电影史的经典路径；他拍摄的革命片段如今是墨西哥革命影像的核心档案。这张约 1900 年的肖像正处在他人生转轨的前夜。
 ---
 
-![Salvador Toscano, 22-3-1872 - 14-4-1947 (~1900)](https://20century.chenhua.net/photos/1900s/auto-abbf756e-dfc9d2ce.jpg)
+![Salvador Toscano, 22-3-1872 - 14-4-1947 (~1900)](https://photo20c.chenhua.net/photos/1900s/auto-abbf756e-dfc9d2ce.jpg)
 
 一张约 1900 年的纪实照片：工程师 Salvador Toscano 的肖像。记录署名作者不详，经维基共享资源开放，公有领域。
 

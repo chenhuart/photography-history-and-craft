@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-36a75eb9-df9715f1.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-36a75eb9-df9715f1.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Entry_-_Great_Mosque_of_Kairouan_-_Postcard_1900.jpg/960px-Entry_-_Great_Mosque_of_Kairouan_-_Postcard_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 12d91f655779553c9536b017eb0ec9f7576076f0a163025d928fa6f6fc4434dd
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   看这张明信片先读门的形制：拱券、雕刻与门板的材质；再想明信片的媒介：一张卡片的尺寸里，一座千年清真寺被压缩成旅游纪念品。
 ---
 
-![Entry - Great Mosque of Kairouan - Pos](https://20century.chenhua.net/photos/1900s/auto-36a75eb9-df9715f1.jpg)
+![Entry - Great Mosque of Kairouan - Pos](https://photo20c.chenhua.net/photos/1900s/auto-36a75eb9-df9715f1.jpg)
 
 一张 1900 年的明信片影像：突尼斯凯鲁万大清真寺（Great Mosque of Kairouan）的入口。记录未著录拍摄者，明信片署名「东方主义者」（Orientalist），经维基共享资源开放，公有领域。
 

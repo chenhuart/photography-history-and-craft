@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-a076e0bf-27813f0a.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-a076e0bf-27813f0a.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Buenos_Aires_-_Boedo_-_Naves_estaci%C3%B3n_Vail_en_1900.jpg/960px-Buenos_Aires_-_Boedo_-_Naves_estaci%C3%B3n_Vail_en_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 13fb7b6a606c0ef66ae8552907d6f5766bd6b729ea80f6b429171b83ef8a2e20
 image_width: 960
@@ -78,7 +78,7 @@ note: |-
   世纪之交的布宜诺斯艾利斯正经历铁路与城市的同步扩张，博埃多是当时新兴的工人街区的代表。车站机车库是铁路系统的基础设施：机车在此整备、加水、检修，城市的对外交通从这里起步。看这张照片先找库房的门洞与屋面节奏——一排门洞对应几条股道，就能大致读出车站的规模；再留意画面边缘有没有蒸汽与人群，那是运营年代的体温。阿根廷国家档案馆的这批车站影像多摄于铁路公司自行记录的档案，用途是运营存档与向总部汇报。看这类照片可以顺着一个问题看：一家车站的门洞、雨棚与仓库如何组合成一套交通机器——机器的大小不在砖瓦，而在调度。
 ---
 
-![Buenos Aires - Boedo - Naves estación Vail en 1900](https://20century.chenhua.net/photos/1900s/auto-a076e0bf-27813f0a.jpg)
+![Buenos Aires - Boedo - Naves estación Vail en 1900](https://photo20c.chenhua.net/photos/1900s/auto-a076e0bf-27813f0a.jpg)
 
 一张 1900 年的纪实照片：布宜诺斯艾利斯博埃多区（Boedo）的 Vail 车站机车库正面。源站著录只有一句「1900 年 Vail 车站机车库正面」，画面即一排车站建筑的立面。记录出自阿根廷国家档案馆（AGN）馆藏，作者不详，经维基共享资源开放，公有领域。
 

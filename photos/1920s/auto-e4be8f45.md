@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-e4be8f45-cd8efd91.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-e4be8f45-cd8efd91.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Children_on_stairway_portrait%2C_Toledo%2C_Ohio_%28approximately_1920%29_-_DPLA_-_046d2889890dcec74d5e811ba59ee305.jpg/960px-Children_on_stairway_portrait%2C_Toledo%2C_Ohio_%28approximately_1920%29_-_DPLA_-_046d2889890dcec74d5e811ba59ee305.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: f8d6bcc55a1ba9ad976632d66abd3431b1756a6064a8c72b567de31280cc069a
 image_width: 960
@@ -87,7 +87,7 @@ note: |-
   看这张照片先数孩子与台阶——群像的秩序，藏在谁高谁低的位置安排里；服装的整齐与姿态的统一，是那个年代儿童摄影的标准语言。
 ---
 
-![Children on stairway portrait, Toledo, Ohio (approximately 1920) - DPLA - 046d2889890dcec74d5e811ba59ee305](https://20century.chenhua.net/photos/1920s/auto-e4be8f45-cd8efd91.jpg)
+![Children on stairway portrait, Toledo, Ohio (approximately 1920) - DPLA - 046d2889890dcec74d5e811ba59ee305](https://photo20c.chenhua.net/photos/1920s/auto-e4be8f45-cd8efd91.jpg)
 
 一张约 1920 年的合影照片：美国俄亥俄州托莱多的儿童在楼梯上的群像，源站以「Children on stairway portrait」著录，关键词含「服装」「楼梯」「群像」，并注明时段为 1900–1920 年代。影像经数字公共图书馆（DPLA）目录流通，记录未详署名，经维基共享资源开放，公有领域。
 

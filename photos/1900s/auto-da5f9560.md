@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-da5f9560-af503d7c.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-da5f9560-af503d7c.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Armenian_Patriarch_of_Jerusalem_1900.jpg/960px-Armenian_Patriarch_of_Jerusalem_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: c9ef20362758dab552da37222adc3d3fed59abcf8a1f9393e20a66efe9d0c196
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   国会图书馆的编号与数字扫描让这张照片进入公共档案；公有领域意味着可自由使用。看这张照片先找胸前的十字与勋章：它们的数量与样式标记着牧首的职分；再看视线与姿态——正面端坐是肖像的庄重语法。
 ---
 
-![Armenian Patriarch of Jerusalem 1900](https://20century.chenhua.net/photos/1900s/auto-da5f9560-af503d7c.jpg)
+![Armenian Patriarch of Jerusalem 1900](https://photo20c.chenhua.net/photos/1900s/auto-da5f9560-af503d7c.jpg)
 
 一张 1900 年的纪实照片：耶路撒冷亚美尼亚牧首（Armenian Patriarch of Jerusalem）。记录作者不详，来源维基共享资源，公有领域，藏于美国国会图书馆（编号 ppmsca.13193）。源站著录完整记录了画面：牧首 Harootiun Vehabedian 端坐正面，身着带兜帽的祭衣，胸前饰有十字架与其他勋章，手中持一串念珠。
 

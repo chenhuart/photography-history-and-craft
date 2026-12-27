@@ -55,7 +55,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1880s/cle-fbd9e0a8-99157de7.jpg
+image: https://photo19c.chenhua.net/photos/1880s/cle-fbd9e0a8-99157de7.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2023.121.24.2/2023.121.24.2_web.jpg
 image_sha256: 96aa71fbb88fdc245630b16c68fa4ac68be1638fd0c53f0ab61411d40f7d42b9
 image_width: 900
@@ -75,7 +75,7 @@ note: |-
   看这张照片先数列与排班：前排坐者多为教师、后排立者为学生，这种队形是团体照的语法；再看制服与领饰——校服形制是判断学校身份最直接的证据。
 ---
 
-![High Class Students and Teachers at Bishop Cotton School, Shimla (verso)](https://19century.chenhua.net/photos/1880s/cle-fbd9e0a8-99157de7.jpg)
+![High Class Students and Teachers at Bishop Cotton School, Shimla (verso)](https://photo19c.chenhua.net/photos/1880s/cle-fbd9e0a8-99157de7.jpg)
 
 一张约 1882 至 87 年拍于南亚的照片：希姆拉（Shimla）主教科顿学校（Bishop Cotton School）的高班学生与教师，为达亚尔 album 册页中的一幅，以背面（verso）编号 2023.121.24.2 存藏。记录署名拉贾·丁·达亚尔（Raja Deen Dayal，1844–1905），现藏克利夫兰艺术博物馆，以 CC0 开放；源站未附著录，画面内容以题名为据。
 

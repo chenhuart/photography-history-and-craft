@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-7e4c527e-b0335221.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-7e4c527e-b0335221.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2012.443/2012.443_web.jpg
 image_sha256: 093c3c6c36bf2d28435558f6622e93b396b593e8959e6c3c0be24cde2d818e58
 image_width: 1234
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找天际线里的穹顶与塔楼：罗马的城市轮廓自文艺复兴以来就以穹顶为标志；再看前景与远景的层次——远景照片的功力全在空气透视的处理。
 ---
 
-![View of Rome](https://19century.chenhua.net/photos/1860s/cle-7e4c527e-b0335221.jpg)
+![View of Rome](https://photo19c.chenhua.net/photos/1860s/cle-7e4c527e-b0335221.jpg)
 
 一帧约 1860 年的欧洲风景照片：罗马远景（View of Rome）。作者不详，源站未著录拍摄者。现藏克利夫兰艺术博物馆，馆藏编号 2012.443，以 CC0 开放。
 

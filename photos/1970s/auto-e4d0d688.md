@@ -58,7 +58,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1970s/auto-e4d0d688-77da6714.jpg
+image: https://photo20c.chenhua.net/photos/1970s/auto-e4d0d688-77da6714.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Apollo-Soyuz-Test-Program-artist-rendering.jpg/1920px-Apollo-Soyuz-Test-Program-artist-rendering.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 87c8346c017e3a9ca93d133f11f9367c20514a198b743fd77bae5b547321ec34
 image_width: 1600
@@ -75,7 +75,7 @@ note: |-
   补充：画面为概念图，两艘飞船在轨道上接近，对接点居中，背景为深空；帧出自维基共享资源档案影像。
 ---
 
-![Apollo-Soyuz-Test-Program-artist-rendering](https://20century.chenhua.net/photos/1970s/auto-e4d0d688-77da6714.jpg)
+![Apollo-Soyuz-Test-Program-artist-rendering](https://photo20c.chenhua.net/photos/1970s/auto-e4d0d688-77da6714.jpg)
 
 一帧 1973 年 8 月的影像：阿波罗-联盟测试计划的艺术家概念图，记录署名 R. Bruneau，来源维基共享资源，公有领域；源站著录未附说明文字，此帧按记录字段与标题定位。
 

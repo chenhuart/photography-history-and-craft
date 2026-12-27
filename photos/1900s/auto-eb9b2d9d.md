@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-eb9b2d9d-77b13e79.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-eb9b2d9d-77b13e79.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/ce/Vladimirskaya_Church_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: ee9d02dba039129f35cca2a22111122a933a1794ac74d7fe78415c734040fddc
 image_width: 737
@@ -82,7 +82,7 @@ note: |-
   看这张照片先对准双影：两幅略异的画面就是立体镜时代的「3D」；再找教堂与街道的关系——宗教建筑在 1900 年城市里的中心位置。
 ---
 
-![Vladimirskaya Church 1900](https://20century.chenhua.net/photos/1900s/auto-eb9b2d9d-77b13e79.jpg)
+![Vladimirskaya Church 1900](https://photo20c.chenhua.net/photos/1900s/auto-eb9b2d9d-77b13e79.jpg)
 
 一张 1900 年的立体照片：弗拉基米尔教堂（Vladimirskaya Church）。记录署名 C. H. Graves（Carleton H. Graves，卒于 1943 年），费城；来源维基共享资源，公有领域，藏于美国国会图书馆（编号 cph.3c01811）；源站著录注明这是一张立体卡照片印相。
 

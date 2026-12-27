@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-717b1d1d-7eba4c2f.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-717b1d1d-7eba4c2f.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.5.16/2024.5.16_web.jpg
 image_sha256: 65bbdeceaaf651e70031fc3026843e92089bf0fe0417f97a77f639ae23fc2ee3
 image_width: 900
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找谷地的开口方向：山脊在哪里断开、视线从哪里延伸；再与同系列其他帧对照——两帧之间的差异，就是摄影师选机位的证据。
 ---
 
-![Scene in the Upper Himmalayahs. View in the Manga Valley](https://19century.chenhua.net/photos/1860s/cle-717b1d1d-7eba4c2f.jpg)
+![Scene in the Upper Himmalayahs. View in the Manga Valley](https://photo19c.chenhua.net/photos/1860s/cle-717b1d1d-7eba4c2f.jpg)
 
 一帧摄于 1863 至 1870 年间的喜马拉雅风景照片：曼加谷（Manga Valley）的一处场景。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.16，以 CC0 开放。
 

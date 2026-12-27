@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-d4d021c4-f365ec30.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-d4d021c4-f365ec30.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1999.23/1999.23_web.jpg
 image_sha256: e54c14fa3b8ed0687f4065078526b3c33a73a575e982216e70d781f62449662b
 image_width: 746
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找椅子的边缘：孩子为什么要站上椅子——为了与镜头平视，也为了更像「大人」。摄影里的仰视与俯视，从来都是权力的语法。
 ---
 
-![Child Standing on a Chair Holding Flowers, with Mother](https://19century.chenhua.net/photos/1850s/cle-d4d021c4-f365ec30.jpg)
+![Child Standing on a Chair Holding Flowers, with Mother](https://photo19c.chenhua.net/photos/1850s/cle-d4d021c4-f365ec30.jpg)
 
 一张约 1855 年的照片：题名「站在椅子上持花的孩子，母亲在场」（Child Standing on a Chair Holding Flowers, with Mother），画面主体是一个手持鲜花、站在椅子上的孩子与身旁的母亲。记录未署作者，现藏克利夫兰艺术博物馆，编号 1999.23，CC0 开放。
 

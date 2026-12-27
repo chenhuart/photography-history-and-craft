@@ -58,7 +58,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://19century.chenhua.net/photos/1880s/auto-c31b8c07-08adbafb.jpg
+image: https://photo19c.chenhua.net/photos/1880s/auto-c31b8c07-08adbafb.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/b/ba/Eiffel_Tower_1888-12-26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: 999f998db7ca513546318474652cd66418edc7ae23e34c650e75b595b896d791
 image_width: 520
@@ -78,7 +78,7 @@ note: |-
   看这张照片先看塔顶的结构与吊装的痕迹，再看节日气氛下的工地状态——年末的照片里，施工与节庆可能同框。年末的铁塔，已进入「落成倒计时」，照片因此带有里程碑性质。
 ---
 
-![Eiffel Tower 1888-12-26](https://19century.chenhua.net/photos/1880s/auto-c31b8c07-08adbafb.jpg)
+![Eiffel Tower 1888-12-26](https://photo19c.chenhua.net/photos/1880s/auto-c31b8c07-08adbafb.jpg)
 
 一张 1888 年 12 月 26 日拍摄的摄影影像：埃菲尔铁塔，记录者泰奥菲尔·费奥（Théophile Féau），巴黎；来源维基共享资源，公有领域。
 

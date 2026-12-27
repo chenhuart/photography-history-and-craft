@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-ca575c93-3f817e6d.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-ca575c93-3f817e6d.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Indian_cowboys_working_cattle_-_NARA_-_285306.jpg/960px-Indian_cowboys_working_cattle_-_NARA_-_285306.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 9f2562e3beda1d90046064119a53234281df4d2437f3e93a7107e67d6a50e549
 image_width: 960
@@ -77,7 +77,7 @@ note: |-
   看这张照片先看放牧场面：骑手、牛群与开阔地——一组 1941 年的牛仔影像，记录的是西部生活方式的延续——马背上的日常，也是战时大后方的一页——1941 年的美国，西部的牧歌还没被战争打断。
 ---
 
-![Indian cowboys working cattle - NARA -](https://20century.chenhua.net/photos/1940s/auto-ca575c93-3f817e6d.jpg)
+![Indian cowboys working cattle - NARA -](https://photo20c.chenhua.net/photos/1940s/auto-ca575c93-3f817e6d.jpg)
 
 一张 1941 年的纪实照片：美国的「印第安牛仔」（Indian cowboys）放牧牛群。记录作者不详（源站未著录），影像属美国国家档案馆（NARA）藏品，经维基共享资源开放，公有领域。
 

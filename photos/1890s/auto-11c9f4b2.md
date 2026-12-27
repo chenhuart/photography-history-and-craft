@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-11c9f4b2-8a846098.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-11c9f4b2-8a846098.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Diapositief_glaspositief_toverlantaarnplaat_%E2%80%93_reeks_010.975_%E2%80%93_De_gelaarsde_kat_%284e_verz.%29_%E2%80%93_nr._3%2C_asset_w1XfnRDcbR4lpZXdKBqY9AGZ.jpg/960px-Diapositief_glaspositief_toverlantaarnplaat_%E2%80%93_reeks_010.975_%E2%80%93_De_gelaarsde_kat_%284e_verz.%29_%E2%80%93_nr._3%2C_asset_w1XfnRDcbR4lpZXdKBqY9AGZ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: eb538aa46bead4ce270e7cd12a9aa8367edbdac99f8f9be52292fa92ceb06f99
 image_width: 960
@@ -88,7 +88,7 @@ note: |-
   看这张幻灯先想象它的用法：装片、调焦、投上白墙——一个家庭的客厅就是电影院。再看画面边缘的卡纸框与编号：成套发行的证据，也是它作为商品的身份证。
 ---
 
-![Diapositief glaspositief toverlantaarn](https://19century.chenhua.net/photos/1890s/auto-11c9f4b2-8a846098.jpg)
+![Diapositief glaspositief toverlantaarn](https://photo19c.chenhua.net/photos/1890s/auto-11c9f4b2-8a846098.jpg)
 
 一张约 1890 至 1930 年间的玻璃幻灯正片（diapositief / glaspositief / toverlantaarnplaat）：荷兰题材「穿靴子的猫」（De gelaarsde kat）第 4 版第 3 号，系列编号 010.975。记录署名莱泽冈公司（Ed. Liesegang OHG，德国杜塞尔多夫感光材料厂），原片高 8.5 厘米、宽 10 厘米，出自博物馆藏品，经维基共享资源开放，CC0。
 

@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-d327d0da-287c001f.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-d327d0da-287c001f.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Horse_tram_calcutta.jpg/960px-Horse_tram_calcutta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 3fb5db47705c8461de45ee218b992bb08691e24b26bd90995680efb84cde6ea5
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这张照片先找马与车厢的连接处——那是整张图的技术核心；再数轨道两侧的行人：城市交通的诞生总是先改变街道，再改变城市。
 ---
 
-![Horse tram calcutta](https://20century.chenhua.net/photos/1900s/auto-d327d0da-287c001f.jpg)
+![Horse tram calcutta](https://photo20c.chenhua.net/photos/1900s/auto-d327d0da-287c001f.jpg)
 
 一张约 1900 年的纪实照片：印度加尔各答（Calcutta）的马车电车。记录作者不详，来源维基共享资源，公有领域；源站著录只标注了画面主题与一处回顾加尔各答电车历史的网页链接。
 

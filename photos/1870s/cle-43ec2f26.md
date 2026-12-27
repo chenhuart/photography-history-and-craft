@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-43ec2f26-6c5b523b.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-43ec2f26-6c5b523b.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.6.jj/2024.6.jj_web.jpg
 image_sha256: 00dfb2ed33c35580806f0f7d0458144ccd1e4b975c77c74ed2d03a0b5bf1421b
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先读格局：城镇、河流与营地在俯瞰里如何各占一块——鸟瞰照的看点是「关系的压缩」：把地形、聚落与驻军压进一帧；再看拍摄点的高度感：泉水高地的位置决定了画面的倾斜角。
 ---
 
-![Birds Eye View of Jellalabad, from the Springs](https://19century.chenhua.net/photos/1870s/cle-43ec2f26-6c5b523b.jpg)
+![Birds Eye View of Jellalabad, from the Springs](https://photo19c.chenhua.net/photos/1870s/cle-43ec2f26-6c5b523b.jpg)
 
 一张 1878–80 年间的蛋白印相照片：「Birds Eye View of Jellalabad, from the Springs」——自泉眼高地俯瞰杰洛拉巴德全景。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号 2024.6.jj，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 

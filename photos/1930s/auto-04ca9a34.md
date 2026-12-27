@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-04ca9a34-01591273.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-04ca9a34-01591273.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Moga_women_in_Ginza%2C_Tokyo%2C_circa_1930s.jpg/960px-Moga_women_in_Ginza%2C_Tokyo%2C_circa_1930s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 27f1c4ed48e7b026e7e77a55240b9a38a96aa6e92db65f3a5f222ba1268c5560
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这张照片先看 moga 的装束细节——帽子、大衣与发型如何把西方时尚本地化；一张街拍里的时尚，是城市开放的证据，也是性别史的材料。
 ---
 
-![Moga women in Ginza, Tokyo, circa 1930](https://20century.chenhua.net/photos/1930s/auto-04ca9a34-01591273.jpg)
+![Moga women in Ginza, Tokyo, circa 1930](https://photo20c.chenhua.net/photos/1930s/auto-04ca9a34-01591273.jpg)
 
 一张约 1930 年代东京银座的纪实照片：身着「モガ」（moga，modan gāru，摩登女郎）装束的女性。摄影出自 Kineo Kuwabara（桑原金男），影像收入《The Guardian》2019 年「Lost Metropolis: 1930s Tokyo Street Life」图集。记录经维基共享资源开放，公有领域。
 

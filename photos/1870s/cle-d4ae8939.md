@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-d4ae8939-18cc46d7.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-d4ae8939-18cc46d7.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2026.62/2026.62_web.jpg
 image_sha256: b9c01e76579131edcd6baf31c69b281748c69bcf02436f64bf315fb4d8fa54ce
 image_width: 900
@@ -74,7 +74,7 @@ note: |-
   看这张照片先看水流的形态与两岸地势，再看构图有没有人物或舟船——汤姆逊的风景照常以人为尺度，滩险与人的关系是看点。
 ---
 
-![Yuen Fu Rapids](https://19century.chenhua.net/photos/1870s/cle-d4ae8939-18cc46d7.jpg)
+![Yuen Fu Rapids](https://photo19c.chenhua.net/photos/1870s/cle-d4ae8939-18cc46d7.jpg)
 
 一张 1873 年的摄影影像，题名《Yuen Fu Rapids》（元府滩），作者为苏格兰摄影家约翰·汤姆逊（John Thomson，1837–1921）；来源为克利夫兰艺术博物馆（馆藏编号 2026.62），CC0 1.0 开放。
 

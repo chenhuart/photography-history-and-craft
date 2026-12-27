@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1880s/cle-3910ea2e-0f7e51b1.jpg
+image: https://photo19c.chenhua.net/photos/1880s/cle-3910ea2e-0f7e51b1.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2019.99/2019.99_web.jpg
 image_sha256: 48ea5d01e7c01b0232e1210827523d13fa851999f754ca1fca28c2aaa11a0455
 image_width: 669
@@ -70,7 +70,7 @@ note: |-
   1880 年代的英国乡村正处于艺术与摄影的交汇点：罗斯金式的自然观与绘画主义摄影都主张「如实观看」，Emerson 更以《摄影的自然主义》主张摄影师应像画家观察自然那样取舍焦点与景深——这幅村庄影像正是他在诺里奇乡村拍摄时期的实践，把「乡村」从风景明信片变回真实的生活场所。看这张照片先看焦点落在哪一层：前景清晰、远景柔化的处理是 Emerson 的标志性语言，村庄的日常被拍成了「如画」的风景；他镜头里的村落，是劳动与居住的地方，不是景点。镜头里的村落是劳动与居住的地方，不是景点——自然主义摄影的乡村观由此立起。
 ---
 
-![The Village of Horning](https://19century.chenhua.net/photos/1880s/cle-3910ea2e-0f7e51b1.jpg)
+![The Village of Horning](https://photo19c.chenhua.net/photos/1880s/cle-3910ea2e-0f7e51b1.jpg)
 
 一张 1886 年的照片「The Village of Horning」：霍宁（Horning）村的乡村景观。记录署名 Peter Henry Emerson（1856–1936），英裔美国摄影家，1880 年代「自然主义摄影」运动的核心人物；现藏克利夫兰艺术博物馆（编号 2019.99），CC0 开放。
 

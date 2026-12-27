@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-5cee1766-1ff8d3b3.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-5cee1766-1ff8d3b3.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Hotel_Inglaterra%2C_corner_ground_floor%2C_Havana%2C_Cuba.jpg/960px-Hotel_Inglaterra%2C_corner_ground_floor%2C_Havana%2C_Cuba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: bf133f9f6ef38f41f4da57e6f7a098ae124dc0dd6f3195e829ecca4acf83e68f
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这张照片先找转角处的门廊与招牌，再找街上的马车与行人：一家酒店的位置与立面，就是它在城市社交地图上的坐标——转角是城市视线最容易停留的地方。
 ---
 
-![Hotel Inglaterra, corner ground floor, Havana, Cuba](https://20century.chenhua.net/photos/1900s/auto-5cee1766-1ff8d3b3.jpg)
+![Hotel Inglaterra, corner ground floor, Havana, Cuba](https://photo20c.chenhua.net/photos/1900s/auto-5cee1766-1ff8d3b3.jpg)
 
 一张约 1900 年的黑白纪实照片：古巴哈瓦那英国酒店（Hotel Inglaterra）的临街转角底层，作者不详（源站未著录），公有领域。源站著录仅给出图题「Hotel Inglaterra, corner ground floor, Havana, Cuba」。
 

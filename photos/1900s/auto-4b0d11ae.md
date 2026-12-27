@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-4b0d11ae-9fa7dfd3.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-4b0d11ae-9fa7dfd3.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Child_coal_miners_%281908%29_crop.jpg/960px-Child_coal_miners_%281908%29_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 74f3db060f87cab69aac1256f6cd108702193cc2bf0775f1c7d3a3796b5cdd1e
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   看这张照片先找矿车、绞盘与孩子的站位：童工不是背景，他们是这台机器的零件——这就是海因要说的全部。
 ---
 
-![Child coal miners (1908) crop](https://20century.chenhua.net/photos/1900s/auto-4b0d11ae-9fa7dfd3.jpg)
+![Child coal miners (1908) crop](https://photo20c.chenhua.net/photos/1900s/auto-4b0d11ae-9fa7dfd3.jpg)
 
 一张 1908 年的黑白纪实照片：西弗吉尼亚州加里（Gary, W. Va.）煤矿的少年矿工，记录署名刘易斯·威克思·海因（Lewis Wickes Hine，1874–1940），出自美国国会图书馆美国全国童工委员会（NCLC）档案，公有领域。源站著录写明身份：这些孩子是矿上的「drivers and mules」——牵引矿车、操纵卷扬机的童工。
 

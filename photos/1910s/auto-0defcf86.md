@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-0defcf86-37e1f3a1.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-0defcf86-37e1f3a1.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Elmer_Cooke_in_a_Curtiss_biplane_at_the_Dominguez_Hills_Air_Meet_1912_CHS-11707.jpg/960px-Elmer_Cooke_in_a_Curtiss_biplane_at_the_Dominguez_Hills_Air_Meet_1912_CHS-11707.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 3e2f15f9b0c344782127d429faa005ddf788499cff46bbd888305028df9f673c
 image_width: 960
@@ -84,6 +84,6 @@ note: |-
   一张 1912 年拍摄的纪实照片：埃尔默·库克在多米格斯山飞行场驾驶一架柯蒂斯双翼机，记录 1912 年飞行表演的一幕。库克位于画面中央、面向右侧，手握操纵杆，另一只手伸向另一控制器，穿着厚重夹克与手套，头戴带护耳的帽子。作者不详，来源为南加州历史学会收藏，经维基共享资源开放，公有领域。1912 年的航空表演是新兴运动的大众展示：柯蒂斯是美国航空先驱之一，与莱特兄弟的专利纠纷同期进行，这类飞行表演既是竞赛也是广告。照片属于当时常见的新闻或档案摄影，多为银盐印相。看这张照片先看飞行员的装备——夹克、手套、护耳帽，那是没有座舱保暖与防护年代的标准配置；再看操纵杆的形态，那是早期飞机操纵系统的实物形态。
 ---
 
-![Elmer Cooke in a Curtiss biplane at th](https://20century.chenhua.net/photos/1910s/auto-0defcf86-37e1f3a1.jpg)
+![Elmer Cooke in a Curtiss biplane at th](https://photo20c.chenhua.net/photos/1910s/auto-0defcf86-37e1f3a1.jpg)
 
 一张 1912 年拍摄的纪实照片：埃尔默·库克在多米格斯山飞行场驾驶一架柯蒂斯双翼机，记录 1912 年飞行表演的一幕。库克位于画面中央、面向右侧，手握操纵杆，另一只手伸向另一控制器，穿着厚重夹克与手套，头戴带护耳的帽子。作者不详，来源为南加州历史学会收藏，经维基共享资源开放，公有领域。1912 年的航空表演是新兴运动的大众展示：柯蒂斯是美国航空先驱之一，与莱特兄弟的专利纠纷同期进行，这类飞行表演既是竞赛也是广告。照片属于当时常见的新闻或档案摄影，多为银盐印相。看这张照片先看飞行员的装备——夹克、手套、护耳帽，那是没有座舱保暖与防护年代的标准配置；再看操纵杆的形态，那是早期飞机操纵系统的实物形态。

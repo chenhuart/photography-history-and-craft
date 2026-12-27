@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-cb0abc08-f9b1ac54.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-cb0abc08-f9b1ac54.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2026.70/2026.70_web.jpg
 image_sha256: bb0628d1092c36d29b9b27f688002023fc4d807326a1bfcfc883f98c660faabb
 image_width: 722
@@ -72,7 +72,7 @@ note: |-
   看这张照片先看服饰与发式：衣料、首饰、发型是判断身份与地域的线索；再看背景与光位——室内还是室外、自然光还是人工光，都是读一张 1860 年代照片的具体入口。
 ---
 
-![Portrait of a Woman from Guanzhou](https://19century.chenhua.net/photos/1860s/cle-cb0abc08-f9b1ac54.jpg)
+![Portrait of a Woman from Guanzhou](https://photo19c.chenhua.net/photos/1860s/cle-cb0abc08-f9b1ac54.jpg)
 
 一张约 1865 年的纪实照片：一位来自广州的女性肖像。记录署名英国摄影家 William Thomas Saunders（1832–1892），现藏克利夫兰艺术博物馆（编号 2026.70），以 CC0 开放。
 

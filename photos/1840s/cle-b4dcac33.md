@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1840s/cle-b4dcac33-bfae5522.jpg
+image: https://photo19c.chenhua.net/photos/1840s/cle-b4dcac33-bfae5522.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1998.9/1998.9_web.jpg
 image_sha256: 44b25cf93ab701809eedfdad6eb39e9bc8cc6d765d6aceeb959c276e705a0c1c
 image_width: 669
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找男孩的神情：那个年代的儿童肖像普遍如此，镜头前的孩子都提前学会了大人物的沉稳——这份沉稳不是性格，是工艺要求的产物。
 ---
 
-![Portrait of a Young Boy](https://19century.chenhua.net/photos/1840s/cle-b4dcac33-bfae5522.jpg)
+![Portrait of a Young Boy](https://photo19c.chenhua.net/photos/1840s/cle-b4dcac33-bfae5522.jpg)
 
 一张约 1848 年的照片：源站题名「Portrait of a Young Boy」——一个男孩的肖像。记录署名 Louis-Adolphe Humbert de Molard（法国，1800–1874），他是法国早期摄影的先驱之一，早年以石印与绘画起家，后投身摄影，现藏克利夫兰艺术博物馆（编号 1998.9），CC0 开放。
 

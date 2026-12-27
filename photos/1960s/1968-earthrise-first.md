@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://20century.chenhua.net/photos/1960s/1968-earthrise-first-93eb5406.jpg
+image: https://photo20c.chenhua.net/photos/1960s/1968-earthrise-first-93eb5406.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/AS08-13-2329.jpg/960px-AS08-13-2329.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 23d8514d3bfdd1b6ff3664a819322495c152e62623df2448ec4b1274630ab6d0
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   看这帧图先找地球的位置：月球地平线之上、弧形的晨昏线，地球的蓝色与月面的灰白同框——一张照片改变了人类看自己的方式。
 ---
 
-![第一次看见地出](https://20century.chenhua.net/photos/1960s/1968-earthrise-first-93eb5406.jpg)
+![第一次看见地出](https://photo20c.chenhua.net/photos/1960s/1968-earthrise-first-93eb5406.jpg)
 
 一张 1968 年 12 月 24 日的航天影像：阿波罗 8 号绕到月球背面又转回来时，地球从月球地平线上升起——人类第一次拍下「自己住的地方是一个升起的天体」。档案编号 AS08-13-2329，记录署名威廉·安德斯（William Anders），影像经维基共享资源开放，公有领域。
 

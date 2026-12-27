@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-7ce709fd-af33dfb9.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-7ce709fd-af33dfb9.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.6.e/2024.6.e_web.jpg
 image_sha256: f8141db56778499062bbaf746690ed24a3af2e36cb9bc9a9b38d379dbc632fdb
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先读浮桥的结构：船与桥面的排列如何跨过水面，再看城堡在桥端的位置——浮桥影像的看点是「临时与永久」的并置：桥是随时的，堡垒是固定的，两者合起来才是渡口的真相。
 ---
 
-![The Bridge of Boats and Fort from Khairabad](https://19century.chenhua.net/photos/1870s/cle-7ce709fd-af33dfb9.jpg)
+![The Bridge of Boats and Fort from Khairabad](https://photo19c.chenhua.net/photos/1870s/cle-7ce709fd-af33dfb9.jpg)
 
 一张 1878–80 年间的蛋白印相照片：「The Bridge of Boats and Fort from Khairabad」——自海拉巴德望浮桥与城堡。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号 2024.6.e，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 

@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-6c5baf4a-7bf25534.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-6c5baf4a-7bf25534.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Wright_biplane_on_the_runway_at_the_Dominguez_Hills_Air_Meet_1912_CHS-14212.jpg/960px-Wright_biplane_on_the_runway_at_the_Dominguez_Hills_Air_Meet_1912_CHS-14212.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: fcde701d0fb91fab620ba3bffd7a336e03b39b8704a02a89ef2939ddae446489
 image_width: 960
@@ -84,6 +84,6 @@ note: |-
   一张 1912 年拍摄的纪实照片：一架莱特双翼机停在多米格斯山飞行场的跑道上，飞机位于画面中央，是一具脆弱的木结构与帆布装置，两台螺旋桨通过自行车链条与发动机相连。五名男子正跑向飞机，跑道为土质、以宽粉笔线标记，背景有一块大型记分牌。作者不详，来源为南加州历史学会收藏，经维基共享资源开放，公有领域。1912 年的多米格斯山飞行场是加州早期航空活动的重要场地，这类飞行表演既是竞赛也是广告；莱特兄弟的飞机以链条传动与前置升降舵为特征，这张照片记录的正是这种机械配置的实物形态。看这张照片先找飞机双翼与链条传动的结构细节，再看五名男子跑向飞机的方式——那是地勤人员推动与稳定飞机的标准动作，也是早期航空运动现场感的来源。
 ---
 
-![Wright biplane on the runway at the Do](https://20century.chenhua.net/photos/1910s/auto-6c5baf4a-7bf25534.jpg)
+![Wright biplane on the runway at the Do](https://photo20c.chenhua.net/photos/1910s/auto-6c5baf4a-7bf25534.jpg)
 
 一张 1912 年拍摄的纪实照片：一架莱特双翼机停在多米格斯山飞行场的跑道上，飞机位于画面中央，是一具脆弱的木结构与帆布装置，两台螺旋桨通过自行车链条与发动机相连。五名男子正跑向飞机，跑道为土质、以宽粉笔线标记，背景有一块大型记分牌。作者不详，来源为南加州历史学会收藏，经维基共享资源开放，公有领域。1912 年的多米格斯山飞行场是加州早期航空活动的重要场地，这类飞行表演既是竞赛也是广告；莱特兄弟的飞机以链条传动与前置升降舵为特征，这张照片记录的正是这种机械配置的实物形态。看这张照片先找飞机双翼与链条传动的结构细节，再看五名男子跑向飞机的方式——那是地勤人员推动与稳定飞机的标准动作，也是早期航空运动现场感的来源。

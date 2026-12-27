@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1880s/auto-9d31ad73-d6b1c7fe.jpg
+image: https://photo19c.chenhua.net/photos/1880s/auto-9d31ad73-d6b1c7fe.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Baker%27s_shop%2C_Mandalay_Chinatown.jpg/960px-Baker%27s_shop%2C_Mandalay_Chinatown.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 622c0fb628dd943cff93a7becd3c69962cce63d1374c3f5d316d4999a97eaccb
 image_width: 960
@@ -88,7 +88,7 @@ note: |-
   看这张照片先找店面的招牌与陈列，再看店主与顾客的活动——华人社区的日常，就藏在这样的店铺照片里。
 ---
 
-![Baker's shop, Mandalay Chinatown](https://19century.chenhua.net/photos/1880s/auto-9d31ad73-d6b1c7fe.jpg)
+![Baker's shop, Mandalay Chinatown](https://photo19c.chenhua.net/photos/1880s/auto-9d31ad73-d6b1c7fe.jpg)
 
 一张 1886 年的摄影影像：曼德勒华人区的面包店（Bakers shop），摄于缅甸曼德勒，记录者威洛比·华莱士·胡珀（Willoughby Wallace Hooper）；来源维基共享资源，公有领域。
 

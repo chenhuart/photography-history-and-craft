@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-c1b2f953-03911e16.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-c1b2f953-03911e16.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1999.21/1999.21_web.jpg
 image_sha256: 4050889ed23c52d5550c520a261d61dc6ee00faa79a6b7b47bffcacb0986d06e
 image_width: 672
@@ -72,7 +72,7 @@ note: |-
   看这张照片先看两个人的位置关系与衣着——合影的次序与距离，往往比表情更能说明关系；再看背景是否简单，那是早期肖像的典型布置。
 ---
 
-![Portrait of the Actor Pierre Bocage and Friend](https://19century.chenhua.net/photos/1860s/cle-c1b2f953-03911e16.jpg)
+![Portrait of the Actor Pierre Bocage and Friend](https://photo19c.chenhua.net/photos/1860s/cle-c1b2f953-03911e16.jpg)
 
 一张约 1860 年的摄影影像：法国演员 Pierre Bocage 与友人的合影肖像。记录署名 Jean-Baptiste Émile (Eugène) Colliau（法国，1826–1884），现藏克利夫兰艺术博物馆（编号 1999.21），以 CC0 开放。
 

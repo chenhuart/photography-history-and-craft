@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-16769bae-5ba80e37.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-16769bae-5ba80e37.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1988.167/1988.167_web.jpg
 image_sha256: 194e8db3282d487aca21e59edce410374acced79a56d9f1d863d9091be37c953
 image_width: 1225
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找光的入口：阳光从哪个方向切进林子，树干在逆光里成为剪影还是亮面——枫丹白露的影像史，本质上是一部「光如何穿过树冠」的历史；再看前景的落叶与苔痕，那是这类风景照的质感底座。
 ---
 
-![Untitled (The Forest of Fontainebleau)](https://19century.chenhua.net/photos/1870s/cle-16769bae-5ba80e37.jpg)
+![Untitled (The Forest of Fontainebleau)](https://photo19c.chenhua.net/photos/1870s/cle-16769bae-5ba80e37.jpg)
 
 一张约 1874 年的纪实照片：「Untitled (The Forest of Fontainebleau)」——枫丹白露森林。记录署名 Constant Alexandre Famin（法国，1827–1888），来源克利夫兰艺术博物馆，馆藏编号 1988.167，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
 

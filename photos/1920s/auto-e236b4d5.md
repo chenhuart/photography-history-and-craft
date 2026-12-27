@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-e236b4d5-0ba43019.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-e236b4d5-0ba43019.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Manuel_Garc%C3%ADa_y_Rodr%C3%ADguez_-_Interior_Courtyard%2C_Seville_-_c_1920_-_Museo_CarmenThyssen_M%C3%A1laga.jpg/960px-Manuel_Garc%C3%ADa_y_Rodr%C3%ADguez_-_Interior_Courtyard%2C_Seville_-_c_1920_-_Museo_CarmenThyssen_M%C3%A1laga.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 82675daa2fa387f33a7eebcc0deffc4f5f36294101e5e0e3d9c3104de936d633
 image_width: 960
@@ -86,7 +86,7 @@ note: |-
   看这张影像先看庭院的向心性：所有门窗都朝内开，光从上方落下——南欧院子的秩序感，照片比文字传得更快；内庭的秘密，就是让光成为唯一的访客。
 ---
 
-![Manuel García y Rodríguez - Interior C](https://20century.chenhua.net/photos/1920s/auto-e236b4d5-0ba43019.jpg)
+![Manuel García y Rodríguez - Interior C](https://photo20c.chenhua.net/photos/1920s/auto-e236b4d5-0ba43019.jpg)
 
 一张约 1920 年的影像：塞维利亚的内庭（Patio interior, Sevilla）。影像与 Manuel García y Rodríguez 相关联，现藏西班牙马拉加 Carmen Thyssen 博物馆。记录未详署名，经维基共享资源开放，公有领域。
 

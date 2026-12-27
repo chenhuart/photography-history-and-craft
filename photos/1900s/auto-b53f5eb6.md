@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-b53f5eb6-2ed4e0c2.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-b53f5eb6-2ed4e0c2.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Le_Tonkin_vers_1900_-_Ki%E1%BA%BFn_Tr%C3%BAc_Vi%E1%BB%87t-Vietnam_Architecture_07.jpg/960px-Le_Tonkin_vers_1900_-_Ki%E1%BA%BFn_Tr%C3%BAc_Vi%E1%BB%87t-Vietnam_Architecture_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 9e286eba6900fc438bbe6a439aff9c4ccc7cb8253f97c11c7a223d5f777c0071
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   源站著录交代了背景：这批照片记录了法国保护领时期东京的社会——法国人的酒吧、河内第一家酿酒厂、一位官员的肖像等。河内在 1900 年是法属印度支那行政中心，欧式建筑与本土城市生活并存。看这张照片先找建筑形制与人物服饰的混合——殖民城市的视觉证据；再想这批照片的出版语境，那是法国人对殖民地的自我记录。《Bắc Kỳ năm 1900》是法国人拍摄的北圻影集，20 世纪末被越南学者重新发掘整理。这批照片的价值在于它同时记录了殖民统治的表象与本地城市生活的实感。河内的酿酒厂影像在殖民城市史里很典型：欧洲移民的消费品需求催生了本地工业，照片记录的是这种需求的物质痕迹。酒吧与酒厂的同批出现，说明这是一组关于殖民生活方式的记录。
 ---
 
-![Le Tonkin vers 1900 - Kiến Trúc Việt-V](https://20century.chenhua.net/photos/1900s/auto-b53f5eb6-2ed4e0c2.jpg)
+![Le Tonkin vers 1900 - Kiến Trúc Việt-V](https://photo20c.chenhua.net/photos/1900s/auto-b53f5eb6-2ed4e0c2.jpg)
 
 一张约 1900 年的纪实照片：法属保护领东京（Tonkin，即越南北部）的社会场景。记录署名作者不详，经维基共享资源开放，公有领域；出自出版物《Bắc Kỳ năm 1900》（《1900 年的北圻》），一个多世纪前在法国出版。
 

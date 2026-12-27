@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-de6f20c4-fbb49966.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-de6f20c4-fbb49966.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Showadori.jpg/960px-Showadori.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 6272572e966d511dedc5d864fccd5cc746148a44b81f5150cfb0da1b16419b8f
 image_width: 960
@@ -78,7 +78,7 @@ note: |-
   1930 年昭和通り是震灾后重建的主干道之一，木挽町一带是商业区；写真帖系统登记城市街道，这张照片记录了主干道的宽度与沿街形态，年号命名本身即是时代注脚。看这张照片先看街道宽度与建筑立面——主干道的规划尺度；一张照片里的昭和通り，是东京现代街道的起点，年号命名本身即是时代注脚。
 ---
 
-![Showadori](https://20century.chenhua.net/photos/1930s/auto-de6f20c4-fbb49966.jpg)
+![Showadori](https://photo20c.chenhua.net/photos/1930s/auto-de6f20c4-fbb49966.jpg)
 
 一张 1930 年的东京街景照片：昭和通り，望木挽町（Kishicho）。源站著录：昭和通り 木挽町を望む。影像出自《大東京写真帖》（1930 年）。记录未详署名，经维基共享资源开放，公有领域。
 

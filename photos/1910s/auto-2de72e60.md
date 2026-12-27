@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-2de72e60-76b34ef5.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-2de72e60-76b34ef5.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/StateLibQld_1_43355_Bride_and_bridesmaids%2C_1900-1910.jpg/960px-StateLibQld_1_43355_Bride_and_bridesmaids%2C_1900-1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 6b15a676efbba00154aa9b9553d4e19ba51a94d5fba85f2a6e0cc412783d1ce2
 image_width: 960
@@ -79,6 +79,6 @@ note: |-
   一张约 1900 至 1910 年代拍摄的摄影棚肖像：新娘与三位伴娘，藏于昆士兰州立图书馆约翰·奥克斯利图书馆，编号 StateLibQld 1 43355，来源为维基共享资源，公有领域。源站著录记载了服饰细节：新娘穿着高领礼服，戴头纱与头饰；伴娘穿着配套礼服，袖子在肩部抽褶、下摆带褶边。摄影出自图沃巴的 Shaefer 与 Deazley 工作室。这类婚礼影像是二十世纪初摄影棚的标准产品：新娘与伴娘排成紧凑的队形，面向镜头，背景多为手绘布景或素色幕布。摄影棚肖像的价值在于记录服饰与姿态的时代样式——这张照片里的服装细节正是那个年代婚礼摄影的公认形态。看这张照片先找新娘与伴娘的服饰差异——高领、头纱与配套礼服的配置，那是婚礼影像的身份语言；再看背景与姿势的排布方式。
 ---
 
-![StateLibQld 1 43355 Bride and bridesma](https://20century.chenhua.net/photos/1910s/auto-2de72e60-76b34ef5.jpg)
+![StateLibQld 1 43355 Bride and bridesma](https://photo20c.chenhua.net/photos/1910s/auto-2de72e60-76b34ef5.jpg)
 
 一张约 1900 至 1910 年代拍摄的摄影棚肖像：新娘与三位伴娘，藏于昆士兰州立图书馆约翰·奥克斯利图书馆，编号 StateLibQld 1 43355，来源为维基共享资源，公有领域。源站著录记载了服饰细节：新娘穿着高领礼服，戴头纱与头饰；伴娘穿着配套礼服，袖子在肩部抽褶、下摆带褶边。摄影出自图沃巴的 Shaefer 与 Deazley 工作室。这类婚礼影像是二十世纪初摄影棚的标准产品：新娘与伴娘排成紧凑的队形，面向镜头，背景多为手绘布景或素色幕布。摄影棚肖像的价值在于记录服饰与姿态的时代样式——这张照片里的服装细节正是那个年代婚礼摄影的公认形态。看这张照片先找新娘与伴娘的服饰差异——高领、头纱与配套礼服的配置，那是婚礼影像的身份语言；再看背景与姿势的排布方式。

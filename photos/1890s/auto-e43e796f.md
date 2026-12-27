@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-e43e796f-b6943463.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-e43e796f-b6943463.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Samoan_Girls_-_Chicago_World%27s_Fair_1893.jpg/960px-Samoan_Girls_-_Chicago_World%27s_Fair_1893.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 562c8f5cd201f63eeca1198d48e667c05e181fd671aaba243e60b4028bda84ea
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先注意拍摄的视角与距离：展示者与被展示者的位置关系，就是那个年代跨文化观看的结构——先看人，再看这个「看」字是怎么安排的。 ——这批图录照片今天已成为世博会研究的基本材料，每一张都对应会场的一个角落。
 ---
 
-![Samoan Girls - Chicago World's Fair 18](https://19century.chenhua.net/photos/1890s/auto-e43e796f-b6943463.jpg)
+![Samoan Girls - Chicago World's Fair 18](https://photo19c.chenhua.net/photos/1890s/auto-e43e796f-b6943463.jpg)
 
 一张 1893 年的纪实照片：「Samoan Girls – Chicago World’s Fair」——芝加哥世博会上的萨摩亚女孩们。出自 1894 年 1 月由 Historical Publishing Company 出版、J. W. Buel 所著的世博会图录（收照片约 300 幅，涵盖博览会各方面），经维基共享资源开放，公有领域。1893 年的芝加哥哥伦布纪念博览会纪念哥伦布抵达新大陆四百年。
 

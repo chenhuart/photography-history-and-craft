@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-3b679b8b-3b22243f.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-3b679b8b-3b22243f.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Havana_-_The_USS_Maine_and_Kentucky_in_Havana_harbor.jpg/960px-Havana_-_The_USS_Maine_and_Kentucky_in_Havana_harbor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 89e9de0c2dac9ff30afa90628a3b0bedac9f525f1e2c70fda4a2a9841a38a786
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   看这张明信片先读两艘军舰的轮廓：桅楼、烟囱与炮塔的布局——前无畏舰时代的标准像；再想港口的背景：哈瓦那湾的水面上，记忆与新舰并排停泊。
 ---
 
-![Havana - The USS Maine and Kentucky in Havana harbor](https://20century.chenhua.net/photos/1900s/auto-3b679b8b-3b22243f.jpg)
+![Havana - The USS Maine and Kentucky in Havana harbor](https://photo20c.chenhua.net/photos/1900s/auto-3b679b8b-3b22243f.jpg)
 
 一张约 1905 年的明信片影像：古巴哈瓦那港（Havana harbor）的美国军舰缅因号（USS Maine）与肯塔基号（Kentucky）。记录未著录拍摄者，为机械印刷明信片（照片印刷），无分隔背（Undivided back），编号 No. 3，经维基共享资源开放，公有领域。
 

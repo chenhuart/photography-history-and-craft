@@ -60,7 +60,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://19century.chenhua.net/photos/1870s/auto-f5c4b578-24c89773.jpg
+image: https://photo19c.chenhua.net/photos/1870s/auto-f5c4b578-24c89773.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/0c/Brooklyn_Bridge_Under_Construction_1878.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: e2174379db8040f175eaddb862b2000d3b2fd21ce0bbbb29525e1ba7bee93082
 image_width: 876
@@ -78,7 +78,7 @@ note: |-
   看这张照片先找缆索的方向：钢丝如何跨越水面、锚在哪里；再看桥塔与脚手架——施工的「现场感」，是这类照片区别于竣工照的地方。
 ---
 
-![Brooklyn Bridge Under Construction 1878](https://19century.chenhua.net/photos/1870s/auto-f5c4b578-24c89773.jpg)
+![Brooklyn Bridge Under Construction 1878](https://photo19c.chenhua.net/photos/1870s/auto-f5c4b578-24c89773.jpg)
 
 一张 1878 年的北美纪实照片：布鲁克林大桥（Brooklyn Bridge）施工中，钢丝缆索正在架设。作者佚名，经维基共享资源开放，公有领域。
 

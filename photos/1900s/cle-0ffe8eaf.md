@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://20century.chenhua.net/photos/1900s/cle-0ffe8eaf-c12139dc.jpg
+image: https://photo20c.chenhua.net/photos/1900s/cle-0ffe8eaf-c12139dc.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2017.11/2017.11_web.jpg
 image_sha256: f21e2f5d5ade2134758487b8ad918ede4f087c818aae955cb193769599ec7667
 image_width: 662
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找织物：纱丽的灰色调与头巾的覆盖范围；再看姿态与视线——肖像的正式感来自被摄者的端坐与面向。
 ---
 
-![Untitled (Portrait of a Woman in Gray Sari and Veil)](https://20century.chenhua.net/photos/1900s/cle-0ffe8eaf-c12139dc.jpg)
+![Untitled (Portrait of a Woman in Gray Sari and Veil)](https://photo20c.chenhua.net/photos/1900s/cle-0ffe8eaf-c12139dc.jpg)
 
 一张 1900 年代的照片：题为《无题（穿灰色纱丽与头巾的女子肖像）》（Untitled, Portrait of a Woman in Gray Sari and Veil）。记录作者不详，来源克利夫兰艺术博物馆（Cleveland Museum of Art），CC0 1.0 开放，馆藏编号 2017.11；源站著录未附画面描述。
 

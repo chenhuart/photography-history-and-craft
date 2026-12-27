@@ -74,7 +74,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://19century.chenhua.net/photos/1880s/auto-c804a5a8-38153dab.jpg
+image: https://photo19c.chenhua.net/photos/1880s/auto-c804a5a8-38153dab.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Currier_and_Ives_Brooklyn_Bridge2.jpg/1920px-Currier_and_Ives_Brooklyn_Bridge2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 5d41ed1b0bd557e119979fd3edf408aefeb32cb60b7e659ede5ed7d1b18d0749
 image_width: 1600
@@ -94,7 +94,7 @@ note: |-
   看这幅版画先找桥身的单跨结构与缆索的弧线，再对照原说明的数字——1595 英尺的单跨，在画面里的比例就是它的震撼来源。彩色石印让工程数据与图像一起进入大众视野。原说明的数字在画面里的比例，就是大桥震撼的来源。
 ---
 
-![Currier and Ives Brooklyn Bridge2](https://19century.chenhua.net/photos/1880s/auto-c804a5a8-38153dab.jpg)
+![Currier and Ives Brooklyn Bridge2](https://photo19c.chenhua.net/photos/1880s/auto-c804a5a8-38153dab.jpg)
 
 一幅 1883 年的彩色石版画：《Currier and Ives Brooklyn Bridge》，记录署名柯里耶与艾夫斯（Currier and Ives），纽约；来源维基共享资源，公有领域。
 

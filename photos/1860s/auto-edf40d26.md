@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1860s/auto-edf40d26-6524a35c.jpg
+image: https://photo19c.chenhua.net/photos/1860s/auto-edf40d26-6524a35c.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Gaucho1868b.jpg/960px-Gaucho1868b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: cec504bd9dce8da6286ec35ed639c266b68abc1f7ef583969718f192c118d497
 image_width: 851
@@ -82,7 +82,7 @@ note: |-
   补充：画面为阿根廷潘帕斯人蛋白照片，修复版影像；观看时先找人物姿态，再看服饰与背景。
 ---
 
-![Gaucho1868b](https://19century.chenhua.net/photos/1860s/auto-edf40d26-6524a35c.jpg)
+![Gaucho1868b](https://photo19c.chenhua.net/photos/1860s/auto-edf40d26-6524a35c.jpg)
 
 一张 1868 年的蛋白照片：《阿根廷的潘帕斯人》（Gaucho of the Argentine Republic）。记录署名欧 henio 库雷（Eugenio Courret），藏美国国会图书馆摄影版画部，经维基共享资源开放，公有领域；本件为修复版：经裁剪、去除损斑划痕、部分修补人物服饰，并调整直方图与色彩。
 

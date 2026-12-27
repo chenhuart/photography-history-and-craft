@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1970s/auto-6cf249e6-75fbeff7.jpg
+image: https://photo20c.chenhua.net/photos/1970s/auto-6cf249e6-75fbeff7.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Voyager-golden-record-lamination-bonding-8-31-1977_30812615156_o.jpg/960px-Voyager-golden-record-lamination-bonding-8-31-1977_30812615156_o.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 88cb91dde120bb25ae8999d0e2b8855dc68dd01e89914dda756f043f22836dd1
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   补充：画面中工序台面与设备环绕，双手正在压合唱片与保护结构；帧出自 JPL 金唱片制作档案。
 ---
 
-![Voyager-golden-record-lamination-bondi](https://20century.chenhua.net/photos/1970s/auto-6cf249e6-75fbeff7.jpg)
+![Voyager-golden-record-lamination-bondi](https://photo20c.chenhua.net/photos/1970s/auto-6cf249e6-75fbeff7.jpg)
 
 一张 1977 年的纪实照片：旅行者号金唱片的层压粘合工序，源站著录把日期记为 1977 年 8 月 31 日，出处为喷气推进实验室（JPL）的金唱片制作档案，NASA 作品，公有领域。
 

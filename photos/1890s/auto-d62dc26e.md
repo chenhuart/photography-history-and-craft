@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-d62dc26e-9f3039a9.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-d62dc26e-9f3039a9.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Photograph_with_caption_%22Lock_3%2C_Foundation._June_%2818%2995.%22_-_NARA_-_282353.jpg/960px-Photograph_with_caption_%22Lock_3%2C_Foundation._June_%2818%2995.%22_-_NARA_-_282353.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 0bef25dd40f978e2bac11a37b9e0d45016ff366dcb87579fe08daa546a4c6e4a
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这张照片先找基坑与垫层的层次，再看闸室轮廓的放线痕迹——基础照片的看点不在「壮观」，而在每一层都经得起回头看。
 ---
 
-![Photograph with caption "Lock 3, Found](https://19century.chenhua.net/photos/1890s/auto-d62dc26e-9f3039a9.jpg)
+![Photograph with caption "Lock 3, Found](https://photo19c.chenhua.net/photos/1890s/auto-d62dc26e-9f3039a9.jpg)
 
 一张 1895 年 6 月的工程纪实照片：图上题注为「Lock 3, Foundation」——第三号船闸的基础工程。记录出自美国国家档案馆（NARA），编号 282353，拍摄者不详，经维基共享资源开放，公有领域。
 

@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-c9fabf65-87a4b84d.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-c9fabf65-87a4b84d.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Sennaia-1900.jpg/960px-Sennaia-1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 484353f493a56d5729870a47228fdcb909b85c6fb8e9a8e9999b47ab670f3bf4
 image_width: 960
@@ -75,7 +75,7 @@ note: |-
   源站著录很简短：1900 年拍摄的圣彼得斯堡 Sennaya 广场。Sennaya 广场是圣彼得堡的老城中心之一，周边在 19 世纪末是干草市场与人流密集区。世纪之交的俄国城市影像多由职业摄影师拍摄，用于相册出版与明信片发行。看这张照片先注意广场的开阔度与周围建筑，再找行人与马车的分布——帝国首都的中心广场在世纪之交的日常面貌。Sennaya 广场周边在 19 世纪末是干草市场与手工业区，人流混杂。世纪之交的圣彼得堡影像多由职业摄影师拍摄，用于相册与明信片发行，是研究帝国首都城市面貌的常用材料。圣彼得堡的中心广场在世纪之交是帝国权力的展示面：建筑立面、广场铺装与人流共同构成首都的形象。这类照片经相册与明信片发行，是研究沙俄末期城市面貌的常用图像。
 ---
 
-![Sennaia-1900](https://20century.chenhua.net/photos/1900s/auto-c9fabf65-87a4b84d.jpg)
+![Sennaia-1900](https://photo20c.chenhua.net/photos/1900s/auto-c9fabf65-87a4b84d.jpg)
 
 一张 1900 年的纪实照片：圣彼得斯堡的 Sennaya 广场（Sennaya Square）。记录署名作者不详，经维基共享资源开放，公有领域；拍摄于 1900 年。
 

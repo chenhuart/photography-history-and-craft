@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1950s/auto-6acb7af7-a744c21a.jpg
+image: https://photo20c.chenhua.net/photos/1950s/auto-6acb7af7-a744c21a.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Habana_-_Hotel_Victoria.jpg/960px-Habana_-_Hotel_Victoria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 42a7b265cf51f03376d9e8eee0368a1b97ef1f8e9a617d4fe8a499af5c71f44e
 image_width: 960
@@ -78,7 +78,7 @@ note: |-
   看这张明信片先看正面图与地址：酒店立面的印刷、街道位置标注——一张 1950 年的哈瓦那酒店明信片，就是城市旅游史的印刷品，卡背的留言栏还空着，等待一个 1950 年的游客写下第一句话，卡背的分隔线就是留言的起点。
 ---
 
-![Habana - Hotel Victoria](https://20century.chenhua.net/photos/1950s/auto-6acb7af7-a744c21a.jpg)
+![Habana - Hotel Victoria](https://photo20c.chenhua.net/photos/1950s/auto-6acb7af7-a744c21a.jpg)
 
 一张约 1950 年的哈瓦那明信片：维多利亚酒店（Hotel Victoria），采用 photomechanical print，背面分隔（divided back）。源站著录写明其位置：第 19 街、L 与 M 街之间，前身为「Hotel Vedado」。记录作者不详（源站未著录），影像为明信片数字扫描，经维基共享资源开放，公有领域。
 

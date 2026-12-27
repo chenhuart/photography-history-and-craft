@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-2bb486b5-89a8bd7b.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-2bb486b5-89a8bd7b.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/StateLibQld_2_240950_Hubmobile_Red_Cross_ambulance_with_driver%2C_ca._1918.jpg/960px-StateLibQld_2_240950_Hubmobile_Red_Cross_ambulance_with_driver%2C_ca._1918.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 702b04f635ab35a9c8ffee83b51d66945dc4831cdf14a6115b6b432a2482d83d
 image_width: 960
@@ -79,6 +79,6 @@ note: |-
   一张约 1918 年的纪实照片：一辆哈伯福特牌红十字会救护车与司机。藏于昆士兰州立图书馆约翰·奥克斯利图书馆，编号 StateLibQld 2 240950，来源为维基共享资源，公有领域。第一次世界大战期间，红十字会救护车系统把汽车引入伤员后送：车辆被改装成可载员的救护平台，司机与志愿者构成运输网络；这张照片记录的正是这种救护车辆与司机的组合，属于当时车辆档案与救护系统记录的交叉影像。昆士兰州立图书馆的这批照片属于地方收藏数字化的部分，多为银盐印相。看这张照片先找车辆的品牌标识与车身涂装——红十字标志的位置与大小是当时救护车辆的识别方式；再看司机的坐姿与车辆的状态，那是这种救护工具的日常使用形态。
 ---
 
-![StateLibQld 2 240950 Hubmobile Red Cro](https://20century.chenhua.net/photos/1910s/auto-2bb486b5-89a8bd7b.jpg)
+![StateLibQld 2 240950 Hubmobile Red Cro](https://photo20c.chenhua.net/photos/1910s/auto-2bb486b5-89a8bd7b.jpg)
 
 一张约 1918 年的纪实照片：一辆哈伯福特牌红十字会救护车与司机。藏于昆士兰州立图书馆约翰·奥克斯利图书馆，编号 StateLibQld 2 240950，来源为维基共享资源，公有领域。第一次世界大战期间，红十字会救护车系统把汽车引入伤员后送：车辆被改装成可载员的救护平台，司机与志愿者构成运输网络；这张照片记录的正是这种救护车辆与司机的组合，属于当时车辆档案与救护系统记录的交叉影像。昆士兰州立图书馆的这批照片属于地方收藏数字化的部分，多为银盐印相。看这张照片先找车辆的品牌标识与车身涂装——红十字标志的位置与大小是当时救护车辆的识别方式；再看司机的坐姿与车辆的状态，那是这种救护工具的日常使用形态。

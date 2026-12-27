@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-63f85dd7-6ec535f4.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-63f85dd7-6ec535f4.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1990.133/1990.133_web.jpg
 image_sha256: e38ca93f5057f3f6f6695640e4963fb5332eabe90d30fd941940b8317e038944
 image_width: 1106
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找瀑布：它在崖壁上的位置与落差如何被交代——优胜美地影像的看点是「垂直的尺度」：用树与人的缺失反衬崖壁的高度；再看谷底的雾与光，那是这类风景摄影的时间感。
 ---
 
-![Valley of the Yosemite, from Rocky Ford](https://19century.chenhua.net/photos/1870s/cle-63f85dd7-6ec535f4.jpg)
+![Valley of the Yosemite, from Rocky Ford](https://photo19c.chenhua.net/photos/1870s/cle-63f85dd7-6ec535f4.jpg)
 
 一张 1872 年的照片：「Valley of the Yosemite, from Rocky Ford」——从 Rocky Ford 望优胜美地谷。记录署名 Eadweard J. Muybridge（美国，1830–1904），来源克利夫兰艺术博物馆，馆藏编号 1990.133，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
 

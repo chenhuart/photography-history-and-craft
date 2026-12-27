@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-4e7fa37a-e81bc93b.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-4e7fa37a-e81bc93b.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/First_flight3.jpg/960px-First_flight3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: b4aa93aaaddd23aaf1ce3d91e692a7eab0d0477350062fefa4cfc41ce2dc283c
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张照片先找两个人：一个俯卧操纵、一个奔跑平衡——第一次飞行不是坐在机器里，而是人用身体去配平它。
 ---
 
-![First flight3](https://20century.chenhua.net/photos/1900s/auto-4e7fa37a-e81bc93b.jpg)
+![First flight3](https://photo20c.chenhua.net/photos/1900s/auto-4e7fa37a-e81bc93b.jpg)
 
 一张 1903 年的黑白纪实照片：莱特兄弟「飞行者号」（Wright Flyer）在基蒂霍克（Kitty Hawk）的首次成功飞行，记录署名 John T. Daniels，公有领域。源站著录给出了那次飞行的全部数字：1903 年 12 月 17 日上午 10 时 35 分，机器在 12 秒内飞行了 120 英尺（36.6 米）；奥维尔·莱特俯卧在下机翼上操纵翼翘机构，威尔伯·莱特在旁奔跑保持平衡。
 

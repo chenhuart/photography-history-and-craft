@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-1939eadd-940c69b9.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-1939eadd-940c69b9.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Boat_Train_at_Fall_River_Wharf_station%2C_circa_1900.jpg/960px-Boat_Train_at_Fall_River_Wharf_station%2C_circa_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 5021d063cc2d833e4121019455546a77d17ffe290ad90f60dfd2c19855ba94e3
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这张照片先找铁轨延伸进码头的细节，再看车站站房与汽船的位置关系——一种已经消失的通勤方式，凝固在这一帧里。
 ---
 
-![Boat Train at Fall River Wharf station](https://20century.chenhua.net/photos/1900s/auto-1939eadd-940c69b9.jpg)
+![Boat Train at Fall River Wharf station](https://photo20c.chenhua.net/photos/1900s/auto-1939eadd-940c69b9.jpg)
 
 一张约 1900 年的纪实照片：清晨的福尔里弗码头车站（Fall River Wharf station），北行的「船火车」（Boat Train）即将出发驶往波士顿。记录未著录拍摄者，经维基共享资源开放，公有领域。
 

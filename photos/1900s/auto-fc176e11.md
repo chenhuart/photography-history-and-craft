@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-fc176e11-6c2e4229.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-fc176e11-6c2e4229.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Potsdam%2C_steamship_%281900%29_-_LoC_4a20379u.jpg/960px-Potsdam%2C_steamship_%281900%29_-_LoC_4a20379u.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: b18be272bb10711186ee523331e281eec5b011e349a0364a55913e25d3ef5dde
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   看这张照片先找烟囱与桅杆的组合：蒸汽与帆索并存是 1900 年班轮的过渡形态；再看船体的尺度——远洋邮轮的体量在画面里的比例。
 ---
 
-![Potsdam, steamship (1900) - LoC 4a2037](https://20century.chenhua.net/photos/1900s/auto-fc176e11-6c2e4229.jpg)
+![Potsdam, steamship (1900) - LoC 4a2037](https://photo20c.chenhua.net/photos/1900s/auto-fc176e11-6c2e4229.jpg)
 
 一张 1900 至 1910 年间的纪实照片：蒸汽船「Potsdam」号（波茨坦号，远洋班轮）。记录署名 Fred Pansing（1854–1912），来源维基共享资源，公有领域，藏于美国国会图书馆（编号 det.4a20379）；源站著录注明这是一艘 ocean liner（远洋邮轮）。
 

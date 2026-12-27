@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-ddd0113a-9f254e79.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-ddd0113a-9f254e79.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Sydney_ferry_KANIMBLA_at_Milson_Point_kept_afloat_by_crane_after_collision_with_BALGOWLAH.jpg/960px-Sydney_ferry_KANIMBLA_at_Milson_Point_kept_afloat_by_crane_after_collision_with_BALGOWLAH.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: b0573c1883f77bf9eab2f9f5376f2ebda07b9607811fbd468440bb30c3a9f70a
 image_width: 960
@@ -90,7 +90,7 @@ note: |-
   看这张照片先找吊索与船体的连接点——一艘渡轮的存亡悬在一根钢缆上，事故摄影的力量全在这种悬置感里；画面里的黑暗与光亮，是事故现场的戏剧性来源。
 ---
 
-![Sydney ferry KANIMBLA at Milson Point kept afloat by crane after collision with BALGOWLAH](https://20century.chenhua.net/photos/1920s/auto-ddd0113a-9f254e79.jpg)
+![Sydney ferry KANIMBLA at Milson Point kept afloat by crane after collision with BALGOWLAH](https://photo20c.chenhua.net/photos/1920s/auto-ddd0113a-9f254e79.jpg)
 
 一张 1927 年的闪光灯事故照片：悉尼渡轮 Kanimbla 号与 Balgowlah 号相撞后，在米尔森角（米尔森角（Milsons Point））Dorman Long 船厂码头被起重机吊索托住船身。源站著录：照片摄于碰撞后四小时，左上角可见起重机的一部分，闪光灯摄影留下夜间的事故现场。记录未署名，经维基共享资源开放，公有领域。
 

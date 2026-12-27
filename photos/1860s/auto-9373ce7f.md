@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1860s/auto-9373ce7f-ddcd796c.jpg
+image: https://photo19c.chenhua.net/photos/1860s/auto-9373ce7f-ddcd796c.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Camp_of_Confederate_Prisoners_at_Belle_Plain%2C_May_12%2C_1863_MET_DP70599.jpg/960px-Camp_of_Confederate_Prisoners_at_Belle_Plain%2C_May_12%2C_1863_MET_DP70599.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 0c1d6c1b74749bede2cea04907554fe89f7354632a54f7ba111da04d9dd31152
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   补充：画面为贝尔普莱恩邦联战俘营全景，营房与人物构成场景；观看时先找营房的排布，再看人物的活动。
 ---
 
-![Camp of Confederate Prisoners at Belle](https://19century.chenhua.net/photos/1860s/auto-9373ce7f-ddcd796c.jpg)
+![Camp of Confederate Prisoners at Belle](https://photo19c.chenhua.net/photos/1860s/auto-9373ce7f-ddcd796c.jpg)
 
 一张 1863 年的全景照片：《贝尔普莱恩的邦联战俘营》（1863 年 5 月 12 日）。记录署名奥 Sullivan／布雷迪，经大都会艺术博物馆捐赠入维基共享资源，CC0。源站著录标明其为全景（panorama）摄影。
 

@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-d2a85d1b-a0ce438d.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-d2a85d1b-a0ce438d.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Prince_William_-_Crown_Prince%2C_King_Sweden_at_Olympic_games_LCCN2014692780.jpg/960px-Prince_William_-_Crown_Prince%2C_King_Sweden_at_Olympic_games_LCCN2014692780.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: eb79541a403454ace313fd29c6ee8747e03c39ab711cf0305417d3b315a398db
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   来源为美国国会图书馆贝因新闻社收藏，公有领域。看这张照片先注意王室成员的着装与场合布置：奥运会开幕式上的正式礼服说明这场赛事从起点就被赋予了国家仪式感——照片记录的是体育与王权的合影；留意背景中的观众席，那是奥运观众的第一代影像。
 ---
 
-![Prince William - Crown Prince, King Sw](https://20century.chenhua.net/photos/1910s/auto-d2a85d1b-a0ce438d.jpg)
+![Prince William - Crown Prince, King Sw](https://photo20c.chenhua.net/photos/1910s/auto-d2a85d1b-a0ce438d.jpg)
 
 一张 1912 年的新闻照片：瑞典王室成员出席斯德哥尔摩奥运会。记录署名 Bain News Service，藏美国国会图书馆，玻璃底片 5×7 英寸，公有领域；源站题名中的『Prince William - Crown Prince, King Sweden』指当时的瑞典王储（后来的古斯塔夫六世·阿道夫）。
 

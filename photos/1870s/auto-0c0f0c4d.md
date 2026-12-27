@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1870s/auto-0c0f0c4d-6a812377.jpg
+image: https://photo19c.chenhua.net/photos/1870s/auto-0c0f0c4d-6a812377.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Procession_of_Idols%2C_Jammu%2C_India%2C_ca.1875-ca.1940_%28imp-cswc-GB-237-CSWC47-LS10-012%29.jpg/960px-Procession_of_Idols%2C_Jammu%2C_India%2C_ca.1875-ca.1940_%28imp-cswc-GB-237-CSWC47-LS10-012%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: c1d693bbf3d6c4bde2b9ab66637b1e93bd8ab27779701dc98b3eaca38e026709
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先找神像的位置：被举过人群的一尊，是画面的焦点；再看两侧建筑与人群密度——游行的规模，就藏在街道与人群的比值里。
 ---
 
-![Procession of Idols, Jammu, India, ca.](https://19century.chenhua.net/photos/1870s/auto-0c0f0c4d-6a812377.jpg)
+![Procession of Idols, Jammu, India, ca.](https://photo19c.chenhua.net/photos/1870s/auto-0c0f0c4d-6a812377.jpg)
 
 一张约 1875 至 1940 年间拍摄的南亚纪实照片：印度查谟（Jammu）的神像游行。作者不详（源站未著录），经维基共享资源开放，公有领域。
 

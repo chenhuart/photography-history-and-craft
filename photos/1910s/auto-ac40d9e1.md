@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-ac40d9e1-752292c8.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-ac40d9e1-752292c8.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Wellman_airship_-_props_of_airship_1910%3F_LCCN2002722165.jpg/960px-Wellman_airship_-_props_of_airship_1910%3F_LCCN2002722165.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 3e99778a1d99b3f452fcc404cfa4232029fc9de791b9c902f9ede924116ccb56
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先保持著录给出的不确定标记：题名带问号说明连国会图书馆也无法确证内容——这提醒我们，早期新闻照片的语境流失是普遍问题，图像需要文献来锚定；在问号面前，猜测应当止步。
 ---
 
-![Wellman airship - props of airship 1910? LCCN2002722165](https://20century.chenhua.net/photos/1910s/auto-ac40d9e1-752292c8.jpg)
+![Wellman airship - props of airship 1910? LCCN2002722165](https://photo20c.chenhua.net/photos/1910s/auto-ac40d9e1-752292c8.jpg)
 
 一张约 1910 年的新闻照片：Wellman 飞艇的相关影像。记录署名 George Grantham Bain Collection（贝因新闻社收藏），藏美国国会图书馆（编号 LCCN2002722165），公有领域；源站著录题名本身即带问号（props of airship 1910?），内容存不确定性。
 

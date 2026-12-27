@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-2efbc131-17d06a65.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-2efbc131-17d06a65.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Dust_Bowl_-_Dallas%2C_South_Dakota_1936.jpg/960px-Dust_Bowl_-_Dallas%2C_South_Dakota_1936.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 528d16fac35d0feeecbd19285a86602d25fc717a83817387d7ba83d2f1861734
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   看这张照片先找机械被埋的深度——土堆的高度就是灾情的刻度；一张照片里的农场，是尘暴年代的废墟标本。
 ---
 
-![Dust Bowl - Dallas, South Dakota 1936](https://20century.chenhua.net/photos/1930s/auto-2efbc131-17d06a65.jpg)
+![Dust Bowl - Dallas, South Dakota 1936](https://photo20c.chenhua.net/photos/1930s/auto-2efbc131-17d06a65.jpg)
 
 一张 1936 年 5 月 13 日的纪实照片：南达科他州 Dallas 的农舍场院，机械被尘暴积土掩埋。源站著录：这是大尘暴（Dust Bowl）时期——北美大平原地区的农业、生态与经济灾难——的现场记录；摄影出自美国农业部系统，署名 Sloan（?），影像编号 00di0971。经维基共享资源开放，公有领域。
 

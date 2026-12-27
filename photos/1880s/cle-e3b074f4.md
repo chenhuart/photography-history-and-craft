@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1880s/cle-e3b074f4-813230c5.jpg
+image: https://photo19c.chenhua.net/photos/1880s/cle-e3b074f4-813230c5.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2023.121.4.3/2023.121.4.3_web.jpg
 image_sha256: db5b18a56f418c0c5b789ef4c5611a6b851208a46906209af17179d9081576cb
 image_width: 566
@@ -72,7 +72,7 @@ note: |-
   看这张肖像先看衣料与佩饰的层次：纱丽的褶纹、耳饰与鼻环的形制，是判断地域与身份的第一手材料；再看人物目光的方向——被拍摄者的眼神往往泄露她对镜头的态度。
 ---
 
-![Indian Lady 250 BC (verso, right)](https://19century.chenhua.net/photos/1880s/cle-e3b074f4-813230c5.jpg)
+![Indian Lady 250 BC (verso, right)](https://photo19c.chenhua.net/photos/1880s/cle-e3b074f4-813230c5.jpg)
 
 一张约 1882 至 87 年拍于南亚的肖像照片：题名「印度妇女」（Indian Lady），为达亚尔 album 册页中的一幅，编号尾缀 4.3 提示它从整册中裁出。记录署名拉贾·丁·达亚尔（Raja Deen Dayal，1844–1905），现藏克利夫兰艺术博物馆，以 CC0 开放；源站未附著录，画面内容以题名为据。
 

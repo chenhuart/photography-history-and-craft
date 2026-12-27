@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-aee0e73c-0ff85737.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-aee0e73c-0ff85737.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/US_64th_regiment_celebrate_the_Armistice.jpg/960px-US_64th_regiment_celebrate_the_Armistice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 367916256a74c7bdad964e8177aa19520dc0e3a70cd437de0972e6090fc58a24
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   来源为美国国家档案馆藏品，公有领域。看这张照片先找人物的表情与肢体语言：没有战斗装备的紧绷，取而代之的是松弛与聚集——从战斗到庆祝的转换，就发生在同一支部队身上，这是照片最动人的地方；注意有没有人还穿着战斗装备，那是战争尚未远去的证据。
 ---
 
-![US 64th regiment celebrate the Armisti](https://20century.chenhua.net/photos/1910s/auto-aee0e73c-0ff85737.jpg)
+![US 64th regiment celebrate the Armisti](https://photo20c.chenhua.net/photos/1910s/auto-aee0e73c-0ff85737.jpg)
 
 一张 1918 年 11 月 11 日的纪实照片：美国陆军第 64 团（第 7 步兵师）庆祝停战消息。记录出自美国国家档案馆，经维基共享资源开放，公有领域；源站著录：士兵们庆祝停战协定消息，日期为 1918 年 11 月 11 日。
 

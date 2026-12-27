@@ -66,7 +66,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://19century.chenhua.net/photos/1860s/auto-a431c3f4-d1a449b5.jpg
+image: https://photo19c.chenhua.net/photos/1860s/auto-a431c3f4-d1a449b5.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Album_de_l%27Isthme_de_Suez_-_A._Couvreux_entrepreneur_%C3%A0_Vigneux_%28S%26O%29_-_Cuvier%2C_photographe_%C3%A0_El-Guisr_%28Egypte%29_-_btv1b84514946_%2843_of_48%29.jpg/1920px-Album_de_l%27Isthme_de_Suez_-_A._Couvreux_entrepreneur_%C3%A0_Vigneux_%28S%26O%29_-_Cuvier%2C_photographe_%C3%A0_El-Guisr_%28Egypte%29_-_btv1b84514946_%2843_of_48%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 024356dd926cb05d62dedd422420063501ebef04f1b66d03878f434b5fddc933
 image_width: 1600
@@ -83,7 +83,7 @@ note: |-
   补充：画面为苏伊士地峡相册第 43 幅，地峡工程与沙漠构成主体；观看时先找工程的走向，再看地貌的分布。
 ---
 
-![Album de l'Isthme de Suez - A. Couvreux entrepreneur à Vigneux (S&O) - Cuvier, photographe à El-Guisr (Egypte) - btv1b84514946 (43 of 48)](https://19century.chenhua.net/photos/1860s/auto-a431c3f4-d1a449b5.jpg)
+![Album de l'Isthme de Suez - A. Couvreux entrepreneur à Vigneux (S&O) - Cuvier, photographe à El-Guisr (Egypte) - btv1b84514946 (43 of 48)](https://photo19c.chenhua.net/photos/1860s/auto-a431c3f4-d1a449b5.jpg)
 
 一帧 1860 年代苏伊士地峡 album 照片：《苏伊士地峡相册》第 43 幅（共 48 幅）。记录署名库维耶（Cuvier），1860 年代驻埃及摄影师，为法国承包商 A. 库弗雷（Entreprise Couvreux，维涅）拍摄；经维基共享资源开放，公有领域，法国国家图书馆藏（编号 btv1b84514946）。
 

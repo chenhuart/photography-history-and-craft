@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-b6f673f5-fc240bc1.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-b6f673f5-fc240bc1.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Marshall_Plan_Wives_Fund_-_DPLA_-_1e0c523e634ca471d71eb889fe68d7f0.jpg/960px-Marshall_Plan_Wives_Fund_-_DPLA_-_1e0c523e634ca471d71eb889fe68d7f0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 95460e134a3961c64699cb944e7964c738193ac3f75e800e5eb418f28a2d9bc0
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张照片先找场景的细节：活动或人物的状态、背景的环境——一场经济计划的另一面，是人对人的照顾——援助的不只是物资，还有家属与社群——人道的维度藏在名目里——基金的名字比物资清单更软。
 ---
 
-![Marshall Plan Wives Fund - DPLA - 1e0c](https://20century.chenhua.net/photos/1940s/auto-b6f673f5-fc240bc1.jpg)
+![Marshall Plan Wives Fund - DPLA - 1e0c](https://photo20c.chenhua.net/photos/1940s/auto-b6f673f5-fc240bc1.jpg)
 
 一张 1948 年的纪实照片：马歇尔计划妻子基金（Marshall Plan Wives Fund）相关场景。记录署名美国国务院，影像由美国国家档案馆转出（经数字公共图书馆 DPLA 合作项目数字化，馆藏编号 20002056），经维基共享资源开放，公有领域。
 

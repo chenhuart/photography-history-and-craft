@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-11c8b8be-0b659e25.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-11c8b8be-0b659e25.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Panama_Canal_construction%2C_1913-_construction_of_lock%3B_ground_view_toward_gates_LCCN2006684538.jpg/960px-Panama_Canal_construction%2C_1913-_construction_of_lock%3B_ground_view_toward_gates_LCCN2006684538.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 7f848a9ea2315f7ff83d266d94f5dbc7999b00df7b3293fe4e73ec957ce77ff6
 image_width: 960
@@ -81,6 +81,6 @@ note: |-
   一张 1913 年拍摄的纪实照片：巴拿马运河建设中的船闸工程，从地面朝闸门方向看的视角。来源为美国国会图书馆，编号 LCCN2006684538，经维基共享资源开放，公有领域。1913 年巴拿马运河接近完工，加通船闸是运河工程的核心部分——船闸通过水位升降让船只翻越地峡，是整条运河技术难度的集中体现。这类工程照片多为银盐印相，属于国会图书馆「高需求零星收藏」的一部分，记录了运河建设的关键阶段；当时从勘察、开挖到船闸浇筑历时十余年，数十万工人在热带丛林与山地中施工，照片是这个浩大工程留在纸面上的少数证据。看这张照片先找闸门与混凝土结构的尺度——船闸的巨型尺寸就是这项工程的规模；再看施工机械与人员的位置关系，那是建设现场的日常，也是这项世纪工程被记录的方式。
 ---
 
-![Panama Canal construction, 1913- const](https://20century.chenhua.net/photos/1910s/auto-11c8b8be-0b659e25.jpg)
+![Panama Canal construction, 1913- const](https://photo20c.chenhua.net/photos/1910s/auto-11c8b8be-0b659e25.jpg)
 
 一张 1913 年拍摄的纪实照片：巴拿马运河建设中的船闸工程，从地面朝闸门方向看的视角。来源为美国国会图书馆，编号 LCCN2006684538，经维基共享资源开放，公有领域。1913 年巴拿马运河接近完工，加通船闸是运河工程的核心部分——船闸通过水位升降让船只翻越地峡，是整条运河技术难度的集中体现。这类工程照片多为银盐印相，属于国会图书馆「高需求零星收藏」的一部分，记录了运河建设的关键阶段；当时从勘察、开挖到船闸浇筑历时十余年，数十万工人在热带丛林与山地中施工，照片是这个浩大工程留在纸面上的少数证据。看这张照片先找闸门与混凝土结构的尺度——船闸的巨型尺寸就是这项工程的规模；再看施工机械与人员的位置关系，那是建设现场的日常，也是这项世纪工程被记录的方式。

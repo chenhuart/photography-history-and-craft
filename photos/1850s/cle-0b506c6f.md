@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-0b506c6f-759de455.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-0b506c6f-759de455.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1997.42/1997.42_web.jpg
 image_sha256: 5c3ace0c6e74c560030714e55562d86328d638ec1a2d6bb2032c6c7c8d268448
 image_width: 753
@@ -72,7 +72,7 @@ note: |-
   看这张照片先看戏装与姿态：演员在台上扮成角色，照片把角色再扮成「影像」——两层扮演叠加，一张剧照因此是戏剧史的切片——莫里哀的台词活在剧场里，阿尔塞斯特的姿态活在照片里。
 ---
 
-![Mr. Leroux in the Role of Alceste in Le Misanthrope](https://19century.chenhua.net/photos/1850s/cle-0b506c6f-759de455.jpg)
+![Mr. Leroux in the Role of Alceste in Le Misanthrope](https://photo19c.chenhua.net/photos/1850s/cle-0b506c6f-759de455.jpg)
 
 一张 1850 年代中期的照片，源站题名「Mr. Leroux in the Role of Alceste in Le Misanthrope」——勒鲁先生在莫里哀《厌世者》中饰演阿尔塞斯特的剧照。记录署名 Julien Vallou de Villeneuve（法国，1795–1866），他是巴黎早期摄影与石印出身，1850 年代已从事摄影，现藏克利夫兰艺术博物馆（编号 1997.42），CC0 开放。
 

@@ -80,7 +80,7 @@ note: |-
   看这张照片先注意孩子的姿态与独轮车的关系：推、拉、扶——一辆车的不同用法，就是儿童与工具互动的全部故事；照片的价值在于记录这种无人安排的真实。
 ---
 
-![Children walking with a wheelbarrow (2781022278)](https://20century.chenhua.net/photos/1900s/auto-05a9c52b-19fe9432.jpg)
+![Children walking with a wheelbarrow (2781022278)](https://photo20c.chenhua.net/photos/1900s/auto-05a9c52b-19fe9432.jpg)
 
 一张约 1890 至 1900 年的纪实照片：「Children walking with a wheelbarrow」——推着独轮车的孩子们。记录出自英国国家媒体博物馆（National Media Museum，即美国伊士曼柯达博物馆前身）的藏品，经维基共享资源开放，标注为「已知无版权限制」。源站著录写明画面题名为「Children walking with a wheelbarrow, about 1890」，属柯达博物馆藏。
 

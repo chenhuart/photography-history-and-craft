@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://21century.chenhua.net/photos/2010s/auto-e51085cd-e41ddb45.jpg
+image: https://photo21c.chenhua.net/photos/2010s/auto-e51085cd-e41ddb45.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Pillars_of_creation_2014_HST_WFC3-UVIS_full-res_denoised.jpg/960px-Pillars_of_creation_2014_HST_WFC3-UVIS_full-res_denoised.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 84dac9da01358b3a1e13a1e1f5f6967c29545503e36872da717dcd131f685077
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这帧影像先找柱顶的「丝状物」：那些细丝是被恒星风吹散的气体——创生与毁灭，在同一张照片里。
 ---
 
-![Pillars of creation 2014 HST WFC3-UVIS](https://21century.chenhua.net/photos/2010s/auto-e51085cd-e41ddb45.jpg)
+![Pillars of creation 2014 HST WFC3-UVIS](https://photo21c.chenhua.net/photos/2010s/auto-e51085cd-e41ddb45.jpg)
 
 一帧 2014 年的影像：哈勃空间望远镜以宽视野相机 3 号紫外可见光通道（WFC3-UVIS）重访「创生之柱」，源站著录写明与 1995 年的原始拍摄相比，这次可见光影像更锐、视野更宽，由多帧曝光合成，柱体高约 5 光年，暗色指状结构是柱间气流，记录署名 NASA、ESA 与哈勃遗产团队（STScI/AURA），公有领域。
 

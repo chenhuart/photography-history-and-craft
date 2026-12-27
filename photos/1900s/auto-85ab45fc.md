@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-85ab45fc-2973414d.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-85ab45fc-2973414d.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Planta_da_cidade_do_Rio_de_Janeiro_LOC_2012593122.jpg/960px-Planta_da_cidade_do_Rio_de_Janeiro_LOC_2012593122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 245cd8f9ab010610884e3caa19daa41a992436fd8b821efc4558bd87c78676ed
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这张图先找海岸线与山丘等高线的关系，再对照背面手写的年代——一张地图上的 1900 年，比照片更精确地框定了城市的边界。
 ---
 
-![Planta da cidade do Rio de Janeiro LOC](https://20century.chenhua.net/photos/1900s/auto-85ab45fc-2973414d.jpg)
+![Planta da cidade do Rio de Janeiro LOC](https://photo20c.chenhua.net/photos/1900s/auto-85ab45fc-2973414d.jpg)
 
 一张 1900 年的里约热内卢城市地图（Planta da cidade do Rio de Janeiro），出自美国国会图书馆藏，编号 2012593122，作者 Reis, Manoel Pereira，经维基共享资源开放。源站著录说明：以等高线表示地形，指北方向朝右下方；背面有手写墨迹注明「Brazil (City of Rio Janeiro) 1900」，为年代提供了可靠依据；地图分幅拼合为一张并裱于布面；国会图书馆同时提供栅格图像。
 

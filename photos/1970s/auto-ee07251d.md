@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1970s/auto-ee07251d-eda8d736.jpg
+image: https://photo20c.chenhua.net/photos/1970s/auto-ee07251d-eda8d736.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/The_Shuttle_Enterprise_-_GPN-2000-001363.jpg/960px-The_Shuttle_Enterprise_-_GPN-2000-001363.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 19eb9bdd1755334de0c9d48d485c33886d11ee9db3c4f7526869278b708ec426
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   补充：画面中原型机与剧组演员并立，机身比例特异，背景为制造厂；帧编号 GPN-2000-001363，出自 NASA 档案影像。
 ---
 
-![The Shuttle Enterprise - GPN-2000-0013](https://20century.chenhua.net/photos/1970s/auto-ee07251d-eda8d736.jpg)
+![The Shuttle Enterprise - GPN-2000-0013](https://photo20c.chenhua.net/photos/1970s/auto-ee07251d-eda8d736.jpg)
 
 一帧 1976 年的影像：航天飞机原型机「企业号」驶出帕姆代尔制造厂，与《星际迷航》剧组演员同框，编号 GPN-2000-001363，NASA 作品，公有领域。源站著录列出在场者：NASA 局长弗莱彻，《星际迷航》演员德福雷斯特·凯利（「老骨头」麦科伊）、武井乔治（苏鲁）、詹姆斯·杜汉（斯科特）、尼切尔·尼科尔斯（乌胡拉）与伦纳德·尼莫伊等。
 

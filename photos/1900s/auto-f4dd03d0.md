@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-f4dd03d0-fe87baff.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-f4dd03d0-fe87baff.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Mexico._Street_market%2C_Mexico_City_LCCN2016826961.jpg/960px-Mexico._Street_market%2C_Mexico_City_LCCN2016826961.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: f8c726a69bbbfafb6fcc43ed3ac2ca4c56d4ea5401cd6e6e5ed31196cce1747f
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这张照片先找市场摊位：货物与遮阳棚的排布；再看人群——街头市场的活力就是画面的重心。
 ---
 
-![Mexico. Street market, Mexico City LCC](https://20century.chenhua.net/photos/1900s/auto-f4dd03d0-fe87baff.jpg)
+![Mexico. Street market, Mexico City LCC](https://photo20c.chenhua.net/photos/1900s/auto-f4dd03d0-fe87baff.jpg)
 
 一张 1909 至 1920 年间的玻璃底片：墨西哥城街头市场（Street market, Mexico City）。记录署名 National Photo Company Collection，来源维基共享资源，公有领域，藏于美国国会图书馆（编号 LCCN2016826961）；源站著录注明这是一张玻璃底片，尺寸不超过 5×7 英寸。
 

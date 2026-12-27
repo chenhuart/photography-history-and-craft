@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1850s/auto-4c1be3bf-17696d02.jpg
+image: https://photo19c.chenhua.net/photos/1850s/auto-4c1be3bf-17696d02.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Unidentified_woman_c1850_daguerreotype_by_Southworth_%26_Hawes.jpg/960px-Unidentified_woman_c1850_daguerreotype_by_Southworth_%26_Hawes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: de9b3400980d69b7e1f9281fc93110d2d0039af6cc6366ff1681122054de2e36
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   看这张照片先找修饰痕迹：源站著录 retouched——修版在银版时代常见，用笔在铜版上轻刮补饰；再看衣饰与发型，那里面藏着比「安东尼」更可靠的时代信息。
 ---
 
-![Unidentified woman c1850 daguerreotype](https://19century.chenhua.net/photos/1850s/auto-4c1be3bf-17696d02.jpg)
+![Unidentified woman c1850 daguerreotype](https://photo19c.chenhua.net/photos/1850s/auto-4c1be3bf-17696d02.jpg)
 
 一张约 1850 年的银版肖像，源站题名「Unidentified woman c1850 daguerreotype」：一位身份未明的女士，源站著录说明这张银版经过修饰（retouched），曾被大都会艺术博物馆误认为是苏珊·B·安东尼。记录署名摄影师 Southworth & Hawes，现藏大都会艺术博物馆，经维基共享资源开放，公有领域。
 

@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-9ba332e8-0538c9c4.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-9ba332e8-0538c9c4.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/An_incident_in_March_soon_after_completion_of_the_hut%2C_Adelie_Land_Australasian_Antarctic_Expedition%2C_1911-1914.jpg/960px-An_incident_in_March_soon_after_completion_of_the_hut%2C_Adelie_Land_Australasian_Antarctic_Expedition%2C_1911-1914.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: b3f611be67d2cef2025b2199146a2b0b148bf397d53c134e57aac0acbfad0e20
 image_width: 960
@@ -88,7 +88,7 @@ note: |-
   来源为维基共享资源，公有领域。看这张照片先找雪堆与门框的关系：积雪已高过回廊台阶，人须『push』而入——照片没有渲染危险，却让危险自己显形，这正是它的纪实力量；注意门缝里漏出的光，那是棚屋内部与外部暴风的分界线。
 ---
 
-![An incident in March soon after comple](https://20century.chenhua.net/photos/1910s/auto-9ba332e8-0538c9c4.jpg)
+![An incident in March soon after comple](https://photo20c.chenhua.net/photos/1910s/auto-9ba332e8-0538c9c4.jpg)
 
 一张约 1912 年 3 月的照片：南极大陆阿德利地，奥 australasian 南极探险队（1911–1914）棚屋建成后不久的一次事件：夜班守夜人 Hodgeman 顶着急剧堆积的吹雪推开回廊门返回。记录出自探险队影像集，经维基共享资源开放，公有领域；人物身份源站存疑未定。
 

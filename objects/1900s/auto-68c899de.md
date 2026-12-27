@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/objects/1900s/auto-68c899de-35b5a6c9.jpg
+image: https://photo20c.chenhua.net/objects/1900s/auto-68c899de-35b5a6c9.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Stereoscope%2C_Richard_Verascope%2C_ca._1900_%28CH_18392047%29.jpg/960px-Stereoscope%2C_Richard_Verascope%2C_ca._1900_%28CH_18392047%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: dee31212c4af8ac8dab82c2b253ef86d1f2b265448dc6a007268c7160693c210
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   补充：画面为立体镜的金属架与调焦旋钮，盒内印有制造商名；观看时先找调焦旋钮的位置，再看金属架结构。
 ---
 
-![Stereoscope, Richard Verascope, ca. 19](https://20century.chenhua.net/objects/1900s/auto-68c899de-35b5a6c9.jpg)
+![Stereoscope, Richard Verascope, ca. 19](https://photo20c.chenhua.net/objects/1900s/auto-68c899de-35b5a6c9.jpg)
 
 一台约 1900 年的小型立体镜，巴黎 Brevetés 制造，馆藏编号 CH 18392047。盒盖打开后是放置幻灯片的金属架，侧面有调焦旋钮，盒内金属板上印有制造商名。记录经维基共享资源开放，公有领域。
 

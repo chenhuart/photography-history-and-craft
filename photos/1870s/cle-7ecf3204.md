@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-7ecf3204-423e0087.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-7ecf3204-423e0087.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.6.cc/2024.6.cc_web.jpg
 image_sha256: c57392575f6c402064cee77c2d1081c955ee12fece6dd0eb27d69bca381dfeb5
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先读水的轨迹：河道在峡谷里如何转折——峡谷影像的看点是「时间的形状」：水切出的曲线就是地形的日记；再看崖壁的植被线，它交代了高度与水分，也就交代了行的难度。
 ---
 
-![River Gorge Above Lalpura](https://19century.chenhua.net/photos/1870s/cle-7ecf3204-423e0087.jpg)
+![River Gorge Above Lalpura](https://photo19c.chenhua.net/photos/1870s/cle-7ecf3204-423e0087.jpg)
 
 一张 1878–80 年间的蛋白印相照片：「River Gorge Above Lalpura」——拉尔普拉上游的峡谷。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号 2024.6.cc，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 

@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://21century.chenhua.net/photos/2000s/auto-f83edb0e-967e766a.png
+image: https://photo21c.chenhua.net/photos/2000s/auto-f83edb0e-967e766a.png
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Blue_Marble_2002.png/960px-Blue_Marble_2002.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 9ba965e29a382dcdf1b1a46d101c4175a688ffa51a93d92e83f827cf93ee547c
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这帧影像先找云与陆地的接缝：无缝不是没有缝，是缝被算法藏起来了——合成图的美，建立在「被隐藏的工作量」上。
 ---
 
-![Blue Marble 2002](https://21century.chenhua.net/photos/2000s/auto-f83edb0e-967e766a.png)
+![Blue Marble 2002](https://photo21c.chenhua.net/photos/2000s/auto-f83edb0e-967e766a.png)
 
 一帧 2002 年的影像：「蓝色弹珠」2002 版，源站著录写明这是当时最详细的地球真彩色影像：科学家与可视化人员用 Terra 卫星 MODIS 等卫星观测数据，把数月的陆地、海洋、海冰与云观测拼接成每平方公里无缝的真彩色拼图，记录署名 NASA 戈达德空间飞行中心，公有领域。
 

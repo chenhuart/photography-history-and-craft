@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-6ac0bdeb-60756613.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-6ac0bdeb-60756613.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/SanAntonioCubaCasaTecho1920.jpg/960px-SanAntonioCubaCasaTecho1920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 87384f9755114a5dbdb703819afc06aa8cd0e472c1d91ae04e5a9c556a396cfa
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   来源为维基共享资源，公有领域。看这张照片先注意屋顶的茅草层次与建筑结构：这种屋顶工艺适应热带气候，照片的记录目的虽是档案性的，却也意外保存了一种正在消失的建筑传统；注意房屋与植被的关系，那是乡村生活的生态语境。
 ---
 
-![SanAntonioCubaCasaTecho1920](https://20century.chenhua.net/photos/1920s/auto-6ac0bdeb-60756613.jpg)
+![SanAntonioCubaCasaTecho1920](https://photo20c.chenhua.net/photos/1920s/auto-6ac0bdeb-60756613.jpg)
 
 一张约 1920 年的纪实照片：古巴圣安东尼奥（Oriente 省）的茅草农舍。记录署名 O. E. Meinzer，出自美国地质调查局（U.S. Geological Survey）照片收藏，经维基共享资源开放，公有领域；源站著录：『圣安东尼奥的典型住宅，Oriente 省，古巴』。
 

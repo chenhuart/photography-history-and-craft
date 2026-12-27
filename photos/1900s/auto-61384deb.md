@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-61384deb-a3909ac0.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-61384deb-a3909ac0.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Constantinople_-_street_LCCN2014715175.jpg/960px-Constantinople_-_street_LCCN2014715175.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 60d3375614a88ce770a2273e311c30141779727edb37dcda59423e491afa384c
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   看这张照片先找街道铺面与建筑立面的混合风格：世纪之交的伊斯坦布尔，一条街上就能看见帝国的旧城与新区在对话。
 ---
 
-![Constantinople - street LCCN2014715175](https://20century.chenhua.net/photos/1900s/auto-61384deb-a3909ac0.jpg)
+![Constantinople - street LCCN2014715175](https://photo20c.chenhua.net/photos/1900s/auto-61384deb-a3909ac0.jpg)
 
 一张约 1900 年的黑白纪实照片：君士坦丁堡（伊斯坦布尔）的一条街道，编号 LCCN2014715175，记录署名 Bain News Service（出版方），美国国会图书馆藏，玻璃底片 5×7 英寸或更小，公有领域。
 

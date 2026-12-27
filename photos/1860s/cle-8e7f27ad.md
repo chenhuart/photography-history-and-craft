@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-8e7f27ad-bc7a4565.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-8e7f27ad-bc7a4565.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2001.52/2001.52_web.jpg
 image_sha256: f64e2770352ff078ff8882a56c4d9cc70c31686cbced7cc5b27933e2417dd314
 image_width: 638
@@ -74,7 +74,7 @@ note: |-
   看这张肖像先找面部特征与神态：雨果标志性的轮廓与目光；再看背景与衣着——流亡者的居家形象，与影楼里的英雄塑造是两种真实。
 ---
 
-![Portrait of Victor Hugo on Guernsey](https://19century.chenhua.net/photos/1860s/cle-8e7f27ad-bc7a4565.jpg)
+![Portrait of Victor Hugo on Guernsey](https://photo19c.chenhua.net/photos/1860s/cle-8e7f27ad-bc7a4565.jpg)
 
 一帧摄于 1862 年的肖像照片：格恩西岛上的维克多·雨果（Portrait of Victor Hugo on Guernsey）。记录署名埃德蒙·巴科（Edmond Bacot，1814–1875，法国人）。现藏克利夫兰艺术博物馆，馆藏编号 2001.52，以 CC0 开放。
 

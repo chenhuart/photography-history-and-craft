@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-45d8b80e-6593051a.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-45d8b80e-6593051a.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Inside_workers_shaft_-6_Pennsylvania_Coal_Company%2C._LOC_nclc.01144.jpg/960px-Inside_workers_shaft_-6_Pennsylvania_Coal_Company%2C._LOC_nclc.01144.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 82cef35a31de2d97f3eccdb3ac332d7be54722567dfc57db889e556557c31ae0
 image_width: 960
@@ -79,6 +79,6 @@ note: |-
   一张 1911 年拍摄的纪实照片：宾夕法尼亚Coal公司六号矿井内部，记录矿井下的工作场景。作者为刘易斯·海因，美国社会纪实摄影的先驱，照片出自国家儿童劳工委员会的档案记录，编号 nclc.01144，来源为美国国会图书馆，经维基共享资源开放，公有领域。1911 年前后，海因受国家儿童劳工委员会委托，深入工厂、矿井与玻璃厂拍摄童工与恶劣的工作条件，这些照片直接推动了美国儿童劳工立法；六号矿井的照片记录了男孩矿工在井下的日常——黑暗、狭窄、高危，而他们的年龄往往只有十几岁。海因的摄影方法是先取得信任再拍摄，画面因此具有现场感而非猎奇。看这张照片先找矿井通道的尺度与支撑结构，再注意人物在画面中的位置与劳动姿态——那是童工劳动的实物证据，也是纪实摄影改变立法的起点。
 ---
 
-![Inside workers shaft -6 Pennsylvania C](https://20century.chenhua.net/photos/1910s/auto-45d8b80e-6593051a.jpg)
+![Inside workers shaft -6 Pennsylvania C](https://photo20c.chenhua.net/photos/1910s/auto-45d8b80e-6593051a.jpg)
 
 一张 1911 年拍摄的纪实照片：宾夕法尼亚Coal公司六号矿井内部，记录矿井下的工作场景。作者为刘易斯·海因，美国社会纪实摄影的先驱，照片出自国家儿童劳工委员会的档案记录，编号 nclc.01144，来源为美国国会图书馆，经维基共享资源开放，公有领域。1911 年前后，海因受国家儿童劳工委员会委托，深入工厂、矿井与玻璃厂拍摄童工与恶劣的工作条件，这些照片直接推动了美国儿童劳工立法；六号矿井的照片记录了男孩矿工在井下的日常——黑暗、狭窄、高危，而他们的年龄往往只有十几岁。海因的摄影方法是先取得信任再拍摄，画面因此具有现场感而非猎奇。看这张照片先找矿井通道的尺度与支撑结构，再注意人物在画面中的位置与劳动姿态——那是童工劳动的实物证据，也是纪实摄影改变立法的起点。

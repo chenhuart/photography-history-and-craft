@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-3aefe8fa-a7fa52ab.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-3aefe8fa-a7fa52ab.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1992.236/1992.236_web.jpg
 image_sha256: 1aa910283e995fe485581c605cd0c280d7154ac491a3ed2f9bfc3c23a8c5e6e0
 image_width: 1122
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找倒伏巨像的体量与人物的比例：一尊神像躺在沙里，被拍成「风景」——1857 年的照片里，古埃及既是考古对象，也是欧洲想象的一部分；Frith 的商业成功正建立在这种双重观看上，而这张倒伏雕像，是「废墟浪漫」最标准的影像样本。
 ---
 
-![Fallen Statue at the Ramesseum, Thebes](https://19century.chenhua.net/photos/1850s/cle-3aefe8fa-a7fa52ab.jpg)
+![Fallen Statue at the Ramesseum, Thebes](https://photo19c.chenhua.net/photos/1850s/cle-3aefe8fa-a7fa52ab.jpg)
 
 一张 1857 年的蛋白印相照片，源站题名「Fallen Statue at the Ramesseum, Thebes」——底比斯拉美斯anium 的倒伏雕像。记录署名 Francis Frith（英国，1822–1898），他是维多利亚时代最著名的旅行摄影出版商，现藏克利夫兰艺术博物馆（编号 1992.236），CC0 开放。
 

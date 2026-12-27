@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-62c4a4ce-206c5864.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-62c4a4ce-206c5864.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/SLNSW_796562_Brickworks_Lithgow.jpg/960px-SLNSW_796562_Brickworks_Lithgow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: f692d4a584f7138b13a3288570edd1ee2e9352e08e8a143d430bda81776295dd
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   看这张明信片先找砖窑与砖堆的布局：一座砖厂的空间，就是它的产量与运输路线的平面图。
 ---
 
-![SLNSW 796562 Brickworks Lithgow](https://20century.chenhua.net/photos/1900s/auto-62c4a4ce-206c5864.jpg)
+![SLNSW 796562 Brickworks Lithgow](https://photo20c.chenhua.net/photos/1900s/auto-62c4a4ce-206c5864.jpg)
 
 一张约 1900 至 1927 年的明信片：澳大利亚新南威尔士州利思戈（Lithgow）的砖厂（Brickworks），编号 SLNSW 796562，记录署名 Broadhurst, William Henry（1855–1927，悉尼 Broadhurst 明信片出版公司），现藏新南威尔士州立图书馆，公有领域。源站著录给出该馆的 item、album 与 collection 三个检索链接。
 

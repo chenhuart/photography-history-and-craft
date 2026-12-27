@@ -56,7 +56,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-c56cad85-cd203bb7.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-c56cad85-cd203bb7.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2022.425/2022.425_web.jpg
 image_sha256: 660800d2e459c15e3caaadbb8a1a4b874d03081a602dba3f50c6cefe08d29633
 image_width: 900
@@ -77,7 +77,7 @@ note: |-
   看这张照片先找商铺招牌与行人的服饰：中外混处的痕迹、轿子的形制，都是读 1860 年代广州的具体入口。
 ---
 
-![Commercial Street, Canton (recto); Untitled (man being carried in sedan chair, verso)](https://19century.chenhua.net/photos/1860s/cle-c56cad85-cd203bb7.jpg)
+![Commercial Street, Canton (recto); Untitled (man being carried in sedan chair, verso)](https://photo19c.chenhua.net/photos/1860s/cle-c56cad85-cd203bb7.jpg)
 
 一帧约 1860 年代拍摄、背面另有一帧约 1880 年代影像的摄影作品：广州的商业街景；背面一帧为轿子抬人的场景。记录署名中国摄影家 Lai Fong（阿芳照相馆，约 1839–1890），现藏克利夫兰艺术博物馆（编号 2022.425），以 CC0 开放。
 

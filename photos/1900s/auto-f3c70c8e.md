@@ -69,7 +69,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-f3c70c8e-0c21a4bf.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-f3c70c8e-0c21a4bf.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Group_of_Hopi_Indian_children_playing_in_a_huge_puddle_of_rainwater%2C_Oraibi%2C_Arizona%2C_ca.1900_%28CHS-3706%29.jpg/960px-Group_of_Hopi_Indian_children_playing_in_a_huge_puddle_of_rainwater%2C_Oraibi%2C_Arizona%2C_ca.1900_%28CHS-3706%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: d0eced0eb81a07e034f19201386888554ee6e92d922a016d7e8bd0556d79967c
 image_width: 960
@@ -91,7 +91,7 @@ note: |-
   看这张照片先数孩子：约 14 名儿童的水坑游戏；再看背景建筑的层次——台阶、梯子与土坯墙，普埃布洛的垂直结构就在画面里。
 ---
 
-![Group of Hopi Indian children playing in a huge puddle of rainwater, Oraibi, Arizona, ca.1900 (CHS-3706)](https://20century.chenhua.net/photos/1900s/auto-f3c70c8e-0c21a4bf.jpg)
+![Group of Hopi Indian children playing in a huge puddle of rainwater, Oraibi, Arizona, ca.1900 (CHS-3706)](https://photo20c.chenhua.net/photos/1900s/auto-f3c70c8e-0c21a4bf.jpg)
 
 一张约 1900 年的纪实照片：亚利桑那州奥拉比（Oraibi）一群霍皮族（Hopi）印第安儿童在巨大的雨水坑中玩耍。记录署名 C.C. Pierce（1861–1946），来源维基共享资源，公有领域，编号 CHS-3706；源站著录完整记录了画面：约 14 名霍皮儿童在雨水泥坑中玩耍，身后是霍皮普埃布洛（pueblo）建筑——可见数道台阶、一架梯子与一名持棍者。
 

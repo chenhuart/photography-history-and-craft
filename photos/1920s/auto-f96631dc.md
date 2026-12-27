@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-f96631dc-de3726cb.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-f96631dc-de3726cb.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Bill_Wambsganss_in_Cleveland_Uniform%2C_1920_p4014coll27_117_full.jpg/960px-Bill_Wambsganss_in_Cleveland_Uniform%2C_1920_p4014coll27_117_full.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 362e46f8183d2cd42173594baf31063a7bece7d8b57d5c14d446052ee267d3e3
 image_width: 960
@@ -89,7 +89,7 @@ note: |-
   看这张照片先看队服与姿态——球员肖像的定型姿势（手置背后、下颌微收），是二十年代体育摄影的通用语法；一张肖像里的冠军，是商业体育的起点。
 ---
 
-![Bill Wambsganss in Cleveland Uniform, 1920 p4014coll27 117 full](https://20century.chenhua.net/photos/1920s/auto-f96631dc-de3726cb.jpg)
+![Bill Wambsganss in Cleveland Uniform, 1920 p4014coll27 117 full](https://photo20c.chenhua.net/photos/1920s/auto-f96631dc-de3726cb.jpg)
 
 一张 1920 年的棒球肖像照片：克利夫兰队球员 Bill Wambsganss（1894–1985）身着队服。源站著录：此照摄于他完成无助攻三杀守备的那个赛季（对手为布鲁克林队）；影像出自 Charles Willard Mears（1874–1942）相关收藏。记录未详署名，经维基共享资源开放，公有领域。
 

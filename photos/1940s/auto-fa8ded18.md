@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-fa8ded18-8a1757df.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-fa8ded18-8a1757df.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/PikiWiki_Israel_6890_School_of_Magdiel.jpg/960px-PikiWiki_Israel_6890_School_of_Magdiel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 6efd9d0eb6cb2c5574821640828a6badec524a01feb707c22321223ff72d7768
 image_width: 960
@@ -78,7 +78,7 @@ note: |-
   看这张照片先看庭院场景：孩子的分布、课间活动的姿态——一张校园照片，就是一个社区的明日名单——课间休息里的孩子，就是战后社区的明天——庭院里的休息时光，是那个年代最平常也最珍贵的画面。
 ---
 
-![PikiWiki Israel 6890 School of Magdiel](https://20century.chenhua.net/photos/1940s/auto-fa8ded18-8a1757df.jpg)
+![PikiWiki Israel 6890 School of Magdiel](https://photo20c.chenhua.net/photos/1940s/auto-fa8ded18-8a1757df.jpg)
 
 一张约 1940 至 1945 年的纪实照片：马格迪尔（Magdiel）学校的庭院里，孩子们在课间休息。记录作者不详（源站未著录），影像经 PikiWiki（以色列自由图像集合项目）收录，由霍隆市（Hod Hasharon）渠道转发，经维基共享资源开放，公有领域。
 

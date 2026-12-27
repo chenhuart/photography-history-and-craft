@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-86aad6eb-6e22334b.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-86aad6eb-6e22334b.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Rio_de_Janeiro_city_-_Commercial_Distric._LOC_2012593123.jpg/960px-Rio_de_Janeiro_city_-_Commercial_Distric._LOC_2012593123.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: e19106a68c2e9379d6cb6e5db1832a37603bd3b84377fc7b752f65c2845a1486
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   看这张图先找索引表与图上编号的对应关系，再对照相邻的城市全图——同一座城，一张看轮廓，一张看生意。
 ---
 
-![Rio de Janeiro city - Commercial Distr](https://20century.chenhua.net/photos/1900s/auto-86aad6eb-6e22334b.jpg)
+![Rio de Janeiro city - Commercial Distr](https://photo20c.chenhua.net/photos/1900s/auto-86aad6eb-6e22334b.jpg)
 
 一张 1900 年的里约热内卢商业区地图（Rio de Janeiro city - Commercial District），出自美国国会图书馆藏，编号 2012593123，作者不详，经维基共享资源开放。源站著录说明：指北方向朝右下方；裱于布面，背面手写信息与标题被布面遮蔽；附有建筑物索引对照表；国会图书馆同时提供栅格图像。
 

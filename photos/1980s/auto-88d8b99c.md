@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1980s/auto-88d8b99c-8ebcccc7.jpg
+image: https://photo20c.chenhua.net/photos/1980s/auto-88d8b99c-8ebcccc7.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Space_Shuttle_Columbia_launching_edit.jpg/960px-Space_Shuttle_Columbia_launching_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: f4532bbd212b7442132ca2a548a676e96305add090549337c4c174d6afb90fd4
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   补充：画面中发射瞬间烟焰清晰，为原始影像的降噪版本，原始版另存于 NASA 档案，两个版本可对照查看，修改公开透明。
 ---
 
-![Space Shuttle Columbia launching edit](https://20century.chenhua.net/photos/1980s/auto-88d8b99c-8ebcccc7.jpg)
+![Space Shuttle Columbia launching edit](https://photo20c.chenhua.net/photos/1980s/auto-88d8b99c-8ebcccc7.jpg)
 
 一帧 1981 年 4 月 12 日的航天影像：「哥伦比亚号」STS-1 发射升空的后期处理版，源站著录写明这是对原始影像的数字修改，仅做了降噪处理，修改者为维基共享资源用户 Fir0002，原始影像另有存档，NASA，公有领域。
 

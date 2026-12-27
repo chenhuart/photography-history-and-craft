@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-4585ebab-53c0fc70.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-4585ebab-53c0fc70.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/South_Branch_of_the_Chicago_River_at_14th_Street_1900_photochrom.jpg/960px-South_Branch_of_the_Chicago_River_at_14th_Street_1900_photochrom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: d7bf26e6f8088f022a8d6a7f94c7c855b60436f67ef0bf6a6a5fa9b94d4388ce
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先找电梯群的轮廓与色彩——谷物贸易的天际线；再想河道的命运：1900 年的这一湾河水，二十七年后被填进城市骨架。
 ---
 
-![South Branch of the Chicago River at 1](https://20century.chenhua.net/photos/1900s/auto-4585ebab-53c0fc70.jpg)
+![South Branch of the Chicago River at 1](https://photo20c.chenhua.net/photos/1900s/auto-4585ebab-53c0fc70.jpg)
 
 一张 1900 年的彩色照相（photochrom）印刷影像：芝加哥河南支（South Branch of the Chicago River）第 14 街一带向北望去的景象。记录出自底特律出版公司（Detroit Publishing Co.），属彩色印刷品类，藏于美国国会图书馆，经维基共享资源开放，公有领域。源站著录点出了画面要素：爱荷华号（Iowa）、 Rock Island A 与 Rock Island B 两座谷物升降机的塔楼可见；这一河段后来在 1927–29 年的河道 straightening 工程中被填平。
 

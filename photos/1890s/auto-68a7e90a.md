@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-68a7e90a-c25a2fbf.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-68a7e90a-c25a2fbf.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/The_theatre%2C_interior%2C_Monte_Carlo%2C_Riviera-LCCN2001699315.jpg/960px-The_theatre%2C_interior%2C_Monte_Carlo%2C_Riviera-LCCN2001699315.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 965a20ff308e507946bbb943b2521c5f179d2b3a779134d5cd820e0dd3b2733d
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   看这幅印刷品先找包厢的排列：歌剧院的包厢层级就是社交层级；再看吊灯与镜面的色彩——Photochrom 的金属色套印是否到位；最后找观众或空场——空场的剧院更考验画家的空间感，也说明这是为「建筑」而非「演出」拍的。
 ---
 
-![The theatre, interior, Monte Carlo, Ri](https://19century.chenhua.net/photos/1890s/auto-68a7e90a-c25a2fbf.jpg)
+![The theatre, interior, Monte Carlo, Ri](https://photo19c.chenhua.net/photos/1890s/auto-68a7e90a-c25a2fbf.jpg)
 
 一幅约 1890 至 1900 年的 Photochrom（石印彩色）印刷品：蒙特卡洛（Monte Carlo）剧院内部。记录出自 Photochrom 印刷品集，藏美国国会图书馆，编号 LCCN2001699315，经维基共享资源开放，公有领域；源站著录仅此一句，无更多描述。
 

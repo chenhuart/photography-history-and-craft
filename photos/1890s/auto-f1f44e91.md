@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-f1f44e91-9ece3f53.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-f1f44e91-9ece3f53.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Bernese_Alps%2C_from_Pilatus%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701117.jpg/960px-Bernese_Alps%2C_from_Pilatus%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701117.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 64bdbcc34fdb6b2705825e64d037ed93cfa91f012dbd25dfbacb65e2eec07e25
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张印刷先注意山脊线与云的位置关系：彩色套印里，空气的远近靠蓝色调的深浅交代——这是 Photochrom 的看山方式，也是它区别于摄影灰阶的地方。
 ---
 
-![Bernese Alps, from Pilatus, Bernese Ob](https://19century.chenhua.net/photos/1890s/auto-f1f44e91-9ece3f53.jpg)
+![Bernese Alps, from Pilatus, Bernese Ob](https://photo19c.chenhua.net/photos/1890s/auto-f1f44e91-9ece3f53.jpg)
 
 一幅约 1890 至 1900 年间的 Photochrom 彩色印刷：「Bernese Alps, from Pilatus, Bernese Oberland, Switzerland」——从皮拉图斯山眺望瑞士伯尔尼州阿尔卑斯山。出自 Photochrom 印刷藏集，印号「9281」，底特律出版公司 1905 年外国部目录 J 有著录，藏美国国会图书馆，经维基共享资源开放，公有领域。
 

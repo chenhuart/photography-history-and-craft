@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-e1cb536d-39739e9e.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-e1cb536d-39739e9e.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Cairo%2C_Jerusalem%2C_and_Damascus-_%281912%29_%2814596594577%29.jpg/960px-Cairo%2C_Jerusalem%2C_and_Damascus-_%281912%29_%2814596594577%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 46672fba8e3e0d9fa7e90c0086c9716d9aa1bdfab5853bccb57391beb710dd7c
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   来源为 Internet Archive 图书扫描影像，公有领域。看这张照片先注意扫描图像的版本特征：图书数字化后的插图带有原书的制版痕迹与纸张底色——数字保存没有消除介质，只是换了一种存在方式；注意扫描的边角与页码，那是纸本书的物理痕迹在数字空间的残留。
 ---
 
-![Cairo, Jerusalem, and Damascus- (1912)](https://20century.chenhua.net/photos/1910s/auto-e1cb536d-39739e9e.jpg)
+![Cairo, Jerusalem, and Damascus- (1912)](https://photo20c.chenhua.net/photos/1910s/auto-e1cb536d-39739e9e.jpg)
 
 一张约 1912 年的照片：开罗、耶路撒冷与大马士革旅行图籍中的一帧。记录署名 Internet Archive Book Images（图书扫描），文字作者 D. S. Margoliouth、插图作者 W. S. S. Tyrwhitt，1912 年纽约 Dodd, Mead 出版社刊行，公有领域。
 

@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-5371cf6c-74fef31e.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-5371cf6c-74fef31e.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Vineyard_near_harvest%2C_southern_California%2C_ca.1900_%28CHS-2041%29.jpg/960px-Vineyard_near_harvest%2C_southern_California%2C_ca.1900_%28CHS-2041%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: f02da70cf687ed6c50986051b3a0d261697020a895dc93a3061b8c35d70cb805
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先找葡萄藤的排列：行距与支架是判断种植规模的证据；再看远山的轮廓——那是加州谷地农业的天然背景；最后找画面里有没有人：收获季的劳动痕迹是判断拍摄时机的线索。
 ---
 
-![Vineyard near harvest, southern Califo](https://19century.chenhua.net/photos/1890s/auto-5371cf6c-74fef31e.jpg)
+![Vineyard near harvest, southern Califo](https://photo19c.chenhua.net/photos/1890s/auto-5371cf6c-74fef31e.jpg)
 
 一张约 1895 至 1905 年的照片：加州临近收获季的葡萄园。记录作者不详（源站未著录），经维基共享资源开放，公有领域；编号 CHS-2041，出自加州历史学会（California Historical Society）藏系。源站著录描述：葡萄园位于洛杉矶县或河滨县一带，背景可见山脉。
 

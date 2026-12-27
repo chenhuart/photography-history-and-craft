@@ -55,7 +55,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1880s/cle-a289b1f4-806cd6dd.jpg
+image: https://photo19c.chenhua.net/photos/1880s/cle-a289b1f4-806cd6dd.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2023.121.9/2023.121.9_web.jpg
 image_sha256: c974a3b974d5a9531ef9131c94a24bbc2d572ae4210ad69e41dcb0d5389b116b
 image_width: 608
@@ -71,7 +71,7 @@ note: |-
   一正一背分别载着人物与建筑——文官群体与私人宅邸并置，恰好呈现驻地影像的两个维度：人是谁、住在哪。Deen Dayal 为欧裔居民拍摄宅邸外观，是面向顾客家庭留档的业务；这些建筑影像与城市街景一起，重建了 1880 年代占西的城镇面貌——建筑是社群的骨架，影像是骨架的图纸。看这张照片先比较正背两帧：人物帧的队列秩序与建筑帧的空间纵深，两种影像语言在一页纸上互补；文官与宅邸同页，暗示顾客的身份。文官与宅邸同页，暗示顾客的身份——建筑影像是社群的骨架图纸。建筑是社群的骨架，影像是骨架的图纸。
 ---
 
-![Civil officers at Jhansi (recto); Mr. William's House, Jhansi (verso)](https://19century.chenhua.net/photos/1880s/cle-a289b1f4-806cd6dd.jpg)
+![Civil officers at Jhansi (recto); Mr. William's House, Jhansi (verso)](https://photo19c.chenhua.net/photos/1880s/cle-a289b1f4-806cd6dd.jpg)
 
 一张约 1882 至 1887 年间的多帧拼页相片：正面为占西（Jhansi）的文官合影，背面为威廉姆斯先生的宅邸（Mr. William’s House）在占西。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.9），CC0 开放。
 

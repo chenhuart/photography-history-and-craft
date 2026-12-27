@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-e280f68c-4aff36f4.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-e280f68c-4aff36f4.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Cuba_-_View_of_Havana_from_Caba%C3%B1as_Fort.jpg/960px-Cuba_-_View_of_Havana_from_Caba%C3%B1as_Fort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: c6ee20556449388e0ba8a0991fa3935e1383ea84aae717ccc581d9f809e88eac
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这张明信片先找港湾与城市的交界：港口城市的画面总是水与建筑各占一半；再看全景的透视——长幅画面如何把距离压进一张卡。
 ---
 
-![Cuba - View of Havana from Cabañas For](https://20century.chenhua.net/photos/1900s/auto-e280f68c-4aff36f4.jpg)
+![Cuba - View of Havana from Cabañas For](https://photo20c.chenhua.net/photos/1900s/auto-e280f68c-4aff36f4.jpg)
 
 一张约 1900 年的明信片：从卡瓦尼亚斯堡（Cabañas Fort）眺望哈瓦那的景观。记录署名 La Moderna Poesia，哈瓦那；来源维基共享资源，公有领域；源站著录注明这是机械制版印刷明信片（photomechanical print, collotype），全景构图，单面背印，编号 No. 1。
 

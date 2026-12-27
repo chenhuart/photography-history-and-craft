@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/objects/1870s/auto-5aef6dca-7a2e9c73.jpg
+image: https://photo19c.chenhua.net/objects/1870s/auto-5aef6dca-7a2e9c73.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Photostat_copy_of_letter_signed_Jas._B._Eads_%28James_B._Eads%29%2C_5th_Avenue_Hotel%2C_to_Henry_Flad%2C_September_6%2C_1875.jpg/960px-Photostat_copy_of_letter_signed_Jas._B._Eads_%28James_B._Eads%29%2C_5th_Avenue_Hotel%2C_to_Henry_Flad%2C_September_6%2C_1875.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 66bb09e0108549837541eac30a2496a8e96adab1fd749fc3242d34d992623d8c
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   伊兹（1820–1887）是横跨造船与造桥两行的工程师：南北战争期间因设计密西西比河炮舰成名，战后主持密苏里州圣路易斯依兹桥——当时世界上最长的桥梁。这封信谈的正是纽约东河桥的进度与施工方法；photostat 则是静电复印技术早期商业化的产物，能把文件原样翻印多份——博物馆以复制件替代原件入库，本身就是文书保管的常规做法。看这页复制件先看抬头与落款：旅馆地址加日期，是那个年代商人书信的标准格式；信写于东河桥动工前一年，桥梁史的第一页，就写在这样一页纸的翻印件上。
 ---
 
-![Photostat copy of letter signed Jas. B](https://19century.chenhua.net/objects/1870s/auto-5aef6dca-7a2e9c73.jpg)
+![Photostat copy of letter signed Jas. B](https://photo19c.chenhua.net/objects/1870s/auto-5aef6dca-7a2e9c73.jpg)
 
 一页 1875 年的文书照片：密苏里历史博物馆藏的 photostat（光印）复制件，复制的是工程师詹姆斯·布坎南·伊兹写给亨利·弗雷德信件的一部分，落款日期 1875 年 9 月 6 日，信纸抬头为第五大道旅馆。记录署名伊兹，经维基共享资源开放，公有领域。
 

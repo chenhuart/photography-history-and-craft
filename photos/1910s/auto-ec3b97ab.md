@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-ec3b97ab-1e90287d.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-ec3b97ab-1e90287d.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/e7/Titanic_in_Southampton_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: f61f5d84ca3e35b2ff3c5468fda895ead3b3bc6b6baca66c297ce9ba0e012cfa
 image_width: 694
@@ -77,7 +77,7 @@ note: |-
   来源为维基共享资源，公有领域。看这张照片先注意裁切边缘：船体与画框的关系被重新安排，原图中码头与人群的上下文被削弱——裁切改变的不只是画面，还有观看的焦点与叙事的指向；对比原始宽幅版，体会裁切如何把一艘船变成孤立的主体。
 ---
 
-![Titanic in Southampton (cropped)](https://20century.chenhua.net/photos/1910s/auto-ec3b97ab-1e90287d.jpg)
+![Titanic in Southampton (cropped)](https://photo20c.chenhua.net/photos/1910s/auto-ec3b97ab-1e90287d.jpg)
 
 一张 1912 年 4 月 10 日的纪实照片：南安普敦码头边的泰坦尼克号（裁切版本）。记录未署作者，经维基共享资源开放，公有领域；源站著录：此文件由更宽的原始版本裁切而来。
 

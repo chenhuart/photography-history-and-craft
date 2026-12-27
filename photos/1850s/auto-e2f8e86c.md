@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1850s/auto-e2f8e86c-9317440d.jpg
+image: https://photo19c.chenhua.net/photos/1850s/auto-e2f8e86c-9317440d.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Gezicht_op_de_Taj_Mahal_in_Agra_Agra-Taj-Mahal_front_view_%28titel_op_object%29%2C_RP-F-F02432.jpg/960px-Gezicht_op_de_Taj_Mahal_in_Agra_Agra-Taj-Mahal_front_view_%28titel_op_object%29%2C_RP-F-F02432.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 20a5719d3baf45957629f1d9e7e2e662ba4008477fca8f20193f2ca1c2acec85
 image_width: 960
@@ -88,7 +88,7 @@ note: |-
   看这张照片先找建筑与花园的中轴线：对称是这张照片的全部语言——泰姬陵被拍成「完美对称」的图腾，而这种拍法本身，就是它被纳入全球图像史的方式；19 世纪的每张正面照，都在为这个图腾添一块砖。
 ---
 
-![Gezicht op de Taj Mahal in Agra Agra-T](https://19century.chenhua.net/photos/1850s/auto-e2f8e86c-9317440d.jpg)
+![Gezicht op de Taj Mahal in Agra Agra-T](https://photo19c.chenhua.net/photos/1850s/auto-e2f8e86c-9317440d.jpg)
 
 一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名「Gezicht op de Taj Mahal in Agra」——泰姬陵正面景观。作者不详，拍摄地点未著录，荷兰国家博物馆藏（编号 RP-F-F02432），经维基共享资源开放，CC0；载体为蛋白印相，纸与卡纸装裱。
 

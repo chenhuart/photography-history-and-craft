@@ -69,7 +69,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1850s/auto-63faa2a2-63c955e4.jpg
+image: https://photo19c.chenhua.net/photos/1850s/auto-63faa2a2-63c955e4.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Silver%2C_Sarah_%28born_Sarah_Fairfield%29%2C_wife_of_Cleve_Short_Silver%2C_daguerreotype_circa_1850.jpg/960px-Silver%2C_Sarah_%28born_Sarah_Fairfield%29%2C_wife_of_Cleve_Short_Silver%2C_daguerreotype_circa_1850.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 9acb1d6a3bcb7d199763fe0a1ea426a6b4fab8bf7b8b1dfefcc12a7c6726aef0
 image_width: 960
@@ -89,7 +89,7 @@ note: |-
   看这张照片先看手写便条与裙子的印花：便条是后人追认身份的痕迹，而 1850 年代的衣服本身已经在讲述故事——拓荒时代女性的衣着，比任何文字都更具体地说明她们从哪里来。
 ---
 
-![Silver, Sarah (born Sarah Fairfield), wife of Cleve Short Silver, daguerreotype circa 1850](https://19century.chenhua.net/photos/1850s/auto-63faa2a2-63c955e4.jpg)
+![Silver, Sarah (born Sarah Fairfield), wife of Cleve Short Silver, daguerreotype circa 1850](https://photo19c.chenhua.net/photos/1850s/auto-63faa2a2-63c955e4.jpg)
 
 一张约 1850 年的银版肖像，源站题名「Silver, Sarah (born Sarah Fairfield), wife of Cleve Short Silver, daguerreotype circa 1850」：坐着的女士 Sarah Silver，身穿印花裙、白色衣领，作者不详。源站著录并说明照片附带手写便条：「Mrs. C. S. Silver, a Pioneer of 1850」。影像经维基共享资源开放，公有领域。
 

@@ -59,7 +59,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1980s/auto-13bdd34b-7db52efa.jpg
+image: https://photo20c.chenhua.net/photos/1980s/auto-13bdd34b-7db52efa.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/STS-51-L_preflight_breakfast.jpg/1920px-STS-51-L_preflight_breakfast.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 18718d2d6c6d72609e09f7f2f5ba5633bc9dc83981076a8d1075b44b1ed1d1bc
 image_width: 1600
@@ -76,7 +76,7 @@ note: |-
   补充：画面中桌面摆有餐具与食物，人物围坐交谈，表情松弛；帧出自 NASA 档案，摄于发射前数小时。
 ---
 
-![STS-51-L preflight breakfast](https://20century.chenhua.net/photos/1980s/auto-13bdd34b-7db52efa.jpg)
+![STS-51-L preflight breakfast](https://photo20c.chenhua.net/photos/1980s/auto-13bdd34b-7db52efa.jpg)
 
 一帧 1986 年 1 月 28 日的航天影像：STS-51-L 乘组的发射前传统早餐。源站著录写明在场者：小野田弥生、麦考利夫、史密斯、斯科比、雷斯克、麦克奈尔与贾维斯。记录署名 NASA，来源维基共享资源，公有领域。
 

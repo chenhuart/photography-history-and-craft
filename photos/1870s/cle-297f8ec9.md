@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-297f8ec9-e585593f.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-297f8ec9-e585593f.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.6.kk/2024.6.kk_web.jpg
 image_sha256: e308a78f0e1248c18939f0c974ba75171de30970bb95d852eaf4eff12af83696
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先读地形：山体的坡向、山脚城镇的分布如何交代杰洛拉巴德的格局——地名只是入口，地形才是这类影像真正记录的东西；再看光的方向，它决定了山脊的明暗边界。
 ---
 
-![Jellalabad, Pipers Hill](https://19century.chenhua.net/photos/1870s/cle-297f8ec9-e585593f.jpg)
+![Jellalabad, Pipers Hill](https://photo19c.chenhua.net/photos/1870s/cle-297f8ec9-e585593f.jpg)
 
 一张 1878–80 年间的蛋白印相照片：「Jellalabad, Pipers Hill」——杰洛拉巴德的派珀斯山。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号 2024.6.kk，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 

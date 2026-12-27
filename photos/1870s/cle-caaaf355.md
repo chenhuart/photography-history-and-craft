@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-caaaf355-f091fe41.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-caaaf355-f091fe41.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1998.154/1998.154_web.jpg
 image_sha256: 4ea86d659f0053986a051456e10dd79bd2d720312791584224c3ab2d48496155
 image_width: 1182
@@ -76,7 +76,7 @@ note: |-
   看这张照片先找峡谷的深度与岩层的走向，再看河面在画面中的位置——峡谷题材的震撼，多半来自尺度对比。
 ---
 
-![Gorges Du Tarn Castelbouc](https://19century.chenhua.net/photos/1870s/cle-caaaf355-f091fe41.jpg)
+![Gorges Du Tarn Castelbouc](https://photo19c.chenhua.net/photos/1870s/cle-caaaf355-f091fe41.jpg)
 
 一张约 1870 年代（1870s）的摄影影像，题名《Gorges Du Tarn Castelbouc》（塔恩河谷·卡斯泰尔布克，法国南部），作者为法国摄影家阿梅代·特朗图尔（Amédée Trantoul，1837–1910）；来源为克利夫兰艺术博物馆（馆藏编号 1998.154），CC0 1.0 开放。
 

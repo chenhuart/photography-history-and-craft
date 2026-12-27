@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1880s/cle-a63ba617-993a8a10.jpg
+image: https://photo19c.chenhua.net/photos/1880s/cle-a63ba617-993a8a10.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2023.121.15.1/2023.121.15.1_web.jpg
 image_sha256: 8517b785f7f4d4c0b5495bd5f47fb4d4cc9ae1257ec257583b4bcf487a05babe
 image_width: 900
@@ -70,7 +70,7 @@ note: |-
   英军团队在换防间隙集中拍摄合影，是驻地影像的常见生产方式；德文郡团此帧与格洛弗公司职员帧同页，背面拆分记录——工作室的样册一页多单，顾客按需购买——工作室的样册一页多单，顾客按需购买——工作室的样册一页多单，顾客按需购买；团队合影的价值在于完整，全连队、全职务的名单化影像，是军事档案里最可靠的一页。团队合影的价值在于完整：全连队、全职务的名单化影像，是军事档案里最可靠的一页。看这张照片先数队列的层数与人数：每一排是一个人，整张合影就是一份可核查的连队名册——合影是最民主的档案形式。
 ---
 
-![B. c/o Devonshire Regiment, Jhansi (recto)](https://19century.chenhua.net/photos/1880s/cle-a63ba617-993a8a10.jpg)
+![B. c/o Devonshire Regiment, Jhansi (recto)](https://photo19c.chenhua.net/photos/1880s/cle-a63ba617-993a8a10.jpg)
 
 一张约 1882 至 1887 年间的多帧拼页相片：德文郡团驻占西部队，此帧位于相片正面，为整册页的拆分单帧。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.15.1），CC0 开放。
 

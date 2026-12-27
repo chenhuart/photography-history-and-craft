@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-6cbddbb0-fbabb8bb.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-6cbddbb0-fbabb8bb.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Knut_A._Aaning_Living_room_interior_ca._1900-1922..jpg/960px-Knut_A._Aaning_Living_room_interior_ca._1900-1922..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: e5aa4cf464dfd143d93d2968e7f6199d30f2b8112680e43e29f23c60938671b2
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这张照片先找壁炉与织物的位置，再看墙上的画框与烛台：世纪之交挪威西海岸的起居室，温暖的核心就是那座炉子——家庭的地理学从这里开始，体面从墙上开始。
 ---
 
-![Knut A. Aaning Living room interior ca](https://20century.chenhua.net/photos/1900s/auto-6cbddbb0-fbabb8bb.jpg)
+![Knut A. Aaning Living room interior ca](https://photo20c.chenhua.net/photos/1900s/auto-6cbddbb0-fbabb8bb.jpg)
 
 一张约 1900 至 1922 年的玻璃底片照片：Knut A. Aaning 拍摄的起居室内部（Living room interior），编号 SFFf-1995033.268556，玻璃底片 18×24 厘米，现藏挪威松恩-菲尤拉讷郡档案馆（Fylkesarkivet i Sogn og Fjordane），公有领域。
 

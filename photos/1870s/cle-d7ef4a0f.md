@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-d7ef4a0f-558692e8.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-d7ef4a0f-558692e8.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1999.109/1999.109_web.jpg
 image_sha256: 37266c270ac5b0df30c3a04d82a9e5d79f15cfb5b21f3cb7f5192c9e9d7a8d60
 image_width: 641
@@ -76,7 +76,7 @@ note: |-
   看这张照片先看衣料、头饰与刺绣——洛林服饰的识别点多在细节；再想照片的用途：布朗的照片既是艺术，也是地方文化的档案。
 ---
 
-![Woman in Lorraine Dress](https://19century.chenhua.net/photos/1870s/cle-d7ef4a0f-558692e8.jpg)
+![Woman in Lorraine Dress](https://photo19c.chenhua.net/photos/1870s/cle-d7ef4a0f-558692e8.jpg)
 
 一张约 1871 年的摄影影像，题名《Woman in Lorraine Dress》（穿洛林服饰的女子），作者为法国摄影家阿道夫·布朗（Adolphe Braun，1812–1877）；来源为克利夫兰艺术博物馆（馆藏编号 1999.109），CC0 1.0 开放。
 

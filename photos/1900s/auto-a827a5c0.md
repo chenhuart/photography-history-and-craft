@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-a827a5c0-b83f17b3.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-a827a5c0-b83f17b3.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Archivo_General_de_la_Naci%C3%B3n_Argentina_1900_aprox_El_General_Lucio_V._Mansilla_en_su_casa.jpg/960px-Archivo_General_de_la_Naci%C3%B3n_Argentina_1900_aprox_El_General_Lucio_V._Mansilla_en_su_casa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: d35e0ecd0f1a63ca4484243988b77e9cc46e51fc005f3a5bb2631da544054571
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   曼西拉是阿根廷作家、军官与外交官，这张照片记录的是他晚年的居家场景。1900 年代的肖像与居家影像是中产以上家庭的常见记录方式：宅邸、庭院、家具，既是个人记录也是社会地位的表达。看这张照片先注意室内的陈设与光线——居家影像是「被拍摄的日常生活」，家具的位置与朝向往往有讲究；再想曼西拉的身份与宅邸的关系，那是阿根廷 19 世纪末知识精英生活史的一角。曼西拉（1831–1913）是阿根廷最重要的 19 世纪作家之一，这张照片摄于他晚年。国家档案馆的这类人物影像多来自家族捐赠或机构档案，是研究阿根廷知识精英生活史的常用材料。
 ---
 
-![Archivo General de la Nación Argentina](https://20century.chenhua.net/photos/1900s/auto-a827a5c0-b83f17b3.jpg)
+![Archivo General de la Nación Argentina](https://photo20c.chenhua.net/photos/1900s/auto-a827a5c0-b83f17b3.jpg)
 
 一张约 1900 年的纪实照片：卢西奥·V·曼西拉将军（Lucio V. Mansilla）在自家宅中。记录出自阿根廷国家档案馆（AGN）馆藏，作者不详，经维基共享资源开放，公有领域。
 

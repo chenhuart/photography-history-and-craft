@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-13bd4cec-c1a1f94a.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-13bd4cec-c1a1f94a.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/The_Alps%2C_Berne%2C_Switzerland-LCCN2001701105.jpg/960px-The_Alps%2C_Berne%2C_Switzerland-LCCN2001701105.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 8d7aa871b23e115decc9f0379380059054f31285331fd3009cf1d6e3429e2cd1
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这幅印刷品先找山脊的雪线与云带：Photochrom 惯用蓝灰渐层画远山，用暖色画近坡；再看谷底有没有村落与道路——那会说明这不是纯粹的山，而是被人住过的山。
 ---
 
-![The Alps, Berne, Switzerland-LCCN20017](https://19century.chenhua.net/photos/1890s/auto-13bd4cec-c1a1f94a.jpg)
+![The Alps, Berne, Switzerland-LCCN20017](https://photo19c.chenhua.net/photos/1890s/auto-13bd4cec-c1a1f94a.jpg)
 
 一幅约 1890 至 1900 年的 Photochrom（石印彩色）印刷品：瑞士伯尔尼州的阿尔卑斯山景。记录出自 Photochrom 印刷品集，编号 6663，属美国国会图书馆藏；由底特律出版公司于 1905 年编目，现经维基共享资源开放，公有领域。
 

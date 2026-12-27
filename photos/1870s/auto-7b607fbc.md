@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1870s/auto-7b607fbc-6db68177.jpg
+image: https://photo19c.chenhua.net/photos/1870s/auto-7b607fbc-6db68177.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/a3/Constitucion_train_station_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: 8731d14887ce3f90b088ac21058e544af248ab2f0b574a5f8e48cc996745cb77
 image_width: 960
@@ -77,7 +77,7 @@ note: |-
   看这张照片先找站台的构造：雨棚、座椅与轨道的排列；再看有没有火车进站——站台照片的价值，正在于保存「等待出发」的那个瞬间。
 ---
 
-![Constitucion train station 1900](https://19century.chenhua.net/photos/1870s/auto-7b607fbc-6db68177.jpg)
+![Constitucion train station 1900](https://photo19c.chenhua.net/photos/1870s/auto-7b607fbc-6db68177.jpg)
 
 一张 1870 年的影像：宪法站（Constitución）火车站的站台。作者不详（源站未著录），影像出自阿根廷国家总档案馆（Archivo General de la Nación），经维基共享资源开放，公有领域。
 

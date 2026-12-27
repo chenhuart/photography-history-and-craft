@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-064da8e0-8e6046dd.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-064da8e0-8e6046dd.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/08/Group_Portrait_at_Dinner_%28approximately_1900%29_-_DPLA_-_f2365cc38979eb3fd3ad1f24d4754449.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: 8a7f750ba4829213921d79178e19918513b8d57774db68b6d940e75aa86befaf
 image_width: 778
@@ -82,7 +82,7 @@ note: |-
   看这张照片先注意餐桌上的食物与人的排列：菜摆了什么、谁坐在哪、镜头从哪里来——一张餐桌群像里，一场聚餐的次序就是它的全部叙事。
 ---
 
-![Group Portrait at Dinner (approximately 1900) - DPLA - f2365cc38979eb3fd3ad1f24d4754449](https://20century.chenhua.net/photos/1900s/auto-064da8e0-8e6046dd.jpg)
+![Group Portrait at Dinner (approximately 1900) - DPLA - f2365cc38979eb3fd3ad1f24d4754449](https://photo20c.chenhua.net/photos/1900s/auto-064da8e0-8e6046dd.jpg)
 
 一张约 1900 年的玻璃干版底片照片：「Group Portrait at Dinner」——餐桌旁的群像。记录出自马克·斯托夫莱特（Mark Stophlet）收藏，经 DPLA 编目、维基共享资源开放，公有领域。源站著录写明：一群年轻男女在摆好食物的餐桌前摆姿势合影。
 

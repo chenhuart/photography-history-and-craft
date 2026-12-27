@@ -68,7 +68,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://19century.chenhua.net/photos/1880s/auto-c4d62e3c-2040cff8.jpg
+image: https://photo19c.chenhua.net/photos/1880s/auto-c4d62e3c-2040cff8.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Excelsior_Poster_1883_Brooklyn_Bridge_New_York_City.jpg/1920px-Excelsior_Poster_1883_Brooklyn_Bridge_New_York_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: d4135034d77a2af32ffd33059936426fe1c849bf307d817b9ea294ffd1fb6366
 image_width: 1600
@@ -88,7 +88,7 @@ note: |-
   看这幅海报先找大桥的形象与标题字样，再看色彩与构图——海报的信息层级：先看什么、后看什么，是设计出来的。海报的图像层级设计——先看什么、后看什么，是街头广告的关键。标题字与画面的组合，决定了海报在街头的醒目程度。
 ---
 
-![Excelsior Poster 1883 Brooklyn Bridge New York City](https://19century.chenhua.net/photos/1880s/auto-c4d62e3c-2040cff8.jpg)
+![Excelsior Poster 1883 Brooklyn Bridge New York City](https://photo19c.chenhua.net/photos/1880s/auto-c4d62e3c-2040cff8.jpg)
 
 一幅约 1883 至 1884 年的彩色石印海报：《Excelsior Poster 1883 Brooklyn Bridge New York City》（Excelsior 海报），由 Forbes Co.（波士顿与纽约）印制，与 Kiralfy 兄弟的马戏演出相关；来源维基共享资源，公有领域。
 

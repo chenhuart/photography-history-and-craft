@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-4de6ee25-9a83a4bf.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-4de6ee25-9a83a4bf.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/StateLibQld_2_125327_Group_of_children_sitting_on_the_grass_reading_books%2C_1900-1910.jpg/960px-StateLibQld_2_125327_Group_of_children_sitting_on_the_grass_reading_books%2C_1900-1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: a6fc89d3eb5fd8e94bb4e013dcb4a2b41d6b3039504315a8a95e317377302a0d
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   看这张照片先找那本被两人共读的大开本图文书：世纪之交的公共图书馆与学校，正是靠这样的画面把自己讲给公众听的。
 ---
 
-![StateLibQld 2 125327 Group of children](https://20century.chenhua.net/photos/1900s/auto-4de6ee25-9a83a4bf.jpg)
+![StateLibQld 2 125327 Group of children](https://photo20c.chenhua.net/photos/1900s/auto-4de6ee25-9a83a4bf.jpg)
 
 一张约 1900 至 1910 年的黑白纪实照片：一群孩子坐在草地上读书，现藏昆士兰州立图书馆约翰·奥克斯利图书馆（John Oxley Library），编号 StateLibQld 2 125327，公有领域。源站著录写道：两名女孩手持书本，一个男孩与一个女孩正从她们肩头探头看一本大开本的图画书。
 

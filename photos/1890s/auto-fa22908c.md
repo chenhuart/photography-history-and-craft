@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-fa22908c-d4c23c4f.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-fa22908c-d4c23c4f.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Approach_and_Portico_of_the_Transportation_Building_-_Chicago_World%27s_Fair_1893.jpg/960px-Approach_and_Portico_of_the_Transportation_Building_-_Chicago_World%27s_Fair_1893.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: f7c574fb247050779dbc6903ba7ee52e6514b63924f5451a14ce5e5205f8d717
 image_width: 960
@@ -88,7 +88,7 @@ note: |-
   看这张照片先找门廊的柱式与拱券，再看人群在入口处的集散——场馆照片的看点，是建筑如何引导人流，人流如何印证建筑的尺度。 ——交通馆前的集散空间是世博会的动脉，这张照片记录的就是动脉的入口：门廊、台阶与人流，构成一个展馆的门面经济学。
 ---
 
-![Approach and Portico of the Transporta](https://19century.chenhua.net/photos/1890s/auto-fa22908c-d4c23c4f.jpg)
+![Approach and Portico of the Transporta](https://photo19c.chenhua.net/photos/1890s/auto-fa22908c-d4c23c4f.jpg)
 
 一张 1893 年的纪实照片：「Approach and Portico of the Transportation Building – Chicago World’s Fair」——芝加哥世博会交通馆的入口与门廊。出自 1894 年 1 月 Historical Publishing Company 出版、J. W. Buel 所著的世博会图录，经维基共享资源开放，公有领域。
 

@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1950s/auto-c6ff17b6-bb1bcc00.jpg
+image: https://photo20c.chenhua.net/photos/1950s/auto-c6ff17b6-bb1bcc00.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Havana_-_Willie%27s_Club.jpg/960px-Havana_-_Willie%27s_Club.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: d35b3c4a1371a8b5657c8fe32e070a22afcbed093ab9cb74de7bace27d39cdcb
 image_width: 960
@@ -77,7 +77,7 @@ note: |-
   看这张明信片先看正面图：俱乐部门面与招牌、街道位置——一张 1950 年的哈瓦那俱乐部明信片，就是城市夜生活的印刷证词，维达多的街角在它背后亮着灯，1950 年的夜生活被印成卡片，俱乐部的名字就是街角的招牌。
 ---
 
-![Havana - Willie's Club](https://20century.chenhua.net/photos/1950s/auto-c6ff17b6-bb1bcc00.jpg)
+![Havana - Willie's Club](https://photo20c.chenhua.net/photos/1950s/auto-c6ff17b6-bb1bcc00.jpg)
 
 一张约 1950 年的哈瓦那明信片：威利俱乐部（Willie’s Club），采用摄影印刷（photographic print），背面分隔（divided back）。源站著录写明其位置：古巴哈瓦那维达多区 21 街与 N 街交界处（21 and N Streets, Vedado, Havana, Cuba）。记录作者不详（源站未著录），影像为明信片数字扫描，经维基共享资源开放，公有领域。
 

@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-acc01546-13863121.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-acc01546-13863121.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Howard_Gill_in_a_Wright_biplane_at_the_Dominguez_Hills_Air_Meet_1912_CHS-11713.jpg/960px-Howard_Gill_in_a_Wright_biplane_at_the_Dominguez_Hills_Air_Meet_1912_CHS-11713.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: a49100e19f45cb5577ac60c20dda89d4f972dee5ccc9814ce635c5323563b8d1
 image_width: 960
@@ -88,7 +88,7 @@ note: |-
   来源为维基共享资源，公有领域。看这张照片先找螺旋桨与机翼的关系：推进式双桨在机身后方，与后世的拉进式布局相反——这种布局差异是判断早期飞机照片年代的直观线索；再看地面人群的朝向，所有人的头都仰向同一个方向。
 ---
 
-![Howard Gill in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11713](https://20century.chenhua.net/photos/1910s/auto-acc01546-13863121.jpg)
+![Howard Gill in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11713](https://photo20c.chenhua.net/photos/1910s/auto-acc01546-13863121.jpg)
 
 一张约 1912 年的照片：飞行员 Howard Gill 驾驶莱特双翼机参加多明格斯山飞行集会。记录未署作者，经维基共享资源开放，公有领域；源站著录：大型双翼机居中向前飞行，双宽机翼与对转推进螺旋桨，Gill 坐于机身的中偏右位置，地面聚集大量观众与早期车辆。
 

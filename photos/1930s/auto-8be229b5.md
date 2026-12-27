@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-8be229b5-5b01bd0f.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-8be229b5-5b01bd0f.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Christian_woman_in_a_wedding_dress%2C_Palestine%2C_1936.jpg/960px-Christian_woman_in_a_wedding_dress%2C_Palestine%2C_1936.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 4f4b9afad526bfab75a9e130527029866ae0c572f6bd8d0e072e1127858ebc7c
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   1936 年巴勒斯坦处于英国托管后期，阿拉伯大起义正在发生；Donald McLeish 等摄影师记录了当地多元社群的生活，婚礼是动荡年代里少数稳定的仪式，照片因此珍贵。看这张照片先看婚纱的样式与人物神态——战地年代的婚礼影像；一张照片里的婚纱，是动荡地区里日常的坚韧。
 ---
 
-![Christian woman in a wedding dress, Pa](https://20century.chenhua.net/photos/1930s/auto-8be229b5-5b01bd0f.jpg)
+![Christian woman in a wedding dress, Pa](https://photo20c.chenhua.net/photos/1930s/auto-8be229b5-5b01bd0f.jpg)
 
 一张 1936 年的巴勒斯坦纪实照片：身着婚纱的基督徒女性。摄影出自 Donald McLeish；影像经 meisterdrucke 等机构流通。记录未详署名，经维基共享资源开放，公有领域。
 

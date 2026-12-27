@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-1f012e2f-f656a671.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-1f012e2f-f656a671.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Two_photographs_of_William_Jennings_Bryan%2C_Charles_A._Towne_and_Adlai_Stevenson_I.jpg/960px-Two_photographs_of_William_Jennings_Bryan%2C_Charles_A._Towne_and_Adlai_Stevenson_I.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 296ac377ebca7c7304524d85e01eb9de4545199beda9a8285fe9eea77556f3f7
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先认三张脸的位置与表情差异——政治人物的形象管理已经是一门手艺；再想报纸作为媒介：摄影＋铅印，让政治从演讲坛走向大众版面。
 ---
 
-![Two photographs of William Jennings Br](https://20century.chenhua.net/photos/1900s/auto-1f012e2f-f656a671.jpg)
+![Two photographs of William Jennings Br](https://photo20c.chenhua.net/photos/1900s/auto-1f012e2f-f656a671.jpg)
 
 一张约 1900 年的纪实照片：两张并列的政治人物肖像——威廉·詹宁斯·布莱恩（William Jennings Bryan）、查尔斯·A·汤恩（Charles A. Towne）与阿德莱·史蒂文森一世（Adlai Stevenson I）。记录署名路易斯·雷·博斯特维克（Louis Ray Bostwick），刊于《奥马哈 Illustrated Bee》画报，藏于 newspapers.com 数字档案，经维基共享资源开放，公有领域。
 

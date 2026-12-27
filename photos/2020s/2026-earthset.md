@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://21century.chenhua.net/photos/2020s/2026-earthset-4336f8b2.jpg
+image: https://photo21c.chenhua.net/photos/2020s/2026-earthset-4336f8b2.jpg
 source_image: https://images-assets.nasa.gov/image/art002e021278/art002e021278~medium.jpg
 image_sha256: 484ea2ced73ded61587eb92cf2915fc302453bbabffda0366e0e96a1f8d784fa
 image_width: 1280
@@ -76,7 +76,7 @@ note: |-
   月面无反射光的暗部与地球亮部的对比，是阿波罗式构图的经典语言——一帧照片里装着两个世界的边界。
 ---
 
-![猎户座上的「地落」](https://21century.chenhua.net/photos/2020s/2026-earthset-4336f8b2.jpg)
+![猎户座上的「地落」](https://photo21c.chenhua.net/photos/2020s/2026-earthset-4336f8b2.jpg)
 
 一帧 2026 年 4 月的影像：猎户座飞船掠过月球边缘时拍摄的「地落」——地球正在月平线下沉，记录署名 NASA，来源同为 NASA，美国政府作品，公有领域。NASA 的说明写着它与著名的「地出」遥相呼应。
 

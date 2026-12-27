@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-9a76eac6-dfcb922d.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-9a76eac6-dfcb922d.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/89/Winston_Churchill_in_Berlin%2C_July_1945_BU8962.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: 1a4439d8e87fec2bd8ba6f0478d2d197f516ea44cffaa9f5ff45c8e2be1c9e31
 image_width: 757
@@ -82,7 +82,7 @@ note: |-
   看这张照片先看人物与废墟的关系：丘吉尔在希特勒总理府前的站位、断墙的高度——一个人站在独裁者的废墟前，构图本身就是历史——独裁者的权力中枢，成了胜利者拍照的背景板——废墟即胜利。
 ---
 
-![Winston Churchill in Berlin, July 1945](https://20century.chenhua.net/photos/1940s/auto-9a76eac6-dfcb922d.jpg)
+![Winston Churchill in Berlin, July 1945](https://photo20c.chenhua.net/photos/1940s/auto-9a76eac6-dfcb922d.jpg)
 
 一张 1945 年 7 月 16 日的柏林纪实照片：英国首相温斯顿·丘吉尔走出阿道夫·希特勒的总理府（Chancellery）废墟。记录出自英国陆军第五军电影与摄影队，署名上尉 Lockeyear W T 与 Malindine E G，影像属帝国战争博物馆馆藏（编号 BU 8962），经维基共享资源开放，公有领域。
 

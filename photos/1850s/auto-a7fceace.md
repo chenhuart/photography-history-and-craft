@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1850s/auto-a7fceace-b6e47548.jpg
+image: https://photo19c.chenhua.net/photos/1850s/auto-a7fceace-b6e47548.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Bewerkte_marmeren_kamerscherm_in_de_Taj_Mahal_Agra-Marble_screen_round_tombs_in_Taj-Mahal_%28titel_op_object%29%2C_RP-F-F02438.jpg/960px-Bewerkte_marmeren_kamerscherm_in_de_Taj_Mahal_Agra-Marble_screen_round_tombs_in_Taj-Mahal_%28titel_op_object%29%2C_RP-F-F02438.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 7b4bc0404dca113b28df5f6b83fd7a81fd307a8e2cb7a939060080267187575a
 image_width: 960
@@ -88,7 +88,7 @@ note: |-
   看这张照片先看屏风透雕的光影：石头的镂空让光成为图案的一部分，这张照片因此不只是拍物体，也是拍「光穿过物体」——这与摄影本身的机制恰好同构。
 ---
 
-![Bewerkte marmeren kamerscherm in de Ta](https://19century.chenhua.net/photos/1850s/auto-a7fceace-b6e47548.jpg)
+![Bewerkte marmeren kamerscherm in de Ta](https://photo19c.chenhua.net/photos/1850s/auto-a7fceace-b6e47548.jpg)
 
 一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名「Bewerkte marmeren kamerscherm in de Taj Mahal」——泰姬陵内装饰过的石屏风（围绕陵墓的围栏与屏风）。作者不详，拍摄地点未著录，荷兰国家博物馆藏（编号 RP-F-F02438），经维基共享资源开放，CC0；载体为蛋白印相，纸与卡纸装裱。
 

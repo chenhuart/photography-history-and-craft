@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-b1ce93ca-79c2b133.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-b1ce93ca-79c2b133.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Exterior_view_of_the_South_Gate_Masonic_Temple_building_and_the_grocery_store_occupying_the_bottom_floor%2C_Los_Angeles%2C_ca.1900_%28CHS-5287%29.jpg/960px-Exterior_view_of_the_South_Gate_Masonic_Temple_building_and_the_grocery_store_occupying_the_bottom_floor%2C_Los_Angeles%2C_ca.1900_%28CHS-5287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 3670b137e33b14fe633b99a3342ead15dd28ebd9f1e2b9f82f66c8f4e00a1b30
 image_width: 960
@@ -86,7 +86,7 @@ note: |-
   源站著录交代了内容：共济会圣殿大楼的外观，底层临街开了杂货店。这类「上层社团、底层商业」的建筑混合是 19 世纪末美国小城的常见形态：共济会（Masons）是当时重要的兄弟会组织，圣殿大楼是社团形象的建筑表达，底层的商业则让大楼融入街道生活。看这张照片先找大楼的立面与底层店铺的关系，再注意招牌与门面——社团的庄重与商业的烟火气在同一栋楼里并存。共济会圣殿在 19 世纪末的美国小城是重要的社交与慈善中心，底层出租商业铺面是常见的财务安排。这类建筑影像是解读美国社团社会与街道经济的日常材料。大楼底层的杂货店让这座共济会圣殿融入街道日常：楼上是社团的庄重空间，楼下是买卖的声音。这种混合利用是 19 世纪末美国小城建筑经济的常态，照片为这种常态留下了一帧。
 ---
 
-![Exterior view of the South Gate Masoni](https://20century.chenhua.net/photos/1900s/auto-b1ce93ca-79c2b133.jpg)
+![Exterior view of the South Gate Masoni](https://photo20c.chenhua.net/photos/1900s/auto-b1ce93ca-79c2b133.jpg)
 
 一张约 1900 年的纪实照片：洛杉矶 South Gate Masonic Temple 大楼外景，底层是一家杂货店。记录署名作者不详，来源维基共享资源，公有领域，编号 CHS-5287。
 

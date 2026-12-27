@@ -85,7 +85,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://19century.chenhua.net/photos/1880s/auto-ddd38311-301f0106.jpg
+image: https://photo19c.chenhua.net/photos/1880s/auto-ddd38311-301f0106.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Construction_de_la_tour_Eiffel%2C_7%C3%A8me_arrondissement%2C_Paris._14_septembre_1888%2C_PH9114-12.jpg/1920px-Construction_de_la_tour_Eiffel%2C_7%C3%A8me_arrondissement%2C_Paris._14_septembre_1888%2C_PH9114-12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: b5e9258c197e570d1d3f98e8ee217aa7daa4550ecf53dfab5c6fdf0baeca305c
 image_width: 1344
@@ -105,7 +105,7 @@ note: |-
   看这张照片先看塔身高度与顶部施工的状态，再找工地上的细节——日期题记说明它是按时间序列归档的记录。日期题记说明它是按时间序列归档的记录，属于费奥系列的一部分。蛋白 album 印相的影调细腻，适合成册保存。日期与载体信息共同构成这张照片的档案身份。
 ---
 
-![Construction de la tour Eiffel, 7ème arrondissement, Paris. 14 septembre 1888, PH9114-12](https://19century.chenhua.net/photos/1880s/auto-ddd38311-301f0106.jpg)
+![Construction de la tour Eiffel, 7ème arrondissement, Paris. 14 septembre 1888, PH9114-12](https://photo19c.chenhua.net/photos/1880s/auto-ddd38311-301f0106.jpg)
 
 一张 1888 年 9 月 14 日拍摄的摄影影像：巴黎第七区埃菲尔铁塔施工现场，记录者泰奥菲尔·费奥（Théophile Féau，1839–1895）；来源维基共享资源，CC0 开放。
 

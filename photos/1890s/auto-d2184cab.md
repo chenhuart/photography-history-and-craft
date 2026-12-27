@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-d2184cab-e1f0575f.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-d2184cab-e1f0575f.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Photograph_with_caption_%22Lock_5%2C_Forming_of_N._Wall%2C_June_19%2C_%2818%2995.%22_-_NARA_-_282352.jpg/960px-Photograph_with_caption_%22Lock_5%2C_Forming_of_N._Wall%2C_June_19%2C_%2818%2995.%22_-_NARA_-_282352.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 548eacb97b0df90b9c8629d4e4be34a7c0fd32f2b08802a8e86d690df179981f
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这张照片先找闸室的墙基与正在砌筑的墙面，再看工地上的工具与材料堆场——十九世纪的基建照片，读的就是这种按部就班的秩序。
 ---
 
-![Photograph with caption "Lock 5, Formi](https://19century.chenhua.net/photos/1890s/auto-d2184cab-e1f0575f.jpg)
+![Photograph with caption "Lock 5, Formi](https://photo19c.chenhua.net/photos/1890s/auto-d2184cab-e1f0575f.jpg)
 
 一张 1895 年 6 月 19 日的工程纪实照片：图上题注为「Lock 5, Forming of N. Wall」——第五号船闸、北墙正在砌筑。记录出自美国国家档案馆（NARA），编号 282352，拍摄者不详，经维基共享资源开放，公有领域。
 

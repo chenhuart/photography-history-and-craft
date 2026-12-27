@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-e46d123b-2393514b.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-e46d123b-2393514b.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2026.69.b/2026.69.b_web.jpg
 image_sha256: 4ad31edc67246cfe86146392f420d0b2e22b8ff92fbf80780373672b5eeb31f6
 image_width: 900
@@ -74,7 +74,7 @@ note: |-
   看这张照片先看石马的体量与雕工——鬃毛、鞍具与腿部的线条；再看风化的表面与周围的草木，石刻的「年龄」就写在石头上。
 ---
 
-![Stone Horses](https://19century.chenhua.net/photos/1870s/cle-e46d123b-2393514b.jpg)
+![Stone Horses](https://photo19c.chenhua.net/photos/1870s/cle-e46d123b-2393514b.jpg)
 
 一张约 1870 年的摄影影像，题名《Stone Horses》（石马），记录署名 Lai Fong（黎芳，阿芳照相馆主人，约 1839–1890），为活跃于广州、香港的华人摄影师；来源为克利夫兰艺术博物馆（馆藏编号 2026.69.b），CC0 1.0 开放。
 

@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1950s/auto-6d750ce2-056d826e.jpg
+image: https://photo20c.chenhua.net/photos/1950s/auto-6d750ce2-056d826e.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Kastrup_Airport_CPH%2C_Copenhagen._Flight_kitchen_1950s%2C_1960s_%284%29.jpg/960px-Kastrup_Airport_CPH%2C_Copenhagen._Flight_kitchen_1950s%2C_1960s_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 5ec441041e4845f7114ca66928a72019c2ffb06e4bac2d4396220770268ecc6b
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   看这张照片先看操作台与餐车：厨房里的设备细节——机上服务的工业化，就藏在这间厨房里，备餐的每一步都有位置，这间厨房是机上服务的后台，没有它就没有机上的餐，这帧照片是系列里的中间一环。
 ---
 
-![Kastrup Airport CPH, Copenhagen. Fligh](https://20century.chenhua.net/photos/1950s/auto-6d750ce2-056d826e.jpg)
+![Kastrup Airport CPH, Copenhagen. Fligh](https://photo20c.chenhua.net/photos/1950s/auto-6d750ce2-056d826e.jpg)
 
 一张约 1950 至 60 年代的纪实照片：丹麦哥本哈根，卡斯楚普机场（Kastrup Airport，CPH）的机上配餐厨房——SAS 斯堪的纳维亚航空公司的机组在厨房内准备航班餐食，属于同系列的一组照片之一。记录署名 SAS Scandinavian Airlines，影像经维基共享资源开放，公有领域。
 

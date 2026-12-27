@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-5173df5b-b576f52f.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-5173df5b-b576f52f.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Children%27s_playground_and_wading_pool_in_Volunteer_Park%2C_ca._1915_-_DPLA_-_43940abe3b7fbb5fd779118b01024e44_%28page_1%29.jpg/960px-Children%27s_playground_and_wading_pool_in_Volunteer_Park%2C_ca._1915_-_DPLA_-_43940abe3b7fbb5fd779118b01024e44_%28page_1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: f06749c255c589ec5585163cc28c55c9af4ae1a92f87c577b4a7597c68f0d760
 image_width: 960
@@ -84,6 +84,6 @@ note: |-
   一张约 1915 年的照片：公园内的儿童游乐场与戏水池，作者为诺韦尔与罗尼翁，来源为数字公共图书馆联盟收藏，经维基共享资源开放，公有领域。源站著录记载了公园的历史：城市于 1876 年购得土地，1890 年代开始建园，1901 年建蓄水池，1906 年建水塔，公园最初名为城市公园后改名。儿童游乐场与戏水池是二十世纪初城市公共设施的产物：随着公共卫生与城市改革运动推进，公园开始为儿童配备专门的设施，戏水池尤其反映了当时的卫生观念——让儿童在受控的水域中消暑。这类照片多为银盐印相或明信片图像，画面记录性强。看这张照片先找戏水池与游乐设施的布局，再看儿童与背景中公园景观的关系——那是世纪初城市公园的新型配置，也是公共生活为儿童让出空间的记录。
 ---
 
-![Children's playground and wading pool in Volunteer Park, ca. 1915 - DPLA - 43940abe3b7fbb5fd779118b01024e44 (page 1)](https://20century.chenhua.net/photos/1910s/auto-5173df5b-b576f52f.jpg)
+![Children's playground and wading pool in Volunteer Park, ca. 1915 - DPLA - 43940abe3b7fbb5fd779118b01024e44 (page 1)](https://photo20c.chenhua.net/photos/1910s/auto-5173df5b-b576f52f.jpg)
 
 一张约 1915 年的照片：公园内的儿童游乐场与戏水池，作者为诺韦尔与罗尼翁，来源为数字公共图书馆联盟收藏，经维基共享资源开放，公有领域。源站著录记载了公园的历史：城市于 1876 年购得土地，1890 年代开始建园，1901 年建蓄水池，1906 年建水塔，公园最初名为城市公园后改名。儿童游乐场与戏水池是二十世纪初城市公共设施的产物：随着公共卫生与城市改革运动推进，公园开始为儿童配备专门的设施，戏水池尤其反映了当时的卫生观念——让儿童在受控的水域中消暑。这类照片多为银盐印相或明信片图像，画面记录性强。看这张照片先找戏水池与游乐设施的布局，再看儿童与背景中公园景观的关系——那是世纪初城市公园的新型配置，也是公共生活为儿童让出空间的记录。

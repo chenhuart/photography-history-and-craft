@@ -62,7 +62,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1990s/auto-bbcdcffc-fa8a4e66.jpg
+image: https://photo20c.chenhua.net/photos/1990s/auto-bbcdcffc-fa8a4e66.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Unity_Module_in_the_Payload_Bay_for_STS-88_-_GPN-2000-000825.jpg/1920px-Unity_Module_in_the_Payload_Bay_for_STS-88_-_GPN-2000-000825.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: bb4d7a544348a516d852f71eeaebcbaf3fd139b31259c8d8285800c2bd40c001
 image_width: 1055
@@ -79,7 +79,7 @@ note: |-
   补充：画面中舱段固定在货舱支架上，门与接口未被使用；帧编号 GPN-2000-000825，出自 NASA 档案影像。
 ---
 
-![Unity Module in the Payload Bay for STS-88 - GPN-2000-000825](https://20century.chenhua.net/photos/1990s/auto-bbcdcffc-fa8a4e66.jpg)
+![Unity Module in the Payload Bay for STS-88 - GPN-2000-000825](https://photo20c.chenhua.net/photos/1990s/auto-bbcdcffc-fa8a4e66.jpg)
 
 一帧 1998 年 12 月的航天影像：「统一号」连接舱在「奋进号」航天飞机货舱内，STS-88 任务，编号 GPN-2000-000825。源站著录写明：奋进号计划于 1998 年 12 月 3 日执行国际空间站首次航天飞机装配任务，主要载荷即统一号，将与已在轨道上的俄罗斯曙光号控制舱对接。记录署名 NASA，公有领域。
 

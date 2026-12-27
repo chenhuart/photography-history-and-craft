@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-625e8efe-3f9047cf.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-625e8efe-3f9047cf.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1996.356/1996.356_web.jpg
 image_sha256: 446bb7e5af4a07006b8823d614348901c9c2d17aba33e09eda2e198fad7deee1
 image_width: 693
@@ -74,7 +74,7 @@ note: |-
   看这张肖像先找主光的位置与阴影的边界：面部哪一侧亮、哪一侧没入阴影——那正是摄影师雕塑感的来源；再看衣领与姿态的摆布，那是那个年代的体面。
 ---
 
-![Unknown Male Sitter](https://19century.chenhua.net/photos/1860s/cle-625e8efe-3f9047cf.jpg)
+![Unknown Male Sitter](https://photo19c.chenhua.net/photos/1860s/cle-625e8efe-3f9047cf.jpg)
 
 一帧约 1860 年的男性肖像照片。记录题名直白：Unknown Male Sitter（ unidentified 男性被摄者）。记录署名安托万–萨缪尔·亚当–所罗门（Antoine-Samuel Adam-Salomon，1818–1881，法国人）——第二帝国巴黎最成功的肖像摄影师之一，以雕塑感的光线经营著称。现藏克利夫兰艺术博物馆，馆藏编号 1996.356，以 CC0 开放。
 

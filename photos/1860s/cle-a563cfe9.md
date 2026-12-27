@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-a563cfe9-202bb7ea.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-a563cfe9-202bb7ea.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.5.9/2024.5.9_web.jpg
 image_sha256: 2fc439da7edc75262b45b3d0e1ce71f74a82e3208881ebf7252be5e9cee50119
 image_width: 738
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找雪地与树影的反差：冬季照片的灰阶控制全在明暗之间；再看道路两旁的别墅在雪中的轮廓——季节如何改变一个地方的表情。
 ---
 
-![Shimla. View on the Mall in Winter](https://19century.chenhua.net/photos/1860s/cle-a563cfe9-202bb7ea.jpg)
+![Shimla. View on the Mall in Winter](https://photo19c.chenhua.net/photos/1860s/cle-a563cfe9-202bb7ea.jpg)
 
 一帧摄于 1863 至 1870 年间的山站冬景照片：西姆拉，冬季的 The Mall 林荫道（View on the Mall in Winter）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.9，以 CC0 开放。
 

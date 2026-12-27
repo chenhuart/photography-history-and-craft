@@ -55,7 +55,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-fabc0a16-05d0dc24.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-fabc0a16-05d0dc24.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.5.46/2024.5.46_web.jpg
 image_sha256: 83475f34d6b7048fb025f72ac408ea6e2488d5344644cf78a1cf1b953bda25f3
 image_width: 900
@@ -76,7 +76,7 @@ note: |-
   看这张照片先找建筑群的层次：清真寺的穹顶与宣礼塔在画面里的位置；再看河坛与水面——城市与河的关系，是读贝拿勒斯的第一把钥匙。
 ---
 
-![The City of Benares, on the Ganges, View of the Great Mosque of A (?)](https://19century.chenhua.net/photos/1860s/cle-fabc0a16-05d0dc24.jpg)
+![The City of Benares, on the Ganges, View of the Great Mosque of A (?)](https://photo19c.chenhua.net/photos/1860s/cle-fabc0a16-05d0dc24.jpg)
 
 一张 1863 至 1870 年间拍摄的南亚纪实照片：恒河边的贝拿勒斯（Benares）城景，画面中有大清真寺的远景。记录署名英国摄影家 Samuel Bourne（1834–1912），现藏克利夫兰艺术博物馆（编号 2024.5.46），以 CC0 开放。
 

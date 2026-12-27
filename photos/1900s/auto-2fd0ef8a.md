@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-2fd0ef8a-850a6d32.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-2fd0ef8a-850a6d32.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Aboriginal_man%2C_Bilin_Bilin%2C_sitting_outside_a_tent_at_the_Deebing_Creek_Aboriginal_Mission%2C_ca._1900.jpg/960px-Aboriginal_man%2C_Bilin_Bilin%2C_sitting_outside_a_tent_at_the_Deebing_Creek_Aboriginal_Mission%2C_ca._1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 4754a6d3eeb2f2aba3025ed3180a92d54c94def55c421835b4416d059526b220
 image_width: 960
@@ -86,7 +86,7 @@ note: |-
   看这张照片先读人物的姿态与衣着——传统身体与传教会服装如何并置；再想帐篷的背景：一座传教会的日常空间，也是政策落地的现场。
 ---
 
-![Aboriginal man, Bilin Bilin, sitting o](https://20century.chenhua.net/photos/1900s/auto-2fd0ef8a-850a6d32.jpg)
+![Aboriginal man, Bilin Bilin, sitting o](https://photo20c.chenhua.net/photos/1900s/auto-2fd0ef8a-850a6d32.jpg)
 
 一张约 1900 年的纪实照片：迪宾溪原住民传教会（Deebing Creek Aboriginal Mission）一位名叫比林·比林（Bilin Bilin）的原住民男子，坐在帐篷外。记录未著录拍摄者，藏于昆士兰州立图书馆约翰·奥克斯利图书馆，经维基共享资源开放，公有领域。
 

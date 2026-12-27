@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-9729ecbc-79b43d5e.png
+image: https://photo20c.chenhua.net/photos/1930s/auto-9729ecbc-79b43d5e.png
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/%C5%8ChashiRy%C5%8Dkai-1930-Street_in_Paris.png/960px-%C5%8ChashiRy%C5%8Dkai-1930-Street_in_Paris.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: a46feca127ae5d611f3ccf4d9a22755d887851abfa2c16693a64efb4fe45fbb1
 image_width: 960
@@ -78,7 +78,7 @@ note: |-
   看这张影像先找街道的空间感——巴黎街景的构图传统；一张照片里的巴黎，是旅法艺术家们的共同背景板。
 ---
 
-![ŌhashiRyōkai-1930-Street in Paris](https://20century.chenhua.net/photos/1930s/auto-9729ecbc-79b43d5e.png)
+![ŌhashiRyōkai-1930-Street in Paris](https://photo20c.chenhua.net/photos/1930s/auto-9729ecbc-79b43d5e.png)
 
 一张 1930 年的巴黎街景影像：《巴黎的街道》（Street in Paris）。与日本画家 Ōhashi Ryōkai（大桥良槐）相关联，影像出自《没後80年記念 佐伯祐三展》图录（产经新闻大阪本社，2008 年）。记录未详署名，经维基共享资源开放，公有领域。
 

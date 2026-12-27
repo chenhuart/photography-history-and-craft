@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-86a8ae35-ed632fb1.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-86a8ae35-ed632fb1.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.5.38/2024.5.38_web.jpg
 image_sha256: 6430f7aa13a96d2d9e3903986056671482d92331da6e4fd6d93a99151d33c133
 image_width: 700
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找泰姬陵与城市建筑的边界：白色大理石与红砂岩城市的对比；再看画面中的河流或道路——城市与陵墓的连接方式，就是 1860 年代阿格拉的空间逻辑。
 ---
 
-![Agra. The Taj, the Central of Principal City](https://19century.chenhua.net/photos/1860s/cle-86a8ae35-ed632fb1.jpg)
+![Agra. The Taj, the Central of Principal City](https://photo19c.chenhua.net/photos/1860s/cle-86a8ae35-ed632fb1.jpg)
 
 一帧摄于 1863 至 1870 年间的阿格拉照片：《阿格拉。泰姬陵与主要城市中心》（Agra. The Taj, the Central of Principal City）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.38，以 CC0 开放。
 

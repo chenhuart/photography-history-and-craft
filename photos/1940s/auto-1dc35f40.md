@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-1dc35f40-dc038f52.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-1dc35f40-dc038f52.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Ruins_of_the_Reichstag_in_Berlin%2C_3_June_1945._BU8573.jpg/960px-Ruins_of_the_Reichstag_in_Berlin%2C_3_June_1945._BU8573.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 01d39ce2079360ffb0fa2895dbe15a8b3b9a6d9cc8175f7284a3e1edafc47052
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张照片先找穹顶与断墙：哪些结构还在、烧灼的痕迹在哪里——一座象征建筑的死亡现场，比宣言更早说明战争结束的方式。
 ---
 
-![Ruins of the Reichstag in Berlin, 3 Ju](https://20century.chenhua.net/photos/1940s/auto-1dc35f40-dc038f52.jpg)
+![Ruins of the Reichstag in Berlin, 3 Ju](https://photo20c.chenhua.net/photos/1940s/auto-1dc35f40-dc038f52.jpg)
 
 一张 1945 年 6 月 3 日的柏林纪实照片：德国国会大厦（Reichstag）在盟军轰炸后的废墟，断墙与焦黑的梁架占据画面。记录署名 Hewitt 下士，隶属英国陆军第五军电影与摄影队，影像属帝国战争博物馆馆藏（编号 BU 8573），经维基共享资源开放，公有领域。
 

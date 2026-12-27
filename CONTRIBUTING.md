@@ -27,7 +27,7 @@ workspace/content/stories/paintings/<id>.md
 1. 到**源站文件页**核对许可，不要只信搜索结果或机构级声明；记录许可证全文链接、作者、原始著录、抓取时间。
 2. 判定档位：`L0` CC0 / 公有领域 / 政府作品；`L1` CC BY / PDM；`L2` CC BY-SA；`L3` CC BY-NC*；`L4` 权利保留或未评估。
 3. **只有 L0 / L1 / L2 能带图片文件**；L3 / L4 只能做外链卡，不缓存原图。
-4. 复制一条同 collection 的现有 Markdown 作模板，补齐 frontmatter；图片字段写世纪图片站的展示 URL（如 `https://19century.chenhua.net/photos/1900s/<id>-<sha8>.jpg`），不要提交图片二进制。
+4. 复制一条同 collection 的现有 Markdown 作模板，补齐 frontmatter；图片字段写世纪图片站的展示 URL（如 `https://photo19c.chenhua.net/photos/1900s/<id>-<sha8>.jpg`），不要提交图片二进制。
 5. 按 [`workspace/content/schema/taxonomy.json`](workspace/content/schema/taxonomy.json) 填满分类：`kind` / `theme` + `topic` / `region` / `medium` / `period`。大类与细类必须匹配（例如「人间」只能配面孔、街巷、劳作）。
 6. 填 `evidence`：一句能对照源站核验的核心史实陈述、依据类型、馆藏编号、源文件页链接、核验日期、状态。**这是台账的来源，不能留空，也不要写推测。**
 7. 写正文：一段话说明这张图记录了什么、为什么值得收。可以生动，但不能编造人物身份、心理或未见于著录的情节。

@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-f7f314bc-e7497079.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-f7f314bc-e7497079.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.5.3/2024.5.3_web.jpg
 image_sha256: d825a2f58817ad808203ccb4686f5635841cd906936a749518a99dc2c74868a3
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找房屋与坡度的关系：地基如何借势、台阶与围墙如何组织高差；再看植被——欧洲住宅区的树与花，是「异乡」被种进山里的证据。
 ---
 
-![Shimla. Houses of European Residents, Looking East](https://19century.chenhua.net/photos/1860s/cle-f7f314bc-e7497079.jpg)
+![Shimla. Houses of European Residents, Looking East](https://photo19c.chenhua.net/photos/1860s/cle-f7f314bc-e7497079.jpg)
 
 一张 1863 至 1870 年间拍摄的南亚纪实照片：西姆拉（Shimla）欧洲居民住宅区东望。记录署名英国摄影家 Samuel Bourne（1834–1912），现藏克利夫兰艺术博物馆（编号 2024.5.3），以 CC0 开放。
 

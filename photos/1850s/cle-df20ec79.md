@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-df20ec79-67f678f7.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-df20ec79-67f678f7.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1996.353/1996.353_web.jpg
 image_sha256: c77b7e2fe0c4a82fef4e305950c7c076cf90cec136ec6b45439e2e497c81c1c4
 image_width: 1113
@@ -72,7 +72,7 @@ note: |-
   Rosling 的存世作品不多，这张港口记录因此更显难得。看这张照片先找水面上的桅杆与岸上的建筑：港口的纵深如何被镜头组织——斯旺西的「工业感」在 1855 年还含蓄，但镜头已经在为它作证。
 ---
 
-![Harbour, Swansea, Wales](https://19century.chenhua.net/photos/1850s/cle-df20ec79-67f678f7.jpg)
+![Harbour, Swansea, Wales](https://photo19c.chenhua.net/photos/1850s/cle-df20ec79-67f678f7.jpg)
 
 一张 1855 年的照片：题名「斯旺西港，威尔士」（Harbour, Swansea, Wales），画面主体是威尔士斯旺西的港口。记录署名 Alfred Rosling（1802–约 1880 年代），英国摄影师，现藏克利夫兰艺术博物馆，编号 1996.353，CC0 开放。
 

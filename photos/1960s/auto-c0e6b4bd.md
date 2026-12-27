@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1960s/auto-c0e6b4bd-29459050.jpg
+image: https://photo20c.chenhua.net/photos/1960s/auto-c0e6b4bd-29459050.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Buzz_Aldrin_by_Neil_Armstrong.jpg/960px-Buzz_Aldrin_by_Neil_Armstrong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: db43682231ecc4362ab32de1ee0042f162dc31149d8a958fa4729ba4c6ce7306
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   看这张影像先看舱腿与奥尔德林：支架的比例、月面的颗粒——第一次登月的完整版画面，比流传的裁切版多出整个月平线；完整版保留了更多原始构图信息，梯子与月面都在其中。
 ---
 
-![Buzz Aldrin by Neil Armstrong](https://20century.chenhua.net/photos/1960s/auto-c0e6b4bd-29459050.jpg)
+![Buzz Aldrin by Neil Armstrong](https://photo20c.chenhua.net/photos/1960s/auto-c0e6b4bd-29459050.jpg)
 
 一张 1969 年的航天影像：阿波罗 11 号登月舱「鹰」支架旁，宇航员巴兹·奥尔德林站在月面——任务指令长尼尔·阿姆斯特朗用 70 毫米月球表面相机拍摄；这张著名照片的其他版本常把边缘裁去，完整版保留了更多月面与舱腿细节。记录署名尼尔·阿姆斯特朗（Neil Armstrong），影像经维基共享资源开放，公有领域。
 

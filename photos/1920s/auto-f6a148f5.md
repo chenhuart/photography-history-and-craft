@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-f6a148f5-91cd31e5.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-f6a148f5-91cd31e5.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Parachute_jumping_LCCN2016827566.jpg/960px-Parachute_jumping_LCCN2016827566.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 34779f24487fd0d184e83f6364f05dfd6f8beec16b085dfae88256dab595af74
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   看这张照片先找伞衣张开的瞬间——玻璃干版快门有限，能留下空中姿态的照片，都是运气与技术的双重成果；一秒钟的成败，凝固在玻璃上百年。
 ---
 
-![Parachute jumping LCCN2016827566](https://20century.chenhua.net/photos/1920s/auto-f6a148f5-91cd31e5.jpg)
+![Parachute jumping LCCN2016827566](https://photo20c.chenhua.net/photos/1920s/auto-f6a148f5-91cd31e5.jpg)
 
 一张 1920 年的玻璃干版照片：降落伞跳跃（Parachute jumping）。出自美国国家摄影公司收藏（国会图书馆编号 LCCN2016827566），规格为 4×5 英寸或更小的玻璃干版，经维基共享资源开放，公有领域。
 

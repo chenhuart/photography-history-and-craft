@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-cef046bc-47b95dc0.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-cef046bc-47b95dc0.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2022.10/2022.10_web.jpg
 image_sha256: a06eed72ed556f9eb604d749babb3edbb8134fdc0a929a945e36e870e06d4d88
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   这类影像经维基共享资源等渠道流通，许可多为公有领域，被无数书籍与论文反复征用——它早已不只是照片，而是一种被全球观看的「姿势」。看这张照片先找倒影与对称：泰姬陵的经典视角是水面加正面对称——你看到的「东方奇迹」，其实是 19 世纪摄影反复定制的姿势。
 ---
 
-![The Taj Mahal](https://19century.chenhua.net/photos/1850s/cle-cef046bc-47b95dc0.jpg)
+![The Taj Mahal](https://photo19c.chenhua.net/photos/1850s/cle-cef046bc-47b95dc0.jpg)
 
 一张约 1858 至 1862 年的照片：题名「泰姬陵」（The Taj Mahal），画面主体是阿格拉的泰姬陵。记录署名 John Murray 博士（Dr. John Murray，1809–1898），苏格兰人，长期在印度活动，现藏克利夫兰艺术博物馆，编号 2022.10，CC0 开放。
 

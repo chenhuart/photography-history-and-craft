@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-e6dd4e99-41dfe2a5.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-e6dd4e99-41dfe2a5.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.5.25/2024.5.25_web.jpg
 image_sha256: 25354c579f590d2f6262849898fbc44b580695fa3cd5ce9d3e3e894926d1eb26
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找湖面与山的关系：水的平静反衬山的体量；再看空气的透明度——高海拔的照片，远景往往清晰得惊人，那是这个品类最迷人的地方。
 ---
 
-![The Upper Himmalayahs. The Dodee Tal in Lake](https://19century.chenhua.net/photos/1860s/cle-e6dd4e99-41dfe2a5.jpg)
+![The Upper Himmalayahs. The Dodee Tal in Lake](https://photo19c.chenhua.net/photos/1860s/cle-e6dd4e99-41dfe2a5.jpg)
 
 一张 1863 至 1870 年间拍摄的影像：上喜马拉雅（Upper Himalaya）的 Dodee Tal 湖。记录署名英国摄影家 Samuel Bourne（1834–1912），现藏克利夫兰艺术博物馆（编号 2024.5.25），以 CC0 开放。
 

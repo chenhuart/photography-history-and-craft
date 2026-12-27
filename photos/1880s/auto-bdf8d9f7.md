@@ -82,7 +82,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://19century.chenhua.net/photos/1880s/auto-bdf8d9f7-9c67de36.jpg
+image: https://photo19c.chenhua.net/photos/1880s/auto-bdf8d9f7-9c67de36.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Louis-Emile_Durandelle%2C_The_Eiffel_Tower_-_State_of_the_Construction%2C_1888.jpg/1920px-Louis-Emile_Durandelle%2C_The_Eiffel_Tower_-_State_of_the_Construction%2C_1888.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 4efe848e281be591eb3f065e25661f881dbf357214eda64d05678c7012b3092d
 image_width: 1257
@@ -102,7 +102,7 @@ note: |-
   看这张照片先找钢架的格构与脚手架，再对照完工后的形象——施工照片的价值，正在于它记录了「不可能」如何一层层变成「可能」。施工照片的价值，正在于它记录了「不可能」如何一层层变成「可能」。
 ---
 
-![Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888](https://19century.chenhua.net/photos/1880s/auto-bdf8d9f7-9c67de36.jpg)
+![Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888](https://photo19c.chenhua.net/photos/1880s/auto-bdf8d9f7-9c67de36.jpg)
 
 一张 1888 年的摄影影像：埃菲尔铁塔施工中的状态，记录者路易-埃米尔·迪朗代勒（Louis-Emile Durandelle），巴黎；来源维基共享资源，公有领域。
 

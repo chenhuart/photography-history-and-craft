@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-1ba7e231-35efda54.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-1ba7e231-35efda54.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Flood_in_Paris_Albert_Marquet_-_circa_1910.jpg/960px-Flood_in_Paris_Albert_Marquet_-_circa_1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 817dc97bf7b21ffb8fedbaab7ef60ae140c7fc83a5ce5bb411dee9c06151c438
 image_width: 960
@@ -75,6 +75,6 @@ note: |-
   一张约 1910 年的照片，记录巴黎的洪水场景，作者为阿尔贝·马尔凯。马尔凯是法国画家，野兽派与后印象派之间的重要人物，以巴黎街景与河流题材著称；这张照片属于他留下的影像记录之一，来源为维基共享资源，公有领域。1910 年 1 月，塞纳河洪水淹没了巴黎多处街区，是这座城市历史上最著名的水灾之一——洪水持续数周，圣母院与桥梁周边一度被水包围。马尔凯的记录把这场灾难收进影像，也让这张照片成为城市记忆的一部分。这场洪水从 1 月中下旬起持续数周，低洼街区被水浸泡，渡船成为临时的交通方式，巴黎人第一次以「水城」的身份被外部世界注视。看这张照片先找水面与建筑的边界——洪水淹没到哪一层、哪些街道被淹；再看画面上是否有人或船在水中活动，那是洪水中的日常应对，也是这场水灾被记录的方式。
 ---
 
-![Flood in Paris Albert Marquet - circa](https://20century.chenhua.net/photos/1910s/auto-1ba7e231-35efda54.jpg)
+![Flood in Paris Albert Marquet - circa](https://photo20c.chenhua.net/photos/1910s/auto-1ba7e231-35efda54.jpg)
 
 一张约 1910 年的照片，记录巴黎的洪水场景，作者为阿尔贝·马尔凯。马尔凯是法国画家，野兽派与后印象派之间的重要人物，以巴黎街景与河流题材著称；这张照片属于他留下的影像记录之一，来源为维基共享资源，公有领域。1910 年 1 月，塞纳河洪水淹没了巴黎多处街区，是这座城市历史上最著名的水灾之一——洪水持续数周，圣母院与桥梁周边一度被水包围。马尔凯的记录把这场灾难收进影像，也让这张照片成为城市记忆的一部分。这场洪水从 1 月中下旬起持续数周，低洼街区被水浸泡，渡船成为临时的交通方式，巴黎人第一次以「水城」的身份被外部世界注视。看这张照片先找水面与建筑的边界——洪水淹没到哪一层、哪些街道被淹；再看画面上是否有人或船在水中活动，那是洪水中的日常应对，也是这场水灾被记录的方式。

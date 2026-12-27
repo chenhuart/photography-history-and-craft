@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-e9d84cf4-d175c397.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-e9d84cf4-d175c397.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1999.215.2/1999.215.2_web.jpg
 image_sha256: c552d35aae6da51d2bc09ca48c602ee4c2501b010e2acd0682882914fe4b252f
 image_width: 1130
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找人物与建筑的尺度关系：旅舍的门窗、穹顶与小人物同框——背面的泰姬陵提醒我们，奇迹也是一处有人烟的日常场所。
 ---
 
-![Taj Mahal, Back View of the Rest-House, with Figure](https://19century.chenhua.net/photos/1850s/cle-e9d84cf4-d175c397.jpg)
+![Taj Mahal, Back View of the Rest-House, with Figure](https://photo19c.chenhua.net/photos/1850s/cle-e9d84cf4-d175c397.jpg)
 
 一张约 1858 至 1862 年的照片：题名「泰姬陵，旅舍背面视角，附人物」（Taj Mahal, Back View of the Rest-House, with Figure），画面主体是泰姬陵建筑群的旅舍背面，画面中有一人。记录署名 John Murray 博士（1809–1898），苏格兰人，现藏克利夫兰艺术博物馆，编号 1999.215.2，CC0 开放。
 

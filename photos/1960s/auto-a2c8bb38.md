@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1960s/auto-a2c8bb38-681bf38d.jpg
+image: https://photo20c.chenhua.net/photos/1960s/auto-a2c8bb38-681bf38d.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Earth%2C_Moon_and_Lunar_Module%2C_AS11-44-6643.jpg/960px-Earth%2C_Moon_and_Lunar_Module%2C_AS11-44-6643.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 1646116105f07eb018b531e5168f2eb0b676e132da110270c4410edd31668cb0
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这张影像先找三个天体：地球的弧面、月球的边缘、登月舱的位置——一张照片装下地月与一间飞船，还有火星的一点红；著录点名的这颗红色小点，让这张照片成为行星同框的罕见记录。
 ---
 
-![Earth, Moon and Lunar Module, AS11-44-](https://20century.chenhua.net/photos/1960s/auto-a2c8bb38-681bf38d.jpg)
+![Earth, Moon and Lunar Module, AS11-44-](https://photo20c.chenhua.net/photos/1960s/auto-a2c8bb38-681bf38d.jpg)
 
 一张 1969 年 7 月 21 日的航天影像：月球轨道上的地球、月球与登月舱——阿波罗 11 号从月面返回后、与指令/服务舱会合前拍摄的三合一同框；著录还写明，画面右侧地球旁可见火星，为一个红色小点。影像编号 AS11-44-6643，记录署名 NASA，经维基共享资源开放，公有领域。
 

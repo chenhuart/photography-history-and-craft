@@ -73,7 +73,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1870s/auto-30eab1a7-8d9629af.jpg
+image: https://photo19c.chenhua.net/photos/1870s/auto-30eab1a7-8d9629af.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Menam-rivier_in_Bangkok_met_gebouwen_en_boten%2C_gezien_vanaf_de_Royal_Dock_Yard_Menam_River_from_the_Royal_Dock_Yard%2C_B%28..%29ok_%28titel_op_object%29%2C_RP-F-F01197-X.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 485ccccfe35bbdcfb55025c67eeb2bd97068f7ce55e8b692eb1408b04bd126b5
 image_width: 960
@@ -91,7 +91,7 @@ note: |-
   看这张照片先找河岸的层次：船、码头与建筑的排列；再看船坞位置——照片的视角即权力视角，从船坞望出去，看到的是贸易与军事的复合空间。
 ---
 
-![Menam-rivier in Bangkok met gebouwen e](https://19century.chenhua.net/photos/1870s/auto-30eab1a7-8d9629af.jpg)
+![Menam-rivier in Bangkok met gebouwen e](https://photo19c.chenhua.net/photos/1870s/auto-30eab1a7-8d9629af.jpg)
 
 一张 1870 年的东南亚纪实照片：从皇家船坞（Royal Dock Yard）眺望曼谷的湄南河（Menam River），画面中有沿岸建筑与船只。记录出自荷兰国家博物馆（编号 RP-F-F01197-X），属「东南亚旅行 50 帧」相册，压印标记为 G.R. Lambert 新加坡，以 CC0 开放。
 

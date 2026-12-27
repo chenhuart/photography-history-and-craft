@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1970s/auto-085ae81b-450ad0f3.jpg
+image: https://photo20c.chenhua.net/photos/1970s/auto-085ae81b-450ad0f3.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/NASA_Apollo_17_Lunar_Roving_Vehicle.jpg/960px-NASA_Apollo_17_Lunar_Roving_Vehicle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: ec9acb61ec9b902a8c073018daaad6a1a8bfe52dc41d6acefe05f82f9315252b
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   补充：塞尔南站于车侧，车身网眼座椅与金属车轮细节清晰，月面灰土无反射阴影；帧出自 NASA 档案。
 ---
 
-![NASA Apollo 17 Lunar Roving Vehicle](https://20century.chenhua.net/photos/1970s/auto-085ae81b-450ad0f3.jpg)
+![NASA Apollo 17 Lunar Roving Vehicle](https://photo20c.chenhua.net/photos/1970s/auto-085ae81b-450ad0f3.jpg)
 
 一帧 1972 年的航天影像：阿波罗 17 号任务中，指令长尤金·塞尔南在第一次舱外活动（EVA-1）开始时对月球车做简短检查，地点是陶勒斯-利特罗着陆点，源站著录记为 1972 年 12 月。记录署名 NASA，来源维基共享资源，公有领域。
 

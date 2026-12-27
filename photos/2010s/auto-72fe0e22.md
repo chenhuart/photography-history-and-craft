@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://21century.chenhua.net/photos/2010s/auto-72fe0e22-f715b314.jpg
+image: https://photo21c.chenhua.net/photos/2010s/auto-72fe0e22-f715b314.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Photograph_of_Mars_by_NASA%27s_Curiosity_rover_using_Mastcam_Left_-_20120809-06.jpg/960px-Photograph_of_Mars_by_NASA%27s_Curiosity_rover_using_Mastcam_Left_-_20120809-06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 88bacec057e6165041c68328e7c500763522e9a6a97796c791b1ce9f741726cc
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这帧影像先找影子的长度：火星的日照角度与地球不同——影子也是行星的参数；影子长短里，藏着一天的长度。影子长短里藏着一天的长度，重新定义时间从相机开始。相机拍下的不只是画面还有现在的定义，Sol 因此诞生。
 ---
 
-![Photograph of Mars by NASA's Curiosity](https://21century.chenhua.net/photos/2010s/auto-72fe0e22-f715b314.jpg)
+![Photograph of Mars by NASA's Curiosity](https://photo21c.chenhua.net/photos/2010s/auto-72fe0e22-f715b314.jpg)
 
 一帧 2012 年 8 月的火星影像：好奇号火星车以桅杆相机（左）拍摄的火星表面，源站著录记为火星太阳日 3（2012 年 8 月 9 日世界时 5 时 56 分 37 秒），记录署名 NASA/JPL-加州理工/马尔文空间科学系统，公有领域。
 

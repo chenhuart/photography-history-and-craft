@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-83a29fb1-e7abd7dc.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-83a29fb1-e7abd7dc.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/The_house_%22Alton%22_in_Melbourne_-_SLV_H92.200-316.jpg/960px-The_house_%22Alton%22_in_Melbourne_-_SLV_H92.200-316.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 99a2d92c43b4edc6c27ec7fb1af6a0ea7b22991156512fdb583f24777bf87837
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张照片先找住宅的立面、门廊与花园布局，再想它后来的身份转换——一栋 1900 年的宅邸，今天端出的是另一桌菜。
 ---
 
-![The house "Alton" in Melbourne - SLV H](https://20century.chenhua.net/photos/1900s/auto-83a29fb1-e7abd7dc.jpg)
+![The house "Alton" in Melbourne - SLV H](https://photo20c.chenhua.net/photos/1900s/auto-83a29fb1-e7abd7dc.jpg)
 
 一张 1900 年的纪实照片：澳大利亚墨尔本（维多利亚州）名为「Alton」的住宅，出自维多利亚州立图书馆（State Library of Victoria）收藏，编号 SLV H92.200-316，日期标为 1900 年 6 月 11 日，作者 Mark James Daniel（1867—1949），图像经维基共享资源开放，公有领域。源站著录注明该建筑即今墨尔本 The Willows 餐厅与会所场地。
 

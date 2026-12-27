@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1840s/1843-daguerreotype-4b2a9b00.jpg
+image: https://photo19c.chenhua.net/photos/1840s/1843-daguerreotype-4b2a9b00.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1997.56/1997.56_web.jpg
 image_sha256: d4be7c1aaf7d99809b3abad9623b52a2e20c730aa7f9ed7aad01a1ce43228ab9
 image_width: 685
@@ -76,7 +76,7 @@ note: |-
   看这张照片先找画面的正负反转：银版在斜光下才显出真容，这是 19 世纪看照片的固定动作，也是这块铜版至今还在做的事——把 1843 年一个人的在场，固定成不可复制的一块金属。
 ---
 
-![一个人把自己拍进了画室](https://19century.chenhua.net/photos/1840s/1843-daguerreotype-4b2a9b00.jpg)
+![一个人把自己拍进了画室](https://photo19c.chenhua.net/photos/1840s/1843-daguerreotype-4b2a9b00.jpg)
 
 一张约 1843 年的银版照片：画面是一个人把自己留在画室里——据现注推测为摄影者在工作室中的自我影像，作者不详，现藏克利夫兰艺术博物馆，CC0 开放。
 

@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1880s/cle-17cdb015-8975e71a.jpg
+image: https://photo19c.chenhua.net/photos/1880s/cle-17cdb015-8975e71a.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2023.121.16/2023.121.16_web.jpg
 image_sha256: 3be7fbd600e23dd43d4e61db2ac102a59753a76de5a43d3fb1db07f220d47021
 image_width: 900
@@ -73,7 +73,7 @@ note: |-
   信德桥梁公司参与 19 世纪印度河桥梁与铁路工程建设，为工程公司拍摄全体职员，是摄影师面向企业的标准品类——团体照既是公司档案，也是工作室的样品；正背面各载不同题材，说明这册页被当作移动样片使用，一页之上并置组织与个人两条产品线。看这张照片先比较两帧：职员的队列合影与骑马女性的单人像，一为组织、一为个人，这种并置本身就是 1880 年代驻地影像市场的缩影——顾客要什么，页上就有什么。组织与个人、工程与骑术同页并置——一张拼页，就是驻地影像市场的全景图。
 ---
 
-![Managing staff of Meprs. Glover & Co. at Sindh Bridge (recto, top); Un](https://19century.chenhua.net/photos/1880s/cle-17cdb015-8975e71a.jpg)
+![Managing staff of Meprs. Glover & Co. at Sindh Bridge (recto, top); Un](https://photo19c.chenhua.net/photos/1880s/cle-17cdb015-8975e71a.jpg)
 
 一张约 1882 至 1887 年间的多帧拼页相片：正面顶部为信德桥梁工程公司（Messrs. Glover & Co.）的管理职员合影，背面右侧另载一帧无题的骑马女性影像。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.16），CC0 开放。
 

@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-db90a8cc-a0723574.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-db90a8cc-a0723574.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Colonie_fran%C3%A7aise_d%27Askabad_%28Turkestan%29_-_H%28enri%29_Duval_%3B_%28photogr._reprod._par_A._Cintract_pour_la%29_Soci%C3%A9t%C3%A9_de_g%C3%A9ographie_-_btv1b53028426m.jpg/960px-Colonie_fran%C3%A7aise_d%27Askabad_%28Turkestan%29_-_H%28enri%29_Duval_%3B_%28photogr._reprod._par_A._Cintract_pour_la%29_Soci%C3%A9t%C3%A9_de_g%C3%A9ographie_-_btv1b53028426m.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 222055352ee45a54491a7e29cced95a84eea1e01c17c1a1fe7fd0f9972151b1e
 image_width: 960
@@ -89,7 +89,7 @@ note: |-
   看这张照片先找建筑形制：俄式与本地建筑的并存是中亚城市的时代特征；再看人物的服饰——不同族群的衣着在画面里可辨。
 ---
 
-![Colonie française d'Askabad (Turkestan) / H\[enri\] Duval ; \[photogr. reprod. par A. Cintract pour la\] Société de géographie](https://20century.chenhua.net/photos/1900s/auto-db90a8cc-a0723574.jpg)
+![Colonie française d'Askabad (Turkestan) / H\[enri\] Duval ; \[photogr. reprod. par A. Cintract pour la\] Société de géographie](https://photo20c.chenhua.net/photos/1900s/auto-db90a8cc-a0723574.jpg)
 
 一张 1900 至 1920 年间的纪实照片：阿什哈巴德（Achkhabad，今土库曼斯坦首都）的法国殖民地社群，记录署名 Henri Duval，制版由 Albert Cintract 为法国地理学会（Société de géographie）完成，藏于法国国家图书馆，来源维基共享资源，公有领域。
 

@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1870s/auto-0f6b0b86-3c4d831e.jpg
+image: https://photo19c.chenhua.net/photos/1870s/auto-0f6b0b86-3c4d831e.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Tizoc_Stone_on_Display_in_Mexico_City_Stereo_Card.jpg/960px-Tizoc_Stone_on_Display_in_Mexico_City_Stereo_Card.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: c1e7af6e1fdb190bf8b3d3152a698c1e5b3ad0033bde13a45749f1cce25740c6
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   看这张照片先找雕塑的轮廓：巨石的体量与雕刻纹样；再看立体卡的双影像结构——左右两帧略有偏移，正是深度感的来源。
 ---
 
-![Tizoc Stone on Display in Mexico City Stereo Card](https://19century.chenhua.net/photos/1870s/auto-0f6b0b86-3c4d831e.jpg)
+![Tizoc Stone on Display in Mexico City Stereo Card](https://photo19c.chenhua.net/photos/1870s/auto-0f6b0b86-3c4d831e.jpg)
 
 一张 1877 至 1900 年间制作的立体照片卡：墨西哥城展出的提索克巨石（Tizoc Stone）。记录署名法国摄影家 Alfred Saint-Ange Briquet（1833–1926），经维基共享资源开放，公有领域。
 

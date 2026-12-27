@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-a8ec90dc-70b077f3.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-a8ec90dc-70b077f3.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Cairo%2C_Jerusalem%2C_and_Damascus-_%281912%29_%2814779911741%29.jpg/960px-Cairo%2C_Jerusalem%2C_and_Damascus-_%281912%29_%2814779911741%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: f627fddffcc89a3df92b0b34d6e9799d8d575ceb3a7b2d4f975252c3804d4595
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   来源为 Internet Archive 图书扫描影像，公有领域。看这张照片先注意插图的制版痕迹：网点与灰阶是铜版印刷的特征，原作的细节在制版中被压缩——这提醒我们，图书插图本身就是一种再生产的影像，不是原片；制版工艺决定了图像在纸上的最终样貌。
 ---
 
-![Cairo, Jerusalem, and Damascus- (1912)](https://20century.chenhua.net/photos/1910s/auto-a8ec90dc-70b077f3.jpg)
+![Cairo, Jerusalem, and Damascus- (1912)](https://photo20c.chenhua.net/photos/1910s/auto-a8ec90dc-70b077f3.jpg)
 
 一张约 1912 年的照片：开罗、耶路撒冷与大马士革旅行图籍中的又一帧影像。记录署名 W. S. S. Tyrwhitt（插图作者），文字作者 D. S. Margoliouth，1912 年纽约 Dodd, Mead 出版社刊行，经维基共享资源开放，公有领域。
 

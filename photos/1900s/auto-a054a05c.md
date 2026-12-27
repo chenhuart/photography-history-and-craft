@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-a054a05c-cec5584f.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-a054a05c-cec5584f.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Two_monks_working_in_the_blacksmith_shop_at_Mission_Santa_Barbara%2C_ca.1900_%28CHS-4070%29.jpg/960px-Two_monks_working_in_the_blacksmith_shop_at_Mission_Santa_Barbara%2C_ca.1900_%28CHS-4070%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 0c18d487502ffe3c69c23aab340d5eaccda7768b584240968cfb27bbd753400f
 image_width: 960
@@ -86,7 +86,7 @@ note: |-
   源站著录给出了清晰的画面：两人都穿着传统方济会会衣，左侧一人在炉边用长钳夹着一件刚锻打好的小物件。修道院作坊里的手工艺是这一时期影像的常见题材——铁匠铺、织坊、磨坊，记录者关注的不是仪式而是劳作本身。修道院经济在西班牙加州时期自有其手工业体系，铁匠铺为修士与社区打制工具与器具，这张照片让一个几乎消失的日常场景留了影。看这张照片先看炉火与铁砧的关系：修士的会衣与铁匠的工具同框，宗教生活与日常生计在同一个空间里并存，这正是这批照片最耐看的地方。Pierce 活跃于世纪之交的加利福尼亚，其照片多经 California Historic Library 等机构数字化入 Commons，编号 CHS 系列即其馆藏标识。修道院铁匠铺这样的场景在后世的修葺中已难再见，这张照片因此兼有工艺史与建筑史的双重价值。
 ---
 
-![Two monks working in the blacksmith sh](https://20century.chenhua.net/photos/1900s/auto-a054a05c-cec5584f.jpg)
+![Two monks working in the blacksmith sh](https://photo20c.chenhua.net/photos/1900s/auto-a054a05c-cec5584f.jpg)
 
 一张约 1900 年的纪实照片：两名方济会修士在圣巴巴拉修道院的铁匠铺里劳作。记录署名 C.C. Pierce（1861–1946），来源维基共享资源，公有领域，编号 CHS-4070。
 

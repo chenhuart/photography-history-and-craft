@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-0d92f1c7-9ac5f581.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-0d92f1c7-9ac5f581.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.5.11/2024.5.11_web.jpg
 image_sha256: f3c9beb7ca8ea2aacc755569f34de7df8513ce945c64b274228a71348558d8da
 image_width: 900
@@ -71,7 +71,7 @@ note: |-
   补充：画面为希姆拉教堂透过树木望见，树林与教堂构成主体；观看时先找教堂的位置，再看树木的遮挡。
 ---
 
-![Shimla. The Church Through the Trees, from Jakko](https://19century.chenhua.net/photos/1860s/cle-0d92f1c7-9ac5f581.jpg)
+![Shimla. The Church Through the Trees, from Jakko](https://photo19c.chenhua.net/photos/1860s/cle-0d92f1c7-9ac5f581.jpg)
 
 一张 1863–70 年间的照片：《希姆拉：透过树木望见的教堂，自贾科山取景》。记录署名塞缪尔·博恩（Samuel Bourne，1834–1912），藏克利夫兰艺术博物馆（编号 2024.5.11），CC0 开放。源站未附著录描述，画面以题名为准。
 

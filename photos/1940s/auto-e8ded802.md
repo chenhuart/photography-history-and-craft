@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-e8ded802-582ca2e6.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-e8ded802-582ca2e6.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/StateLibQld_1_93068_Winton_residents_in_uniform%2C_Townsville%2C_1940.jpg/960px-StateLibQld_1_93068_Winton_residents_in_uniform%2C_Townsville%2C_1940.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 38bf0624f1cab8084ff97fe9b26de0405acfb0fea84fbb7758518f463bfef1dc
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张照片先看军装与人物：三人的制服、佩饰与站位——一张小镇居民的军装合影，就是地方动员史的人物志。
 ---
 
-![StateLibQld 1 93068 Winton residents i](https://20century.chenhua.net/photos/1940s/auto-e8ded802-582ca2e6.jpg)
+![StateLibQld 1 93068 Winton residents i](https://photo20c.chenhua.net/photos/1940s/auto-e8ded802-582ca2e6.jpg)
 
 一张 1940 年的布里斯班纪实照片：温顿（Winton）的三位居民身穿军装在汤斯维尔（Townsville）合影。源站著录写明三人从左至右为：比尔·科利尔（Bill Collyer）、埃里克·布莱斯（Eric Bryce，后任温顿郡议会主席）、戈登·肯尼迪（Gordon Kennedy，后任温顿历史学会主席）。记录由昆士兰州立图书馆约翰·奥克斯利图书馆藏，经维基共享资源开放，公有领域。
 

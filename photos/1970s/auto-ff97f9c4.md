@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1970s/auto-ff97f9c4-16eaa544.jpg
+image: https://photo20c.chenhua.net/photos/1970s/auto-ff97f9c4-16eaa544.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/960px-The_Earth_seen_from_Apollo_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 43c2b1edf8107e39abff8605376e7f44b22a2ffb1a7623d6fbc048131d3868f2
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   补充：画面中多语种标签位于图侧，蓝色球体居中，云系与陆块清晰；帧出自 NASA 档案影像，摄于 1972 年 12 月 7 日，为多语种存档版本。
 ---
 
-![The Earth seen from Apollo 17](https://20century.chenhua.net/photos/1970s/auto-ff97f9c4-16eaa544.jpg)
+![The Earth seen from Apollo 17](https://photo20c.chenhua.net/photos/1970s/auto-ff97f9c4-16eaa544.jpg)
 
 一帧 1972 年 12 月的航天影像：「蓝色弹珠」的另一个存档版本，源站著录同时给出多语种标签（含阿拉伯语「الگُلَّة الزرقاء」与英语 The Blue Marble）：1972 年 12 月 7 日阿波罗 17 号乘组在飞往月球途中、距地约 29,400 公里处拍摄的地球，画面涵盖非洲、南极洲与阿拉伯半岛，公有领域。拍摄者按档案说法为谢米特或埃文斯。
 

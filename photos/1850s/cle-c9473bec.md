@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-c9473bec-37dfb412.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-c9473bec-37dfb412.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1996.9/1996.9_web.jpg
 image_sha256: 67f727ade9e40be813f96ebad62791c9823e2755b316ef62dae8e24bfc887d1a
 image_width: 750
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找树与光：枫丹白露的看点是光穿过林木的方式——如果摄影师想拍「如画」的森林，他的构图一定借了绘画的力。
 ---
 
-![Untitled (Scene of Fontainebleau)](https://19century.chenhua.net/photos/1850s/cle-c9473bec-37dfb412.jpg)
+![Untitled (Scene of Fontainebleau)](https://photo19c.chenhua.net/photos/1850s/cle-c9473bec-37dfb412.jpg)
 
 一张约 1853 年的照片：无题，馆藏题名「枫丹白露场景」（Untitled, Scene of Fontainebleau），画面主体是巴黎东南枫丹白露森林一带的风景。记录署名 André Giroux（1801–1879），法国摄影师，现藏克利夫兰艺术博物馆，编号 1996.9，CC0 开放；源站未附著录。
 

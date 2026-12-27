@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-e18447fc-52bda013.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-e18447fc-52bda013.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Count_Zeppelin_LCCN2014696067.jpg/960px-Count_Zeppelin_LCCN2014696067.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: f6e10ecaf7467099ba61b0241609a95552c3996fe14668aff2b04093031c5c7f
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   来源为美国国会图书馆贝因新闻社收藏，公有领域。看这张照片先注意肖像的构图与背景：正式站姿与简洁背景是名人肖像的标准配置——照片的功能不是记录个性，而是确立一个可被报纸反复使用的公众形象；注意他的手势与道具，那是人物自我呈现的设计。
 ---
 
-![Count Zeppelin LCCN2014696067](https://20century.chenhua.net/photos/1910s/auto-e18447fc-52bda013.jpg)
+![Count Zeppelin LCCN2014696067](https://photo20c.chenhua.net/photos/1910s/auto-e18447fc-52bda013.jpg)
 
 一张约 1910 年的新闻照片：齐柏林伯爵肖像。记录署名 Bain News Service，藏美国国会图书馆，玻璃底片 5×7 英寸，公有领域。
 

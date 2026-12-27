@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-e962a7bf-5556e53a.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-e962a7bf-5556e53a.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/A_room_in_the_New_England_Cabin_-_Chicago_World%27s_Fair_1893.jpg/960px-A_room_in_the_New_England_Cabin_-_Chicago_World%27s_Fair_1893.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: c12bdc048086d9a90762c948f756c1200c0c4a30376bcef558975312b0ae2a61
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先注意房间的透视与陈设的布局：一间「农舍」被原样搬进博览会，家具与壁炉的位置就是策展的语言——地区叙事，是用一间屋子讲的。
 ---
 
-![A room in the New England Cabin - Chic](https://19century.chenhua.net/photos/1890s/auto-e962a7bf-5556e53a.jpg)
+![A room in the New England Cabin - Chic](https://photo19c.chenhua.net/photos/1890s/auto-e962a7bf-5556e53a.jpg)
 
 一张 1893 年的纪实照片：「A room in the New England Cabin – Chicago World’s Fair」——芝加哥世博会内「新英格兰小屋」的一间房间。出自 1894 年 1 月 Historical Publishing Company 出版、J. W. Buel 所著的世博会图录，经维基共享资源开放，公有领域。1893 年的哥伦布纪念博览会上，各州与各国以建筑叙述自己的身份。
 

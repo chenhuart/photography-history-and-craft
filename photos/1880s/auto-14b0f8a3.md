@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1880s/auto-14b0f8a3-69b2cea5.jpg
+image: https://photo19c.chenhua.net/photos/1880s/auto-14b0f8a3-69b2cea5.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Ginza_in_1880s.JPG/960px-Ginza_in_1880s.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: e3a192154bbe3f9da641e2eb06dce14c1ebd7b933588ffc3c2714825988d8d2e
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这张照片先找砖造建筑与街面铺装的轮廓，再看店招与行人衣着——新旧并存，是明治银座街景的关键特征。这类收入画册的影像，多经制版后流通，是明治城市图像的标准载体。
 ---
 
-![Ginza in 1880s](https://19century.chenhua.net/photos/1880s/auto-14b0f8a3-69b2cea5.jpg)
+![Ginza in 1880s](https://photo19c.chenhua.net/photos/1880s/auto-14b0f8a3-69b2cea5.jpg)
 
 一张 1880 年代（约 1880 年）的摄影影像：东京银座街景，记录署名草壁金兵卫（Kimbei Kusakabe），东亚；来源维基共享资源，公有领域。
 

@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-1a349be8-6234118c.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-1a349be8-6234118c.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/StateLibQld_2_123771_Cairns_Railway_Band_in_a_procession_in_Cairns_and_District_Street_March%2C_1930.jpg/960px-StateLibQld_2_123771_Cairns_Railway_Band_in_a_procession_in_Cairns_and_District_Street_March%2C_1930.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 63fa8ef4a76d22c3174ac2de212edad9757a580ade295f5cb80510665034efa1
 image_width: 960
@@ -86,7 +86,7 @@ note: |-
   看这张照片先找乐器与队列的位置——乐队的编制与游行序列，是社区组织力的可视化；一张照片里的乐队，是小镇的公共生活样板。
 ---
 
-![StateLibQld 2 123771 Cairns Railway Ba](https://20century.chenhua.net/photos/1930s/auto-1a349be8-6234118c.jpg)
+![StateLibQld 2 123771 Cairns Railway Ba](https://photo20c.chenhua.net/photos/1930s/auto-1a349be8-6234118c.jpg)
 
 一张 1930 年的凯恩斯纪实照片：凯恩斯铁路乐队（Cairns Railway Band）在凯恩斯及地区巡游节（Cairns and District Street March）的游行队伍中。影像藏于昆士兰州立图书馆 John Oxley Library（编号 StateLibQld 2 123771）。记录未详署名，经维基共享资源开放，公有领域。
 

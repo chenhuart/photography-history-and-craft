@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-24ab33db-8d098036.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-24ab33db-8d098036.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Nuthurst_Primary_School%2C_West_Sussex%2C_England_-_19th_century.jpg/960px-Nuthurst_Primary_School%2C_West_Sussex%2C_England_-_19th_century.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: af5d083f204cfdabf6ccd68dcf06b7a63c99efff7d313689a7741fba7b268e4f
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张明信片先找教室的窗户与门——单教室学校如何采光与分隔空间；再想 76 名学生挤在一间教室里意味着什么：世纪之交乡村教育的真实规模。
 ---
 
-![Nuthurst Primary School, West Sussex, England - 19th century](https://20century.chenhua.net/photos/1900s/auto-24ab33db-8d098036.jpg)
+![Nuthurst Primary School, West Sussex, England - 19th century](https://photo20c.chenhua.net/photos/1900s/auto-24ab33db-8d098036.jpg)
 
 一张约 1900 年的明信片影像：英格兰西萨塞克斯郡纳赫斯特（Nuthurst）的圣安德鲁小学（St Andrew  Primary School）。记录未著录拍摄者，经维基共享资源开放，公有领域。
 

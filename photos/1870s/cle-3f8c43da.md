@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-3f8c43da-b6052312.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-3f8c43da-b6052312.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2009.350/2009.350_web.jpg
 image_sha256: 5f114eafbaed48a3a1d5bd886d044e33c3f2a43715e5e16b1bb302ed2fe2a7fd
 image_width: 1135
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找光源：月光与岸边灯光如何分别落在穹顶与立面上——夜景照片的看点是「光的地图」；再看水面：圣乔治马焦雷的倒影是否完整，那是曝光时长的证据。
 ---
 
-![Venice: Saint Mark's Looking toward San Giorgio Maggiore, in Moonlight](https://19century.chenhua.net/photos/1870s/cle-3f8c43da-b6052312.jpg)
+![Venice: Saint Mark's Looking toward San Giorgio Maggiore, in Moonlight](https://photo19c.chenhua.net/photos/1870s/cle-3f8c43da-b6052312.jpg)
 
 一张约 1870 年的纪实照片：「月光下自圣马可广场望向圣乔治马焦雷」（英文原题记于圣马可教堂与圣乔治马焦雷之间、取月夜景，含所有格撇号，此处从略不录）——月光下的威尼斯，自圣马可广场望向圣乔治马焦雷。记录署名 Carlo Naya（意大利，1816–1882），来源克利夫兰艺术博物馆，馆藏编号 2009.350，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
 

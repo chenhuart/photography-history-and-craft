@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-1d7aa97f-5daa8b50.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-1d7aa97f-5daa8b50.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/StateLibQld_1_47452_William_Ross%27_Butcher_Shop_in_Ipswich_Road%2C_Woolloongabba%2C_1900.jpg/960px-StateLibQld_1_47452_William_Ross%27_Butcher_Shop_in_Ipswich_Road%2C_Woolloongabba%2C_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: e6da4e4c5b6ff20e5e782351d72b59a85d8c8cd9b12465f081ec4e868c2cc052
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张照片先读招牌与门面的细节——店名、营业方式如何被展示；再看街道的宽度与铺装、行人的衣着：世纪之交布里斯班一条普通街道的日常节奏，就藏在这帧影像里。
 ---
 
-![StateLibQld 1 47452 William Ross' Butc](https://20century.chenhua.net/photos/1900s/auto-1d7aa97f-5daa8b50.jpg)
+![StateLibQld 1 47452 William Ross' Butc](https://photo20c.chenhua.net/photos/1900s/auto-1d7aa97f-5daa8b50.jpg)
 
 一张 1900 年的纪实照片：布里斯班伍伦加巴（Woolloongabba）伊普斯维奇路（Ipswich Road）上威廉·罗斯的肉类铺（William Ross 的 butcher shop）。记录出自昆士兰州立图书馆约翰·奥克斯利图书馆，经维基共享资源开放，公有领域。
 

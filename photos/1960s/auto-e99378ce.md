@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1960s/auto-e99378ce-eb1da6dd.jpg
+image: https://photo20c.chenhua.net/photos/1960s/auto-e99378ce-eb1da6dd.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Nastop_cicibanov_v_vrtcu_v_Ribi%C5%A1ki_ulici_-_zaklju%C4%8Dna_prireditev_1960.jpg/960px-Nastop_cicibanov_v_vrtcu_v_Ribi%C5%A1ki_ulici_-_zaklju%C4%8Dna_prireditev_1960.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 4b86df8a556f81e8c12e682ac48cfeb642be49b63f6983890c5e071a616ac571
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先看演出：孩子的表演姿态、观众席的排布——一场 1960 年的幼儿园结业演出，与同场另一帧互为补充；两个编号的存档说明这场演出被完整记录，结业表演是学年的收尾仪式，孩子的节目是小镇的节目，结业演出是社区日历上的大事，照片编号连续说明存档完整。
 ---
 
-![Nastop cicibanov v vrtcu v Ribiški uli](https://20century.chenhua.net/photos/1960s/auto-e99378ce-eb1da6dd.jpg)
+![Nastop cicibanov v vrtcu v Ribiški uli](https://photo20c.chenhua.net/photos/1960s/auto-e99378ce-eb1da6dd.jpg)
 
 一张 1960 年 6 月 29 日的纪实照片：斯洛文尼亚语「Ribiška 街幼儿园 children 演出——结业表演」（Nastop cicibanov v vrtcu v Ribiški ulici - zaključna prireditev）的场景。记录作者不详（源站未著录），影像出自韦切尔（Večer）网站（编号 155576），经维基共享资源开放，公有领域。
 

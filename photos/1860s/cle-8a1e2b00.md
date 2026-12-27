@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-8a1e2b00-9f113b5a.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-8a1e2b00-9f113b5a.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.5.19/2024.5.19_web.jpg
 image_sha256: 6d34f04951b76df37e86c425d82e68e2ade35ec91cc159ef484b8df9386ed549
 image_width: 900
@@ -77,7 +77,7 @@ note: |-
   看这张照片先找道路的走向：它如何在山岭之间穿行；再看远山的雪线位置——「远处的中国雪山」在照片里的样子，是 19 世纪地理想象的实物证据。
 ---
 
-![The Upper Himmalayahs. View on the New Road between India and China. M](https://19century.chenhua.net/photos/1860s/cle-8a1e2b00-9f113b5a.jpg)
+![The Upper Himmalayahs. View on the New Road between India and China. M](https://photo19c.chenhua.net/photos/1860s/cle-8a1e2b00-9f113b5a.jpg)
 
 一帧摄于 1863 或 1866 年的喜马拉雅照片：《上喜马拉雅。新道上的景观，介于印度与中国之间。班吉山与远处的雪山峰》。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.19，以 CC0 开放。
 

@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-5ebfc849-5813ea21.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-5ebfc849-5813ea21.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Emergency_hospital_during_Influenza_epidemic%2C_Camp_Funston%2C_Kansas_-_NCP_1603.jpg/960px-Emergency_hospital_during_Influenza_epidemic%2C_Camp_Funston%2C_Kansas_-_NCP_1603.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: cc38a63c2400e5b48137caa9a16713184a82c097d04ce4cdccdc778722349730
 image_width: 960
@@ -84,6 +84,6 @@ note: |-
   一张 1918 年拍摄的纪实照片：堪萨斯州方斯顿营在流感流行期间的应急医院，编号 NCP 1603，现藏国家医学与外科博物馆奥蒂斯历史档案，经维基共享资源开放，公有领域。源站著录记载：流感在美国参战期间袭击了军营，画面中的病床与患者位于应急医院内。1918 年春，流感大流行在美国军事营地暴发，方斯顿营是早期疫情中心之一；美军营地的人员密集让病毒迅速扩散，应急医院就是在短时间内搭建的大规模救治场所。这类照片多为银盐印相，画面朴素、没有布置，是当时医院记录的常见形态。看这张照片先找病床的排列密度与间距，再看帐篷或简易建筑的结构——那是应急医院的空间形态，也是那场大流行中美军医疗系统压力的直接证据。
 ---
 
-![Emergency hospital during Influenza ep](https://20century.chenhua.net/photos/1910s/auto-5ebfc849-5813ea21.jpg)
+![Emergency hospital during Influenza ep](https://photo20c.chenhua.net/photos/1910s/auto-5ebfc849-5813ea21.jpg)
 
 一张 1918 年拍摄的纪实照片：堪萨斯州方斯顿营在流感流行期间的应急医院，编号 NCP 1603，现藏国家医学与外科博物馆奥蒂斯历史档案，经维基共享资源开放，公有领域。源站著录记载：流感在美国参战期间袭击了军营，画面中的病床与患者位于应急医院内。1918 年春，流感大流行在美国军事营地暴发，方斯顿营是早期疫情中心之一；美军营地的人员密集让病毒迅速扩散，应急医院就是在短时间内搭建的大规模救治场所。这类照片多为银盐印相，画面朴素、没有布置，是当时医院记录的常见形态。看这张照片先找病床的排列密度与间距，再看帐篷或简易建筑的结构——那是应急医院的空间形态，也是那场大流行中美军医疗系统压力的直接证据。

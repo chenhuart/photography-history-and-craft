@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-89fa48fb-9ef59211.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-89fa48fb-9ef59211.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2002.44/2002.44_web.jpg
 image_sha256: abb0e9ab0782e0b3587ee578a83c756c8bbfed4a0be725409f94f5c039e24ac2
 image_width: 1193
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找花岗岩的体量与纹理：圆顶的曲面如何在光下显形；再看画面的前景岩石与远景天空的比例——优胜美地照片的震撼，来自尺度的直接呈现。
 ---
 
-![The Domes, from the Sentinel Domes, Yosemite](https://19century.chenhua.net/photos/1860s/cle-89fa48fb-9ef59211.jpg)
+![The Domes, from the Sentinel Domes, Yosemite](https://photo19c.chenhua.net/photos/1860s/cle-89fa48fb-9ef59211.jpg)
 
 一帧约摄于 1865 至 1866 年的北美风景照片：《圆顶石，从哨兵圆顶望出去的优胜美地》（The Domes, from the Sentinel Domes, Yosemite）。记录署名卡尔顿·E. 沃特金斯（Carleton E. Watkins，1829–1916，美国人）——优胜美地最重要的早期摄影师，其大幅湿版照片让美国西部第一次以影像震惊世界。现藏克利夫兰艺术博物馆，馆藏编号 2002.44，以 CC0 开放。
 

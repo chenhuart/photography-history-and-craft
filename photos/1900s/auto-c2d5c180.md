@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-c2d5c180-0eeb2f79.png
+image: https://photo20c.chenhua.net/photos/1900s/auto-c2d5c180-0eeb2f79.png
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/San_Francisco_earthquake_and_fire_of_1906_-_Genthe_-_LOC.png/960px-San_Francisco_earthquake_and_fire_of_1906_-_Genthe_-_LOC.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 161956d1546c469a0933740aff0c9d742771774ec66c9e08624f10e6d3745f6e
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   源站著录交代了形制与来源：1 slide : lantern，即幻灯玻璃干版，出自 Arnold Genthe（1869–1942）收藏。Genthe 是旧金山地震最著名的记录者之一，他的照片在火灾期间拍摄，后制成幻灯片发行。幻灯影像是当时的新闻媒介：影像经幻灯机投射，配解说词，向观众「放映」远方的灾难。看这张幻灯片先注意画面的构图，再想幻灯的观看场景——世纪之交的「新闻影像」是这样进入公众视野的。Genthe 在地震期间携带相机上街拍摄，其玻璃底片与幻灯片后来经图书馆整理入藏。幻灯片的形制说明这些影像曾用于 lecture 与教学，是灾难影像公共化的重要一环。
 ---
 
-![San Francisco earthquake and fire of 1](https://20century.chenhua.net/photos/1900s/auto-c2d5c180-0eeb2f79.png)
+![San Francisco earthquake and fire of 1](https://photo20c.chenhua.net/photos/1900s/auto-c2d5c180-0eeb2f79.png)
 
 一张 1906 年的幻灯照片（幻灯片，4 × 5 英寸或更小）：Arnold Genthe 拍摄的旧金山地震与大火。记录出自美国国会图书馆 Genthe 收藏，编号 LCCN2006682131 相关系列，公有领域；照片拍摄于 1906 年 4 月，幻灯片制作于 1906 至 1942 年间。
 

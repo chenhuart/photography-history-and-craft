@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-4bd19dbc-1fb0e94f.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-4bd19dbc-1fb0e94f.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Aerial_view_Loos-Hulluch_trench_system_July_1917.jpg/960px-Aerial_view_Loos-Hulluch_trench_system_July_1917.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 168ca7086e13da8d7504ee62b579b6b5a76f9322d6f42254c9382d524141f3dc
 image_width: 960
@@ -78,6 +78,6 @@ note: |-
   一张 1917 年 7 月 22 日 19 时 15 分拍摄的空中侦察照片：法国阿图瓦地区卢瓦昂戈埃尔与伊留之间的战壕体系。作者不详，来源为维基共享资源，公有领域。源站著录记载：画面右侧与底部是德军战壕，左上方是英军战壕，中央偏左的垂直线表示一条战前道路或小径的走向。这类空中侦察照片是一战军事摄影的重要门类：飞机把战壕体系的平面布局拍成影像，供参谋部分析敌军工事与地形，照片的价值在于精确而非美感。1917 年 7 月的阿图瓦地区正是战事频繁的地带，这张照片记录的正是战线两侧的对峙形态。看这张照片先找战壕的线条走向与相互关系——两条战线之间是无人区；再看那条垂直线所标示的战前道路，那是战争把和平年代的地貌重新编码的方式。
 ---
 
-![Aerial view Loos-Hulluch trench system](https://20century.chenhua.net/photos/1910s/auto-4bd19dbc-1fb0e94f.jpg)
+![Aerial view Loos-Hulluch trench system](https://photo20c.chenhua.net/photos/1910s/auto-4bd19dbc-1fb0e94f.jpg)
 
 一张 1917 年 7 月 22 日 19 时 15 分拍摄的空中侦察照片：法国阿图瓦地区卢瓦昂戈埃尔与伊留之间的战壕体系。作者不详，来源为维基共享资源，公有领域。源站著录记载：画面右侧与底部是德军战壕，左上方是英军战壕，中央偏左的垂直线表示一条战前道路或小径的走向。这类空中侦察照片是一战军事摄影的重要门类：飞机把战壕体系的平面布局拍成影像，供参谋部分析敌军工事与地形，照片的价值在于精确而非美感。1917 年 7 月的阿图瓦地区正是战事频繁的地带，这张照片记录的正是战线两侧的对峙形态。看这张照片先找战壕的线条走向与相互关系——两条战线之间是无人区；再看那条垂直线所标示的战前道路，那是战争把和平年代的地貌重新编码的方式。

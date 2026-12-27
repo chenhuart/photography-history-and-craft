@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-dd7b1aa1-eb8db551.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-dd7b1aa1-eb8db551.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/1910_Fra_Kongsvinger_-_no-nb_digifoto_20150803_00232_bldsa_PK28445.jpg/960px-1910_Fra_Kongsvinger_-_no-nb_digifoto_20150803_00232_bldsa_PK28445.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 2b8127f2a762c5e6701fe625ae1fbbeb032bfd68f2cd8495ef1a5cff045035e9
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张影像先看画面里的建筑与服饰——用画面元素自己断代，比相信标签更可靠；这正是档案影像阅读的基本功：标签会错，画面不会，建筑形制与衣着样式都会替照片说话。
 ---
 
-![1910 Fra Kongsvinger - no-nb digifoto 20150803 00232 bldsa PK28445](https://20century.chenhua.net/photos/1920s/auto-dd7b1aa1-eb8db551.jpg)
+![1910 Fra Kongsvinger - no-nb digifoto 20150803 00232 bldsa PK28445](https://photo20c.chenhua.net/photos/1920s/auto-dd7b1aa1-eb8db551.jpg)
 
 一张 1923–1927 年间的挪威影像：《来自 Kongsvinger》（Fra Kongsvinger），画面与 Ole Skarbø 相关联。影像出自挪威国家图书馆图片收藏（编号 bldsa PK28445），源站题名另含「1910」字样，年代著录存在张力，经维基共享资源开放，公有领域。
 

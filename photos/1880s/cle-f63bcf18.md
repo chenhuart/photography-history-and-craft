@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1880s/cle-f63bcf18-c6d34e63.jpg
+image: https://photo19c.chenhua.net/photos/1880s/cle-f63bcf18-c6d34e63.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2023.121.19.2/2023.121.19.2_web.jpg
 image_sha256: 5502f621aa013f540b89a8731bbd653a3d93b520b9c5164fa784ef8cd22fcf23
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张肖像先看衣着：热带的西装与披巾如何混搭，是夏都生活的直接证据；再看背景的山势与植被——西姆拉的松与橡，是这组影像的天然布景。
 ---
 
-![Mr. Nowell, Shimla (recto, bottom)](https://19century.chenhua.net/photos/1880s/cle-f63bcf18-c6d34e63.jpg)
+![Mr. Nowell, Shimla (recto, bottom)](https://photo19c.chenhua.net/photos/1880s/cle-f63bcf18-c6d34e63.jpg)
 
 一张约 1882 至 87 年拍于南亚的肖像照片：题名「诺埃尔先生，希姆拉」（Mr. Nowell, Shimla），为达亚尔 album 册页中的一幅，编号尾缀 19.2 提示它从整册中裁出。记录署名拉贾·丁·达亚尔（Raja Deen Dayal，1844–1905），现藏克利夫兰艺术博物馆，以 CC0 开放；源站未附著录，画面内容以题名为据。
 

@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-c8ee83db-5eb1c074.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-c8ee83db-5eb1c074.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Neon_lights_reflect_off_rain-soaked_street%2C_%2852nd_Street%2C_New_York%2C_N.Y.%2C_ca._July_1948%29_%28LOC%29_%284977075418%29_%28cropped%29.jpg/960px-Neon_lights_reflect_off_rain-soaked_street%2C_%2852nd_Street%2C_New_York%2C_N.Y.%2C_ca._July_1948%29_%28LOC%29_%284977075418%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 871cda5d0b2cd7b9d467f476a2c87ae3ebd7365d0a88a2dbaba9b91b4c2b0ba3
 image_width: 960
@@ -88,7 +88,7 @@ note: |-
   看这张照片先看雨与光：霓虹在湿路面上的倒影、街面的色温——一张雨夜街景，就是 1948 年纽约夜晚的颜色——雨、霓虹与街面，一张照片装下整条 52 街的夜——彩色底片让夜晚有了温度——霓虹的彩色在雨里晕开。
 ---
 
-![Neon lights reflect off rain-soaked st](https://20century.chenhua.net/photos/1940s/auto-c8ee83db-5eb1c074.jpg)
+![Neon lights reflect off rain-soaked st](https://photo20c.chenhua.net/photos/1940s/auto-c8ee83db-5eb1c074.jpg)
 
 一张约 1948 年 7 月的纽约彩色纪实照片：雨夜中的西 52 街（West 52nd Street），霓虹灯光反射在湿漉漉的街面上。记录署名为国会图书馆藏，属威廉·P·戈特利布（William P. Gottlieb）爵士摄影集，底片为彩色、规格 3¼×4¼ 英寸，经维基共享资源开放，公有领域。
 

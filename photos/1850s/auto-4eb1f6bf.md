@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1850s/auto-4eb1f6bf-1421dca4.jpg
+image: https://photo19c.chenhua.net/photos/1850s/auto-4eb1f6bf-1421dca4.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Great_Exhibition%2C_Vacuum_Sugar_Apparatus%2C_HF_Talbot%2C_1851.jpg/960px-Great_Exhibition%2C_Vacuum_Sugar_Apparatus%2C_HF_Talbot%2C_1851.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: ac0a02b96e713b916196a9c1e2633ade957b381606a45183a70a26415711a64c
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   看这张照片先找设备与围观人群的关系：机器是主角，人是背景的尺度——1851 年的「工业美学」就这样被一张纸负片定格，比任何说明书都直观；真空制糖设备在当年是「科学走进工厂」的展品，这张照片是它最早的影像档案之一。
 ---
 
-![Great Exhibition, Vacuum Sugar Apparat](https://19century.chenhua.net/photos/1850s/auto-4eb1f6bf-1421dca4.jpg)
+![Great Exhibition, Vacuum Sugar Apparat](https://photo19c.chenhua.net/photos/1850s/auto-4eb1f6bf-1421dca4.jpg)
 
 一张 1851 年的卡otype照片（卡洛法），源站题名「Great Exhibition, Vacuum Sugar Apparatus, HF Talbot, 1851」：画面记录的是 1851 年伦敦万国工业博览会上的真空制糖设备。记录署名 William Henry Fox Talbot，源站著录说明照片出自 Talbot 的呈报报告，由 Spicer Brothers 装订、W. Clowes & Sons 印刷，1852 年出版；影像经维基共享资源开放，公有领域。
 

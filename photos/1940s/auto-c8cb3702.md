@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-c8cb3702-10330c1a.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-c8cb3702-10330c1a.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Stanley_Kubrick_-_Steelworker_with_molten_steel_cph.3d02358.jpg/960px-Stanley_Kubrick_-_Steelworker_with_molten_steel_cph.3d02358.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: c4de3faa074e7dfeb3850a95174eeca57cb064b00294400a7d95d68698c8e8d0
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张照片先看钢水的流向与工人位置：炉口倾泻的钢流到哪里、人在多近处操作——工业的力量与人的位置，同在一帧——钢水的白光照亮了厂房，也照亮了劳动的日常——火与汗同框——钢水的白光就是战后的工业照明。
 ---
 
-![Stanley Kubrick - Steelworker with mol](https://20century.chenhua.net/photos/1940s/auto-c8cb3702-10330c1a.jpg)
+![Stanley Kubrick - Steelworker with mol](https://photo20c.chenhua.net/photos/1940s/auto-c8cb3702-10330c1a.jpg)
 
 一张 1949 年的纪实照片：芝加哥钢厂里，钢水从炼钢炉倾泻而出，工人在旁作业。记录署名斯坦利·库布里克（Stanley Kubrick），影像由美国国会图书馆版画与摄影部藏（数字编号 cph.3d02358），经维基共享资源开放，公有领域。
 

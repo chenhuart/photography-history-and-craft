@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-e9e6f688-d5269f9a.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-e9e6f688-d5269f9a.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Boy_at_warping_machine_in_Newton_Cotton_Mill._Been_there_2_years._Newton%2C_N.C._-_NARA_-_523143.jpg/960px-Boy_at_warping_machine_in_Newton_Cotton_Mill._Been_there_2_years._Newton%2C_N.C._-_NARA_-_523143.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: d02f3c717b5eaad6a8029ad93ccdc6c5cf3978e5c16469aab5521d0e189f3463
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先数纱线：整经机上的经线排列就是劳动的对象；再看男孩的姿态——两年的经验刻在身体的习惯里。
 ---
 
-![Boy at warping machine in Newton Cotto](https://20century.chenhua.net/photos/1900s/auto-e9e6f688-d5269f9a.jpg)
+![Boy at warping machine in Newton Cotto](https://photo20c.chenhua.net/photos/1900s/auto-e9e6f688-d5269f9a.jpg)
 
 一张 1908 年 12 月 21 日的纪实照片：北卡罗来纳州牛顿城（Newton）棉纺厂里一名在整经机（warping machine）旁工作的男孩。记录署名刘易斯·海因（Lewis Hine），来源维基共享资源，公有领域，藏于美国国家档案馆（编号 523143）；源站著录保留了标题里的记录：「Been there 2 years」——他在这里干了两年。
 

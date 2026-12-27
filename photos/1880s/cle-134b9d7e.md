@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1880s/cle-134b9d7e-fc078a78.jpg
+image: https://photo19c.chenhua.net/photos/1880s/cle-134b9d7e-fc078a78.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2016.266.21/2016.266.21_web.jpg
 image_sha256: cd488eee134de785971bec7b1e77148e260ceb00bfda61277a022c65bb2e7b75
 image_width: 900
@@ -70,7 +70,7 @@ note: |-
   雷瓦是今中央邦中部的大型土邦；Deen Dayal 在 1880 年代多次为雷瓦王公拍摄肖像与礼仪影像，1886 年更有一组王公影像成册——单像、祈祷像、与首领合影、与同学合影并存，这类照片既是写实记录，也是供王公与英国官方双方留档的「信证」。祈祷题材在 19 世纪的印度影像里属少见品类——多数宫廷照选择正装仪态，一张祈祷中的王公提供了权力形象之外的另一面。看这张照片先看身体姿态：朝向、手势与低头的角度，祈祷影像的全部信息都在这副身体语言上，而非背景。祈祷中的王公远离了仪式排场——身体语言成了权力影像之外的另一份档案。
 ---
 
-![Maharaja of Rewa in Prayer](https://19century.chenhua.net/photos/1880s/cle-134b9d7e-fc078a78.jpg)
+![Maharaja of Rewa in Prayer](https://photo19c.chenhua.net/photos/1880s/cle-134b9d7e-fc078a78.jpg)
 
 一张 1886 年的纪实照片「Maharaja of Rewa in Prayer」：雷瓦（Rewa）土邦王公祈祷时的姿态。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2016.266.21），CC0 开放。
 

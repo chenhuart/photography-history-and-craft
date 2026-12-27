@@ -71,7 +71,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-82efe2ec-86b4656c.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-82efe2ec-86b4656c.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Mission_Santa_Barbara_bell_tower_viewed_from_the_cemetery%2C_1901_%28CHS-1890%29.jpg/960px-Mission_Santa_Barbara_bell_tower_viewed_from_the_cemetery%2C_1901_%28CHS-1890%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 5d407cb33f88e9f120be4a014f023af4845f985c9f6aeab0089406307a60b792
 image_width: 960
@@ -91,7 +91,7 @@ note: |-
   看这张照片先找钟楼与墙瓦的层次，再看那棵香蕉树——传教站的钟楼下，长出了另一种加州。
 ---
 
-![Mission Santa Barbara bell tower viewe](https://20century.chenhua.net/photos/1900s/auto-82efe2ec-86b4656c.jpg)
+![Mission Santa Barbara bell tower viewe](https://photo20c.chenhua.net/photos/1900s/auto-82efe2ec-86b4656c.jpg)
 
 一张 1901 年的纪实照片：从墓地望去的圣巴巴拉传教站（Mission Santa Barbara）钟楼，编号 CHS-1890，作者 Blunt，图像经维基共享资源开放，公有领域。源站著录描述：钟楼从墓地方向观看，钟体本身不可见；画面中央偏左有一棵香蕉树与其他乔木灌木，右侧可见教堂墙体与屋顶的筒瓦。
 

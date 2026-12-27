@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-02eedc9b-c46cc78c.png
+image: https://photo20c.chenhua.net/photos/1910s/auto-02eedc9b-c46cc78c.png
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Titanic_leaving_Southampton.png/960px-Titanic_leaving_Southampton.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: cca3982f3e0adc74139e0413fb25b8f04f9789710b72b03563ad3dc08279fc3b
 image_width: 960
@@ -73,6 +73,6 @@ note: |-
   一张 1912 年 4 月 10 日拍摄的纪实照片：「泰坦尼克号」离开南安普敦港，记录这艘白星航运公司豪华邮轮的首航之日。作者不详，来源为维基共享资源，公有领域。五天后，这艘船在北大西洋撞上冰山沉没，成为那次灾难最著名的影像之一。这类码头照片多为岸上或邻近船只拍摄的银盐印相，属于当时新闻摄影的常见记录方式。泰坦尼克系列照片因为灾难发生，在一战后被大量翻印传播，今天能在维基共享资源上自由使用。四天后正是 4 月 14 日夜，这艘船撞上冰山，15 日凌晨沉没，船上两千二百余人只有约七百人获救——当天离港的影像因此成为她存在过的直接证明。看这张照片先找船体与码头、拖轮的比例关系——那是当时最大客轮的尺度感，再看烟囱冒烟的方向，那往往暗示着船的行动方向。
 ---
 
-![Titanic leaving Southampton](https://20century.chenhua.net/photos/1910s/auto-02eedc9b-c46cc78c.png)
+![Titanic leaving Southampton](https://photo20c.chenhua.net/photos/1910s/auto-02eedc9b-c46cc78c.png)
 
 一张 1912 年 4 月 10 日拍摄的纪实照片：「泰坦尼克号」离开南安普敦港，记录这艘白星航运公司豪华邮轮的首航之日。作者不详，来源为维基共享资源，公有领域。五天后，这艘船在北大西洋撞上冰山沉没，成为那次灾难最著名的影像之一。这类码头照片多为岸上或邻近船只拍摄的银盐印相，属于当时新闻摄影的常见记录方式。泰坦尼克系列照片因为灾难发生，在一战后被大量翻印传播，今天能在维基共享资源上自由使用。四天后正是 4 月 14 日夜，这艘船撞上冰山，15 日凌晨沉没，船上两千二百余人只有约七百人获救——当天离港的影像因此成为她存在过的直接证明。看这张照片先找船体与码头、拖轮的比例关系——那是当时最大客轮的尺度感，再看烟囱冒烟的方向，那往往暗示着船的行动方向。

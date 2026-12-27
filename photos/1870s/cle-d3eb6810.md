@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-d3eb6810-270f57e9.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-d3eb6810-270f57e9.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1986.169/1986.169_web.jpg
 image_sha256: 6dbd9e696736e9eaf811d1e1359e5f91f2003cff3d815af7c94aac6a1b5978a4
 image_width: 1193
@@ -76,7 +76,7 @@ note: |-
   看这张照片先找水面、船只与码头的结构，再看画面有没有船夫与渔具——潟湖小镇的日常都在这类记录里。
 ---
 
-![Chioggia, Under the Marina](https://19century.chenhua.net/photos/1870s/cle-d3eb6810-270f57e9.jpg)
+![Chioggia, Under the Marina](https://photo19c.chenhua.net/photos/1870s/cle-d3eb6810-270f57e9.jpg)
 
 一张约 1870 年的摄影影像，题名《Chioggia, Under the Marina》（基奥贾，码头下），作者为意大利摄影家卡洛·纳亚（Carlo Naya，1816–1882）；来源为克利夫兰艺术博物馆（馆藏编号 1986.169），CC0 1.0 开放。
 

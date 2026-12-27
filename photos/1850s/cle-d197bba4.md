@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-d197bba4-99179830.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-d197bba4-99179830.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2020.210/2020.210_web.jpg
 image_sha256: 80aeda01d380d4cd8a5654458da6b507d58e1281e0528710e63511334cbe564c
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找墙面分层的水平线：雕刻如何层层递进、墙角如何收束——测绘式构图里，建筑的秩序就是摄影师的秩序。
 ---
 
-![West and South Sides of the Vimana Walls, Great Temple (Brihadeshvara)](https://19century.chenhua.net/photos/1850s/cle-d197bba4-99179830.jpg)
+![West and South Sides of the Vimana Walls, Great Temple (Brihadeshvara)](https://photo19c.chenhua.net/photos/1850s/cle-d197bba4-99179830.jpg)
 
 一张 1858 年的照片：题名「大寺（Brihadeshvara）维马纳墙的西面与南面」（West and South Sides of the Vimana Walls, Great Temple, Brihadeshvara），画面主体是坦贾武尔布里哈迪什瓦拉寺主塔墙面的两翼。记录署名 Linnaeus Tripe 上尉（Captain Linnaeus Tripe，1822–1902），现藏克利夫兰艺术博物馆，编号 2020.210，CC0 开放。
 

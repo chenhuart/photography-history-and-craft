@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-a45cd82d-fe92a33c.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-a45cd82d-fe92a33c.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Church_Interior_%28Ralli%29.jpg/960px-Church_Interior_%28Ralli%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: dd49fc5455cebb7e5cf35600045ae4fff5dcebca85942f2b23f658d9840ad725
 image_width: 915
@@ -78,7 +78,7 @@ note: |-
   看这张照片先找圣像壁（iconostasis）：东正教堂里圣像壁分隔中殿与至圣所，是空间的骨架；再看点灯妇女的姿势——手、灯与烛焰的关系是动作的核心；最后看光比：烛火是唯一光源还是辅以窗光，决定画面的氛围。
 ---
 
-![Church Interior (Ralli)](https://19century.chenhua.net/photos/1890s/auto-a45cd82d-fe92a33c.jpg)
+![Church Interior (Ralli)](https://photo19c.chenhua.net/photos/1890s/auto-a45cd82d-fe92a33c.jpg)
 
 一张 1893 年的照片：教堂内部，一位希腊妇女点亮还愿灯（sanctuary lamp）。记录署名西奥多·拉利（Théodore Ralli），经维基共享资源开放，公有领域；源站题名标为「Church Interior (Ralli)」，另注「Greek Woman Lighting Sanctuary Lamp」。
 

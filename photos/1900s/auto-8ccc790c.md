@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-8ccc790c-fb91b28b.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-8ccc790c-fb91b28b.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Pear_tree_orchard%2C_ca.1900_%28CHS-986%29.jpg/960px-Pear_tree_orchard%2C_ca.1900_%28CHS-986%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 2a21f341ce7985b051423d5e51fb6e0ad5fabad8c99422c028bd30298932cdba
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先找树行的透视汇聚点，再看右侧那个人——果园的尺度感，就靠人与树的比例来建立。
 ---
 
-![Pear tree orchard, ca.1900 (CHS-986)](https://20century.chenhua.net/photos/1900s/auto-8ccc790c-fb91b28b.jpg)
+![Pear tree orchard, ca.1900 (CHS-986)](https://photo20c.chenhua.net/photos/1900s/auto-8ccc790c-fb91b28b.jpg)
 
 一张约 1900 年的纪实照片：加利福尼亚州圣费尔南多谷托卢卡（Toluca，今 North Hollywood 一带）的安德森梨园（Anderson 的梨园（Anderson pear orchard）），编号 CHS-986，作者不详，图像经维基共享资源开放，公有领域。源站著录描述：视角沿两行长树之间的空地向下延伸，右侧站着一名男子（?），远处可见山脉的剪影。
 

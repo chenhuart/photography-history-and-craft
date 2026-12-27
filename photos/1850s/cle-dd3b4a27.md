@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-dd3b4a27-a637735f.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-dd3b4a27-a637735f.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1999.214/1999.214_web.jpg
 image_sha256: fc620b9fc5c13971f3313aeb1daf8ab362c0330e386e25b08be3c1febdec6a52
 image_width: 691
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找背景与光：私人影像里的「不表演」最动人——亨利埃特·罗贝尔没有面对镜头的紧张，这说明拍摄者与她之间有足够的熟悉，熟悉本身就是另一种布光。
 ---
 
-![Henriette Robert](https://19century.chenhua.net/photos/1850s/cle-dd3b4a27-a637735f.jpg)
+![Henriette Robert](https://photo19c.chenhua.net/photos/1850s/cle-dd3b4a27-a637735f.jpg)
 
 一张约 1852 至 1853 年的照片：题名「亨利埃特·罗贝尔」（Henriette Robert），画中人姓名与摄影师相同——很可能是摄影师路易-雷米·罗贝尔的家人。记录署名 Louis-Rémy Robert（1811–1882），法国摄影师、画家出身，现藏克利夫兰艺术博物馆，编号 1999.214，CC0 开放；源站未附著录。
 

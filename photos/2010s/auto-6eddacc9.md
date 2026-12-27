@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://21century.chenhua.net/photos/2010s/auto-6eddacc9-7994905d.jpg
+image: https://photo21c.chenhua.net/photos/2010s/auto-6eddacc9-7994905d.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/ISS-44_Night_Earth_Observation_of_an_Aurora_Australis.jpg/960px-ISS-44_Night_Earth_Observation_of_an_Aurora_Australis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 7bf67e979d63d5053e49b29b7c1c30aeeff88e9010ee8a6a68de86af4536bec2
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   看这帧影像先找极光与城市光的对比：一种来自太阳，一种来自人类——夜侧的地球，两种光在同一个画面里；太阳的光与人的光，在轨道上第一次平起平坐。太阳的光与人的光在轨道上第一次平起平坐，这帧影像拍了平权。
 ---
 
-![ISS-44 Night Earth Observation of an A](https://21century.chenhua.net/photos/2010s/auto-6eddacc9-7994905d.jpg)
+![ISS-44 Night Earth Observation of an A](https://photo21c.chenhua.net/photos/2010s/auto-6eddacc9-7994905d.jpg)
 
 一帧 2015 年 7 月的航天影像：国际空间站第 44 期长期考察乘组的夜间地球观测——南半球极光，由 NASA 宇航员斯科特·凯利拍摄，源站著录记拍摄日 2015 年 7 月 13 日，记录署名 NASA/Scott Kelly，公有领域。
 

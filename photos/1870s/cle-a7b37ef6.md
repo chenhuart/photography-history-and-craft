@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-a7b37ef6-2719d0a8.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-a7b37ef6-2719d0a8.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.6.aa/2024.6.aa_web.jpg
 image_sha256: c508531bd3578d1a7f7edc0bac9897dc32f79936584a109f19625ae277b0f1df
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先读服饰与装备：头巾、衣料与佩兵如何点出族群身份——群像影像的看点是「物证优先」：没有题名的脸不可考，但穿戴的形制可以被读；再看队列的姿态：是摆定的合影还是途中的停留。
 ---
 
-![Group of Afredees](https://19century.chenhua.net/photos/1870s/cle-a7b37ef6-2719d0a8.jpg)
+![Group of Afredees](https://photo19c.chenhua.net/photos/1870s/cle-a7b37ef6-2719d0a8.jpg)
 
 一张 1878–80 年间的蛋白印相照片：「Group of Afredees」——一组阿夫里迪人。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号 2024.6.aa，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 

@@ -62,7 +62,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1960s/auto-d4dd6868-04fc2a38.jpg
+image: https://photo20c.chenhua.net/photos/1960s/auto-d4dd6868-04fc2a38.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/RECOVERY_-_GEMINI-TITAN_%28GT%29-4_-_ATLANTIC_%28s65-19532%29.jpg/1920px-RECOVERY_-_GEMINI-TITAN_%28GT%29-4_-_ATLANTIC_%28s65-19532%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 0b285945c7fab2c04afb323f97d7829b6233a1902df55b14a7b2baf951641dcb
 image_width: 1272
@@ -80,7 +80,7 @@ note: |-
   看这张影像先看吊索与项圈：座舱被吊起的位置、漂浮项圈的形态——一次溅落回收的收官动作，就拍在这一吊；项圈仍连接在飞船上，说明回收作业正在完成，黑白影像是任务的收官记录，四天飞行在甲板上结束，回收舰是 Wasp 号，一艘航母就是回收的海上基地。
 ---
 
-![RECOVERY - GEMINI-TITAN (GT)-4 - ATLANTIC (s65-19532)](https://20century.chenhua.net/photos/1960s/auto-d4dd6868-04fc2a38.jpg)
+![RECOVERY - GEMINI-TITAN (GT)-4 - ATLANTIC (s65-19532)](https://photo20c.chenhua.net/photos/1960s/auto-d4dd6868-04fc2a38.jpg)
 
 一张 1965 年 6 月 7 日的航天影像：双子星 4 号宇航员被吊上美国航空母舰 USS Wasp 甲板——回收时漂浮项圈（flotation collar）仍连接在飞船上，地点为大西洋回收区，黑白影像。影像编号 S65-19532，记录署名 NASA 约翰逊航天中心，经维基共享资源开放，公有领域。
 

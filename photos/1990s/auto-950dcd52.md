@@ -59,7 +59,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1990s/auto-950dcd52-30fc4d2c.jpg
+image: https://photo20c.chenhua.net/photos/1990s/auto-950dcd52-30fc4d2c.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Zarya_approach.jpg/1920px-Zarya_approach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 6505c791964fbe2aa25a08445eb91912cc039de9ae2308005d8881276edbd42c
 image_width: 1600
@@ -76,7 +76,7 @@ note: |-
   补充：画面中舱体亮部与对接口朝向相机，背景为黑暗太空，无地面参照；帧出自 NASA 档案，摄于 1998 年 12 月 6 日交会阶段。
 ---
 
-![Zarya approach](https://20century.chenhua.net/photos/1990s/auto-950dcd52-30fc4d2c.jpg)
+![Zarya approach](https://photo20c.chenhua.net/photos/1990s/auto-950dcd52-30fc4d2c.jpg)
 
 一帧 1998 年 12 月 6 日的航天影像：以黑暗太空为背景，「曙光号」正接近「奋进号」航天飞机，STS-88 任务，记录署名 NASA，公有领域。源站著录写明这是交会过程中的画面。
 

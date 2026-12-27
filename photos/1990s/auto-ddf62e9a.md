@@ -59,7 +59,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1990s/auto-ddf62e9a-8c306ac6.jpg
+image: https://photo20c.chenhua.net/photos/1990s/auto-ddf62e9a-8c306ac6.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Unity_lifted_by_RMS.jpg/1920px-Unity_lifted_by_RMS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: d27651837885afc3e5f9849afa3fae3b46348d530eef93c2241ba6bc2ab4412e
 image_width: 1600
@@ -77,7 +77,7 @@ note: |-
   看这帧影像先找机械臂与舱体的连接点：一个抓持销，承担整段历史的重量——历史的重量，物理上就是一个连接件。历史的重量物理上就是一个连接件，这帧影像拍了它的特写。
 ---
 
-![Unity lifted by RMS](https://20century.chenhua.net/photos/1990s/auto-ddf62e9a-8c306ac6.jpg)
+![Unity lifted by RMS](https://photo20c.chenhua.net/photos/1990s/auto-ddf62e9a-8c306ac6.jpg)
 
 一帧 1998 年 12 月的航天影像：机械臂抓起「统一号」的早期阶段，源站著录写明统一号正被吊向前景中的对接系统，STS-88 任务，记录署名 NASA，公有领域。
 

@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/1852-bridge-e036e7f7.jpg
+image: https://photo19c.chenhua.net/photos/1850s/1852-bridge-e036e7f7.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1987.130/1987.130_web.jpg
 image_sha256: 0da5c96ea1a641ebeedafb91c3c623b07aee761f8e75c1c9b18f5248791906ca
 image_width: 900
@@ -78,7 +78,7 @@ note: |-
   看这张照片先找桥的结构与两岸的地形：一座不出名的桥被拍下来，本身就是 19 世纪摄影的一个态度——凡是入镜的，都值得被留下来；这张照片因此是「无名之物」的档案，而不是名物的复制。
 ---
 
-![帕拉尔达的桥](https://19century.chenhua.net/photos/1850s/1852-bridge-e036e7f7.jpg)
+![帕拉尔达的桥](https://photo19c.chenhua.net/photos/1850s/1852-bridge-e036e7f7.jpg)
 
 一张 1851–52 年的盐纸照片，源站题名「帕拉尔达的桥」：一座并不出名的桥被镜头留了下来，作者不详，现藏克利夫兰艺术博物馆，CC0 开放。
 

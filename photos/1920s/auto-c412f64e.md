@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-c412f64e-2a859ec8.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-c412f64e-2a859ec8.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Damascus_and_environs._Damascus._The_main_boulevard_LOC_matpc.00228.jpg/960px-Damascus_and_environs._Damascus._The_main_boulevard_LOC_matpc.00228.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 2a94a8ab682051ab88ea13d68bf4bca273c7255e8667e0454cc54be549c16d54
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   看这张照片先看沿街立面与行道树——一条主干道的宽度与绿化，记录着托管初期城市的改造力度；照片里的街道，是城市权力最可读的界面。
 ---
 
-![Damascus and environs. Damascus. The m](https://20century.chenhua.net/photos/1920s/auto-c412f64e-2a859ec8.jpg)
+![Damascus and environs. Damascus. The m](https://photo20c.chenhua.net/photos/1920s/auto-c412f64e-2a859ec8.jpg)
 
 一张约 1920 年的纪实照片：大马士革主干道（The main boulevard）。出自 G. Eric 与 Edith Matson 的马特森摄影收藏（美国国会图书馆，编号 matpc.00228，底片规格为玻璃干版），经维基共享资源开放，公有领域。
 

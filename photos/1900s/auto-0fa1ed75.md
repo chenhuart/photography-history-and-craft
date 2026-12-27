@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-0fa1ed75-3df3bf58.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-0fa1ed75-3df3bf58.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Pilgrimage_to_Palestine_Chapter_4_%2819%29.jpeg/960px-Pilgrimage_to_Palestine_Chapter_4_%2819%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: ded3299a8afed04db82d4f79257c20e1ba29f006b15a9f8ec6faa01eff1a02ef
 image_width: 960
@@ -77,7 +77,7 @@ note: |-
   看这张照片先注意画面里的港口或街景元素：船、码头、街道与人物——一套朝圣相册的第 19 幅，记录的是一段漫长旅程的中间站；照片的价值在于把路线可视化。 船、码头、街道与人物——一套朝圣相册的第 19 幅，记录的是一段漫长旅程的中间站；照片的价值在于把路线可视化，让读者「走在」路上。
 ---
 
-![Pilgrimage to Palestine Chapter 4 (19)](https://20century.chenhua.net/photos/1900s/auto-0fa1ed75-3df3bf58.jpg)
+![Pilgrimage to Palestine Chapter 4 (19)](https://photo20c.chenhua.net/photos/1900s/auto-0fa1ed75-3df3bf58.jpg)
 
 一张约 1900 年前拍摄的照片：「Pilgrimage to Palestine Chapter 4 (19)」——巴勒斯坦朝圣之旅第四章第 19 幅，画面题注为士麦那（Smyrna，今伊兹密尔）。记录署名 И. П. Ювачёв（尤瓦乔夫），经维基共享资源开放，公有领域。
 

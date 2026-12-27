@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-f1b43a4c-3b14e10a.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-f1b43a4c-3b14e10a.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Impressions_of_London_%281890%29%2C_by_Anders_Zorn.jpg/960px-Impressions_of_London_%281890%29%2C_by_Anders_Zorn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: fd39a79757dd8ed82dfadd7f4b92ebbd2f955b6bb08dd03c6cc65a64efbd4e42
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   看这组图像先分清「画」与「摄」：刀线与墨色是版画的笔触，摄影的灰阶不是——同一座伦敦，两种媒介各留了一份印象，照片与版画在世纪末本是并行的记录方式。 ——对佐恩而言，伦敦不是风景明信片，而是光与水的素材库；版画里的码头与河面，带着画家对工业城市的第一印象。
 ---
 
-![Impressions of London (1890), by Ander](https://19century.chenhua.net/photos/1890s/auto-f1b43a4c-3b14e10a.jpg)
+![Impressions of London (1890), by Ander](https://photo19c.chenhua.net/photos/1890s/auto-f1b43a4c-3b14e10a.jpg)
 
 一组约 1890 年的影像：「Impressions of London」——伦敦印象，记录署名为瑞典画家、版画家安德斯·佐恩（Anders Zorn），经维基共享资源开放，公有领域。源站著录同时给出法文题名「Impressions de Londres」。
 

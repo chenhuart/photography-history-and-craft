@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-c0f070dd-71a357c3.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-c0f070dd-71a357c3.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Premiers_essais_avec_l%27auto_laboratoire_de_l%27h%C3%A9licopt%C3%A8re_parachute_de_Mr_Damblanc_-_btv1b90378803.jpg/960px-Premiers_essais_avec_l%27auto_laboratoire_de_l%27h%C3%A9licopt%C3%A8re_parachute_de_Mr_Damblanc_-_btv1b90378803.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 6a8ebb87b2215d7030a013651b69c587b57b723279a50a89dda242686139821f
 image_width: 960
@@ -87,7 +87,7 @@ note: |-
   看这张照片先找装置主体与试验场地：早期航空史的质地，正由这些成败不明却记录完整的瞬间构成；一张照片里的装置，可能从未离开地面，却永远离开了那个年代。
 ---
 
-![Premiers essais avec l'auto laboratoir](https://20century.chenhua.net/photos/1920s/auto-c0f070dd-71a357c3.jpg)
+![Premiers essais avec l'auto laboratoir](https://photo20c.chenhua.net/photos/1920s/auto-c0f070dd-71a357c3.jpg)
 
 一张 1920 年 12 月 10 日的法国新闻照片：Damblanc 先生的「直升机降落伞自动实验装置」首次试验。影像由法国 Mcurisse 通讯社（Agence Meurisse）拍摄，属法国国家图书馆新闻照片档案（编号 Meurisse 85652，属 Pho20Meu 文档集），经维基共享资源开放，公有领域。
 

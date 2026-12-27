@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-bf98d746-2bf15535.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-bf98d746-2bf15535.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2021.206/2021.206_web.jpg
 image_sha256: ad6efe9c55a8daa17e2e90abaaca74d552d4e74ba5d938bb000d42516ae18b0f
 image_width: 900
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找建筑与自然的比例：山站的房屋如何嵌进山谷；再看道路与空地的规划痕迹——1865 年的西姆拉，照片里能读出「正在形成」的状态。
 ---
 
-![Shimla](https://19century.chenhua.net/photos/1860s/cle-bf98d746-2bf15535.jpg)
+![Shimla](https://photo19c.chenhua.net/photos/1860s/cle-bf98d746-2bf15535.jpg)
 
 一帧摄于 1865 年的山站照片：《西姆拉》（Shimla）。记录署名约翰·默里博士（Dr. John Murray，1809–1898，苏格兰人）——出版商约翰·默里之子，本人亦为登山与摄影爱好者，随喜马拉雅行程记录影像。现藏克利夫兰艺术博物馆，馆藏编号 2021.206，以 CC0 开放。
 

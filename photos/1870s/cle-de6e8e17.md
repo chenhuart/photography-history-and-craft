@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-de6e8e17-27d22ff0.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-de6e8e17-27d22ff0.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2026.65/2026.65_web.jpg
 image_sha256: 4d17f526bed17efe9d2fab45f75691d993e70ea611bb3d7c8e2e2ccf574f9edb
 image_width: 900
@@ -76,7 +76,7 @@ note: |-
   看这张照片先看桥拱的弧度与水面倒影，再看岸边柳线与远山——玉带桥题材的关键在水与桥的呼应。
 ---
 
-![Jade Belt Bridge, Beijing](https://19century.chenhua.net/photos/1870s/cle-de6e8e17-27d22ff0.jpg)
+![Jade Belt Bridge, Beijing](https://photo19c.chenhua.net/photos/1870s/cle-de6e8e17-27d22ff0.jpg)
 
 一张约 1870 年代的摄影影像，题名《Jade Belt Bridge, Beijing》（北京玉带桥），作者为英国摄影家托马斯·查尔德（Thomas Child，1841–1898）；来源为克利夫兰艺术博物馆（馆藏编号 2026.65），CC0 1.0 开放。
 

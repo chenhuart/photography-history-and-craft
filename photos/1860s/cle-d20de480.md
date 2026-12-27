@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-d20de480-a7a292ac.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-d20de480-a7a292ac.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2017.12/2017.12_web.jpg
 image_sha256: 95411ba0827af13c925c3943b9dd92e63ba4a394e38161b58c75b3f0f408df15
 image_width: 545
@@ -72,7 +72,7 @@ note: |-
   看这张照片先认人：军装的徽章、绶带、职务标识是判断身份的主要线索；再看排列方式——合影的次序，往往比面孔更说明问题。
 ---
 
-![Untitled (French Military Heroes and Political Leaders)](https://19century.chenhua.net/photos/1860s/cle-d20de480-a7a292ac.jpg)
+![Untitled (French Military Heroes and Political Leaders)](https://photo19c.chenhua.net/photos/1860s/cle-d20de480-a7a292ac.jpg)
 
 一张 1860 年代中期的欧洲纪实照片：一组法国军事英雄与政治人物的群像。记录署名法国摄影家 André Adolphe-Eugène Disdéri（1819–1889），现藏克利夫兰艺术博物馆（编号 2017.12），以 CC0 开放。
 

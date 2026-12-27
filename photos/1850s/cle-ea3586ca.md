@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-ea3586ca-b1f27d22.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-ea3586ca-b1f27d22.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1995.27/1995.27_web.jpg
 image_sha256: ea0aafb73d95f1458f2e9418f9852bbd8af2c54993dbde0ac89a79574a1410cb
 image_width: 647
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找峡谷的纵深与光线方向：岩壁的明暗交界在哪里——山地摄影的看点永远是光如何切开空间；这张峡谷记录也提醒我们，比利牛斯的疗养路线在 1850 年代已被镜头系统走过一遍。
 ---
 
-![Gorge at Eaux Chaudes, Pyrenees](https://19century.chenhua.net/photos/1850s/cle-ea3586ca-b1f27d22.jpg)
+![Gorge at Eaux Chaudes, Pyrenees](https://photo19c.chenhua.net/photos/1850s/cle-ea3586ca-b1f27d22.jpg)
 
 一张约 1855 年的照片：题名「比利牛斯山温泉峡谷」（Gorge at Eaux Chaudes, Pyrenees），画面主体是法国比利牛斯山的峡谷景观。记录署名 Jean-Jacques Heilmann（1822–1859），法国摄影师，现藏克利夫兰艺术博物馆，编号 1995.27，CC0 开放。
 

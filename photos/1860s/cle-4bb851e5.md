@@ -55,7 +55,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-4bb851e5-78277f9a.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-4bb851e5-78277f9a.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2022.58.17/2022.58.17_web.jpg
 image_sha256: 8119719cfdb24f7bac6b60b59fac9970af60e497f2d20c59ea5a1c68b35e3dc1
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   补充：画面为德里达瓦清真寺尖塔与庭院，尖塔与庭院构成主体；观看时先找尖塔的形态，再看庭院的排布。
 ---
 
-![The Lât of Dhava and the Courtyard of Pirthi Raj, Delhi](https://19century.chenhua.net/photos/1860s/cle-4bb851e5-78277f9a.jpg)
+![The Lât of Dhava and the Courtyard of Pirthi Raj, Delhi](https://photo19c.chenhua.net/photos/1860s/cle-4bb851e5-78277f9a.jpg)
 
 一张 1865–68 年拍摄、1869–70 年出版的照片：《德里的达瓦清真寺尖塔（Lât）与普里特维拉杰庭院》。记录署名卢梭雷（Louis-Théophile Marie Rousselet），藏克利夫兰艺术博物馆（编号 2022.58.17），CC0 开放。源站未附著录描述，画面以题名为准。
 

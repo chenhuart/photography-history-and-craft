@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-46ccd36c-ab677e80.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-46ccd36c-ab677e80.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.5.21/2024.5.21_web.jpg
 image_sha256: c9dbe92f2bafc0c60cb304357faa98753f25ec1fbe3354d2756c3ef64a817d4b
 image_width: 900
@@ -74,7 +74,7 @@ note: |-
   补充：画面为中国山附近景观，前景冷杉与山景构成主体；观看时先找冷杉的位置，再看山势的走向。
 ---
 
-![The Upper Himmalayahs. View Near China Mountains. Deoders in the Foreg](https://19century.chenhua.net/photos/1860s/cle-46ccd36c-ab677e80.jpg)
+![The Upper Himmalayahs. View Near China Mountains. Deoders in the Foreg](https://photo19c.chenhua.net/photos/1860s/cle-46ccd36c-ab677e80.jpg)
 
 一张 1863–70 年间的照片：《上喜马拉雅：中国山（China Mountains）附近景观，前景为冷杉》。记录署名塞缪尔·博恩（Samuel Bourne，1834–1912），藏克利夫兰艺术博物馆（编号 2024.5.21），CC0 开放。源站未附著录描述，画面以题名为准。馆藏地域字段标「中国」，当为题名「China Mountains」自动归类所致，图像实际为喜马拉雅山景——此处以画面语境为准。
 

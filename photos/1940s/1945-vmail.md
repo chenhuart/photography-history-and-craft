@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://20century.chenhua.net/photos/1940s/1945-vmail-785d7dd6.jpg
+image: https://photo20c.chenhua.net/photos/1940s/1945-vmail-785d7dd6.jpg
 source_image: https://ids.si.edu/ids/deliveryService?id=NPM-2007_2004_45_Front
 image_sha256: 3fb8162d41b333f790d958314e7b21cae6478c9e12281b841f5ecf2836b4d6b7
 image_width: 900
@@ -78,7 +78,7 @@ note: |-
   看这件实物先找 V-Mail 的版式特征——缩微标记与印刷体；一张纸片，是战争通讯技术的终点，也是无数家庭通信的起点。
 ---
 
-![一封 V-Mail 航空信纸](https://20century.chenhua.net/photos/1940s/1945-vmail-785d7dd6.jpg)
+![一封 V-Mail 航空信纸](https://photo20c.chenhua.net/photos/1940s/1945-vmail-785d7dd6.jpg)
 
 一件 1945 年 2 月 13 日的纸品实物：一封 V-Mail 航空信纸。影像出自史密森尼国家邮政博物馆（National Postal Museum），以 CC0 开放；记录未署名作者。V-Mail（Victory Mail）是二战期间的军邮缩微系统：家书被拍摄成胶卷，经飞机运往前线或后方，到岸再放大印信。
 

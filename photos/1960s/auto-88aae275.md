@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1960s/auto-88aae275-7d136c02.jpg
+image: https://photo20c.chenhua.net/photos/1960s/auto-88aae275-7d136c02.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Astronaut_Edwin_Aldrin_walks_on_lunar_surface_near_leg_of_Lunar_Module_%28as11-40-5902%29.jpg/960px-Astronaut_Edwin_Aldrin_walks_on_lunar_surface_near_leg_of_Lunar_Module_%28as11-40-5902%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 707c7e6f2f1bd46ef873207c8a3121c3224e8aadc427f39b202d5a540019c012
 image_width: 960
@@ -88,7 +88,7 @@ note: |-
   看这张影像先看人与登月舱：奥尔德林的位置、舱腿的比例——第一次登月的现场坐标，就立在这张画面里；70 毫米相机的细节让舱外服的褶皱都清晰，登月影像的质感来自胶片。
 ---
 
-![Astronaut Edwin Aldrin walks on lunar surface near leg of Lunar Module (as11-40-5902)](https://20century.chenhua.net/photos/1960s/auto-88aae275-7d136c02.jpg)
+![Astronaut Edwin Aldrin walks on lunar surface near leg of Lunar Module (as11-40-5902)](https://photo20c.chenhua.net/photos/1960s/auto-88aae275-7d136c02.jpg)
 
 一张 1969 年 7 月 20 日的航天影像：宇航员埃德温·奥尔德林（Edwin E. Aldrin Jr.）在月球表面、登月舱支架附近行走——阿波罗 11 号舱外活动（EVA）期间，指令长尼尔·A·阿姆斯特朗用 70 毫米月球表面相机拍下这张照片。影像编号 AS11-40-5902，记录署名 NASA 约翰逊航天中心，经维基共享资源开放，公有领域。
 

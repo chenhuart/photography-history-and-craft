@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-9ace3ee6-92d7d78a.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-9ace3ee6-92d7d78a.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Farnum_Fish_in_a_Wright_biplane_at_the_Dominguez_Hills_Air_Meet_1912_CHS-11708.jpg/960px-Farnum_Fish_in_a_Wright_biplane_at_the_Dominguez_Hills_Air_Meet_1912_CHS-11708.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 402c18218fd23a104c37e820fc0c5342d625d1d75cc757c19b1f8674ea588133
 image_width: 960
@@ -87,7 +87,7 @@ note: |-
   来源为维基共享资源，公有领域。看这张照片先找飞机与人群的上下关系：机体在空中、人群在下方的看台，画面把『飞行』这个新事件拍成了垂直方向的商品展示——观众抬头看什么，照片就记录什么。
 ---
 
-![Farnum Fish in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11708](https://20century.chenhua.net/photos/1910s/auto-9ace3ee6-92d7d78a.jpg)
+![Farnum Fish in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11708](https://photo20c.chenhua.net/photos/1910s/auto-9ace3ee6-92d7d78a.jpg)
 
 一张约 1912 年的照片：飞行员 Farnum Fish 驾驶莱特双翼机参加多明格斯山飞行集会。记录未署作者，经维基共享资源开放，公有领域；源站著录：木架蒙布操纵面、双滑撬加四轮起落架，飞机居中向左爬升，地面聚集观众与早期车辆。
 

@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-6c5ad3f5-c17c4164.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-6c5ad3f5-c17c4164.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Maison_de_la_Jeune_fille_%C3%A0_Merw_%28Turk%C3%AAstan%29_-_H%28enri%29_Duval_%3B_%28photogr._reprod._par_A._Cintract_pour_la%29_Soci%C3%A9t%C3%A9_de_g%C3%A9ographie_-_btv1b530284255.jpg/960px-Maison_de_la_Jeune_fille_%C3%A0_Merw_%28Turk%C3%AAstan%29_-_H%28enri%29_Duval_%3B_%28photogr._reprod._par_A._Cintract_pour_la%29_Soci%C3%A9t%C3%A9_de_g%C3%A9ographie_-_btv1b530284255.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 367426d609a4cb4872d3eb9236ef664f3f1d066ecdb4f6ff9a2c0a860bdc06ab
 image_width: 960
@@ -87,7 +87,7 @@ note: |-
   看这张照片先找建筑的形制：中亚绿洲城市的民居与公共建筑，是沙漠文明与游牧传统交汇的产物——「少女之屋」的题名本身就是一种异域命名。
 ---
 
-![Maison de la Jeune fille à Merw (Turkêstan) / H\[enri\] Duval ; \[photogr. reprod. par A. Cintract pour la\] Société de géographie](https://20century.chenhua.net/photos/1900s/auto-6c5ad3f5-c17c4164.jpg)
+![Maison de la Jeune fille à Merw (Turkêstan) / H\[enri\] Duval ; \[photogr. reprod. par A. Cintract pour la\] Société de géographie](https://photo20c.chenhua.net/photos/1900s/auto-6c5ad3f5-c17c4164.jpg)
 
 一张约 1900 至 1920 年的黑白纪实照片：俄属土耳其斯坦（Turkêstan）梅尔夫（Merv，今土库曼斯坦境内）的一座「少女之屋」（Maison de la Jeune fille），记录署名 Henri Duval（摄影）与 Albert Cintract（1872–1954，制版摄影），为法国地理学会（Société de géographie）制作，法国国家图书馆藏，公有领域。源站著录标明主题：俄属土耳其斯坦梅尔夫（考古遗址），文献集合 PhoVerre2。
 

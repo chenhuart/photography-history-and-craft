@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-fc9ad8cd-dff5ce79.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-fc9ad8cd-dff5ce79.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Cafe_Street%2C_Kouenji%2C_01%2C1936.jpg/960px-Cafe_Street%2C_Kouenji%2C_01%2C1936.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 7f00952aeb6b8497862cbf2579261adbc48eef9c8def11d3a20ff451a36c4553
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   看这张照片先看招牌与街道尺度——咖啡馆街的休闲氛围；一张照片里的街，是昭和东京的都市生活切片，摄影家的名字让无名街道有了艺术生命。
 ---
 
-![Cafe Street, Kouenji, 01,1936](https://20century.chenhua.net/photos/1930s/auto-fc9ad8cd-dff5ce79.jpg)
+![Cafe Street, Kouenji, 01,1936](https://photo20c.chenhua.net/photos/1930s/auto-fc9ad8cd-dff5ce79.jpg)
 
 一张 1936 年的东京纪实照片：公园通り（Kōenji）的咖啡馆街（Cafe Street）。摄影出自 Kōyō Ishikawa（石川光阳）；影像出自《石川光陽写真展図録》。记录未详署名，经维基共享资源开放，公有领域。
 

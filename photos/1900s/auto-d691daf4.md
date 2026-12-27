@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-d691daf4-d4852305.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-d691daf4-d4852305.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Nampeyo%2C_Hopi_pottery_maker%2C_seated%2C_with_examples_of_her_work%2C_1900_-_NARA_-_520084.jpg/960px-Nampeyo%2C_Hopi_pottery_maker%2C_seated%2C_with_examples_of_her_work%2C_1900_-_NARA_-_520084.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 8c8e24cb5ab8f540e12b274be6a06b3d73bfcc606b035708ad34123d460e2ea5
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   看这张照片先数陶器的数量与纹样——每件作品的图案都是霍皮传统的延续；再看人物的坐姿与手：手艺人的形象与作品一起完成了这张照片的叙事。
 ---
 
-![Nampeyo, Hopi pottery maker, seated, w](https://20century.chenhua.net/photos/1900s/auto-d691daf4-d4852305.jpg)
+![Nampeyo, Hopi pottery maker, seated, w](https://photo20c.chenhua.net/photos/1900s/auto-d691daf4-d4852305.jpg)
 
 一张 1900 年的纪实照片：霍皮族（Hopi）陶艺家 Nampeyo 坐着，身旁陈列着她的作品。记录署名 Henry Peabody，来源维基共享资源，公有领域，藏于美国国家档案馆（编号 520084）。
 

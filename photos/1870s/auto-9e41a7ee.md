@@ -65,7 +65,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://19century.chenhua.net/photos/1870s/auto-9e41a7ee-9e13d885.jpg
+image: https://photo19c.chenhua.net/photos/1870s/auto-9e41a7ee-9e13d885.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Brooklyn_Bridge_tower_in_construction%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Brooklyn_Bridge_tower_in_construction%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: f3ced6c66c83d4bf6296419ced8dedd5130482a5f64c8c4200cd5a44693ca34d
 image_width: 1600
@@ -83,7 +83,7 @@ note: |-
   看这张照片先找桥塔的结构：石砌塔身与钢索的接口；再看立体卡的双影像——左右两帧的偏移，正是桥塔深度的来源。
 ---
 
-![Brooklyn Bridge tower in construction, from Robert N. Dennis collection of stereoscopic views](https://19century.chenhua.net/photos/1870s/auto-9e41a7ee-9e13d885.jpg)
+![Brooklyn Bridge tower in construction, from Robert N. Dennis collection of stereoscopic views](https://photo19c.chenhua.net/photos/1870s/auto-9e41a7ee-9e13d885.jpg)
 
 一张约 1870 年代末的立体照片：布鲁克林大桥施工中桥塔的影像，出自 Robert N. Dennis 立体视图收藏。作者佚名，经维基共享资源开放，公有领域。
 

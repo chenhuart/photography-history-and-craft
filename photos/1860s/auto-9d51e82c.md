@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1860s/auto-9d51e82c-cc193013.jpg
+image: https://photo19c.chenhua.net/photos/1860s/auto-9d51e82c-cc193013.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Ambrose_Burnside.jpg/960px-Ambrose_Burnside.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 1689b2d0be98d04d3b8dfc1e5d8f6297edc51b66b0738b7705bf7495937a7701
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这张照片先注意军装与佩剑的规整度：工作室肖像把军人塑造成仪容齐整的指挥官，与其后来战地形象（如战俘交换、狼狈撤退）之间的落差，正是内战影像研究的看点。
 ---
 
-![Ambrose Burnside](https://19century.chenhua.net/photos/1860s/auto-9d51e82c-cc193013.jpg)
+![Ambrose Burnside](https://photo19c.chenhua.net/photos/1860s/auto-9d51e82c-cc193013.jpg)
 
 一张 1860 年的纪实照片：《安布罗斯·伯恩赛德》肖像。记录署名布雷迪（Mathew Benjamin Brady），经维基共享资源开放，公有领域。源站著录：此为「联邦军军官安布罗斯·E·伯恩赛德少将肖像」，底片为玻璃湿版；数字版由美国国会图书馆摄影版画部以编号 cwpb.05368 开放。
 

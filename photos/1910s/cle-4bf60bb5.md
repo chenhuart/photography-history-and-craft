@@ -56,7 +56,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://20century.chenhua.net/photos/1910s/cle-4bf60bb5-688b8756.jpg
+image: https://photo20c.chenhua.net/photos/1910s/cle-4bf60bb5-688b8756.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2022.342/2022.342_web.jpg
 image_sha256: 52a9d5cacf1f8ba29c69d104a356c0cda63bd4dce96846c0b291a440650bacbb
 image_width: 900
@@ -77,7 +77,7 @@ note: |-
   来源为克利夫兰艺术博物馆开放数据，CC0 1.0。看这张照片先注意天使装扮与圣婴道具：布翼、头冠与怀抱的娃娃，构成一套仪式性的图像语言——照片记录的不是一次游戏，而是一场被镜头保存的社区信仰实践。
 ---
 
-![Untitled (Semi-Circle of Children, Central Girl Dressed as an Angel Holding the Baby Jesus)](https://20century.chenhua.net/photos/1910s/cle-4bf60bb5-688b8756.jpg)
+![Untitled (Semi-Circle of Children, Central Girl Dressed as an Angel Holding the Baby Jesus)](https://photo20c.chenhua.net/photos/1910s/cle-4bf60bb5-688b8756.jpg)
 
 一张约 1910 年代的照片：一组儿童围成半圆，中央女孩装扮成天使怀抱圣婴耶稣。记录署名 Andrés and Francisco Hernández（哥斯达黎加摄影作坊，活跃于约 1910 至 30 年代），藏克利夫兰艺术博物馆（编号 2022.342），以 CC0 开放；源站著录未提供画面说明，此处依题名与工艺类别展开。
 

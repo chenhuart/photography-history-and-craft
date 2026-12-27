@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-beaf4c88-ad4a472a.png
+image: https://photo20c.chenhua.net/photos/1900s/auto-beaf4c88-ad4a472a.png
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/New_York%2C_N.Y.%2C_yard_of_tenement.png/960px-New_York%2C_N.Y.%2C_yard_of_tenement.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: d62b5fb60ad96c1071494b2951845e370a7dc8825b7a9a0df4d39ac848a82078
 image_width: 960
@@ -78,7 +78,7 @@ note: |-
   源站著录很简短：纽约，贫民窟的院子。Detroit Publishing Company 是世纪之交美国最大的摄影出版社之一，其明信片与照片卡把城市风景推向大众；纽约贫民窟（tenement）影像则是进步时代社会改革的视觉证据——雅各布·里斯的《另一半人怎样生活》让这类图像广为人知。看这张图先注意院子的拥挤程度与人物活动，再想出版发行的语境——贫民窟影像既是记录也是社会倡导。Detroit Publishing 的照片卡与明信片把城市景观批量送进美国家庭，贫民窟院子是其中少见的「社会问题」题材。这类影像在进步时代常被用作改革 pamphlet 的插图，图像因此承担了论证功能。贫民窟院子的影像是进步时代社会改革的视觉弹药：照片里的拥挤、采光与通风问题，被改革者用来论证住房立法的必要性。图像在此处承担了论据的功能，这是它最被低估的用途。
 ---
 
-![New York, N.Y., yard of tenement](https://20century.chenhua.net/photos/1900s/auto-beaf4c88-ad4a472a.png)
+![New York, N.Y., yard of tenement](https://photo20c.chenhua.net/photos/1900s/auto-beaf4c88-ad4a472a.png)
 
 一张 1900 至 1910 年间的印刷影像：纽约贫民窟的院子（yard of tenement）。记录署名 Detroit Publishing Co.（出版方），美国国会图书馆藏，编号 det.4a18586，公有领域。
 

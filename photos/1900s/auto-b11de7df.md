@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-b11de7df-68abd99c.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-b11de7df-68abd99c.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Crofton%2C_21_Kenya_Street%2C_Ngaio_%28New_Zealand%29_c._1900.jpg/960px-Crofton%2C_21_Kenya_Street%2C_Ngaio_%28New_Zealand%29_c._1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 7bbb725dca6e21cc0461099adff03086ffafa9eef96f3e2ca0704ae011763f21
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   源站著录只有一句地点说明：从东北方向看 Crofton 住宅。住宅影像是社区史的基础材料：房子、花园、街道，记录的是移民在异乡安家立业的起点。看这张照片先找住宅的形制与周边环境——Ngaio 在世纪之交还是惠灵顿近郊的乡村，住宅与土地的关系是解读这张照片的钥匙。Ngaio 在 1900 年代还是惠灵顿对岸的乡村街区，住宅影像是社区史的最小单位：房子、街道与邻居共同构成移民定居的起点。这类照片多经地方历史学会的整理进入公共档案。住宅照片的地方史价值在于可核对性：门牌、街道与邻居建筑可以在历史地图上逐一比对，一张照片因此能还原整个街区的年代层。Ngaio 这类近郊街区的照片在惠灵顿地方档案里数量可观。
 ---
 
-![Crofton, 21 Kenya Street, Ngaio (New Zealand) c. 1900](https://20century.chenhua.net/photos/1900s/auto-b11de7df-68abd99c.jpg)
+![Crofton, 21 Kenya Street, Ngaio (New Zealand) c. 1900](https://photo20c.chenhua.net/photos/1900s/auto-b11de7df-68abd99c.jpg)
 
 一张约 1900 年的纪实照片：新西兰 Ngaio 的 Crofton 住宅（Kenya 街 21 号），从东北方向拍摄。记录署名作者不详，出自新西兰历史馆藏，经维基共享资源开放，公有领域；相关记录见《Onslow Historian》1979 年刊的 John Holmes 传记文章。
 

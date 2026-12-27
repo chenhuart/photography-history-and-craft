@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1880s/auto-2d611cbd-40eb8bb0.jpg
+image: https://photo19c.chenhua.net/photos/1880s/auto-2d611cbd-40eb8bb0.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Zushi_Tamiyoshi.jpg/960px-Zushi_Tamiyoshi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 9bcc263a64a2edcd9c5cfb035aec3d6ff17ed52763b7196e1da7b10caa9fcd12
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   看这张照片先看人物的服饰与姿态——写真帖的肖像讲究端正清晰，衣饰与神情是身份与气质的全部线索。写真帖的肖像讲究正面与清晰，与商业照相馆的影棚传统一脉相承。
 ---
 
-![Zushi Tamiyoshi](https://19century.chenhua.net/photos/1880s/auto-2d611cbd-40eb8bb0.jpg)
+![Zushi Tamiyoshi](https://photo19c.chenhua.net/photos/1880s/auto-2d611cbd-40eb8bb0.jpg)
 
 一张约 1880 年的摄影影像：人物肖像，题名 Zushi Tamiyoshi（図師民嘉），作者不详，东亚；来源维基共享资源，公有领域。
 

@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-9415d0fc-5a9e8212.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-9415d0fc-5a9e8212.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2022.358/2022.358_web.jpg
 image_sha256: 9e5bf5b464fef4bc2094539fdc8940cf182b1b96f74648870a0b63a9ff2e4e99
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先读街的空间：两侧建筑的高度与路面走向——城市街景的看点是「窄街的透视」；再看行人与马车，那是判断画面年代与活力的直接证据；留意招牌字迹，若可辨就是地点的注脚。
 ---
 
-![Pottergate, Lincoln, England](https://19century.chenhua.net/photos/1870s/cle-9415d0fc-5a9e8212.jpg)
+![Pottergate, Lincoln, England](https://photo19c.chenhua.net/photos/1870s/cle-9415d0fc-5a9e8212.jpg)
 
 一张约 1870 年的照片：「Pottergate, Lincoln, England」——英格兰林肯的波特门街。记录署名 James Valentine（英国，1815–1880），来源克利夫兰艺术博物馆，馆藏编号 2022.358，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
 

@@ -69,7 +69,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1860s/auto-d7ba2ffe-e409fb03.jpg
+image: https://photo19c.chenhua.net/photos/1860s/auto-d7ba2ffe-e409fb03.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/East_and_West_Shaking_hands_at_the_laying_of_last_rail_Union_Pacific_Railroad_-_Restoration.jpg/960px-East_and_West_Shaking_hands_at_the_laying_of_last_rail_Union_Pacific_Railroad_-_Restoration.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 8d115639f1539aa6f6f7a4cd5afed2f7f89947fb62331feb4b4bdb4e2e290a63
 image_width: 960
@@ -86,7 +86,7 @@ note: |-
   补充：画面为东西握手铺设最后铁轨，修复版影像；观看时先找铁轨的走向，再看人物群的位置。
 ---
 
-![East and West Shaking hands at the lay](https://19century.chenhua.net/photos/1860s/auto-d7ba2ffe-e409fb03.jpg)
+![East and West Shaking hands at the lay](https://photo19c.chenhua.net/photos/1860s/auto-d7ba2ffe-e409fb03.jpg)
 
 一帧 1869 年的修复版历史影像：《东西握手：铺设最后铁轨》。记录署名拉塞尔（Andrew J. Russell）原作、Adam Cuerden 修复，经维基共享资源开放，公有领域。源站著录说明：此为 1869 年 5 月 10 日犹他州 promontory summit 金钉典礼，即第一条横贯大陆铁路完工仪式；画面中央偏左为中央太平洋方面的塞缪尔·S·蒙塔古。
 

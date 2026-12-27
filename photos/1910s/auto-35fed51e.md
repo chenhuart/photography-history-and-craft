@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-35fed51e-34dc7a1f.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-35fed51e-34dc7a1f.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Glenn_Curtiss_with_his_biplane_at_Dominguez_Field_1912_CHS-11691.jpg/960px-Glenn_Curtiss_with_his_biplane_at_Dominguez_Field_1912_CHS-11691.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 49bc27b19e2fd4e45b05d6a6b74aa2a2ce3b7b791bb5d4212d53eab93f5b380d
 image_width: 960
@@ -80,6 +80,6 @@ note: |-
   一张约 1912 年拍摄的纪实照片：航空先驱格伦·柯蒂斯坐在多米格斯飞行场的一架飞机驾驶位上，双手握着右侧的金属操纵轮，身穿细条纹西装、系领带、戴深色帽子，留着浓密的深色髭。作者不详，来源为南加州历史学会收藏，经维基共享资源开放，公有领域。蒙布机翼在画面上方可见。柯蒂斯是美国航空史上的关键人物：他从摩托车发动机起家，把马力引入早期飞机，其公司后来成为美国航空工业的重要力量；1912 年前后他与莱特兄弟的专利纠纷也正在进行。这类照片属于当时人物与机械并置的档案摄影，多为银盐印相。看这张照片先找人物与机器的位置关系——人与操纵轮的姿态暗示着驾驶的操作方式；再看柯蒂斯的服装，那是把飞行员当作「绅士运动员」来呈现的时代眼光。
 ---
 
-![Glenn Curtiss with his biplane at Domi](https://20century.chenhua.net/photos/1910s/auto-35fed51e-34dc7a1f.jpg)
+![Glenn Curtiss with his biplane at Domi](https://photo20c.chenhua.net/photos/1910s/auto-35fed51e-34dc7a1f.jpg)
 
 一张约 1912 年拍摄的纪实照片：航空先驱格伦·柯蒂斯坐在多米格斯飞行场的一架飞机驾驶位上，双手握着右侧的金属操纵轮，身穿细条纹西装、系领带、戴深色帽子，留着浓密的深色髭。作者不详，来源为南加州历史学会收藏，经维基共享资源开放，公有领域。蒙布机翼在画面上方可见。柯蒂斯是美国航空史上的关键人物：他从摩托车发动机起家，把马力引入早期飞机，其公司后来成为美国航空工业的重要力量；1912 年前后他与莱特兄弟的专利纠纷也正在进行。这类照片属于当时人物与机械并置的档案摄影，多为银盐印相。看这张照片先找人物与机器的位置关系——人与操纵轮的姿态暗示着驾驶的操作方式；再看柯蒂斯的服装，那是把飞行员当作「绅士运动员」来呈现的时代眼光。

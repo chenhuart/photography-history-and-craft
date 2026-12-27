@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-f8db429d-3817c345.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-f8db429d-3817c345.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2017.8.1/2017.8.1_web.jpg
 image_sha256: 4cbcfe82dec514277ac0c6fd60e8b9e7d74f4121e8abe2595377a9b6f05b5059
 image_width: 733
@@ -76,7 +76,7 @@ note: |-
   看这张照片先看人物的姿态、衣着与背景处理——Carjat 的功力就在「像谁」与「像什么」之间；再想这类肖像在当时的流通方式：album 相簿里的一张。
 ---
 
-![Untitled (Portrait of a Man)](https://19century.chenhua.net/photos/1870s/cle-f8db429d-3817c345.jpg)
+![Untitled (Portrait of a Man)](https://photo19c.chenhua.net/photos/1870s/cle-f8db429d-3817c345.jpg)
 
 一张 1879 年的摄影影像，馆藏题名为《Untitled (Portrait of a Man)》（无题，男子肖像），记录署名 Étienne Carjat（法国，1828–1906）；来源为克利夫兰艺术博物馆（馆藏编号 2017.8.1），CC0 1.0 开放。
 

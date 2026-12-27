@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-b8adefa9-55c57144.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-b8adefa9-55c57144.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1996.254/1996.254_web.jpg
 image_sha256: 0497e0a385d1526b56ca4cf7ace2fe1deb0d3b876648cac69053a826ad075ca0
 image_width: 1263
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找海岸线与城堡残余的关系：海水如何围住石墙——十字军港口的兴废叙事，一帧海景就说尽了。
 ---
 
-![Kaalat el Athlit, Syria, View from the Seaside](https://19century.chenhua.net/photos/1850s/cle-b8adefa9-55c57144.jpg)
+![Kaalat el Athlit, Syria, View from the Seaside](https://photo19c.chenhua.net/photos/1850s/cle-b8adefa9-55c57144.jpg)
 
 一张 1859 年的照片：题名「叙利亚阿德拉利特城堡，海景视角」（Kaalat el Athlit, Syria, View from the Seaside），画面主体是黎巴嫩海岸的阿德拉利特城堡（今 Athlit）。记录署名 Louis de Clercq（1836–1901），法国摄影师，现藏克利夫兰艺术博物馆，编号 1996.254，CC0 开放。
 

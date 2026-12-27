@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-fc6145a5-4204b6ca.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-fc6145a5-4204b6ca.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Family_tableau_in_photo_studio_%281900%29._Fortepan_21997.jpg/960px-Family_tableau_in_photo_studio_%281900%29._Fortepan_21997.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 4b63d1ca1e90cf3ccdb6fd387fc0b530ef88221171d5df94479a1d7116652466
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这张照片先数代际与位置：长辈与晚辈的关系在排布里；再看照相馆布景——画布背景与道具的摆拍语法，是照片时代家庭仪式的证据。
 ---
 
-![Family tableau in photo studio (1900).](https://20century.chenhua.net/photos/1900s/auto-fc6145a5-4204b6ca.jpg)
+![Family tableau in photo studio (1900).](https://photo20c.chenhua.net/photos/1900s/auto-fc6145a5-4204b6ca.jpg)
 
 一张 1900 年的黑白照片：照相馆里的全家福摆拍（studio tableau photo）。记录出自 Fortepan 匈牙利图片档案（编号 21997），捐赠者 Lakatos Mária；来源维基共享资源，公有领域。
 

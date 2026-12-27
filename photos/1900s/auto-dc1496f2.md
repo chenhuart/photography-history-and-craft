@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-dc1496f2-a3d34cd1.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-dc1496f2-a3d34cd1.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Egyptian_views._The_Pyramids_of_Gizeh._Entrance_to_the_Great_Pyramid_LOC_matpc.00098.jpg/960px-Egyptian_views._The_Pyramids_of_Gizeh._Entrance_to_the_Great_Pyramid_LOC_matpc.00098.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 703e0f1f2fa8a662ecbcbe2d2680ca4c626f1a4e050793594bfdb4a005da0cae
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先找入口与石块的比例：人的尺度（若画面中有）与巨石的关系；再看金字塔斜面的直线——建筑几何的纯粹。
 ---
 
-![Egyptian views. The Pyramids of Gizeh.](https://20century.chenhua.net/photos/1900s/auto-dc1496f2-a3d34cd1.jpg)
+![Egyptian views. The Pyramids of Gizeh.](https://photo20c.chenhua.net/photos/1900s/auto-dc1496f2-a3d34cd1.jpg)
 
 一张约 1900 年的纪实照片：吉萨大金字塔的入口。记录署名 Matson Collection（G. Eric 与 Edith Matson 摄影合集），来源维基共享资源，公有领域，藏于美国国会图书馆（编号 matpc.00098）。
 

@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-ede88dcd-4a65dd0b.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-ede88dcd-4a65dd0b.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2022.18/2022.18_web.jpg
 image_sha256: 4ab86fda47306ea0a98552e9517e84701d00167701cd0bc1a51fea73b78383ab
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找神庙立面的柱列与尼罗河的相对位置：菲莱神庙在 1850 年代仍近水，水位与沙丘的消长是研究其保存状态的第一手证据——照片在这里是「环境监测」。
 ---
 
-![Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie](https://19century.chenhua.net/photos/1850s/cle-ede88dcd-4a65dd0b.jpg)
+![Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie](https://photo19c.chenhua.net/photos/1850s/cle-ede88dcd-4a65dd0b.jpg)
 
 一张 1850 年的盐纸照片：题名「菲莱的伊西斯大神殿（自北侧全景），努比亚」（Grand Temple d’Isis, à Philoe, vue générale prise du nord, Nubie），画面主体是埃及菲莱岛的伊西斯神庙。记录署名马克西姆·迪康（Maxime Du Camp，1822–1894），法国作家，现藏克利夫兰艺术博物馆，编号 2022.18，CC0 开放。
 

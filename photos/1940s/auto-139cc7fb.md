@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-139cc7fb-4bcce31c.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-139cc7fb-4bcce31c.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/d/d2/Welfare_Facilities_at_a_Royal_Ordnance_Factory%2C_Britain%2C_1943_D15544.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: 702481b78f5f8a80d5d67a7f60d43aa2c6447697dc8eaab21595ae039dc2de37
 image_width: 760
@@ -83,7 +83,7 @@ note: |-
   看这张照片先找声音的来源：音乐从哪里来、围站的人望向哪里——一顿午饭里的秩序，就是战时生产线的另一面。
 ---
 
-![Welfare Facilities at a Royal Ordnance](https://20century.chenhua.net/photos/1940s/auto-139cc7fb-4bcce31c.jpg)
+![Welfare Facilities at a Royal Ordnance](https://photo20c.chenhua.net/photos/1940s/auto-139cc7fb-4bcce31c.jpg)
 
 一张 1943 年的英国战时纪实照片：皇家兵工厂的食堂里，女战时工人们围桌午餐、吸烟、听音乐；座位已经坐满，有些人只能站在房间四周。记录出自情报部摄影处（Ministry of Information Photo Division），影像属帝国战争博物馆馆藏（编号 D 15544），经维基共享资源开放，公有领域。
 

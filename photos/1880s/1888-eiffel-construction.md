@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1880s/1888-eiffel-construction-7bc167a0.jpg
+image: https://photo19c.chenhua.net/photos/1880s/1888-eiffel-construction-7bc167a0.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Louis-Emile_Durandelle%2C_The_Eiffel_Tower_-_State_of_the_Construction%2C_1888%2C_grayscale.jpg/960px-Louis-Emile_Durandelle%2C_The_Eiffel_Tower_-_State_of_the_Construction%2C_1888%2C_grayscale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 868e5d3f40230d2057695b5e5fb10dcc9976b4aa2be6077bd905c4b18525bea0
 image_width: 960
@@ -86,7 +86,7 @@ note: |-
   看这张照片先找脚手架与塔身钢架的交错，再想施工照片的用途：它们是工程的日志，也是 1889 年博览会的预告。
 ---
 
-![铁塔长到一半的时候](https://19century.chenhua.net/photos/1880s/1888-eiffel-construction-7bc167a0.jpg)
+![铁塔长到一半的时候](https://photo19c.chenhua.net/photos/1880s/1888-eiffel-construction-7bc167a0.jpg)
 
 一张 1888 年的官方档案照片：埃菲尔铁塔施工中的状态，画面记录者署名路易-埃米尔·迪朗代勒（Louis-Emile Durandelle），来源维基共享资源，公有领域。
 

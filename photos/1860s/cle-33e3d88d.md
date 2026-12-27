@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-33e3d88d-f2358689.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-33e3d88d-f2358689.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1995.237/1995.237_web.jpg
 image_sha256: 46b0a2c3545bb2a7c27e30af0367942112ac46f3c997bd042edea32d677ebb47
 image_width: 1194
@@ -71,7 +71,7 @@ note: |-
   补充：画面为阿里吉的巨石墓，石块与地貌构成主体；观看时先找巨石墓的结构，再看周围地貌。
 ---
 
-![Dolmen, Cap del Puetch, Ariège, France](https://19century.chenhua.net/photos/1860s/cle-33e3d88d-f2358689.jpg)
+![Dolmen, Cap del Puetch, Ariège, France](https://photo19c.chenhua.net/photos/1860s/cle-33e3d88d-f2358689.jpg)
 
 一张约 1865–69 年的照片：《阿里吉的巨石墓（Dolmen），卡德尔·德尔普埃奇》。记录署名法国摄影师阿蒂尔·A·泰勒（Arthur A. Taylor，活跃于 1850 年至卒于 1873 年），藏克利夫兰艺术博物馆（编号 1995.237），CC0 开放。源站未附著录描述，画面以题名为准。
 

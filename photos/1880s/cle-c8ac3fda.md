@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1880s/cle-c8ac3fda-ed6b07b3.jpg
+image: https://photo19c.chenhua.net/photos/1880s/cle-c8ac3fda-ed6b07b3.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2022.340/2022.340_web.jpg
 image_sha256: 9fb58437551d5e0a342d0da9d73caece502c4463e6a01c36613a43c5df2fd29a
 image_width: 900
@@ -70,7 +70,7 @@ note: |-
   19 世纪后期的新加坡是海峡殖民地的贸易枢纽，伦敦立体摄影公司是当时世界上最大的立体照片出版商，以幻灯片形式在全球分发风景照，把「帝国的角落」视觉化并批量卖给英国家庭——这张绿地影像正是这一出版工程的产物。看这张照片先找绿地与周边建筑的边界：殖民城市的规划感在绿地影像里最明显——公园是谁的公园，城市空间的归属写在布局里；绿地是帝国的客厅，而客厅的布置从来不是自然形成的。绿地是帝国的客厅，而客厅的布置从来不是自然形成的——规划感即归属。把帝国的角落视觉化，是立体照片出版工程的核心生意。
 ---
 
-![Hong Lim Green, Singapore](https://19century.chenhua.net/photos/1880s/cle-c8ac3fda-ed6b07b3.jpg)
+![Hong Lim Green, Singapore](https://photo19c.chenhua.net/photos/1880s/cle-c8ac3fda-ed6b07b3.jpg)
 
 一张约 1887 年的照片「Hong Lim Green, Singapore」：新加坡（Singapore）的直落亚逸（Hong Lim）绿地景观。记录署名 London Stereoscopic and Photographic Company（伦敦立体摄影公司，活跃 1854–1922），现藏克利夫兰艺术博物馆（编号 2022.340），CC0 开放。
 

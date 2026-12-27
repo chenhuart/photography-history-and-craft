@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-9eaa0f33-d71b9a17.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-9eaa0f33-d71b9a17.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/KFKU_radio_station_studio_%281925%29.jpg/960px-KFKU_radio_station_studio_%281925%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 2a78a90daa1874d3d43df5dbfe4deb8134f66d599294c1af05227ad84f886a22
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   看这张照片先找房间里的话筒与设备布局，再想这些委员会成员如何决定一个校园电台的声音：早期广播没有调音台，一张桌子、一支话筒就是一个时代的技术形态。
 ---
 
-![KFKU radio station studio (1925)](https://20century.chenhua.net/photos/1920s/auto-9eaa0f33-d71b9a17.jpg)
+![KFKU radio station studio (1925)](https://photo20c.chenhua.net/photos/1920s/auto-9eaa0f33-d71b9a17.jpg)
 
 一张 1925 年的纪实照片：堪萨斯大学电台（KFKU）的直播间，画面记录的是该台广播节目委员会成员。影像出自 1925 年 1 月《The Graduate magazine of the University of Kansas》第 13 页《Listening In on KFKU》一文，记录未署名作者，经维基共享资源开放，公有领域。
 

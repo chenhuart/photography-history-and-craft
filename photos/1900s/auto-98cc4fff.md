@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-98cc4fff-2e4b255b.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-98cc4fff-2e4b255b.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/StateLibQld_2_197243_Young_boy_posing_for_a_photograph_with_his_baby_sister_or_brother%2C_1900-1910.jpg/960px-StateLibQld_2_197243_Young_boy_posing_for_a_photograph_with_his_baby_sister_or_brother%2C_1900-1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 422cbf0fc7a3ea5f3a0877b6692963e3468c3506276ab209ba7d9e5247ade4f6
 image_width: 960
@@ -89,7 +89,7 @@ note: |-
   看这张照片先找男孩与婴儿的位置关系，再想水手服——二十世纪初的童年，连服装都有跨国的统一款式。
 ---
 
-![StateLibQld 2 197243 Young boy posing for a photograph with his baby sister or brother, 1900-1910](https://20century.chenhua.net/photos/1900s/auto-98cc4fff-2e4b255b.jpg)
+![StateLibQld 2 197243 Young boy posing for a photograph with his baby sister or brother, 1900-1910](https://photo20c.chenhua.net/photos/1900s/auto-98cc4fff-2e4b255b.jpg)
 
 一张约 1900 至 1910 年代的照片：一名小男孩与他的婴儿弟弟或妹妹合影，男孩穿着水手服（sailor suit）坐在椅上，婴儿依偎在椅子的枕头里，出自澳大利亚昆士兰州立图书馆（State Library of Queensland）John Oxley Library 收藏，编号 StateLibQld 2 197243，经维基共享资源开放，公有领域。源站著录只给出人物关系与服饰特征，拍摄地点与作者不详。
 

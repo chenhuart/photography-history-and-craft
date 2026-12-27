@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-bf40ad1b-8332fea2.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-bf40ad1b-8332fea2.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/The_potato_harvest_%28unknown_date%29%2C_by_Adolfo_Tommasi.jpg/960px-The_potato_harvest_%28unknown_date%29%2C_by_Adolfo_Tommasi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 1bc65072d43c234bd9ff6e6276132c74c47312691a915bc4f12479e8602b33ed
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张「照片」先分清画与摄影的层次——劳动场景在画框里被定格，又在复制品里第二次流通；题名的意大利文与英文并置，也是档案双语化的痕迹。
 ---
 
-![The potato harvest (unknown date), by](https://20century.chenhua.net/photos/1920s/auto-bf40ad1b-8332fea2.jpg)
+![The potato harvest (unknown date), by](https://photo20c.chenhua.net/photos/1920s/auto-bf40ad1b-8332fea2.jpg)
 
 一张约 1923 年（不晚于 1923 年）的影像：意大利画家 Adolfo Tommasi 题下的《马铃薯收获》（La raccolta delle patate）。源站题名即画题，影像出版于 enricogallerie.com，记录未详署名，经维基共享资源开放，公有领域。
 

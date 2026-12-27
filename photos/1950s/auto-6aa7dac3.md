@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1950s/auto-6aa7dac3-ce89a203.jpg
+image: https://photo20c.chenhua.net/photos/1950s/auto-6aa7dac3-ce89a203.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Rambam_school_class_Neve_Amal_Herzliya_1950s_Beit_HaRishonim_35106.jpg/960px-Rambam_school_class_Neve_Amal_Herzliya_1950s_Beit_HaRishonim_35106.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 970394c54923644d34cd676deaf76516f2ebd59cec0bdaa81574963dfe96f73d
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   看这张照片先看班级排布：师生座位的次序、教室的陈设——一间 1950 年代的教室，就是一个新国家的明天，孩子们坐在那里，未来就排在那里，一张合影就是一份社区名录，1950 年代的教室即档案。
 ---
 
-![Rambam school class Neve Amal Herzliya](https://20century.chenhua.net/photos/1950s/auto-6aa7dac3-ce89a203.jpg)
+![Rambam school class Neve Amal Herzliya](https://photo20c.chenhua.net/photos/1950s/auto-6aa7dac3-ce89a203.jpg)
 
 一张约 1950 年代的纪实照片：以色列赫尔兹利亚（Herzliya）内夫·阿玛尔（Neve Amal）社区的拉姆班学校（Rambam school）班级合影——学校由阿古达特·以色列（Agudat Yisrael）运动经营。记录作者不详（源站未著录），影像出自赫尔兹利亚市 Beit HaRishonim 档案馆（编号 35106），经维基共享资源开放，公有领域。
 

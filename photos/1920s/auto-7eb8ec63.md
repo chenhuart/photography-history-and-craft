@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-7eb8ec63-cc2ebd9a.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-7eb8ec63-cc2ebd9a.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Geschiedenis_Luchtvaart_Nederland%2C_proef_met_een_pop_aan_een_parachute%2C_SFA002001022.jpg/960px-Geschiedenis_Luchtvaart_Nederland%2C_proef_met_een_pop_aan_een_parachute%2C_SFA002001022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: d90153cacab493fa7d365871d4b5c996caa78a2051150c42a324f70bc03d7926
 image_width: 960
@@ -87,7 +87,7 @@ note: |-
   看这张照片先找被回收的玩偶与地面车辆——一次「成功」的实验，在镜头里只是一次寻常的收尾，而这恰是技术史的本色：成功被记录，失败被遗忘，留下的都是照片。
 ---
 
-![Geschiedenis Luchtvaart Nederland, pro](https://20century.chenhua.net/photos/1920s/auto-7eb8ec63-cc2ebd9a.jpg)
+![Geschiedenis Luchtvaart Nederland, pro](https://photo20c.chenhua.net/photos/1920s/auto-7eb8ec63-cc2ebd9a.jpg)
 
 一张约 1920 年的荷兰航空史纪实照片：一次降落伞实验的现场记录。荷兰 Spaarnestad 影像档案（编号 SFA002001022）著录：实验对象是名为「Sablesac 先生」的假人玩偶，假人成功降落后被地面人员拾起，再由荷兰皇家航空（KLM）的地面车辆运回。记录未署名作者，约 1920 年，经维基共享资源开放，公有领域。
 

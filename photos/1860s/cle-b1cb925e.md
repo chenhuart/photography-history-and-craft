@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-b1cb925e-25ec0b4d.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-b1cb925e-25ec0b4d.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1995.179/1995.179_web.jpg
 image_sha256: 28f31b9098830879591274d9ebd8263837c5ea44c35701204de9329811363633
 image_width: 750
@@ -74,7 +74,7 @@ note: |-
   看这张肖像先找衣着的体面细节：领结、背心与外套的剪裁——那是 1861 年市民身份的标配；再看姿态的端正程度：名片照的规矩里，个人是被「规格化」呈现的。
 ---
 
-![Monsieur Merlen](https://19century.chenhua.net/photos/1860s/cle-b1cb925e-25ec0b4d.jpg)
+![Monsieur Merlen](https://photo19c.chenhua.net/photos/1860s/cle-b1cb925e-25ec0b4d.jpg)
 
 一帧摄于 1861 年的肖像照片：《梅兰先生》（Monsieur Merlen）。记录署名安德烈–阿道夫–欧仁·迪塞里（André Adolphe-Eugène Disdéri，1819–1889，法国人）——「 carte de visite」名片式照的发明者，1860 年代巴黎最成功的商业摄影师，把摄影变成大众产业。现藏克利夫兰艺术博物馆，馆藏编号 1995.179，以 CC0 开放。
 

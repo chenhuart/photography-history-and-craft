@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-ebf0564f-07cf2709.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-ebf0564f-07cf2709.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2020.211/2020.211_web.jpg
 image_sha256: 2f88daee8d98fca1f27f98c234bec2d1063efd1d27d8fb40df8a2e3db5cd9686
 image_width: 720
@@ -75,7 +75,7 @@ note: |-
   看这张照片先数列柱的间距与柱顶雕刻：帕杜·曼达帕的看点是「柱厅的节奏」——Tripe 的测绘式构图让雕刻细节可数可读。
 ---
 
-![Pudhu Mandapa of Tirumal Nayak (r. 1623–59), Minakshi Sundareshvara Te](https://19century.chenhua.net/photos/1850s/cle-ebf0564f-07cf2709.jpg)
+![Pudhu Mandapa of Tirumal Nayak (r. 1623–59), Minakshi Sundareshvara Te](https://photo19c.chenhua.net/photos/1850s/cle-ebf0564f-07cf2709.jpg)
 
 一张 1858 年的照片：题名「马杜赖米纳克希·孙德什瓦拉寺的帕杜·曼达帕」（Pudhu Mandapa of Tirumal Nayak, Minakshi Sundareshvara Temple, Madurai），画面主体是寺庙中由蒂鲁马莱·奈克（1623–1659 年在位）建造的「新殿」。记录署名 Linnaeus Tripe 上尉（1822–1902），现藏克利夫兰艺术博物馆，编号 2020.211，CC0 开放。
 

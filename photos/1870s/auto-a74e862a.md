@@ -69,7 +69,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1870s/auto-a74e862a-f4dedffa.jpg
+image: https://photo19c.chenhua.net/photos/1870s/auto-a74e862a-f4dedffa.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Gezicht_op_de_Gouden_Pagode_vanaf_een_meer%2C_Rangoon%2C_Unie_van_Myanmar_%28vroeger_Birma%29%2C_RP-F-00-6672-6.jpg/960px-Gezicht_op_de_Gouden_Pagode_vanaf_een_meer%2C_Rangoon%2C_Unie_van_Myanmar_%28vroeger_Birma%29%2C_RP-F-00-6672-6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 214a77bc2d1694602cbb8ef2a71d93047bbea35d7c2833eedf278bcfb2e22e76
 image_width: 960
@@ -89,7 +89,7 @@ note: |-
   看这张照片先找金塔与湖面的关系：塔的倒影、距离与前景；再看周围的地形——金塔为何建在山上，照片里的地形就是答案。
 ---
 
-![Gezicht op de Gouden Pagode vanaf een meer, Rangoon, Unie van Myanmar (vroeger Birma), RP-F-00-6672-6](https://19century.chenhua.net/photos/1870s/auto-a74e862a-f4dedffa.jpg)
+![Gezicht op de Gouden Pagode vanaf een meer, Rangoon, Unie van Myanmar (vroeger Birma), RP-F-00-6672-6](https://photo19c.chenhua.net/photos/1870s/auto-a74e862a-f4dedffa.jpg)
 
 一张 1870 年的东南亚纪实照片：从湖上远眺仰光（Rangoon）金寺（Shwedagon Pagoda，即大金塔）。记录出自荷兰国家博物馆（编号 RP-F-00-6672-6），照片正面有手写题记「View of the Golden Pagoda from the Lakes - Rangoon -」，以 CC0 开放。
 

@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-fe19ea31-50fba83d.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-fe19ea31-50fba83d.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Prime_Minister_Tours_Ruins_of_Berlin_BU8953.jpg/960px-Prime_Minister_Tours_Ruins_of_Berlin_BU8953.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: cbd62944cb206eb3412b9af2a22d16b5407003397241ec9274781c9305d8c2ea
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这张照片先看人物与废墟的关系：丘吉尔一行人的站位、总理府残骸的规模——一场巡览，就是一次胜利者的宣示。
 ---
 
-![Prime Minister Tours Ruins of Berlin B](https://20century.chenhua.net/photos/1940s/auto-fe19ea31-50fba83d.jpg)
+![Prime Minister Tours Ruins of Berlin B](https://photo20c.chenhua.net/photos/1940s/auto-fe19ea31-50fba83d.jpg)
 
 一张 1945 年 7 月 16 日的柏林纪实照片：英国首相丘吉尔与随行人员在希特勒总理府（Chancellery）的废墟中巡览。记录出自英国陆军第五军电影与摄影队，影像属帝国战争博物馆馆藏（编号 BU 8953），经维基共享资源开放，公有领域。
 

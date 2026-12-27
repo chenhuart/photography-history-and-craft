@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-8be0142b-0c1d18d1.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-8be0142b-0c1d18d1.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Detail%2C_Demonstration_at_the_Red_Cross_Emergency_Ambulance_Station_in_Washington%2C_D.C.%2C_during_the_influenza_pandemic_of_1918_LCCN2016844533_%28cropped%29.jpg/960px-Detail%2C_Demonstration_at_the_Red_Cross_Emergency_Ambulance_Station_in_Washington%2C_D.C.%2C_during_the_influenza_pandemic_of_1918_LCCN2016844533_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 0315970ce05101b8fb6875110e1953e4ae4dc40555d67f8c72be5d86a90e93f9
 image_width: 960
@@ -86,7 +86,7 @@ note: |-
   来源为美国国会图书馆 National Photo Company 收藏，公有领域。看这张局部照片先注意人物与救护设备的相对位置：病床、担架与演示队列的排布，说明这是有组织的公众演示而非急救现场——照片的价值在于记录当时城市应对瘟疫的制度姿态，而不是某个具体病人的命运。
 ---
 
-![Detail, Demonstration at the Red Cross](https://20century.chenhua.net/photos/1910s/auto-8be0142b-0c1d18d1.jpg)
+![Detail, Demonstration at the Red Cross](https://photo20c.chenhua.net/photos/1910s/auto-8be0142b-0c1d18d1.jpg)
 
 一张 1918 年的新闻照片局部：华盛顿特区红十字会急救救护车站的演示场景，时值 1918 年流感大流行。记录署名 National Photo Company 收藏，藏美国国会图书馆，玻璃底片 4×5 英寸，公有领域。
 

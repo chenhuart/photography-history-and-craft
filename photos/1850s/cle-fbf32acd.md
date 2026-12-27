@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-fbf32acd-3f8624b7.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-fbf32acd-3f8624b7.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2002.35/2002.35_web.jpg
 image_sha256: 4b17cf002375d9895378cede1a0d9eafeb90e885c38df7c28171b0936b5e2d40
 image_width: 900
@@ -66,6 +66,6 @@ image_original_sha256: 3f8624b7823899422157965abd5b823ddb7d93e705b14bf9e483240c0
 image_processing: long-edge-1600-q82
 ---
 
-![Dead Child On a Sofa](https://19century.chenhua.net/photos/1850s/cle-fbf32acd-3f8624b7.jpg)
+![Dead Child On a Sofa](https://photo19c.chenhua.net/photos/1850s/cle-fbf32acd-3f8624b7.jpg)
 
 c. 1855，跨地域。作者不详（源站未著录）；来源：克利夫兰艺术博物馆，馆藏编号 2002.35。这是一张摄影影像。

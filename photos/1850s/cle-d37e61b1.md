@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-d37e61b1-de79e7dd.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-d37e61b1-de79e7dd.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2020.212/2020.212_web.jpg
 image_sha256: ffc98a77e3822ad2c2483056475fd02bbdff09b1184f07df5c6b58e86b064f7c
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找门楼的垂直层次：底座、塔身、顶饰的收分——印度教门楼的「向上」是宇宙观的翻译，Tripe 把它拍成了立面的语法。
 ---
 
-![Entrance to the Minakshi Sundareshvara Temple, Madurai](https://19century.chenhua.net/photos/1850s/cle-d37e61b1-de79e7dd.jpg)
+![Entrance to the Minakshi Sundareshvara Temple, Madurai](https://photo19c.chenhua.net/photos/1850s/cle-d37e61b1-de79e7dd.jpg)
 
 一张 1858 年的蛋白印相照片：题名「马杜赖米纳克希·孙德什瓦拉寺入口」（Entrance to the Minakshi Sundareshvara Temple, Madurai），画面主体是马杜赖这座寺庙的入口门楼。记录署名 Linnaeus Tripe 上尉（Captain Linnaeus Tripe，1822–1902），现藏克利夫兰艺术博物馆，编号 2020.212，CC0 开放。
 

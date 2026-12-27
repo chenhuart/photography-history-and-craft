@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-6e89a1eb-a1d411e3.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-6e89a1eb-a1d411e3.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Photograph_of_the_Oat_Meal_Mill_in_Wroxeter%2C_Ontario%2C_Canada%2C_ca.1900%27s.jpg/960px-Photograph_of_the_Oat_Meal_Mill_in_Wroxeter%2C_Ontario%2C_Canada%2C_ca.1900%27s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: ffad2f2b4466f6436cf73e4259415a785d3eb818b1ca21b3dc75d66cbc0dcf28
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先看墙上的漆字广告与桥的钢结构，再想 1929 年那场洪水的分水岭：桥前桥后，小镇交通史被一刀两断。
 ---
 
-![Photograph of the Oat Meal Mill in Wro](https://20century.chenhua.net/photos/1900s/auto-6e89a1eb-a1d411e3.jpg)
+![Photograph of the Oat Meal Mill in Wro](https://photo20c.chenhua.net/photos/1900s/auto-6e89a1eb-a1d411e3.jpg)
 
 一张约 1900 年代摄于加拿大安大略省的照片：罗克塞特（Wroxeter）的燕麦片磨坊，画面右侧有一座钢制或铁制老桥。源站著录记录了一个后来成为传说的细节：建筑侧墙上漆着「Toasted Wheat Flakes」字样，而那座老桥在 1929 年的洪水中被冲毁。作者不详（源站未著录），图像经维基共享资源开放，公有领域。
 

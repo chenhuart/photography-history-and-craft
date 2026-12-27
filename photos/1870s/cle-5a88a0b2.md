@@ -55,7 +55,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-5a88a0b2-4cdf74d3.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-5a88a0b2-4cdf74d3.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1986.170/1986.170_web.jpg
 image_sha256: b9bc71ccb8b7c7e08b7c6a953c3a25b8f46b4f3ec720b2e1867e57bc98f3a3f7
 image_width: 1214
@@ -73,7 +73,7 @@ note: |-
   看这张照片先找三个地名的位置：两座岛与沙洲在画面里如何分层——这类全景水景的看点是视线的纵深：前景的水、中景的岛、远景的天；再看水面是否有船，船是判断画面「活气」的细节。
 ---
 
-![Venice - Island of San Giorgio, San Lazzaro degli Armeni, the Lido](https://19century.chenhua.net/photos/1870s/cle-5a88a0b2-4cdf74d3.jpg)
+![Venice - Island of San Giorgio, San Lazzaro degli Armeni, the Lido](https://photo19c.chenhua.net/photos/1870s/cle-5a88a0b2-4cdf74d3.jpg)
 
 一张 1875 年的照片（馆藏断代为 19 世纪后期）：「威尼斯：圣乔治岛、圣拉扎罗 Armeni 岛与丽都岛」。记录作者不详（源站未著录），来源克利夫兰艺术博物馆，馆藏编号 1986.170，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
 

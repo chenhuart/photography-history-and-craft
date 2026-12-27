@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-48c71da9-7994dfe1.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-48c71da9-7994dfe1.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Group_portrait_of_Ballard_schoolchildren%2C_ca._1900_-_DPLA_-_2f9d027c0ac3e61b732018616f777e3a.jpg/960px-Group_portrait_of_Ballard_schoolchildren%2C_ca._1900_-_DPLA_-_2f9d027c0ac3e61b732018616f777e3a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: e084d12c3027ca05612e879f2a6ff5793c77618028def1ae833dce307af8fd19
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   看这张照片先读题字与座次：世纪之交的班级照里，每个人的位置都是被安排好的——那张秩序本身就是一种史料。
 ---
 
-![Group portrait of Ballard schoolchildr](https://20century.chenhua.net/photos/1900s/auto-48c71da9-7994dfe1.jpg)
+![Group portrait of Ballard schoolchildr](https://photo20c.chenhua.net/photos/1900s/auto-48c71da9-7994dfe1.jpg)
 
 一张约 1900 年的黑白纪实照片：华盛顿州西雅图巴勒德（Ballard）学区学生的合影，经数字公共图书馆（DPLA）开放，公有领域。源站著录只有一句转录——照片上的题字：「School class picture. Ballard.」。
 

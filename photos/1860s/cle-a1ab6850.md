@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-a1ab6850-8838b5fc.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-a1ab6850-8838b5fc.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1987.22/1987.22_web.jpg
 image_sha256: e53547ac84d8a900dec2da90ba5f45fe2b1a64d014269aa004e4a10eeb717013
 image_width: 703
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找人物的衣着差异：仆役的制服与宅邸主人的服饰如何区分；再看站位与姿态——合影的秩序里，藏着维多利亚社会的等级。
 ---
 
-![Servants at Rhagatt, Corwen, North Wales](https://19century.chenhua.net/photos/1860s/cle-a1ab6850-8838b5fc.jpg)
+![Servants at Rhagatt, Corwen, North Wales](https://photo19c.chenhua.net/photos/1860s/cle-a1ab6850-8838b5fc.jpg)
 
 一帧约 1860 年的英国风土照片：北威尔士科尔文的 Rhagatt，仆役们（Servants at Rhagatt, Corwen, North Wales）。记录署名约翰·劳埃德（John Lloyd，1811–1865，英国人）——威尔士摄影师，以记录乡间住宅、仆役与社会风土著称。现藏克利夫兰艺术博物馆，馆藏编号 1987.22，以 CC0 开放。
 

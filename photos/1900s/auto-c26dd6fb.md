@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-c26dd6fb-77966aec.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-c26dd6fb-77966aec.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Emil_Volkers_Brauner_im_Stall_1900.jpg/960px-Emil_Volkers_Brauner_im_Stall_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 36f074be148c77808e63919dd23eb23abbd95191e32b1dbf8168cc2b8e4a70b6
 image_width: 960
@@ -75,7 +75,7 @@ note: |-
   源站著录交代了形制：签名、日期、油彩与木板，小尺寸画板适合私人收藏与拍卖流通。马厩题材是 19 世纪末德国绘画的常见品类：马是农业与交通的核心资产，马厩场景兼具写实与情感。看这张图先注意马的姿态与光线的处理，再想拍卖行的图像语境——拍卖图录里的作品影像，本身也是艺术品流通史的一部分。Volkers 的马厩题材属于 19 世纪末德国绘画的保守品类：动物、乡村与室内光线的精细刻画。这张小尺寸木板画经拍卖行图录数字化，影像的公开也意味着作品流通史的可见。马厩题材的绘画在 19 世纪末的德国属于保守但稳定的市场品类：动物画有固定的收藏群体。这张小尺寸木板画的拍卖图录影像，记录了作品在流通环节的一次露面。
 ---
 
-![Emil Volkers Brauner im Stall 1900](https://20century.chenhua.net/photos/1900s/auto-c26dd6fb-77966aec.jpg)
+![Emil Volkers Brauner im Stall 1900](https://photo20c.chenhua.net/photos/1900s/auto-c26dd6fb-77966aec.jpg)
 
 一张 1900 年的影像记录：Emil Volkers 的木板油画《马厩里的棕色马》（Brauner im Stall），签名并标注年份 E. Volkers 1900，尺寸 32.5 × 40 厘米，图片经维也纳 Dorotheum 拍卖行发布，维基共享资源开放，公有领域。
 

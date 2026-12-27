@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-2fbc7a37-3310ed14.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-2fbc7a37-3310ed14.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Toledo_And_Ohio_Central_Railroad_Docks%2C_Toledo%2C_Ohio_%28approximately_1900%29_-_DPLA_-_04bc4e3bbe28286d34bfb2832842ce2d.jpg/960px-Toledo_And_Ohio_Central_Railroad_Docks%2C_Toledo%2C_Ohio_%28approximately_1900%29_-_DPLA_-_04bc4e3bbe28286d34bfb2832842ce2d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 33717981b7b489ce8d41a4465272df1fc54af7d583a4f7287c9c79378e6c045b
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先找机械的结构：吊臂、链条、轨道如何布局；再看工人的站位与姿势——一张合影背后的班组与工种，是铁路经济最基层的名单。
 ---
 
-![Toledo And Ohio Central Railroad Docks](https://20century.chenhua.net/photos/1900s/auto-2fbc7a37-3310ed14.jpg)
+![Toledo And Ohio Central Railroad Docks](https://photo20c.chenhua.net/photos/1900s/auto-2fbc7a37-3310ed14.jpg)
 
 一张约 1900 年的纪实照片：俄亥俄州托莱多（Toledo）的托莱多与俄亥俄中央铁路（Toledo And Ohio Central Railroad）码头——铁路工人们在 Brown-Hoist 机械上、下摆姿势合影。记录出自数字公共图书馆联盟（DPLA）目录档案，经维基共享资源开放，公有领域。
 

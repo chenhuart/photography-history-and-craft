@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://20century.chenhua.net/photos/1900s/cle-3b5971ba-383a1400.jpg
+image: https://photo20c.chenhua.net/photos/1900s/cle-3b5971ba-383a1400.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2021.56/2021.56_web.jpg
 image_sha256: 99a04b8bffd2ee13537920a636d054afac12dbe164fc00c60e5b755654b5d6fb
 image_width: 900
@@ -74,7 +74,7 @@ note: |-
   看这张照片先数柱子：帕特农的多立克柱列间距与残损；再看山花雕刻的痕迹——古典建筑的细节在 1900 年代的照片里仍可辨。
 ---
 
-![The Parthenon](https://20century.chenhua.net/photos/1900s/cle-3b5971ba-383a1400.jpg)
+![The Parthenon](https://photo20c.chenhua.net/photos/1900s/cle-3b5971ba-383a1400.jpg)
 
 一张约 1907 至 1920 年的照片：雅典卫城的帕特农神庙（The Parthenon）。记录署名 Frédéric Boissonnas（瑞士，1858–1944），来源克利夫兰艺术博物馆，CC0 1.0 开放，馆藏编号 2021.56；源站著录未附画面描述。
 

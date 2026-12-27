@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-e4a9ef1d-0d46e347.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-e4a9ef1d-0d46e347.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Britain_Hears_News_of_End_of_Jap_War-_Celebrating_Victory_in_Japan%2C_London%2C_England%2C_UK%2C_c_15_August_1945_D25639.jpg/960px-Britain_Hears_News_of_End_of_Jap_War-_Celebrating_Victory_in_Japan%2C_London%2C_England%2C_UK%2C_c_15_August_1945_D25639.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: f2d2b513fff5f779375e565a32b1bc335e35cb10217b6de133e4ad3fa83b1e22
 image_width: 960
@@ -90,7 +90,7 @@ note: |-
   看这张照片先看人群的状态：等待的表情、街头的密度——一群人在白厅街口站着，就是 1945 年 8 月伦敦的时间。
 ---
 
-![Britain Hears News of End of Jap War- Celebrating Victory in Japan, London, England, UK, c 15 August 1945 D25639](https://20century.chenhua.net/photos/1940s/auto-e4a9ef1d-0d46e347.jpg)
+![Britain Hears News of End of Jap War- Celebrating Victory in Japan, London, England, UK, c 15 August 1945 D25639](https://photo20c.chenhua.net/photos/1940s/auto-e4a9ef1d-0d46e347.jpg)
 
 一张约 1945 年 8 月 15 日的伦敦纪实照片：日本投降消息传来，人群聚集在白厅与唐宁街交界处等待官方确认——军人与平民混在一起，等待来自广播与政府的最后证实。记录出自情报部摄影处（Ministry of Information Photo Division），影像属帝国战争博物馆馆藏（编号 D 25639），经维基共享资源开放，公有领域。
 

@@ -85,7 +85,7 @@ note: |-
   看这张照片先看猫的位置：系缆孔里猫的姿态、缆绳与船体——一只船猫，就是帆船时代航运生活的温柔注脚。
 ---
 
-![A cat sitting in the fairlead of the b](https://20century.chenhua.net/photos/1940s/auto-ce0acff1-22cef411.jpg)
+![A cat sitting in the fairlead of the b](https://photo20c.chenhua.net/photos/1940s/auto-ce0acff1-22cef411.jpg)
 
 一张 1947 年的纪实照片：三桅帆船「帕米尔号」（PAMIR）的系缆孔（fairlead）里坐着一只猫。源站著录写明：1900 至 1950 年代间，悉尼摄影师山姆·胡德（Sam Hood）为到访悉尼的船只与船员拍摄了数百张照片，供船员留念或寄回家中；这张照片拍的就是当时世界航线上最大的商船之一的船猫——谷物货舱是它的捕猎场。记录出自澳大利亚国家海事博物馆的 Commons 项目，经维基共享资源开放，无已知版权限制。
 

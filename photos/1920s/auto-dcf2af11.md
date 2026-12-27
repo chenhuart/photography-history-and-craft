@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-dcf2af11-10a1399e.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-dcf2af11-10a1399e.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Venny_Soldan-Brofeldt_-_Children_Playing_with_a_Ball%3B_Playing_Children.jpg/960px-Venny_Soldan-Brofeldt_-_Children_Playing_with_a_Ball%3B_Playing_Children.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 66645f546c6e8a9d90aada3a8a395821ae9c11e71d2d7ce36854554d70d86ce9
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这张影像先看孩子的球与姿态——若为画作复制，笔触与色彩会告诉你它是画还是照片；这是阅读档案影像的第一步，也是档案混杂性的提醒。
 ---
 
-![Venny Soldan-Brofeldt - Children Playi](https://20century.chenhua.net/photos/1920s/auto-dcf2af11-10a1399e.jpg)
+![Venny Soldan-Brofeldt - Children Playi](https://photo20c.chenhua.net/photos/1920s/auto-dcf2af11-10a1399e.jpg)
 
 一张约 1920 年的影像：《玩球的孩子们》，与芬兰艺术家 Venny Soldan-Brofeldt 相关联。Soldan-Brofeldt（1862–1925）是芬兰画家，以家庭与儿童题材见长；此影像经芬兰艺术数据库著录，记录未详署名，经维基共享资源开放，公有领域。
 

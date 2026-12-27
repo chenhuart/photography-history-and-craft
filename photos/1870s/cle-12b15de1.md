@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-12b15de1-757e2039.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-12b15de1-757e2039.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2017.8.2/2017.8.2_web.jpg
 image_sha256: 950db0b18005a4801f451288b8a64e36f3902f958884f52142a718fbd6cd3e39
 image_width: 769
@@ -72,7 +72,7 @@ note: |-
   看这张照片先看光与背景：面部哪一侧受光、背景如何把人物「切」出来——Carjat 一脉的肖像传统，是把一张脸当舞台来打光；再留意人物的手或饰物，那往往是摄影师留给性格的线索。
 ---
 
-![Untitled (Portrait of a Woman)](https://19century.chenhua.net/photos/1870s/cle-12b15de1-757e2039.jpg)
+![Untitled (Portrait of a Woman)](https://photo19c.chenhua.net/photos/1870s/cle-12b15de1-757e2039.jpg)
 
 一张 1879 年的纪实照片：「Untitled (Portrait of a Woman)」——一幅未题名的女性肖像。记录署名 Etienne Carjat（法国，1828–1906），来源克利夫兰艺术博物馆，馆藏编号 2017.8.2，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
 

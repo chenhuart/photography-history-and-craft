@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-05f027bb-6c09b616.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-05f027bb-6c09b616.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1996.246/1996.246_web.jpg
 image_sha256: 262bc522a571524eb93cc8823ad0ad545451aa15d4a95d7b3a8e3e080b1850a3
 image_width: 1163
@@ -71,7 +71,7 @@ note: |-
   补充：画面为切斯特的桥街，街道与建筑立面构成主体；观看时先找街道的走向，再看建筑立面的排布——1865 年的英国小镇街景。
 ---
 
-![Bridge Street, Chester](https://19century.chenhua.net/photos/1860s/cle-05f027bb-6c09b616.jpg)
+![Bridge Street, Chester](https://photo19c.chenhua.net/photos/1860s/cle-05f027bb-6c09b616.jpg)
 
 一张 1865 年的照片：《切斯特的桥街》（Bridge Street, Chester）。记录署名奥古斯塔斯·凯勒姆（Augustus Kelham，1819–1897），藏克利夫兰艺术博物馆（编号 1996.246），CC0 开放。源站未附著录描述，画面以题名为准。
 

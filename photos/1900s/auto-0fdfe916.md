@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-0fdfe916-44f8c770.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-0fdfe916-44f8c770.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Photograph_of_the_Robert_Peary_Sledge_Party_Posing_with_Flags_at_the_North_Pole_-_NARA_-_542472.jpg/960px-Photograph_of_the_Robert_Peary_Sledge_Party_Posing_with_Flags_at_the_North_Pole_-_NARA_-_542472.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 521f9e402d5ccd57e08e77adb721e7cfb7164c7495f61b40839bf6ed0538ec93
 image_width: 960
@@ -88,7 +88,7 @@ note: |-
   看这张照片先注意五面旗的位置与持旗人：冰面、旗、人与雪橇装备——一张合影里，一场远征的最高调时刻被定格；照片是证词，但不是裁决。
 ---
 
-![Photograph of the Robert Peary Sledge Party Posing with Flags at the North Pole](https://20century.chenhua.net/photos/1900s/auto-0fdfe916-44f8c770.jpg)
+![Photograph of the Robert Peary Sledge Party Posing with Flags at the North Pole](https://photo20c.chenhua.net/photos/1900s/auto-0fdfe916-44f8c770.jpg)
 
 一张 1909 年 4 月 7 日的纪实照片：「Robert Peary Sledge Party Posing with Flags at the North Pole」——罗伯特·皮里探险队雪橇小队在北极举旗合影。记录出自美国国家档案馆，编号 542472，经维基共享资源开放，公有领域。源站著录写明原题注：Ooqueh 持海军同盟旗、Ootah 持 D.K.E. 兄弟会旗、马修·亨森持极地旗、Egingwah 持 D.A.R. 和平旗、Seeglo 持红十字旗。
 

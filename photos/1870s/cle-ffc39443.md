@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-ffc39443-3b5ba95b.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-ffc39443-3b5ba95b.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2026.75/2026.75_web.jpg
 image_sha256: e72cecd1a399ae906a80216b34f0127ab4fccfa380b0aefc8dfc24a3bdfedde1
 image_width: 731
@@ -76,7 +76,7 @@ note: |-
   看这张照片先看军服的剪裁、肩章与佩剑的位置，再看背景与坐姿——华人影楼镜头下的西方军官，服饰细节就是跨文化身份的注脚。
 ---
 
-![Portrait of a Naval Officer](https://19century.chenhua.net/photos/1870s/cle-ffc39443-3b5ba95b.jpg)
+![Portrait of a Naval Officer](https://photo19c.chenhua.net/photos/1870s/cle-ffc39443-3b5ba95b.jpg)
 
 一张约 1870 年代的摄影影像，题名《Portrait of a Naval Officer》（海军军官肖像），记录署名 Lai Fong（黎芳，阿芳照相馆主人，约 1839–1890），为活跃于广州、香港的华人摄影师；来源为克利夫兰艺术博物馆（馆藏编号 2026.75），CC0 1.0 开放。
 

@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-cf17fb46-71f0e8ab.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-cf17fb46-71f0e8ab.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Flat_boat_moored_in_Needles_Canyon%2C_on_the_Colorado_River%2C_1900-1950_%28CHS-3443%29.jpg/960px-Flat_boat_moored_in_Needles_Canyon%2C_on_the_Colorado_River%2C_1900-1950_%28CHS-3443%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 465269cef232df0043fd140d7e2527043be9b99a17d03b758c035a54cad1c4a7
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   源站著录交代了画面：一艘装满露营装备的小平底船停在加利福尼亚州 Needles 镇下游的科罗拉多河边，泊在岩石露头之间为数不多的沙滩上。James 是西南地区的作家、摄影家与博物学家，他的著作与影像记录了科罗拉多河走廊的早期旅游史。看这张照片先注意船与峡谷岩壁的关系，再找露营装备的细节——平底船与沙滩是这条河上最早的旅游基础设施。James 的身份多重：作家、摄影家、博物学家与旅行讲师，他的影像多配合其著作出版。平底船与沙滩的组合记录了科罗拉多河走廊早期旅游的基础设施——一条河的旅游史就是这样起步的。平底船是科罗拉多河早期旅游的基础设施：吃水浅、载重大，适合在激流与浅滩间航行。这张照片里的露营装备说明船既是交通也是生活空间——一条河的旅游史就是这样起步的。
 ---
 
-![Flat boat moored in Needles Canyon, on](https://20century.chenhua.net/photos/1900s/auto-cf17fb46-71f0e8ab.jpg)
+![Flat boat moored in Needles Canyon, on](https://photo20c.chenhua.net/photos/1900s/auto-cf17fb46-71f0e8ab.jpg)
 
 一张 1900 至 1950 年间的纪实照片：停泊在科罗拉多河 Needles 峡谷的平底船。记录署名 George Wharton James（1858–1923），来源维基共享资源，公有领域，编号 CHS-3443。
 

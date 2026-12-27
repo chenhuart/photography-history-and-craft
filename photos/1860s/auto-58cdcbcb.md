@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1860s/auto-58cdcbcb-ac3a4f05.jpg
+image: https://photo19c.chenhua.net/photos/1860s/auto-58cdcbcb-ac3a4f05.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Corpus_Christi_Procession_-_Google_Art_Project.jpg/960px-Corpus_Christi_Procession_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: e4291aaecf690658855bb9621a5ab18712283ad9dd1a9fe3ae87a980d82e6918
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   补充：画面为圣体升天游行的队列，人物与街道构成场景；观看时先找队列的走向，再看人物排布。
 ---
 
-![Corpus Christi Procession - Google Art](https://19century.chenhua.net/photos/1860s/auto-58cdcbcb-ac3a4f05.jpg)
+![Corpus Christi Procession - Google Art](https://photo19c.chenhua.net/photos/1860s/auto-58cdcbcb-ac3a4f05.jpg)
 
 一帧约 1860 年的纪实影像：《圣体升天游行》（Corpus Christi Procession），出自《原住民婚礼／葬礼／蜜月／圣体游行》一组题名。记录署名佚名，源站著录关联卡哈马卡（Cajamarca）摄影师群体（约 1860–1900 年），经维基共享资源开放，公有领域，图像由谷歌文化艺术项目（Google Art Project）扫描而来。
 

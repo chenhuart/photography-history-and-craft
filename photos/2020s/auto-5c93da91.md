@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://21century.chenhua.net/photos/2020s/auto-5c93da91-ea543ae2.jpg
+image: https://photo21c.chenhua.net/photos/2020s/auto-5c93da91-ea543ae2.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Sohag%2C_Egypt%2C_on_the_River_Nile%27s_fertile_plain%2C_pictured_from_the_International_Space_Station_%28iss073e0134645%29.jpg/960px-Sohag%2C_Egypt%2C_on_the_River_Nile%27s_fertile_plain%2C_pictured_from_the_International_Space_Station_%28iss073e0134645%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: a31a147af4bd6832af7d94f1572e7c5ab9700109fe29973355619298f3373b84
 image_width: 960
@@ -87,7 +87,7 @@ note: |-
   补充：画面为从空间站拍摄的索哈杰市，凌晨的城市灯光与尼罗河构成主体；观看时先找城市灯光，再看河流的走向。
 ---
 
-![Sohag, Egypt, on the River Nile's fert](https://21century.chenhua.net/photos/2020s/auto-5c93da91-ea543ae2.jpg)
+![Sohag, Egypt, on the River Nile's fert](https://photo21c.chenhua.net/photos/2020s/auto-5c93da91-ea543ae2.jpg)
 
 一帧 2025 年 5 月的航天影像：从国际空间站拍摄的埃及索哈杰市，源站著录写明拍摄于当地凌晨 12 时 17 分左右，空间站以约 417 公里高度过顶，城市人口约 27 万，位于尼罗河肥沃平原上，编号 iss073e0134645，记录署名 NASA 约翰逊航天中心，公有领域。
 

@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-98b7d8e1-50e3c703.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-98b7d8e1-50e3c703.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Avro_Tudor_-_The_Berlin_Airlift_1948_-_1949_HU98410.jpg/960px-Avro_Tudor_-_The_Berlin_Airlift_1948_-_1949_HU98410.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: b85e14114217fc9d8567032d03c8c1bf26c103cce400824af91e1b3092461f8a
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这张照片先认机型：图多尔的机身与机翼布局、加油的态势——一架民航客机，就这样成了空运的输油管——机身挂民航牌，肚子里装的是燃料。
 ---
 
-![Avro Tudor - The Berlin Airlift 1948 -](https://20century.chenhua.net/photos/1940s/auto-98b7d8e1-50e3c703.jpg)
+![Avro Tudor - The Berlin Airlift 1948 -](https://photo20c.chenhua.net/photos/1940s/auto-98b7d8e1-50e3c703.jpg)
 
 一张 1948 年 11 月的柏林空运纪实照片：一架民航注册的 Avro Tudor V 型运输机 G-AKBY，属 Airflight 公司（老板为二战时期皇家空军第 8 大队指挥官唐纳德·贝内特空军准将），正在温斯多夫机场加油。源站著录写明，图多尔 V 型机在空运期间被用作燃料运输机。记录作者不详（源站未著录），影像属帝国战争博物馆馆藏（编号 HU 98410），经维基共享资源开放，公有领域。
 

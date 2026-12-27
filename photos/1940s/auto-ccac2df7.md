@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-ccac2df7-3a30b70d.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-ccac2df7-3a30b70d.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Graffiti_inside_the_ruins_of_the_German_Reichstag_building.jpg/960px-Graffiti_inside_the_ruins_of_the_German_Reichstag_building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 4b1cc4345da4e238caa1794e63c408f863b3851c8caa3bc2c15206b049fc30f6
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张照片先看涂鸦与人物：柱上的字迹、英军士兵仰望的姿态——一个帝国的废墟里，两种语言的留言并存。
 ---
 
-![Graffiti inside the ruins of the Germa](https://20century.chenhua.net/photos/1940s/auto-ccac2df7-3a30b70d.jpg)
+![Graffiti inside the ruins of the Germa](https://photo20c.chenhua.net/photos/1940s/auto-ccac2df7-3a30b70d.jpg)
 
 一张 1945 年的柏林纪实照片：德国国会大厦废墟内部，苏联士兵留下的涂鸦覆盖着立柱；一名英国士兵站在废墟中，仰头看着那些柱子上的字迹。源站著录写明，1945 年 7 月 3 日（一说 6 月 4 日拍摄）的柏林，国会大厦内部已被苏军涂鸦布满。记录署名 Hewitt 中士，隶属英国陆军第五军电影与摄影队，影像属帝国战争博物馆馆藏（编号 BU 8582），经维基共享资源开放，公有领域。
 

@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-64ea69b2-8afe831e.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-64ea69b2-8afe831e.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1994.93/1994.93_web.jpg
 image_sha256: dca405ee59a2aadb1ba09bc73bbe6ff920299fc625fd58ebdc8bfc5ae27c9dd4
 image_width: 616
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找树干的垂直线与背景的层次：摄影怎样把一棵树拍成「研究」——边缘光、树皮的颗粒、天空的留白；再想巴比松的画家们当时就在旁边写生，两种媒介正在互相学习。
 ---
 
-![Study of a Birch Tree, Barbizon](https://19century.chenhua.net/photos/1860s/cle-64ea69b2-8afe831e.jpg)
+![Study of a Birch Tree, Barbizon](https://photo19c.chenhua.net/photos/1860s/cle-64ea69b2-8afe831e.jpg)
 
 一帧摄于 1860 至 70 年代的自然题材照片：枫丹白露森林边缘巴比松的一株白桦树研究（Study of a Birch Tree, Barbizon）。记录署名康斯坦·亚历山大·法明（Constant Alexandre Famin，1827–1888，法国人）。现藏克利夫兰艺术博物馆，馆藏编号 1994.93，以 CC0 开放。
 

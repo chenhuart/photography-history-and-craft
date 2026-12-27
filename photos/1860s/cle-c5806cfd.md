@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-c5806cfd-342ff81f.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-c5806cfd-342ff81f.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2021.78/2021.78_web.jpg
 image_sha256: ea8186491e13dd0a8f15ad770ddadc6123dc9988e37f7fdd9da35b2b42abae8f
 image_width: 772
@@ -72,7 +72,7 @@ note: |-
   看这张照片先看那把柯尔特：转轮手枪在内战中的普及是那个年代军事史的侧影；再看士兵的姿态——武器与身体如何构成一张「平安」的肖像。
 ---
 
-![Ohio Civil War soldier Hanson J. Cochran with Colt revolver](https://19century.chenhua.net/photos/1860s/cle-c5806cfd-342ff81f.jpg)
+![Ohio Civil War soldier Hanson J. Cochran with Colt revolver](https://photo19c.chenhua.net/photos/1860s/cle-c5806cfd-342ff81f.jpg)
 
 一张约 1862 至 1865 年间拍摄的北美纪实照片：俄亥俄州内战士兵 Hanson J. Cochran 手持柯尔特左轮手枪的肖像。作者不详，现藏克利夫兰艺术博物馆（编号 2021.78），以 CC0 开放。
 

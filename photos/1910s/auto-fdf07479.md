@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-fdf07479-5f074507.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-fdf07479-5f074507.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Machu_Picchu_and_the_Urubamba_Canyon.jpg/960px-Machu_Picchu_and_the_Urubamba_Canyon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 4bcef64cbde60ffa35f0d30c143745fae1b1c72ad4d1c579bc3725bfae77967f
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   来源为维基共享资源，公有领域。看这张照片先按著录找地理要素：山脊、悬崖、河流与城址的位置关系——照片的价值在于把考古发现还原为地理事实，没有这张鸟瞰，遗址只是石头堆；有了它，遗址才成为『城市』；注意清理痕迹与未清理区域的对比。
 ---
 
-![Machu Picchu and the Urubamba Canyon](https://20century.chenhua.net/photos/1910s/auto-fdf07479-5f074507.jpg)
+![Machu Picchu and the Urubamba Canyon](https://photo20c.chenhua.net/photos/1910s/auto-fdf07479-5f074507.jpg)
 
 一张 1912 年的照片：马丘比丘与 Urubamba 峡谷的鸟瞰（清理进行中）。记录关联 Hiram Bingham III，刊于《国家地理》杂志报道，经维基共享资源开放，公有领域；源站著录：遗址位于 Huayna Picchu 山脚山脊上，三面被悬崖与 Urubamba 河激流保护。
 

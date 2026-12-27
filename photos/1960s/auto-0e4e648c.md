@@ -65,7 +65,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1960s/auto-0e4e648c-f8779c5c.jpg
+image: https://photo20c.chenhua.net/photos/1960s/auto-0e4e648c-f8779c5c.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/GEMINI_LAUNCH_VEHICLE_%28GLV%29_-_GEMINI-TITAN_%28GT%29-4_%28ON_PAD%29_-_CAPE_%28S65-29600%29.jpg/1920px-GEMINI_LAUNCH_VEHICLE_%28GLV%29_-_GEMINI-TITAN_%28GT%29-4_%28ON_PAD%29_-_CAPE_%28S65-29600%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 26e586ccdadb72db29e74f68abb00af1c76562e4f2a67c46d073042d2e0018f5
 image_width: 1600
@@ -83,7 +83,7 @@ note: |-
   看这张影像先找飞船与发射台：GT-4 舱体的位置、竖立架的状态——发射前最后一道工序，就拍在这一帧里；拆除竖立架意味着发射窗口进入倒计时，这是发射前最后一张标准存档，S65 系列编号说明它出自约翰逊航天中心的编目，S65 编号即任务年份加序列。
 ---
 
-![GEMINI LAUNCH VEHICLE (GLV) - GEMINI-TITAN (GT)-4 (ON PAD) - CAPE (S65-29600)](https://20century.chenhua.net/photos/1960s/auto-0e4e648c-f8779c5c.jpg)
+![GEMINI LAUNCH VEHICLE (GLV) - GEMINI-TITAN (GT)-4 (ON PAD) - CAPE (S65-29600)](https://photo20c.chenhua.net/photos/1960s/auto-0e4e648c-f8779c5c.jpg)
 
 一张 1965 年 6 月 3 日的航天档案影像：卡纳维拉尔角 19 号发射台，双子星-泰坦 4 号（Gemini-Titan 4）飞船立在发射台上，竖立架（erector）正在拆除，准备发射。影像编号 S65-29600，记录署名 NASA，经维基共享资源开放，公有领域。
 

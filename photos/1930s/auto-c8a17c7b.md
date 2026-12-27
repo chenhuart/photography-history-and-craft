@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-c8a17c7b-d826376b.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-c8a17c7b-d826376b.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Hindenburg_burning%2C_1937.jpg/960px-Hindenburg_burning%2C_1937.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: cf25a163a6352011eb636ad8c517c3e3d8efecf63c98f42ddc5a6117b9675bac
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   看这张照片先找系留塔顶的两人剪影——灾难中的在场者；一张照片里的剪影，是飞艇时代终点的人性坐标。
 ---
 
-![Hindenburg burning, 1937](https://20century.chenhua.net/photos/1930s/auto-c8a17c7b-d826376b.jpg)
+![Hindenburg burning, 1937](https://photo20c.chenhua.net/photos/1930s/auto-c8a17c7b-d826376b.jpg)
 
 一张 1937 年 5 月 6 日的新闻照片：兴登堡号燃烧，初始爆炸瞬间。摄影出自 Gus Pasquarella；源站著录：这张照片摄于兴登堡号初始爆炸期间，显示这艘 804 英尺长的德国飞艇在后续爆炸使其坠地之前；咆哮的火焰勾勒出右侧系留塔顶上的两人剪影，他们 dangerously 接近爆炸。场景刺激了 NBC 广播的现场报道。影像经维基共享资源开放，公有领域。
 

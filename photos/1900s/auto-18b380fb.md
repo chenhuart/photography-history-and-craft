@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-18b380fb-9e3baedb.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-18b380fb-9e3baedb.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/StateLibQld_1_200935_Family_posing_for_a_portrait%2C_1900-1910.jpg/960px-StateLibQld_1_200935_Family_posing_for_a_portrait%2C_1900-1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: f638a40c8b0020b7d060fc8f2f5e77b7aba244e9e901b6f42927f8a8a5f119e8
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这张照片先数人头与排布，再看衣料的纹样——格纹的重复与画面的秩序互相呼应；最后想无名者的分量：一张没有姓名的全家福，恰恰是时代日常生活最诚实的样本。
 ---
 
-![StateLibQld 1 200935 Family posing for](https://20century.chenhua.net/photos/1900s/auto-18b380fb-9e3baedb.jpg)
+![StateLibQld 1 200935 Family posing for](https://photo20c.chenhua.net/photos/1900s/auto-18b380fb-9e3baedb.jpg)
 
 一张拍摄于 1900 至 1910 年间的纪实照片：一个大家庭为拍照摆好姿势——成员多是女孩，不少人身上是格纹（tartan）面料的衣服。记录署名昆士兰州立图书馆，藏于其约翰·奥克斯利图书馆（John Oxley Library），经维基共享资源开放，公有领域。
 

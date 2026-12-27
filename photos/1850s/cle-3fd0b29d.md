@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-3fd0b29d-9ca40222.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-3fd0b29d-9ca40222.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2010.268/2010.268_web.jpg
 image_sha256: b7f4df7a07262989356a354b8bbeb42e571bda49590c41b2ebc72162962a998f
 image_width: 1195
@@ -75,7 +75,7 @@ note: |-
   看这张照片先找凿山神庙的立面与摄影帐篷的对比：神庙凿于山，相机架于沙——1851 年的阿布辛贝，人类的两种「刻痕」同时出现，这张照片是摄影术进入尼罗河上游的见证；帐篷入镜，等于给「观看」本身拍了一张照片。
 ---
 
-![General View of Monuments Carved into Bedrock with Photographer's Daha](https://19century.chenhua.net/photos/1850s/cle-3fd0b29d-9ca40222.jpg)
+![General View of Monuments Carved into Bedrock with Photographer's Daha](https://photo19c.chenhua.net/photos/1850s/cle-3fd0b29d-9ca40222.jpg)
 
 一张 1851–52 年的照片，源站题名「General View of Monuments Carved into Bedrock with Photographers’ Dahabieh. Abu Simbel」——阿布辛贝凿山雕像群与摄影帐篷 Dahabieh 的全景。记录署名 Félix Teynard（法国，1817–1892），现藏克利夫兰艺术博物馆（编号 2010.268），CC0 开放。
 

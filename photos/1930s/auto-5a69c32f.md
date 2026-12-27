@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-5a69c32f-28729109.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-5a69c32f-28729109.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Dust_bowl%2C_Texas_Panhandle%2C_TX_fsa.8b27276_edit.jpg/960px-Dust_bowl%2C_Texas_Panhandle%2C_TX_fsa.8b27276_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 0eb454e5b35e7b9cd79c8a93e29a97e24d39fef5a5c9c1b2ce82f26b09516428
 image_width: 960
@@ -87,7 +87,7 @@ note: |-
   看这张照片先找汽车与尘云的比例——孤车在尘暴里的尺度；一张照片里的车，是生态灾难中普通人的移动史。
 ---
 
-![Dust bowl, Texas Panhandle, TX fsa.8b2](https://20century.chenhua.net/photos/1930s/auto-5a69c32f-28729109.jpg)
+![Dust bowl, Texas Panhandle, TX fsa.8b2](https://photo20c.chenhua.net/photos/1930s/auto-5a69c32f-28729109.jpg)
 
 一张 1936 年的纪实照片：得克萨斯狭地的尘暴中，一辆 unidentified 汽车在道路上行驶，天空布满浓重尘云——大尘暴（Dust Bowl）的典型现象。摄影出自 Arthur Rothstein，属农业安全局（FSA）项目，影像数字编号 fsa.8b27276，出自美国国会图书馆。经维基共享资源开放，公有领域。
 

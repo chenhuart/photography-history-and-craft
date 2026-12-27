@@ -58,7 +58,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1930s/auto-48d4bc0c-79350aee.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-48d4bc0c-79350aee.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Golden_Gate_Bridge_under_construction_3c00678u.jpg/1920px-Golden_Gate_Bridge_under_construction_3c00678u.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 55e459a79d17e7d6dddbd55c086f95e26b370e4269d74b5c36355c32e07f59f4
 image_width: 1281
@@ -78,7 +78,7 @@ note: |-
   1936 年大桥钢构接近合龙，桥塔间的缆索作业与桥面准备是画面主体；企业摄影档案的系统性，使这批照片成为金门大桥建设史的标准视觉记录之一，按施工阶段可排出时间线。看这张照片先找钢桁架与悬索作业的位置——大桥合龙前的结构状态；一张照片里的钢骨，是工程史上最著名的曲线。
 ---
 
-![Golden Gate Bridge under construction 3c00678u](https://20century.chenhua.net/photos/1930s/auto-48d4bc0c-79350aee.jpg)
+![Golden Gate Bridge under construction 3c00678u](https://photo20c.chenhua.net/photos/1930s/auto-48d4bc0c-79350aee.jpg)
 
 一张 1936 年的纪实照片：金门大桥施工场景。摄影出自 Associated Oil Company 的 Chas. M. Hiller；记录地点为旧金山。经维基共享资源开放，公有领域。
 

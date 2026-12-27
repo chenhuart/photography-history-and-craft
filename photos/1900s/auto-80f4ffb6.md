@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-80f4ffb6-d94033b1.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-80f4ffb6-d94033b1.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Telegraph_Station%2C_Pointe-a-Pitre%2C_Guadeloupe_3307226191.jpg/960px-Telegraph_Station%2C_Pointe-a-Pitre%2C_Guadeloupe_3307226191.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 1a5d46bc1d0087cb4ac2380a353628c7ec225d8766e554010089e51e0f0384e5
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这张照片先找建筑立面与电信设施的元素，再想一张电报纸如何从皮特尔角城发出——岛屿与大陆的距离，被电报线压缩成了一分钟的等待。
 ---
 
-![Telegraph Station, Pointe-a-Pitre, Gua](https://20century.chenhua.net/photos/1900s/auto-80f4ffb6-d94033b1.jpg)
+![Telegraph Station, Pointe-a-Pitre, Gua](https://photo20c.chenhua.net/photos/1900s/auto-80f4ffb6-d94033b1.jpg)
 
 一张约 1900 年的纪实照片：瓜德罗普（Guadeloupe）皮特尔角城（Pointe-a-Pitre）的电信局（Telegraph Station），出自「Phos Guadeloupe/Martinique album ca 1900」影像集，作者不详，图像经维基共享资源开放，公有领域。
 

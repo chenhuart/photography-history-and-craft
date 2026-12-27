@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-7d232ee8-cd135134.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-7d232ee8-cd135134.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Amundsen%27s_expedition_at_the_South_Pole_-_LOC_3b17880u.jpg/960px-Amundsen%27s_expedition_at_the_South_Pole_-_LOC_3b17880u.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: a3404956460b465fbfb9f91289c5de0040a44cb891f2099acafc738397ddf064
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先找雪原上的人群与倒伏的海豹：照片没有美化劳动，也没有渲染悲壮——这种冷静的现场记录，正是它的纪实价值；注意人物与猎获物的间距安排，那是长时间作业磨出来的效率感。
 ---
 
-![Amundsen's expedition at the South Pol](https://20century.chenhua.net/photos/1910s/auto-7d232ee8-cd135134.jpg)
+![Amundsen's expedition at the South Pol](https://photo20c.chenhua.net/photos/1910s/auto-7d232ee8-cd135134.jpg)
 
 一张约 1911 至 1912 年的纪实照片：阿蒙森南极探险队在极地捕猎海豹。记录未署作者，藏美国国会图书馆版画与照片部（数字号 cph.3b17880），公有领域；源站著录为罗尔德·阿蒙森captain及其队员 1910–1911 年南极考察影像之一。
 

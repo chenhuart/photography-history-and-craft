@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1990s/auto-957fb12f-389155f2.jpg
+image: https://photo20c.chenhua.net/photos/1990s/auto-957fb12f-389155f2.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Yogi_Rock2.jpg/960px-Yogi_Rock2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 6452ca491beef29383f8a1ef07c56cab22f343afcc220afd13143f9aa8676756
 image_width: 960
@@ -77,7 +77,7 @@ note: |-
   补充：画面中漫游车停在岩石旁，六轮与机械臂可见，地面散布碎石；帧出自 JPL 档案影像。
 ---
 
-![Yogi Rock2](https://20century.chenhua.net/photos/1990s/auto-957fb12f-389155f2.jpg)
+![Yogi Rock2](https://photo20c.chenhua.net/photos/1990s/auto-957fb12f-389155f2.jpg)
 
 一帧 1997 年的航天影像：火星探路者任务中的旅居者号漫游车与「瑜伽石」（Yogi rock）的合影，源站著录记为 JPL 机器人项目的档案影像，拍摄于 1997 年 7 月，记录署名 NASA，公有领域。
 

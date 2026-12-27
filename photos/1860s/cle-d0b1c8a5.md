@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-d0b1c8a5-3ffd3b8c.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-d0b1c8a5-3ffd3b8c.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1996.336/1996.336_web.jpg
 image_sha256: 194a0846a2576676feed6464d58b8ad1f10bcd5619769ace84f5a041d6db05db
 image_width: 1175
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找马的动作：静止还是行进，人与马的配合是这类题材的技术难点——曝光时间内马不能大幅移动；再看背景是否有布景痕迹，那是棚拍时代的特征。
 ---
 
-![Man on a Horse](https://19century.chenhua.net/photos/1860s/cle-d0b1c8a5-3ffd3b8c.jpg)
+![Man on a Horse](https://photo19c.chenhua.net/photos/1860s/cle-d0b1c8a5-3ffd3b8c.jpg)
 
 一张约 1860 年代的摄影影像：一位骑在马上的男子。记录署名法国摄影家 Nadar（1820–1910），现藏克利夫兰艺术博物馆（编号 1996.336），以 CC0 开放。
 

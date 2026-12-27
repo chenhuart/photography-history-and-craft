@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://21century.chenhua.net/photos/2020s/auto-344c1abb-c0272527.jpg
+image: https://photo21c.chenhua.net/photos/2020s/auto-344c1abb-c0272527.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/James_Webb_Space_Telescope_Second_Primary_Mirror_Deployment_%28NHQ202201080010%29.jpg/960px-James_Webb_Space_Telescope_Second_Primary_Mirror_Deployment_%28NHQ202201080010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: c71e213222750c38ac1cd0deae91206a5ee390af5dad9bdf58e7b0ee6a8dc680
 image_width: 960
@@ -86,7 +86,7 @@ note: |-
   看这帧影像先找监控屏：一块屏幕连着 150 万公里外的一面镜子——工程的「手感」，是数据给的；手感，是工程师的「第六感」，数据是它的介质。手感是工程师的第六感，数据是它的介质与证据。
 ---
 
-![James Webb Space Telescope Second Prim](https://21century.chenhua.net/photos/2020s/auto-344c1abb-c0272527.jpg)
+![James Webb Space Telescope Second Prim](https://photo21c.chenhua.net/photos/2020s/auto-344c1abb-c0272527.jpg)
 
 一帧 2022 年 1 月的影像：韦布空间望远镜第二主镜翼展开期间，NASA 地面系统工程师 Carl Reis 在巴尔的摩任务运行中心监控进度，日期 2022 年 1 月 8 日周六，记录署名 Bill Ingalls，NASA 作品，公有领域。
 

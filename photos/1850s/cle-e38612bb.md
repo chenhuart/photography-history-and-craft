@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-e38612bb-061af3bd.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-e38612bb-061af3bd.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1990.33/1990.33_web.jpg
 image_sha256: 3adda7d780d40ff3cb2c144c6fefb85a645fbbd0767ecc4d05d182c966f567ae
 image_width: 750
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找桥的跨度与水面的关系：芬顿的镜头把「工程」拍进「自然」——桥是人的尺度，峡谷是时间的尺度，一帧里两个尺度对话。
 ---
 
-![The Miners' Bridge, on the Llugwy, North Wales](https://19century.chenhua.net/photos/1850s/cle-e38612bb-061af3bd.jpg)
+![The Miners' Bridge, on the Llugwy, North Wales](https://photo19c.chenhua.net/photos/1850s/cle-e38612bb-061af3bd.jpg)
 
 一张 1857 年的照片：题名「北威尔士卢格维河上的矿工桥」（The Miners’ Bridge, on the Llugwy, North Wales），画面主体是威尔士北部卢格维河上的一座桥。记录署名罗杰·芬顿（Roger Fenton，1819–1869），英国摄影师，现藏克利夫兰艺术博物馆，编号 1990.33，CC0 开放。
 

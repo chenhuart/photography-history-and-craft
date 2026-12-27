@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-b4531eee-d4af47f4.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-b4531eee-d4af47f4.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.6.z/2024.6.z_web.jpg
 image_sha256: 0ce8ac93c3af08e4653c37f4c7c05c5419b57e95f98592dfcdcc9bfd58af2618
 image_width: 900
@@ -76,7 +76,7 @@ note: |-
   看这张照片先找堡垒的城墙轮廓与周边地势，再看画面边缘有没有随行人员或营地痕迹——随军摄影师的记录常常顺带留下行军的一角。
 ---
 
-![Dakka Fort and Lalpura](https://19century.chenhua.net/photos/1870s/cle-b4531eee-d4af47f4.jpg)
+![Dakka Fort and Lalpura](https://photo19c.chenhua.net/photos/1870s/cle-b4531eee-d4af47f4.jpg)
 
 一张 1878 至 1880 年的蛋白印相照片，题名《Dakka Fort and Lalpura》，记录署名 John Burke，现藏克利夫兰艺术博物馆（馆藏编号 2024.6.z），CC0 1.0 开放。
 

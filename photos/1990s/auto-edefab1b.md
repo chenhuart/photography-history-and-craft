@@ -60,7 +60,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1990s/auto-edefab1b-e4d9c54f.jpg
+image: https://photo20c.chenhua.net/photos/1990s/auto-edefab1b-e4d9c54f.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Zarya_and_Unity_mated_in_Endeavour_cargo_bay.jpg/1920px-Zarya_and_Unity_mated_in_Endeavour_cargo_bay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 7f79ad51e991784daf9aa3bb4eb8ced2afbd084e794a2b046c59380eea1ce057
 image_width: 1600
@@ -77,7 +77,7 @@ note: |-
   补充：画面中两舱对接环咬合处近景，舱体表面工艺差异可见，背景为货舱内壁；帧出自 NASA 档案影像，摄于货舱内。
 ---
 
-![Zarya and Unity mated in Endeavour cargo bay](https://20century.chenhua.net/photos/1990s/auto-edefab1b-e4d9c54f.jpg)
+![Zarya and Unity mated in Endeavour cargo bay](https://photo20c.chenhua.net/photos/1990s/auto-edefab1b-e4d9c54f.jpg)
 
 一帧 1998 年 12 月的航天影像：俄罗斯制造的曙光号控制舱与美国制造的统一号连接舱在「奋进号」货舱内对接完成，距相机镜头仅数英尺，STS-88 任务，记录署名 NASA，公有领域。
 

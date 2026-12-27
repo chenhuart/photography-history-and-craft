@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-daf4bac5-a4358df9.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-daf4bac5-a4358df9.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Julijske_alpe_1900.jpg/960px-Julijske_alpe_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 126a1a7ba50a132e49093c3efc26465216509bfac6186bfec0a0d9ff0acb4727
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   看这张照片先找山脊线的层叠：近山与远山之间的空气透视就是风景的深度；再看有没有人——若无，则风景纯粹是风景。
 ---
 
-![Julijske alpe 1900](https://20century.chenhua.net/photos/1900s/auto-daf4bac5-a4358df9.jpg)
+![Julijske alpe 1900](https://photo20c.chenhua.net/photos/1900s/auto-daf4bac5-a4358df9.jpg)
 
 一张约 1900 年的纪实照片：朱利安阿尔卑斯山脉（Julijske Alpe）山景。记录作者不详，来源维基共享资源，公有领域；源站著录只有一句「julijske alpe」（朱利安阿尔卑斯），并附一处捷克收藏机构的链接。
 

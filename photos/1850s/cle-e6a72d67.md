@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-e6a72d67-4080d8c9.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-e6a72d67-4080d8c9.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1998.174/1998.174_web.jpg
 image_sha256: 3d99f7270e0a6f74c97ccfd88908a541651e5041ef1269b6299e6201e8c24457
 image_width: 662
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找烟斗与手的配合：持烟斗的姿势是否自然——如果是影室练习，破绽藏在肌肉记忆里；如果是真实肖像，气质藏在不刻意的从容里。
 ---
 
-![Artist (or Assistant) with Pipe](https://19century.chenhua.net/photos/1850s/cle-e6a72d67-4080d8c9.jpg)
+![Artist (or Assistant) with Pipe](https://photo19c.chenhua.net/photos/1850s/cle-e6a72d67-4080d8c9.jpg)
 
 一张约 1853 至 1857 年的照片：题名「持烟斗的艺术家（或助手）」（Artist, or Assistant, with Pipe），画面主体是一位持烟斗的人物，身份存疑——可能是艺术家，也可能是摄影师的助手。记录署名 Frank Chauvassaignes（法国摄影师），现藏克利夫兰艺术博物馆，编号 1998.174，CC0 开放。
 

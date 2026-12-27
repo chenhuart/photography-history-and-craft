@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-7cbe18f0-9ac71ab5.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-7cbe18f0-9ac71ab5.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2022.58.20/2022.58.20_web.jpg
 image_sha256: fe3c59efc092fe875054e91384cf096b241e9752133022d50c30652a868b58b7
 image_width: 717
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找塔身的收分：每一层为何比下一层窄；再看基座周围的附属建筑残迹——高塔不是孤立的存在，它是一座遗址群的顶点。
 ---
 
-![The Kootub Minar, Delhi](https://19century.chenhua.net/photos/1860s/cle-7cbe18f0-9ac71ab5.jpg)
+![The Kootub Minar, Delhi](https://photo19c.chenhua.net/photos/1860s/cle-7cbe18f0-9ac71ab5.jpg)
 
 一帧摄于 1865 至 1868 年间、并于 1869 至 1870 年出版的印度建筑照片：德里的库图卜高塔（The Kootub Minar, Delhi）。记录署名路易–泰奥菲尔·玛丽·卢梭（Louis-Théophile Marie Rousselet，1845–1929，法国人）。现藏克利夫兰艺术博物馆，馆藏编号 2022.58.20，以 CC0 开放。
 

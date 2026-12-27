@@ -69,7 +69,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-6409fc4a-0f29244f.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-6409fc4a-0f29244f.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/StateLibQld_1_203576_Shop_girls_applauding_RAAF_recruits_marching_along_Queen_Street%2C_Brisbane%2C_1940.jpg/960px-StateLibQld_1_203576_Shop_girls_applauding_RAAF_recruits_marching_along_Queen_Street%2C_Brisbane%2C_1940.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 7390876c0ad59332d6055278dce50f4843a004bf925ea46f80ce294d4b5512d7
 image_width: 960
@@ -87,7 +87,7 @@ note: |-
   看这张照片先看欢呼的位置：窗口里的人、篷顶上的人、街上的人——一条街的欢迎，就是一场全民动员的侧写。
 ---
 
-![StateLibQld 1 203576 Shop girls applau](https://20century.chenhua.net/photos/1940s/auto-6409fc4a-0f29244f.jpg)
+![StateLibQld 1 203576 Shop girls applau](https://photo20c.chenhua.net/photos/1940s/auto-6409fc4a-0f29244f.jpg)
 
 一张 1940 年的布里斯班纪实照片：昆士兰州女王街（Queen Street）上，商店里的女店员们向列队走过的澳大利亚皇家空军（RAAF）新兵欢呼；观众从楼房窗口探出身子，抛下彩带，沿街商店的遮阳篷上还坐着观礼的人群，篷面上印着「Drysdale & Ridgway Pty. Ltd.」的招牌。记录由昆士兰州立图书馆藏（来源署名 Queensland Newspapers Pty Ltd），经维基共享资源开放，公有领域。
 

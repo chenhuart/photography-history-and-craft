@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-bddc3ff8-9907b960.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-bddc3ff8-9907b960.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.7/2024.7_web.jpg
 image_sha256: 4a63dfd95372af43ca95b43b3dd2d64df2da6aa13b56060129015aa059fe17fb
 image_width: 669
@@ -76,7 +76,7 @@ note: |-
   看这张照片先看服饰细节——头巾、衣料与饰件往往提示身份与社区；再想拍照者与拍摄对象之间隔着怎样的权力关系，这是那个年代人类学影像绕不开的一层。
 ---
 
-![Jewish Woman in Algeria](https://19century.chenhua.net/photos/1870s/cle-bddc3ff8-9907b960.jpg)
+![Jewish Woman in Algeria](https://photo19c.chenhua.net/photos/1870s/cle-bddc3ff8-9907b960.jpg)
 
 一张约 1875 年的摄影影像，题名《Jewish Woman in Algeria》（阿尔及利亚的犹太妇女），作者为瑞士摄影家让·盖泽尔（Jean Geiser，1848–1923，长期活跃于阿尔及利亚）；来源为克利夫兰艺术博物馆（馆藏编号 2024.7），CC0 1.0 开放。
 

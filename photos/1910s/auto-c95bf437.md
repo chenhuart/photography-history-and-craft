@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-c95bf437-0573c503.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-c95bf437-0573c503.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Blanche_Scott_in_biplane_over_Dominguez_Field_at_the_Air_Meet_1912_CHS-11726.jpg/960px-Blanche_Scott_in_biplane_over_Dominguez_Field_at_the_Air_Meet_1912_CHS-11726.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: d1df1b3e8c16a2f77f985d445dd2e5aa9927e3caa6b18be78555327311359557
 image_width: 960
@@ -88,7 +88,7 @@ note: |-
   来源为维基共享资源，公有领域。看这张照片先注意剪影效果：飞机在多云天空的逆光下成为黑色轮廓，这种处理让照片有了海报感——女飞行员的形象被光线放大成一种时代象征，而非单纯的技术记录。
 ---
 
-![Blanche Scott in biplane over Domingue](https://20century.chenhua.net/photos/1910s/auto-c95bf437-0573c503.jpg)
+![Blanche Scott in biplane over Domingue](https://photo20c.chenhua.net/photos/1910s/auto-c95bf437-0573c503.jpg)
 
 一张约 1912 年的照片：女飞行员 Blanche Stuart Scott 驾驶寇蒂斯双翼机飞过多明格斯飞行场。记录未署作者，经维基共享资源开放，公有领域；源站著录：飞机居中朝镜头爬升，逆光呈剪影，右侧看台大量观众观看这位美国首位女飞行员。
 

@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-2a91bb0a-292dd05b.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-2a91bb0a-292dd05b.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Tableau%2C_men%2C_jesting%2C_beach%2C_bathing_suit%2C_summer_Fortepan_16754.jpg/960px-Tableau%2C_men%2C_jesting%2C_beach%2C_bathing_suit%2C_summer_Fortepan_16754.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: b486172d52f47940014502bd8e1a0728f378b5ac7e3e78e5549b602faf69d3b2
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   来源为维基共享资源，公有领域。看这张照片先注意泳装的形制：1920 年代的男式泳装仍以连体与短裤为主，照片里的服饰细节是判断年代与场合的直观线索——海滩在 1920 年已是新兴的大众休闲空间；注意人物互动的姿态，那是夏日嬉闹的自然记录。
 ---
 
-![Tableau, men, jesting, beach, bathing suit, summer Fortepan 16754](https://20century.chenhua.net/photos/1920s/auto-2a91bb0a-292dd05b.jpg)
+![Tableau, men, jesting, beach, bathing suit, summer Fortepan 16754](https://photo20c.chenhua.net/photos/1920s/auto-2a91bb0a-292dd05b.jpg)
 
 一张约 1920 年的照片：夏日海滩，几位男子穿泳装嬉闹的场景。记录未署作者，出自匈牙利 Fotopán 图像档案（编号 16754），经维基共享资源开放，公有领域；源站标签为：场景、男子、戏耍、海滩、泳装、夏天。
 

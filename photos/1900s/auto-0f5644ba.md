@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-0f5644ba-5283dd04.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-0f5644ba-5283dd04.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Photograph%2C_Sarah_Bernhardt_as_the_Duke_of_Reichstadt_%28later_King_of_Rome%29%2C_ca._1900_%28CH_18397285%29_%28cropped%29.jpg/960px-Photograph%2C_Sarah_Bernhardt_as_the_Duke_of_Reichstadt_%28later_King_of_Rome%29%2C_ca._1900_%28CH_18397285%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: ccfb47c1256ecee033ff530ce0e73859a43e136938900314ee33b8d30024d59c
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先注意军装的细节与握鞭的姿态：全身立像是舞台照的规约姿势——角色与演员在照片里重合；这张照片的价值，是把一个舞台瞬间变成了可流传的图像。
 ---
 
-![Photograph, Sarah Bernhardt as the Duk](https://20century.chenhua.net/photos/1900s/auto-0f5644ba-5283dd04.jpg)
+![Photograph, Sarah Bernhardt as the Duk](https://photo20c.chenhua.net/photos/1900s/auto-0f5644ba-5283dd04.jpg)
 
 一张约 1900 年的照片：「Sarah Bernhardt as the Duke of Reichstadt」——莎拉·伯恩哈特饰演莱希施塔特公爵。记录署名艾梅·杜蒙（Aimé Dupont），经维基共享资源开放，公有领域；源站著录写明这是一张全身竖幅肖像：女演员侧身向左，身着军装，背后握着一根鞭子。
 

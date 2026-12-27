@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-1210bfd8-e6aee274.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-1210bfd8-e6aee274.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.80/2024.80_web.jpg
 image_sha256: fd7aca35cc4964b6932f63ce1dbb3d2a90709321b690ceea08f48825961ad156
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先排座次：君主在哪、皇子与朝臣如何分列——十九世纪的王室合影，位置就是权力图；再看衣料与饰件的影调，那是工作室布光与工艺共同的结果。
 ---
 
-![Maharaja Ranbir Singh of Jammu and Kashmir with Sons and Courtiers](https://19century.chenhua.net/photos/1870s/cle-1210bfd8-e6aee274.jpg)
+![Maharaja Ranbir Singh of Jammu and Kashmir with Sons and Courtiers](https://photo19c.chenhua.net/photos/1870s/cle-1210bfd8-e6aee274.jpg)
 
 一张 1870 年代的纪实照片：「Maharaja Ranbir Singh of Jammu and Kashmir with Sons and Courtiers」——查谟与克什米尔大君朗比尔·辛格与皇子、朝臣的合影。记录署名 Bourne & Shepherd（英国，活跃于印度，1868 年起），来源克利夫兰艺术博物馆，馆藏编号 2024.80，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
 

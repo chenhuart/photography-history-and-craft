@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-1c5aefb5-718f4198.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-1c5aefb5-718f4198.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2017.8/2017.8_web.jpg
 image_sha256: a3f17c02ac82fab4d59bf34ffbef59373bcdbbe8ffaa4e816b2d9718c7057201
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这对肖像先比两张脸：两人的光位与背景是否一致、视线是否交汇——成对肖像的看点在「对」：并列本身就是关系；再看饰物与衣领，那是人物身份仅有的线索。
 ---
 
-![Untitled (Pair of Portraits)](https://19century.chenhua.net/photos/1870s/cle-1c5aefb5-718f4198.jpg)
+![Untitled (Pair of Portraits)](https://photo19c.chenhua.net/photos/1870s/cle-1c5aefb5-718f4198.jpg)
 
 一张 1879 年的纪实照片：「Untitled (Pair of Portraits)」——一对未题名的肖像。记录署名 Etienne Carjat（法国，1828–1906），来源克利夫兰艺术博物馆，馆藏编号 2017.8，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
 

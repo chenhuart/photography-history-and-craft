@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-f9c5c3c6-b47aa103.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-f9c5c3c6-b47aa103.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Chinatown_after_San_Francisco_Earthquake_1906.jpg/960px-Chinatown_after_San_Francisco_Earthquake_1906.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 9eb653d925f52d98e57a9cd8e86a91e29269619f1f00e769bba69de6afe34a0c
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   看这张照片先找砖柱与床架：居住空间的残骸就是灾难的证词；再看废墟的层次——瓦砾的厚度暗示建筑的高度。
 ---
 
-![Chinatown after San Francisco Earthqua](https://20century.chenhua.net/photos/1900s/auto-f9c5c3c6-b47aa103.jpg)
+![Chinatown after San Francisco Earthqua](https://photo20c.chenhua.net/photos/1900s/auto-f9c5c3c6-b47aa103.jpg)
 
 一张 1906 年的纪实照片：旧金山大地震后的唐人街。记录署名 Edith Irvine，来源维基共享资源，公有领域；源站著录完整记录了画面：画面左右两侧立着床架与几段砖柱，四周是倒塌房屋的废墟与瓦砾，右侧有一座被毁的大建筑。
 

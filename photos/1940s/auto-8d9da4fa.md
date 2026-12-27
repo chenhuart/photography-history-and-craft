@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-8d9da4fa-aba69c95.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-8d9da4fa-aba69c95.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/London_V2_Frissell2.jpg/960px-London_V2_Frissell2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 389cd059e66722dcdf4d9b364f7159a7e10337954f5f9fdc43ca8500516e603c
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这张照片先看人物与旗帜：女孩在废墟中的位置、国旗的朝向——一张照片把恐惧与坚持同时拍了下来。
 ---
 
-![London V2 Frissell2](https://20century.chenhua.net/photos/1940s/auto-8d9da4fa-aba69c95.jpg)
+![London V2 Frissell2](https://photo20c.chenhua.net/photos/1940s/auto-8d9da4fa-aba69c95.jpg)
 
 一张 1945 年 1 月的伦敦纪实照片：巴特西（Battersea）V-2 火箭袭击现场，一名女孩站在废墟之间，头顶飘着英国国旗。源站著录写明，这对应 1945 年 1 月 27 日伦敦巴特西的 V-2 火箭轰炸：17 人丧生，20 栋房屋被毁，数十栋受损。记录署名托尼·弗里塞尔（Toni Frissell），影像由美国国会图书馆版画与摄影部藏（数字编号 cph.3g04327），经维基共享资源开放，公有领域。
 

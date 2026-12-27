@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1880s/auto-ee0d5151-877fa4fb.jpg
+image: https://photo19c.chenhua.net/photos/1880s/auto-ee0d5151-877fa4fb.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Edmond_H%C3%A9bert_Reutlinger_BNF_Gallica.jpg/960px-Edmond_H%C3%A9bert_Reutlinger_BNF_Gallica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: b24dc51d14dc6bab7301f16d163e4f5bbda77ee6e7549a7d85930a3851d99eed
 image_width: 956
@@ -80,7 +80,7 @@ note: |-
   看这张照片先看人物的学者姿态——书桌、书籍或手稿往往入镜；再想肖像的用途：它既是个人记录，也是学科史的图像证据。
 ---
 
-![Edmond Hébert Reutlinger BNF Gallica](https://19century.chenhua.net/photos/1880s/auto-ee0d5151-877fa4fb.jpg)
+![Edmond Hébert Reutlinger BNF Gallica](https://photo19c.chenhua.net/photos/1880s/auto-ee0d5151-877fa4fb.jpg)
 
 一张约 1880 年的摄影影像：地质学家与古生物学家埃德蒙·埃贝尔（Edmond Hébert，1812–1890）的肖像，记录者查尔斯·罗特林热（Charles Reutlinger），藏于法国国家图书馆（BnF Gallica）；来源维基共享资源，公有领域。
 

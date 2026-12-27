@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-77dcb5ad-171c4ae7.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-77dcb5ad-171c4ae7.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2001.148/2001.148_web.jpg
 image_sha256: 5c0333a9ef1510cd375b2aa9a4a016e3f5ff8961bf7ec1a099eeb78a41bbcc92
 image_width: 1197
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找喷泉的拱与水的轨迹：建筑几何与水的无序在一帧里共存，这是喷泉题材永远的看点；再看远景——1854 年的城市天际线里有什么。
 ---
 
-![Fountaine de la Sophie, Constantinople](https://19century.chenhua.net/photos/1850s/cle-77dcb5ad-171c4ae7.jpg)
+![Fountaine de la Sophie, Constantinople](https://photo19c.chenhua.net/photos/1850s/cle-77dcb5ad-171c4ae7.jpg)
 
 一张约 1854 年的照片：题名「索菲喷泉，君士坦丁堡」（Fountaine de la Sophie, Constantinople），画面主体是伊斯坦布尔的一座喷泉。记录署名欧内斯特·德·卡兰扎（Ernest de Caranza，1837–1863），法国摄影师，现藏克利夫兰艺术博物馆，编号 2001.148，CC0 开放。
 

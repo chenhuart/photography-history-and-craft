@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-52b9df46-358ae700.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-52b9df46-358ae700.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.6.c/2024.6.c_web.jpg
 image_sha256: 3e980558163950bdd616e85f0187acb7d2b83d7c2f694c1318b90e8cfd614e5e
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找中心：罗伯茨的位置与周围幕僚的环形关系——军事群像的看点是秩序的构图；再看军衔标识与配饰，那是判断人物的唯一依据，不要替他们编名字。
 ---
 
-![General Roberts and Staff](https://19century.chenhua.net/photos/1870s/cle-52b9df46-358ae700.jpg)
+![General Roberts and Staff](https://photo19c.chenhua.net/photos/1870s/cle-52b9df46-358ae700.jpg)
 
 一张 1878–80 年间的蛋白印相照片：「罗伯茨将军与幕僚」。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号 2024.6.c，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 

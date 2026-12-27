@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://21century.chenhua.net/photos/2000s/auto-6bea2f0e-592ccc18.jpg
+image: https://photo21c.chenhua.net/photos/2000s/auto-6bea2f0e-592ccc18.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Blue_Marble_Eastern_Hemisphere.jpg/960px-Blue_Marble_Eastern_Hemisphere.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: eeec8f296a71983e2694d051e806963420b33d97ee9a6fa315a93a0d58d65a5b
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   看这帧影像先找印度洋与澳洲的边界：海洋在合成图里是「均质」的，陆地才是有纹理的——数据图像的第一印象。
 ---
 
-![Blue Marble Eastern Hemisphere](https://21century.chenhua.net/photos/2000s/auto-6bea2f0e-592ccc18.jpg)
+![Blue Marble Eastern Hemisphere](https://photo21c.chenhua.net/photos/2000s/auto-6bea2f0e-592ccc18.jpg)
 
 一帧 2007 年的影像：「蓝色弹珠」东半球版，源站著录写明由 Terra 与 Aqua 卫星的 MODIS 仪器、国防气象卫星计划、奋进号航天飞机与 Radarsat 南极测绘项目等数据合成，由科学家与可视化人员合作完成，日期 2007 年 10 月 2 日，记录署名 Reto Stöckli/NASA，公有领域。
 

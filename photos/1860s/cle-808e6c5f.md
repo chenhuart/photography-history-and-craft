@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-808e6c5f-fd95495b.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-808e6c5f-fd95495b.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1993.26/1993.26_web.jpg
 image_sha256: f92d8853585fd5fb32ea938a95703b7e1b226598214e95ae6070a0f3e998c68f
 image_width: 750
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找烟囱与厂房的体量关系：工业建筑的高度如何改变天际线；再看建筑周边——磨坊从来不只是厂房，它围绕着一整套劳工与运输的生活。
 ---
 
-![Holy Street Mill](https://19century.chenhua.net/photos/1860s/cle-808e6c5f-fd95495b.jpg)
+![Holy Street Mill](https://photo19c.chenhua.net/photos/1860s/cle-808e6c5f-fd95495b.jpg)
 
 一帧约摄于 1860 年代末的工业题材照片：霍利街磨坊（Holy Street Mill）。记录署名弗朗西斯·贝德福德（Francis Bedford，1816–1894，英国人）——英国最早的旅行摄影师之一，以阿尔卑斯与近东影像著称，也大量拍摄英国工业与考古遗址。现藏克利夫兰艺术博物馆，馆藏编号 1993.26，以 CC0 开放。
 

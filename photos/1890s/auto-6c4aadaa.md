@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-6c4aadaa-4a766520.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-6c4aadaa-4a766520.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Comparative_dimensions_of_the_Earth_and_Moon.jpg/960px-Comparative_dimensions_of_the_Earth_and_Moon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: ea5f842612c1711b07f9c4762d905e80f2524e076a3350546577e38558e653c6
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   看这张幻灯先找两个天体的圆与比例：地月直径的实际比例在图上如何呈现；再看手写标注的笔迹与内容——那是科普的「数据层」；最后找胶带遮住的原始标题，它被盖住的部分恰恰是这张幻灯的「身份证」。
 ---
 
-![Comparative dimensions of the Earth an](https://19century.chenhua.net/photos/1890s/auto-6c4aadaa-4a766520.jpg)
+![Comparative dimensions of the Earth an](https://photo19c.chenhua.net/photos/1890s/auto-6c4aadaa-4a766520.jpg)
 
 一张约 1890 年的玻璃幻灯正片：地球与月球的尺寸对比图。记录出自新西兰气象学家克莱门特·林德利·拉格（Clement Lindley Wragge）的藏品，藏奥克兰战争纪念博物馆（Auckland War Memorial Museum），经维基共享资源开放，公有领域。源站著录描述：左为地球、右为月球的尺寸对比；图周贴有胶带，上手写标注地月直径对比与日地月「相对水的密度」；胶带遮住了玻璃板上原题「Comparative dimensions of the Earth and Moon」。
 

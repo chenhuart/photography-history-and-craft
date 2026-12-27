@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-e5d52cbe-5144efc9.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-e5d52cbe-5144efc9.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Lone_mounted_cowboy_on_the_Santa_Margarita_cattle_ranch%2C_San_Diego_County_%28CHS-2359%29.jpg/960px-Lone_mounted_cowboy_on_the_Santa_Margarita_cattle_ranch%2C_San_Diego_County_%28CHS-2359%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: b301ce6be7d7874f125ead1bd98fac0343173b6e68cfafe759f1ed1184285922
 image_width: 960
@@ -90,7 +90,7 @@ note: |-
   看这张照片先量空间的空旷：没有建筑、没有围栏的画面就是牧场本身；再看牛仔的站位——独处的劳动者是牧场影像的常见主角。
 ---
 
-![Lone mounted cowboy on the Santa Marga](https://20century.chenhua.net/photos/1900s/auto-e5d52cbe-5144efc9.jpg)
+![Lone mounted cowboy on the Santa Marga](https://photo20c.chenhua.net/photos/1900s/auto-e5d52cbe-5144efc9.jpg)
 
 一张约 1900 年的纪实照片：圣地亚哥县圣玛格丽塔牧场（Santa Margarita cattle ranch）上一名独自骑马的牛仔。记录作者不详，来源维基共享资源，公有领域，编号 CHS-2359；源站著录完整记录了画面：牛仔独自立于开阔的牧场，远处是起伏的丘陵与零散的树丛。
 

@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1880s/cle-5594bb4b-4db6c2ed.jpg
+image: https://photo19c.chenhua.net/photos/1880s/cle-5594bb4b-4db6c2ed.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2023.121.20/2023.121.20_web.jpg
 image_sha256: 61c2b39baf3815de76d10983b098c5fabc52569b217f182c6563de5105db5893
 image_width: 642
@@ -70,7 +70,7 @@ note: |-
   一张相片的正背两面分别承接不同订单——军官单像与家庭合影并置，直观呈现工作室的生产模式：同一张纸、同一批顾客群、不同的拍摄需求。这类「双面载像」的册页在 1880 年代印度极常见，既是相册也是样册；霍尔茨一家的影像另在同页背面另载一帧，军官与家庭的组合说明顾客以驻地欧裔社群为主。看这张照片先把正背两帧当作两个独立故事：上校的军装与霍尔茨一家的便装，两种身份在同一张纸上互为对照。上校的军装与一家的便装同页互为对照——驻地社群的完整切片。
 ---
 
-![Captain H.S. Rawhinson (recto); Mr. Robert Holtz and Family (verso)](https://19century.chenhua.net/photos/1880s/cle-5594bb4b-4db6c2ed.jpg)
+![Captain H.S. Rawhinson (recto); Mr. Robert Holtz and Family (verso)](https://photo19c.chenhua.net/photos/1880s/cle-5594bb4b-4db6c2ed.jpg)
 
 一张约 1882 至 1887 年间的多帧拼页相片：正面为劳金森上校（Captain H.S. Rawhinson）肖像，背面为霍尔茨先生（Mr. Robert Holtz）及其家人的合影。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.20），CC0 开放。
 

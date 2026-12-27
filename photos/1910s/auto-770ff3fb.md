@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-770ff3fb-08190920.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-770ff3fb-08190920.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/The_Shipbuilding_Industry_in_Britain%2C_1914-1918_Q20115.jpg/960px-The_Shipbuilding_Industry_in_Britain%2C_1914-1918_Q20115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: b2b32b4c4fe861d91442707ca3838af8ed9414c1a2c12fde21590e25d1bbcc6c
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   来源为帝国战争博物馆藏 Horace Nicholls 战时摄影档案（编号 Q 20115），公有领域。看这张照片先找船台坡道上的船体与下方的支撑墩：拆墩与下水只差一步，工人围着船底的忙碌，就是一场战争把民用工业整体改造成军火工业的直接显影。
 ---
 
-![The Shipbuilding Industry in Britain, 1914-1918 Q20115](https://20century.chenhua.net/photos/1910s/auto-770ff3fb-08190920.jpg)
+![The Shipbuilding Industry in Britain, 1914-1918 Q20115](https://photo20c.chenhua.net/photos/1910s/auto-770ff3fb-08190920.jpg)
 
 一张 1914 至 1918 年间的纪实照片：英国桑德兰船厂，工人拆除船台支撑墩，为一艘标准型货船的下水做准备。记录署名战时官方摄影师 Horace Nicholls，藏帝国战争博物馆，公有领域。
 

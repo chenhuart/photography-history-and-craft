@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-d5c40d3a-1eeada89.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-d5c40d3a-1eeada89.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Bathing_suit%2C_bathing%2C_river%2C_pier%2C_deck_chair%2C_shore%2C_lake%2C_water_surface%2C_summer_Fortepan_18212.jpg/960px-Bathing_suit%2C_bathing%2C_river%2C_pier%2C_deck_chair%2C_shore%2C_lake%2C_water_surface%2C_summer_Fortepan_18212.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 1594f0237b9ef299d397bc8cc2ef73949148e456500992740d20cbd1b03fe465
 image_width: 960
@@ -87,7 +87,7 @@ note: |-
   看这张照片先找码头与躺椅的位置——水的用法决定了岸的形状，也决定了度假的节奏；无名者的夏天，比名人的旅行更接近时代。
 ---
 
-![Bathing suit, bathing, river, pier, de](https://20century.chenhua.net/photos/1920s/auto-d5c40d3a-1eeada89.jpg)
+![Bathing suit, bathing, river, pier, de](https://photo20c.chenhua.net/photos/1920s/auto-d5c40d3a-1eeada89.jpg)
 
 一张 1920 年的湖滨纪实照片：泳装、戏水、码头、躺椅、湖岸与水面，夏季题材。影像出自匈牙利 Fortepong 开放图片库（编号 18212），源站以标签记录要素——bathing suit、bathing、river、pier、deck chair、shore、lake、water surface、summer，记录未署名作者，经维基共享资源开放，公有领域。
 

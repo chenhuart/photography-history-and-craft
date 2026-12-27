@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-83ff94f5-52625751.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-83ff94f5-52625751.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/0a/Slavic_coal_miner_in_Pittsburgh_district%2C_1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: 15a60868049568c57a0e2e5798519241a6cb3af7f551fc30179e5498a49f0df8
 image_width: 619
@@ -80,7 +80,7 @@ note: |-
   来源为维基共享资源，公有领域。看这张照片先注意矿尘之下人物的脸与手：海因的镜头不回避疲惫——他不是为美学拍摄，而是为社会证据拍摄；这张面孔的重量来自它背后的立法史，也来自拍摄者与被摄者之间那种克制的尊重。
 ---
 
-![Slavic coal miner in Pittsburgh distri](https://20century.chenhua.net/photos/1910s/auto-83ff94f5-52625751.jpg)
+![Slavic coal miner in Pittsburgh distri](https://photo20c.chenhua.net/photos/1910s/auto-83ff94f5-52625751.jpg)
 
 一张 1910 年的纪实照片：匹兹堡矿区的一位斯拉夫族矿工。记录署名刘易斯·海因（Lewis Hine），藏纽约公共图书馆数位典藏，经维基共享资源开放，公有领域。
 

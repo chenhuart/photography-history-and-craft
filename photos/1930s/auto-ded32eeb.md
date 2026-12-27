@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-ded32eeb-e79fa37c.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-ded32eeb-e79fa37c.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Grand_Rapids_Airport_hangar%2C_1930.jpg/960px-Grand_Rapids_Airport_hangar%2C_1930.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: f4c6b123b1f782c4f8be67d1ef750e6a6fc22152ec7609789c995e04ec7681d3
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   1930 年美国地方机场多由私人或市政运营，大急流城机场是密歇根西部的航空节点；机库外两辆汽车的细节提供了地面交通的语境，公共图书馆收藏使其成为地方档案。看这张照片先找机库与汽车的尺度关系——早期机场的日常；一张照片里的机库，是地方航空史的起点，汽车是它的地面伙伴。
 ---
 
-![Grand Rapids Airport hangar, 1930](https://20century.chenhua.net/photos/1930s/auto-ded32eeb-e79fa37c.jpg)
+![Grand Rapids Airport hangar, 1930](https://photo20c.chenhua.net/photos/1930s/auto-ded32eeb-e79fa37c.jpg)
 
 一张 1930 年的美国纪实照片：大急流城机场（Grand Rapids Airport）机库，显示机库外停着两辆汽车。摄影出自 Murch S. Morris；影像出自大急流城公共图书馆（Grand Rapids Public Library）。经维基共享资源开放，公有领域。
 

@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-fa4d1be1-23ce0a14.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-fa4d1be1-23ce0a14.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Wright_Brothers%27_1903_Aeroplane_Kitty_Hawk_in_First_Flight_-_NARA_-_7580929.jpg/960px-Wright_Brothers%27_1903_Aeroplane_Kitty_Hawk_in_First_Flight_-_NARA_-_7580929.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 44d167fc4cfd85097438fc73a8a34330516d82ca6c986402501f95a7d1670a0e
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   来源为美国国家档案馆藏品，公有领域。看这张照片先注意其复制特征：画面中的飞机与人物姿态是历史影像的再现，而非现场拍摄——一张翻拍照的档案化，本身就是『历史成为历史』的过程；注意照片的颗粒与清晰度，那是早期复制工艺的局限。
 ---
 
-![Wright Brothers' 1903 Aeroplane Kitty Hawk in First Flight](https://20century.chenhua.net/photos/1910s/auto-fa4d1be1-23ce0a14.jpg)
+![Wright Brothers' 1903 Aeroplane Kitty Hawk in First Flight](https://photo20c.chenhua.net/photos/1910s/auto-fa4d1be1-23ce0a14.jpg)
 
 一张约 1917 至 1918 年的档案照片：莱特兄弟 1903 年『基蒂霍克』飞机首次飞行场景的复制影像——Orville Wright 操纵、Wilbur Wright 立于右侧（首飞 12 秒）。记录署名 John T. Daniels，藏美国国家档案馆（编号 NARA 7580929），公有领域；源站著录为原始说明的翻录。
 

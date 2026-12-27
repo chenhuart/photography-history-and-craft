@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-aa318af9-3757fd19.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-aa318af9-3757fd19.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Children_on_playground_at_Ninth_and_O%27Fallon_Streets.jpg/960px-Children_on_playground_at_Ninth_and_O%27Fallon_Streets.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: bdcbd434dc0533ebb9c7ec49ea5518782449f5912997dea386c63fa03f7fbaba
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   世纪之交的城市正在为儿童建立专门的游玩空间——游乐场是城市化与公共卫生观念的产物。 tetherball（绕杆球）是当时流行的校园与社区游戏。看这张照片先找前景的女孩群与后面的男孩区——性别与游戏的分区本身就是一份社会记录；再想背景公寓楼与游乐场的关系，那是城市居住密度与公共空间的对话。游乐场影像是城市史的年轻门类：世纪之交的市政改革开始为儿童设立专门空间， tetherball 这类游戏的流行正对应着学校与社区场地的普及。照片里的公寓楼背景提醒我们，这是高密度城市里的稀缺绿地。
 ---
 
-![Children on playground at Ninth and O'](https://20century.chenhua.net/photos/1900s/auto-aa318af9-3757fd19.jpg)
+![Children on playground at Ninth and O'](https://photo20c.chenhua.net/photos/1900s/auto-aa318af9-3757fd19.jpg)
 
 一张约 1900 年的黑白纪实照片：第九街与 O’Fallon 街交口的儿童游乐场。源站著录交代了构图：横构图，前景一群女孩围着 a tetherball 柱，后面的水泥地上男孩们在玩，背景是两层的砖砌公寓楼。记录署名作者不详，经维基共享资源开放，公有领域。
 

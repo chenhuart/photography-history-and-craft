@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://20century.chenhua.net/photos/1900s/cle-cb871d41-9812fcc1.jpg
+image: https://photo20c.chenhua.net/photos/1900s/cle-cb871d41-9812fcc1.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1985.114/1985.114_web.jpg
 image_sha256: ef5ac57ffb65c0a46f0bff3993a0bd3aaa3da24e88a3a63857710cc514ba9a36
 image_width: 721
@@ -68,6 +68,6 @@ note: |-
   一张 1904 年拍摄的纪实照片：法国凡尔赛的「凯旋法国喷泉」，记录的是这座宫殿花园中的一处雕塑景观。作者为欧仁·阿杰特，法国纪实摄影的先驱，从 1898 年起系统拍摄巴黎及周边地区的建筑、花园与雕塑，为艺术家与机构提供图像档案；这张照片现藏克利夫兰艺术博物馆，馆藏编号 1985.114，以 CC0 开放。阿杰特的工作方法是把古迹当作研究对象逐件记录——正面、细节、不同角度——这些照片后来成为 20 世纪摄影艺术的重要源头，被许多现代摄影师奉为先驱。凡尔赛喷泉是宫殿轴线上的雕塑景观，承载着路易十四时代的王权象征。看这张照片先看喷泉雕塑与花园几何秩序的关系——凡尔赛的园林是人工秩序的舞台，雕塑立在轴线与对称之中，阿杰特记录的正是这种被精心安排过的景观。
 ---
 
-![Versailles, Fountain of Triumphant France](https://20century.chenhua.net/photos/1900s/cle-cb871d41-9812fcc1.jpg)
+![Versailles, Fountain of Triumphant France](https://photo20c.chenhua.net/photos/1900s/cle-cb871d41-9812fcc1.jpg)
 
 一张 1904 年拍摄的纪实照片：法国凡尔赛的「凯旋法国喷泉」，记录的是这座宫殿花园中的一处雕塑景观。作者为欧仁·阿杰特，法国纪实摄影的先驱，从 1898 年起系统拍摄巴黎及周边地区的建筑、花园与雕塑，为艺术家与机构提供图像档案；这张照片现藏克利夫兰艺术博物馆，馆藏编号 1985.114，以 CC0 开放。阿杰特的工作方法是把古迹当作研究对象逐件记录——正面、细节、不同角度——这些照片后来成为 20 世纪摄影艺术的重要源头，被许多现代摄影师奉为先驱。凡尔赛喷泉是宫殿轴线上的雕塑景观，承载着路易十四时代的王权象征。看这张照片先看喷泉雕塑与花园几何秩序的关系——凡尔赛的园林是人工秩序的舞台，雕塑立在轴线与对称之中，阿杰特记录的正是这种被精心安排过的景观。

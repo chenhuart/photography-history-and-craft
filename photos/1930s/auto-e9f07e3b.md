@@ -64,7 +64,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1930s/auto-e9f07e3b-242edaa3.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-e9f07e3b-242edaa3.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Boulder_Dam%2C_detail_of_panel_construction_in_overflow_weir_of_Nevada_spillway_-_NARA_-_293899.jpg/1920px-Boulder_Dam%2C_detail_of_panel_construction_in_overflow_weir_of_Nevada_spillway_-_NARA_-_293899.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 12148bfa02d6bc14226cc834cba79dba51c44825b8cc7c3f05a876a74237b436
 image_width: 1600
@@ -84,7 +84,7 @@ note: |-
   看这张照片先找分块的面板纹理——施工缝的几何；一张照片里的细节，是混凝土时代巨构的微观史，也是工程师的日记。
 ---
 
-![Boulder Dam, detail of panel construction in overflow weir of Nevada spillway - NARA - 293899](https://20century.chenhua.net/photos/1930s/auto-e9f07e3b-242edaa3.jpg)
+![Boulder Dam, detail of panel construction in overflow weir of Nevada spillway - NARA - 293899](https://photo20c.chenhua.net/photos/1930s/auto-e9f07e3b-242edaa3.jpg)
 
 一张 1930 年代的施工纪实照片：胡佛水坝（当时称 Boulder Dam）内华达溢洪道溢流坝的分块施工细节（detail of panel construction in overflow weir）。影像出自美国国家档案馆（编号 NARA 293899），属记录水坝建设相册系列的第二卷。记录未详署名，经维基共享资源开放，公有领域。
 

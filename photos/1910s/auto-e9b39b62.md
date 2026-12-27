@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-e9b39b62-34a541e4.png
+image: https://photo20c.chenhua.net/photos/1910s/auto-e9b39b62-34a541e4.png
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Zeppelin_Spitzbergen_1910.png/960px-Zeppelin_Spitzbergen_1910.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 4d5aba9eaf2e24f7484a6019da4985d7ba6336a24dcf3cf84eddef9b8cc520c6
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   来源为维基共享资源，公有领域。看这张照片先注意三色印刷的网点痕迹：红绿蓝三色分版叠印出彩色，颗粒感与色偏是工艺特征——照片拍的是北极，但印刷工艺本身也是 1910 年科技水平的一部分；注意人物在舱内的位置，那是飞艇旅行的内部视角。
 ---
 
-![Zeppelin Spitzbergen 1910](https://20century.chenhua.net/photos/1910s/auto-e9b39b62-34a541e4.png)
+![Zeppelin Spitzbergen 1910](https://photo20c.chenhua.net/photos/1910s/auto-e9b39b62-34a541e4.png)
 
 一张 1910 年的三色照片：齐柏林伯爵在斯匹次卑尔根（北极斯瓦尔巴）探险中的影像。记录署名 Adolf Miethe（1862–1927），刊于《Mit Zeppelin nach Spitzbergen》一书（Miethe 与 Hugo Hergesell 著），为三色分版印刷照片，经维基共享资源开放，公有领域。
 

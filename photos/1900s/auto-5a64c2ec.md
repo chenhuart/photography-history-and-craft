@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-5a64c2ec-7867bc95.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-5a64c2ec-7867bc95.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Small_outboard_flat_boat_at_Bill_Williams_Fork_in_the_Colorado_River%2C_ca.1900_%28CHS-3430%29.jpg/960px-Small_outboard_flat_boat_at_Bill_Williams_Fork_in_the_Colorado_River%2C_ca.1900_%28CHS-3430%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 142e63a5774e335bf44c593f49eeeecea60bf868b57fa6f283b2d7c100a797cb
 image_width: 960
@@ -88,7 +88,7 @@ note: |-
   看这张照片先找船与岸的系泊方式：一根绳、一块石——在没有码头的河段，这就是全部的基础设施。
 ---
 
-![Small outboard flat boat at Bill Willi](https://20century.chenhua.net/photos/1900s/auto-5a64c2ec-7867bc95.jpg)
+![Small outboard flat boat at Bill Willi](https://photo20c.chenhua.net/photos/1900s/auto-5a64c2ec-7867bc95.jpg)
 
 一张约 1900 年的黑白纪实照片：科罗拉多河比尔·威廉斯支流（Bill Williams Fork）河口的一艘外挂机平底船，编号 CHS-3430。记录署名 C. C. Pierce，公有领域。源站著录写道：平底船系泊于岸，一端以绳结系于岩石；画面中央是船与岸边的人物。
 

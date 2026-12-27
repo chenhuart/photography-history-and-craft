@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-502fffaa-6246a84f.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-502fffaa-6246a84f.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/London_Blitz_9_September_1940.jpg/960px-London_Blitz_9_September_1940.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 44f4cd583032db5f465058aa30eb555b56ee725c28c2dccbd28a7c49564ada17
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这张照片先找倾覆的角度：公交车靠上住宅墙的姿态、周围屋舍的损毁——一辆空车的位置，就是一枚炸弹落点的坐标，日常之物最说明轰炸深度——日常之物被毁，最能说明轰炸的深度。
 ---
 
-![London Blitz 9 September 1940](https://20century.chenhua.net/photos/1940s/auto-502fffaa-6246a84f.jpg)
+![London Blitz 9 September 1940](https://photo20c.chenhua.net/photos/1940s/auto-502fffaa-6246a84f.jpg)
 
 一张 1940 年 9 月 9 日的伦敦纪实照片：不列颠空战初期，一辆被炸倾覆的空公交车斜靠在伦敦莫宁顿新月（Mornington Crescent）哈灵顿广场（Harrington Square）的一排联排住宅墙边。记录署名 H. F. Davis，影像经维基共享资源开放，公有领域。
 

@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-749dd0a4-ca1be545.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-749dd0a4-ca1be545.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/The_Delhi_Darbar_Thrones_of_1911.jpg/960px-The_Delhi_Darbar_Thrones_of_1911.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 9781e975afbf8906fe091ca1585e67d92a99372555b53ba0f9c22b2d31174f9f
 image_width: 960
@@ -78,7 +78,7 @@ note: |-
   来源为 Internet Archive 数字扫描，公有领域，可自由使用。看这张照片先读装饰语言：宝座上的纹章、兽类与东方图案的混搭，正是英帝国把本土符号收编进自我叙事的方式——一件家具，就是一份帝国声明；留意它的体量与朝向，都服从于『被看见』这个唯一功能。
 ---
 
-![The Delhi Darbar Thrones of 1911](https://20century.chenhua.net/photos/1910s/auto-749dd0a4-ca1be545.jpg)
+![The Delhi Darbar Thrones of 1911](https://photo20c.chenhua.net/photos/1910s/auto-749dd0a4-ca1be545.jpg)
 
 一张约 1914 年的纪实照片：1911 年德里帝王典礼所用的宝座。记录未署作者，源自 John Murray 出版社 1914 年出版的帝王印度之行史料（藏 Internet Archive），经维基共享资源开放，公有领域。
 

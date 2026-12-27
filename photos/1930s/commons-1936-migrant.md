@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://20century.chenhua.net/photos/1930s/commons-1936-migrant-95b09023.jpg
+image: https://photo20c.chenhua.net/photos/1930s/commons-1936-migrant-95b09023.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Lange-MigrantMother02.jpg/960px-Lange-MigrantMother02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: b58b1cf7dd1a72ea5247b0c5a6e913aca4ad3b617ddfd3d299ff1e67d873e77b
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这张照片先看母亲别开的脸——拒绝被看与被迫被看的张力；一张照片里的母亲，是那个年代沉默的大多数，也是摄影史上最著名的无名者。
 ---
 
-![移民母亲](https://20century.chenhua.net/photos/1930s/commons-1936-migrant-95b09023.jpg)
+![移民母亲](https://photo20c.chenhua.net/photos/1930s/commons-1936-migrant-95b09023.jpg)
 
 一张 1936 年 3 月 6 日的纪实照片：《移民母亲》（Migrant Mother）。摄影出自 Dorothea Lange，属农业安全局（FSA）项目；源站著录：画面显示 Florence Thompson 与她的几个孩子，国会图书馆的说明是「加州贫困的豌豆采摘工。七个月孩子的母亲。三十二岁。加州 Nipomo」。记录出自维基共享资源，公有领域。
 

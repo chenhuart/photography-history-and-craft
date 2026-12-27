@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-6904bca8-ea083c66.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-6904bca8-ea083c66.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/StateLibQld_1_188723_Children_playing_in_their_backyard%2C_1910-1920.jpg/960px-StateLibQld_1_188723_Children_playing_in_their_backyard%2C_1910-1920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 5d4067bf2b4f496a4ed561acad0e831959cca348883c1613433535ab37a610d4
 image_width: 960
@@ -78,6 +78,6 @@ note: |-
   一张约 1910 至 1920 年间拍摄的纪实照片：后院的儿童，藏于昆士兰州立图书馆约翰·奥克斯利图书馆，编号 StateLibQld 1 188723，来源为维基共享资源，公有领域。源站著录记载：两名儿童与一名婴儿车里的婴儿在自家后院玩耍，玩具是一列玩具火车，身后站着一匹马。这类家庭照片属于二十世纪初家庭记录摄影的常见题材：后院、玩具、宠物与婴儿车构成了一幅家庭生活的日常图景。与商业摄影不同，这类照片多为非正式拍摄，画面自然、没有布置，记录的是一家人的周末午后。昆士兰州立图书馆的这批照片属于地方家庭收藏数字化的部分，多为银盐印相。看这张照片先找玩具火车与人物的位置关系，再看背景中的马与后院围栏——那是家庭影像的自然状态，也是那个年代郊区日常生活的温柔记录。
 ---
 
-![StateLibQld 1 188723 Children playing in their backyard, 1910-1920](https://20century.chenhua.net/photos/1910s/auto-6904bca8-ea083c66.jpg)
+![StateLibQld 1 188723 Children playing in their backyard, 1910-1920](https://photo20c.chenhua.net/photos/1910s/auto-6904bca8-ea083c66.jpg)
 
 一张约 1910 至 1920 年间拍摄的纪实照片：后院的儿童，藏于昆士兰州立图书馆约翰·奥克斯利图书馆，编号 StateLibQld 1 188723，来源为维基共享资源，公有领域。源站著录记载：两名儿童与一名婴儿车里的婴儿在自家后院玩耍，玩具是一列玩具火车，身后站着一匹马。这类家庭照片属于二十世纪初家庭记录摄影的常见题材：后院、玩具、宠物与婴儿车构成了一幅家庭生活的日常图景。与商业摄影不同，这类照片多为非正式拍摄，画面自然、没有布置，记录的是一家人的周末午后。昆士兰州立图书馆的这批照片属于地方家庭收藏数字化的部分，多为银盐印相。看这张照片先找玩具火车与人物的位置关系，再看背景中的马与后院围栏——那是家庭影像的自然状态，也是那个年代郊区日常生活的温柔记录。

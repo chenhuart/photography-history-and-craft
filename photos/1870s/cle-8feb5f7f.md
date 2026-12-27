@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-8feb5f7f-7603bc70.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-8feb5f7f-7603bc70.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.6.d/2024.6.d_web.jpg
 image_sha256: 5796aa23c73b2f0a1101f473502e63aa617b5ac1f6cc3cbd0b2aaf1e7b7ba54e
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先读三要素的位置：城堡、浮桥与城镇在印度河两岸如何排布——这类全景的看点是「控制线」：谁在渡口立了城与桥，谁就管住了水的通路；再看河面的宽度，它解释了浮桥的必要性。
 ---
 
-![Fort Attock with Bridge of Boats and Khairabad](https://19century.chenhua.net/photos/1870s/cle-8feb5f7f-7603bc70.jpg)
+![Fort Attock with Bridge of Boats and Khairabad](https://photo19c.chenhua.net/photos/1870s/cle-8feb5f7f-7603bc70.jpg)
 
 一张 1878–80 年间的蛋白印相照片：「Fort Attock with Bridge of Boats and Khairabad」——阿托克堡、浮桥与海拉巴德。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号 2024.6.d，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 

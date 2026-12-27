@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1880s/cle-e8ebaf33-6ca93b76.jpg
+image: https://photo19c.chenhua.net/photos/1880s/cle-e8ebaf33-6ca93b76.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2023.121.9.1/2023.121.9.1_web.jpg
 image_sha256: 6c71da36c16f6fd62adbe050739e3aae9a2a3cfdbce49849b6f256a2d414ed9a
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找建筑的细部：拱券、百叶、栏杆与屋顶线是判断风格与年代的入口；再看宅前有没有车马与仆役——那是殖民宅邸日常生活的痕迹。
 ---
 
-![Mr. William's House, Jhansi (verso)](https://19century.chenhua.net/photos/1880s/cle-e8ebaf33-6ca93b76.jpg)
+![Mr. William's House, Jhansi (verso)](https://photo19c.chenhua.net/photos/1880s/cle-e8ebaf33-6ca93b76.jpg)
 
 一张约 1882 至 87 年拍于南亚的照片：占西（Jhansi）「威廉姆斯先生宅」（Mr. William’s House），为达亚尔 album 册页中的一幅，以背面（verso）编号 2023.121.9.1 存藏。记录署名拉贾·丁·达亚尔（Raja Deen Dayal，1844–1905），现藏克利夫兰艺术博物馆，以 CC0 开放；源站未附著录，画面内容以题名为据。
 

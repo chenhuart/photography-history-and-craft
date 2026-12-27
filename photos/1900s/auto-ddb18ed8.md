@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-ddb18ed8-db604eab.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-ddb18ed8-db604eab.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Buenos_Aires_Paseo_de_Julio_c._1900-1905.jpg/960px-Buenos_Aires_Paseo_de_Julio_c._1900-1905.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 7e310465c36690075f2864aabc3b29fb90c178c34b56469560b1ce04d2bab987
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张明信片先找大道的消失部分：七月大道在后来的改造中消失于地图，照片成为它唯一的证词之一；再看滨海的视线——这条大道的价值就在向水的一面。
 ---
 
-![Buenos Aires Paseo de Julio c. 1900-19](https://20century.chenhua.net/photos/1900s/auto-ddb18ed8-db604eab.jpg)
+![Buenos Aires Paseo de Julio c. 1900-19](https://photo20c.chenhua.net/photos/1900s/auto-ddb18ed8-db604eab.jpg)
 
 一张约 1900 至 1905 年的明信片：阿根廷布宜诺斯艾利斯的七月大道（Paseo de Julio）——今 Leandro N. Alem 大道——在世纪之交的景观。记录作者不详，来源维基共享资源，公有领域；源站著录注明这张明信片于 1908 年寄出。
 

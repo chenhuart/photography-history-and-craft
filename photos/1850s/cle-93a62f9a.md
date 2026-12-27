@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-93a62f9a-3250425a.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-93a62f9a-3250425a.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2023.130/2023.130_web.jpg
 image_sha256: cdce3cdd931501d2d56296e7992eee74a435c84f4d7120f21f83cf9143b28400
 image_width: 771
@@ -72,7 +72,7 @@ note: |-
   看这张肖像先找眼神与衣领：一张后来的巨富像拍于发迹之前，表情里有没有预示——当然不保证有；但衣着的规整与镜头的郑重，已经是那个年代对「体面」的全部定义。
 ---
 
-![Portrait of John D. Rockefeller](https://19century.chenhua.net/photos/1850s/cle-93a62f9a-3250425a.jpg)
+![Portrait of John D. Rockefeller](https://photo19c.chenhua.net/photos/1850s/cle-93a62f9a-3250425a.jpg)
 
 一张 1857 至 1858 年的肖像照片：题名「约翰·D. 洛克菲勒像」（Portrait of John D. Rockefeller），画中人即未来的标准石油创始人，其时年仅二十七岁上下，尚未登上石油王座。记录署名 William C. North（1814–1890），俄亥俄州摄影师，现藏克利夫兰艺术博物馆，编号 2023.130，CC0 开放。
 

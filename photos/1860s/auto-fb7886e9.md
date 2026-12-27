@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1860s/auto-fb7886e9-269b3663.jpg
+image: https://photo19c.chenhua.net/photos/1860s/auto-fb7886e9-269b3663.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Face_detail%2C_Ambrose_Burnside_%28cropped%29.jpg/960px-Face_detail%2C_Ambrose_Burnside_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 14b7d6295b1622fd2f595182eb92daf9ca003285270209d2687a6b9ecb86c453
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   补充：画面为伯恩赛德面部特写裁切版，玻璃湿版底片；观看时先找面部细节，再看裁切范围。
 ---
 
-![Face detail, Ambrose Burnside (cropped)](https://19century.chenhua.net/photos/1860s/auto-fb7886e9-269b3663.jpg)
+![Face detail, Ambrose Burnside (cropped)](https://photo19c.chenhua.net/photos/1860s/auto-fb7886e9-269b3663.jpg)
 
 一帧 1860 年的纪实照片影像：《面部特写，安布罗斯·伯恩赛德》（裁切）。记录署名布雷迪（Mathew Benjamin Brady），经维基共享资源开放，公有领域。源站著录：此为「联邦军军官安布罗斯·E·伯恩赛德少将肖像」，底片为玻璃湿版；数字版由美国国会图书馆摄影版画部以编号 cwpb.05368 开放，与同组另两件面部特写属同一底片的裁切。
 

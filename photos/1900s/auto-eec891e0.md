@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-eec891e0-b02c0030.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-eec891e0-b02c0030.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/%D0%9A%D1%80%D0%B0%D1%83%D0%B7%D0%B5_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9_%D0%98%D0%B5%D1%80%D0%BE%D0%BD%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D1%87_%21.jpg/960px-%D0%9A%D1%80%D0%B0%D1%83%D0%B7%D0%B5_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9_%D0%98%D0%B5%D1%80%D0%BE%D0%BD%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D1%87_%21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 1b1b68ca76ac7d7da3e600f7b35c0e7e7007bdd9c8b5b0f695cec804eec37c8c
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这张照片先找肖像的姿态与服饰：姓名之外的信息全在画面里；再想收藏来源——一张来自私人收藏的照片，本身就是家庭记忆的实物。
 ---
 
-![Краузе Николай Иеронимович !](https://20century.chenhua.net/photos/1900s/auto-eec891e0-b02c0030.jpg)
+![Краузе Николай Иеронимович !](https://photo20c.chenhua.net/photos/1900s/auto-eec891e0-b02c0030.jpg)
 
 一张 1900 年前的影像记录：题为「Краузе Николай Иеронимович」的照片——尼古拉·耶罗尼莫维奇·克劳泽（Nikolai Hieronimovich Krause）。记录作者不详，来源维基共享资源，公有领域；源站著录只有一句：Из личной коллекции фотографий（出自私人照片收藏），并注明年代早于 1900 年。
 

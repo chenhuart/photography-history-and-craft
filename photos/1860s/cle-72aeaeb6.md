@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-72aeaeb6-8d7e96da.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-72aeaeb6-8d7e96da.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.5.5/2024.5.5_web.jpg
 image_sha256: 97af0152fd24001640d4fc34fc7c5783d7e859c15e27492c4c231271f562a241
 image_width: 900
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找道路延伸的方向与两旁的树线：人工规划的街道与自然地形的关系；再看远处山脊的雪线——山站照片的背景永远是山。
 ---
 
-![Shimla. The Mall or Principal](https://19century.chenhua.net/photos/1860s/cle-72aeaeb6-8d7e96da.jpg)
+![Shimla. The Mall or Principal](https://photo19c.chenhua.net/photos/1860s/cle-72aeaeb6-8d7e96da.jpg)
 
 一帧摄于 1863 至 1870 年间的印度山站照片：西姆拉（Shimla）的主要林荫道 The Mall。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.5，以 CC0 开放。
 

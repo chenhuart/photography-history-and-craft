@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-7e56d6fd-8e9e82b3.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-7e56d6fd-8e9e82b3.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Camera_Tripod_by_Rochester_Optical_Co.jpg/960px-Camera_Tripod_by_Rochester_Optical_Co.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: ebe14f086966ed8e54183a1571e963f58fa6b602ad7745c16969c6aff47dd5ef
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   看这张照片先看木腿与金属件的结合方式，再想一件器物背后的整个工艺链条：罗切斯特的光学工业，正是从这类基础器材起步的。
 ---
 
-![Camera Tripod by Rochester Optical Co](https://20century.chenhua.net/photos/1900s/auto-7e56d6fd-8e9e82b3.jpg)
+![Camera Tripod by Rochester Optical Co](https://photo20c.chenhua.net/photos/1900s/auto-7e56d6fd-8e9e82b3.jpg)
 
 一张约 1900 年的照片：罗切斯特光学公司（Rochester Optical Co）制造的木制相机三脚架，木质主体配金属支架与毛毡覆面的平台，出自密苏里历史博物馆（Missouri History Museum）收藏，经维基共享资源开放，公有领域。罗切斯特光学公司是纽约州罗切斯特市的老牌光学仪器商，与世纪之交美国摄影器材工业的兴起直接相关。
 

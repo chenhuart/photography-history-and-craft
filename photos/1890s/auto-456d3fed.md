@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-456d3fed-231d48a9.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-456d3fed-231d48a9.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Jerusalem_Jaffator_um_1900.jpg/960px-Jerusalem_Jaffator_um_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 4b08a92824bbaafef59df0351de2ba055ed4bb7c3f05ec4fecefda49914a1b0e
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   看这张照片先找门洞与门楣：雅法门是双层防御结构，塔楼与拱券的形制是判断年代的入口；再看门前的车马与行人——城门是城市的呼吸口，人流的方向就是经济的方向；最后看城墙上的旗帜或标识，那是奥斯曼统治的可见痕迹。
 ---
 
-![Jerusalem Jaffator um 1900](https://19century.chenhua.net/photos/1890s/auto-456d3fed-231d48a9.jpg)
+![Jerusalem Jaffator um 1900](https://photo19c.chenhua.net/photos/1890s/auto-456d3fed-231d48a9.jpg)
 
 一张约 1890 至 1905 年的照片：耶路撒冷雅法门（Jaffa Gate）。记录作者不详（源站未著录），经维基共享资源开放，公有领域；原片存美国国会图书馆 prints & photographs 部，数字编号 ppmsca.02688；源站著录仅作「The Jaffa Gate, Jerusalem」一句。
 

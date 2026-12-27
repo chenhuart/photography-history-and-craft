@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-70da3cf0-6491b311.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-70da3cf0-6491b311.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Chionin%2C_Kyoto_%28NYPL_Hades-2360229-4044028%29.jpg/960px-Chionin%2C_Kyoto_%28NYPL_Hades-2360229-4044028%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: e8192a48ec7f750a4f9f6f5ea7642d5defa57cfd6c066ad6a2a193f457de2b71
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这张明信片先看石阶的走向与两侧建筑的层次，再想明信片这个载体本身：一张卡片的尺寸里，装着二十世纪初京都的旅游经济。
 ---
 
-![Chionin, Kyoto (NYPL Hades-2360229-4044028)](https://20century.chenhua.net/photos/1900s/auto-70da3cf0-6491b311.jpg)
+![Chionin, Kyoto (NYPL Hades-2360229-4044028)](https://photo20c.chenhua.net/photos/1900s/auto-70da3cf0-6491b311.jpg)
 
 一张约 1900 年的日本明信片：京都知恩院（Chionin）的石阶景观，由纽约公共图书馆扫描（Scan by NYPL），经维基共享资源开放，公有领域，编号 Hades-2360229-4044028。
 

@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-99e4c8e5-03a23d51.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-99e4c8e5-03a23d51.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Alaskan_Village_-_Chicago_World%27s_Fair_1893.jpg/960px-Alaskan_Village_-_Chicago_World%27s_Fair_1893.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 93c74d2797adc763f419199fcad192a12c72b3440a09a4d3959512544afd82bf
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张照片先找居所与船只的形制：雪屋、皮舟与驯鹿雪橇是「北方」的符号化布景；再看人物的衣着与动作——展示场景里的「日常生活」往往是编排过的；最后找解说牌或围栏，那是「被观看」的边界。
 ---
 
-![Alaskan Village - Chicago World's Fair](https://19century.chenhua.net/photos/1890s/auto-99e4c8e5-03a23d51.jpg)
+![Alaskan Village - Chicago World's Fair](https://photo19c.chenhua.net/photos/1890s/auto-99e4c8e5-03a23d51.jpg)
 
 一张 1893 年的照片：芝加哥世博会的「阿拉斯加村」（Alaskan Village）。记录作者不详（源站未著录），经维基共享资源开放，公有领域；藏系出自一本 1894 年 1 月由历史出版公司出版、J. W. Buel 著的书——书中收录三百幅世博会照片；此图由一位朋友借阅后经 Flickr 上传共享，现署名 Aussie~mobs。
 

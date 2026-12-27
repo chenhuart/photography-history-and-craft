@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-a3cbffb2-7ebfa93b.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-a3cbffb2-7ebfa93b.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Egyptian_views%3B_The_pyramids_of_Gizeh._Second_pyramid_from_the_summit_of_Great_Pyramid_LOC_matpc.01500.jpg/960px-Egyptian_views%3B_The_pyramids_of_Gizeh._Second_pyramid_from_the_summit_of_Great_Pyramid_LOC_matpc.01500.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 1ebb888aeafaf49b49222f84e449f640dc49ad2b63984da2f73be88f4b8517f4
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   源站著录点明了视角：这是「从大金字塔顶上看到的第二座金字塔」——拍摄者站在胡夫金字塔的顶点往下拍，画面里吉萨金字塔群的体量关系一目了然。Matson  collection 是世纪之交埃及影像的重要收藏，拍摄者多为职业摄影师与游客，金字塔既是考古对象也是旅游景观。看这张照片先找三座金字塔的位置关系，再注意画面边缘有没有游客或沙丘——景观化视角与考古视角的差别，就藏在这些细节里。Matson 兄弟自 1890 年代起在埃及经营照相馆与摄影业务，其收藏经国会图书馆数字化后成为埃及影像的核心档案。从大金字塔顶端拍摄的视角在当年是冒险者的专利，如今读来倒有一种测绘感——三座金字塔的排列在俯瞰中第一次显出设计的秩序。
 ---
 
-![Egyptian views; The pyramids of Gizeh.](https://20century.chenhua.net/photos/1900s/auto-a3cbffb2-7ebfa93b.jpg)
+![Egyptian views; The pyramids of Gizeh.](https://photo20c.chenhua.net/photos/1900s/auto-a3cbffb2-7ebfa93b.jpg)
 
 一张 1900 年的纪实照片：从大金字塔顶端望去的第二座金字塔。记录出自 Matson 摄影集（G. Eric and Edith Matson Photograph Collection），美国国会图书馆藏，编号 matpc.01500，公有领域。
 

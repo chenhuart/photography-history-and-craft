@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-a04e11d2-c26019c8.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-a04e11d2-c26019c8.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2018.436/2018.436_web.jpg
 image_sha256: b1b8a368c196492e4786f3cda9a532a4be2d1b7c021aec64685d69aab2281bc2
 image_width: 652
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找雕塑的光影：肌肉的体积感如何靠侧光显形；再看拍摄角度与背景——博物馆照片的构图，本身就是对作品的阐释。
 ---
 
-![Farnese Hercules, Museum of Naples, Italy](https://19century.chenhua.net/photos/1860s/cle-a04e11d2-c26019c8.jpg)
+![Farnese Hercules, Museum of Naples, Italy](https://photo19c.chenhua.net/photos/1860s/cle-a04e11d2-c26019c8.jpg)
 
 一帧约 1860 年代欧洲的艺术摄影照片：那不勒斯博物馆的《法尔内塞赫拉克勒斯》（Farnese Hercules, Museum of Naples, Italy）。记录署名乔尔乔·索默尔（Giorgio Sommer，1834–1914，意大利人）——19 世纪意大利最重要的摄影师之一，以考古遗址、艺术藏品与风景影像著称。现藏克利夫兰艺术博物馆，馆藏编号 2018.436，以 CC0 开放。
 

@@ -61,7 +61,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1960s/auto-f0fa40f4-5273ed7c.jpg
+image: https://photo20c.chenhua.net/photos/1960s/auto-f0fa40f4-5273ed7c.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Gemini_4_McDivitt_and_White_fisheye_view.jpg/1920px-Gemini_4_McDivitt_and_White_fisheye_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: b581a76661915ca43a514ce7dd24f960b34d65a55da19d8e4866c44e30faf786
 image_width: 1600
@@ -79,7 +79,7 @@ note: |-
   看这张影像先看鱼眼畸变：座舱的环形空间、两人的位置——一颗鱼眼镜头，装下了双子星飞船的全部内部；畸变让舱壁变成了包围两人的圆，鱼眼是座舱全景的常用工具，一帧装下双子星的全部内部，模拟演练因此可复核。
 ---
 
-![Gemini 4 McDivitt and White fisheye view](https://20century.chenhua.net/photos/1960s/auto-f0fa40f4-5273ed7c.jpg)
+![Gemini 4 McDivitt and White fisheye view](https://photo20c.chenhua.net/photos/1960s/auto-f0fa40f4-5273ed7c.jpg)
 
 一张 1965 年 6 月 3 日的航天影像：鱼眼镜头下的双子星 4 号座舱——宇航员詹姆斯·A·麦克迪维特与爱德华·H·怀特 II 在飞船内，进行 19 号发射台（卡纳维拉尔角，佛罗里达州）的模拟演练。记录署名 NASA，影像经维基共享资源开放，公有领域。
 

@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-a7b3088e-38f66672.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-a7b3088e-38f66672.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Koube_Electric_Railway_1910.jpg/960px-Koube_Electric_Railway_1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: b0e650650fc029952c3a6116020216c6d5fb3c6a71272449bdef9bd57e22379b
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   来源为维基共享资源，公有领域。看这张照片先找列车与站台的形制：20 世纪初的电气铁道车辆仍带着蒸汽时代的轮廓，但供电弓与轨道已宣告了新的动力时代——一张开通照，拍下的正是两种交通世代的交界。
 ---
 
-![Koube Electric Railway 1910](https://20century.chenhua.net/photos/1910s/auto-a7b3088e-38f66672.jpg)
+![Koube Electric Railway 1910](https://photo20c.chenhua.net/photos/1910s/auto-a7b3088e-38f66672.jpg)
 
 一张 1910 年 4 月 5 日的纪实照片：日本神户电铁第一条线路开通日的场景。记录未署作者，经维基共享资源开放，公有领域；源站著录：该线路后来由神户市接手，成为神营交通局；影像扫描自《ひょうご懐かしの鉄道》第 11 页。
 

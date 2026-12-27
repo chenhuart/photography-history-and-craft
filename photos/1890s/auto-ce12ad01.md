@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-ce12ad01-308511f8.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-ce12ad01-308511f8.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Queen_Victoria_surrounded_by_her_family_-_Coburg%2C_1894_%281_of_2%29.jpg/960px-Queen_Victoria_surrounded_by_her_family_-_Coburg%2C_1894_%281_of_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 621599a8308703c3ccebeacb85dd71d6348624a567f33c1b59658d416c687bb9
 image_width: 960
@@ -86,7 +86,7 @@ note: |-
   看这张照片先数代际的位置：两三代人如何围绕同一个中心排开——一张合影里，一张欧洲王室的家谱正在成形。
 ---
 
-![Queen Victoria surrounded by her famil](https://19century.chenhua.net/photos/1890s/auto-ce12ad01-308511f8.jpg)
+![Queen Victoria surrounded by her famil](https://photo19c.chenhua.net/photos/1890s/auto-ce12ad01-308511f8.jpg)
 
 一张 1894 年的纪实照片：「Queen Victoria surrounded by her family – Coburg」——维多利亚女王被她的家人环绕，摄于德国城市科堡。记录署名 Eduard Uhlenhuth，经维基共享资源开放，公有领域。源站著录写明：这张王室全家福摄于科堡的爱丁堡宫，时值萨克森-科堡-哥达的维多利亚·梅利塔公主与黑森的大公埃内斯特婚礼（1894 年 4 月 19 日）之后两天；她的后代当时遍及欧洲各王室，故称「统治整个欧洲的家族」。
 

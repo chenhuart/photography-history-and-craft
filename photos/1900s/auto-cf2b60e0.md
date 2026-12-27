@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-cf2b60e0-a27e8fd7.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-cf2b60e0-a27e8fd7.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Panorama_van_de_haven_van_Zanzibar_Panorama_of_Zanzibar_%28titel_op_object%29_Zanzibar_%28titel_op_object%29%2C_RP-F-F00999-DD.jpg/960px-Panorama_van_de_haven_van_Zanzibar_Panorama_of_Zanzibar_%28titel_op_object%29_Zanzibar_%28titel_op_object%29%2C_RP-F-F00999-DD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 48174a5e771cd958406980e6b404db73cf3ff5ab7f0fcf6f467c8e908c5a092e
 image_width: 960
@@ -90,7 +90,7 @@ note: |-
   看这张照片先数画面里的船桅——桅杆的密度就是港口的繁忙程度；再看拼缝：四张照片如何对齐成一幅连续的海港。
 ---
 
-![Panorama van de haven van Zanzibar Pan](https://20century.chenhua.net/photos/1900s/auto-cf2b60e0-a27e8fd7.jpg)
+![Panorama van de haven van Zanzibar Pan](https://photo20c.chenhua.net/photos/1900s/auto-cf2b60e0-a27e8fd7.jpg)
 
 一张 1900 年的全景照片：桑给巴尔港口全景，四张连幅相纸拼成一幅完整的港湾景观。记录署名荷兰国立博物馆（Rijksmuseum），来源维基共享资源，CC0 开放；照片背面有印花「Coutinho Bros. Photographers Zanzibar」，说明这组港口景观出自当地同名照相馆。
 

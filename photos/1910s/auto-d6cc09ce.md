@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-d6cc09ce-0a70aeae.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-d6cc09ce-0a70aeae.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/To_the_South_Pole._Captain_Scott%27s_own_story_told_from_his_journals_%28Page_%28122%29%29_BHL48505310.jpg/960px-To_the_South_Pole._Captain_Scott%27s_own_story_told_from_his_journals_%28Page_%28122%29%29_BHL48505310.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 27fe6bb1f62fc43d50b9bb20b6fb59ed1f07f9f5afd119b002dcb21d5ae107bb
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   来源为 Biodiversity Heritage Library 图书页扫描，公有领域。看这张照片先注意画面内容与页码语境：第 122 页的插图对应日记中的哪个阶段，需要对照原文才能读出图像的叙事位置——图书插图的阅读永远不能脱离书页顺序；插图与文字的互文关系，是这类出版物的核心结构，也是它的阅读方法。
 ---
 
-![To the South Pole. Captain Scott's own](https://20century.chenhua.net/photos/1910s/auto-d6cc09ce-0a70aeae.jpg)
+![To the South Pole. Captain Scott's own](https://photo20c.chenhua.net/photos/1910s/auto-d6cc09ce-0a70aeae.jpg)
 
 一张约 1913 年的照片：刊于《To the South Pole》书中的第 122 页插图。记录关联 Edward Evans、整理者 Leonard Huxley、摄影师 Herbert Ponting 与 Robert Falcon Scott 船长，藏 Biodiversity Heritage Library 扫描（编号 BHL48505310），公有领域。
 

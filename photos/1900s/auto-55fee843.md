@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-55fee843-1f2f03b2.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-55fee843-1f2f03b2.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Egyptian_views._The_Pyramids_of_Gizeh._Nile_Valley_from_the_Great_Pyramid_LOC_matpc.00100.jpg/960px-Egyptian_views._The_Pyramids_of_Gizeh._Nile_Valley_from_the_Great_Pyramid_LOC_matpc.00100.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 2a17c3cb130e8ebe4313a33032e4b457facb6d484c16eea43d2bddd749155c66
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张照片先找河谷的绿线与沙漠的黄线，再找河谷尽头隐约的城郭：一张照片里的埃及，就是这两条线夹出的全部舞台，而视线尽头是它三千年的纵深。
 ---
 
-![Egyptian views. The Pyramids of Gizeh.](https://20century.chenhua.net/photos/1900s/auto-55fee843-1f2f03b2.jpg)
+![Egyptian views. The Pyramids of Gizeh.](https://photo20c.chenhua.net/photos/1900s/auto-55fee843-1f2f03b2.jpg)
 
 一张约 1900 年的黑白纪实照片：从大金字塔（Great Pyramid）俯瞰尼罗河谷，编号 matpc.00100，出自「埃及影像」系列。记录署名 G. Eric 与 Edith Matson（Matson 收藏），美国国会图书馆藏，玻璃底片，公有领域。
 

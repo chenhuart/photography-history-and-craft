@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-b1e29d75-43fe6521.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-b1e29d75-43fe6521.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.5.35/2024.5.35_web.jpg
 image_sha256: 6e22ab85162942cd100e66a2e28f3bd8e6bf4faf6c6ffdf66359b93e3ce4bc83
 image_width: 900
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找门楼的体量与道路的走向：入口如何组织城市的方向感；再看门后的建筑轮廓——皇帝门之后的勒克瑙，在照片里是宫殿与花园的城市。
 ---
 
-![Lucknow. The Kaiser Pass and Southeast View](https://19century.chenhua.net/photos/1860s/cle-b1e29d75-43fe6521.jpg)
+![Lucknow. The Kaiser Pass and Southeast View](https://photo19c.chenhua.net/photos/1860s/cle-b1e29d75-43fe6521.jpg)
 
 一帧摄于 1863 至 1870 年间的印度城市照片：《勒克瑙。皇帝门（Kaiser Pass）与东南向景观》（Lucknow. The Kaiser Pass and Southeast View）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.35，以 CC0 开放。
 

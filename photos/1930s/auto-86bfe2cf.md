@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-86bfe2cf-a8a0bfb9.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-86bfe2cf-a8a0bfb9.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Maastricht%2C_Ambachtsschool_St_Maartenslaan%2C_bankwerkerij%2C_1930.jpg/960px-Maastricht%2C_Ambachtsschool_St_Maartenslaan%2C_bankwerkerij%2C_1930.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: e591a75d29d37c75179c0d02a81a57505fe61acefe9bb6417d2729b6ca936c3d
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先找车床的排列与工作台布局——教学空间的功能分区；一张照片里的钳工房，是工业教育的物质基础。
 ---
 
-![Maastricht, Ambachtsschool St Maartens](https://20century.chenhua.net/photos/1930s/auto-86bfe2cf-a8a0bfb9.jpg)
+![Maastricht, Ambachtsschool St Maartens](https://photo20c.chenhua.net/photos/1930s/auto-86bfe2cf-a8a0bfb9.jpg)
 
 一张 1930 年的荷兰纪实照片：马斯特里赫特工艺学校（Ambachtsschool St Maartenslaan）的钳工房（bankwerkerij）。源站著录：这是该校位于 Sint Maartenslaan 的金属加工系教室，配有车床；画面为教学场景。影像出自马斯特里赫特历史收藏（RHCL Maastricht，GAM 279），摄影署名 Banser。经维基共享资源开放，公有领域。
 

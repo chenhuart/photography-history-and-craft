@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-b82d93cd-da7d23d1.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-b82d93cd-da7d23d1.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Unidentified_baby_photograph_-_DPLA_-_2ea045e2514cb5bdc3aa15a95dc44f39.jpg/960px-Unidentified_baby_photograph_-_DPLA_-_2ea045e2514cb5bdc3aa15a95dc44f39.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 0ead4bb18b701f0bfa43166412d615956812b53410ae50f0cf2efb560b890bd8
 image_width: 960
@@ -86,7 +86,7 @@ note: |-
   看这张照片先找包裹与姿势：布尿布的缠绕方式是 1890 年代婴儿照的标准语法；再看背景道具：篮子、玩具或布景布，那是影室的「儿童角」；最后看影室题字或背标——Goble & Wenzel 的印记是它身份的证明。
 ---
 
-![Unidentified baby photograph - DPLA -](https://19century.chenhua.net/photos/1890s/auto-b82d93cd-da7d23d1.jpg)
+![Unidentified baby photograph - DPLA -](https://photo19c.chenhua.net/photos/1890s/auto-b82d93cd-da7d23d1.jpg)
 
 一张约 1890 年的照片：一名身份不明的婴儿，身着布尿布。记录出自哥伦布市立图书馆（Columbus Metropolitan Library），经其合作项目贡献至维基共享资源（DPLA），公有领域；编号 2ea045e2514cb5bdc3aa15a95dc44f39。源站著录说明：照片由 Goble & Wenzel 影室制作；亨利·文泽尔（Henry Wenzel，1863–1925）1890–1891 年在该影室任摄影师，1900 年在 Plain City 工作，1925 年卒于哥伦布；合伙人为 M. A. 戈布尔。
 

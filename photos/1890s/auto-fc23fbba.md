@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-fc23fbba-d309cdaa.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-fc23fbba-d309cdaa.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Photograph_of_a_young_Armenian_woman_in_Tehran_by_Antoin_Sevruguin_%281895_-_1900%29.jpg/960px-Photograph_of_a_young_Armenian_woman_in_Tehran_by_Antoin_Sevruguin_%281895_-_1900%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 36d096c6a5c30c795e5a511766000a4d2db693b138638202e3118e3c988b8d8a
 image_width: 960
@@ -88,7 +88,7 @@ note: |-
   看这张照片先注意衣饰与姿态的摆置：工作室人像的端坐是世纪末波斯的规约——服饰的纹样与头巾的裹法，都是身份的语言，这张照片因此也是一份城市民族志。
 ---
 
-![Photograph of a young Armenian woman i](https://19century.chenhua.net/photos/1890s/auto-fc23fbba-d309cdaa.jpg)
+![Photograph of a young Armenian woman i](https://photo19c.chenhua.net/photos/1890s/auto-fc23fbba-d309cdaa.jpg)
 
 一张约 1895 至 1900 年的照片：「Photograph of a young Armenian woman in Tehran」——德黑兰的一位年轻亚美尼亚女子。记录署名安托万·塞夫鲁金（Antoin Sevruguin），经维基共享资源开放，公有领域。源站著录写明：照片出自 C.R. Smith 档案——一册约 60 张蛋白印相的贴册（多为伊朗与伊拉克的人像与风景照），另有 24 张散页与一批书信便签。
 

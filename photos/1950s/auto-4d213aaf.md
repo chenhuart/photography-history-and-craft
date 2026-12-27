@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1950s/auto-4d213aaf-8f5f8ce8.jpg
+image: https://photo20c.chenhua.net/photos/1950s/auto-4d213aaf-8f5f8ce8.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Takatsukasa_Wedding_1950_5_20.jpg/960px-Takatsukasa_Wedding_1950_5_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 96c8a77cc3a03f63f23071e99ab072beee38c872103d6405871b03d82f4ba7e4
 image_width: 960
@@ -77,7 +77,7 @@ note: |-
   看这张照片先看仪式场面：列席者的位置与着装——一场 1950 年的皇室婚礼，就是战后日本公共仪式的标准记录，镜头既拍人也拍礼，1950 年的皇室婚礼被完整存档。
 ---
 
-![Takatsukasa Wedding 1950 5 20](https://20century.chenhua.net/photos/1950s/auto-4d213aaf-8f5f8ce8.jpg)
+![Takatsukasa Wedding 1950 5 20](https://photo20c.chenhua.net/photos/1950s/auto-4d213aaf-8f5f8ce8.jpg)
 
 一张 1950 年 5 月 20 日的东京纪实照片：昭和天皇的皇女和子内亲王的婚礼——贞明皇后、香淳皇后与昭和天皇均列席。记录出自每日新闻社「日本の肖像」・「毎日グラフ」1950 年 6 月 10 日号，影像经维基共享资源开放，公有领域。
 

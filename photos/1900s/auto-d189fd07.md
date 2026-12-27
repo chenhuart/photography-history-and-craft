@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-d189fd07-7256a96f.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-d189fd07-7256a96f.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Le_Tonkin_vers_1900_-_Ki%E1%BA%BFn_Tr%C3%BAc_Vi%E1%BB%87t-Vietnam_Architecture_22.jpg/960px-Le_Tonkin_vers_1900_-_Ki%E1%BA%BFn_Tr%C3%BAc_Vi%E1%BB%87t-Vietnam_Architecture_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 003cf5c637d4186cb2914dcebe35b737afc4f7c9b63cf985682d8447d1c35500
 image_width: 960
@@ -87,7 +87,7 @@ note: |-
   看这张照片先辨建筑样式：哪些是本地形制，哪些带法国殖民时期的痕迹；再找画面中的法文或汉字招牌——那是城市多语环境的证据。
 ---
 
-![Le Tonkin vers 1900 - Kiến Trúc Việt-V](https://20century.chenhua.net/photos/1900s/auto-d189fd07-7256a96f.jpg)
+![Le Tonkin vers 1900 - Kiến Trúc Việt-V](https://photo20c.chenhua.net/photos/1900s/auto-d189fd07-7256a96f.jpg)
 
 一张约 1900 年的纪实照片：法属保护国东京（Tonkin，今越南北部）的社会场景，记录署名不详（Uncredited），来源维基共享资源，公有领域。源站著录把它归入一组 1900 年河内影像——同组还包括法国人的酒吧、河内第一家酿酒厂与一位官员的肖像，这些照片出自一个多世纪前在法国出版的《1900 年的北圻》（Bắc Kỳ năm 1900）图册。
 

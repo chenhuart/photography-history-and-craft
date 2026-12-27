@@ -72,7 +72,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-ea7d2fe8-ec3890ae.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-ea7d2fe8-ec3890ae.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/American_Red_Cross_-_Groups_-_American_Red_Cross_Drivers_in_Italy._American_had_hundreds_of_Red_Cross_ambulance_drivers_in_Italy_helping_the_Italian_Red_Cross_in_handling_her_wounded._Early_in_1918._This_photogra%28...%29_-_NARA_-_20806854.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 66e5bd4da098bce57c55ee9b3fef32f73d582aa3410612c757a6afe394db57ff
 image_width: 960
@@ -90,7 +90,7 @@ note: |-
   来源为美国国家档案馆藏品，公有领域。看这张照片先注意群像的排布与表情：正式合影的队形说明这是出发前的仪式性留影——照片里的每个人都知道自己即将去哪里，这种自觉让合影有了史诗感；注意车辆与座堂的相对位置，那是城市与战场的分界。
 ---
 
-![American Red Cross - Groups - American](https://20century.chenhua.net/photos/1910s/auto-ea7d2fe8-ec3890ae.jpg)
+![American Red Cross - Groups - American](https://photo20c.chenhua.net/photos/1910s/auto-ea7d2fe8-ec3890ae.jpg)
 
 一张约 1917 至 1918 年的纪实照片：美国红十字会在意大利的救护车司机群体，摄于米兰主教座堂前。记录未署作者，摄影方为 Kadel & Herbert 图片社，藏美国国家档案馆（编号 NARA 20806854），公有领域；源站著录：司机们出发前往前线合影。
 

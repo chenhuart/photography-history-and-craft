@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://21century.chenhua.net/photos/2010s/auto-acfa8d97-96379871.jpg
+image: https://photo21c.chenhua.net/photos/2010s/auto-acfa8d97-96379871.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Brightly_lit_STS-135_on_launch_pad_39a.jpg/960px-Brightly_lit_STS-135_on_launch_pad_39a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 049d683ff42a1889a18581a453f291849bf54af799c248b3be8e354f16ef0f04
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这帧影像先找被推回的服务结构：退场的是设备，留下的是「最后一次」的重量；最后一次的重量，靠照片来称。最后一次的重量靠照片来称，这帧影像就是秤。
 ---
 
-![Brightly lit STS-135 on launch pad 39a](https://21century.chenhua.net/photos/2010s/auto-acfa8d97-96379871.jpg)
+![Brightly lit STS-135 on launch pad 39a](https://photo21c.chenhua.net/photos/2010s/auto-acfa8d97-96379871.jpg)
 
 一帧 2011 年 7 月的航天影像：灯光照亮的 STS-135 任务「亚特兰蒂斯号」在 39A 发射台上，源站著录写明旋转服务结构（RSS）于 2011 年 7 月 7 日周四被推回，记录署名 Bill Ingalls，NASA 作品，公有领域。
 

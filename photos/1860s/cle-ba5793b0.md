@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-ba5793b0-d676448f.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-ba5793b0-d676448f.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2022.58.25/2022.58.25_web.jpg
 image_sha256: 8d5d6b64329c6b1ddf47e32f5ebc3c9f06622f95a0182e99465d6ff319b2aced
 image_width: 900
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找湖床的干涸痕迹：龟裂或盐渍的地面如何记录水位；再看岛上陵墓的体量——水退之后，建筑成为陆地上的孤岛，构图的力量正来自这种对比。
 ---
 
-![The Driedup Lake and Island of the Tomb, Togluckabad](https://19century.chenhua.net/photos/1860s/cle-ba5793b0-d676448f.jpg)
+![The Driedup Lake and Island of the Tomb, Togluckabad](https://photo19c.chenhua.net/photos/1860s/cle-ba5793b0-d676448f.jpg)
 
 一帧摄于 1865 至 1868 年间、并于 1869 至 1870 年出版的印度景观照片：《干涸的湖与岛上陵墓，Togluckabad》（The Driedup Lake and Island of the Tomb, Togluckabad）。记录署名路易–泰奥菲尔·玛丽·卢梭（Louis-Théophile Marie Rousselet，1845–1929，法国人）。现藏克利夫兰艺术博物馆，馆藏编号 2022.58.25，以 CC0 开放。
 

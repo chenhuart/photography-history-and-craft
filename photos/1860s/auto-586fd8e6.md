@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1860s/auto-586fd8e6-a54ca8b5.jpg
+image: https://photo19c.chenhua.net/photos/1860s/auto-586fd8e6-a54ca8b5.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Admiralty_Chart_No_2082_Africa_south_coast_Table_Bay_to_Cape_Agulhas%2C_Published_1867.jpg/960px-Admiralty_Chart_No_2082_Africa_south_coast_Table_Bay_to_Cape_Agulhas%2C_Published_1867.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 5642e45949c3bf2f1b3206641d379ae3b03542cd9ad300a95f65983f3a554297
 image_width: 960
@@ -87,7 +87,7 @@ note: |-
   补充：画面为桌湾到厄加勒斯角的海图，海岸线与水深标注构成主体；观看时先找海岸线走向，再看等深线的分布。
 ---
 
-![Admiralty Chart No 2082 Africa south c](https://19century.chenhua.net/photos/1860s/auto-586fd8e6-a54ca8b5.jpg)
+![Admiralty Chart No 2082 Africa south c](https://photo19c.chenhua.net/photos/1860s/auto-586fd8e6-a54ca8b5.jpg)
 
 一帧 1867 年出版的非洲南岸海图影像：从桌湾（今开普敦）到厄加勒斯角的海图，即好望角一带海域。记录署名英国水道测量局（United Kingdom Hydrographic Office），经维基共享资源开放，公有领域。
 

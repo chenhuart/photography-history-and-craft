@@ -73,7 +73,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-dcf35904-35bccfe6.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-dcf35904-35bccfe6.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Airplanes_-_Historical_-_Wright_Brothers%27_1903_Aeroplane_%28%22Kitty_Hawk%22%29_in_first_flight%2C_December_17%2C_1903_at_Kitty_Hawk%2C_N.C._Orville_Wright_at_controls._Wilbur_Wright_standing_at_right._%28First_flight_was_12_sec%28...%29_-_NARA_-_17338962.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: a4d5883336db51c89ed29dfe4347c35ec00b4217c723be1fa4aa5a7327b8bfdf
 image_width: 960
@@ -91,7 +91,7 @@ note: |-
   来源为美国国家档案馆藏品，公有领域。看这张照片先注意构图的复制特征：画面中的飞机姿态与著名历史影像一致，说明这是翻拍而非原始底片——一张翻拍照的流传，本身就是『历史影像成为历史文物』的过程；注意照片的清晰度损失，那是复制的代价。
 ---
 
-![Airplanes - Historical - Wright Brothe](https://20century.chenhua.net/photos/1910s/auto-dcf35904-35bccfe6.jpg)
+![Airplanes - Historical - Wright Brothe](https://photo20c.chenhua.net/photos/1910s/auto-dcf35904-35bccfe6.jpg)
 
 一张约 1917 至 1918 年的档案照片：莱特兄弟 1903 年的『基蒂霍克』飞机在首次飞行中的复制影像——Orville Wright 操纵、Wilbur Wright 立于右侧（首飞 12 秒）。记录未署作者，藏美国国家档案馆（编号 NARA 17338962），公有领域；源站著录：照片由 Orville Wright 本人赠予。
 

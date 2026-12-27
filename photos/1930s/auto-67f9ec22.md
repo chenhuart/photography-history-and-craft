@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-67f9ec22-388d08b1.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-67f9ec22-388d08b1.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/f7/THE_LONDON_BLITZ%2C_1940_HU112280.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: 3b32fe086fdeaacd9c723691ec0b341618f4e3c7633209e71291f794a840822e
 image_width: 697
@@ -83,7 +83,7 @@ note: |-
   看这张照片先找教堂与雕像的构图——战时地标的象征摄影；一张照片里的废墟与地标，是战争宣传的视觉语法。
 ---
 
-![THE LONDON BLITZ, 1940 HU112280](https://20century.chenhua.net/photos/1930s/auto-67f9ec22-388d08b1.jpg)
+![THE LONDON BLITZ, 1940 HU112280](https://photo20c.chenhua.net/photos/1930s/auto-67f9ec22-388d08b1.jpg)
 
 一张 1940 年的伦敦纪实照片：伦敦大轰炸（The London Blitz）中的威斯敏斯特教堂与理查一世铜像。摄影出自 Cecil Beaton；影像出自帝国战争博物馆收藏（编号 HU 112280）。记录约 1939–1945 年间，经维基共享资源开放，公有领域。
 

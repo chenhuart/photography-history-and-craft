@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-ba8e4bb0-40a6030f.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-ba8e4bb0-40a6030f.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/f0/Avro_Tudor_at_Wunstorf_-_The_Berlin_Airlift_1948_-_1949_HU98416.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: b4c7646a4786ebf572f94e5885f0a34124c3176a035b6e54b843349aefeff017
 image_width: 799
@@ -83,7 +83,7 @@ note: |-
   看这张照片先看注册号与机型：G-AKBZ 的民航标识、图多尔的机身——一家航空公司的明星客机，在空运里的角色是送油——燃料进了肚，柏林才有明天的口粮——油就是空运的血液。
 ---
 
-![Avro Tudor at Wunstorf - The Berlin Ai](https://20century.chenhua.net/photos/1940s/auto-ba8e4bb0-40a6030f.jpg)
+![Avro Tudor at Wunstorf - The Berlin Ai](https://photo20c.chenhua.net/photos/1940s/auto-ba8e4bb0-40a6030f.jpg)
 
 一张 1948 年的柏林空运纪实照片：一架民航注册的 Avro Tudor C5 型运输机 G-AKBZ「Star Falcon」，属英国南美航空公司（BSAA），在温斯多夫机场；源站著录写明这架飞机在空运期间被用作燃料货机。记录作者不详（源站未著录），影像属帝国战争博物馆馆藏（编号 HU 98416），经维基共享资源开放，公有领域。
 

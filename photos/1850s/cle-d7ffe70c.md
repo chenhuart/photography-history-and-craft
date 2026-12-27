@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-d7ffe70c-d778413f.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-d7ffe70c-d778413f.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2018.7/2018.7_web.jpg
 image_sha256: 4b91c8221bce0d259756528340f684266c17e3d967090191badc9d69e2ca68d4
 image_width: 693
@@ -75,7 +75,7 @@ note: |-
   看这张图版先找面部肌肉的收缩形态：迪尚纳的镜头不美，但诚实——疼痛与痉挛被凝固成编号 45 的医学事实，照片在这里是听诊器的延伸。
 ---
 
-![Figure 45: Contraction électrique forte des triangulaires des lèvres e](https://19century.chenhua.net/photos/1850s/cle-d7ffe70c-d778413f.jpg)
+![Figure 45: Contraction électrique forte des triangulaires des lèvres e](https://photo19c.chenhua.net/photos/1850s/cle-d7ffe70c-d778413f.jpg)
 
 一张约 1856 年拍摄、1862 年印制的照片：题名记录了图版身份——「图 45：唇部与眉部三角肌强烈电收缩：疼痛与痉挛」，画面主体是一次用电刺激面部肌肉的实验记录。记录署名纪尧姆-本雅曼-阿芒·迪尚纳（Guillaume-Benjamin-Amand Duchenne, de Boulogne，1806–1875），法国神经病学家，现藏克利夫兰艺术博物馆，编号 2018.7，CC0 开放。
 

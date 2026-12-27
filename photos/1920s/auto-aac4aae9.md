@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-aac4aae9-23f4a599.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-aac4aae9-23f4a599.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Zionist_colonies_on_Sharon._Ben_Shemen%2C_Kindergarten._Children_at_play_LOC_matpc.15197.jpg/960px-Zionist_colonies_on_Sharon._Ben_Shemen%2C_Kindergarten._Children_at_play_LOC_matpc.15197.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 7b210fbbc5334645edb691786c4b6dc3cd6700f56eea84b25959cf8b9bbbd55e
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先看孩子们的游戏与场地：游戏的日常性与移民事业的历史性在同一画面里叠加，照片的朴素，恰是档案的价值所在。
 ---
 
-![Zionist colonies on Sharon. Ben Shemen](https://20century.chenhua.net/photos/1920s/auto-aac4aae9-23f4a599.jpg)
+![Zionist colonies on Sharon. Ben Shemen](https://photo20c.chenhua.net/photos/1920s/auto-aac4aae9-23f4a599.jpg)
 
 一张约 1920 年的纪实照片：沙龙平原（Sharon）犹太复国主义农业移民点 Ben Shemen 的幼儿园，儿童在其中玩耍。摄影出自 G. Eric 与 Edith Matson 夫妇的马特森摄影收藏（美国国会图书馆，编号 matpc.15197，底片规格为玻璃干版），经维基共享资源开放，公有领域。
 

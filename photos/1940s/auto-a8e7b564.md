@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-a8e7b564-430e6a7a.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-a8e7b564-430e6a7a.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Corn_Shipment%29_-_%28Corn_Feed_Imported_Under_the_Marshall_Plan_-_DPLA_-_2256fac5e306cf09debe9667ce457298.jpg/960px-Corn_Shipment%29_-_%28Corn_Feed_Imported_Under_the_Marshall_Plan_-_DPLA_-_2256fac5e306cf09debe9667ce457298.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: a8d1e7c212b9eae5012aded128677e3c0676733f9d51c23b587fd10432d05648
 image_width: 960
@@ -86,7 +86,7 @@ note: |-
   看这张照片先看玉米与装卸场面：袋装粮料的堆积、码头的作业——一船玉米的重量，就是一个冬天的口粮。
 ---
 
-![Corn Shipment) - (Corn Feed Imported U](https://20century.chenhua.net/photos/1940s/auto-a8e7b564-430e6a7a.jpg)
+![Corn Shipment) - (Corn Feed Imported U](https://photo20c.chenhua.net/photos/1940s/auto-a8e7b564-430e6a7a.jpg)
 
 一张 1948 年的纪实照片：马歇尔计划下的玉米饲料进口——美国玉米作为援助物资运抵欧洲。记录署名美国国务院，影像由美国国家档案馆转出（经数字公共图书馆 DPLA 合作项目数字化），经维基共享资源开放，公有领域。
 

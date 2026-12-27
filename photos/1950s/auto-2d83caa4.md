@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1950s/auto-2d83caa4-1a51f9bc.jpg
+image: https://photo20c.chenhua.net/photos/1950s/auto-2d83caa4-1a51f9bc.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/9/9b/Jean_Martinon_Conducts_in_NHK_Symphony_Orchestra%2C_Tokyo_Oct._13_1953_IMG_20190606_0018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: d4d35d02ed28f6b01b100e40664c43196de4f1381406775281e114c4fb192e32
 image_width: 920
@@ -81,7 +81,7 @@ note: |-
   看这张照片先看舞台：指挥的姿态、乐团席位的排布——一场 1953 年的音乐会，就是战后东京文化生活的切片，指挥台上的背影就是焦点，1953 年的东京第一次这样近距离接触欧洲指挥。
 ---
 
-![Jean Martinon Conducts in NHK Symphony](https://20century.chenhua.net/photos/1950s/auto-2d83caa4-1a51f9bc.jpg)
+![Jean Martinon Conducts in NHK Symphony](https://photo20c.chenhua.net/photos/1950s/auto-2d83caa4-1a51f9bc.jpg)
 
 一张 1953 年 10 月 13 日的东京纪实照片：法国指挥家让·马蒂农（Jean Martinon）指挥 NHK 交响乐团在东京演出。记录作者不详（源站未著录），影像出自 NHK 交响乐团编《NHK 交响乐团五十年史》（1977 年）的口绘写真页，经维基共享资源开放，公有领域。
 

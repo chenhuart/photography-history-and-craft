@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1880s/cle-ff484ab9-6af60827.jpg
+image: https://photo19c.chenhua.net/photos/1880s/cle-ff484ab9-6af60827.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2016.266.16/2016.266.16_web.jpg
 image_sha256: 40736ad35d5963f518567ddac96ebd6eee021acd1d8c1f737da1164f7cc90c1a
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找队列的中心：王公的位置、坐具与华盖是权力坐标；再看服饰的等级差异——头巾形制、佩剑与项链的规制，是土邦宫廷身份的无声语言。
 ---
 
-![Maharaja Scindia, Nobles, and High Officials, Gwalior](https://19century.chenhua.net/photos/1880s/cle-ff484ab9-6af60827.jpg)
+![Maharaja Scindia, Nobles, and High Officials, Gwalior](https://photo19c.chenhua.net/photos/1880s/cle-ff484ab9-6af60827.jpg)
 
 一张 1887 年的照片：题名「辛迪亚王公、贵族与高级官员，瓜廖尔」（Maharaja Scindia, Nobles, and High Officials, Gwalior），瓜廖尔（今中央印度邦）的土邦宫廷题材。记录署名拉贾·丁·达亚尔（Raja Deen Dayal，1844–1905），现藏克利夫兰艺术博物馆，编号 2016.266.16，以 CC0 开放；源站未附著录，画面内容以题名为据。
 

@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-ad949d8d-aa8ee4c3.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-ad949d8d-aa8ee4c3.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Taiwan_Railway_Steam_Locomotive_Class_B6.jpg/960px-Taiwan_Railway_Steam_Locomotive_Class_B6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 925ce19d8cac64ce0e5a0168a6441fdf0d4dcf0ece26ba1d42f415244c283bdb
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
 
 
 
-![Taiwan, China Railway Steam Locomotive Class B6](https://20century.chenhua.net/photos/1900s/auto-ad949d8d-aa8ee4c3.jpg)
+![Taiwan, China Railway Steam Locomotive Class B6](https://photo20c.chenhua.net/photos/1900s/auto-ad949d8d-aa8ee4c3.jpg)
 
 一张 1900 年代的纪实照片：中国铁路 B6 型蒸汽机车。记录署名作者不详，经维基共享资源开放，公有领域。
 

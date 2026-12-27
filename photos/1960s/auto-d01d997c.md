@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1960s/auto-d01d997c-57d08a91.jpg
+image: https://photo20c.chenhua.net/photos/1960s/auto-d01d997c-57d08a91.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/0b/Apollo_11_video_after_moonwalk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: e6fd6b642159ac64cb3d77e0f67b1085f13deafa19956a12427aedbfc223408c
 image_width: 945
@@ -77,7 +77,7 @@ note: |-
   看这张影像先看画面的质量：视频信号的颗粒、月面场景的构图——一场全球直播的中间帧，就是登月任务的另一条证据链；胶片与视频双轨记录，才拼出完整的月面行走；电视把登月变成直播事件，静帧是直播的证据，视频档案与胶片档案并列，两条证据链都收进任务档案。
 ---
 
-![Apollo 11 video after moonwalk](https://20century.chenhua.net/photos/1960s/auto-d01d997c-57d08a91.jpg)
+![Apollo 11 video after moonwalk](https://photo20c.chenhua.net/photos/1960s/auto-d01d997c-57d08a91.jpg)
 
 一张 1969 年 7 月 20 日的航天影像：阿波罗 11 号月面行走后的视频静帧——源站著录注明这是「Apollo 11 video after moonwalk」的静帧（still）。记录署名 NASA，影像经维基共享资源开放，公有领域。
 

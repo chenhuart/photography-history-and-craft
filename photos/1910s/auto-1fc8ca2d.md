@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-1fc8ca2d-8bdc29ec.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-1fc8ca2d-8bdc29ec.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Biplane_at_Dominguez_Field_1912_CHS-11717.jpg/960px-Biplane_at_Dominguez_Field_1912_CHS-11717.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 1b2b9e35522d310c57c600faaa6164eb8b5d4caf29ad432785629434b6241a2b
 image_width: 960
@@ -81,6 +81,6 @@ note: |-
   一张 1912 年拍摄的纪实照片：飞行员希拉里·比奇在多米格斯山飞行场上空驾驶双翼机，他是林肯·比奇的兄弟。飞机为木结构、蒙布机翼与尾面，正在向右爬升，下方是平整的土跑道，远处聚集着人群与早期的车辆。作者不详，来源为南加州历史学会收藏，经维基共享资源开放，公有领域。1912 年的飞行表演是新兴运动的大众展示：多米格斯山飞行场是加州早期航空活动的重要场地，这类照片既是新闻记录也是航空史的档案。照片属于当时常见的档案摄影，多为银盐印相，画面动感强但曝光时间较长，因此飞机与人群的清晰度是衡量技术的关键。看这张照片先找飞机的爬升角度与跑道的方向，再看远处人群的聚集方式——那是观众观看飞行表演的标准距离，也是这项新运动与公众的距离。
 ---
 
-![Biplane at Dominguez Field 1912 CHS-11](https://20century.chenhua.net/photos/1910s/auto-1fc8ca2d-8bdc29ec.jpg)
+![Biplane at Dominguez Field 1912 CHS-11](https://photo20c.chenhua.net/photos/1910s/auto-1fc8ca2d-8bdc29ec.jpg)
 
 一张 1912 年拍摄的纪实照片：飞行员希拉里·比奇在多米格斯山飞行场上空驾驶双翼机，他是林肯·比奇的兄弟。飞机为木结构、蒙布机翼与尾面，正在向右爬升，下方是平整的土跑道，远处聚集着人群与早期的车辆。作者不详，来源为南加州历史学会收藏，经维基共享资源开放，公有领域。1912 年的飞行表演是新兴运动的大众展示：多米格斯山飞行场是加州早期航空活动的重要场地，这类照片既是新闻记录也是航空史的档案。照片属于当时常见的档案摄影，多为银盐印相，画面动感强但曝光时间较长，因此飞机与人群的清晰度是衡量技术的关键。看这张照片先找飞机的爬升角度与跑道的方向，再看远处人群的聚集方式——那是观众观看飞行表演的标准距离，也是这项新运动与公众的距离。

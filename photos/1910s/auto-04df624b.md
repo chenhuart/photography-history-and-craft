@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-04df624b-a004d621.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-04df624b-a004d621.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Amundsen%27s_expedition_at_the_South_Pole_-_LOC_3b17881u.jpg/960px-Amundsen%27s_expedition_at_the_South_Pole_-_LOC_3b17881u.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 7676ff8eb4a6b5395eb1576907af339b3cff3b9d9e448e6b64bbd330e0366a7e
 image_width: 960
@@ -80,6 +80,6 @@ note: |-
   一张约 1911 至 1912 年间拍摄的纪实照片：罗阿尔德·阿蒙森探险队在通往南极点的途中的另一处营地。来源为美国国会图书馆摄影与版画部门，编号 cph.3b17881，经维基共享资源开放，公有领域。阿蒙森远征队于 1910 至 1912 年间完成人类首次抵达南极点的任务，比斯科特一行早了约五周；沿途营地的照片多由队员拍摄，记录了雪屋、狗拉雪橇与补给线。这类影像在当时多用于向公众展示远征的细节，后多被冲洗成明信片或印入书籍。国会图书馆把这张照片收进摄影与版画部门，是它作为公共档案被保存的痕迹。看这张照片先找营地的布局与雪屋的形态，再看狗与雪橇的位置——阿蒙森的远征以狗拉雪橇与滑雪战术著称，这套后勤系统正是他取胜的关键。
 ---
 
-![Amundsen's expedition at the South Pol](https://20century.chenhua.net/photos/1910s/auto-04df624b-a004d621.jpg)
+![Amundsen's expedition at the South Pol](https://photo20c.chenhua.net/photos/1910s/auto-04df624b-a004d621.jpg)
 
 一张约 1911 至 1912 年间拍摄的纪实照片：罗阿尔德·阿蒙森探险队在通往南极点的途中的另一处营地。来源为美国国会图书馆摄影与版画部门，编号 cph.3b17881，经维基共享资源开放，公有领域。阿蒙森远征队于 1910 至 1912 年间完成人类首次抵达南极点的任务，比斯科特一行早了约五周；沿途营地的照片多由队员拍摄，记录了雪屋、狗拉雪橇与补给线。这类影像在当时多用于向公众展示远征的细节，后多被冲洗成明信片或印入书籍。国会图书馆把这张照片收进摄影与版画部门，是它作为公共档案被保存的痕迹。看这张照片先找营地的布局与雪屋的形态，再看狗与雪橇的位置——阿蒙森的远征以狗拉雪橇与滑雪战术著称，这套后勤系统正是他取胜的关键。

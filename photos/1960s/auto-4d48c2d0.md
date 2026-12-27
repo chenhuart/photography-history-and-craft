@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1960s/auto-4d48c2d0-6ff80fc4.jpg
+image: https://photo20c.chenhua.net/photos/1960s/auto-4d48c2d0-6ff80fc4.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Aikatalo-1960.jpg/960px-Aikatalo-1960.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: edce59ea2af86cb6db954c70f9448aa47661a15e35afe904c828c9b725f4f643
 image_width: 960
@@ -78,7 +78,7 @@ note: |-
   看这张照片先看施工状态：脚手架的层数、结构的进度——一座 1960 年的在建建筑，就是城市生长史的切片；施工照片与竣工照并看，才能读出工期；照片存于赫尔辛基市档案，编号 HS 11，市档案保存了施工各阶段，照片可与竣工图对照，工期与工艺都在其中。
 ---
 
-![Aikatalo-1960](https://20century.chenhua.net/photos/1960s/auto-4d48c2d0-6ff80fc4.jpg)
+![Aikatalo-1960](https://photo20c.chenhua.net/photos/1960s/auto-4d48c2d0-6ff80fc4.jpg)
 
 一张 1960 年 1 月的纪实照片：赫尔辛基 Aikatalo 建筑的早期施工阶段——照片记录的是工期中的状态。记录作者不详（源站未著录），影像出自赫尔辛基市档案（HS 11），经维基共享资源开放，公有领域。
 

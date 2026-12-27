@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-d41faf64-e2ac2db6.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-d41faf64-e2ac2db6.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Baltic_shipyard_launch.jpg/960px-Baltic_shipyard_launch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: b5c3dff992750969f2ce46f4be5adf873bda784b4204915b26408a7112bc2c80
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   看这张照片先找船名与下水架：战列舰的体量要靠船厂的吊车来衬托；再看人群的位置——下水仪式的观众席就是工业时代的看台。
 ---
 
-![Baltic shipyard launch](https://20century.chenhua.net/photos/1900s/auto-d41faf64-e2ac2db6.jpg)
+![Baltic shipyard launch](https://photo20c.chenhua.net/photos/1900s/auto-d41faf64-e2ac2db6.jpg)
 
 一张 1900 年 5 月的纪实照片：波罗的海沿岸船厂的下水仪式——战列舰「Pobeda」（胜利号）下水。记录署名 Karl Bulla，来源维基共享资源，公有领域；源站著录注明影像出自俄国《Niva》杂志 1900 年 5 月 20 日第 21 期第 424a 页，2007 年由纸质版扫描数字化。
 

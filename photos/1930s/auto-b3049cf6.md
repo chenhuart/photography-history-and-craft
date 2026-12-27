@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-b3049cf6-f28bc071.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-b3049cf6-f28bc071.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Flaming_Hindenburg_wreckage_1937.jpg/960px-Flaming_Hindenburg_wreckage_1937.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 51fe1379300c76af253637c7d493082ad50f453833065bcf9ef368ddff2dd95a
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   看这张照片先找戴白帽的人员——灾难现场的角色分布；一张照片里的火与人群，是飞艇时代终点的完整叙事。
 ---
 
-![Flaming Hindenburg wreckage 1937](https://20century.chenhua.net/photos/1930s/auto-b3049cf6-f28bc071.jpg)
+![Flaming Hindenburg wreckage 1937](https://photo20c.chenhua.net/photos/1930s/auto-b3049cf6-f28bc071.jpg)
 
 一张 1937 年 5 月 6 日（拍摄于 5 月 7 日归档）的新闻照片：兴登堡号燃烧的残骸。摄影出自 International News Soundphoto；源站著录：飞艇残骸在新泽西州莱克赫斯特地面燃烧，画面左下可见戴白帽的人员，疑似莱克赫斯特海军部队的水兵。影像经维基共享资源开放，公有领域。
 

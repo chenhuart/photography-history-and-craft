@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-c47cb437-450c0640.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-c47cb437-450c0640.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/John_Francis_McCormack_by_Arnold_Genthe%2C_c._1920%2C_gelatin_silver_print%2C_from_the_National_Portrait_Gallery_-_NPG-NPG_77_339.jpg/960px-John_Francis_McCormack_by_Arnold_Genthe%2C_c._1920%2C_gelatin_silver_print%2C_from_the_National_Portrait_Gallery_-_NPG-NPG_77_339.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 8fbda98f70019147962a61531ad5225fa293e5585af5918789f75ac858068b75
 image_width: 960
@@ -87,7 +87,7 @@ note: |-
   看这张照片先看面部光与背景的处理——那是「摄影作为艺术」主张的样本：名人肖像不靠头衔布景，靠光影立传；一张好肖像，让人先看见人，再看见职业。
 ---
 
-![John Francis McCormack by Arnold Genth](https://20century.chenhua.net/photos/1920s/auto-c47cb437-450c0640.jpg)
+![John Francis McCormack by Arnold Genth](https://photo20c.chenhua.net/photos/1920s/auto-c47cb437-450c0640.jpg)
 
 一张约 1920 年的银盐肖像照片：男中音歌唱家 John Francis McCormack。摄影出自 Arnold Genthe——以旧金山华人社区影像与现代主义肖像著称的摄影师；画面藏于美国国家肖像画廊（编号 NPG-NPG 77 339），该馆以 CC0 释出数字影像，经维基共享资源开放。
 

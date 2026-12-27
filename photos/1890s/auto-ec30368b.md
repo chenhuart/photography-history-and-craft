@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-ec30368b-6fe341ae.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-ec30368b-6fe341ae.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Seattle_Daily_Times_newspaper_office%2C_ca_1896_%28SEATTLE_3113%29.jpg/960px-Seattle_Daily_Times_newspaper_office%2C_ca_1896_%28SEATTLE_3113%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 4dbfb7de3a55e18e049d606e417f8b6ba8cf6be1ed5854253284e25c06d824a6
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   看这张照片先找营业柜台、办公桌椅与铅字排字设备的痕迹——一座城市的舆论机器，在照片里是有具体房间和设备的。
 ---
 
-![Seattle Daily Times newspaper office, ca. 1896](https://19century.chenhua.net/photos/1890s/auto-ec30368b-6fe341ae.jpg)
+![Seattle Daily Times newspaper office, ca. 1896](https://photo19c.chenhua.net/photos/1890s/auto-ec30368b-6fe341ae.jpg)
 
 一张约 1896 年的纪实照片：「Seattle Daily Times newspaper office」——西雅图《每日时报》报馆。记录不详，出自西雅图照片档案（编号 SEATTLE 3113），经维基共享资源开放，公有领域。
 

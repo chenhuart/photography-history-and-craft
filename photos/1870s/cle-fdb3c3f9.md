@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-fdb3c3f9-b8abd270.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-fdb3c3f9-b8abd270.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.6.y/2024.6.y_web.jpg
 image_sha256: f686c545c636a5506fcdf76ea91e0c4d9476a47a6745f5d98dcbacad835111bb
 image_width: 900
@@ -76,7 +76,7 @@ note: |-
   看这张照片先看人物的衣着、佩饰与队列关系，再看背景的山势——服饰与地形共同标注了这群人的位置。
 ---
 
-![Group of Natives from Near Khyber Pass](https://19century.chenhua.net/photos/1870s/cle-fdb3c3f9-b8abd270.jpg)
+![Group of Natives from Near Khyber Pass](https://photo19c.chenhua.net/photos/1870s/cle-fdb3c3f9-b8abd270.jpg)
 
 一张 1878 至 1880 年的蛋白印相照片，题名《Group of Natives from Near Khyber Pass》（开伯尔山口附近的土著人群），记录署名 John Burke；来源为克利夫兰艺术博物馆（馆藏编号 2024.6.y），CC0 1.0 开放。
 

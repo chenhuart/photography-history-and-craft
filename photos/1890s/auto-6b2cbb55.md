@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-6b2cbb55-e6b25dbc.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-6b2cbb55-e6b25dbc.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Men_in_a_tavern_in_Southern_California%2C_ca.1890-1900_%28CHS-802%29.jpg/960px-Men_in_a_tavern_in_Southern_California%2C_ca.1890-1900_%28CHS-802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: d28bc15fcddbc32dad93118915fedc0f80e3905b4554fb42e531bf4fb6eefd7f
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   看这张照片先找吧台的层次：酒瓶、杯子与镜子构成酒馆的标准布景；再看调酒师的姿势——举杯向镜头是 1890 年代照片里罕见的直接互动；最后看桌边人的衣饰：马甲、领带与帽子，是判断他们职业身份的线索。
 ---
 
-![Men in a tavern in Southern California](https://19century.chenhua.net/photos/1890s/auto-6b2cbb55-e6b25dbc.jpg)
+![Men in a tavern in Southern California](https://photo19c.chenhua.net/photos/1890s/auto-6b2cbb55-e6b25dbc.jpg)
 
 一张约 1890 至 1900 年的照片：南加州一间酒馆（saloon）内的男子群像。记录署名 C. C. 皮尔斯（Pierce, C.C., 1861–1946），藏加州历史学会（California Historical Society），编号 CHS-802，经维基共享资源开放，公有领域。源站著录描述：酒馆内至少十六名男子，有人立在吧台旁、有人坐在两张桌边；调酒师身穿马甲立于吧台后，举杯向镜头致意。
 

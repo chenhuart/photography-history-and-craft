@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-038aefe2-7b6927a1.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-038aefe2-7b6927a1.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Gurdwara_Bazar_at_Nairobi%2C_Kenya%2C_1939.jpg/960px-Gurdwara_Bazar_at_Nairobi%2C_Kenya%2C_1939.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 870adbcf62308c09675b049189ac2b901401ef0498f224347afda63a27a96f77
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先找招牌上的名称——「Sikh Temple Bazar」的拼写是断代与断地的线索；一张庙宇照片，记录的是一个社群把信仰空间搬到大洋彼岸的历程。
 ---
 
-![Gurdwara Bazar at Nairobi, Kenya, 1939](https://20century.chenhua.net/photos/1930s/auto-038aefe2-7b6927a1.jpg)
+![Gurdwara Bazar at Nairobi, Kenya, 1939](https://photo20c.chenhua.net/photos/1930s/auto-038aefe2-7b6927a1.jpg)
 
 一张 1939 年的纪实照片：肯尼亚内罗毕的锡克教庙宇（Gurdwara Bazar）。源站著录：这是如今所称的 Gurdwara Bazar 锡克庙，1939 年照片中招牌写作「Sikh Temple Bazar」；该庙为肯尼亚最古老的锡克庙宇之一，1918 年由 Sardar Gurdit Singh Nayer 建立。记录未详署名，经维基共享资源开放，公有领域。
 

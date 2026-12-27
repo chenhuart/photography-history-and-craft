@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-32aa239e-9baec919.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-32aa239e-9baec919.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Miami_and_Erie_Canal%2C_Waterville%2C_Ohio_%28approximately_1900%29_-_DPLA_-_e770049c940868734abaec86f6a8635b.jpg/960px-Miami_and_Erie_Canal%2C_Waterville%2C_Ohio_%28approximately_1900%29_-_DPLA_-_e770049c940868734abaec86f6a8635b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: c8aa56995c460068772961e73e1df4bbb7724bfabe4152aeea3839d7ab4f5dd7
 image_width: 960
@@ -86,7 +86,7 @@ note: |-
   看这张照片先找骡队与船的连线：挽具、绳索、距离——一种慢速物流如何运转；再想河面的宽度与船的尺寸：运河时代的「 freight 」就是这几米宽的水道。
 ---
 
-![Miami and Erie Canal, Waterville, Ohio](https://20century.chenhua.net/photos/1900s/auto-32aa239e-9baec919.jpg)
+![Miami and Erie Canal, Waterville, Ohio](https://photo20c.chenhua.net/photos/1900s/auto-32aa239e-9baec919.jpg)
 
 一张约 1900 年的纪实照片：俄亥俄州沃特维尔（Waterville）的迈阿密—伊利运河（Miami and Erie Canal）。记录署名查尔斯·F·门辛（Charles F. Mensing，1880–1950），藏于数字公共图书馆联盟（DPLA），经维基共享资源开放，公有领域。
 

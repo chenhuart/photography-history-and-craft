@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1840s/cle-f127afde-47e8d167.jpg
+image: https://photo19c.chenhua.net/photos/1840s/cle-f127afde-47e8d167.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1987.18/1987.18_web.jpg
 image_sha256: d7f3886e385973f3bce0c5038fe00ebd349ed29d1fa2c1ec320346fb1cc185de
 image_width: 655
@@ -72,7 +72,7 @@ note: |-
   看这张照片先看两位渔妇的衣着与背景：粗布外衣、海风里的日常——与爱丁堡沙龙肖像并排看，同一位摄影师的镜头同时装着两种苏格兰，这正是一批好照片的宽度。
 ---
 
-![Newhaven Fishwives, Jeanie Wilson and Annie Linton](https://19century.chenhua.net/photos/1840s/cle-f127afde-47e8d167.jpg)
+![Newhaven Fishwives, Jeanie Wilson and Annie Linton](https://photo19c.chenhua.net/photos/1840s/cle-f127afde-47e8d167.jpg)
 
 一张 1845 年的照片：源站题名「Newhaven Fishwives, Jeanie Wilson and Annie Linton」——纽黑文的两位渔妇 Jeanie Wilson 与 Annie Linton。记录署名 David Octavius Hill（英国，1802–1870），现藏克利夫兰艺术博物馆（编号 1987.18），CC0 开放。
 

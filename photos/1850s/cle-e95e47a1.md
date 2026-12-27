@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-e95e47a1-639686cd.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-e95e47a1-639686cd.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1990.120/1990.120_web.jpg
 image_sha256: 55db44c1d8c7e076e743c3a6b819fe01b23101fb77ac183ac5a917138b6a19b7
 image_width: 638
@@ -72,7 +72,7 @@ note: |-
   看这张照片先看街道的纵深与两侧建筑：石墙的质感与阴影的分布——萨尔茨曼拍生活也拍石材，两个耶路撒冷在同一帧里。
 ---
 
-![Street in the Arab Quarter, Jerusalem](https://19century.chenhua.net/photos/1850s/cle-e95e47a1-639686cd.jpg)
+![Street in the Arab Quarter, Jerusalem](https://photo19c.chenhua.net/photos/1850s/cle-e95e47a1-639686cd.jpg)
 
 一张 1854 年的照片：题名「耶路撒冷阿拉伯街区街道」（Street in the Arab Quarter, Jerusalem），画面主体是耶路撒冷阿拉伯区的一条街道。记录署名奥古斯特·萨尔茨曼（Auguste Salzmann，1824–1872），法国摄影师，现藏克利夫兰艺术博物馆，编号 1990.120，CC0 开放。
 

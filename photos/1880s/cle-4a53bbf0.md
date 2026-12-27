@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1880s/cle-4a53bbf0-1ef04ee9.jpg
+image: https://photo19c.chenhua.net/photos/1880s/cle-4a53bbf0-1ef04ee9.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2023.121.10.1/2023.121.10.1_web.jpg
 image_sha256: 1dfb450b6899709a0cd13fc62c264c4e5515817d2e954a7c5ab2d1414eb4113b
 image_width: 900
@@ -70,7 +70,7 @@ note: |-
   专员（Commissioner）是英属印度分区的行政长官，其官邸是驻地的权力地标；Deen Dayal 拍摄了大量驻地建筑——官邸、教堂、兵营——它们与人物合影共同构成 1880 年代占西的「城市档案」，而这类建筑影像在当时的留存极为有限，是重建驻地城镇面貌的少数材料。看这张照片先找建筑的细部：外廊、窗户与屋顶的形式是殖民时期公共建筑的通用语汇；再看镜头前有无行人——官邸影像的价值一半在建筑，一半在其周围的生活痕迹；同一页上还有牧师居所与无题帧，一页拼出一段驻地史。一页拼出一段驻地史：官邸、牧师居所与无题帧同页，行政与宗教互为注脚。
 ---
 
-![Commissioner's house, Jhansi (recto)](https://19century.chenhua.net/photos/1880s/cle-4a53bbf0-1ef04ee9.jpg)
+![Commissioner's house, Jhansi (recto)](https://photo19c.chenhua.net/photos/1880s/cle-4a53bbf0-1ef04ee9.jpg)
 
 一张约 1882 至 1887 年间的纪实照片：占西专员公署（Commissioner’s house）建筑外观，位于相片正面。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.10.1），CC0 开放。
 

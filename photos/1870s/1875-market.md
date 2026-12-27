@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/1875-market-ccd9e2c6.jpg
+image: https://photo19c.chenhua.net/photos/1870s/1875-market-ccd9e2c6.jpg
 source_image: https://ids.si.edu/ids/deliveryService?id=SAAM-1997.105.27_1
 image_sha256: 742ed595b3ea8e27825e76552a8cc18879e58603e5bc034d1a6fe9aea4d518ad
 image_width: 1600
@@ -76,7 +76,7 @@ note: |-
   看这张照片先找摊位的分布：沿墙的线性排列还是围合的广场格局；再看人——挑东西的、站着说话的，集市照片的价值就藏在这些不动声色的姿态里。
 ---
 
-![城墙外的集市日](https://19century.chenhua.net/photos/1870s/1875-market-ccd9e2c6.jpg)
+![城墙外的集市日](https://photo19c.chenhua.net/photos/1870s/1875-market-ccd9e2c6.jpg)
 
 一张 1875 年的影像：危地马拉城墙外的集市日。记录出自史密森尼美国艺术博物馆，作者不详，以 CC0 开放。
 

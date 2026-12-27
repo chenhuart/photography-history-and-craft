@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-f0880fcd-492e8f33.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-f0880fcd-492e8f33.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/School_for_Aboriginal_Children_in_Nan%C5%8D%2C_Formosa_under_Japanese_rule.jpg/960px-School_for_Aboriginal_Children_in_Nan%C5%8D%2C_Formosa_under_Japanese_rule.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 64ff9057703c6b5b0b685160f9115dad7351a0de7db66dcd9134e7c88b776d23
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
 
 
 
-![School for Aboriginal Children in Nanō](https://20century.chenhua.net/photos/1930s/auto-f0880fcd-492e8f33.jpg)
+![School for Aboriginal Children in Nanō](https://photo20c.chenhua.net/photos/1930s/auto-f0880fcd-492e8f33.jpg)
 
 一张约 1933–1937 年的中国台湾纪实照片：日治时期南澳（Nanō）的「番童教育所」。影像出自《中国台湾写真大观》。源站著录：「番童教育所」（Bandō Kyōikusho）设于台北州苏澳郡南澳，为当地 Atayal（泰雅尔）族儿童设立，后成为今宜兰县南澳乡南澳国小前身。记录未详署名，经维基共享资源开放，公有领域。
 

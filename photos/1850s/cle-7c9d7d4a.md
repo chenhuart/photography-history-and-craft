@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-7c9d7d4a-48c3ed4f.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-7c9d7d4a-48c3ed4f.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2021.68/2021.68_web.jpg
 image_sha256: 13d8a9ff12f1543b41628575bc8a65d9f6376540dcd0b0850d84952940dd3532
 image_width: 699
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找路线：路的消失点在哪里，水声似乎就在画面里——风景照的纵深永远靠一条被引导的视线。
 ---
 
-![Gorge de la Nouvelle Route des Eaux-Chaudes](https://19century.chenhua.net/photos/1850s/cle-7c9d7d4a-48c3ed4f.jpg)
+![Gorge de la Nouvelle Route des Eaux-Chaudes](https://photo19c.chenhua.net/photos/1850s/cle-7c9d7d4a-48c3ed4f.jpg)
 
 一张约 1851 年的照片：题名「新温泉路峡谷」(Gorge de la Nouvelle Route des Eaux-Chaudes)，画面主体是法国比利牛斯山区温泉路沿线的一条峡谷。记录署名 John Stewart（1800–1887），旅英摄影师，现藏克利夫兰艺术博物馆，编号 2021.68，CC0 开放；源站未附著录。
 

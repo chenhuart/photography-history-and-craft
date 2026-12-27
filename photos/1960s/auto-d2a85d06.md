@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1960s/auto-d2a85d06-b9c46186.jpg
+image: https://photo20c.chenhua.net/photos/1960s/auto-d2a85d06-b9c46186.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Mercury_Project_%286100319%29.jpg/960px-Mercury_Project_%286100319%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: fc489eb7dd7fd8104ea9512adb3762aa9b61281642e7c3a137c24f90e2020be4
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这张照片先看发射瞬间：火箭离台的烟焰、发射台的构型——一次不载人的测试，为载人的水星计划铺路；MA-2 是无水星舱无人的系统验证，测试档案为载人飞行铺路，MA-2 的编号属于计划序列，测试飞行也有自己的档案，编号 6100319 就是证明，测试档案是计划的第一层，水星计划以测试飞行起家。
 ---
 
-![Mercury Project (6100319)](https://20century.chenhua.net/photos/1960s/auto-d2a85d06-b9c46186.jpg)
+![Mercury Project (6100319)](https://photo20c.chenhua.net/photos/1960s/auto-d2a85d06-b9c46186.jpg)
 
 一张 1961 年 2 月 24 日的纪实照片：水星-阿特拉斯 2 号（Mercury Atlas MA-2）的发射——一次不载人的水星舱亚轨道测试飞行。记录署名 NASA，影像由马歇尔太空飞行中心编目（编号 6100319），经维基共享资源开放，公有领域。
 

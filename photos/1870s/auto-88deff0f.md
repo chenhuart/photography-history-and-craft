@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1870s/auto-88deff0f-be9837a8.jpg
+image: https://photo19c.chenhua.net/photos/1870s/auto-88deff0f-be9837a8.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Werkende_olifanten_in_een_timmerwerkplaats%2C_Rangoon%2C_unie_van_Myanmar_%28vroeger_Birma%29%2C_RP-F-00-6672-3.jpg/960px-Werkende_olifanten_in_een_timmerwerkplaats%2C_Rangoon%2C_unie_van_Myanmar_%28vroeger_Birma%29%2C_RP-F-00-6672-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: fd9ebf36b045acf3f57eb58ff23068ab47836b5e2018544603561ccf88f04d6c
 image_width: 960
@@ -88,7 +88,7 @@ note: |-
   看这张照片先找大象与木材的关系：象鼻如何操作木料、象与人的配合；再看木材场的规模——堆叠的木料与场地，是读柚木贸易的入口。
 ---
 
-![Werkende olifanten in een timmerwerkpl](https://19century.chenhua.net/photos/1870s/auto-88deff0f-be9837a8.jpg)
+![Werkende olifanten in een timmerwerkpl](https://photo19c.chenhua.net/photos/1870s/auto-88deff0f-be9837a8.jpg)
 
 一张 1870 年的东南亚纪实照片：仰光（Rangoon）木材厂中作业的工象。记录出自荷兰国家博物馆（编号 RP-F-00-6672-3），照片正面有手写题记「Elephants working in Timber-yards - Rangoon.」，以 CC0 开放。
 

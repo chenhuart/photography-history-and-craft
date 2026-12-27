@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-2592a2fa-1663ded2.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-2592a2fa-1663ded2.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1995.78/1995.78_web.jpg
 image_sha256: 3e930c4770fdb2dedd86ff41f5e4e478547efcb124939b867ac1a55924f3266c
 image_width: 695
@@ -71,7 +71,7 @@ note: |-
   补充：画面为约塞米蒂教堂岩与倒影，岩壁与水面构成主体；观看时先找岩壁的形态，再看倒影的完整性。
 ---
 
-![Cathedral Rocks and Reflections, Yosemite](https://19century.chenhua.net/photos/1860s/cle-2592a2fa-1663ded2.jpg)
+![Cathedral Rocks and Reflections, Yosemite](https://photo19c.chenhua.net/photos/1860s/cle-2592a2fa-1663ded2.jpg)
 
 一张 1864 年的照片：《约塞米蒂：教堂岩与倒影》（Cathedral Rocks and Reflections, Yosemite）。记录署名美国摄影师查尔斯·利兰德·威德（Charles Leander Weed，1824–1903），藏克利夫兰艺术博物馆（编号 1995.78），CC0 开放。源站未附著录描述，画面以题名为准。
 

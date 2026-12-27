@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-cca99325-bb2d022b.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-cca99325-bb2d022b.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Part_of_a_Fringe_of_Junks_or_River_Boats_at_Wan_Hsien.jpg/960px-Part_of_a_Fringe_of_Junks_or_River_Boats_at_Wan_Hsien.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: af0c3510b4346e1c13d6b97d47dfa5ec75caf89535229631574381202f7bb5d6
 image_width: 960
@@ -78,7 +78,7 @@ note: |-
   源站著录交代了来源：伯德是 19 世纪末最著名的英国女性旅行家与摄影师之一，她的中国影像集是早期西方中国记录的重要收藏。万县位于长江上游，是四川东部的重要港口，江面上帆墙林立是长江航运的常态。看这张照片先注意帆船的排布与江岸的关系，再想伯德的旅行记录方式——她的照片多配有实地笔记，影像与文字互为注脚。伯德在 1890 年代沿长江溯流而上，其照片与游记共同构成了西方读者认识中国内地的窗口。万县的帆船与码头是长江上游航运的常态，这类影像也是研究长江港口史的早期材料。
 ---
 
-![Part of a Fringe of Junks or River Boa](https://20century.chenhua.net/photos/1900s/auto-cca99325-bb2d022b.jpg)
+![Part of a Fringe of Junks or River Boa](https://photo20c.chenhua.net/photos/1900s/auto-cca99325-bb2d022b.jpg)
 
 一张 1900 年前的纪实照片：万县（Wan Hsien，今重庆万州）江边的一排帆船或河船。记录署名 Isabella Lucy Bird（伊莎贝拉·伯德），出自其著作《Chinese Picture: notes on photographs made in China》相关影像，经维基共享资源开放，公有领域。
 

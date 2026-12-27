@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-eb1ab34c-22f3ee83.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-eb1ab34c-22f3ee83.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Church_of_Our_Lady_of_Guadalupe%2C_near_Mexico_City%2C_Mexico%2C_ca.1900_%28CHS-686%29.jpg/960px-Church_of_Our_Lady_of_Guadalupe%2C_near_Mexico_City%2C_Mexico%2C_ca.1900_%28CHS-686%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 10e95d47a6cac0654ab62be42e63a521d18696846fafe2bcbeff1e8d81b6920b
 image_width: 960
@@ -90,7 +90,7 @@ note: |-
   看这张照片先数人群：朝圣者的规模与分布；再看钟塔与穹顶的组合——双塔夹穹顶的立面构图，是墨西哥巴洛克教堂的典型。
 ---
 
-![Church of Our Lady of Guadalupe, near Mexico City, Mexico, ca.1900 (CHS-686)](https://20century.chenhua.net/photos/1900s/auto-eb1ab34c-22f3ee83.jpg)
+![Church of Our Lady of Guadalupe, near Mexico City, Mexico, ca.1900 (CHS-686)](https://photo20c.chenhua.net/photos/1900s/auto-eb1ab34c-22f3ee83.jpg)
 
 一张约 1900 年的纪实照片：墨西哥城近郊瓜达卢佩圣母圣殿（Church of Our Lady of Guadalupe）。记录作者不详，来源维基共享资源，公有领域，编号 CHS-686；源站著录完整记录了画面：教堂两座前角各有一座高钟塔，左侧塔楼兼作钟楼，中央穹顶亦清晰可见；教堂前广场上人群拥挤。
 

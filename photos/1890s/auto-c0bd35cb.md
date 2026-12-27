@@ -69,7 +69,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-c0bd35cb-86e22604.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-c0bd35cb-86e22604.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Exterior_view_of_the_first_custom_house_in_California%2C_an_adobe_structure_in_Monterey%2C_ca.1890_%28CHS-322%29.jpg/960px-Exterior_view_of_the_first_custom_house_in_California%2C_an_adobe_structure_in_Monterey%2C_ca.1890_%28CHS-322%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: e63595cda52be252bbc1dbf095cfe2d895edb1a286e922dd2d4e4a550ab61afd
 image_width: 960
@@ -87,7 +87,7 @@ note: |-
   看这张照片先找那圈环绕的阳台，再看铁轨如何把视线带向远方——建筑与交通的并置，正是一个港口小镇的骨架。
 ---
 
-![Exterior view of the first custom hous](https://19century.chenhua.net/photos/1890s/auto-c0bd35cb-86e22604.jpg)
+![Exterior view of the first custom hous](https://photo19c.chenhua.net/photos/1890s/auto-c0bd35cb-86e22604.jpg)
 
 一张约 1890 年的纪实照片：「Exterior view of the first custom house in California, an adobe structure in Monterey」——加利福尼亚州蒙特雷的第一座海关大楼，一座土坯建筑的外观。记录署名 C.C. Pierce（1861–1946），经维基共享资源开放，公有领域。
 

@@ -67,7 +67,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1980s/auto-097ceddb-ed54a454.jpg
+image: https://photo20c.chenhua.net/photos/1980s/auto-097ceddb-ed54a454.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Challenger_explosion.jpg/1920px-Challenger_explosion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 44ef2e2e4d3496fe4b207ac75859c36db0cd7f0b35d3d206d19c053461a5d209
 image_width: 1600
@@ -84,7 +84,7 @@ note: |-
   补充：画面中尾焰呈亮白色，烟迹在蓝天中拉出长痕；帧为肯尼迪航天中心档案影像，编号见记录字段。
 ---
 
-![Challenger explosion](https://20century.chenhua.net/photos/1980s/auto-097ceddb-ed54a454.jpg)
+![Challenger explosion](https://photo20c.chenhua.net/photos/1980s/auto-097ceddb-ed54a454.jpg)
 
 一帧 1986 年 1 月 28 日的航天影像：「挑战者号」航天飞机在起飞后不久爆炸，编号系肯尼迪航天中心档案，记录署名 Kennedy Space Center，来源维基共享资源，公有领域。源站著录写明：右侧固体火箭助推器的 O 型环失效导致爆炸，七名乘组全部遇难；照片拍于事故发生数秒后，画面中可见主发动机与固体助推器的尾焰。
 

@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-dc0453e8-59e58265.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-dc0453e8-59e58265.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Chinese_schepen_%28tongkans%29_in_haven_van_Singapore%2C_RP-F-F01149-FY.jpg/960px-Chinese_schepen_%28tongkans%29_in_haven_van_Singapore%2C_RP-F-F01149-FY.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: a8c973054d5d42877d1cae367a231a83a2ffb22d12c78277daa5add80e1788d1
 image_width: 960
@@ -87,7 +87,7 @@ note: |-
   看这张照片先数船：帆船的密度就是港口的繁忙度；再看船与码头的关系——中国帆船如何停靠与装卸。
 ---
 
-![Chinese schepen (tongkans) in haven va](https://20century.chenhua.net/photos/1900s/auto-dc0453e8-59e58265.jpg)
+![Chinese schepen (tongkans) in haven va](https://photo20c.chenhua.net/photos/1900s/auto-dc0453e8-59e58265.jpg)
 
 一张 1908 年的纪实照片：新加坡港的中国帆船（tongkan，舢板/中式帆船）。记录署名荷兰国立博物馆（Rijksmuseum），来源维基共享资源，CC0 1.0 开放；源站著录注明这是一张相册页照片（foto albumblad），出自一本记录苏门答腊与爪哇风物以及往返荷属东印度航行见闻的旅行相册，拍摄者为匿名摄影师。
 

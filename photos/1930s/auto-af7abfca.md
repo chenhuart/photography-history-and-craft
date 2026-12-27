@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-af7abfca-ba15d59b.png
+image: https://photo20c.chenhua.net/photos/1930s/auto-af7abfca-ba15d59b.png
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/First_Street_of_Honmachi_Keijo_Korea_1930s.png/960px-First_Street_of_Honmachi_Keijo_Korea_1930s.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: f6510c76b4c5c6759337e8e9441e1432770a50d54e91e324ab52b4b6cac7d0e1
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   本町是京城（今首尔）的商业区，殖民时期的街景照片因此带有双重性——城市的现代化与殖民权力并存；观看时需意识到命名与视角的殖民语境，「Keijo」是当时的日治命名。看这张照片先看招牌文字与建筑风格——殖民街景的语言层次；一张照片里的街道，是城市史中需要谨慎阅读的段落。
 ---
 
-![First Street of Honmachi Keijo Korea 1](https://20century.chenhua.net/photos/1930s/auto-af7abfca-ba15d59b.png)
+![First Street of Honmachi Keijo Korea 1](https://photo20c.chenhua.net/photos/1930s/auto-af7abfca-ba15d59b.png)
 
 一张约 1930 年代的朝鲜街景照片：京城（Keijo）本町一条通。源站著录：朝鲜处于日本殖民统治（1910–1945）时期，首尔被称为京城（Keijo）；影像出自研究档案（researchmap.jp）流通。记录未详署名，经维基共享资源开放，公有领域。
 

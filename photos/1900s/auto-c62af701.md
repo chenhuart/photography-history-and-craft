@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-c62af701-7c069f2e.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-c62af701-7c069f2e.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Hopi_Indian_children_playing_on_top_of_an_adobe_dwelling%2C_ca.1900_%28CHS-3929%29.jpg/960px-Hopi_Indian_children_playing_on_top_of_an_adobe_dwelling%2C_ca.1900_%28CHS-3929%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 7539aeeb1c6a75039c632f7a9e607964febbf83d325f9fceb2e77c7288cd3795
 image_width: 960
@@ -86,7 +86,7 @@ note: |-
   源站著录交代了画面：十一名儿童在土坯房顶玩，房屋可见十扇窗，最大的一扇窗台上坐着一个人，背对屋外。土坯建筑是西南原住民社区的居住形制，屋顶是日常活动的延伸空间。看这张照片先注意孩子们在屋顶的位置与姿态，再找窗户与墙面的细节——霍皮族聚落的建筑特征在画面边缘完整呈现。土坯屋顶是霍皮聚落的公共空间：玩耍、晾晒与社交都在屋顶进行。这张照片里的窗户与人物的背姿，记录了聚落生活的私密与公共的边界。Pierce 的这批儿童影像在世纪之交常被用于教育展览。屋顶空间的利用是霍皮聚落的建筑智慧：平屋顶既是工作面也是社交场。这张照片里的孩子们把屋顶当游乐场，而窗台上的人背对屋外——聚落的公私边界就藏在这种日常的安排里。
 ---
 
-![Hopi Indian children playing on top of an adobe dwelling, ca.1900 (CHS-3929)](https://20century.chenhua.net/photos/1900s/auto-c62af701-7c069f2e.jpg)
+![Hopi Indian children playing on top of an adobe dwelling, ca.1900 (CHS-3929)](https://photo20c.chenhua.net/photos/1900s/auto-c62af701-7c069f2e.jpg)
 
 一张约 1900 年的纪实照片：十一名霍皮族（Hopi）儿童在 adobe 土坯房屋顶玩耍。记录署名 C.C. Pierce（1861–1946），来源维基共享资源，公有领域，编号 CHS-3929。
 

@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1890s/cle-99d2a31a-a8b9c494.jpg
+image: https://photo19c.chenhua.net/photos/1890s/cle-99d2a31a-a8b9c494.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1980.135/1980.135_web.jpg
 image_sha256: aa6dbd9c21c245aaf9ba294eb3d1d1abe7c69642e01fbe0c73c12dd7634d6244
 image_width: 644
@@ -72,7 +72,7 @@ note: |-
   看这张照片先注意人物的姿态与背景的处理：怀特的肖像是「室内光+简背景」的配方，人物靠光而不是靠布景被立起来——这张照片的看点，就是光如何把一位普通女士拍成画面中心。
 ---
 
-![Julia Hall McCune](https://19century.chenhua.net/photos/1890s/cle-99d2a31a-a8b9c494.jpg)
+![Julia Hall McCune](https://photo19c.chenhua.net/photos/1890s/cle-99d2a31a-a8b9c494.jpg)
 
 一张约 1897 年的照片：「Julia Hall McCune」——朱莉娅·霍尔·麦卡恩。记录署名克拉伦斯·H. 怀特（Clarence H. White），藏克利夫兰艺术博物馆，编号 1980.135，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 

@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-b8540ca1-510bc5ce.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-b8540ca1-510bc5ce.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/General_Telephone_Company_of_the_Northwest%2C_Interior_of_Exchange_Room%2C_ca._1900._-_DPLA_-_da75d4b665cc000e7a0c9212bed7b2bf.jpg/960px-General_Telephone_Company_of_the_Northwest%2C_Interior_of_Exchange_Room%2C_ca._1900._-_DPLA_-_da75d4b665cc000e7a0c9212bed7b2bf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: ad2543d52d4488d1fe0561065716ea79ae5aa4ca0937e7b321d0f76d21ea74d6
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   源站著录交代了来源：照片背面的转录文字写着「Everett. Buildings. General Telephone Company of the Northwest. Interior. Exchange room. ca. 1900.」，背面另有「Snohomish」字样。电话交换机房是电信基础设施的核心：接线员在此手动接续每一通电话。看这张照片先注意机房里的设备排布与线路，再想交换台的工作方式——世纪之交的电话沟通靠人工接线，每一通电话都是一次手动操作。手动交换台在 1900 年代仍是电话业的主流：接线员靠塞绳与插孔接通每一对用户，机房的空间排布围绕操作效率展开。这类机房影像是电信史的重要现场材料。交换机房的空间排布围绕操作效率展开：接线员的位置、线路的走向与设备的间距，都是电信工程学的早期形态。这类机房影像因此也是办公室空间史的基层材料。
 ---
 
-![General Telephone Company of the North](https://20century.chenhua.net/photos/1900s/auto-b8540ca1-510bc5ce.jpg)
+![General Telephone Company of the North](https://photo20c.chenhua.net/photos/1900s/auto-b8540ca1-510bc5ce.jpg)
 
 一张约 1900 年的纪实照片：美国西北综合电话公司（General Telephone Company of the Northwest）的交换机房内部。记录署名作者不详，出自 DPLA 数字馆藏，经维基共享资源开放，公有领域。
 

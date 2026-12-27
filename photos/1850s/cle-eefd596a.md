@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-eefd596a-b9b59211.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-eefd596a-b9b59211.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2002.37.a/2002.37.a_web.jpg
 image_sha256: b3bab20c97d6c63b0f4ba004542269fdd88083bc147df1d0a29da87db20ee611
 image_width: 696
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找衣饰与乐器：教师如何借衣服与道具定义自己的职业身份——一张照片就是一份小型的职业档案。照片佚名，教师本人已不可考，但「音乐教师」这个题名让一个无名者以职业的身份进入了档案。
 ---
 
-![The Music Teacher](https://19century.chenhua.net/photos/1850s/cle-eefd596a-b9b59211.jpg)
+![The Music Teacher](https://photo19c.chenhua.net/photos/1850s/cle-eefd596a-b9b59211.jpg)
 
 一张约 1850 年代的照片：题名「音乐教师」（The Music Teacher），画面主体是一位音乐教师。记录未署作者，现藏克利夫兰艺术博物馆，编号 2002.37.a，CC0 开放。馆藏另有一张同题的《音乐教师及其妻》（编号 2002.37），疑为同一拍摄场合的分组底片——一人一帧，或为影室连拍的两张。
 

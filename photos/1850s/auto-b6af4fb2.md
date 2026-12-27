@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1850s/auto-b6af4fb2-019d8141.jpg
+image: https://photo19c.chenhua.net/photos/1850s/auto-b6af4fb2-019d8141.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Lorichon_Daguerreotype_ca._1850.jpg/960px-Lorichon_Daguerreotype_ca._1850.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 23f60b9a400fe3ad50ac268d3e10dad7d7870cc3d8762ba3efc01bffc641d56e
 image_width: 960
@@ -78,7 +78,7 @@ note: |-
   看这张照片先找银版的时代特征：铜版、玻璃覆盖、外壳——一张约 1850 年的银版在西班牙，本身已是「摄影史第一梯队」的文物；画面里的人是谁已不可考，但版上的光是真的，工作室的光也是真的；照片里的人或许平凡，但能坐进银版镜头的人，在 1850 年的西班牙已不算寻常。
 ---
 
-![Lorichon Daguerreotype ca. 1850](https://19century.chenhua.net/photos/1850s/auto-b6af4fb2-019d8141.jpg)
+![Lorichon Daguerreotype ca. 1850](https://photo19c.chenhua.net/photos/1850s/auto-b6af4fb2-019d8141.jpg)
 
 一张约 1850 年的银版肖像，源站题名「Lorichon Daguerreotype ca. 1850」：作者不详，画面主体未知；记录署名摄影师 Enrique Lorichón（本名 Henri Lorichon Jompy，约 1798–1861）。源站著录并引 Publio López Mondéjar《西班牙摄影 150 年》（1999 年，第 25 页）；影像经维基共享资源开放，公有领域。
 

@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-61890dde-7de0cf6d.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-61890dde-7de0cf6d.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Fijian_warrior.jpg/960px-Fijian_warrior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: a7ac16fe29b1e9c6992b7ebb7145cfc1714a53323793634ac25b4e2d887c5e98
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   看这张照片先找装束与持物：一位武士的装备是他身份的全部声明——在殖民时代，这种记录本身就是一种分类行为。
 ---
 
-![Fijian warrior](https://20century.chenhua.net/photos/1900s/auto-61890dde-7de0cf6d.jpg)
+![Fijian warrior](https://photo20c.chenhua.net/photos/1900s/auto-61890dde-7de0cf6d.jpg)
 
 一张约 1900 年的黑白纪实照片：斐济武士（Fijian warrior），作者不详，出自 1900 年出版的《Richard John Seddon 爵士（新西兰总理）访问汤加、斐济、萨瓦伊岛与库克群岛》（惠灵顿：John Mackay，政府印刷局），第 165 页，公有领域。
 

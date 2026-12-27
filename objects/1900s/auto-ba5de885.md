@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/objects/1900s/auto-ba5de885-a07c700a.jpg
+image: https://photo20c.chenhua.net/objects/1900s/auto-ba5de885-a07c700a.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Jamaica_1900_Album%2C_pg_19_4859308273.jpg/960px-Jamaica_1900_Album%2C_pg_19_4859308273.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: d1df1d9afa645cab02d2ad9cf09fcc248e295c53c22c01945010e3ec21bc44d1
 image_width: 960
@@ -76,7 +76,7 @@ note: |-
   补充：第 19 页贴有数张照片，边角可见手写说明与编号；相册以整册方式保存，页序即叙事顺序，整册读完才是一段完整的行程记录。
 ---
 
-![Jamaica 1900 Album, pg 19 4859308273](https://20century.chenhua.net/objects/1900s/auto-ba5de885-a07c700a.jpg)
+![Jamaica 1900 Album, pg 19 4859308273](https://photo20c.chenhua.net/objects/1900s/auto-ba5de885-a07c700a.jpg)
 
 一页 1900 年的牙买加相册扫描件：出自《Jamaica 1900 Album》第 19 页，相册藏于 Flickr 上的「加勒比照片档案」（Caribbean Photo Archive）。作者不详，源站著录仅一句「1900 album」；记录经维基共享资源开放，公有领域。
 

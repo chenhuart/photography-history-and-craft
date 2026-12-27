@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-16a553ab-fabf8aba.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-16a553ab-fabf8aba.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2022.14/2022.14_web.jpg
 image_sha256: 81fff9d3288ceec6c6b305b187ea6cd6b7a20a50cc02682babb09d63734d37ab
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找眼神与衣着：无名者的肖像反而最诚实——没有职业、没有头衔，只有一个人愿意被拍下来的那一刻；这种「普通」在 1855 年，已经开始成为摄影的主要内容——无名者的脸，反而是一个时代最宽的切面。
 ---
 
-![Portrait of a Young Man](https://19century.chenhua.net/photos/1850s/cle-16a553ab-fabf8aba.jpg)
+![Portrait of a Young Man](https://photo19c.chenhua.net/photos/1850s/cle-16a553ab-fabf8aba.jpg)
 
 一张约 1855 年的照片，源站题名「Portrait of a Young Man」——一位年轻人的肖像。作者不详，现藏克利夫兰艺术博物馆（编号 2022.14），CC0 开放。
 

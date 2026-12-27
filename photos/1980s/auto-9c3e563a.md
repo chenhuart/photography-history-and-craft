@@ -61,7 +61,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1980s/auto-9c3e563a-cfd741fe.jpg
+image: https://photo20c.chenhua.net/photos/1980s/auto-9c3e563a-cfd741fe.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/70mm_frame_of_Challenger_during_ascent.png/1920px-70mm_frame_of_Challenger_during_ascent.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: edf35fb2c34107bb09c84d7d55f7b63e68d5b6aa18be25ced1519fcaf043ec12
 image_width: 1600
@@ -78,7 +78,7 @@ note: |-
   补充：画面中烟羽自右侧固体火箭助推器排出，形态与常态不同；帧出自维基共享资源档案影像。
 ---
 
-![70mm frame of Challenger during ascent](https://20century.chenhua.net/photos/1980s/auto-9c3e563a-cfd741fe.jpg)
+![70mm frame of Challenger during ascent](https://photo20c.chenhua.net/photos/1980s/auto-9c3e563a-cfd741fe.jpg)
 
 一帧 1986 年 1 月 28 日的影像：挑战者号最后一次上升段中，70 毫米胶片拍下的画面——源站著录写明可见出故障的固体火箭助推器排出的烟羽，胶片格式为 70 毫米 10 片孔。记录署名不详，来源维基共享资源，公有领域。
 

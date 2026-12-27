@@ -58,7 +58,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://19century.chenhua.net/photos/1880s/auto-12c0c20c-46f61753.jpg
+image: https://photo19c.chenhua.net/photos/1880s/auto-12c0c20c-46f61753.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/c1/Eiffel_Tower_1888-04-10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: b1290db4ac765a9080b0004bb8215c087e2b53d6d68e26b3ec7fc872dfe6fdb3
 image_width: 520
@@ -78,7 +78,7 @@ note: |-
   看这张照片先看塔身已达的高度与顶部结构的进度，再对照施工早期照片——同一座塔在几个月里的生长，是工业时代最有说服力的画面叙事。
 ---
 
-![Eiffel Tower 1888-04-10](https://19century.chenhua.net/photos/1880s/auto-12c0c20c-46f61753.jpg)
+![Eiffel Tower 1888-04-10](https://photo19c.chenhua.net/photos/1880s/auto-12c0c20c-46f61753.jpg)
 
 一张 1888 年 4 月 10 日拍摄的摄影影像：埃菲尔铁塔，记录者署名泰奥菲尔·费奥（Théophile Féau），地点巴黎；来源维基共享资源，公有领域。
 

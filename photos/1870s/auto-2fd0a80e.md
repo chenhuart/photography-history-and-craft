@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1870s/auto-2fd0a80e-3057308c.jpg
+image: https://photo19c.chenhua.net/photos/1870s/auto-2fd0a80e-3057308c.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Avezac_de_Castera_Macaya%2C_Marie-Armand-Pascal_d%27%2C_par_Ch.Reutlinger%2C_BNF_Gallica.jpg/960px-Avezac_de_Castera_Macaya%2C_Marie-Armand-Pascal_d%27%2C_par_Ch.Reutlinger%2C_BNF_Gallica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: a9246abde475716dd8d89a79d07a0957bae729322e3d2597ead88e1a54154850
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   看这张照片先看姿态与布光：Reutlinger 的肖像是那个年代的「标准像」语法；再看背景——学者肖像常见的书架或幕布，是身份布置的一部分。
 ---
 
-![Avezac de Castera Macaya, Marie-Armand](https://19century.chenhua.net/photos/1870s/auto-2fd0a80e-3057308c.jpg)
+![Avezac de Castera Macaya, Marie-Armand](https://photo19c.chenhua.net/photos/1870s/auto-2fd0a80e-3057308c.jpg)
 
 一张 1875 年的肖像照片：法国档案学家与地理学家 Avezac de Castera Macaya（Marie-Armand，1798–1875）。记录署名 Charles Reutlinger 工作室，经维基共享资源开放，公有领域。
 

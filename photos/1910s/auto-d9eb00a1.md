@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-d9eb00a1-6b969b8e.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-d9eb00a1-6b969b8e.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Terra_Nova_expedition_at_the_South_Pole_-_LOC_3a11311u.jpg/960px-Terra_Nova_expedition_at_the_South_Pole_-_LOC_3a11311u.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: f0cc8d24710a7c7a333faa5901c2c7142b55045a5564ad83e5a2912d42ebb277
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先注意构图与同系列版本的差异：站位与角度的细微变化说明拍摄是系列作业——一张五人照的多个版本，本身就是一段被反复确认的历史；注意雪原上没有参照物的空旷，那是极地的真实尺度，也是五个人最后的舞台。
 ---
 
-![Terra Nova expedition at the South Pol](https://20century.chenhua.net/photos/1910s/auto-d9eb00a1-6b969b8e.jpg)
+![Terra Nova expedition at the South Pol](https://photo20c.chenhua.net/photos/1910s/auto-d9eb00a1-6b969b8e.jpg)
 
 一张约 1912 年的纪实照片：新西兰『新发现号』（Terra Nova）探险队在南极点——Scott、Oates、Bowers、Wilson 与 Evans 五人（另一编号）。记录署名 Henry Bowers（1883–1912），藏美国国会图书馆（数字号 cph.3a11311），公有领域。
 

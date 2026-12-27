@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1880s/cle-2da3ab71-284344ac.jpg
+image: https://photo19c.chenhua.net/photos/1880s/cle-2da3ab71-284344ac.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1992.242/1992.242_web.jpg
 image_sha256: bc1b01629cddc451f7422bb1a62e4e8fc620b241ff9fd091f6427afe74fad61e
 image_width: 750
@@ -70,7 +70,7 @@ note: |-
   1880 年代黄石已被视为国家奇迹，Haynes 的摄影车与工作室在公园周边经营，向游客出售风景照；他后来更成为首个获得官方授权的公园摄影师，其影像定义了公众眼中的黄石。彩泉因藻类沉积出同心色环，「地狱半英亩」则是间歇泉泥沼区——两者都是当时旅游手册上的必看点。看这张照片先找地面的色环与泉口：天然景观被镜头「认证」的那一刻，美国国家公园的图像史才真正开始——风景照片塑造了人们对自然的想象。风景照片塑造了公众对自然的想象——黄石的色环与泥沼，从此有了图像。
 ---
 
-![Hell's Half Acre, Prismatic Springs](https://19century.chenhua.net/photos/1880s/cle-2da3ab71-284344ac.jpg)
+![Hell's Half Acre, Prismatic Springs](https://photo19c.chenhua.net/photos/1880s/cle-2da3ab71-284344ac.jpg)
 
 一张约 1880 年代末的美国风景照片「Hell’s Half Acre, Prismatic Springs」：黄石地区「地狱半英亩」（Hell’s Half Acre）与彩泉（Prismatic Springs）的景观。记录署名 Frank Jay Haynes（1853–1921），美国最著名的国家公园摄影师之一，现藏克利夫兰艺术博物馆（编号 1992.242），CC0 开放。
 

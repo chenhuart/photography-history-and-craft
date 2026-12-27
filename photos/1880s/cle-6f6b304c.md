@@ -55,7 +55,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1880s/cle-6f6b304c-799ffa3b.jpg
+image: https://photo19c.chenhua.net/photos/1880s/cle-6f6b304c-799ffa3b.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2021.208.a/2021.208.a_web.jpg
 image_sha256: 65daa935c47eeafdacf95b3ae7b05dfb215be604da7d956e1429d2ad70696135
 image_width: 629
@@ -74,7 +74,7 @@ note: |-
   19 世纪后期的贝鲁特是法国在东地中海的文化枢纽，Bonfils 工作室的「服饰」系列按族群与职业编排，面向欧洲市场发行——这些影像是当时「东方学」的图像载体：城市服饰与骑驴并置，正是西方观众想象中的黎凡特日常，被摄者往往按脚本摆姿。看这张照片先看服饰的层次：外袍、头巾与织物的细节，以及骑驴者作为画面配角的安排——一张照片里的「东方」是被编排过的；服饰系列的价值恰在于它记录了当时人如何观看与想象东方。
 ---
 
-![Femmes musulmanes Syriennes à Beyrouth, Costume de Ville (Man on a Donkey)](https://19century.chenhua.net/photos/1880s/cle-6f6b304c-799ffa3b.jpg)
+![Femmes musulmanes Syriennes à Beyrouth, Costume de Ville (Man on a Donkey)](https://photo19c.chenhua.net/photos/1880s/cle-6f6b304c-799ffa3b.jpg)
 
 一张约 1880 年代的照片「Femmes musulmanes Syriennes à Beyrouth, Costume de Ville (Man on a Donkey)」：贝鲁特（Beyrouth）的叙利亚穆斯林女性，着城市服装，画面另有骑驴的男子。记录署名 Félix Bonfils（1831–1885），法国摄影家，与家族在贝鲁特经营摄影工作室，大量出版「东方风土」影像；现藏克利夫兰艺术博物馆（编号 2021.208.a），CC0 开放。
 

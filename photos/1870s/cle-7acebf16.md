@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-7acebf16-7b1a5402.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-7acebf16-7b1a5402.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2022.357/2022.357_web.jpg
 image_sha256: 62118fedce22ee58f35bb04cc023a326201be3f5744782f36e7153cf8c39f2aa
 image_width: 597
@@ -72,7 +72,7 @@ note: |-
   看这张合影先排座次：谁坐中间、谁立两侧——工作室合影的位置就是家庭秩序的图；再看背景幕与道具，那是摄影师用来营造「庄重」的语法，人物反而成了布景里的定点。
 ---
 
-![Untitled (studio portrait of a family)](https://19century.chenhua.net/photos/1870s/cle-7acebf16-7b1a5402.jpg)
+![Untitled (studio portrait of a family)](https://photo19c.chenhua.net/photos/1870s/cle-7acebf16-7b1a5402.jpg)
 
 一张 1870 年代的照片：「未题名：家庭合影（工作室）」——未题名的工作室家庭肖像。记录署名 Emil Tiedemann（德国，活跃于 1858–约 1892 年），来源克利夫兰艺术博物馆，馆藏编号 2022.357，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
 

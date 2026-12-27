@@ -60,7 +60,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1960s/auto-0e94ec40-9662fda8.jpg
+image: https://photo20c.chenhua.net/photos/1960s/auto-0e94ec40-9662fda8.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Gemini_4_White_aboard_spacecraft.jpg/1920px-Gemini_4_White_aboard_spacecraft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: b8b4956bfe8b4fc06845058e9306d7d4ab36016dbe03c43042c8c65e2a7867a8
 image_width: 1600
@@ -78,7 +78,7 @@ note: |-
   看这张影像先看舱内空间：宇航员在座舱中的位置、仪表与窗的排布——四天轨道飞行的一天，就在这个两平方米的座舱里；舱外就是真空，舱内是全部的生活；怀特的座舱位置与指令长相邻，四天任务里两人始终同舱。
 ---
 
-![Gemini 4 White aboard spacecraft](https://20century.chenhua.net/photos/1960s/auto-0e94ec40-9662fda8.jpg)
+![Gemini 4 White aboard spacecraft](https://photo20c.chenhua.net/photos/1960s/auto-0e94ec40-9662fda8.jpg)
 
 一张 1965 年 6 月 3 日至 7 日的航天档案影像：双子星 4 号（Gemini IV）宇航员爱德华·H·怀特二世（Edward H. White II）在双子星-泰坦 4 号飞船舱内，四天地球轨道任务期间由同船指令长拍摄。影像编号 S65-30548，记录署名 NASA，经维基共享资源开放，公有领域。
 

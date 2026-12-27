@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-6e72acfa-f5cfe3ab.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-6e72acfa-f5cfe3ab.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Procession_for_the_Fiesta_de_San_Esteban_%28Saint_Stephen%29%2C_Acoma_Pueblo%2C_ca.1900_%28CHS-4522%29.jpg/960px-Procession_for_the_Fiesta_de_San_Esteban_%28Saint_Stephen%29%2C_Acoma_Pueblo%2C_ca.1900_%28CHS-4522%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 9ad954fb614df9f2fec33e06d27f2d8fe5cd50b01f1b0704922887656db62333
 image_width: 960
@@ -90,7 +90,7 @@ note: |-
   看这张照片先数队列的规模与朝向，再看两侧高墙如何把人群夹在中间——墙即建筑，建筑即信仰共同体的边界。
 ---
 
-![Procession for the Fiesta de San Esteb](https://20century.chenhua.net/photos/1900s/auto-6e72acfa-f5cfe3ab.jpg)
+![Procession for the Fiesta de San Esteb](https://photo20c.chenhua.net/photos/1900s/auto-6e72acfa-f5cfe3ab.jpg)
 
 一张约 1900 年的纪实照片：美国新墨西哥州阿科马普韦布洛（Acoma Pueblo）的圣斯蒂芬节日（Fiesta de San Esteban）游行队伍，记录署名乔治·惠顿·詹姆斯（George Wharton James，1858—1923）——他是那个年代奔走于美国西南部的摄影家与民族志记录者，以拍摄普韦布洛原住民的宗教与生活仪式著称。作品经维基共享资源开放，公有领域，编号 CHS-4522。
 

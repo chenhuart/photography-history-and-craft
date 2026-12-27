@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-a13cd7d7-73aabe97.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-a13cd7d7-73aabe97.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Petrov-Vodkin._Shah-i-Zinda.jpg/960px-Petrov-Vodkin._Shah-i-Zinda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 318bece93adc9afcb68d1f695e29b3c338537bb1a4454785c98dce873eef3c58
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这张影像先看蓝色瓷砖穹顶与拱券的几何秩序——那是帖木儿王朝以来中亚建筑的招牌语言，颜料与光影的配方至今仍是研究课题；照片里的建筑，比文字里的更沉默，也更完整。
 ---
 
-![Petrov-Vodkin. Shah-i-Zinda](https://20century.chenhua.net/photos/1920s/auto-a13cd7d7-73aabe97.jpg)
+![Petrov-Vodkin. Shah-i-Zinda](https://photo20c.chenhua.net/photos/1920s/auto-a13cd7d7-73aabe97.jpg)
 
 一张 1921 年的影像：撒马尔罕的沙-伊-津达（Shah-i-Zinda）圣陵建筑群。画面与画家 Kuzma Petrov-Vodkin（彼得罗夫-沃德金）的著录相关联，出版于《彼得罗夫-沃德金：书信、文章、发言、文件》（莫斯科：苏联艺术家出版社，1991 年，第 220 页）。记录经维基共享资源开放，公有领域。
 

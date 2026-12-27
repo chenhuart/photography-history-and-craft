@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-cc6e6c4e-65db7d0c.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-cc6e6c4e-65db7d0c.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Astra_Torres%2C_Airship_LCCN2014698570.jpg/960px-Astra_Torres%2C_Airship_LCCN2014698570.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 146a98533802a5a0dd77957a426001a8b724351ebe70da8f79ed96dacb536553
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   来源为美国国会图书馆贝因新闻社收藏，公有领域。看这张照片先注意飞艇的外形与地面人群的关系：艇身的长度与围观者的密度形成对比——1910 年的飞艇照片里，观众总是比机器更抢镜，因为『看飞艇』本身就是那个年代的城市娱乐；留意人群仰头的角度，那是奇观的观看姿势。
 ---
 
-![Astra Torres, Airship LCCN2014698570](https://20century.chenhua.net/photos/1910s/auto-cc6e6c4e-65db7d0c.jpg)
+![Astra Torres, Airship LCCN2014698570](https://photo20c.chenhua.net/photos/1910s/auto-cc6e6c4e-65db7d0c.jpg)
 
 一张约 1910 年的新闻照片：Astra Torres 飞艇。记录署名 Bain News Service，藏美国国会图书馆，玻璃底片 5×7 英寸，公有领域。
 

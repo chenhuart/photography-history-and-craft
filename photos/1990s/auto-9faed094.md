@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1990s/auto-9faed094-99d496c1.jpg
+image: https://photo20c.chenhua.net/photos/1990s/auto-9faed094-99d496c1.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Deployment_of_the_Hubble_Space_Telescope_%2828248653761%29.jpg/960px-Deployment_of_the_Hubble_Space_Telescope_%2828248653761%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: c056d20174e646c35de28649f66b5d6bc6da1f9aaeafe9a52312f38916bd2a41
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   补充：画面中货舱边缘与望远镜距离极近，望远镜主体清晰，背景为舱内结构；帧出自 NASA 档案，由 IMAX 货舱相机拍摄，摄于部署当日。
 ---
 
-![Deployment of the Hubble Space Telesco](https://20century.chenhua.net/photos/1990s/auto-9faed094-99d496c1.jpg)
+![Deployment of the Hubble Space Telesco](https://photo20c.chenhua.net/photos/1990s/auto-9faed094-99d496c1.jpg)
 
 一帧 1990 年 4 月 25 日的航天影像：哈勃空间望远镜的部署过程，源站著录写明由安装在发现号载荷舱左侧容器内的 IMAX 货舱相机（ICBC）拍摄，记录署名 NASA，公有领域。
 

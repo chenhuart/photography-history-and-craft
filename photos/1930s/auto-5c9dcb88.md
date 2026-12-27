@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-5c9dcb88-def8af4b.png
+image: https://photo20c.chenhua.net/photos/1930s/auto-5c9dcb88-def8af4b.png
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Soba-Noodles-Deliveryman-Tokyo-1935.png/960px-Soba-Noodles-Deliveryman-Tokyo-1935.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 8be5ed71fad442977bfc25c01219cc064b8132477d0ac5065a38b283de82b86c
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   看这张照片先找肩上堆叠的碗数——送货员的职业技巧与负荷；一张照片里的职业姿态，是都市服务业的早期形态。
 ---
 
-![Soba-Noodles-Deliveryman-Tokyo-1935](https://20century.chenhua.net/photos/1930s/auto-5c9dcb88-def8af4b.png)
+![Soba-Noodles-Deliveryman-Tokyo-1935](https://photo20c.chenhua.net/photos/1930s/auto-5c9dcb88-def8af4b.png)
 
 一张 1935 年的东京纪实照片：荞麦面送货员。摄影出自《每日新闻》（Mainichi Shimbun）；源站著录：自行车送货员的肩上堆满荞麦面碗。影像出自 Lavenberg 日本版画收藏网站流通，1935 年拍摄。经维基共享资源开放，公有领域。
 

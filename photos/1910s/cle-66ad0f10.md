@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://20century.chenhua.net/photos/1910s/cle-66ad0f10-786102e4.jpg
+image: https://photo20c.chenhua.net/photos/1910s/cle-66ad0f10-786102e4.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1996.342/1996.342_web.jpg
 image_sha256: c7ce59a642f314be07d039f7826f300be36ef1eb0a33d723d4e1fb6b53e41945
 image_width: 1195
@@ -72,7 +72,7 @@ note: |-
   来源为克利夫兰艺术博物馆开放数据，CC0 1.0，可自由复制与修改。看这张照片先找狗与人的位置关系：狗在画面中的角色——是主角、伴侣还是背景元素，决定了照片的叙事重心；再注意风景的构图与光线，那是拍摄者审美选择的痕迹；无名不等于无意义，这类照片是摄影社会史的底片。
 ---
 
-![Untitled (Landscape with Dog)](https://20century.chenhua.net/photos/1910s/cle-66ad0f10-786102e4.jpg)
+![Untitled (Landscape with Dog)](https://photo20c.chenhua.net/photos/1910s/cle-66ad0f10-786102e4.jpg)
 
 一张约 1910 年的照片：带狗的风景（Landscape with Dog）。记录未署作者，藏克利夫兰艺术博物馆（编号 1996.342），以 CC0 开放；源站著录未提供画面说明，此处依题名与工艺类别展开。
 

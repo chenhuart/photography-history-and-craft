@@ -56,7 +56,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-cfd1a70d-d5369fb2.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-cfd1a70d-d5369fb2.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2021.64/2021.64_web.jpg
 image_sha256: f3c373127c32769a0dc7298aaac1b28d368e9d17391f7aac48c3a82cdf0bb00b
 image_width: 900
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找招牌与店面的细节：店名、货品、门面的装饰，都是读一个行业与一条街的具体入口；再看脚手架或破损的墙面——拆除进行到哪一步，照片就是哪一步。
 ---
 
-![La Belle Jardinère: le magasin de la rue de la Cité pendant sa demolit](https://19century.chenhua.net/photos/1860s/cle-cfd1a70d-d5369fb2.jpg)
+![La Belle Jardinère: le magasin de la rue de la Cité pendant sa demolit](https://photo19c.chenhua.net/photos/1860s/cle-cfd1a70d-d5369fb2.jpg)
 
 一张 1864 至 1866 年间拍摄的巴黎纪实照片： Cité 街一家女花商（La Belle Jardinère）的店铺在拆除中的景象。记录署名法国摄影家 Charles Marville（1813–1879），现藏克利夫兰艺术博物馆（编号 2021.64），以 CC0 开放。
 

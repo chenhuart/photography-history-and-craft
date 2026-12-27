@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-d92c38c9-edc0df57.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-d92c38c9-edc0df57.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Resting_Bedouins_and_the_Grand_Pyramid%2C_Cairo%2C_Egypt_LCCN2003653102.jpg/960px-Resting_Bedouins_and_the_Grand_Pyramid%2C_Cairo%2C_Egypt_LCCN2003653102.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 509248d2fa3036ffa479751f967b4c61072922362f39da911ff11213f5cc4644
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这张印刷先注意金字塔与人物的大小关系：画面靠这个比例交代古迹的尺度；再看颜色——沙漠的暖色与人物衣料的色阶，是套印工艺最经不起细看的地方。
 ---
 
-![Resting Bedouins and the Grand Pyramid](https://19century.chenhua.net/photos/1890s/auto-d92c38c9-edc0df57.jpg)
+![Resting Bedouins and the Grand Pyramid](https://photo19c.chenhua.net/photos/1890s/auto-d92c38c9-edc0df57.jpg)
 
 一幅约 1890 年的 Photochrom 彩色印刷：「Resting Bedouins and the Grand Pyramid, Cairo, Egypt」——开罗的贝都因人休息与大金字塔。出自美国国会图书馆彩色印刷藏集，记录署名 Library of Congress，经维基共享资源开放，公有领域；源站著录写明原件为一张彩色光刻印刷（photochrom, color）。
 

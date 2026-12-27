@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-f43f90ff-2964898c.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-f43f90ff-2964898c.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Titanic_survivors_at_St._Vincent%27s_Hospital_New_York_1912.jpg/960px-Titanic_survivors_at_St._Vincent%27s_Hospital_New_York_1912.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 892a769e0ebf2cbb66e4e3d88f1ca13bfb4e4699198f0aff3fb1eb2d034acb1a
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   来源为维基共享资源，公有领域。看这张照片先注意病床与人物伤情的对应：绷带、轮椅与护士的位置，说明照片的记录目的是呈现后果——灾难照片的价值不止于爆炸，也在于愈合的艰难；注意船员的身份标识，他们是在职的幸存者。
 ---
 
-![Titanic survivors at St. Vincent's Hos](https://20century.chenhua.net/photos/1910s/auto-f43f90ff-2964898c.jpg)
+![Titanic survivors at St. Vincent's Hos](https://photo20c.chenhua.net/photos/1910s/auto-f43f90ff-2964898c.jpg)
 
 一张 1912 年的新闻照片：纽约圣文森特医院中的泰坦尼克号幸存者。记录署名美国报纸协会（American Press Association），经维基共享资源开放，公有领域；源站著录：病床上是泰坦尼克号船员 Thomas Whitely（腿部骨折并烧伤）与 John Thompson（司炉），背景两名男子为船员，旁有护士。
 

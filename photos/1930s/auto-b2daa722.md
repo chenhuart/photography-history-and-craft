@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-b2daa722-b7358e39.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-b2daa722-b7358e39.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Camille_du_Gast_%28Rol%2C_1930-04-30%29_cropped.jpg/960px-Camille_du_Gast_%28Rol%2C_1930-04-30%29_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: a853f1e2e7c9c7208365785e8d68fbf103a86ed3acd349cf9495645cc2ec9d83
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   -du Gast 夫人是世纪 early 著名的女驾驶员与航空先驱，也是时尚人物；Rol 通讯社的这张照片记录了她的公众形象，裁剪版与原版另存 Gallica，版本信息是档案的一部分。看这张照片先找人物的姿态与服饰——先驱女性的公众形象；一张照片里的名人，是媒体时代的形象样本。
 ---
 
-![Camille du Gast (Rol, 1930-04-30) crop](https://20century.chenhua.net/photos/1930s/auto-b2daa722-b7358e39.jpg)
+![Camille du Gast (Rol, 1930-04-30) crop](https://photo20c.chenhua.net/photos/1930s/auto-b2daa722-b7358e39.jpg)
 
 一张 1930 年 4 月 29 日的新闻照片：Camille du Gast（-du Gast 夫人）。影像由法国 Rol 通讯社（Agence Rol）拍摄，经 Gallica（法国国家图书馆数字图书馆）流通，画面经裁剪。记录未详署名，经维基共享资源开放，公有领域。
 

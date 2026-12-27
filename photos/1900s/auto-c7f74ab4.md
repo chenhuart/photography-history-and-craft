@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-c7f74ab4-49502edd.png
+image: https://photo20c.chenhua.net/photos/1900s/auto-c7f74ab4-49502edd.png
 source_image: https://upload.wikimedia.org/wikipedia/commons/1/15/Porter_High-jump_1908.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: c83769465cb08cc5258b1f7097ca12f7043c55eacd2ebe110219a8ac4e005472
 image_width: 627
@@ -76,7 +76,7 @@ note: |-
   源站著录交代了赛事：伦敦 1908 年奥运会跳高比赛，Porter 夺冠。1908 年伦敦奥运会是第四届现代奥运会，也是最早被系统摄影记录的奥运会之一。看这张照片先注意运动员的姿势与横杆的高度关系，再想早期奥运摄影的技术条件——窄动态范围、慢快门，定格的瞬间来之不易。1908 年伦敦奥运会是早期体育摄影的代表现场：跳高、短跑与举重都被摄影师逐一记录。1987 年的体育报副刊重刊这批照片，本身就是一段影像的再传播史。1908 年伦敦奥运会的摄影记录尚处早期：摄影师站在场地边缘，用长焦或中焦抓取瞬间。跳高比赛的横杆与运动员的姿态在这张照片里都清晰可辨，是早期体育摄影的合格样本。
 ---
 
-![Porter High-jump 1908](https://20century.chenhua.net/photos/1900s/auto-c7f74ab4-49502edd.png)
+![Porter High-jump 1908](https://photo20c.chenhua.net/photos/1900s/auto-c7f74ab4-49502edd.png)
 
 一张 1908 年的纪实照片：1908 年伦敦奥运会跳高比赛，美国选手 Harry Porter 夺冠的瞬间。记录署名国际奥委会摄影师（Photographer of IOC），图片出自《100 anni di sport in fotografia》（《摄影中的百年体育》），1987 年 4 月 11 日《米兰体育报》副刊，经维基共享资源开放，公有领域；拍摄日期标注为 1908 年 7 月 21 日。
 

@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-5e4d6ca8-6a9d14e1.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-5e4d6ca8-6a9d14e1.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/SLNSW_796827_Post_and_Telegraph_Office_Rylstone.jpg/960px-SLNSW_796827_Post_and_Telegraph_Office_Rylstone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: fc873848e45b1047f3b72a72a68dfde9483f2db6f208b0beb7ab9290c9369a4f
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这张明信片先找局房的门面与旗杆：一座小镇的邮政电报局，就是它与外部世界连接的全部接口。
 ---
 
-![SLNSW 796827 Post and Telegraph Office](https://20century.chenhua.net/photos/1900s/auto-5e4d6ca8-6a9d14e1.jpg)
+![SLNSW 796827 Post and Telegraph Office](https://photo20c.chenhua.net/photos/1900s/auto-5e4d6ca8-6a9d14e1.jpg)
 
 一张约 1900 至 1927 年的明信片：澳大利亚新南威尔士州赖尔斯通（Rylstone）的邮政电报局（Post and Telegraph Office），编号 SLNSW 796827，记录署名 Broadhurst, William Henry（1855–1927，悉尼 Broadhurst 明信片出版公司），现藏新南威尔士州立图书馆，公有领域。源站著录给出该馆的 item、album 与 collection 三个检索链接。
 

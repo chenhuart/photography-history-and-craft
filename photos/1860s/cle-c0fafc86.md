@@ -55,7 +55,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-c0fafc86-26bbdd09.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-c0fafc86-26bbdd09.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.79/2024.79_web.jpg
 image_sha256: 33261bd33b05d3add3cfe61cc373275ec69a1a09195f0caa842fde37f4ac1b45
 image_width: 900
@@ -77,7 +77,7 @@ note: |-
   看这张照片先找屏风的镂空纹样：几何与花卉的交织如何在光下显形；再看大理石的表面——特写照片的价值，在于让石材的纹理与雕工的深度可见。
 ---
 
-![Futtypore Sikri—Two of the Marbled Screens in the Tomb of Sheik Selim](https://19century.chenhua.net/photos/1860s/cle-c0fafc86-26bbdd09.jpg)
+![Futtypore Sikri—Two of the Marbled Screens in the Tomb of Sheik Selim](https://photo19c.chenhua.net/photos/1860s/cle-c0fafc86-26bbdd09.jpg)
 
 一帧摄于 1866 年的印度建筑照片：《法特普尔西克里——谢赫·塞利姆陵墓中的两块大理石屏风》（Futtypore Sikri—Two of the Marbled Screens in the Tomb of Sheik Selim）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.79，以 CC0 开放。
 

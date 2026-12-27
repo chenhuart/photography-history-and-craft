@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://20century.chenhua.net/photos/1980s/commons-1989-berlin-d5de7b51.jpg
+image: https://photo20c.chenhua.net/photos/1980s/commons-1989-berlin-d5de7b51.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Juggling_on_the_Berlin_Wall_1a.jpg/960px-Juggling_on_the_Berlin_Wall_1a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: b2a135d17664f1f5a965d7c24fc37542b531a8f00cc211bc3a294137378c6d1c
 image_width: 960
@@ -78,7 +78,7 @@ note: |-
   补充：画面中表演者立于墙顶，下方黑红三色涂鸦横幅绘有冲锋锤与喷绘文字；帧出自维基共享资源档案影像。
 ---
 
-![有人在柏林墙上玩杂耍](https://20century.chenhua.net/photos/1980s/commons-1989-berlin-d5de7b51.jpg)
+![有人在柏林墙上玩杂耍](https://photo20c.chenhua.net/photos/1980s/commons-1989-berlin-d5de7b51.jpg)
 
 一张 1989 年 11 月的纪实照片：柏林墙尚未倒塌，有人已经站上去玩起了杂耍。记录未署作者，来源维基共享资源，CC BY-SA 3.0 授权。源站著录写明：墙下黑红三色的涂鸦横幅绘有一对冲锋锤，影射电影《迷墙》，横幅上另有喷绘文字。
 

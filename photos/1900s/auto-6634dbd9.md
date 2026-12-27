@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-6634dbd9-66d49993.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-6634dbd9-66d49993.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/1900_Home_Interior_%28approximately_1900%29_-_DPLA_-_b411798b65120bea2d13e211ace78d43.jpg/960px-1900_Home_Interior_%28approximately_1900%29_-_DPLA_-_b411798b65120bea2d13e211ace78d43.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 166ef844bc501246f15f83a5318f6fd8bafb7b47717a10ee7dd670c11fc10458
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张照片先找餐具柜与摇椅：世纪之交美国家居的体面，就摆在这两件家具的位置上。
 ---
 
-![1900 Home Interior (approximately 1900) - DPLA - b411798b65120bea2d13e211ace78d43](https://20century.chenhua.net/photos/1900s/auto-6634dbd9-66d49993.jpg)
+![1900 Home Interior (approximately 1900) - DPLA - b411798b65120bea2d13e211ace78d43](https://photo20c.chenhua.net/photos/1900s/auto-6634dbd9-66d49993.jpg)
 
 一张约 1900 年的黑白纪实照片：世纪之交一处住宅的室内景，经数字公共图书馆（DPLA）开放，公有领域。源站著录写道：房屋后部的餐厅有一张大餐桌与餐具柜（buffet）；起居室陈设着软垫椅、摇椅与小桌；主题词为住宅、起居室、餐厅。
 

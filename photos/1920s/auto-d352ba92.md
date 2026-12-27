@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-d352ba92-23bf12f7.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-d352ba92-23bf12f7.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Sikh_children_in_Nairobi%2C_Kenya%2C_1929.jpg/960px-Sikh_children_in_Nairobi%2C_Kenya%2C_1929.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: ad24bb2847e6b22382dc9b0544bb4b3a32b10c8b113ff2d517de0b13977feeef
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这张照片先看儿童的服饰细节——头巾与衣料如何在东非气候里保留原乡形制，那是移民身份最可见的部分；研究著作的引用，让无名照片有了学术生命。
 ---
 
-![Sikh children in Nairobi, Kenya, 1929](https://20century.chenhua.net/photos/1920s/auto-d352ba92-23bf12f7.jpg)
+![Sikh children in Nairobi, Kenya, 1929](https://photo20c.chenhua.net/photos/1920s/auto-d352ba92-23bf12f7.jpg)
 
 一张 1929 年的纪实照片：肯尼亚内罗毕的锡克教儿童。影像出自 Gurinder Singh Mann 与 Amarjit Singh Chandan 的研究《论全球锡克教：早期阶段（1900–1950）》，记录未署名作者，1929 年，经维基共享资源开放，公有领域。
 

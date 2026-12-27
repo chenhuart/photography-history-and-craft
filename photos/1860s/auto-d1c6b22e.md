@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1860s/auto-d1c6b22e-34e60b28.jpg
+image: https://photo19c.chenhua.net/photos/1860s/auto-d1c6b22e-34e60b28.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/First_Transcontinental_Rail.jpg/960px-First_Transcontinental_Rail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: e6f9648e0426177304a5ac64384bf971b275a44d60a48a08c6ed25e389331df6
 image_width: 960
@@ -78,7 +78,7 @@ note: |-
   补充：画面为朱庇特号列车载要员前往金钉典礼；观看时先找列车的位置，再看山丘上的人群。
 ---
 
-![First Transcontinental Rail](https://19century.chenhua.net/photos/1860s/auto-d1c6b22e-34e60b28.jpg)
+![First Transcontinental Rail](https://photo19c.chenhua.net/photos/1860s/auto-d1c6b22e-34e60b28.jpg)
 
 一帧约 1869 年的纪实影像：《第一条横贯大陆铁路》。记录作者不详，经维基共享资源开放，公有领域。源站著录写明画面内容：图中列车为「朱庇特号」（Jupiter），载着中央太平洋铁路「四巨头」之一的利兰·斯坦福及其他铁路要员前往金钉典礼；山丘上有印第安人俯瞰列车。
 

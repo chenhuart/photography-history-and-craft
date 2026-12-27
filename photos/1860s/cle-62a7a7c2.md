@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-62a7a7c2-81e2ee24.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-62a7a7c2-81e2ee24.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2022.425.a/2022.425.a_web.jpg
 image_sha256: 09b48c26fdae86dd5c508532d401dae143855a47dcd7c30fdf0e4d161c8231cf
 image_width: 686
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找街面上的招牌与幌子：文字与图案是识别商铺的第一手资料；再看行人的衣着与姿态——那是口岸城市的日常节奏，比任何文字记录都直接。
 ---
 
-![Commercial Street, Canton (recto)](https://19century.chenhua.net/photos/1860s/cle-62a7a7c2-81e2ee24.jpg)
+![Commercial Street, Canton (recto)](https://photo19c.chenhua.net/photos/1860s/cle-62a7a7c2-81e2ee24.jpg)
 
 一帧约 1860 年代的中国照片：广州十三行的商业街景（Commercial Street, Canton），纸面正背双幅中的正面（recto）。记录署名黎芳（Lai Fong，阿芳照相馆，约 1839–1890）——中国最早的商业摄影师之一，以通商口岸的风土与人物影像闻名。现藏克利夫兰艺术博物馆，馆藏编号 2022.425.a，以 CC0 开放。
 

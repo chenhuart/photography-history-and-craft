@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-e3273aae-ff00fb98.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-e3273aae-ff00fb98.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2001.4/2001.4_web.jpg
 image_sha256: baca8094e5d5e0582e1a49eb75c088cb7a189edc63a5aefe3028d660476a1983
 image_width: 1205
@@ -72,7 +72,7 @@ note: |-
   看这张照片先看住宅的立面与植被：比利牛斯山麓的房子有什么「地方性」——屋顶形式、百叶窗与花园布局，都是地理写进建筑的方式。
 ---
 
-![House in Pau](https://19century.chenhua.net/photos/1850s/cle-e3273aae-ff00fb98.jpg)
+![House in Pau](https://photo19c.chenhua.net/photos/1850s/cle-e3273aae-ff00fb98.jpg)
 
 一张 1854 年的照片：题名「波城的房子」（House in Pau），画面主体是法国波城的一处住宅。记录署名「W.H.G.」（法国摄影师，全名未详），现藏克利夫兰艺术博物馆，编号 2001.4，CC0 开放。
 

@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-0b1c560f-b2ae1ee0.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-0b1c560f-b2ae1ee0.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/After_the_Earthquake%2C_San_Francisco_MET_DT1636.jpg/960px-After_the_Earthquake%2C_San_Francisco_MET_DT1636.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 69d237d544aa10345f8e715e54562043a79da76b0f7379cfcf848a6c6bfd907f
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   看这张照片先注意废墟的层次：倒下的墙、烟熏的梁与幸存的结构——灾难照片的看点在「对比」：什么塌了，什么还站着；一张照片里，一座城市的两个时刻并存。 灾难照片的看点在「对比」：什么塌了，什么还站着；一张照片里，一座城市的两个时刻并存——废墟与记忆同框。
 ---
 
-![After the Earthquake, San Francisco ME](https://20century.chenhua.net/photos/1900s/auto-0b1c560f-b2ae1ee0.jpg)
+![After the Earthquake, San Francisco ME](https://photo20c.chenhua.net/photos/1900s/auto-0b1c560f-b2ae1ee0.jpg)
 
 一张 1906 年的纪实照片：「After the Earthquake, San Francisco」——地震后的旧金山。记录署名阿诺德·根特（Arnold Genthe），经维基共享资源开放，公有领域；照片随大都会艺术博物馆的数字开放项目释出。
 

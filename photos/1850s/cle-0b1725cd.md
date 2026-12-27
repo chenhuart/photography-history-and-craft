@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-0b1725cd-a87c7444.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-0b1725cd-a87c7444.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1989.393/1989.393_web.jpg
 image_sha256: b5fff0ce208dc5bf1d76c51799c3d77adc9369ebb88633603854ca37cc7feee5
 image_width: 597
@@ -72,7 +72,7 @@ note: |-
   看这张照片先看门廊的柱式与雕饰：一件被移动过的建筑遗物，照片让它在新位置继续被观看——Marville 的工作正是给巴黎的「拆与建」留下底稿；门廊换了地方，照片让它以影像的形式留在原地。
 ---
 
-![Portico of the Château d'Anet, now at the École des Beaux-Arts, Paris](https://19century.chenhua.net/photos/1850s/cle-0b1725cd-a87c7444.jpg)
+![Portico of the Château d'Anet, now at the École des Beaux-Arts, Paris](https://photo19c.chenhua.net/photos/1850s/cle-0b1725cd-a87c7444.jpg)
 
 一张 1851 年的照片，源站题名「Portico of the Château d’Anet, now at the 美术学院, Paris」——现已移至巴黎美术学院的阿内府邸门廊。记录署名 Charles Marville（法国，1813–1879），现藏克利夫兰艺术博物馆（编号 1989.393），CC0 开放。
 

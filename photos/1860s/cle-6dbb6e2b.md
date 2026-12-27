@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-6dbb6e2b-a560deb7.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-6dbb6e2b-a560deb7.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.9/2024.9_web.jpg
 image_sha256: 48e6b86019d9497627849925319dfbf38ef23098dd99940e7c8eb9e510311e89
 image_width: 900
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找人物的站位与视线关系：谁在中心、谁在边缘——户外合影的秩序往往就是家族权力的地图；再看光线与背景的虚化，那是摄影师在户外捕捉自然光的手笔。
 ---
 
-![The d’Orléans Family during a Fête Champêtre at Orléans House](https://19century.chenhua.net/photos/1860s/cle-6dbb6e2b-a560deb7.jpg)
+![The d’Orléans Family during a Fête Champêtre at Orléans House](https://photo19c.chenhua.net/photos/1860s/cle-6dbb6e2b-a560deb7.jpg)
 
 一帧摄于 1864 年的贵族聚会照片：奥尔良府邸（Orléans House）的郊游宴饮上，奥尔良家族成员的聚会场景。记录署名卡米耶·西尔维（Camille Silvy，1834–1910，法国人）——1860 年代伦敦最成功的商业肖像摄影师之一，同时以户外构图实验著称。现藏克利夫兰艺术博物馆，馆藏编号 2024.9，以 CC0 开放。
 

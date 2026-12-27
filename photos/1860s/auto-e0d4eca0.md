@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1860s/auto-e0d4eca0-b93ab950.jpg
+image: https://photo19c.chenhua.net/photos/1860s/auto-e0d4eca0-b93ab950.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Darimon%2C_Alfred%2C_Reutlinger%2C_BNF_Gallica.jpg/960px-Darimon%2C_Alfred%2C_Reutlinger%2C_BNF_Gallica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 3c60f4378596702ad293ef345cc4792dcc5303dbf0dd980d4fae0641117e8c40
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   补充：画面为阿尔弗雷德·达里蒙肖像，照片的服装与姿态构成主体；观看时先找面部刻画，再看服饰细节。
 ---
 
-![Darimon, Alfred, Reutlinger, BNF Galli](https://19century.chenhua.net/photos/1860s/auto-e0d4eca0-b93ab950.jpg)
+![Darimon, Alfred, Reutlinger, BNF Galli](https://photo19c.chenhua.net/photos/1860s/auto-e0d4eca0-b93ab950.jpg)
 
 一张约 1860 年的照片：《阿尔弗雷德·达里蒙》肖像。记录署名德国出生的巴黎摄影师罗伊特林格（Charles Reutlinger），藏法国国家图书馆（Gallica 数字化），经维基共享资源开放，公有领域。源站著录写明：达里蒙（1819–1902），法国政治家与记者。
 

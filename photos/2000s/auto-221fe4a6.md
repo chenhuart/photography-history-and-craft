@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://21century.chenhua.net/photos/2000s/auto-221fe4a6-d8aabb5a.jpg
+image: https://photo21c.chenhua.net/photos/2000s/auto-221fe4a6-d8aabb5a.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/ISS_on_9_December_2000.jpg/960px-ISS_on_9_December_2000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: d97543af757f991f537026ffd2f90ef9f66aeb0f28f149aaf714f6340c683a80
 image_width: 960
@@ -78,7 +78,7 @@ note: |-
   看这帧影像先找桁架与太阳翼的连接：空间站的「骨架」比舱体更能说明它是什么——一个在太空里搭起来的工地；工地没有围墙，只有轨道。工地没有围墙只有轨道，骨架一节节长成了家。骨架一节节长成了家，桁架是空间站最先长出的 bones。
 ---
 
-![ISS on 9 December 2000](https://21century.chenhua.net/photos/2000s/auto-221fe4a6-d8aabb5a.jpg)
+![ISS on 9 December 2000](https://photo21c.chenhua.net/photos/2000s/auto-221fe4a6-d8aabb5a.jpg)
 
 一帧 2000 年 12 月的航天影像：STS-97 任务安装 P6 桁架后的国际空间站，记录署名 NASA，公有领域。源站著录写明拍摄日为 2000 年 12 月 9 日。
 

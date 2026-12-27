@@ -60,7 +60,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1930s/auto-7bf25fe9-e6d68d39.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-7bf25fe9-e6d68d39.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/8c/Construction_Intake_Towers_Hoover_Dam_1934.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: de15e3c078dc8f9324dab2fee911eccd159cac5e2959a06c70c62cffccb7be7d
 image_width: 933
@@ -80,7 +80,7 @@ note: |-
   看这张照片先数进水塔与起重机——四塔三吊的布局；一张照片里的水工群，是混凝土时代的空间逻辑。
 ---
 
-![Construction Intake Towers Hoover Dam 1934](https://20century.chenhua.net/photos/1930s/auto-7bf25fe9-e6d68d39.jpg)
+![Construction Intake Towers Hoover Dam 1934](https://photo20c.chenhua.net/photos/1930s/auto-7bf25fe9-e6d68d39.jpg)
 
 一张 1934 年 9 月 27 日的纪实照片：从亚利桑那侧望向 Nevada 侧，可见全部四座进水塔、三座起重机、左侧的 Boulder Dam 坝体与右侧的 Nevada 溢洪道。影像出自美国国家档案馆（编号 31-al21-154），地点为 Boulder Canyon。记录未详署名，经维基共享资源开放，公有领域。
 

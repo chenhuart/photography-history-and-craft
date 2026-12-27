@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-d148ae68-3f696ac4.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-d148ae68-3f696ac4.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Mr._%26_Mrs._S._Suffern_Tailor_LCCN2014687136.jpg/960px-Mr._%26_Mrs._S._Suffern_Tailor_LCCN2014687136.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 870bf56cf9a47b5222920cf8278abee96549ada8db432ba47ec9f903cfc4fcc0
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   看这张照片先看标题给出的职业信息——以裁缝为业的夫妇在画面中如何并置；再找底片编号 LCCN2014687136 所在的档案痕迹：这是它进入公共馆藏的凭证。
 ---
 
-![Mr. & Mrs. S. Suffern Tailor LCCN20146](https://20century.chenhua.net/photos/1900s/auto-d148ae68-3f696ac4.jpg)
+![Mr. & Mrs. S. Suffern Tailor LCCN20146](https://photo20c.chenhua.net/photos/1900s/auto-d148ae68-3f696ac4.jpg)
 
 一帧约 1900 年的照片：标题为「Suffern 夫妇裁缝」（Mr. & Mrs. S. Suffern Tailor），画面记录一对以裁缝为业的夫妇。记录出自 Bain News Service（贝因新闻社），来源维基共享资源，公有领域；源站著录注明这是一张玻璃底片，尺寸不超过 5×7 英寸，编号 LCCN2014687136。
 

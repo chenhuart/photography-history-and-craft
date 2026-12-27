@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-ae141d44-661eb031.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-ae141d44-661eb031.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Courtyard_in_Cairo_by_Lekegian.jpg/960px-Courtyard_in_Cairo_by_Lekegian.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 9b9c56dab222dc45a155cc560d1a5e4bc9a0a1f5ee51ada5217b8265ffa11281
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   看这张照片先找门与庭院的层次：门洞的深浅、门槛与台阶是判断建筑等级的线索；再看门前男子的姿态——坐者的位置与朝向暗示私人领域与街道的边界；最后看墙面装饰：石膏雕花或瓷砖，是开罗住宅的工艺指纹。
 ---
 
-![Courtyard in Cairo by Lekegian](https://19century.chenhua.net/photos/1890s/auto-ae141d44-661eb031.jpg)
+![Courtyard in Cairo by Lekegian](https://photo19c.chenhua.net/photos/1890s/auto-ae141d44-661eb031.jpg)
 
 一张约 1890 年的照片：开罗的一处庭院与入口，门前坐着一名男子。记录出自摄影师 G. 莱凯吉安（G. Lekegian，1853–1920），经维基共享资源开放，公有领域；源站另引佩雷斯（Nissan N. Perez）1988 年编《聚焦东方：近东早期摄影 1839–1885》第 78 页为出处。
 

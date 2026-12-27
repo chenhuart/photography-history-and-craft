@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://20century.chenhua.net/photos/1960s/commons-1969-bootprint-d0bcc059.jpg
+image: https://photo20c.chenhua.net/photos/1960s/commons-1969-bootprint-d0bcc059.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Apollo_11_bootprint.jpg/960px-Apollo_11_bootprint.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: e97fbda021136d8938ae20d0260a0403b03c22015cd1225961173c48db58567e
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   补充：画面中靴印边缘清晰，月壤颗粒感可见，无风化痕迹；帧出自维基共享资源档案影像。
 ---
 
-![一个脚印](https://20century.chenhua.net/photos/1960s/commons-1969-bootprint-d0bcc059.jpg)
+![一个脚印](https://photo20c.chenhua.net/photos/1960s/commons-1969-bootprint-d0bcc059.jpg)
 
 一帧 1969 年 7 月的航天影像：奥尔德林在月面留下的靴印。源站著录写明，拍摄于 1969 年 7 月 20 日登月舱外活动的头一小时左右，靴印本身与月壤力学调查有关——踩下去，看月壤承不承得住，顺手拍一张照。记录署名 NASA，来源维基共享资源，公有领域。
 

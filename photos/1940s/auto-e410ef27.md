@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-e410ef27-f9ae4163.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-e410ef27-f9ae4163.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Marshall_Plan_Streptomycin_Saves_French_Baby_-_DPLA_-_91b8d5a90cbf2517424b35e627dd4ac8.jpg/960px-Marshall_Plan_Streptomycin_Saves_French_Baby_-_DPLA_-_91b8d5a90cbf2517424b35e627dd4ac8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 18b47a7f5dcb9f09770bc448248ceee19f4432ba9670b6860a1ae3e7dc9216fb
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张照片先找医疗场景：婴儿、药品与医护的姿态——一剂药的画面，就是马歇尔计划最柔软的证明。
 ---
 
-![Marshall Plan Streptomycin Saves Frenc](https://20century.chenhua.net/photos/1940s/auto-e410ef27-f9ae4163.jpg)
+![Marshall Plan Streptomycin Saves Frenc](https://photo20c.chenhua.net/photos/1940s/auto-e410ef27-f9ae4163.jpg)
 
 一张 1948 年的纪实照片：马歇尔计划的链霉素（Streptomycin）援助救治了一名法国婴儿。记录署名美国国务院，影像由美国国家档案馆转出（经数字公共图书馆 DPLA 合作项目数字化），经维基共享资源开放，公有领域。
 

@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-b2a7a767-0464ac49.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-b2a7a767-0464ac49.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1984.166/1984.166_web.jpg
 image_sha256: c492f031fda4f24fa80965e32bcd395327a2049a0a1c176fef0f5776c59c33fa
 image_width: 678
@@ -74,7 +74,7 @@ note: |-
   看这张照片先看光与柔焦——卡梅隆的标志性处理让画面更像一幅画；再找画面里的少女与可能的花冠、长袍，五月节庆的仪式感多半藏在这些细节里。
 ---
 
-![Queen of the May](https://19century.chenhua.net/photos/1870s/cle-b2a7a767-0464ac49.jpg)
+![Queen of the May](https://photo19c.chenhua.net/photos/1870s/cle-b2a7a767-0464ac49.jpg)
 
 一张 1875 年的摄影影像，题名《Queen of the May》，作者为英国摄影家朱莉娅·玛格丽特·卡梅隆（1815–1879）；记录归属跨地域，现藏克利夫兰艺术博物馆（馆藏编号 1984.166），CC0 1.0 开放。
 

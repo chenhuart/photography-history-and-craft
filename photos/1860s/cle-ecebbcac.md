@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-ecebbcac-ada046b9.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-ecebbcac-ada046b9.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1994.186/1994.186_web.jpg
 image_sha256: 5721547505b18a3e1e66d01360589d91f11ec03380c4d58413494c7c649d705b
 image_width: 750
@@ -72,7 +72,7 @@ note: |-
   看这张照片先看屋顶的层数与材质：克什米尔寺庙的木屋檐是读其形制的钥匙；再看周边地形——寺庙往往依山而建，环境即格局。
 ---
 
-![Temple at Naveshera, Kashmir, India](https://19century.chenhua.net/photos/1860s/cle-ecebbcac-ada046b9.jpg)
+![Temple at Naveshera, Kashmir, India](https://photo19c.chenhua.net/photos/1860s/cle-ecebbcac-ada046b9.jpg)
 
 一张 1864 年的南亚纪实照片：克什米尔纳维舍拉（Naveshera）的寺庙。记录署名英国摄影家 Samuel Bourne（1834–1912），现藏克利夫兰艺术博物馆（编号 1994.186），以 CC0 开放。
 

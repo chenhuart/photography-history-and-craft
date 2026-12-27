@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-6cf3eb70-5dae4bcd.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-6cf3eb70-5dae4bcd.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Sydney_ferry_KURRABA_at_former_Milsons_Point_ferry_train_terminal_circa_circa_1900_to_1920.jpg/960px-Sydney_ferry_KURRABA_at_former_Milsons_Point_ferry_train_terminal_circa_circa_1900_to_1920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 45ea4c95ca450352ca67ed7c2a0355dee3a878db79b2230682cc8cd0fa0c33dc
 image_width: 960
@@ -86,7 +86,7 @@ note: |-
   看这张照片先找两艘渡轮的并排：船队停泊维护的场面，就是一座城市交通系统的休息姿势。
 ---
 
-![Sydney ferry KURRABA at former Milsons](https://20century.chenhua.net/photos/1900s/auto-6cf3eb70-5dae4bcd.jpg)
+![Sydney ferry KURRABA at former Milsons](https://photo20c.chenhua.net/photos/1900s/auto-6cf3eb70-5dae4bcd.jpg)
 
 一张约 1900 至 1920 年的黑白纪实照片：悉尼渡轮 KURRABA 号停靠在米尔斯角（Milsons Point）原渡轮火车码头，背景可见 KIANDRA 号，作者不详（源站未著录），公有领域。源站著录写明：Sydney Ferries Ltd 曾拥有超过 50 艘营运渡轮，它们常在白天停泊以进行维护与加油；记录者 Graeme Andrews 注明这是渡轮 KURRABA 在米尔斯角的照片。
 

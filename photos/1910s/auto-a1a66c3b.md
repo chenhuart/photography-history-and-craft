@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-a1a66c3b-d2f95fda.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-a1a66c3b-d2f95fda.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Charles_Albert_Bender_1910.jpg/960px-Charles_Albert_Bender_1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 11ff096f914d663e9bacc8e4f284742f56bcf3b1d1aca99e64968f90672628a2
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先注意姿势与装备：手套、球帽与站姿构成一个投手的自我呈现——1910 年的体育明星照还没有后来的商业包装，但已能看出『运动员作为公众人物』的雏形；三四分之一身的裁切，正是肖像的标准景别。
 ---
 
-![Charles Albert Bender 1910](https://20century.chenhua.net/photos/1910s/auto-a1a66c3b-d2f95fda.jpg)
+![Charles Albert Bender 1910](https://photo20c.chenhua.net/photos/1910s/auto-a1a66c3b-d2f95fda.jpg)
 
 一张 1910 年的新闻照片：费城运动家队棒球手 Charles Albert Bender 的三四分之一身肖像。记录署名 Bain News Service，藏美国国会图书馆版画与照片部（数字号 cph.3b43947），公有领域。
 

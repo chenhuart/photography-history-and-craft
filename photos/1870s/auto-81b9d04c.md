@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1870s/auto-81b9d04c-f922e18e.jpg
+image: https://photo19c.chenhua.net/photos/1870s/auto-81b9d04c-f922e18e.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Commune_de_Paris_barricade_boulevard_Voltaire.jpg/960px-Commune_de_Paris_barricade_boulevard_Voltaire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 80bbc1ab9a97980d300594adad0061051b203aff58c12f8cd76ee3336563c474
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这张照片先找街垒的转角位置：两条街的交汇如何被封锁；再看建筑——临街立面的窗户与门，是街垒战最常见的射击孔与观察点。
 ---
 
-![Commune de Paris barricade boulevard V](https://19century.chenhua.net/photos/1870s/auto-81b9d04c-f922e18e.jpg)
+![Commune de Paris barricade boulevard V](https://photo19c.chenhua.net/photos/1870s/auto-81b9d04c-f922e18e.jpg)
 
 一张 1871 年的欧洲纪实照片：巴黎公社期间伏尔泰大道（boulevard Voltaire）与理查-勒努瓦街（Richard-Lenoir）转角的街垒。记录署名 Bruno Braquehais，经维基共享资源开放，公有领域；曾被用于 2011 年巴黎市政厅「巴黎公社」展览。
 

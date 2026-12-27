@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-3fe0e4d1-387a0cf0.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-3fe0e4d1-387a0cf0.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2019.49/2019.49_web.jpg
 image_sha256: 02fe5b99eb936adec1fd31d3b1653a34e87b95bf26cf067bd4f8c2141e82eb16
 image_width: 655
@@ -72,7 +72,7 @@ note: |-
   看这张照片先读花与人的配置：花篮、摊位与人物姿态如何构成画面——纪实影像的看点是劳动的日常节奏；再看背景的市场建筑，它交代了场景的公共性：这不是田园，是城市。
 ---
 
-![Covent Garden Flower Women](https://19century.chenhua.net/photos/1870s/cle-3fe0e4d1-387a0cf0.jpg)
+![Covent Garden Flower Women](https://photo19c.chenhua.net/photos/1870s/cle-3fe0e4d1-387a0cf0.jpg)
 
 一张 1877 年的纪实照片：「Covent Garden Flower Women」—— Covent Garden 卖花的妇女。记录署名 John Thomson（苏格兰，1837–1921），来源克利夫兰艺术博物馆，馆藏编号 2019.49，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
 

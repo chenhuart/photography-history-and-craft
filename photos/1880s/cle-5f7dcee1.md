@@ -56,7 +56,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1880s/cle-5f7dcee1-375f42a0.jpg
+image: https://photo19c.chenhua.net/photos/1880s/cle-5f7dcee1-375f42a0.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2023.121.26/2023.121.26_web.jpg
 image_sha256: a5e15b8f06632e8a7055fbe89a6ea93edfccd21e776591aa3e038262bffd6892
 image_width: 622
@@ -72,7 +72,7 @@ note: |-
   1887 年达夫林伯爵（Lord Dufferin）任印度副总督，其随行幕僚的名单以照片为证留存，是研究殖民官场的稀有材料；Deen Dayal 那一年随官方行程拍摄，把「人员名单」直接拍进影像——一张照片同时是合影与档案，名单上的每个名字都能在画面里找到位置，这种一一对应在 19 世纪影像里极为罕见。看这张照片先对名单找人：名字与面孔一一对应的体验，让这张相片的价值大半就在这里——它是殖民官场的一份可视化名册。
 ---
 
-![Shimla 17th May 1887: Viceregal party. Lord William Beresford, Militar](https://19century.chenhua.net/photos/1880s/cle-5f7dcee1-375f42a0.jpg)
+![Shimla 17th May 1887: Viceregal party. Lord William Beresford, Militar](https://photo19c.chenhua.net/photos/1880s/cle-5f7dcee1-375f42a0.jpg)
 
 一张 1887 年 5 月 17 日于西姆拉拍摄的多帧拼页相片：副总督（Viceregal）随行人员名单的集体记录，正面载有名单所列诸人——包括达夫林伯爵夫妇、军事秘书贝雷斯福德、副官与随员等；背面为「副总督随行队伍」影像。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.26），CC0 开放。
 

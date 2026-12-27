@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://21century.chenhua.net/photos/2010s/auto-ba4b175c-dcbb352c.jpg
+image: https://photo21c.chenhua.net/photos/2010s/auto-ba4b175c-dcbb352c.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Photograph_of_Mars_by_NASA%27s_Curiosity_rover_using_Mastcam_Left_-_20120809-03.jpg/960px-Photograph_of_Mars_by_NASA%27s_Curiosity_rover_using_Mastcam_Left_-_20120809-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: c27ac2ee270ab090c57aa99d29023162687fec8081bf2cb655a61b24bfa0d170
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这帧影像先找沙与岩石的交界：交界线就是「可行驶」与「不可行驶」的边界——火星车的路线，是从这类画面里画出来的。
 ---
 
-![Photograph of Mars by NASA's Curiosity](https://21century.chenhua.net/photos/2010s/auto-ba4b175c-dcbb352c.jpg)
+![Photograph of Mars by NASA's Curiosity](https://photo21c.chenhua.net/photos/2010s/auto-ba4b175c-dcbb352c.jpg)
 
 一帧 2012 年 8 月的火星影像：好奇号火星车以桅杆相机（左）拍摄的火星表面，源站著录记为火星太阳日 3（2012 年 8 月 9 日世界时 5 时 34 分 05 秒），记录署名 NASA/JPL-加州理工/马尔文空间科学系统，公有领域。
 

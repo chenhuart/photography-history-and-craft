@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://21century.chenhua.net/photos/2020s/auto-54a0b09e-fa72115b.jpg
+image: https://photo21c.chenhua.net/photos/2020s/auto-54a0b09e-fa72115b.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/James_Webb_Space_Telescope_Alignment_Image_%28NHQ202202070003%29.jpg/960px-James_Webb_Space_Telescope_Alignment_Image_%28NHQ202202070003%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 2643db80abaede55f11cd27b8de144681171a3e64612d60be8e918c94bdc2d8b
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   补充：画面为 NASA 官员观看早期镜面校准影像的场景；观看时先找屏幕位置，再看官员的位置。
 ---
 
-![James Webb Space Telescope Alignment I](https://21century.chenhua.net/photos/2020s/auto-54a0b09e-fa72115b.jpg)
+![James Webb Space Telescope Alignment I](https://photo21c.chenhua.net/photos/2020s/auto-54a0b09e-fa72115b.jpg)
 
 一帧 2022 年 2 月的影像：NASA 副局长帕姆·梅尔罗伊、代理局长鲍勃·卡巴纳与局长比尔·尼尔森观看韦布空间望远镜早期镜面校准影像，由韦布光学望远镜元素经理 Lee Feinberg 展示，日期 2022 年 2 月，记录署名 Bill Ingalls，NASA 作品，公有领域。
 

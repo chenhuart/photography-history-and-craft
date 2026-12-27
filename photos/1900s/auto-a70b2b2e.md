@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-a70b2b2e-df04a633.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-a70b2b2e-df04a633.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/9/9e/El_telegrafo_fabrica_tabaco_argentina_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: 8315b241a7fc26d5cee96061ae5fab99b91a85982b9e26603f3f25c9f8c7928a
 image_width: 843
@@ -78,7 +78,7 @@ note: |-
   世纪之交阿根廷的烟草工业正在扩张，广告是商业影像的早期形态——印刷广告与店铺陈列是主要渠道，这张照片记录的可能是店铺招牌或产品陈列。商业广告影像是城市消费史的入口：它告诉你当时的人在买什么、商家如何吆喝。看这张照片先找画面里的文字与标识——广告的核心信息往往就在那几行字里；再想店铺的门面与街道的关系，那是消费场景的完整语境。世纪之交的阿根廷经历了咖啡与烟草消费的大众化，香烟广告从海报走向店铺与街头。这类照片记录的可能是店招或产品陈列，是研究拉美消费史与广告史的基层材料。广告影像的价值在于它记录了商家对大众心理的理解方式。
 ---
 
-![El telegrafo fabrica tabaco argentina 1900](https://20century.chenhua.net/photos/1900s/auto-a70b2b2e-df04a633.jpg)
+![El telegrafo fabrica tabaco argentina 1900](https://photo20c.chenhua.net/photos/1900s/auto-a70b2b2e-df04a633.jpg)
 
 一张 1900 年的纪实照片：阿根廷的香烟广告。源站著录很短：「阿根廷的香烟广告」，画面与烟草商业相关。记录署名作者不详，来源维基共享资源，公有领域。
 

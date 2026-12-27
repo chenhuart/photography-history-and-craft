@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-79ae753d-a5102ebd.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-79ae753d-a5102ebd.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.6.v/2024.6.v_web.jpg
 image_sha256: e95525d4ac163d73b9cc999e42cb6d329d89878c631346b7b1abeb35803040fd
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找隘口的几何：两山夹峙处道路如何收窄——山口影像的看点是「瓶颈」：宽度在这里决定通行；再看村落与哨所的分布，它们依路的走向排开，说明地图就是由这类画面积累的。
 ---
 
-![Landi Kotal Pass](https://19century.chenhua.net/photos/1870s/cle-79ae753d-a5102ebd.jpg)
+![Landi Kotal Pass](https://photo19c.chenhua.net/photos/1870s/cle-79ae753d-a5102ebd.jpg)
 
 一张 1878–80 年间的蛋白印相照片：「Landi Kotal Pass」——兰迪卡塔爾山口。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号 2024.6.v，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 

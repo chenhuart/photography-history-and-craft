@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-d89a7f7f-32b83819.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-d89a7f7f-32b83819.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Equipe_anglaise_%28football%29_association_%28A._F.A%29%2C_1er_janvier_1910_%28%C3%A0_Colombes%29_-_btv1b6913243h.jpg/960px-Equipe_anglaise_%28football%29_association_%28A._F.A%29%2C_1er_janvier_1910_%28%C3%A0_Colombes%29_-_btv1b6913243h.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 0e782f56dec499755bae7e8a2d609ae924e3de86ecc455896659fa13159d1d9b
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   来源为法国国家图书馆 Rol 影像档案，公有领域。看这张照片先注意球衣与队列：队员的排列方式说明这是一张集体合影而非比赛瞬间——合影的功能是记录『队伍』，照片里的队形就是团队的视觉定义；注意场地条件与服装的季节感，那是冬季训练的场景。
 ---
 
-![Equipe anglaise (football) association](https://20century.chenhua.net/photos/1910s/auto-d89a7f7f-32b83819.jpg)
+![Equipe anglaise (football) association](https://photo20c.chenhua.net/photos/1910s/auto-d89a7f7f-32b83819.jpg)
 
 一张 1910 年 1 月 1 日的体育新闻照片：英格兰足球队在法国 Colombes 的训练或比赛场景。记录署名 Agence Rol 新闻摄影社，藏法国国家图书馆（编号 Rol, 7918），公有领域；源站著录：球员属英国球队，地点在 Colombes 的 Stade Yves du Manoir。
 

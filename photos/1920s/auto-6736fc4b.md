@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-6736fc4b-3aabf321.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-6736fc4b-3aabf321.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Tableau%2C_beach%2C_bathing_suit%2C_jesting%2C_fun%2C_summer_Fortepan_16755.jpg/960px-Tableau%2C_beach%2C_bathing_suit%2C_jesting%2C_fun%2C_summer_Fortepan_16755.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: a4986317756e6a97761d66d6d04271c47786948ee72e1335946673538f1b4c74
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   来源为维基共享资源，公有领域。看这张照片先注意人物互动与泳装形制：男女泳装的差异与嬉闹的姿态，说明这是休闲而非运动场合——照片拍下的是一代人在战后的松弛感；注意背景的地貌与植被，那是海滩的地方特征。
 ---
 
-![Tableau, beach, bathing suit, jesting, fun, summer Fortepan 16755](https://20century.chenhua.net/photos/1920s/auto-6736fc4b-3aabf321.jpg)
+![Tableau, beach, bathing suit, jesting, fun, summer Fortepan 16755](https://photo20c.chenhua.net/photos/1920s/auto-6736fc4b-3aabf321.jpg)
 
 一张约 1920 年的照片：夏日海滩，穿泳装的男女嬉闹场景。记录未署作者，出自匈牙利 Fotopán 图像档案（编号 16755），经维基共享资源开放，公有领域；源站标签为：场景、海滩、泳装、戏耍、欢乐、夏天。
 

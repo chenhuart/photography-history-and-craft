@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-c9e9c2ee-e4b5908b.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-c9e9c2ee-e4b5908b.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Portrait_of_workers_on_the_Miami_and_Erie_Canal%2C_Ohio_%28approximately_1900%29_-_DPLA_-_289e0758f6244191df3ca643e129bc46.jpg/960px-Portrait_of_workers_on_the_Miami_and_Erie_Canal%2C_Ohio_%28approximately_1900%29_-_DPLA_-_289e0758f6244191df3ca643e129bc46.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 054437d1d3822c0b598f4291bdebd28a168e01c1efa217c7d991bb6caab8c324
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   源站著录交代了画面：三名男子摆姿势站在他们的运河船上，另一人站在岸上带着他的骡队；船正停在迈阿密与伊利运河上。运河船运是伊利湖与俄亥俄河之间的重要运输方式，骡队是运河时代的标准动力。看这张照片先注意船上三人与岸上骡队的分工，再找运河水面的痕迹——运河航运的完整生态就在这一帧里。迈阿密与伊利运河在 1830 年代通航，连接辛辛那提与托莱多，是俄亥俄早期的运输干线。骡队与运河船的组合同时出现，正好记录了运河时代动力与运输的完整链条。运河船运的影像在俄亥俄历史里是运输史的基层材料：船、骡队与运河水面的关系，记录了人力与畜力如何配合完成长距离运输。迈阿密与伊利运河的废弃史也让这类照片更显珍贵。
 ---
 
-![Portrait of workers on the Miami and E](https://20century.chenhua.net/photos/1900s/auto-c9e9c2ee-e4b5908b.jpg)
+![Portrait of workers on the Miami and E](https://photo20c.chenhua.net/photos/1900s/auto-c9e9c2ee-e4b5908b.jpg)
 
 一张约 1900 年的纪实照片：俄亥俄州迈阿密与伊利运河（Miami and Erie Canal）上工人的群像。记录署名作者不详，出自 DPLA 数字馆藏，经维基共享资源开放，公有领域。
 

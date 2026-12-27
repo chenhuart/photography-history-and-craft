@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-0b8b768b-241d35b6.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-0b8b768b-241d35b6.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1996.253/1996.253_web.jpg
 image_sha256: 334be4864cd16ed7ae397753ac71e94525c5f325b4aa6bd787db657da53f5168
 image_width: 633
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找立面的垂直线条与雕刻群：一张照片把哥特建筑的「高度」转成了构图的张力——1852 年的建筑摄影，已经是后来所有遗产照的祖先——国家雇摄影师拍古迹，这个念头本身比照片更超前。
 ---
 
-![Amiens, Northern Façade of the Transept](https://19century.chenhua.net/photos/1850s/cle-0b8b768b-241d35b6.jpg)
+![Amiens, Northern Façade of the Transept](https://photo19c.chenhua.net/photos/1850s/cle-0b8b768b-241d35b6.jpg)
 
 一张 1852 年的照片，源站题名「Amiens, Northern Façade of the Transept」——亚眠大教堂北立面耳堂。记录署名 Henri Le Secq（法国，1818–1882），他是 1851–52 年受命拍摄法国古迹的「使命摄影师」之一，现藏克利夫兰艺术博物馆（编号 1996.253），CC0 开放。
 

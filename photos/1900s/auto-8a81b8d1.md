@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-8a81b8d1-0a4cfb83.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-8a81b8d1-0a4cfb83.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Photograph_of_the_Old_Bridge_of_Wroxeter%2C_Ontario%2C_Canada%2C_ca.1900%27s.jpg/960px-Photograph_of_the_Old_Bridge_of_Wroxeter%2C_Ontario%2C_Canada%2C_ca.1900%27s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 6c2a3ca4c01769e67af20b78e7cd5d43b14e265c6e99a45e8e1aa9a5027fba69
 image_width: 960
@@ -86,7 +86,7 @@ note: |-
   看这张照片先找桥、水坝与两侧磨坊的位置关系，再想一场洪水如何把一处工业景观变成纯粹的档案。
 ---
 
-![Photograph of the Old Bridge of Wroxet](https://20century.chenhua.net/photos/1900s/auto-8a81b8d1-0a4cfb83.jpg)
+![Photograph of the Old Bridge of Wroxet](https://photo20c.chenhua.net/photos/1900s/auto-8a81b8d1-0a4cfb83.jpg)
 
 一张约 1900 年代摄于加拿大安大略省的照片：罗克塞特（Wroxeter）的老桥，作者不详（源站未著录），图像经维基共享资源开放，公有领域。源站著录说明：注意河流两侧的磨坊；老水坝位于老铁桥上游许多码处；这座铁／钢桥在 1929 年的洪水中被冲毁。
 

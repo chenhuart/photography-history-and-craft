@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-74b9ddf4-367c6642.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-74b9ddf4-367c6642.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Sunderland_201_Sqn_on_Havel_during_Berlin_Airlift_1948.jpg/960px-Sunderland_201_Sqn_on_Havel_during_Berlin_Airlift_1948.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 0f6042e192be57374137d757441831391109210688564566bf22497ea68c4a4e
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   看这张照片先找环境与飞机：桑德兰的船形机身泊在河上、机顶的人——一条河，也是柏林空运的第二跑道——没有跑道的水上飞机，靠河面起降。
 ---
 
-![Sunderland 201 Sqn on Havel during Ber](https://20century.chenhua.net/photos/1940s/auto-74b9ddf4-367c6642.jpg)
+![Sunderland 201 Sqn on Havel during Ber](https://photo20c.chenhua.net/photos/1940s/auto-74b9ddf4-367c6642.jpg)
 
 一张 1948 年的柏林空运纪实照片：英国皇家空军第 201 中队的 Short Sunderland GR Mark 5 水上飞机，泊在德国的哈弗尔河（Havel）上；源站著录写明，哈弗尔河与万湖（Wannsee）自 1948 年 7 月起被皇家空军海岸Command 的桑德兰水上飞机使用，直到 12 月中旬冬季冰封威胁使用才中止；照片里可见机组人员在机顶放松休息，背景是河面与树影。
 

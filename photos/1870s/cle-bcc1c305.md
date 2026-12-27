@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-bcc1c305-c7a83287.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-bcc1c305-c7a83287.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2026.74/2026.74_web.jpg
 image_sha256: 2dd9d4f3c360f8eaee4cf6745e523ebf786610f31ec5fc300bbb2c1424497e36
 image_width: 747
@@ -76,7 +76,7 @@ note: |-
   看这张照片先找街面上的招牌、幌子与行人衣着，再留意建筑样式——华人摄影师镜头下的同城街景，是当时城市生活最直接的图像证据。
 ---
 
-![Heavenly Peace Street in Guanzhou](https://19century.chenhua.net/photos/1870s/cle-bcc1c305-c7a83287.jpg)
+![Heavenly Peace Street in Guanzhou](https://photo19c.chenhua.net/photos/1870s/cle-bcc1c305-c7a83287.jpg)
 
 一张约 1870 年的摄影影像，题名《Heavenly Peace Street in Guanzhou》，记录署名 A Chan（华籍摄影师，活跃于 1870 至 1880 年代，著录或作 Ya Zhen 一说）；来源为克利夫兰艺术博物馆（馆藏编号 2026.74），CC0 1.0 开放。
 

@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-a4ea6b02-9335bce1.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-a4ea6b02-9335bce1.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Exterior_view_of_the_A._C._Freeman_residence%2C_Los_Angeles%2C_ca.1890-1920_%28CHS-5658%29.jpg/960px-Exterior_view_of_the_A._C._Freeman_residence%2C_Los_Angeles%2C_ca.1890-1920_%28CHS-5658%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 157943f1285b32b417c1c0d299a412a4ca6c8bb4468ee222351c10d2665e3c41
 image_width: 960
@@ -88,7 +88,7 @@ note: |-
   看这张照片先找屋顶的坡度与木瓦层：倾斜屋面是排水与防热的实用选择；再看窗井花卉——那是住宅的「门面园艺」，中产生活的装饰；最后找侧廊与烟囱的位置：功能布局即生活方式的地图。
 ---
 
-![Exterior view of the A. C. Freeman res](https://19century.chenhua.net/photos/1890s/auto-a4ea6b02-9335bce1.jpg)
+![Exterior view of the A. C. Freeman res](https://photo19c.chenhua.net/photos/1890s/auto-a4ea6b02-9335bce1.jpg)
 
 一张约 1890 至 1920 年的照片：洛杉矶 A. C. 弗里曼宅（A. C. Freeman residence）外观。记录作者不详（源站未著录），藏加州历史学会（California Historical Society），编号 CHS-5658；另有著录指向 Title Insurance and Trust Company（产权与信托公司）藏系，经维基共享资源开放，公有领域。源站著录描述：两层住宅，倾斜的木瓦屋顶、右侧带侧廊、多个烟囱，窗井里种着花卉与植物。
 

@@ -72,7 +72,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-fa939bb8-df6e07b8.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-fa939bb8-df6e07b8.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/d/d6/Genuine_jazz_for_the_yankee_wounded_In_the_courtyard_of_a_Paris_hospital_for_the_American_wounded%2C_an_American_negro_military_band%2C_led_by_Lt._James_R._Europe%2C_entertains_the_patients_with_LCCN2016651602.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: 8c737fcddfe824aeb0cc42f563941821b69305f5e5bec7607f4b8c96442872ee
 image_width: 826
@@ -92,7 +92,7 @@ note: |-
   来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先注意演奏者与听者的位置关系：乐队与病床、士兵与音乐的互动，说明照片记录的是战争后方的人性时刻——音乐在这里不是装饰，是疗法；注意乐器类型，那是爵士乐早期的编制形态。
 ---
 
-![Genuine jazz for the yankee wounded In the courtyard of a Paris hospital for the American wounded, an American negro military band, led by L](https://20century.chenhua.net/photos/1910s/auto-fa939bb8-df6e07b8.jpg)
+![Genuine jazz for the yankee wounded In the courtyard of a Paris hospital for the American wounded, an American negro military band, led by L](https://photo20c.chenhua.net/photos/1910s/auto-fa939bb8-df6e07b8.jpg)
 
 一张约 1918 年的新闻照片：巴黎一家伤兵医院的庭院里，一支美军黑人军乐队在 James R. Europe 中尉带领下为伤员演奏。记录出自美国陆军通信兵部队（U.S. Army Signal Corps），藏美国国会图书馆（编号 LCCN2016651602），公有领域；源站题名即『Genuine jazz for the yankee wounded』。
 

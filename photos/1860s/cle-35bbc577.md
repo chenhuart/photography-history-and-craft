@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-35bbc577-bd6bdc9c.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-35bbc577-bd6bdc9c.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1992.307/1992.307_web.jpg
 image_sha256: 3b21de0628954a0ecbf3ceedaa5675bf77c3b4bb61ec49bf9bd36000f1d9f809
 image_width: 1263
@@ -71,7 +71,7 @@ note: |-
   补充：画面为阿布辛贝拉美西斯二世神庙，巨像与岩壁构成主体；观看时先找巨像的体量，再看岩壁的雕刻。
 ---
 
-![Temple of Ramesses II, Abu Simbel](https://19century.chenhua.net/photos/1860s/cle-35bbc577-bd6bdc9c.jpg)
+![Temple of Ramesses II, Abu Simbel](https://photo19c.chenhua.net/photos/1860s/cle-35bbc577-bd6bdc9c.jpg)
 
 一张约 1860 年代的照片：《阿布辛贝：拉美西斯二世神庙》。记录署名英国摄影师安东尼奥·比托（Antonio Beato，约 1825–1903），藏克利夫兰艺术博物馆（编号 1992.307），CC0 开放。源站未附著录描述，画面以题名为准。
 

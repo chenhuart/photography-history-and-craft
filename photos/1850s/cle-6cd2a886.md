@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-6cd2a886-b03d309a.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-6cd2a886-b03d309a.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2003.304/2003.304_web.jpg
 image_sha256: 1019d58d7216049860a52dfa2059f266234df6855b4482699e6df40193078199
 image_width: 580
@@ -72,7 +72,7 @@ note: |-
   看这张照片先看衣褶与姿态：服装的剪裁如何被镜头记录，以及摄影师如何用一个姿势定义「运动的人」——姿势本身就是时代观念。
 ---
 
-![Young Man in Athletic Outfit](https://19century.chenhua.net/photos/1850s/cle-6cd2a886-b03d309a.jpg)
+![Young Man in Athletic Outfit](https://photo19c.chenhua.net/photos/1850s/cle-6cd2a886-b03d309a.jpg)
 
 一张约 1857 年的照片：题名「着运动装的青年」（Young Man in Athletic Outfit），画面主体是一位穿运动服饰的年轻人。记录署名奥利弗·H. 威拉德（Oliver H. Willard，1828–1875），纽约摄影师，现藏克利夫兰艺术博物馆，编号 2003.304，CC0 开放；源站未附著录。
 

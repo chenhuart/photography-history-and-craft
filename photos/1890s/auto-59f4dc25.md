@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-59f4dc25-e3b7a6c1.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-59f4dc25-e3b7a6c1.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/King_William_Street_1890.jpg/960px-King_William_Street_1890.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 04c1fc23e2ee0d8241c0452ac69690731f4777975a20c53a0f2cb0b5483a05af
 image_width: 960
@@ -77,7 +77,7 @@ note: |-
   看这张照片先找街道的透视与建筑立面：维多利亚时代的银行与商行为石造古典立面；再看马车与行人的密度——金融城的速度感全在人流里；最后找招牌与店招，那是商业伦敦的文字景观。
 ---
 
-![King William Street 1890](https://19century.chenhua.net/photos/1890s/auto-59f4dc25-e3b7a6c1.jpg)
+![King William Street 1890](https://photo19c.chenhua.net/photos/1890s/auto-59f4dc25-e3b7a6c1.jpg)
 
 一张 1890 年的照片：伦敦国王街（King William Street）。记录出自弗兰西斯·弗里思（Francis Frith，1822–1898）藏品，经 Pamlin Pictures 授权，现藏维基共享资源，公有领域；编号 File:King William Street 1890.jpg。
 

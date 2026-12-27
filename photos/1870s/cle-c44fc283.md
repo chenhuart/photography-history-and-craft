@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-c44fc283-6f9d1957.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-c44fc283-6f9d1957.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2026.66/2026.66_web.jpg
 image_sha256: b09ab8e79ecb026c79d558e7745908a4d2c3c6111bb33f3ced43b156ec64d69c
 image_width: 704
@@ -76,7 +76,7 @@ note: |-
   看这张照片先看塔的层叠结构与塔顶轮廓，再想编号与系列——查尔德的照片不是单张散片，而是一整套可检索的中国档案。
 ---
 
-![Porcelain Pagoda (No. 197)](https://19century.chenhua.net/photos/1870s/cle-c44fc283-6f9d1957.jpg)
+![Porcelain Pagoda (No. 197)](https://photo19c.chenhua.net/photos/1870s/cle-c44fc283-6f9d1957.jpg)
 
 一张 1870 年代（约 1870）的摄影影像，题名《Porcelain Pagoda (No. 197)》（瓷塔，编号 197），作者为英国摄影家托马斯·查尔德（Thomas Child，1841–1898）；来源为克利夫兰艺术博物馆（馆藏编号 2026.66），CC0 1.0 开放。
 

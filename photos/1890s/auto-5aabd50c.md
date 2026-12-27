@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-5aabd50c-c727e8df.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-5aabd50c-c727e8df.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Young_olive_orchard%2C_San_Fernando_Valley%2C_ca.1900_%28CHS-2030%29.jpg/960px-Young_olive_orchard%2C_San_Fernando_Valley%2C_ca.1900_%28CHS-2030%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: d97882f1bfaf08cb5c216cff6aaa030d129c3d42b1577dc626dfe7186d835227
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先找树行的间距与树干粗细：幼龄树的行列是规划种植的证据；再看地面的覆盖物与灌溉痕迹——橄榄园靠天吃饭还是人工浇水，从地表就能读出；最后找远山，那是谷地的边界。
 ---
 
-![Young olive orchard, San Fernando Vall](https://19century.chenhua.net/photos/1890s/auto-5aabd50c-c727e8df.jpg)
+![Young olive orchard, San Fernando Vall](https://photo19c.chenhua.net/photos/1890s/auto-5aabd50c-c727e8df.jpg)
 
 一张约 1895 至 1905 年的照片：圣费尔南多谷（San Fernando Valley）东北部的幼年橄榄园。记录作者不详（源站未著录），经维基共享资源开放，公有领域；编号 CHS-2030，出自加州历史学会（California Historical Society）藏系。源站著录描述：机位沿两行橄榄树（Olea europaea）之间的通道仰视，拍摄于洛杉矶乡间的圣费尔南多谷东北部。
 

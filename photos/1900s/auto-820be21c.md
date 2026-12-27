@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-820be21c-35d1e0d6.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-820be21c-35d1e0d6.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/German_Baghdad_Railway%2C_190_._Railroad_construction_camp_LOC_matpc.04666.jpg/960px-German_Baghdad_Railway%2C_190_._Railroad_construction_camp_LOC_matpc.04666.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 6380b7fe510966660ca33fd919cc50520d70eb858b412a97d1dc0e45bb3ffa54
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   看这张照片先找营地帐篷与材料堆，再想地图上的那条线——一条铁路在纸上是计划，在照片里是成千上万人的劳动现场。
 ---
 
-![German Baghdad Railway, 190 . Railroad](https://20century.chenhua.net/photos/1900s/auto-820be21c-35d1e0d6.jpg)
+![German Baghdad Railway, 190 . Railroad](https://photo20c.chenhua.net/photos/1900s/auto-820be21c-35d1e0d6.jpg)
 
 一张约 1900 年的纪实照片：德属巴格达铁路（German Baghdad Railway）的铁路建设营地，出自马特森收藏（G. Eric and Edith Matson Photograph Collection），美国国会图书馆藏，编号 matpc.04666，玻璃底片，经维基共享资源开放，公有领域。源站著录年代标为 1900 年代之间。
 

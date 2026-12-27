@@ -62,7 +62,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1960s/auto-d39734fc-4b1553a7.jpg
+image: https://photo20c.chenhua.net/photos/1960s/auto-d39734fc-4b1553a7.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/The_families_of_Gemini_4_astronauts_in_Mission_Control_in_Houston.jpg/1920px-The_families_of_Gemini_4_astronauts_in_Mission_Control_in_Houston.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: fb828c674345ecf5338137c9aab38771bfc7c59471552e1a2165588eb785a618
 image_width: 1600
@@ -80,7 +80,7 @@ note: |-
   看这张影像先看控制中心：家人与飞行总监的位置、通话设备——四天飞行里的一次通话，就是航天史上的人性时刻；工程中枢里出现了家常的一幕。
 ---
 
-![The families of Gemini 4 astronauts in Mission Control in Houston](https://20century.chenhua.net/photos/1960s/auto-d39734fc-4b1553a7.jpg)
+![The families of Gemini 4 astronauts in Mission Control in Houston](https://photo20c.chenhua.net/photos/1960s/auto-d39734fc-4b1553a7.jpg)
 
 一张 1965 年 6 月 3 日的航天影像：双子星 4 号宇航员的家人访问休斯顿任务控制中心——从右至左为麦克迪维特的妻子帕特里夏、怀特的家人邦妮·怀特、怀特的妻子帕特里夏·怀特、飞行总监克里斯托弗·克拉夫特（Christopher Kraft）与爱德华·怀特。记录署名 NASA，影像经维基共享资源开放，公有领域。源站著录写明：每位家人都在飞船飞越美国上空时与宇航员通话。
 

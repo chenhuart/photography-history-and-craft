@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1860s/auto-65798bdf-e94b7ca0.jpg
+image: https://photo19c.chenhua.net/photos/1860s/auto-65798bdf-e94b7ca0.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Face_detail%2C_from-_Ambrose_Burnside_%28cropped%29.jpg/960px-Face_detail%2C_from-_Ambrose_Burnside_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: a971eb407ee20ed45a01d7435558bc39bb172f8717678cdce6c800268759181f
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张照片先回到完整肖像：面部特写放大了军装领口与佩饰，也放大了一个问题——内战将领的影像如何被工作室塑造成公众记忆里的将军形象。
 ---
 
-![Face detail, from- Ambrose Burnside (cropped)](https://19century.chenhua.net/photos/1860s/auto-65798bdf-e94b7ca0.jpg)
+![Face detail, from- Ambrose Burnside (cropped)](https://photo19c.chenhua.net/photos/1860s/auto-65798bdf-e94b7ca0.jpg)
 
 一帧 1860 年的纪实照片影像：《安布罗斯·伯恩赛德面部特写》（裁切局部）。记录署名布雷迪（Mathew Benjamin Brady），经维基共享资源开放，公有领域。源站著录：此为「联邦军军官安布罗斯·E·伯恩赛德少将肖像」，底片为玻璃湿版；数字版由美国国会图书馆摄影版画部以编号 cwpb.05368 开放。
 

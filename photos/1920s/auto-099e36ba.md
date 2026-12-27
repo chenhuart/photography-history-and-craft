@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-099e36ba-d3c8a4c3.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-099e36ba-d3c8a4c3.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Kuni-no-miya_Family.jpg/960px-Kuni-no-miya_Family.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 71ea6ff54fc0c2d61cf545c5eabd66289cf8c17f58bb6aea4d377acc9e5f8636
 image_width: 960
@@ -78,7 +78,7 @@ note: |-
   来源为维基共享资源，公有领域。看这张照片先按著录顺序找人物位置：前排坐者、中后排立者的排布是皇室合影的标准格式，每个人的位次都有礼制含义——照片的秩序就是家族的秩序。
 ---
 
-![Kuni-no-miya Family](https://20century.chenhua.net/photos/1920s/auto-099e36ba-d3c8a4c3.jpg)
+![Kuni-no-miya Family](https://photo20c.chenhua.net/photos/1920s/auto-099e36ba-d3c8a4c3.jpg)
 
 一张约 1920 年的照片：久邇宮邦彦王一家在久邇宮邸的合影。记录出自《Sunday Every Day》追悼临时增刊《皇太后陛下》，扫描者佚名，经维基共享资源开放，公有领域；源站著录了前排至后排的成员名单：信子女王、香淳皇后、邦久王、邦英王、朝融王、俔子妃、久邇宮邦彦王与智子女王。
 

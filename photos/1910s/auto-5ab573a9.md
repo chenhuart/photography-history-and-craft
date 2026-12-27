@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-5ab573a9-2bc30bd7.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-5ab573a9-2bc30bd7.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Glen_Woollen_Mills_during_spring_flood._1910.jpg/960px-Glen_Woollen_Mills_during_spring_flood._1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: ce8d339cca5160a0f4287f235493d7ac735fb1147d19a0ccc5a6b3c96d5ba681
 image_width: 960
@@ -75,6 +75,6 @@ note: |-
   一张 1910 年 3 月 15 日拍摄的纪实照片：格伦毛纺厂在春汛期间的近景，画面右侧是巴拉尔德一家住宅，以其独特的屋顶轮廓线与烟囱著称。作者不详，来源为维基共享资源，公有领域，照片后由社区博客数字化。春汛是依靠水力驱动的毛纺厂面临的季节性威胁：春季融雪与降雨让河流水位上升，厂房与住宅都暴露在洪水中；这张照片记录的正是洪水中的工厂与住宅，属于当时地方新闻摄影的记录方式。这类照片多为银盐印相，画面朴素、没有布置。看这张照片先找水面与建筑底部的边界——洪水淹到哪一层；再看厂房与住宅的屋顶轮廓差异，那是工业建筑与居住建筑在同一场洪水中的不同姿态，也是水力时代小镇生活的季节性风险记录。
 ---
 
-![Glen Woollen Mills during spring flood](https://20century.chenhua.net/photos/1910s/auto-5ab573a9-2bc30bd7.jpg)
+![Glen Woollen Mills during spring flood](https://photo20c.chenhua.net/photos/1910s/auto-5ab573a9-2bc30bd7.jpg)
 
 一张 1910 年 3 月 15 日拍摄的纪实照片：格伦毛纺厂在春汛期间的近景，画面右侧是巴拉尔德一家住宅，以其独特的屋顶轮廓线与烟囱著称。作者不详，来源为维基共享资源，公有领域，照片后由社区博客数字化。春汛是依靠水力驱动的毛纺厂面临的季节性威胁：春季融雪与降雨让河流水位上升，厂房与住宅都暴露在洪水中；这张照片记录的正是洪水中的工厂与住宅，属于当时地方新闻摄影的记录方式。这类照片多为银盐印相，画面朴素、没有布置。看这张照片先找水面与建筑底部的边界——洪水淹到哪一层；再看厂房与住宅的屋顶轮廓差异，那是工业建筑与居住建筑在同一场洪水中的不同姿态，也是水力时代小镇生活的季节性风险记录。

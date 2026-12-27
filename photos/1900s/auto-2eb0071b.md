@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-2eb0071b-68e6d0df.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-2eb0071b-68e6d0df.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Lighthouse_in_Oswego2.jpg/960px-Lighthouse_in_Oswego2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 5d41d6271767ad21ebaa05d08fc5fae40d965ecd8b38c68e4b80b30fe189c3d9
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   看这张照片先找灯塔与堡垒的位置关系——谁在岸上、谁在水中；再想湖面的开阔：一座港镇的安全感，就系在这两个石砌结构上。
 ---
 
-![Lighthouse in Oswego2](https://20century.chenhua.net/photos/1900s/auto-2eb0071b-68e6d0df.jpg)
+![Lighthouse in Oswego2](https://photo20c.chenhua.net/photos/1900s/auto-2eb0071b-68e6d0df.jpg)
 
 一张约 1900 年的纪实照片：纽约州奥斯威戈（Oswego）的灯塔与安大略堡（Fort Ontario）。记录出自底特律出版公司（Detroit Publishing Co.），藏于美国国会图书馆，数字编号 det.4a07737，经维基共享资源开放，公有领域。
 

@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-91c1dd15-a574e39f.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-91c1dd15-a574e39f.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/U._S._Farmers_in_Europe%29_-_%28American_Farmers_Visit_Marshall_Plan_Countries_-_DPLA_-_f0fa78457e1dd580df0a08be0addd5cd.jpg/960px-U._S._Farmers_in_Europe%29_-_%28American_Farmers_Visit_Marshall_Plan_Countries_-_DPLA_-_f0fa78457e1dd580df0a08be0addd5cd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 419fee18759654767ccc03495ada8cd2e256d8871dc611fe698e586ecbbd7f86
 image_width: 960
@@ -86,7 +86,7 @@ note: |-
   看这张照片先看交流场景：美国农民与欧洲同行在田间或农场会面——一场经济计划，也需要面对面的示范——机器可以运，经验要人带，面对面的示范胜过千言。
 ---
 
-![U. S. Farmers in Europe) - (American F](https://20century.chenhua.net/photos/1940s/auto-91c1dd15-a574e39f.jpg)
+![U. S. Farmers in Europe) - (American F](https://photo20c.chenhua.net/photos/1940s/auto-91c1dd15-a574e39f.jpg)
 
 一张 1948 年的纪实照片：美国农民访问马歇尔计划国家，美国与欧洲的农业交流场景。记录署名美国国务院，影像由美国国家档案馆转出（经数字公共图书馆 DPLA 合作项目数字化），经维基共享资源开放，公有领域。
 

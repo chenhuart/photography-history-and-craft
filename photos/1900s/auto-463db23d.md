@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-463db23d-0d38a384.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-463db23d-0d38a384.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Lerwick_fishing_boat_early_1900s.jpg/960px-Lerwick_fishing_boat_early_1900s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: f783a6f32cd26c08fa90bf2aa0e06209f5bbaf5e2ca94f9d443cd7d2e22f0c16
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   看这张照片先分辨三处人的位置——船上、码头与堤岸：渔业港口的劳动分工，就写在这三处站位里。
 ---
 
-![Lerwick fishing boat early 1900s](https://20century.chenhua.net/photos/1900s/auto-463db23d-0d38a384.jpg)
+![Lerwick fishing boat early 1900s](https://photo20c.chenhua.net/photos/1900s/auto-463db23d-0d38a384.jpg)
 
 一张约 1900 至 1920 年代的黑白纪实照片：苏格兰设得兰群岛勒威克（Lerwick）港的渔船，船上与码头上都有人。记录署名 Bain News Service——纽约的一家新闻通讯社；影像出自美国国会图书馆版画与摄影部，数字编号 cph.3c25901，公有领域。
 

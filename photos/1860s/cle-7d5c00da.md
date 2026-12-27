@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-7d5c00da-c640c51e.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-7d5c00da-c640c51e.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.5.44/2024.5.44_web.jpg
 image_sha256: 192440d805e9f0b20fab9c67b0955433c1a289a30869a158b69405bf6d61374c
 image_width: 900
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找门洞的进深：入口的黑暗与外部光线如何对比；再看墙面的斑驳与修补痕迹——遗址照片的价值，正在于记录那一刻的时间层。
 ---
 
-![Futheypoor Sikre Guard Gate of the Fort](https://19century.chenhua.net/photos/1860s/cle-7d5c00da-c640c51e.jpg)
+![Futheypoor Sikre Guard Gate of the Fort](https://photo19c.chenhua.net/photos/1860s/cle-7d5c00da-c640c51e.jpg)
 
 一帧摄于 1863 至 1870 年间的印度建筑照片：法特普尔西克里（Futheypoor Sikre）堡垒的卫队门（Guard Gate of the Fort）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.44，以 CC0 开放。
 

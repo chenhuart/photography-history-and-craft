@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-454e9bf3-c1dade81.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-454e9bf3-c1dade81.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/059_glass_plate_photograph_by_Sven_Gustaf_Hellstr%C3%B6m.jpg/960px-059_glass_plate_photograph_by_Sven_Gustaf_Hellstr%C3%B6m.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 0e311bf1330e33a774dd543fddbd28811353e3429318103ee70fd8712dc96373
 image_width: 960
@@ -81,6 +81,6 @@ note: |-
   一张 1917 年 5 月 28 日拍摄的照片，玻璃干版底片，编号 059，作者为瑞典摄影家斯文·古斯塔夫·赫尔斯特罗姆。画面拍摄于马尔默新贝莱维区林奈街 141 号「维京别墅」的佩特森家夏季花园，纸相上的题记写着「1917 年五旬节后第二天」。从左至右的人物为：古斯塔夫·林达尔与他的未婚妻多丽丝·佩特森、她的哥哥格斯塔·佩特森、玛尔塔·贝里瓦尔——她是相机主人赫尔斯特罗姆的未婚妻。这类家庭照片属于十九世纪末至二十世纪初北欧中产家庭的记录：花园聚会、合影、节令题记，照片既是记忆也是家族档案。玻璃干版尺寸较小，多为非正式拍摄，曝光与冲洗都在家庭条件下进行——照片的清晰度并不重要，重要的是在场。拍摄者赫尔斯特罗姆本人就在画面中，这张照片因此也是他私人档案的一部分，编号 059 说明它出自一套连续编号的底片系列。看这张照片先找人物的排列顺序与姿态差异，再看花园背景中的植物与居所轮廓——那是家庭影像的自然状态，也是照片题记让后人认得每个人的关键。
 ---
 
-![059 glass plate photograph by Sven Gus](https://20century.chenhua.net/photos/1910s/auto-454e9bf3-c1dade81.jpg)
+![059 glass plate photograph by Sven Gus](https://photo20c.chenhua.net/photos/1910s/auto-454e9bf3-c1dade81.jpg)
 
 一张 1917 年 5 月 28 日拍摄的照片，玻璃干版底片，编号 059，作者为瑞典摄影家斯文·古斯塔夫·赫尔斯特罗姆。画面拍摄于马尔默新贝莱维区林奈街 141 号「维京别墅」的佩特森家夏季花园，纸相上的题记写着「1917 年五旬节后第二天」。从左至右的人物为：古斯塔夫·林达尔与他的未婚妻多丽丝·佩特森、她的哥哥格斯塔·佩特森、玛尔塔·贝里瓦尔——她是相机主人赫尔斯特罗姆的未婚妻。这类家庭照片属于十九世纪末至二十世纪初北欧中产家庭的记录：花园聚会、合影、节令题记，照片既是记忆也是家族档案。玻璃干版尺寸较小，多为非正式拍摄，曝光与冲洗都在家庭条件下进行——照片的清晰度并不重要，重要的是在场。拍摄者赫尔斯特罗姆本人就在画面中，这张照片因此也是他私人档案的一部分，编号 059 说明它出自一套连续编号的底片系列。看这张照片先找人物的排列顺序与姿态差异，再看花园背景中的植物与居所轮廓——那是家庭影像的自然状态，也是照片题记让后人认得每个人的关键。

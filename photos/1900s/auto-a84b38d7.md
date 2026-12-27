@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-a84b38d7-eade59dc.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-a84b38d7-eade59dc.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Melbourne_Benevolent_Asylum_committee%2C_1900.jpg/960px-Melbourne_Benevolent_Asylum_committee%2C_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 2ef2d42178781b493f90747b20d5ef5a36dec68aefa8c525a4de2cae175e5a24
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   源站著录列出了完整名单：后排 John Barwise、Samuel Lancashire、C. F. Heales 等六人，中排 A. C. Sturrock、M. M. Perl 等六人，前排 Bertha Main、Louisa Jane Beva 等 seated。慈善机构委员会合影是维多利亚时代社团文化的典型产物：机构、委员会、庆典，三者共同构成城市公益的可见性。看这张照片先数人数与排布——合影的座次与站位就是机构的权力结构；再看照相馆的布景，那是商业摄影棚的标准配置。委员会合影在维多利亚时代是机构自我记录的标准动作：名单、座次与着装共同构成一份图像化的年报。Harvie & Sutcliffe 是墨尔本的老牌照相馆，其棚拍作品以规整的布景与清晰的轮廓著称。 jubilee 庆典在 1900 年具有双重语境：殖民帝国的庆典与本地慈善机构的自我表彰。委员会名单里的名字可以在当时的报章与机构年报中核对，这类照片因此也是社会史研究的索引。
 ---
 
-![Melbourne Benevolent Asylum committee, 1900](https://20century.chenhua.net/photos/1900s/auto-a84b38d7-eade59dc.jpg)
+![Melbourne Benevolent Asylum committee, 1900](https://photo20c.chenhua.net/photos/1900s/auto-a84b38d7-eade59dc.jpg)
 
 一张 1900 年的纪实照片：墨尔本慈善机构（Melbourne Benevolent Asylum）委员会成员合影，摄于 1900 年 6 月 28 日的 jubilee 庆典。记录署名 Harvie & Sutcliffe 照相馆，经维基共享资源开放，公有领域。
 

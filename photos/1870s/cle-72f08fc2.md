@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-72f08fc2-4703e9c9.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-72f08fc2-4703e9c9.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.6.bb/2024.6.bb_web.jpg
 image_sha256: 5c6cb8f6223d76b35510b29071be637b216f667ecb5771ccb12fcc224c30078e
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找渡口的痕迹：船、绳索或浅滩如何点出「ferry」的位置——这类影像的看点是视角：站在河这头的距离感；再看村落在对岸的高度，那交代了它依山的格局。
 ---
 
-![Lalpura from the Ferry](https://19century.chenhua.net/photos/1870s/cle-72f08fc2-4703e9c9.jpg)
+![Lalpura from the Ferry](https://photo19c.chenhua.net/photos/1870s/cle-72f08fc2-4703e9c9.jpg)
 
 一张 1878–80 年间的蛋白印相照片：「Lalpura from the Ferry」——自渡口望拉尔普拉。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号 2024.6.bb，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 

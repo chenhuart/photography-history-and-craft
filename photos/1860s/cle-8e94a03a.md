@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-8e94a03a-0c9c8170.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-8e94a03a-0c9c8170.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.5.20/2024.5.20_web.jpg
 image_sha256: 7a8b8e80acf348cbe0839787a2952dd1cb5a1e689ef55904c3a2501cf203472d
 image_width: 727
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找道路的痕迹：路面在哪里转弯、护坡在哪里加固；再看山坡的植被与岩石——山道照片的背景，永远是人与山互相改造的证据。
 ---
 
-![The Upper Himmalayahs. View on the New Road Near Rogi](https://19century.chenhua.net/photos/1860s/cle-8e94a03a-0c9c8170.jpg)
+![The Upper Himmalayahs. View on the New Road Near Rogi](https://photo19c.chenhua.net/photos/1860s/cle-8e94a03a-0c9c8170.jpg)
 
 一帧摄于 1863 至 1870 年间的喜马拉雅照片：《上喜马拉雅。新道近 Rogi 的景观》（The Upper Himmalayahs. View on the New Road Near Rogi）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.20，以 CC0 开放。
 

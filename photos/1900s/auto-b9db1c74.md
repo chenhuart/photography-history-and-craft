@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-b9db1c74-1164cc07.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-b9db1c74-1164cc07.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Cattle_grazing_in_the_open_near_a_small_stream_on_the_Santa_Margarita_cattle_ranch_in_San_Diego_County%2C_1900_%28CHS-2358%29.jpg/960px-Cattle_grazing_in_the_open_near_a_small_stream_on_the_Santa_Margarita_cattle_ranch_in_San_Diego_County%2C_1900_%28CHS-2358%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: d018a01927e12ebe7feb7a41eaa67f5a0c50c7bc694c051e372cdfa60602ab83
 image_width: 960
@@ -86,7 +86,7 @@ note: |-
   源站著录交代了画面：不到五十头的牛群在牧场溪流附近吃草，旁边有一片灌木丛。加州牧场的自然影像在世纪之交多由牧场主或职业摄影师拍摄，用途是记录资产与风景。看这张照片先注意牛群的分布与水线的关系，再找灌木与地形的层次——牧场影像的价值在于记录人与土地的日常关系。Santa Margarita 牧场是圣地亚哥县历史最悠久的牧场之一，其影像记录了加州牧场从西班牙牧业传统向大牧场经营过渡的阶段。溪流与灌木的地理细节是牧场选址的实证。牧场放牧影像的地理价值在于可定位性：溪流、灌木与地形的组合可以在地图上找到对应位置。这类照片因此也是牧场边界与土地利用研究的空间证据。
 ---
 
-![Cattle grazing in the open near a smal](https://20century.chenhua.net/photos/1900s/auto-b9db1c74-1164cc07.jpg)
+![Cattle grazing in the open near a smal](https://photo20c.chenhua.net/photos/1900s/auto-b9db1c74-1164cc07.jpg)
 
 一张 1900 年的纪实照片：圣地亚哥县 Santa Margarita 牧场的牛群在溪流附近的空地上放牧。记录署名作者不详，来源维基共享资源，公有领域，编号 CHS-2358。
 

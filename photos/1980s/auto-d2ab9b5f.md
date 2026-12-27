@@ -66,7 +66,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1980s/auto-d2ab9b5f-21c0e321.jpg
+image: https://photo20c.chenhua.net/photos/1980s/auto-d2ab9b5f-21c0e321.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/STS-51-L_Recovered_Debris_%28Orbiter%29_-_GPN-2004-00002.jpg/1920px-STS-51-L_Recovered_Debris_%28Orbiter%29_-_GPN-2004-00002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 1741d5ca4f788dd324a25b1278069784d075b63ca65165f81160a8c278d6cb88
 image_width: 1600
@@ -83,7 +83,7 @@ note: |-
   补充：画面中残骸陈列于扣留区，碎片边缘变形清晰，编号标记可见；帧编号 GPN-2004-00002，出自 NASA 档案影像。
 ---
 
-![STS-51-L Recovered Debris (Orbiter) - GPN-2004-00002](https://20century.chenhua.net/photos/1980s/auto-d2ab9b5f-21c0e321.jpg)
+![STS-51-L Recovered Debris (Orbiter) - GPN-2004-00002](https://photo20c.chenhua.net/photos/1980s/auto-d2ab9b5f-21c0e321.jpg)
 
 一帧航天影像：挑战者号回收残骸中的轨道器部件，编号 GPN-2004-00002。源站著录写明：1986 年 1 月 28 日挑战者与七名乘组因右侧固体火箭助推器 O 型环失效失事，搜救队历时数月把残骸从大西洋运回肯尼迪航天中心与卡纳维拉尔角的扣留区，重建团队在此分离、拼合残骸以查明原因。
 

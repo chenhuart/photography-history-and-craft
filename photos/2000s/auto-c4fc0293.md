@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://21century.chenhua.net/photos/2000s/auto-c4fc0293-29b8fec0.jpg
+image: https://photo21c.chenhua.net/photos/2000s/auto-c4fc0293-29b8fec0.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Suez_Canal%2C_Port_Said_-_ISS_2.jpg/960px-Suez_Canal%2C_Port_Said_-_ISS_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: f3596755459172af20e2521e55307043c40f18bfb432af4b59ba8d46446cc701
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这帧影像先找船队的间距：船与船的距离，是运河繁忙程度的刻度。
 ---
 
-![Suez Canal, Port Said - ISS 2](https://21century.chenhua.net/photos/2000s/auto-c4fc0293-29b8fec0.jpg)
+![Suez Canal, Port Said - ISS 2](https://photo21c.chenhua.net/photos/2000s/auto-c4fc0293-29b8fec0.jpg)
 
 一帧 2006 年的航天影像：从国际空间站拍摄的苏伊士运河与塞得港，与同任务另一帧同题，源站著录写明货船船队北行进入地中海，记录署名 NASA 宇航员，公有领域。
 

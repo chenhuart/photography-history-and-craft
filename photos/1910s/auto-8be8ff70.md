@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-8be8ff70-5e1e7ded.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-8be8ff70-5e1e7ded.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Amundsen%27s_expedition_at_the_South_Pole_-_LOC_3b17882u.jpg/960px-Amundsen%27s_expedition_at_the_South_Pole_-_LOC_3b17882u.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: eaf53c6529b4cef685db0f04728b7230adf171ad780195837b4b5075dfcef1b0
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先找地平线与人物在雪原上的比例：极地摄影的构图往往把人放得极小——这不是技法选择，而是环境本身给出的尺度真相；注意犬队与拖橇的连接方式，那是极地行走的全部技术。
 ---
 
-![Amundsen's expedition at the South Pol](https://20century.chenhua.net/photos/1910s/auto-8be8ff70-5e1e7ded.jpg)
+![Amundsen's expedition at the South Pol](https://photo20c.chenhua.net/photos/1910s/auto-8be8ff70-5e1e7ded.jpg)
 
 一张约 1911 至 1912 年的纪实照片：阿蒙森南极探险队在南极的考察场景，源站著录为『南极高点』（Antarctic summit）影像。记录未署作者，藏美国国会图书馆版画与照片部（数字号 cph.3b17882），公有领域。
 

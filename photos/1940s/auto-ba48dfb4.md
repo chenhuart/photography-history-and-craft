@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-ba48dfb4-b09a40e5.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-ba48dfb4-b09a40e5.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Prime_Minister_Risto_Ryti_speaking_on_the_radio_18.8.1940..jpg/960px-Prime_Minister_Risto_Ryti_speaking_on_the_radio_18.8.1940..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 641812c72b2fd77ed6f8da4a18fea8794a808a68f8ae4f02b659781f932d9b6e
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这张照片先看播音室：吕蒂面前的麦克风、工作室的设备——一场国家讲话，由一间播音室完成——总理的声音通过电波，成为国民的共同记忆——播音室即国家的声音装置——麦克风前的讲话，就是战时政府的发声——声音即政策，播音室即讲台。
 ---
 
-![Prime Minister Risto Ryti speaking on the radio 18.8.1940.](https://20century.chenhua.net/photos/1940s/auto-ba48dfb4-b09a40e5.jpg)
+![Prime Minister Risto Ryti speaking on the radio 18.8.1940.](https://photo20c.chenhua.net/photos/1940s/auto-ba48dfb4-b09a40e5.jpg)
 
 一张 1940 年 8 月 18 日的纪实照片：芬兰总理里斯托·吕蒂（Risto Ryti）在电台播音室发表广播讲话。记录出自芬兰广播公司（Yle）档案馆，影像经维基共享资源开放，公有领域。
 

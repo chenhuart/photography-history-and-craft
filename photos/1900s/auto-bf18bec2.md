@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-bf18bec2-f2e29a53.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-bf18bec2-f2e29a53.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Paternion_Ort_1900.JPG/960px-Paternion_Ort_1900.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: c196970a004e9914b307db32f6c1142fbe6ad66c78fa990474b63619bed2bb20
 image_width: 960
@@ -76,7 +76,7 @@ note: |-
   源站著录交代了地点与方向：Paternion 约 1900 年的景观，朝南拍摄。明信片在世纪之交是标准化的旅游媒介：小镇风景印在卡纸上，从阿尔卑斯山区寄往各地。看这张卡先注意村落的布局与周围山势，再想明信片的流通——一张卡纸把阿尔卑斯小镇的日常寄给远方的亲友。克恩顿州的村落明信片多由本地印刷所制作，朝南的视角让阿尔卑斯山景成为背景板。明信片是小镇与外界通信的媒介，一张卡纸上的村庄，是它寄给远方的名片。克恩顿州在世纪之交以农业与林业为主，村落明信片因此记录了阿尔卑斯山麓的日常景观：木屋、干草与教堂尖顶。朝南的视角让远山成为背景，这是阿尔卑斯明信片的标准构图。
 ---
 
-![Paternion Ort 1900](https://20century.chenhua.net/photos/1900s/auto-bf18bec2-f2e29a53.jpg)
+![Paternion Ort 1900](https://photo20c.chenhua.net/photos/1900s/auto-bf18bec2-f2e29a53.jpg)
 
 一张约 1900 年的明信片：奥地利克恩顿州（Carinthia）Villach-Land 县 Paternion 小镇，朝南望去的景观。记录署名作者不详，经维基共享资源开放，公有领域。
 

@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-98ea22d5-7a27f455.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-98ea22d5-7a27f455.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/%22Follow_The_Gleam%22%2C_%28Welsh_Miner_In_Pennsylvania_Coal_Mine_A_Mile_From_Daylight%29_by_Lewis_Hine.jpg/960px-%22Follow_The_Gleam%22%2C_%28Welsh_Miner_In_Pennsylvania_Coal_Mine_A_Mile_From_Daylight%29_by_Lewis_Hine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: c101132eefa61f1230fc777269d64f3adfe30beec05a40a4804d8007acecf59b
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   来源为维基共享资源，公有领域。看这张照片先找光源的方向：唯一的亮来自矿工头灯，四周是纯黑——这种以黑暗包围微光的构图，是海因矿区摄影的标志性手法，也是劳工影像史上被引用最多的画面之一；注意矿工弯腰的姿态，空间的压迫感全靠它传达。
 ---
 
-!["Follow The Gleam", (Welsh Miner In Pennsylvania Coal Mine A Mile From Daylight) by Lewis Hine](https://20century.chenhua.net/photos/1910s/auto-98ea22d5-7a27f455.jpg)
+!["Follow The Gleam", (Welsh Miner In Pennsylvania Coal Mine A Mile From Daylight) by Lewis Hine](https://photo20c.chenhua.net/photos/1910s/auto-98ea22d5-7a27f455.jpg)
 
 一张约 1910 年的纪实照片：宾夕法尼亚煤矿深处、距地面一英里处的威尔士矿工，题名『Follow The Gleam』（追随微光）。记录署名刘易斯·海因，藏芝加哥艺术学院（编号 23331），经维基共享资源开放，公有领域。
 

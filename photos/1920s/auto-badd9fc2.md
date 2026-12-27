@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-badd9fc2-dd68e138.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-badd9fc2-dd68e138.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/4d/Intolerance_%281916%29_-_Orchestra_Hall%2C_Detroit_2_-_Jun_1920_EH.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: 5de6f37c3befba6bb4a9c7d43a68958e76e045e2876ee047a6ec9832dfc3bf9f
 image_width: 767
@@ -84,7 +84,7 @@ note: |-
   看这张照片先看观众席与银幕的关系——一部 1916 年的巨片，在 1920 年的影院里如何被当作新片消费；序幕的加映，是那个年代放映的常规操作。
 ---
 
-![Intolerance (1916) - Orchestra Hall, D](https://20century.chenhua.net/photos/1920s/auto-badd9fc2-dd68e138.jpg)
+![Intolerance (1916) - Orchestra Hall, D](https://photo20c.chenhua.net/photos/1920s/auto-badd9fc2-dd68e138.jpg)
 
 一张 1920 年 6 月的美国纪实照片：底特律管弦乐厅（Orchestra Hall）放映 D.W.格里菲斯影片《党同伐异》（Intolerance，1916）中「巴比伦的陷落」段落的场景。影像出自《Exhibitors Herald》1920 年 6 月 26 日第 73 页，记录放映时加映的序幕「Madja 与舞女」。经维基共享资源开放，公有领域。
 

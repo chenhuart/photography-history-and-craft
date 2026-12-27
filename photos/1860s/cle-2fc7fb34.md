@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-2fc7fb34-7f4e7664.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-2fc7fb34-7f4e7664.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2026.60/2026.60_web.jpg
 image_sha256: e34a6b365e51f60eacb64a3dc7ced51ef22cd3070177b94200a9ea7771ad43c9
 image_width: 900
@@ -71,7 +71,7 @@ note: |-
   补充：画面为北京鞑靼城街市商铺，街道与商铺构成主体；观看时先找街道的走向，再看商铺的排布。
 ---
 
-![Streets and Shops in the Tartar city of Pekin](https://19century.chenhua.net/photos/1860s/cle-2fc7fb34-7f4e7664.jpg)
+![Streets and Shops in the Tartar city of Pekin](https://photo19c.chenhua.net/photos/1860s/cle-2fc7fb34-7f4e7664.jpg)
 
 一张 1860 年 10 月的照片：《北京鞑靼城的街市与商铺》。记录署名比托（Felice A. Beato，1832–1909），藏克利夫兰艺术博物馆（编号 2026.60），CC0 开放。源站未附著录描述，画面以题名为准。
 

@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-8e2890bd-a5b722b0.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-8e2890bd-a5b722b0.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2002.40/2002.40_web.jpg
 image_sha256: e2225146a2e62a2d117bd5182a6f5a542ab4d4a59544681ae8765e25187b8c84
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找水面上的建筑与雾汽：瀑布如何被当作「风景」与「资源」同时拍摄——两个身份的叠影，正是 1853 年美国的写真实录。佚名摄影师的记录，日后成了明尼阿波利斯城市史的第一层底土。
 ---
 
-![St. Anthony Falls from Across the River](https://19century.chenhua.net/photos/1850s/cle-8e2890bd-a5b722b0.jpg)
+![St. Anthony Falls from Across the River](https://photo19c.chenhua.net/photos/1850s/cle-8e2890bd-a5b722b0.jpg)
 
 一张约 1853 至 1854 年的照片：题名「圣安东尼瀑布，隔河相望」（St. Anthony Falls from Across the River），画面主体是明尼苏达河畔的圣安东尼瀑布。记录未署作者，现藏克利夫兰艺术博物馆，编号 2002.40，CC0 开放。
 

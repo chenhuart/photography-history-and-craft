@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-fa2ef93b-334b4fc9.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-fa2ef93b-334b4fc9.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Johnny_Evers_1910_FINAL2sh.jpg/960px-Johnny_Evers_1910_FINAL2sh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 747c62ae7c5efcc74e3a57c63fff79bf9da8ec2ec61006dde6dc9e0be60684f6
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先注意球员的着装与姿态：棒球制服的早期形制与站姿的正式感，说明这是肖像照而非比赛照——明星照片的功能是把运动员变成可辨认的公众符号；注意手套与球帽的细节，那是球员身份的道具语言，也是年代判断的依据。
 ---
 
-![Johnny Evers 1910 FINAL2sh](https://20century.chenhua.net/photos/1910s/auto-fa2ef93b-334b4fc9.jpg)
+![Johnny Evers 1910 FINAL2sh](https://photo20c.chenhua.net/photos/1910s/auto-fa2ef93b-334b4fc9.jpg)
 
 一张 1910 年的新闻照片：棒球手 Johnny Evers（1881–1947）。记录署名 George Grantham Bain Collection，藏美国国会图书馆（数字号 cph.3c09114），公有领域；源站著录：Evers 是美国职棒大联盟球员与管理者。
 

@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-f3fa1dd6-71fb2745.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-f3fa1dd6-71fb2745.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Kennedy_family_portrait_photograph_%28KFC-008-019-p0001%29.jpg/960px-Kennedy_family_portrait_photograph_%28KFC-008-019-p0001%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 379c3cd1b5d2e1de78dc3067f84278d85acf45fe6a4962bb89c0da41aed94bce
 image_width: 960
@@ -87,7 +87,7 @@ note: |-
   看这张照片先数成员与排位——家族群像的秩序；一张照片里的肯尼迪一家，是二十世纪政治家族的第一张标准像，摄影家的名字与家族的名字同样响亮。
 ---
 
-![Kennedy family portrait photograph (KFC-008-019-p0001)](https://20century.chenhua.net/photos/1930s/auto-f3fa1dd6-71fb2745.jpg)
+![Kennedy family portrait photograph (KFC-008-019-p0001)](https://photo20c.chenhua.net/photos/1930s/auto-f3fa1dd6-71fb2745.jpg)
 
 一张 1938 年的伦敦家庭肖像照片：肯尼迪家族合影。摄影出自 Dorothy Wilding；影像出自肯尼迪家族图书馆（KFC-008-019-p0001）。源站著录：这张家庭肖像在伦敦王子门 14 号（美国大使官邸）拍摄，时值 Joseph P. Kennedy, Sr. 出任美国驻英大使期间；站立者自左至右为 Kathleen Kennedy、Joseph P. Kennedy, Jr.、Jean Kennedy、Eunice Kennedy、大使 Kennedy、Rosemary Kennedy 与 John Kennedy 等。经维基共享资源开放，公有领域。
 

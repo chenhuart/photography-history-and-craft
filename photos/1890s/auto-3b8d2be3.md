@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-3b8d2be3-35078561.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-3b8d2be3-35078561.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Santa_Casa_da_Miseric%C3%B3rdia_do_Rio_de_Janeiro_%28007A6P3F03-020%29.jpg/960px-Santa_Casa_da_Miseric%C3%B3rdia_do_Rio_de_Janeiro_%28007A6P3F03-020%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 5df4159b0c453ffa95a4ba3bb043ab797f0718b803afe6a2bef6b5655294a24d
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这张照片先找建筑的立面：柱廊、拱窗与铭牌是判断机构等级的线索；再看门前的行人与车辆——慈善机构门口的人流，就是它服务对象的画像；最后看招牌文字，那是葡萄牙语城市景观的一部分。
 ---
 
-![Santa Casa da Misericórdia do Rio de J](https://19century.chenhua.net/photos/1890s/auto-3b8d2be3-35078561.jpg)
+![Santa Casa da Misericórdia do Rio de J](https://photo19c.chenhua.net/photos/1890s/auto-3b8d2be3-35078561.jpg)
 
 一张约 1890 至 1900 年的照片：巴西里约热内卢的仁慈之家（Santa Casa da Misericórdia do Rio de Janeiro）。记录出自莫雷拉·塞斯研究所（Instituto Moreira Salles，IMS）藏品，数字部门著录，经维基共享资源开放，公有领域；编号 007A6P3F03-020。
 

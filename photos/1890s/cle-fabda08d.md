@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1890s/cle-fabda08d-5dc9ad2c.jpg
+image: https://photo19c.chenhua.net/photos/1890s/cle-fabda08d-5dc9ad2c.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1988.88/1988.88_web.jpg
 image_sha256: 3c635203907ad4bbde278bb50fad858f83a4178dee05767b015ce99805e96981
 image_width: 750
@@ -72,7 +72,7 @@ note: |-
   看这张照片先注意岸线与远景的层次：铁路风景照的构图常把水体放在前景、山脊放在远景——熊湖之所以入画，是因为它正好在车窗的取景框里；这张照片的构图，就是旅客的目光。
 ---
 
-![Bear Lake, LVRR](https://19century.chenhua.net/photos/1890s/cle-fabda08d-5dc9ad2c.jpg)
+![Bear Lake, LVRR](https://photo19c.chenhua.net/photos/1890s/cle-fabda08d-5dc9ad2c.jpg)
 
 一张约 1898 至 1899 年的照片：「Bear Lake, LVRR」——熊湖，利哈伊谷铁路。记录署名威廉·H. 劳（William H. Rau），藏克利夫兰艺术博物馆，编号 1988.88，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 

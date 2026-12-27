@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-b71b3c50-41a90f1e.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-b71b3c50-41a90f1e.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Baringa_chapel_interior%2C_Congo%2C_ca._1900-1915_%28IMP-CSCNWW33-OS10-76%29.jpg/960px-Baringa_chapel_interior%2C_Congo%2C_ca._1900-1915_%28IMP-CSCNWW33-OS10-76%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 9d93fc89e4fc74b5b57eded04511dde5a24abbbdcf3c6c9697a5f5006e6ab7d3
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   源站著录交代了内容：Regions Beyond Missionary Union 在 Baringa（今刚果民主共和国境内）的教堂内部——长木椅对着一个小木祭坛。幻灯照片（lantern slide）是 19 世纪末 20 世纪初的观图媒介：玻璃干版上的影像经幻灯机投射，用于布道、教育与娱乐。传教士拍摄的教堂内部影像兼具记录与宣教功能。看这张照片先注意长椅与祭坛的排布，再想幻灯的观看场景——一间暗室里，光束把远方的教堂投在墙上。Regions Beyond Missionary Union 是英国的传教士组织，其在刚果的站点的影像多经幻灯 lecture 网络流通。教堂内部的空间排布——长椅朝向小祭坛——是传教建筑的标准形制。幻灯照片的流通依靠 lecture 网络：传教士与旅行家在各地放映幻灯片，配解说词讲述远方的故事。这间教堂的内部因此曾经出现在无数间暗室里——影像的传播史比建筑本身更漫长。
 ---
 
-![Baringa chapel interior, Congo, ca. 19](https://20century.chenhua.net/photos/1900s/auto-b71b3c50-41a90f1e.jpg)
+![Baringa chapel interior, Congo, ca. 19](https://photo20c.chenhua.net/photos/1900s/auto-b71b3c50-41a90f1e.jpg)
 
 一张约 1900 至 1915 年间的幻灯照片（black and white lantern slide）：刚果 Baringa 的教堂内部。记录署名作者不详，经维基共享资源开放，公有领域，编号 IMP-CSCNWW33-OS10-76。
 

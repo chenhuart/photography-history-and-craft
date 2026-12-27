@@ -62,7 +62,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1930s/auto-ec62a2e9-7275eae6.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-ec62a2e9-7275eae6.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Indian_construction_workers_at_Boulder_Dam%2C_Nevada_-_NARA_-_298638.jpg/1920px-Indian_construction_workers_at_Boulder_Dam%2C_Nevada_-_NARA_-_298638.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 719f0df0ff1e5705deefa0a867ad10613049eeec13b477085e03aa23d86ef579
 image_width: 1600
@@ -82,7 +82,7 @@ note: |-
   看这张照片先找工人的工种与位置——施工中的群体形态；一张照片里的工人，是大型工程社会史的底层证据，族群构成在照片里可见。
 ---
 
-![Indian construction workers at Boulder Dam, Nevada - NARA - 298638](https://20century.chenhua.net/photos/1930s/auto-ec62a2e9-7275eae6.jpg)
+![Indian construction workers at Boulder Dam, Nevada - NARA - 298638](https://photo20c.chenhua.net/photos/1930s/auto-ec62a2e9-7275eae6.jpg)
 
 一张 1930 年代的施工纪实照片：内华达州胡佛水坝工地的印第安建筑工人。影像出自美国国家档案馆（编号 NARA 298638）；源站说明：相关记录文档了 George LaVatta 作为组织现场代理在 1930 年代的活动，包括各机构施工记录、印第安事务局重组文件以及印第安学校照片与报告。记录未详署名，经维基共享资源开放，公有领域。
 

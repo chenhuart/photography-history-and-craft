@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1870s/auto-ae71f128-db31cd5f.jpg
+image: https://photo19c.chenhua.net/photos/1870s/auto-ae71f128-db31cd5f.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Commune_de_Paris%2C_barricade_du_faubourg_Saint-Antoine.jpg/960px-Commune_de_Paris%2C_barricade_du_faubourg_Saint-Antoine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 941617d1336d2bc6d9829eb057e9b59fb0823db97b633c18e2200e44f8ab05a1
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   看这张照片先找街垒的封锁方式：材料、高度与街道宽度；再看周边建筑——工人街区的低层立面与作坊，是公社社会基础的证据。
 ---
 
-![Commune de Paris, barricade du faubour](https://19century.chenhua.net/photos/1870s/auto-ae71f128-db31cd5f.jpg)
+![Commune de Paris, barricade du faubour](https://photo19c.chenhua.net/photos/1870s/auto-ae71f128-db31cd5f.jpg)
 
 一张 1871 年的欧洲纪实照片：巴黎公社期间圣安托万郊区街（faubourg Saint-Antoine）的街垒，夏龙街（rue de Charonne）出口。作者不详（源站未著录），经维基共享资源开放，公有领域；曾被用于 2011 年巴黎市政厅「巴黎公社」展览。
 

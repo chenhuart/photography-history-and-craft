@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-983dbae2-5ccfeeec.png
+image: https://photo20c.chenhua.net/photos/1900s/auto-983dbae2-5ccfeeec.png
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Photograph_of_Timothy_Dwight_%281900%29.png/960px-Photograph_of_Timothy_Dwight_%281900%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 05748caf6aa105270ebbfc2116482e2340a1a868497a747f4ce4efbbd17f784f
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这张照片先找报纸版式与肖像的制版痕迹，再想 1900 年的新闻摄影——一张肖像从相机到报馆，中间隔着制版与印刷两道工序。
 ---
 
-![Photograph of Timothy Dwight (1900)](https://20century.chenhua.net/photos/1900s/auto-983dbae2-5ccfeeec.png)
+![Photograph of Timothy Dwight (1900)](https://photo20c.chenhua.net/photos/1900s/auto-983dbae2-5ccfeeec.png)
 
 一张 1900 年的新闻照片：蒂莫西·德怀特（Timothy Dwight）的肖像，出自美国《快递报》（The Courier-Journal）1900 年 1 月 14 日的报纸剪报，经维基共享资源开放，公有领域。源站著录给出报纸链接（newspapers.com clip），标题语境涉及「耶鲁大学：旧与新」。
 

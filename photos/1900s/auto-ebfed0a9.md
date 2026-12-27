@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-ebfed0a9-b25aac46.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-ebfed0a9-b25aac46.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/ea/P._Cousin_et_Cie_-_Mauresque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: 39f3902855e59ed95be94da1ee556059f997bab968eefa35b8e826ba4d7c974f
 image_width: 900
@@ -79,7 +79,7 @@ note: |-
   看这张照片先找服饰与人物：头巾、长袍与饰品是画面信息的主体；再想出版者的分类逻辑——为什么是「Mauresque」，而不是别的标题。
 ---
 
-![P. Cousin et Cie - Mauresque](https://20century.chenhua.net/photos/1900s/auto-ebfed0a9-b25aac46.jpg)
+![P. Cousin et Cie - Mauresque](https://photo20c.chenhua.net/photos/1900s/auto-ebfed0a9-b25aac46.jpg)
 
 一张 1900 年代的影像记录：题为「Mauresque」（穆斯林女子/摩尔风情）的照片，记录署名 P. Cousin et Cie，来源维基共享资源，公有领域；源站著录只有一句：P. Cousin et Cie 明信片，附 Delcampe 链接。
 

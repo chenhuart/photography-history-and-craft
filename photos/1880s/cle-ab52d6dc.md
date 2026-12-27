@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1880s/cle-ab52d6dc-c9496d01.jpg
+image: https://photo19c.chenhua.net/photos/1880s/cle-ab52d6dc-c9496d01.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2023.121.12.1/2023.121.12.1_web.jpg
 image_sha256: 115ab9ab108c83e676388521c5c5114fcfbe98fa37cac5f6c94dbc8a8ab18d0f
 image_width: 900
@@ -70,7 +70,7 @@ note: |-
   这帧与背面的麦克纳尔先生影像同页构成一组：一帧团体、一帧单像，是工作室为团体顾客提供加拍服务的实例；1880 年代英属印度的医生兼具职业与社交角色，随队影像记录了他们在驻地社群中的活动半径——医生走村串户，随行人员就是他的工作记录。1880 年代英属印度的医生兼具职业与社交角色，随队影像记录了他们在驻地社群中的活动半径——医生走村串户，随行人员就是他的工作记录。看这张照片先找团体中的个人：同一页上团体帧与单帧的对照，正是 19 世纪影像「档案与纪念双重功能」的直观样本——同一场拍摄，两种用途。
 ---
 
-![Dr. Morris and party, Jhansi (recto)](https://19century.chenhua.net/photos/1880s/cle-ab52d6dc-c9496d01.jpg)
+![Dr. Morris and party, Jhansi (recto)](https://photo19c.chenhua.net/photos/1880s/cle-ab52d6dc-c9496d01.jpg)
 
 一张约 1882 至 1887 年间的多帧拼页相片：莫里斯医生及其随行人员在占西，位于相片正面。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.12.1），CC0 开放。
 

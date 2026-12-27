@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-5b37c87c-80e5af20.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-5b37c87c-80e5af20.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.6.zz/2024.6.zz_web.jpg
 image_sha256: 1a988b32a8e9ef9592169cc3deff0def48ec5117cfb6cf525cbb6d5082df5200
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找路：隘路在两山之间如何蜿蜒，村落挂在什么高度——山口影像的看点是「通道的形状」；再看山体的岩层走向，它决定了道路只能走哪一条。
 ---
 
-![Ali Keyl, Pewar Kotal](https://19century.chenhua.net/photos/1870s/cle-5b37c87c-80e5af20.jpg)
+![Ali Keyl, Pewar Kotal](https://photo19c.chenhua.net/photos/1870s/cle-5b37c87c-80e5af20.jpg)
 
 一张 1878–80 年间的蛋白印相照片：「Ali Keyl，Pewar Kotal」——阿里凯伊与皮瓦尔山口。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号 2024.6.zz，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 

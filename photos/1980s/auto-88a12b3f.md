@@ -62,7 +62,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1980s/auto-88a12b3f-448ebe7f.jpg
+image: https://photo20c.chenhua.net/photos/1980s/auto-88a12b3f-448ebe7f.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/STS-51-L_Debris_%28Airlock%29_-_GPN-2004-00015.jpg/1920px-STS-51-L_Debris_%28Airlock%29_-_GPN-2004-00015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: f5d7cd8d3505ff557613d4a0292fcb2d3a61684f9d43f67f8301aefc0fe13e1c
 image_width: 1600
@@ -79,7 +79,7 @@ note: |-
   补充：画面中舱段变形与编号标记清晰，周边散落其他残骸；帧编号 GPN-2004-00015，出自 NASA 档案影像。
 ---
 
-![STS-51-L Debris (Airlock) - GPN-2004-00015](https://20century.chenhua.net/photos/1980s/auto-88a12b3f-448ebe7f.jpg)
+![STS-51-L Debris (Airlock) - GPN-2004-00015](https://photo20c.chenhua.net/photos/1980s/auto-88a12b3f-448ebe7f.jpg)
 
 一帧航天影像：挑战者号残骸中的气闸舱段，编号 GPN-2004-00015。源站著录写明：1986 年 1 月 28 日挑战者与七名乘组因右侧固体火箭助推器 O 型环失效而失事，搜救队 later 从大西洋打捞残骸；这个连接载荷舱与乘组舱的气闸舱段，与其他残骸一起被存放，供后续调查。
 

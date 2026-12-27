@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-8c080ab0-c7ceb11b.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-8c080ab0-c7ceb11b.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Manila_La_Loma_Cemetery_1900.jpg/960px-Manila_La_Loma_Cemetery_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 72ba582005deae083d3e33a467cb520d94a480085a4ea322b1915bc06c1039ef
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这张照片先找墓园的建筑与植被，再想源站那句「曾被用作要塞」——一片安葬之地如何变成战场，又如何在照片里恢复为静地。
 ---
 
-![Manila La Loma Cemetery 1900](https://20century.chenhua.net/photos/1900s/auto-8c080ab0-c7ceb11b.jpg)
+![Manila La Loma Cemetery 1900](https://photo20c.chenhua.net/photos/1900s/auto-8c080ab0-c7ceb11b.jpg)
 
 一张 1900 年的纪实照片：马尼拉 La Loma 墓园，出自菲律宾数字档案（Philippine Digital Archive），美国政府（U.S. Government）收藏，经维基共享资源开放，公有领域。源站著录说明：La Loma 墓园位于今卡洛奥坎市（Caloocan City），曾被菲律宾人用作要塞，后在美菲战争期间被杜威（Dewey）下令炮击。
 

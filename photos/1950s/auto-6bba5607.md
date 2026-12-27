@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1950s/auto-6bba5607-6bac8279.jpg
+image: https://photo20c.chenhua.net/photos/1950s/auto-6bba5607-6bac8279.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Havana_-_Gran_America_Hotel.jpg/960px-Havana_-_Gran_America_Hotel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: ebbca46581b092ade3abb72d6bb87965ae81579f70991f83ecb8f5cb77b51f1e
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这张明信片先看正面图：酒店立面的印刷风格、街角的位置标注——一张酒店明信片，就是 1950 年哈瓦那接待业的门面——街角的方位在图上一目了然。
 ---
 
-![Havana - Gran America Hotel](https://20century.chenhua.net/photos/1950s/auto-6bba5607-6bac8279.jpg)
+![Havana - Gran America Hotel](https://photo20c.chenhua.net/photos/1950s/auto-6bba5607-6bac8279.jpg)
 
 一张约 1950 年的哈瓦那明信片：格兰美洲酒店（Hotel Gran America），采用 photomechanical print，背面分隔（divided back），由酒店自署出版。源站著录写明其位置：Industry 街与 Barcelona 街交界处（Industria, esq. Barcelona street）。
 

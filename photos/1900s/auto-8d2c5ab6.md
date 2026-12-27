@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-8d2c5ab6-e6ed428b.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-8d2c5ab6-e6ed428b.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Street_scene_in_Manila%2C_Philippines%2C_ca.1900_%28CHS-1578%29.jpg/960px-Street_scene_in_Manila%2C_Philippines%2C_ca.1900_%28CHS-1578%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 76d9d915bda12f6afeb81303fb97a3f50662d1902d22b817b63db01ea7e7d117
 image_width: 960
@@ -87,7 +87,7 @@ note: |-
   看这张照片先数街道上的车辆与篷盖，再找背景那座圆顶塔楼——一条街上的交通工具，就能判断一座城市的年代。
 ---
 
-![Street scene in Manila, Philippines, c](https://20century.chenhua.net/photos/1900s/auto-8d2c5ab6-e6ed428b.jpg)
+![Street scene in Manila, Philippines, c](https://photo20c.chenhua.net/photos/1900s/auto-8d2c5ab6-e6ed428b.jpg)
 
 一张约 1900 年的纪实照片：菲律宾马尼拉的街景，编号 CHS-1578，作者不详，图像经维基共享资源开放，公有领域。源站著录描述：街道两侧是两层建筑，街上约有十辆马或牛拉的车，许多建筑外搭有遮阳篷遮蔽人行道与行人，背景可见一座圆顶塔楼。
 

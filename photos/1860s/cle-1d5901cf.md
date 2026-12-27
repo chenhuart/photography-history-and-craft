@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-1d5901cf-b70c9c89.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-1d5901cf-b70c9c89.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.5.34/2024.5.34_web.jpg
 image_sha256: 5f29c7482cfa88ac092a59608bdfc64a92ff896df505d704c8fe5ef48b0c5936
 image_width: 900
@@ -71,7 +71,7 @@ note: |-
   补充：画面为德里阿拉乌丁宫门，宫门与城墙构成主体；观看时先找宫门的结构，再看城墙的走向。
 ---
 
-![Delhi. Gateway of Allahood Deen's Palace, Old Delhi](https://19century.chenhua.net/photos/1860s/cle-1d5901cf-b70c9c89.jpg)
+![Delhi. Gateway of Allahood Deen's Palace, Old Delhi](https://photo19c.chenhua.net/photos/1860s/cle-1d5901cf-b70c9c89.jpg)
 
 一张 1863–70 年间的照片：《德里：阿拉乌丁宫门，旧德里》。记录署名塞缪尔·博恩（Samuel Bourne，1834–1912），藏克利夫兰艺术博物馆（编号 2024.5.34），CC0 开放。源站未附著录描述，画面以题名为准。
 

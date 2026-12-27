@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1840s/1840s-priest-061ea286.jpg
+image: https://photo19c.chenhua.net/photos/1840s/1840s-priest-061ea286.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2021.76/2021.76_web.jpg
 image_sha256: 1a0971813ed43efde99ab0e2fcc16355160de4d7205a07048b1cc841983715dc
 image_width: 752
@@ -76,7 +76,7 @@ note: |-
   看这张照片先侧过来找画面「显影」的角度——那是 19 世纪看银版的日常仪式：角度对了，五官才浮出来，错了就是一片灰亮的镜面。
 ---
 
-![一位神父的银版肖像](https://19century.chenhua.net/photos/1840s/1840s-priest-061ea286.jpg)
+![一位神父的银版肖像](https://photo19c.chenhua.net/photos/1840s/1840s-priest-061ea286.jpg)
 
 一张约 1840 至 1850 年代法国的银版肖像：画面是一位神父的半身像，源站著录只作「一位神父的银版肖像」，作者不详，现藏克利夫兰艺术博物馆，以 CC0 开放。
 

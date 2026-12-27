@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1870s/auto-e7c43ddf-879d53ab.jpg
+image: https://photo19c.chenhua.net/photos/1870s/auto-e7c43ddf-879d53ab.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Commune_de_Paris_barricade_de_la_place_Vend%C3%B4me.jpg/960px-Commune_de_Paris_barricade_de_la_place_Vend%C3%B4me.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 37e5c07033626e2343dd9d8235aa2007cf727c70d4206119b94cc73f66e3166d
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   看这张照片先找街垒的封锁位置：它挡住的是哪个入口；再看广场立面的统一性——旺多姆广场的连续立面与街垒的临时性，是巴黎街垒照片最经典的对比。
 ---
 
-![Commune de Paris barricade de la place](https://19century.chenhua.net/photos/1870s/auto-e7c43ddf-879d53ab.jpg)
+![Commune de Paris barricade de la place](https://photo19c.chenhua.net/photos/1870s/auto-e7c43ddf-879d53ab.jpg)
 
 一张 1871 年的欧洲纪实照片：巴黎公社期间旺多姆广场（place Vendôme）的街垒，和平街（rue de la Paix）出口处。作者不详（源站未著录），经维基共享资源开放，公有领域；曾被用于 2011 年巴黎市政厅「巴黎公社」展览。
 

@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1880s/cle-fa8c5952-2bd4571a.jpg
+image: https://photo19c.chenhua.net/photos/1880s/cle-fa8c5952-2bd4571a.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2021.61/2021.61_web.jpg
 image_sha256: 28aaecabe845eb41169b17863a877cff01897d797cc5bcc9fa4fc1d8b3090ae9
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找柱列的残损与脚手架：19 世纪的帕特农尚未经过 20 世纪的大规模修复，断柱与墙体缺口是它「废墟浪漫」的核心；再看天空与山丘的留白—— Braun 的构图总带着风景画的呼吸。
 ---
 
-![View of the Parthenon](https://19century.chenhua.net/photos/1880s/cle-fa8c5952-2bd4571a.jpg)
+![View of the Parthenon](https://photo19c.chenhua.net/photos/1880s/cle-fa8c5952-2bd4571a.jpg)
 
 一张约 1880 年代的照片：题名「帕特农神庙景观」（View of the Parthenon），希腊雅典的古典遗迹题材。记录出自阿道夫· Braun 公司（Adolphe Braun & Co.，法国 1845–1894），现藏克利夫兰艺术博物馆，编号 2021.61，以 CC0 开放；源站未附著录，画面内容以题名为据。
 

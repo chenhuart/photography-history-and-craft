@@ -78,7 +78,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1980s/auto-a185faa8-16ad3feb.jpg
+image: https://photo20c.chenhua.net/photos/1980s/auto-a185faa8-16ad3feb.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Artist_concept_of_the_Hubble_Space_Telescope_%28HST%29_after_STS-31_deployment.jpg/1920px-Artist_concept_of_the_Hubble_Space_Telescope_%28HST%29_after_STS-31_deployment.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 313ac8c83695c529a8700fa2942ae3c13627bf39785a3afd131db892ea4c4502
 image_width: 1600
@@ -95,7 +95,7 @@ note: |-
   补充：画面中望远镜位于地球上空，大气层分界以色带表现；帧编号 S88-47723，出自 NASA 档案影像。
 ---
 
-![Artist concept of the Hubble Space Telescope (HST) after STS-31 deployment](https://20century.chenhua.net/photos/1980s/auto-a185faa8-16ad3feb.jpg)
+![Artist concept of the Hubble Space Telescope (HST) after STS-31 deployment](https://photo20c.chenhua.net/photos/1980s/auto-a185faa8-16ad3feb.jpg)
 
 一帧 1988 年 9 月的影像：哈勃空间望远镜由「发现号」在 STS-31 任务中部署入轨后的艺术家概念图，源站著录写明画面含跟踪与数据中继卫星（TDRS）与地面站，编号 S88-47723，记录署名 NASA，公有领域。哈勃是「大型天文台」计划的第一台在役望远镜。
 

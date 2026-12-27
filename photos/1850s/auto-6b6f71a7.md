@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1850s/auto-6b6f71a7-17806c32.jpg
+image: https://photo19c.chenhua.net/photos/1850s/auto-6b6f71a7-17806c32.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Great_Exhibition%2C_Agricutlural_Implements%2C_HF_Talbot%2C_1851.jpg/960px-Great_Exhibition%2C_Agricutlural_Implements%2C_HF_Talbot%2C_1851.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 569845ce0f4b34f9d0ded601d833343e62de88cd2ef0683f6de8122d2316802e
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   看这张照片先找农具的排列与说明牌的位置：机器被当作「展品」陈列，本身就是一个时代宣言——农业从手工变成了可以被拍照的对象，这在 1851 年值得记录下来。
 ---
 
-![Great Exhibition, Agricutlural Impleme](https://19century.chenhua.net/photos/1850s/auto-6b6f71a7-17806c32.jpg)
+![Great Exhibition, Agricutlural Impleme](https://photo19c.chenhua.net/photos/1850s/auto-6b6f71a7-17806c32.jpg)
 
 一张 1851 年的卡洛法照片（ mounted calotype），源站题名「Great Exhibition, Agricutlural Implements, HF Talbot, 1851」：画面记录 1851 年伦敦万国工业博览会上的农具展区。记录署名 William Henry Fox Talbot，源站著录说明照片出自 Talbot 的呈报报告，由 Spicer Brothers 装订、W. Clowes & Sons 印刷，1852 年出版；影像经维基共享资源开放，公有领域。
 

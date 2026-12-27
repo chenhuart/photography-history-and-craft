@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1990s/auto-17fc1af4-21ce2ee6.jpg
+image: https://photo20c.chenhua.net/photos/1990s/auto-17fc1af4-21ce2ee6.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Pathfinder_on_Mars_%28apod%29.jpg/960px-Pathfinder_on_Mars_%28apod%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 0165b951653c5e75a0ba329c24c8160933cdc74f8d9b5ea91a96cf74f7ac0e53
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   补充：画面为拼接马赛克，地平线处天空呈淡橙色，地面散布碎石；帧出自 JPL 档案影像。
 ---
 
-![Pathfinder on Mars (apod)](https://20century.chenhua.net/photos/1990s/auto-17fc1af4-21ce2ee6.jpg)
+![Pathfinder on Mars (apod)](https://photo20c.chenhua.net/photos/1990s/auto-17fc1af4-21ce2ee6.jpg)
 
 一帧 1997 年的航天影像：火星探路者号着陆后传回的马赛克影像。源站著录写明：1997 年 7 月 4 日，探测器依靠降落伞、气囊与反推火箭在火星表面像「大浪球」一样弹跳至少 15 次后停住（太平洋夏令时间上午 10 时 07 分）；气囊着陆完成后，探路者传回这幅彩色拼图，记录署名 JPL/NASA，公有领域。
 

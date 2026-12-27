@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-589eb51c-1495f47d.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-589eb51c-1495f47d.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/84._EXPON_1900._PALAIS_DE_L%27ALGERIE%2C_PH24625.jpg/960px-84._EXPON_1900._PALAIS_DE_L%27ALGERIE%2C_PH24625.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 7711cf78035e4d71771454ce176a9d909fcde31cd14f5c2eafa4212deb35be99
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张立体照片先找殖民展馆的立面语言：穹顶、拱券与瓷砖纹样——一座殖民展馆的设计，就是把帝国的地理画成建筑。
 ---
 
-![84. EXPON 1900. PALAIS DE L'ALGERIE, P](https://20century.chenhua.net/photos/1900s/auto-589eb51c-1495f47d.jpg)
+![84. EXPON 1900. PALAIS DE L'ALGERIE, P](https://photo20c.chenhua.net/photos/1900s/auto-589eb51c-1495f47d.jpg)
 
 一张 1900 年的立体照片：巴黎世界博览会上的阿尔及利亚馆，编号 PH24625，记录署名 Société Industrielle de Photographie（S.I.P.），以 CC0 开放。源站著录给出另一题名（拟题）：「1900 年世界博览会。特罗卡德罗的阿尔及利亚馆，第 16 区」，器物类型为立体照片。
 

@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-3f17e2a8-41f70ab4.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-3f17e2a8-41f70ab4.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/DeLongpre_residence_on_Hollywood_Boulevard%2C_ca.1890-1900_%28CHS-2742%29.jpg/960px-DeLongpre_residence_on_Hollywood_Boulevard%2C_ca.1890-1900_%28CHS-2742%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 9c8bdd396ad4baeae933928190cec06d583cbad8b43b46111b2ff1a96a71493d
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先找花卉的排列：小径两侧的花带是园艺的秩序，也是画家审美的延伸；再看高墙与树的剪影——墙内是私宅，墙外是大道，一帧图里藏着城市扩张的方向。
 ---
 
-![DeLongpre residence on Hollywood Boule](https://19century.chenhua.net/photos/1890s/auto-3f17e2a8-41f70ab4.jpg)
+![DeLongpre residence on Hollywood Boule](https://photo19c.chenhua.net/photos/1890s/auto-3f17e2a8-41f70ab4.jpg)
 
 一张约 1890 至 1900 年的照片：洛杉矶好莱坞大道（Hollywood Boulevard）上的德隆普雷宅（DeLongpre residence）。记录作者不详（源站未著录），经维基共享资源开放，公有领域；编号 CHS-2742，出自加州历史学会（California Historical Society）藏系。源站著录描述：保罗·德·隆普雷（Paul de Longpré）宅邸与花园边缘的小径旁种满雏菊状花卉（marguerites），机位在卡温登大道（Cahuenga Avenue）口向西望，左侧高墙边长着一排树。
 

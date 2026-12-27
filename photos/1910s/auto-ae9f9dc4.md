@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-ae9f9dc4-4b50503b.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-ae9f9dc4-4b50503b.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/a8/StateLibQld_2_132875_Studio_portrait_of_a_baby_on_a_cushion%2C_1910-1920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: bf799a578cc29aab73dab09572354b613ff18fce2609cb4ea4fc37035ed45fcd
 image_width: 691
@@ -83,7 +83,7 @@ note: |-
   来源为昆士兰州立图书馆藏照片档案，公有领域。看这张照片先注意靠垫的图案与裙摆的蕾丝：道具的繁复程度反映了摄影师的棚内配置，也反映了雇主家庭对这次拍摄的郑重——一张婴儿照，就是一次小型的家庭事件。
 ---
 
-![StateLibQld 2 132875 Studio portrait o](https://20century.chenhua.net/photos/1910s/auto-ae9f9dc4-4b50503b.jpg)
+![StateLibQld 2 132875 Studio portrait o](https://photo20c.chenhua.net/photos/1910s/auto-ae9f9dc4-4b50503b.jpg)
 
 一张约 1910 至 1920 年间的摄影棚肖像：椅子上的婴儿坐在带图案的靠垫上，头戴软帽、身穿开衫与蕾丝下摆的裙装。记录出自昆士兰州立图书馆 John Oxley 图书馆（编号 StateLibQld 2 132875），经维基共享资源开放，公有领域。
 

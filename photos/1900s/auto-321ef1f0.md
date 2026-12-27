@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-321ef1f0-f395ca38.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-321ef1f0-f395ca38.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Le_Tonkin_vers_1900_-_Ki%E1%BA%BFn_Tr%C3%BAc_Vi%E1%BB%87t-Vietnam_Architecture_12.jpg/960px-Le_Tonkin_vers_1900_-_Ki%E1%BA%BFn_Tr%C3%BAc_Vi%E1%BB%87t-Vietnam_Architecture_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: d80e622d9e98a3d890fc74a4f1519a5ce843d9cc9d59d9508a563e2104b4fd29
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先找建筑的混合特征：中式的木构、法式的立面与装饰——殖民城市的建筑本身就是两种传统的谈判现场；再看街道上的行人衣着，那是另一个层面的文化层积。
 ---
 
-![Le Tonkin vers 1900 - Kiến Trúc Việt-V](https://20century.chenhua.net/photos/1900s/auto-321ef1f0-f395ca38.jpg)
+![Le Tonkin vers 1900 - Kiến Trúc Việt-V](https://photo20c.chenhua.net/photos/1900s/auto-321ef1f0-f395ca38.jpg)
 
 一张约 1900 年的纪实照片：法属保护国东京（Tonkin，越南北部）的社会场景，主题为越南建筑。记录未著录拍摄者，经维基共享资源开放，公有领域。
 

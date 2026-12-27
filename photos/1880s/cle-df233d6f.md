@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1880s/cle-df233d6f-91933a2c.jpg
+image: https://photo19c.chenhua.net/photos/1880s/cle-df233d6f-91933a2c.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2023.121.7/2023.121.7_web.jpg
 image_sha256: c98c782442c371b8c541647b949496110236c74bf015a32d34cc2e6d86cf873f
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先看牛的役具：挽具、轭与笼头的形制能判断用途；再看画面边缘有没有象队的身影——牛与象在同一支后勤体系里分工，题名的复数形式正提示了这一点。
 ---
 
-![Bullocks of Elephant Battery, Jhansi](https://19century.chenhua.net/photos/1880s/cle-df233d6f-91933a2c.jpg)
+![Bullocks of Elephant Battery, Jhansi](https://photo19c.chenhua.net/photos/1880s/cle-df233d6f-91933a2c.jpg)
 
 一张约 1882 至 87 年拍于南亚的照片：占西（Jhansi） elephant battery（乘象队）的牛。记录署名拉贾·丁·达亚尔（Raja Deen Dayal，1844–1905），现藏克利夫兰艺术博物馆，编号 2023.121.7，以 CC0 开放；源站未附著录，画面内容以题名为据。
 

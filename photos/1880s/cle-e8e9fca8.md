@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1880s/cle-e8e9fca8-f14497af.jpg
+image: https://photo19c.chenhua.net/photos/1880s/cle-e8e9fca8-f14497af.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1993.217/1993.217_web.jpg
 image_sha256: 2db46ce9ca9cd739dbf752eb6178bc896e1b2bdcb0fd1cc865de18f6b3132de7
 image_width: 750
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找地层的色带与滑坡的擦痕：红色岩层与崩塌痕迹是地质题材的核心；再设想它在 1880 年代的观看方式——立体镜里的「身临其境」，正是这类影像的商品逻辑。
 ---
 
-![Cinnabar Mountain, Devil Slide](https://19century.chenhua.net/photos/1880s/cle-e8e9fca8-f14497af.jpg)
+![Cinnabar Mountain, Devil Slide](https://photo19c.chenhua.net/photos/1880s/cle-e8e9fca8-f14497af.jpg)
 
 一张约 1880 年代的照片：题名「朱砂山，魔鬼滑坡」（Cinnabar Mountain, Devil Slide），美国西部风景题材，出自地理与地质景观的摄影记录。记录署名弗兰克·杰伊·海恩斯（Frank Jay Haynes，1853–1921），现藏克利夫兰艺术博物馆，编号 1993.217，以 CC0 开放；源站未附著录，画面内容以题名为据。
 

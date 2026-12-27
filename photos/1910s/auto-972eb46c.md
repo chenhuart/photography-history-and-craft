@@ -73,7 +73,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-972eb46c-fa87de2d.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-972eb46c-fa87de2d.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Charlie_Lott_a_thirteen_year_old_doffer_in_cotton_mill_at_West._His_Family_Record_says_born_March_12%2C_1900._Has_been_working_for_a_year_in_the_mill_at_Laurel%2C_Miss._Came_here_recently_and_LOC_cph.3b21320.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 9678a2f3eef9daa35d3b589c8cc9f261f88a4ffedc9251616687917191a91fe8
 image_width: 960
@@ -91,7 +91,7 @@ note: |-
   来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先注意人身与纺机的比例：机器远高于人，手在机器间的动作说明这不是摆拍——海因的照片里，每个童工都有名字、年龄与工种，这种著录本身就是照片的武器；照片的愤怒不在表情里，在数据的精确里。
 ---
 
-![Charlie Lott a thirteen year old doffe](https://20century.chenhua.net/photos/1910s/auto-972eb46c-fa87de2d.jpg)
+![Charlie Lott a thirteen year old doffe](https://photo20c.chenhua.net/photos/1910s/auto-972eb46c-fa87de2d.jpg)
 
 一张约 1913 年的纪实照片：密西西比州劳雷尔一家棉纺厂里十三岁的换纱工（doffer）Charlie Lott。记录署名刘易斯·海因（Lewis Hine），藏美国国会图书馆国家童工委员会收藏（数字号 cph.3b21320），公有领域。
 

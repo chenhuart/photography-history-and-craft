@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-3a4d3b45-e846901f.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-3a4d3b45-e846901f.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Arizona._Grand_Canyon%2C_photographer_suspended_on_climber%27s_rope_LCCN2012648368.jpg/960px-Arizona._Grand_Canyon%2C_photographer_suspended_on_climber%27s_rope_LCCN2012648368.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: c891974ef9b5f8467bee8b1a94714d28a65f58c35f5d7a0408707ec4aa56731c
 image_width: 937
@@ -85,7 +85,7 @@ note: |-
   看这张照片先找绳索与身体的位置——悬挂的高度、相机的朝向；再想这张脸背后的职业伦理：1908 年的探险摄影，是用身体给风景作保。
 ---
 
-![Arizona. Grand Canyon, photographer su](https://20century.chenhua.net/photos/1900s/auto-3a4d3b45-e846901f.jpg)
+![Arizona. Grand Canyon, photographer su](https://photo20c.chenhua.net/photos/1900s/auto-3a4d3b45-e846901f.jpg)
 
 一张 1908 年的明胶银盐照片：亚利桑那州大峡谷（Grand Canyon），摄影师悬挂在攀岩绳索上拍摄。记录出自科尔布兄弟公司（Kolb Bros.）的版权声明档案，藏于美国国会图书馆，编号 LCCN2012648368，照片尺寸 19×11 厘米，经维基共享资源开放，公有领域。
 

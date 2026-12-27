@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://20century.chenhua.net/photos/1960s/1969-plaque-6328acdb.jpg
+image: https://photo20c.chenhua.net/photos/1960s/1969-plaque-6328acdb.jpg
 source_image: https://images-assets.nasa.gov/image/as11-40-5899/as11-40-5899~medium.jpg
 image_sha256: d942c6191fa028c78019a8aaacd044bb093d3642333b46c7db532ece80a1ea76
 image_width: 1280
@@ -76,7 +76,7 @@ note: |-
   看这张档案先找铭牌文字与月面背景：刻字的清晰度、月壤的痕迹——一块留在另一个世界的牌子，是那次任务最安静的遗物。
 ---
 
-![留在月面的那块铭牌](https://20century.chenhua.net/photos/1960s/1969-plaque-6328acdb.jpg)
+![留在月面的那块铭牌](https://photo20c.chenhua.net/photos/1960s/1969-plaque-6328acdb.jpg)
 
 一张 1969 年 7 月 20 日的阿波罗 11 号官方档案影像：一块金属牌被留在月面，上面写着「我们为全人类的和平而来」（Here from Planet Earth, men of peace: we came in peace for all mankind）。记录署名 NASA，来源同为 NASA，属美国政府作品，公有领域。
 

@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-19db3bda-16e6564c.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-19db3bda-16e6564c.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Vi%C3%B1a_del_se%C3%B1or_Germ%C3%A1n_Colm%2C_Mendoza%2C_Argentina%2C_escena_de_cosecha_%28Germ%C3%A1n_Colm%27s_vineyard%2C_Mendoza%2C_Argentina%2C_harvest_scene%29.jpg/960px-Vi%C3%B1a_del_se%C3%B1or_Germ%C3%A1n_Colm%2C_Mendoza%2C_Argentina%2C_escena_de_cosecha_%28Germ%C3%A1n_Colm%27s_vineyard%2C_Mendoza%2C_Argentina%2C_harvest_scene%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 753724fbb4742cb3ee8da7ec15d1d0d1bcf2b5a4eaf8486bafe62dcc9162fa8a
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先找葡萄藤的行距与地形——山麓果园如何排列；再看采收者的姿态与器具：十九世纪末的葡萄采收仍以人力为主，画面里的每一串果实都是劳动的堆积。
 ---
 
-![Viña del señor Germán Colm, Mendoza, A](https://20century.chenhua.net/photos/1900s/auto-19db3bda-16e6564c.jpg)
+![Viña del señor Germán Colm, Mendoza, A](https://photo20c.chenhua.net/photos/1900s/auto-19db3bda-16e6564c.jpg)
 
 一张约 1900 年的纪实照片：阿根廷门多萨（Mendoza）热尔曼·科尔姆先生（Germán Colm）葡萄园的采收场景（escena de cosecha）。记录未著录拍摄者，经维基共享资源开放，公有领域。
 

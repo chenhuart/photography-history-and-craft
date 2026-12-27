@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-d282d24e-9a3070f2.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-d282d24e-9a3070f2.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/StateLibQld_1_42043_Frank_Forde_pilots_a_train_into_Brisbane%2C_1930.jpg/960px-StateLibQld_1_42043_Frank_Forde_pilots_a_train_into_Brisbane%2C_1930.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: f967243ebaa21f8fed20a0b096b39194679b86b35ac199133944309c44fa6135
 image_width: 960
@@ -86,7 +86,7 @@ note: |-
   看这张照片先找火车与驾驶位的人物——政治人物的媒体形象管理；一张照片里的试驾，是政客的表演，也是交通史的记录。
 ---
 
-![StateLibQld 1 42043 Frank Forde pilots](https://20century.chenhua.net/photos/1930s/auto-d282d24e-9a3070f2.jpg)
+![StateLibQld 1 42043 Frank Forde pilots](https://photo20c.chenhua.net/photos/1930s/auto-d282d24e-9a3070f2.jpg)
 
 一张 1930 年的澳大利亚纪实照片：Frank Forde 驾驶火车驶入布里斯班。影像出自昆士兰州立图书馆（编号 StateLibQld 1 42043），贡献者为 The Queenslander 报；源站著录：Francis Michael Forde 时任代理市场与交通部长，驾驶这列火车驶入布里斯班；Forde 后于 1945 年 7 月 6–13 日担任澳大利亚总理仅八天。经维基共享资源开放，公有领域。
 

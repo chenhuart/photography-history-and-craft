@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-48bc7f00-b656f441.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-48bc7f00-b656f441.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Inside_hull_of_ship_under_construction_in_Moran_shipyard_-_1900.jpg/960px-Inside_hull_of_ship_under_construction_in_Moran_shipyard_-_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: fb2ad38fafb0530cf509ee810f4d0cd6cfb9403bcf30aa0ec7b3ea53cbcfdd6b
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   看这张照片先找船肋与龙骨：建造中的船壳是一副骨架，骨架的节奏就是造船工艺的语言。
 ---
 
-![Inside hull of ship under construction](https://20century.chenhua.net/photos/1900s/auto-48bc7f00-b656f441.jpg)
+![Inside hull of ship under construction](https://photo20c.chenhua.net/photos/1900s/auto-48bc7f00-b656f441.jpg)
 
 一张 1900 年的黑白纪实照片：莫兰造船厂（Moran shipyard）内正在建造的船体内部，作者不详，出自 1900 年纪念册《西雅图与东方》（Seattle and the Orient）。记录按 Alfred D. Bowen 编辑的版本著录，照片未署名，公有领域。
 

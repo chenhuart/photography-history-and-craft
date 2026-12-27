@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-416b8dd7-efe9e2e2.png
+image: https://photo20c.chenhua.net/photos/1900s/auto-416b8dd7-efe9e2e2.png
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/a2/1908_Marathon_Windsor_castle.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: 37d4888936dbd8424c83868fd29895ed98771a51ec44cdfea48300677065b3e9
 image_width: 865
@@ -78,7 +78,7 @@ note: |-
   看这张照片先找温莎城堡与起跑线的关系：赛道从哪里开始、王室窗口在哪里；再想这届奥运会的创新：马拉松距离因场地而定，42.195 公里的标准化还要再等十余年。
 ---
 
-![1908 Marathon Windsor castle](https://20century.chenhua.net/photos/1900s/auto-416b8dd7-efe9e2e2.png)
+![1908 Marathon Windsor castle](https://photo20c.chenhua.net/photos/1900s/auto-416b8dd7-efe9e2e2.png)
 
 一张 1908 年 7 月 24 日拍摄的纪实照片：1908 年伦敦奥运会马拉松的起点——温莎城堡（Windsor Castle）。记录出自国际奥委会（IOC）摄影师，影像后收入意大利《体育报》1987 年 4 月 11 日的百年体育摄影特刊《体育百年影像》（100 anni di sport in fotografia），经维基共享资源开放，公有领域。
 

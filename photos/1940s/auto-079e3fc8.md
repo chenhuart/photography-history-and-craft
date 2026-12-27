@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-079e3fc8-4187387c.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-079e3fc8-4187387c.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Women_factory_workers_attending_mass_8d28317v.jpg/960px-Women_factory_workers_attending_mass_8d28317v.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 3849d29aeeff95dca58fed762e0726915095ace1a4d416e24132d79eafb4d209
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   看这张照片先看她们的衣着：刚下班的女工穿着工装裤进教堂，没有换衣服的缓冲——战争把时间的刻度压扁了，礼拜与轮班挤在同一个上午。
 ---
 
-![Women factory workers attending mass 8](https://20century.chenhua.net/photos/1940s/auto-079e3fc8-4187387c.jpg)
+![Women factory workers attending mass 8](https://photo20c.chenhua.net/photos/1940s/auto-079e3fc8-4187387c.jpg)
 
 一张 1943 年的纪实照片：纽约州布法罗，女工厂工人在上午九点参加弥撒——她们刚下第三班夜班，穿着裤装直接走进教堂。记录署名玛丽乔利·柯林斯（Marjory Collins），属美国农场安全管理局（FSA）纪实摄影项目，影像由美国国会图书馆版画与摄影部藏，经维基共享资源开放，公有领域。
 

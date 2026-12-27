@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-2e90dbbb-af259783.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-2e90dbbb-af259783.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/British_Residency%2C_Zanzibar_LCCN89708471.jpg/960px-British_Residency%2C_Zanzibar_LCCN89708471.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: b21d79b4f57a2259ef85fbd3296afa186f67c22317861c19ae53b67a7e260312
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   看这张照片先读建筑的形制：立面、廊柱、屋顶与围墙如何组合；再看它与海岸、植被的关系——一座欧洲官邸在印度洋气候里如何自处。
 ---
 
-![British Residency, Zanzibar LCCN897084](https://20century.chenhua.net/photos/1900s/auto-2e90dbbb-af259783.jpg)
+![British Residency, Zanzibar LCCN897084](https://photo20c.chenhua.net/photos/1900s/auto-2e90dbbb-af259783.jpg)
 
 一张约 1900 年的纪实照片：桑给巴尔（Zanzibar）的英国驻节大臣官邸（British Residency）。记录出自弗兰克与弗朗西斯·卡彭特馆藏（Frank and Frances Carpenter Collection），影像原由 P. De Lord Brothers 摄制，藏于美国国会图书馆，编号 LCCN89708471，经维基共享资源开放，公有领域。
 

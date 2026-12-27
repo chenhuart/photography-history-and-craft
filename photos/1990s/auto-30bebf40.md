@@ -62,7 +62,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1990s/auto-30bebf40-1b5e51d1.jpg
+image: https://photo20c.chenhua.net/photos/1990s/auto-30bebf40-1b5e51d1.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Zarya_Module_-_International_Space_Station.jpg/1920px-Zarya_Module_-_International_Space_Station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: c1888368f7d3b80ffe6088d09f4415e9ff10068b117b199c529f939c4af4ca68
 image_width: 1600
@@ -79,7 +79,7 @@ note: |-
   补充：画面中舱体表面俄罗斯标识醒目，对接口朝向前方，舱体金属外壳反光；帧编号 sts088-305-028，出自 NASA 影像档案，摄于交会期间。
 ---
 
-![Zarya Module - International Space Station](https://20century.chenhua.net/photos/1990s/auto-30bebf40-1b5e51d1.jpg)
+![Zarya Module - International Space Station](https://photo20c.chenhua.net/photos/1990s/auto-30bebf40-1b5e51d1.jpg)
 
 一帧 1998 年 12 月 6 日的航天影像：「曙光号」功能货舱（FGB/Zarya）的画面，由接近国际空间站的 STS-88 轨道器拍摄。源站著录写明：STS-88 乘组携带「统一号」舱段，把两个舱段连接到一起——这是建造国际空间站的第一步在轨组装。影像编号 sts088-305-028，记录署名 NASA，无版权限制。
 

@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-1ee8f09d-c626023b.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-1ee8f09d-c626023b.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2018.437/2018.437_web.jpg
 image_sha256: 3775c69858b46c72266e1fe82d1d6d777713248a3625c6688fbf62983500c9ec
 image_width: 900
@@ -71,7 +71,7 @@ note: |-
   补充：画面为庞贝圆塔教堂，遗迹与塔构成主体；观看时先找圆塔的形态，再看遗迹的分布。
 ---
 
-![Church with Round Tower, Pompeii, Italy](https://19century.chenhua.net/photos/1860s/cle-1ee8f09d-c626023b.jpg)
+![Church with Round Tower, Pompeii, Italy](https://photo19c.chenhua.net/photos/1860s/cle-1ee8f09d-c626023b.jpg)
 
 一张约 1860 年代的照片：《庞贝：圆塔教堂》。记录作者不详，藏克利夫兰艺术博物馆（编号 2018.437），CC0 开放。源站未附著录描述，画面以题名为准。
 

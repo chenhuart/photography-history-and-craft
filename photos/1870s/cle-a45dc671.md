@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-a45dc671-c4365a8f.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-a45dc671-c4365a8f.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1992.237/1992.237_web.jpg
 image_sha256: 66dd1b5acee03b0b990d5c4ac396fe755a1f8eb2d4f355a1b256f983d4d73108
 image_width: 1111
@@ -72,7 +72,7 @@ note: |-
   看这张照片先读冰川的形态：冰舌从何处垂下、冰碛石在哪里堆出侧碛——冰川影像的看点是「固体的时间」：每一道裂隙都是年份；再看融水汇流的方向，它交代了源头与去路，也就交代了这张图的水文逻辑。
 ---
 
-![Switzerland. Grindelwald, Upper Glacier, Source of the Lutschine](https://19century.chenhua.net/photos/1870s/cle-a45dc671-c4365a8f.jpg)
+![Switzerland. Grindelwald, Upper Glacier, Source of the Lutschine](https://photo19c.chenhua.net/photos/1870s/cle-a45dc671-c4365a8f.jpg)
 
 一张 1875–77 年的照片：「Switzerland. Grindelwald, Upper Glacier, Source of the Lutschine」——瑞士格林德瓦：上冰川，卢奇纳河之源。记录署名 Adolphe Braun（法国，1812–1877），来源克利夫兰艺术博物馆，馆藏编号 1992.237，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
 

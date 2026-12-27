@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-a6bd4501-ae0ff0f5.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-a6bd4501-ae0ff0f5.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Hindenburg_burning.jpg/960px-Hindenburg_burning.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 00ba9bf7dc3a60c207f197381a8cff9381fdc92726fc67566eacaf1e774404c8
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   Pasquarella 的兴登堡照片以现场视角著称，这张记录的是起火阶段的艇身状态；美国海军莱克赫斯特基地的档案收藏说明军方对灾难记录的参与，系列照片互为版本参照。看这张照片先找火焰与艇身的关系——起火阶段的结构状态；一张照片里的火，是飞艇时代终点的视觉证词。
 ---
 
-![Hindenburg burning](https://20century.chenhua.net/photos/1930s/auto-a6bd4501-ae0ff0f5.jpg)
+![Hindenburg burning](https://photo20c.chenhua.net/photos/1930s/auto-a6bd4501-ae0ff0f5.jpg)
 
 一张 1937 年 5 月 6 日的新闻照片：兴登堡号燃烧。摄影出自 Gus Pasquarella；源站著录：兴登堡号飞艇（LZ 129）于 1937 年 5 月 6 日在新泽西州莱克赫斯特海军航空站起火。影像出自美国海军网站档案流通。经维基共享资源开放，公有领域。
 

@@ -63,7 +63,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://21century.chenhua.net/photos/2000s/auto-b9cbae33-75c130ed.jpg
+image: https://photo21c.chenhua.net/photos/2000s/auto-b9cbae33-75c130ed.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Unity-Zarya-Zvezda_STS-106_%282%29.jpg/1920px-Unity-Zarya-Zvezda_STS-106_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: c93c05c63cdbbc5af54ac76d02932181840310c6ea5ad0574818dd5c63e485b2
 image_width: 1589
@@ -80,7 +80,7 @@ note: |-
   看这帧影像先找四个舱段的名字：曙光、星辰、统一、进步——一张照片里挤着四个国家的航天史。
 ---
 
-![Unity-Zarya-Zvezda STS-106 (2)](https://21century.chenhua.net/photos/2000s/auto-b9cbae33-75c130ed.jpg)
+![Unity-Zarya-Zvezda STS-106 (2)](https://photo21c.chenhua.net/photos/2000s/auto-b9cbae33-75c130ed.jpg)
 
 一帧 2000 年 9 月的航天影像：STS-106 任务中「亚特兰蒂斯号」接近国际空间站时拍摄的空间站全景，源站著录写明：顶部是与俄罗斯服务舱「星辰号」对接的进步号货运飞船，星辰号连接俄罗斯功能货舱「曙光号」，底部是美国节点一号「统一号」，记录署名 NASA，公有领域。
 

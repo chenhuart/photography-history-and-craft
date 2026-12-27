@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-2cec4a34-6781bf95.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-2cec4a34-6781bf95.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Daniel_Breen_%281894-1969%29_and_Brigid_Mary_Malone_%281900-1984%29_wedding_on_12_June_1921_in_County_Tipperary%2C_Ireland.jpg/960px-Daniel_Breen_%281894-1969%29_and_Brigid_Mary_Malone_%281900-1984%29_wedding_on_12_June_1921_in_County_Tipperary%2C_Ireland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 6d9f2bc5d0644ac94195564f8993aa53e76204df8971ef437221d9bd0aaa779f
 image_width: 960
@@ -86,7 +86,7 @@ note: |-
   来源为维基共享资源，公有领域。看这张照片先注意人物的排位：坐者与新人的中心位置、立者的对称排布，是乡村婚礼合影的标准格式——照片的秩序反映了社区对婚礼仪式的理解；注意服饰细节，那是 1921 年爱尔兰乡村的着装样本。
 ---
 
-![Daniel Breen (1894-1969) and Brigid Ma](https://20century.chenhua.net/photos/1920s/auto-2cec4a34-6781bf95.jpg)
+![Daniel Breen (1894-1969) and Brigid Ma](https://photo20c.chenhua.net/photos/1920s/auto-2cec4a34-6781bf95.jpg)
 
 一张 1921 年 6 月 12 日的婚礼照片：爱尔兰蒂珀雷里郡，Daniel Breen（1894–1969）与 Brigid Mary Malone（1900–1984）的婚礼。记录未署作者，源站著录人物身份：坐者为新娘 Brigid 与新郎 Dan，立者为伴郎 Sean Hogan 与新娘的妹妹、伴娘 Aine Malone；来源标注为不详，经维基共享资源开放，公有领域。
 

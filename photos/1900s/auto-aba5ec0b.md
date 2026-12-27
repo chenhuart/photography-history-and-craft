@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-aba5ec0b-419e5a99.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-aba5ec0b-419e5a99.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Group_of_soldiers_firing_cannons_over_city_of_Zacateca%2C_Mexico%2C_ca.1900_%28CHS-631%29.jpg/960px-Group_of_soldiers_firing_cannons_over_city_of_Zacateca%2C_Mexico%2C_ca.1900_%28CHS-631%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 1031686ba6d9e737517cf84b05a4e7aba0fa1a960e07978ec6e0485b142e0433
 image_width: 960
@@ -86,7 +86,7 @@ note: |-
   源站著录交代了画面：士兵们站在可以俯瞰全城的山顶上，一门刚鸣放过的 cannons 冒出的白烟遮住了半座城的视野。这类影像多与军事行动或庆典有关——1900 年前后墨西哥正处于动荡期，士兵鸣炮的场景可能是军事行动的记录，也可能是仪式性的放礼炮。看这张照片先注意烟的方向与城市的相对位置，再数士兵与 cannons 的分布——画面里的火药味是解读场景的关键。这类山顶炮阵的影像在世纪之交的拉美多与军事政变、起义或庆典相关，拍摄者往往是随军摄影师或本地报馆人员。白烟遮城的画面有一种偶然的美感，但照片背后的火药史值得追问。
 ---
 
-![Group of soldiers firing cannons over city of Zacateca, Mexico, ca.1900 (CHS-631)](https://20century.chenhua.net/photos/1900s/auto-aba5ec0b-419e5a99.jpg)
+![Group of soldiers firing cannons over city of Zacateca, Mexico, ca.1900 (CHS-631)](https://photo20c.chenhua.net/photos/1900s/auto-aba5ec0b-419e5a99.jpg)
 
 一张约 1900 年的纪实照片：十二名士兵在俯瞰墨西哥萨卡特卡斯（Zacateca）城的山头上向城市方向鸣放 cannons。记录署名作者不详，来源维基共享资源，公有领域，编号 CHS-631。
 

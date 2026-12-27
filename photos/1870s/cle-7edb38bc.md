@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-7edb38bc-032226d9.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-7edb38bc-032226d9.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1996.248/1996.248_web.jpg
 image_sha256: 26a38b8f0760c1b9502b0a231e4a7c556acf36cdf6e7d18c6099781790b6c0d6
 image_width: 1127
@@ -72,7 +72,7 @@ note: |-
   看这张照片先读城墙与山的关系：墙体如何随山势起伏——长城影像的看点是「因地形而成形」：每一段墙都是山体的一部分；再看墙头的敌楼与残整对比，那是判断段落与年代的直接线索。
 ---
 
-![View of the Great Wall, China](https://19century.chenhua.net/photos/1870s/cle-7edb38bc-032226d9.jpg)
+![View of the Great Wall, China](https://photo19c.chenhua.net/photos/1870s/cle-7edb38bc-032226d9.jpg)
 
 一张约 1871 年的纪实照片：「View of the Great Wall, China」——中国长城景观。记录署名 John Thomson（苏格兰，1837–1921），来源克利夫兰艺术博物馆，馆藏编号 1996.248，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
 

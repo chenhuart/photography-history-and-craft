@@ -61,7 +61,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1980s/auto-ace8d99a-4b113d86.jpg
+image: https://photo20c.chenhua.net/photos/1980s/auto-ace8d99a-4b113d86.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/53/STS-51-L_mcc_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: bd8d5ea6c5308de72ee5487146c24b7423b2e0b25e9c18ccd04c89718b29caa5
 image_width: 630
@@ -78,7 +78,7 @@ note: |-
   补充：画面中控制室屏幕与耳机可见，人员面向同一方向；帧出自 NASA 档案，摄于发射期间。
 ---
 
-![STS-51-L mcc 01](https://20century.chenhua.net/photos/1980s/auto-ace8d99a-4b113d86.jpg)
+![STS-51-L mcc 01](https://photo20c.chenhua.net/photos/1980s/auto-ace8d99a-4b113d86.jpg)
 
 一帧 1986 年 1 月 28 日的航天影像：休斯敦任务控制室内 STS-51-L 发射期间的画面，源站著录点名了在场者：飞行总监杰伊·格林、CAPCOM 2 弗雷德里克·格雷戈里与 CAPCOM 1 理查德·科维。记录署名 NASA，公有领域。
 

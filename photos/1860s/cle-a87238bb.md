@@ -55,7 +55,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-a87238bb-17b82fdf.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-a87238bb-17b82fdf.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.5.43/2024.5.43_web.jpg
 image_sha256: d6a69ac146d81fc4997c2890995dd2e3cac2aee164276bd50d810cb4e9ab8e6f
 image_width: 900
@@ -75,7 +75,7 @@ note: |-
   看这张照片先找城墙的走向与地形的关系：堡垒如何借山势布防；再看建筑群的密度与空旷的广场——一座废弃都城的尺度感，在照片里一览无余。
 ---
 
-![Fort of Futheypoor Sikre near Agra. The Residence of the Emperor Akbar](https://19century.chenhua.net/photos/1860s/cle-a87238bb-17b82fdf.jpg)
+![Fort of Futheypoor Sikre near Agra. The Residence of the Emperor Akbar](https://photo19c.chenhua.net/photos/1860s/cle-a87238bb-17b82fdf.jpg)
 
 一帧摄于 1863 至 1870 年间的印度建筑照片：阿格拉附近的法特普尔西克里堡垒（Fort of Futheypoor Sikre near Agra），阿克巴皇帝的居所。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.43，以 CC0 开放。
 

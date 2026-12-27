@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-e8cfdb71-4a1de3e6.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-e8cfdb71-4a1de3e6.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.6.qq/2024.6.qq_web.jpg
 image_sha256: 217a4ccc83b72d72ae0c1014e1b6a8d1f8142b63fc05795b30abb1c954a28857
 image_width: 900
@@ -76,7 +76,7 @@ note: |-
   看这张照片先找远近山脊的层次与道路痕迹，再对照题名的方位——随军照片的编号系统，本身就是一份可视化的行军地图。
 ---
 
-![The 44th Hill, Looking Towards Jugdalluck](https://19century.chenhua.net/photos/1870s/cle-e8cfdb71-4a1de3e6.jpg)
+![The 44th Hill, Looking Towards Jugdalluck](https://photo19c.chenhua.net/photos/1870s/cle-e8cfdb71-4a1de3e6.jpg)
 
 一张 1878 至 1880 年的蛋白印相照片，题名《The 44th Hill, Looking Towards Jugdalluck》（第 44 岗 hill，望向贾格达勒克方向），记录署名 John Burke；来源为克利夫兰艺术博物馆（馆藏编号 2024.6.qq），CC0 1.0 开放。
 

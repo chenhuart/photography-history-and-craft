@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-125bbf04-1cc7b370.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-125bbf04-1cc7b370.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1999.27/1999.27_web.jpg
 image_sha256: 298830cc15227f6aa5e5de85c689fe6dc7fda6b3511b52fefd8e5aabca148ec4
 image_width: 572
@@ -72,7 +72,7 @@ note: |-
   看这张照片先读负重：人物的姿态如何交代重量，再看篮筐与干草的质感——类型片的看点，正在于日常劳作被拍成「典型」的那一刻。
 ---
 
-![Female Peasant Carrying a Basket and Hay](https://19century.chenhua.net/photos/1870s/cle-125bbf04-1cc7b370.jpg)
+![Female Peasant Carrying a Basket and Hay](https://photo19c.chenhua.net/photos/1870s/cle-125bbf04-1cc7b370.jpg)
 
 一张约 1870 年的蛋白印相照片：「Female Peasant Carrying a Basket and Hay」——背负篮筐与干草的农妇。记录署名 Auguste Giraudon（法国），来源克利夫兰艺术博物馆，馆藏编号 1999.27，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
 

@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-2dc79ca2-22aec6e2.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-2dc79ca2-22aec6e2.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Sydney_ferry_KUBU_under_the_Sydney_Harbour_Bridge_under_construction_circa_1930.jpg/960px-Sydney_ferry_KUBU_under_the_Sydney_Harbour_Bridge_under_construction_circa_1930.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: a2cba398d7928846a42ca45effe9d2ef8ff003b4da1f2dbaa95b628b41fec611
 image_width: 960
@@ -86,7 +86,7 @@ note: |-
   KUBU 号是悉尼港渡轮船队成员，船名以澳洲原住民语源命名；施工中的桥体钢架与日常渡轮同框，这张照片因此记录了建设与通勤并行的港口年代。看这张照片先找桥拱与渡轮的比例——施工中大桥的体量与日常渡轮的尺度对比；一张照片里的 harbor，是城市建设的现场直播。
 ---
 
-![Sydney ferry KUBU under the Sydney Har](https://20century.chenhua.net/photos/1930s/auto-2dc79ca2-22aec6e2.jpg)
+![Sydney ferry KUBU under the Sydney Har](https://photo20c.chenhua.net/photos/1930s/auto-2dc79ca2-22aec6e2.jpg)
 
 一张约 1930 年的悉尼纪实照片：悉尼渡轮 KUBU 号在正在建设的悉尼海港大桥下方航行。影像经 Facebook「Ferries of Sydney」页面流通，源站著录为约 1930 年。记录未详署名，经维基共享资源开放，公有领域。
 

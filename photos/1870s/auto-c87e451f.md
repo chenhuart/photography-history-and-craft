@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1870s/auto-c87e451f-55f2f3e3.jpg
+image: https://photo19c.chenhua.net/photos/1870s/auto-c87e451f-55f2f3e3.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Boten_aan_de_kade_van_een_water_in_Bangkok%2C_RP-F-F01197-Q.jpg/960px-Boten_aan_de_kade_van_een_water_in_Bangkok%2C_RP-F-F01197-Q.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 585a56f4ad128c6953d89b12f14de6cc81fa3b4ddeb75ecb816d1591319ee756
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先找船的类型与数量：长尾船、货船还是渡船；再看岸线——船与岸的关系，是读水都生活的第一把钥匙。
 ---
 
-![Boten aan de kade van een water in Ban](https://19century.chenhua.net/photos/1870s/auto-c87e451f-55f2f3e3.jpg)
+![Boten aan de kade van een water in Ban](https://photo19c.chenhua.net/photos/1870s/auto-c87e451f-55f2f3e3.jpg)
 
 一张 1870 年的东南亚纪实照片：曼谷一处水岸边停靠的船只。记录出自荷兰国家博物馆（编号 RP-F-F01197-Q），属「东南亚旅行 50 帧」相册，压印标记为 G.R. Lambert & Co 新加坡，以 CC0 开放。
 

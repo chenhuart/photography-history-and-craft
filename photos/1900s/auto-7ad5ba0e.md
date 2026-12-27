@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-7ad5ba0e-e1d48403.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-7ad5ba0e-e1d48403.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Various_types%2C_etc._Bokhara_%28i.e.%2C_Bukharan%29_Jews_on_Feast_of_Tabernacles_%28Sukkot%29._LOC_matpc.05651.jpg/960px-Various_types%2C_etc._Bokhara_%28i.e.%2C_Bukharan%29_Jews_on_Feast_of_Tabernacles_%28Sukkot%29._LOC_matpc.05651.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: ae40e118f3cbc1612d4e4d334d0c99c59266b5acb6ed5e84e594dd808844fb10
 image_width: 960
@@ -89,7 +89,7 @@ note: |-
   看这张照片先找节期的服饰与临时棚屋的痕迹，再想布哈拉这个名字——丝路上的犹太社区，把节日过在了绿洲城市里。
 ---
 
-![Various types, etc. Bokhara (i.e., Bukharan) Jews on Feast of Tabernacles (Sukkot). LOC matpc.05651](https://20century.chenhua.net/photos/1900s/auto-7ad5ba0e-e1d48403.jpg)
+![Various types, etc. Bokhara (i.e., Bukharan) Jews on Feast of Tabernacles (Sukkot). LOC matpc.05651](https://photo20c.chenhua.net/photos/1900s/auto-7ad5ba0e-e1d48403.jpg)
 
 一张约 1900 年的纪实照片：中亚布哈拉（Bokhara）的布哈拉犹太人在住棚节（Sukkot）期间的场景，出自马特森收藏（G. Eric and Edith Matson Photograph Collection），美国国会图书馆藏，编号 matpc.05651，底片为玻璃负片，经维基共享资源开放。
 

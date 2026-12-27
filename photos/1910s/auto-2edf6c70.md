@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-2edf6c70-ba0c9908.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-2edf6c70-ba0c9908.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/058_glass_plate_photograph_by_Sven_Gustaf_Hellstr%C3%B6m.jpg/960px-058_glass_plate_photograph_by_Sven_Gustaf_Hellstr%C3%B6m.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 5f25646c8c81e046748f95b9b36a80deb4b9492ecbf0e9c97382c50eddd74fbb
 image_width: 960
@@ -78,6 +78,6 @@ note: |-
   一张 1917 年 5 月 28 日拍摄的照片：玻璃干版底片，尺寸 9×12 厘米，作者为瑞典摄影家斯文·古斯塔夫·赫尔斯特罗姆。画面记录埃莉·洛曼在瑞典马尔默新贝莱维区林奈街 141 号「维京别墅」的佩特森家夏季花园中；画面人物的认定出自 1917 年 8 月 1 日玛尔塔·贝里瓦尔的一封信，埃莉生于 1898 年、卒于 1965 年。这类家庭照片多为玻璃干版拍摄，尺寸较小，多为家庭记录的非正式影像——与商业摄影不同，它记录的是家人与朋友在花园中的日常，背景往往是自家居所的植物与家具。这张照片因一封信而得知画面中的人物，是家庭影像通过书信与实物互证的常见路径。看这张照片先找花园中的植物与背景中的居所轮廓，再注意人物的姿态与间距——那是家庭合影的自然状态，也是二十世纪初北欧中产家庭休闲生活的记录。
 ---
 
-![058 glass plate photograph by Sven Gus](https://20century.chenhua.net/photos/1910s/auto-2edf6c70-ba0c9908.jpg)
+![058 glass plate photograph by Sven Gus](https://photo20c.chenhua.net/photos/1910s/auto-2edf6c70-ba0c9908.jpg)
 
 一张 1917 年 5 月 28 日拍摄的照片：玻璃干版底片，尺寸 9×12 厘米，作者为瑞典摄影家斯文·古斯塔夫·赫尔斯特罗姆。画面记录埃莉·洛曼在瑞典马尔默新贝莱维区林奈街 141 号「维京别墅」的佩特森家夏季花园中；画面人物的认定出自 1917 年 8 月 1 日玛尔塔·贝里瓦尔的一封信，埃莉生于 1898 年、卒于 1965 年。这类家庭照片多为玻璃干版拍摄，尺寸较小，多为家庭记录的非正式影像——与商业摄影不同，它记录的是家人与朋友在花园中的日常，背景往往是自家居所的植物与家具。这张照片因一封信而得知画面中的人物，是家庭影像通过书信与实物互证的常见路径。看这张照片先找花园中的植物与背景中的居所轮廓，再注意人物的姿态与间距——那是家庭合影的自然状态，也是二十世纪初北欧中产家庭休闲生活的记录。

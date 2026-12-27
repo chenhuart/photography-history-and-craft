@@ -69,7 +69,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/1871-paris-barricade-11e748b4.jpg
+image: https://photo19c.chenhua.net/photos/1870s/1871-paris-barricade-11e748b4.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/La_Commune_1871._Barricade_rue_de_Castiglione%2C_1er_arrondissement%2C_Paris._PH20145.jpg/960px-La_Commune_1871._Barricade_rue_de_Castiglione%2C_1er_arrondissement%2C_Paris._PH20145.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: ac7cdfa2e4b9d9974b0c3dbbe8425a972c861fea16ec33f2b94695d08254c6a6
 image_width: 960
@@ -87,7 +87,7 @@ note: |-
   看这张照片先找街垒的材料：铺路石、门板、家具的混合堆叠，是读一座城市防御方式的入口；街名留下来了，垒石头的人没有。
 ---
 
-![卡斯蒂廖内街的街垒](https://19century.chenhua.net/photos/1870s/1871-paris-barricade-11e748b4.jpg)
+![卡斯蒂廖内街的街垒](https://photo19c.chenhua.net/photos/1870s/1871-paris-barricade-11e748b4.jpg)
 
 一张 1871 年的纪实照片：巴黎公社期间的卡斯蒂廖内街（rue de Castiglione）街垒，第一区。记录署名Auguste Bruno Braquehais（迪耶普 1823–拉塞勒圣克卢 1875），或归于其名下，现藏巴黎市历史图书馆（编号 PH20145），以 CC0 开放。
 

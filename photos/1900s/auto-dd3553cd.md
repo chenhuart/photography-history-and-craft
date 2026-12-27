@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-dd3553cd-1e3a6080.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-dd3553cd-1e3a6080.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/A_little_spinner_in_a_Georgia_Cotton_Mill._-_NARA_-_523157.jpg/960px-A_little_spinner_in_a_Georgia_Cotton_Mill._-_NARA_-_523157.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: ee10c3f1356e284224f3e438ba2576d8b8534fb89b20299b1c2f4f2978bd825a
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   看这张照片先量孩子与机器的比例——童工问题的全部论点都在这个比例里；再找纱锭与线轴：纺纱厂的声音与灰尘被照片留成了静止的证据。
 ---
 
-![A little spinner in a Georgia Cotton M](https://20century.chenhua.net/photos/1900s/auto-dd3553cd-1e3a6080.jpg)
+![A little spinner in a Georgia Cotton M](https://photo20c.chenhua.net/photos/1900s/auto-dd3553cd-1e3a6080.jpg)
 
 一张 1909 年 1 月的纪实照片：佐治亚州一家棉纺厂里的小纺纱工（little spinner）。记录署名刘易斯·海因（Lewis Hine），来源维基共享资源，公有领域，藏于美国国家档案馆（编号 523157）。
 

@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-da8ad46a-970ad39e.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-da8ad46a-970ad39e.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Tram%2C_Darlinghurst%2C_Sydney%2C_1900_slnsw.jpg/960px-Tram%2C_Darlinghurst%2C_Sydney%2C_1900_slnsw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 884342732ec411815f5f5722cdd2a55ae2a8a5a7961b332f9865e7ac6460ae6f
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   看这张照片先找电车：它是画面里唯一「动」的元素；再看街道坡度——达令赫斯特的坡地与电车轨道的关系，就是城市地形的证据。
 ---
 
-![Tram, Darlinghurst, Sydney, 1900 slnsw](https://20century.chenhua.net/photos/1900s/auto-da8ad46a-970ad39e.jpg)
+![Tram, Darlinghurst, Sydney, 1900 slnsw](https://photo20c.chenhua.net/photos/1900s/auto-da8ad46a-970ad39e.jpg)
 
 一张 1900 年的纪实照片：悉尼达令赫斯特（Darlinghurst）区牛津街与弗林德斯街（Oxford and Flinders streets）路口的有轨电车。记录署名 Josephine Ethel Foster，来源维基共享资源，公有领域；源站著录注明这是一张 Vintage 玻璃底片，属新南威尔士州立图书馆 Morrison 合集（编号 ON 146/218）。
 

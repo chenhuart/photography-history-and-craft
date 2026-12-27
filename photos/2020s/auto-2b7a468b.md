@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://21century.chenhua.net/photos/2020s/auto-2b7a468b-99ef2ae6.jpg
+image: https://photo21c.chenhua.net/photos/2020s/auto-2b7a468b-99ef2ae6.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Webb%27s_First_Deep_Field.jpg/960px-Webb%27s_First_Deep_Field.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: afad818b2319ea8759187a85da324b2f0e0d9b239f2acc387f405e4e9e50fec0
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   补充：画面中星系数量以千计，最暗天体可见；观看时先找星系团的中心，再看周围星系的分布与拉伸形态——深场影像的每一格都是时间的切片。
 ---
 
-![Webb's First Deep Field](https://21century.chenhua.net/photos/2020s/auto-2b7a468b-99ef2ae6.jpg)
+![Webb's First Deep Field](https://photo21c.chenhua.net/photos/2020s/auto-2b7a468b-99ef2ae6.jpg)
 
 一帧 2022 年的影像：韦布空间望远镜的首个深场——SMACS 0723-73 星系团，源站著录写明这是迄今最深、最清晰的远宇宙红外影像，画面里星系数量以千计，包含红外波段观测到的最暗天体，记录署名 NASA、ESA、CSA 与 STScI，公有领域。
 

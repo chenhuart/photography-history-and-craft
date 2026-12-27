@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://20century.chenhua.net/photos/1940s/commons-1945-iwojima-d73062cd.jpg
+image: https://photo20c.chenhua.net/photos/1940s/commons-1945-iwojima-d73062cd.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Raising_the_Flag_on_Iwo_Jima%2C_larger.jpeg/960px-Raising_the_Flag_on_Iwo_Jima%2C_larger.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: a3beba676f66bb4f0e3136d81c41b956d3e1580a37e94777fa71fd8366e1506c
 image_width: 960
@@ -76,7 +76,7 @@ note: |-
   看这张照片先数人：六名升旗者的站位与姿态——一张被复制过千万次的照片，原始构图仍然有力——六个人抬着一面旗，山岩的颗粒感清晰可见——火山灰的坡面上，六个身影撑起一面旗。
 ---
 
-![硫磺岛上的旗](https://20century.chenhua.net/photos/1940s/commons-1945-iwojima-d73062cd.jpg)
+![硫磺岛上的旗](https://photo20c.chenhua.net/photos/1940s/commons-1945-iwojima-d73062cd.jpg)
 
 一张 1945 年 2 月 23 日的硫磺岛纪实照片：海军陆战队士兵在折钵山（Suribachi）山顶竖起美国国旗，六名升旗者合力把星条旗升上火山岩的峰顶。记录署名乔·罗森塔尔（Joe Rosenthal），影像经维基共享资源开放，公有领域。
 

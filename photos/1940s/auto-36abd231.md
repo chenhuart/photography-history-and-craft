@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-36abd231-f4d0087b.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-36abd231-f4d0087b.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Liberation_de_paris_-_26_aout_1944_-_portrait_du_general_jacques-philippe_leclerc_de_hautecl_427563.jpg/960px-Liberation_de_paris_-_26_aout_1944_-_portrait_du_general_jacques-philippe_leclerc_de_hautecl_427563.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 14111cc24e11ea40d2105e20cfa266dd23c331d82ad5474934e416e2912563ee
 image_width: 960
@@ -86,7 +86,7 @@ note: |-
   看这张肖像先注意军装与徽章：第 2 装甲师的标识、肩章的样式——一位将军的肖像，在 1944 年的巴黎就是解放本身的注脚。
 ---
 
-![Liberation de paris - 26 aout 1944 - p](https://20century.chenhua.net/photos/1940s/auto-36abd231-f4d0087b.jpg)
+![Liberation de paris - 26 aout 1944 - p](https://photo20c.chenhua.net/photos/1940s/auto-36abd231-f4d0087b.jpg)
 
 一张 1944 年 8 月 26 日的巴黎纪实照片：自由法国名将菲利普·勒克莱尔（Jacques-Philippe Leclerc de Hauteclocque，1902–1947）的肖像。记录作者不详（源站未著录），影像属巴黎卡纳瓦莱博物馆（musée Carnavalet）藏品，经维基共享资源开放，CC0 1.0。
 

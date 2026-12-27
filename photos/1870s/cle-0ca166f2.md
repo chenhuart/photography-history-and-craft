@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-0ca166f2-ef0f2aaa.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-0ca166f2-ef0f2aaa.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.6.w/2024.6.w_web.jpg
 image_sha256: 181ee0e0fc31e7c416c896abe65f59ae37098de8531d3547f3c144df94feb403
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找山口的隘路在哪：视线沿山脊之间的缺口走，再看远景的地平线如何交代方向——这批行军照的价值，正在于把地形变成可核对的图像档案。
 ---
 
-![Landi Kotal Pass, Looking Towards Dakka](https://19century.chenhua.net/photos/1870s/cle-0ca166f2-ef0f2aaa.jpg)
+![Landi Kotal Pass, Looking Towards Dakka](https://photo19c.chenhua.net/photos/1870s/cle-0ca166f2-ef0f2aaa.jpg)
 
 一张 1878–80 年间的蛋白印相照片：「Landi Kotal Pass, Looking Towards Dakka」——从兰迪卡塔爾山口眺望达克的方向。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号 2024.6.w，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 

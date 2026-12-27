@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-6d48cac4-16a84efd.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-6d48cac4-16a84efd.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Hine%2C_Lewis%2C_Adolescent_Girl%2C_a_Spinner%2C_in_a_Carolina_Cotton_Mill%2C_1908.jpg/960px-Hine%2C_Lewis%2C_Adolescent_Girl%2C_a_Spinner%2C_in_a_Carolina_Cotton_Mill%2C_1908.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: a1b527b9506064509bea322bc41f8290677dc2b0dd05ad3d921fa7046cea05c7
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先找细纱机与少女的相对位置：童工不是背景，他们是这台机器的零件——海因的全部影像都在说这一句话。
 ---
 
-![Hine, Lewis, Adolescent Girl, a Spinne](https://20century.chenhua.net/photos/1900s/auto-6d48cac4-16a84efd.jpg)
+![Hine, Lewis, Adolescent Girl, a Spinne](https://photo20c.chenhua.net/photos/1900s/auto-6d48cac4-16a84efd.jpg)
 
 一张 1908 年的黑白纪实照片：卡罗来纳一家棉纺厂里的少女细纱工（spinner），记录署名 Lewis W. Hine（刘易斯·威克思·海因，美国，1874–1940），明胶银盐印相，画面 19.2×24.2 厘米、纸页 20.3×25.3 厘米，匿名捐赠入藏普林斯顿大学艺术博物馆（x1973-29），公有领域。
 

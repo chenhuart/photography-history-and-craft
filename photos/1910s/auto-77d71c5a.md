@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-77d71c5a-313d374c.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-77d71c5a-313d374c.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Construction_of_Panama_Canal%2C_Isthmian_Historical_Society%2C_ca1913.jpg/960px-Construction_of_Panama_Canal%2C_Isthmian_Historical_Society%2C_ca1913.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 2fb42f415afc657e7a5dc90803a3658b574579754fd7211a01b06789bb091648
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   来源为美国国会图书馆藏巴拿马运河影像（复制号 LC-USZ62-121883），明胶银盐印相，公有领域。看这张照片先注意 10×58.5 英寸的超宽画幅——这种横幅格式适合呈现峡道的绵延纵深，画面的『长』本身就是工程规模的证据；沿水平方向找蒸汽铲与运土轨道，它们是主角。
 ---
 
-![Construction of Panama Canal, Isthmian](https://20century.chenhua.net/photos/1910s/auto-77d71c5a-313d374c.jpg)
+![Construction of Panama Canal, Isthmian](https://photo20c.chenhua.net/photos/1910s/auto-77d71c5a-313d374c.jpg)
 
 一张约 1913 年的明胶银盐照片：巴拿马运河的伊士密地峡施工场景。记录疑出自巴拿马运河委员会档案，藏美国国会图书馆，公有领域；源站著录判断画面可能为库莱布拉峡道（Culebra Cut），印相尺寸 10×58.5 英寸。
 

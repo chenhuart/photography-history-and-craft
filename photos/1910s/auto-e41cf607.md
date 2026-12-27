@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-e41cf607-bc28a530.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-e41cf607-bc28a530.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Association_sportive_fran%C3%A7aise_%28%28football%29_association%29_le_19-2-1910_%28match_de_football%29_-_btv1b531107388.jpg/960px-Association_sportive_fran%C3%A7aise_%28%28football%29_association%29_le_19-2-1910_%28match_de_football%29_-_btv1b531107388.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 4717ef8e8459ebc405ccbc28d6800f060274f67535bb5bf0041b1451d8120b78
 image_width: 960
@@ -88,7 +88,7 @@ note: |-
   来源为法国国家图书馆 Rol 影像档案，公有领域。看这张照片先注意球员动作与场地环境：早期的足球照片多为静止摆拍或抢球瞬间，跑位与战术构图尚未出现——这张照片里的『乱』，正是运动摄影语言形成前的自然状态；注意场地边界与球门的简陋程度。
 ---
 
-![Association sportive française ((football) association) le 19-2-1910 (match de football) - btv1b531107388](https://20century.chenhua.net/photos/1910s/auto-e41cf607-bc28a530.jpg)
+![Association sportive française ((football) association) le 19-2-1910 (match de football) - btv1b531107388](https://photo20c.chenhua.net/photos/1910s/auto-e41cf607-bc28a530.jpg)
 
 一张 1910 年 2 月 19 日的体育新闻照片：法国体育协会（Association sportive française）的一场足球赛。记录署名 Agence Rol 新闻摄影社，藏法国国家图书馆（编号 Rol, 8995），公有领域；源站主题词为足球比赛与法国体育协会球员。
 

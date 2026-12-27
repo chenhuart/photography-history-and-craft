@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-de2ad45d-36bae387.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-de2ad45d-36bae387.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1998.190/1998.190_web.jpg
 image_sha256: 1b1867baf5ac50825617c59b6321a69560ffe1afb6ed9d9a828be785277b62d1
 image_width: 1263
@@ -76,7 +76,7 @@ note: |-
   看这张照片先找湖岸线与远山的关系，再看湖畔建筑与树影——马焦雷湖题材的味道，多半在水光、别墅与山坡的层次里。
 ---
 
-![Baveno, Lake Maggiore, Italy](https://19century.chenhua.net/photos/1870s/cle-de2ad45d-36bae387.jpg)
+![Baveno, Lake Maggiore, Italy](https://photo19c.chenhua.net/photos/1870s/cle-de2ad45d-36bae387.jpg)
 
 一张约 1870 至 1880 年代的摄影影像，题名《Baveno, Lake Maggiore, Italy》（意大利马焦雷湖畔的巴韦诺），作者不详（源站未著录）；来源为克利夫兰艺术博物馆（馆藏编号 1998.190），CC0 1.0 开放。
 

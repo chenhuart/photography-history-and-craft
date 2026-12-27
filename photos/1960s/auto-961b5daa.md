@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1960s/auto-961b5daa-c20d0b08.jpg
+image: https://photo20c.chenhua.net/photos/1960s/auto-961b5daa-c20d0b08.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Astronaut_Edwin_Aldrin_descends_the_Lunar_Module_ladder%2C_AS11-40-5868_%2821037483754%29.jpg/960px-Astronaut_Edwin_Aldrin_descends_the_Lunar_Module_ladder%2C_AS11-40-5868_%2821037483754%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 54c91f62c74a35038aed853c7bfbe66e4ea128021c40fe4c7c9da21b3d60b2fd
 image_width: 960
@@ -88,7 +88,7 @@ note: |-
   看这张影像先看梯子与脚步：奥尔德林在梯子上的位置、月面的颗粒——人类在另一个星球上的第一级台阶，就拍在这一帧；哈苏相机的胶片把每一步都留在 70 毫米底片上，登月影像以此传世。
 ---
 
-![Astronaut Edwin Aldrin descends the Lu](https://20century.chenhua.net/photos/1960s/auto-961b5daa-c20d0b08.jpg)
+![Astronaut Edwin Aldrin descends the Lu](https://photo20c.chenhua.net/photos/1960s/auto-961b5daa-c20d0b08.jpg)
 
 一张 1969 年 7 月 20 日的航天影像：宇航员埃德温·奥尔德林（Edwin E. Buzz Aldrin Jr.）沿登月舱梯子首次下到月面——阿波罗 11 号哈苏相机（胶片舱 40/S）拍摄。影像编号 AS11-40-5868，记录署名尼尔·A·阿姆斯特朗（Neil A. Armstrong），经维基共享资源开放，公有领域。NASA 出版物《Lunar Photographs from Apollos 8, 10, and 11》（1971）为此图著录：奥尔德林第一次走下登月舱梯子、踏上月面。
 

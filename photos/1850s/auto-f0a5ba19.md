@@ -73,7 +73,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1850s/auto-f0a5ba19-573ab357.jpg
+image: https://photo19c.chenhua.net/photos/1850s/auto-f0a5ba19-573ab357.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Gezicht_op_de_zuid_poort_van_de_Taj_Mahal_in_Agra%2C_gezien_vanuit_de_Taj_Mahal_Agra-Entrancegate_to_Taj-Mahal-seen_from_terrace_of_Taj_%28titel_op_object%29%2C_RP-F-F02436.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 3e14968b152ddb0692703fcb58038ec90643946573724ad43d8273a905af6cab
 image_width: 960
@@ -91,7 +91,7 @@ note: |-
   看这张照片先找大门与平台的高度关系：从上看下，建筑序列变成平面图——一张照片把「走进去」的体验翻转成「看全景」，这正是摄影对建筑的独特贡献。
 ---
 
-![Gezicht op de zuid poort van de Taj Ma](https://19century.chenhua.net/photos/1850s/auto-f0a5ba19-573ab357.jpg)
+![Gezicht op de zuid poort van de Taj Ma](https://photo19c.chenhua.net/photos/1850s/auto-f0a5ba19-573ab357.jpg)
 
 一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名「Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal」——自泰姬陵平台回望南侧大门。作者不详，拍摄地点未著录，荷兰国家博物馆藏（编号 RP-F-F02436），经维基共享资源开放，CC0；载体为蛋白印相，纸与卡纸装裱。
 

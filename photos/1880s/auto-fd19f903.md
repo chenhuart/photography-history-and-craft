@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1880s/auto-fd19f903-3164202d.jpg
+image: https://photo19c.chenhua.net/photos/1880s/auto-fd19f903-3164202d.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Eiffel_tower_at_Exposition_Universelle%2C_Paris%2C_1889.jpg/960px-Eiffel_tower_at_Exposition_Universelle%2C_Paris%2C_1889.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 24d45c2186813fa43f1955ad9887e1995569d930a30950c96752274ad0749959
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   1889 年是巴黎世博会之年，埃菲尔铁塔为世博会而建造，落成之初毁誉参半，是当时最著名的争议建筑；从气球上俯拍会场，正是那个年代记录盛事的典型视角——系留气球是早期航空摄影的常用平台，这张照片把铁塔、会场与塞纳河收进同一帧，等于给世博会做了一张全景名片。看这张照片先找前景的桥与河——它们交代了俯瞰的方位，再顺着视线找铁塔塔身：施工刚结束不久的钢铁巨构，在照片里还带着脚手架时代的生涩，而它日后成了城市最知名的轮廓。
 ---
 
-![Eiffel tower at Exposition Universelle](https://19century.chenhua.net/photos/1880s/auto-fd19f903-3164202d.jpg)
+![Eiffel tower at Exposition Universelle](https://photo19c.chenhua.net/photos/1880s/auto-fd19f903-3164202d.jpg)
 
 一张 1889 年的纪实照片「Eiffel tower at Exposition Universelle」：巴黎世界博览会会场的鸟瞰，前景塞纳河与耶纳桥横跨画面，远处新落成的埃菲尔铁塔与战神校场（Champ de Mars）园区一览无余。记录署名 Neurdein，源站著录说明此照疑自特罗卡代罗上空一只系留气球上拍摄，现由美国国会图书馆摄影版画部门藏有同号数字影像，经维基共享资源开放，公有领域。
 

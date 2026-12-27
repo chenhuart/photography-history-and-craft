@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-2a2fe772-dabee405.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-2a2fe772-dabee405.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1994.18/1994.18_web.jpg
 image_sha256: f02e3c0944220690f1ccb376606a37ac43fd5d5142ca4f35ea2a56719c060112
 image_width: 1263
@@ -72,7 +72,7 @@ note: |-
   看这张照片先看树冠的覆盖与光从叶隙落下的路径：榕树大道是「天然的拱廊」——一张照片里的自然与信仰空间重叠，这种题材在 1858 年只有官方摄影师才有条件拍到——树与庙同框，正是南印度影像的独特视角。看这张照片先看树冠的覆盖与光从叶隙落下的路径：榕树大道是「天然的拱廊」——一张照片里的自然与信仰空间重叠，这种题材在 1858 年只有官方摄影师才有条件拍到——树与庙同框，正是南印度影像的独特视角。
 ---
 
-![Avenue of the Banian Trees, Seringham, India](https://19century.chenhua.net/photos/1850s/cle-2a2fe772-dabee405.jpg)
+![Avenue of the Banian Trees, Seringham, India](https://photo19c.chenhua.net/photos/1850s/cle-2a2fe772-dabee405.jpg)
 
 一张 1858 年的照片，源站题名「Avenue of the Banian Trees, Seringham, India」——锡里厄姆（Seringham）的榕树大道。记录署名 Captain Linnaeus Tripe（英国，1822–1902），现藏克利夫兰艺术博物馆（编号 1994.18），CC0 开放。
 

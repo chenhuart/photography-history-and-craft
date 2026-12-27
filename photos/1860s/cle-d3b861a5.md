@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-d3b861a5-17b1d79a.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-d3b861a5-17b1d79a.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.5.4/2024.5.4_web.jpg
 image_sha256: a789cfab2501255362b6144d70bc7d62ff537f4ee8ff58107e7e4894f4943ef8
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找道路与桥的走向：人工建设的秩序如何摆进山地；再看树冠与远景——Mall 的景观价值正在于「建设过的自然」，这也是读殖民山地城镇的一把钥匙。
 ---
 
-![Simla. The Mall near Combermere Bridge](https://19century.chenhua.net/photos/1860s/cle-d3b861a5-17b1d79a.jpg)
+![Simla. The Mall near Combermere Bridge](https://photo19c.chenhua.net/photos/1860s/cle-d3b861a5-17b1d79a.jpg)
 
 一张 1863 至 1870 年间拍摄的影像：西姆拉（Simla）康伯米尔桥（Combermere Bridge）附近的 Mall 林荫道。记录署名英国摄影家 Samuel Bourne（1834–1912），现藏克利夫兰艺术博物馆（编号 2024.5.4），以 CC0 开放。
 

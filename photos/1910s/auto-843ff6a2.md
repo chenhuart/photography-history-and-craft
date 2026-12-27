@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-843ff6a2-5baa326f.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-843ff6a2-5baa326f.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Portret_van_een_vrouw_met_hoed%2C_zittend_voor_een_wandtapijt_met_landschap%2C_RP-F-F15156.jpg/960px-Portret_van_een_vrouw_met_hoed%2C_zittend_voor_een_wandtapijt_met_landschap%2C_RP-F-F15156.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 34f4a1ec8b411e3c3ee37b2420463fad851a08c633fe74b951f42bb2fb0fcd7a
 image_width: 960
@@ -89,7 +89,7 @@ note: |-
   来源为阿姆斯特丹国立博物馆开放数据，CC0 1.0，可自由复制与修改。看这张照片先找挂毯的纹样与人物帽檐的呼应：背景不是布景板，而是被人物『穿戴』的一部分风景——这种布置是那个年代中产肖像自我呈现的惯用语法；再看正侧两像的叠加方式，那是 Bruguière 的构成敏感。
 ---
 
-![Portret van een vrouw met hoed, zitten](https://20century.chenhua.net/photos/1910s/auto-843ff6a2-5baa326f.jpg)
+![Portret van een vrouw met hoed, zitten](https://photo20c.chenhua.net/photos/1910s/auto-843ff6a2-5baa326f.jpg)
 
 一张约 1910 年的肖像照片：戴帽子的女士坐在风景挂毯前，兼取正面与侧面视角。记录署名摄影师 Francis Bruguière，藏阿姆斯特丹国立博物馆（编号 RP-F-F15156），以 CC0 开放。
 

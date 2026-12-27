@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-daac2672-4fe629dd.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-daac2672-4fe629dd.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Maison_Braun_%26_Cie%2C_Church_of_the_Madeleine%2C_ca._1900.jpg/960px-Maison_Braun_%26_Cie%2C_Church_of_the_Madeleine%2C_ca._1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 0fa43785a432879204fbfb068e283288885afd110e0e86dd4a7a56ecdbf8b6d1
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   看这张照片先数柱子：新古典主义立面的秩序感来自柱廊的节奏；再看山花上的雕刻群——那是石头上的圣经故事；最后找铭文行：D.O.M. 是「奉神」的缩写。
 ---
 
-![Maison Braun & Cie, Church of the Made](https://20century.chenhua.net/photos/1900s/auto-daac2672-4fe629dd.jpg)
+![Maison Braun & Cie, Church of the Made](https://photo20c.chenhua.net/photos/1900s/auto-daac2672-4fe629dd.jpg)
 
 一张约 1900 年的纪实照片：巴黎马德莱娜教堂（Church of the Madeleine）。记录署名 Maison Ad Braun & Cie——法国布朗父子公司，当时的著名出版摄影机构，来源维基共享资源，公有领域；源站著录完整记录了画面：新古典主义风格的教堂立面，柱廊支撑着山花，山花雕刻（tympanum）表现抹大拉的马利亚与基督的圣经场景，雕刻下方刻有铭文 D.O.M. SVB. INVOC. S.M. MAGDALENAE。
 

@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-cb425c25-af5cab9a.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-cb425c25-af5cab9a.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Aguadilla_-_Funeral_Procession.jpg/960px-Aguadilla_-_Funeral_Procession.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 82ffa826cf6fa3b27851f1be36a02af15bf4883025e163f8c4a31cffbf66cd55
 image_width: 960
@@ -75,7 +75,7 @@ note: |-
   源站著录很简短：阿瓜迪亚的送葬队伍，1900 年。葬礼是社区生活的重大仪式，队列影像是社会史的珍贵材料：参与者、服饰、路线，记录的是一个社区如何面对死亡。世纪之交的波多黎各正处在美国接管后的社会转型期，这类影像记录了地方传统的延续。看这张照片先注意队列的排布与人物服饰，再找街道与建筑的背景——葬礼的秩序本身就是一种文化记录。葬礼队列的影像在加勒比社会史里是社区凝聚力的记录：参与者的人数、服饰与路线，都反映着地方的宗教与社会结构。私人收藏的这帧照片让一个小镇的仪式留存至今。加勒比小镇的葬礼影像记录了地方宗教与社区的交织：送葬队伍经过的街道与建筑，是社区空间的仪式性使用。这类照片在私人收藏里保存至今，说明影像在家族记忆里的分量。
 ---
 
-![Aguadilla - Funeral Procession](https://20century.chenhua.net/photos/1900s/auto-cb425c25-af5cab9a.jpg)
+![Aguadilla - Funeral Procession](https://photo20c.chenhua.net/photos/1900s/auto-cb425c25-af5cab9a.jpg)
 
 一张 1900 年的纪实照片：波多黎各阿瓜迪亚（Aguadilla）的葬礼队列。记录署名 R.Y. Young，出自私人收藏，经维基共享资源开放，公有领域。
 

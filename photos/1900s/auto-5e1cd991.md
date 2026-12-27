@@ -85,7 +85,7 @@ note: |-
   看这张照片先找病床的间距与窗户：世纪之交病房的排列不是审美，是通风与照明的卫生观念——那年代的医学写在空间里。
 ---
 
-![Northampton General Hospital, Grafton Ward, Men's Surgical](https://20century.chenhua.net/photos/1900s/auto-5e1cd991-d41d8434.jpg)
+![Northampton General Hospital, Grafton Ward, Men's Surgical](https://photo20c.chenhua.net/photos/1900s/auto-5e1cd991-d41d8434.jpg)
 
 一张约 1900 至 1910 年的黑白纪实照片：北安普敦综合医院（Northampton General Hospital）的 Grafton 病房男外科病房，出自美国国家医学图书馆医学史影像集（IHM），收藏者 Michael Zwerdling，出版地英国，出版者不详，来源声明为「无已知复制限制」。
 

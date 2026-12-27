@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-f1e50e0a-8f26563d.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-f1e50e0a-8f26563d.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Opening_ceremony_of_the_Salisbury_Bridge%2C_Makupa_Causeway%2C_Kenya%2C_July_1898.jpg/960px-Opening_ceremony_of_the_Salisbury_Bridge%2C_Makupa_Causeway%2C_Kenya%2C_July_1898.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 82a60155e1a35ad1aaded845d63e2317c31e9142f01d08a363b29e05be05ca17
 image_width: 960
@@ -86,7 +86,7 @@ note: |-
   看这张照片先找典礼的人群与桥体：仪式的位置、桥的走向与堤道的延伸——一座桥的通车礼，就是一场微型的地缘政治演出。
 ---
 
-![Opening ceremony of the Salisbury Brid](https://19century.chenhua.net/photos/1890s/auto-f1e50e0a-8f26563d.jpg)
+![Opening ceremony of the Salisbury Brid](https://photo19c.chenhua.net/photos/1890s/auto-f1e50e0a-8f26563d.jpg)
 
 一张 1898 年 7 月的纪实照片：「Opening ceremony of the Salisbury Bridge, Makupa Causeway, Kenya」——肯尼亚马库帕堤道上的索尔兹伯里桥通车典礼。记录不详，经维基共享资源开放，公有领域。源站著录写明：照片中可见锡克人；另有来源称照片摄于 1890 年，但桥梁记录为 1898 年 7 月通车，正文依通车年代处理。
 

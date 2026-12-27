@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-0eb053e8-2caf7e51.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-0eb053e8-2caf7e51.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/d/d9/Photograph_of_the_Lachiber_Tree_Golden_Temple%2C_circa_1920-30%27s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: 8b231cea31ec052c38ed22efd21877c0822149e11782473162c233162a6e5b6a
 image_width: 935
@@ -83,7 +83,7 @@ note: |-
   来源为维基共享资源，公有领域。看这张照片先注意绕行的人群与树的并置：宗教实践发生在日常空间里，照片没有把金庙隔离成『景点』，而是拍下了它与社区生活的连续关系——这是它区别于宣传照的地方；注意系头巾的姿态，那是日常宗教生活的细节。
 ---
 
-![Photograph of the Lachiber Tree Golden](https://20century.chenhua.net/photos/1920s/auto-0eb053e8-2caf7e51.jpg)
+![Photograph of the Lachiber Tree Golden](https://photo20c.chenhua.net/photos/1920s/auto-0eb053e8-2caf7e51.jpg)
 
 一张约 1920 至 30 年代的照片：阿姆利则金庙的 Lachhibar（Lachhi Ber）树。记录未署作者，据源站著录疑为英国旅行者拍摄，经维基共享资源开放，公有领域；画面可见锡克教信众绕行（parikarma）及旁边的 bungas，其中一位锡克教徒正不借助镜子系头巾。
 

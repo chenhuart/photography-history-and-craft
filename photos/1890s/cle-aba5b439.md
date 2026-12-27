@@ -55,7 +55,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1890s/cle-aba5b439-cbdcfd02.jpg
+image: https://photo19c.chenhua.net/photos/1890s/cle-aba5b439-cbdcfd02.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2019.185/2019.185_web.jpg
 image_sha256: b9d00fbcdd4a16fe994ea1e2ea6a5c9ef63f40a32a436c13f1b6f957af7789cf
 image_width: 900
@@ -73,7 +73,7 @@ note: |-
   看这张照片先注意清真寺的穹顶与宣礼塔：宗教建筑照的看点在轮廓线与天空的关系——Photoglob 的年代里，这张图是「印度」在西方客厅里的样子；一座清真寺，就这样被印成了明信片。
 ---
 
-![India. Benares. Aurangzeb's Mosque, after a photo by Dr. Kurt Boeck](https://19century.chenhua.net/photos/1890s/cle-aba5b439-cbdcfd02.jpg)
+![India. Benares. Aurangzeb's Mosque, after a photo by Dr. Kurt Boeck](https://photo19c.chenhua.net/photos/1890s/cle-aba5b439-cbdcfd02.jpg)
 
 一张约 1890 至 1910 年的照片：「India. Benares. Aurangzeb’s Mosque」——印度贝拿勒斯（瓦拉纳西）的奥朗则布清真寺，依库尔特·博克博士的原照制作。记录出自苏黎世 Photoglob 公司，藏克利夫兰艺术博物馆，编号 2019.185，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 

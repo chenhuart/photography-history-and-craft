@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1960s/auto-bb20fcc5-7d314131.jpg
+image: https://photo20c.chenhua.net/photos/1960s/auto-bb20fcc5-7d314131.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/1965_-_W_T_Grant_-_Parkway_Shopping_Center_-_Allentown_PA.jpg/960px-1965_-_W_T_Grant_-_Parkway_Shopping_Center_-_Allentown_PA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 982165cd5f0fb46464ad61c802a05e8b7da9d053c3bdd7b2e96ee1662088d58c
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   看这张明信片先看店面：招牌、入口与停车场的布局——一家 1965 年的购物中心百货店，就是美国郊区商业史的图卡；汽车时代把商店从街市搬到了停车场旁，购物中心即郊区生活的中心，1965 年的明信片记录了这个转变，汽车与商店互相塑造，停车场的规模决定商店的规模，郊区商业的几何学如此。
 ---
 
-![1965 - W T Grant - Parkway Shopping Ce](https://20century.chenhua.net/photos/1960s/auto-bb20fcc5-7d314131.jpg)
+![1965 - W T Grant - Parkway Shopping Ce](https://photo20c.chenhua.net/photos/1960s/auto-bb20fcc5-7d314131.jpg)
 
 一张 1965 年的明信片：宾夕法尼亚州阿伦敦（Allentown）帕克威购物中心的 W T Grant 百货店。记录作者不详（源站未著录），明信片印刷厂不详（unknown postcard printer），影像经维基共享资源开放，公有领域。
 

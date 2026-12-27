@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1880s/cle-d3ba3ce5-f30b7a13.jpg
+image: https://photo19c.chenhua.net/photos/1880s/cle-d3ba3ce5-f30b7a13.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2023.121.3.3/2023.121.3.3_web.jpg
 image_sha256: 7f3867e406937111b807f487f72f68c3a7457bdcbdd4b3900c26798069c3f5c7
 image_width: 900
@@ -70,7 +70,7 @@ note: |-
   与同页正面的卡彭代尔上校（Col. Carpendale）一家、福克纳上尉（Captain Falkner）的居所并置，这帧宅邸影像属 Deen Dayal 的驻地建筑产品线：为军官顾客拍摄宅邸外观，与肖像同册流通；这类影像在 1880 年代印度留存有限，是重建驻地城镇面貌的少数材料——三户军官的住宅同页，等于一页纸上放了一张驻地地图。这类影像在 1880 年代印度留存有限，是重建驻地城镇面貌的少数材料——三户军官的住宅同页，等于一页纸上放了一张驻地地图。看这张照片先看建筑的外廊与门窗比例：居所建筑的形制差异里藏着军官的级别与预算——建筑也是身份的注脚。
 ---
 
-![Major Creagh's home, Mhon (verso)](https://19century.chenhua.net/photos/1880s/cle-d3ba3ce5-f30b7a13.jpg)
+![Major Creagh's home, Mhon (verso)](https://photo19c.chenhua.net/photos/1880s/cle-d3ba3ce5-f30b7a13.jpg)
 
 一张约 1882 至 1887 年间的多帧拼页相片：莫恩的克里格少校宅邸，位于相片背面。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.3.3），CC0 开放。
 

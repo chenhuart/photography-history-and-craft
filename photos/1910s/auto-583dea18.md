@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-583dea18-bb551b5d.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-583dea18-bb551b5d.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/View_of_orange_groves_near_a_homestead_in_Pasadena_from_Sierra_Madre_Villa%2C_ca.1890-1910_%28CHS-97%29.jpg/960px-View_of_orange_groves_near_a_homestead_in_Pasadena_from_Sierra_Madre_Villa%2C_ca.1890-1910_%28CHS-97%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: a2ed4d93cb82fc9e9833e77994a153fa25fa3a39cc8062597a15888d82a0a81d
 image_width: 960
@@ -82,6 +82,6 @@ note: |-
   一张约 1890 至 1910 年间拍摄的纪实照片：从西马德雷别墅远眺帕萨迪纳的橙园与农舍景观。作者为 C.C. 皮尔斯，来源为南加州历史学会收藏，经维基共享资源开放，公有领域。源站著录记载：画面左侧一条窄路蜿蜒，路的左侧是低矮的深色灌木、右侧是浅色的树木。帕萨迪纳在十九世纪末至二十世纪初因加州铁路开发与柑橘种植业而迅速繁荣，橙园是南加州农业的代表性景观，吸引东海岸居民前来置业与度假。这类风景照片多为银盐印相，属于风光摄影与地产宣传交叉的常见题材。看这张照片先找道路的蜿蜒走向与两侧植被的差异，再看远景中的地平线与建筑轮廓——那是橙园时代的帕萨迪纳景观，也是南加州「阳光乐园」形象被影像建构的方式之一。
 ---
 
-![View of orange groves near a homestead](https://20century.chenhua.net/photos/1910s/auto-583dea18-bb551b5d.jpg)
+![View of orange groves near a homestead](https://photo20c.chenhua.net/photos/1910s/auto-583dea18-bb551b5d.jpg)
 
 一张约 1890 至 1910 年间拍摄的纪实照片：从西马德雷别墅远眺帕萨迪纳的橙园与农舍景观。作者为 C.C. 皮尔斯，来源为南加州历史学会收藏，经维基共享资源开放，公有领域。源站著录记载：画面左侧一条窄路蜿蜒，路的左侧是低矮的深色灌木、右侧是浅色的树木。帕萨迪纳在十九世纪末至二十世纪初因加州铁路开发与柑橘种植业而迅速繁荣，橙园是南加州农业的代表性景观，吸引东海岸居民前来置业与度假。这类风景照片多为银盐印相，属于风光摄影与地产宣传交叉的常见题材。看这张照片先找道路的蜿蜒走向与两侧植被的差异，再看远景中的地平线与建筑轮廓——那是橙园时代的帕萨迪纳景观，也是南加州「阳光乐园」形象被影像建构的方式之一。

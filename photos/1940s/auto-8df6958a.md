@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-8df6958a-c46095ba.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-8df6958a-c46095ba.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/The_Invasion_of_Normandy_1944_B5258_retouched.jpg/960px-The_Invasion_of_Normandy_1944_B5258_retouched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 40f0c26040741c22b481c30f8bbbf1d0600bf59bc1e5b433a67d19ba079f1eb7
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张照片先对比两版差异：影调、细节与构图有无改动——修版前后的对照，就是摄影作为「制作」的证据。
 ---
 
-![The Invasion of Normandy 1944 B5258 re](https://20century.chenhua.net/photos/1940s/auto-8df6958a-c46095ba.jpg)
+![The Invasion of Normandy 1944 B5258 re](https://photo20c.chenhua.net/photos/1940s/auto-8df6958a-c46095ba.jpg)
 
 一张 1944 年的诺曼底纪实照片：与原始底片同题的修版版本——1944 年 6 月 7 日，一辆谢尔曼坦克从登陆艇驶出，登上黄金海滩。记录署名米奇利下士（Sgt Midgley），隶属英国陆军第五军电影与摄影队，影像属帝国战争博物馆馆藏（编号 B 5258），经维基共享资源开放，公有领域。
 

@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-ca96a449-08c2c59f.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-ca96a449-08c2c59f.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Interior_view_of_grocery_store_in_Georgia_LCCN90706967.jpg/960px-Interior_view_of_grocery_store_in_Georgia_LCCN90706967.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: ef884b0914d402506128b9c118ea5b52e344e8cbd9e2ebdd30d6905698c439c2
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   这批照片是杜波依斯为 1900 年巴黎博览会美国黑人展（American Negro exhibit）汇编的视觉档案：杂货店内部是非裔美国人社区商业生活的直接记录。看这张照片先注意货架与商品的排布，再想相册的语境——杜波依斯用照片为黑人生活建立视觉证词，这间小店就是证词的一页。Daniel Murray 是非裔美国律师与收藏家，其收藏为国会图书馆提供了大量黑人生活影像。杜波依斯编辑的相册则把这些照片组织成一部视觉社会志——杂货店是社区经济的最小单元。杜波依斯相册的组织方式本身就是一份文献：他把照片按主题编号、配说明词，用图像构建黑人生活的完整叙事。这间杂货店在相册里的编号与位置，说明它在整体叙事中的角色。
 ---
 
-![Interior view of grocery store in Geor](https://20century.chenhua.net/photos/1900s/auto-ca96a449-08c2c59f.jpg)
+![Interior view of grocery store in Geor](https://photo20c.chenhua.net/photos/1900s/auto-ca96a449-08c2c59f.jpg)
 
 一张约 1900 年的纪实照片：佐治亚州一家杂货店的内部。记录出自美国国会图书馆 Daniel Murray 收藏，编号 LCCN90706967，属「为 1900 年巴黎博览会汇编的非裔美国人照片」系列，公有领域；源站著录注明它收入 W.E.B. Du Bois 编辑的相册「Negro life in Georgia, U.S.A.」第 3 册第 236 号。
 

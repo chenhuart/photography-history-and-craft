@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://21century.chenhua.net/photos/2000s/auto-6aa0b931-62cc432e.jpg
+image: https://photo21c.chenhua.net/photos/2000s/auto-6aa0b931-62cc432e.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Saturn_from_Cassini_Orbiter_%282004-10-06%29.jpg/960px-Saturn_from_Cassini_Orbiter_%282004-10-06%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 8dbeebcba4091e562b1e929f8096c765641e7ccb01a8e80b173aad296df6545a
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这帧影像先找环的阴影：环投在星体上的暗带，是这张图里唯一的「立体」证据——平面照片里的三维结构。
 ---
 
-![Saturn from Cassini Orbiter (2004-10-06)](https://21century.chenhua.net/photos/2000s/auto-6aa0b931-62cc432e.jpg)
+![Saturn from Cassini Orbiter (2004-10-06)](https://photo21c.chenhua.net/photos/2000s/auto-6aa0b931-62cc432e.jpg)
 
 一帧 2004 年 10 月的航天影像：卡西尼号土星轨道器拍摄并合成的土星及其光环最大、最详细的自然色全球视图，源站著录写明由 126 帧以瓦片方式拼接而成，覆盖从环的一端到另一端以及星体本身，记录署名 JPL/加州理工/空间科学研究所，公有领域。
 

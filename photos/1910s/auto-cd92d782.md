@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-cd92d782-a7d03b22.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-cd92d782-a7d03b22.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Eerste_Wereldoorlog_Luchtoorlog_Een_Franse_zeppelin%2C_Frans_luchtschip_wordt_door_een_Duits%2C_SFA022802327.jpg/960px-Eerste_Wereldoorlog_Luchtoorlog_Een_Franse_zeppelin%2C_Frans_luchtschip_wordt_door_een_Duits%2C_SFA022802327.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: da467ec707371529ded7b9bddca2485c4ba47b64db064ee4ff9d537950789994
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   来源为荷兰 Spaarnestad 图片收藏，公有领域。看这张照片先注意两机的高度差与姿态：飞机在飞艇附近的机动位置，说明拍摄发生在交战中或战后很近的距离——这类影像的诞生本身就需要运气，因为拍摄者也可能在攻击之下；画面里的烟迹或弹着点是判断交战状态的线索。
 ---
 
-![Eerste Wereldoorlog Luchtoorlog Een Fr](https://20century.chenhua.net/photos/1910s/auto-cd92d782-a7d03b22.jpg)
+![Eerste Wereldoorlog Luchtoorlog Een Fr](https://photo20c.chenhua.net/photos/1910s/auto-cd92d782-a7d03b22.jpg)
 
 一张约 1915 年的照片：第一次世界大战空战——一艘法国齐柏林飞艇遭德国飞机攻击。记录未署作者，出自荷兰 Spaarnestad 图片社收藏（编号 SFA022802327），经维基共享资源开放，公有领域。
 

@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-b866fc6b-b98ca43f.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-b866fc6b-b98ca43f.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.5.15/2024.5.15_web.jpg
 image_sha256: 4de531bd6ad5d820143d5e1ddf46ec1e7192fb8c8f4c95ae984aeeb0d71119de
 image_width: 900
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找湖面与山脊的交界：倒影在哪里、岸线如何弯曲；再看湖的开阔感——高山湖泊的照片，天空与水的比例往往决定它的表情。
 ---
 
-![Hyree Lake. South End of the Lake](https://19century.chenhua.net/photos/1860s/cle-b866fc6b-b98ca43f.jpg)
+![Hyree Lake. South End of the Lake](https://photo19c.chenhua.net/photos/1860s/cle-b866fc6b-b98ca43f.jpg)
 
 一帧摄于 1863 至 1870 年间的喜马拉雅 湖泊照片：《Hyree 湖。湖的南端》（Hyree Lake. South End of the Lake）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.15，以 CC0 开放。
 

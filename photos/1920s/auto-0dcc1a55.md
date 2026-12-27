@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-0dcc1a55-b1b9f57a.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-0dcc1a55-b1b9f57a.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Crowds_gathering_outside_New_York_Stock_Exchange.jpg/960px-Crowds_gathering_outside_New_York_Stock_Exchange.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: da99c86f6098606b187127909df4251753d2e4589135a973eb44ccde34887192
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   来源为维基共享资源，公有领域。看这张照片先注意人群的密度与朝向：聚集在交易所外的人群，身体语言里全是等待与不安——照片拍的是恐慌的边缘时刻，真正的崩溃还在后面，这种『将崩未崩』的张力是它的历史价值；注意衣着与天气，那是秋天的华尔街。
 ---
 
-![Crowds gathering outside New York Stoc](https://20century.chenhua.net/photos/1920s/auto-0dcc1a55-b1b9f57a.jpg)
+![Crowds gathering outside New York Stoc](https://photo20c.chenhua.net/photos/1920s/auto-0dcc1a55-b1b9f57a.jpg)
 
 一张 1929 年 10 月 24 日的新闻照片：纽约华尔街证券区聚集的人群。记录署名美联社（Associated Press），经维基共享资源开放，公有领域；源站著录：1929 年 10 月 24 日（黑色星期四）因市场交易量激增，华尔街区出现恐慌人群。
 

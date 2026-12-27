@@ -72,7 +72,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/objects/1950s/auto-5b6c13e5-d2e83e92.jpg
+image: https://photo20c.chenhua.net/objects/1950s/auto-5b6c13e5-d2e83e92.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Romania_1957_MI_1677%2C_1679_stamp_triptych_%28Launching_of_Artificial_Satellite_by_Russia._Sputnik_1_and_Earth._Label._Sputniks_1_and_2_circling_globe%29_1200dpi.jpg/960px-Romania_1957_MI_1677%2C_1679_stamp_triptych_%28Launching_of_Artificial_Satellite_by_Russia._Sputnik_1_and_Earth._Label._Sputniks_1_and_2_circling_globe%29_1200dpi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: ec01d9b6b5332cc112f8c2e4a5834443c9471221ea41ad518ab90e45d4306d43
 image_width: 960
@@ -88,7 +88,7 @@ note: |-
   补充：票面含史普尼克一号与地球、卫星绕地图样；观看时先找票面图案，再看邮票排列。
 ---
 
-![Romania 1957 MI 1677, 1679 stamp tript](https://20century.chenhua.net/objects/1950s/auto-5b6c13e5-d2e83e92.jpg)
+![Romania 1957 MI 1677, 1679 stamp tript](https://photo20c.chenhua.net/objects/1950s/auto-5b6c13e5-d2e83e92.jpg)
 
 一组 1957 年罗马尼亚邮票的三联扫描：编号 MI 1677 与 1679，主题是苏联发射人造卫星——画面含史普尼克一号与地球、卫星绕地运行的图样。源站著录设计者为罗马尼亚邮政的两位设计师 Ion Dumitrana 与 Dimitrie Știubei；扫描由藏家 Matsievsky 以 1200dpi 完成，经维基共享资源开放，公有领域。
 

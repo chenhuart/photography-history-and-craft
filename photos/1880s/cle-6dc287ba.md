@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1880s/cle-6dc287ba-d182afae.jpg
+image: https://photo19c.chenhua.net/photos/1880s/cle-6dc287ba-d182afae.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2016.266.3/2016.266.3_web.jpg
 image_sha256: 480fb604b9630836b6b65576f686892c65b7e5a81b55ea1e720591cf404d7793
 image_width: 900
@@ -70,7 +70,7 @@ note: |-
   达夫林伯爵 1884 至 1888 年任印度副总督，这张合影记录的正是他任内与评议会成员的官方场合，与同年西姆拉随行影像构成同一政治脉络的档案。Deen Dayal 承接这类高层官方记录，说明其工作室已进入殖民权力的影像核心——能拍总督与评议会，本身就是一种资格认证。看这张照片先找位次：合影里的座位与站序是殖民地权力结构的直译——谁挨着副总督，谁就靠近决策中心；位次表比任何公文都更直观。位次表比任何公文都更直观——权力结构在合影里一目了然。能拍总督与评议会，本身就是摄影师工作室的资格认证。
 ---
 
-![Lord Dufferin and the Supreme Council of Government of India](https://19century.chenhua.net/photos/1880s/cle-6dc287ba-d182afae.jpg)
+![Lord Dufferin and the Supreme Council of Government of India](https://photo19c.chenhua.net/photos/1880s/cle-6dc287ba-d182afae.jpg)
 
 一张 1887 年的纪实照片「Lord Dufferin and the Supreme Council of Government of India」：达夫林伯爵（Lord Dufferin）与印度政府最高评议会（Supreme Council of Government of India）的合影。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2016.266.3），CC0 开放。
 

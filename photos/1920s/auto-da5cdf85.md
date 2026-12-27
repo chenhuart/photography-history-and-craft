@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-da5cdf85-98885673.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-da5cdf85-98885673.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Crowds_gathering_outside_New_York_Stock_Exchange_%284%29.jpg/960px-Crowds_gathering_outside_New_York_Stock_Exchange_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 290b7b2e84fea19965d56245eb64626c9ee74ed97acf87fa12941b59415b7c87
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这张照片先看人群与交易所立面的距离——围观者站得越近，市场离生活就越近；这张照片记录的是那个秋天恐慌的延续态：暴跌之后，人群为何还不散。
 ---
 
-![Crowds gathering outside New York Stoc](https://20century.chenhua.net/photos/1920s/auto-da5cdf85-98885673.jpg)
+![Crowds gathering outside New York Stoc](https://photo20c.chenhua.net/photos/1920s/auto-da5cdf85-98885673.jpg)
 
 一张 1929 年 10 月的新闻照片：纽约华尔街，人群在纽约证券交易所外聚集。美联社记录：股灾后的华尔街街头，人群持续聚集。影像经维基共享资源开放，公有领域。
 

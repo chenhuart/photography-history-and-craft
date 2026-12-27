@@ -69,7 +69,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1870s/auto-b7a2d9d2-a24bf902.jpg
+image: https://photo19c.chenhua.net/photos/1870s/auto-b7a2d9d2-a24bf902.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Hoofdgebouw_van_het_tempelcomplex_van_Wat_Pra_Keo_%28Tempel_van_de_Smaragdgroene_Boeddha%29_in_Bangkok%2C_RP-F-F01197-AC.jpg/960px-Hoofdgebouw_van_het_tempelcomplex_van_Wat_Pra_Keo_%28Tempel_van_de_Smaragdgroene_Boeddha%29_in_Bangkok%2C_RP-F-F01197-AC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 4b90cae059dddf0f428737450f3dd4727a9b60e58a63e5459c095b6b6fe6c16c
 image_width: 960
@@ -89,7 +89,7 @@ note: |-
   看这张照片先找主殿的屋顶与山墙：泰式寺庙的多层屋顶与装饰；再看殿前空间——朝拜路线与庭院布局，是读寺庙空间的基本入口。
 ---
 
-![Hoofdgebouw van het tempelcomplex van Wat Pra Keo (Tempel van de Smaragdgroene Boeddha) in Bangkok, RP-F-F01197-AC](https://19century.chenhua.net/photos/1870s/auto-b7a2d9d2-a24bf902.jpg)
+![Hoofdgebouw van het tempelcomplex van Wat Pra Keo (Tempel van de Smaragdgroene Boeddha) in Bangkok, RP-F-F01197-AC](https://photo19c.chenhua.net/photos/1870s/auto-b7a2d9d2-a24bf902.jpg)
 
 一张 1870 年的东南亚纪实照片：曼谷玉佛寺（Wat Pra Keo，翡翠佛寺）建筑群的主殿。记录出自荷兰国家博物馆（编号 RP-F-F01197-AC），属「东南亚旅行 50 帧」相册，压印标记为 G.R. Lambert 新加坡，以 CC0 开放。
 

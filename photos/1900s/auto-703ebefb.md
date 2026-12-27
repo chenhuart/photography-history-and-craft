@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-703ebefb-91607a1b.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-703ebefb-91607a1b.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Herd_of_cattle_grazing_on_the_Santa_Margarita_Ranch%2C_San_Diego_County_%28CHS-2360%29.jpg/960px-Herd_of_cattle_grazing_on_the_Santa_Margarita_Ranch%2C_San_Diego_County_%28CHS-2360%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 27cbab52aca4ee2169ff5a602fe968767ac2ab3699b43ebfb9c337c34a1bb2ec
 image_width: 960
@@ -90,7 +90,7 @@ note: |-
   看这张照片先找牛仔与牛群的空间关系，再看背景山丘与远处建筑——一张照片里的牧场经济，其实只需要这三样东西：人、牲畜、可抵达的市场。
 ---
 
-![Herd of cattle grazing on the Santa Ma](https://20century.chenhua.net/photos/1900s/auto-703ebefb-91607a1b.jpg)
+![Herd of cattle grazing on the Santa Ma](https://photo20c.chenhua.net/photos/1900s/auto-703ebefb-91607a1b.jpg)
 
 一张约 1900 年摄于美国加利福尼亚州的照片：圣迭戈县圣玛格丽塔牧场（Santa Margarita Ranch）上，一名牛仔照看一群在开阔草地上吃草的牛，远处左侧可见牧场建筑，背景是低矮的山丘。记录作者不详（源站未著录），编号 CHS-2360，经维基共享资源开放，公有领域。
 

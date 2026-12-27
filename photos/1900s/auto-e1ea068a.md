@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-e1ea068a-1f6b41bb.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-e1ea068a-1f6b41bb.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Fire_damage_after_San_Francisco_earthquake_1906.jpg/960px-Fire_damage_after_San_Francisco_earthquake_1906.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: dd0111f62eb85f4e084dca9b64ec24b863af8972564df74dfae9fc8f36a000f9
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张照片先找火光的方位：从马林县看旧金山，烟柱的位置对应城市不同街区的燃烧状态；再看金门大桥的缺席——它 1937 年才建成，1906 年的金门海峡只有渡轮。
 ---
 
-![Fire damage after San Francisco earthq](https://20century.chenhua.net/photos/1900s/auto-e1ea068a-1f6b41bb.jpg)
+![Fire damage after San Francisco earthq](https://photo20c.chenhua.net/photos/1900s/auto-e1ea068a-1f6b41bb.jpg)
 
 一张 1906 年的纪实照片：旧金山大地震后的火灾景象。记录署名 George R. Lawrence，来源维基共享资源，公有领域；源站著录注明：1906 年大地震后的旧金山大火，从加州马林县（Marin County）一侧的金门公园方向望去，影像经美国地质调查局（USGS）保存。
 

@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://20century.chenhua.net/photos/1910s/1918-influenza-ward-a298c76a.jpg
+image: https://photo20c.chenhua.net/photos/1910s/1918-influenza-ward-a298c76a.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Treating_an_Influenza_patient_at_Navl_Hospital_New_Orleans%2C_1918.jpg/960px-Treating_an_Influenza_patient_at_Navl_Hospital_New_Orleans%2C_1918.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 16cc9f6886eb69753b83404d367f785242ced9655f079c75f3c73b289d82fd69
 image_width: 960
@@ -75,6 +75,6 @@ note: |-
   一张 1918 年拍摄的纪实照片：新奥尔良海军医院的一间流感病房，一名患者正在接受治疗。作者为美国海军医务部门，来源为维基共享资源，公有领域。1918 年春，第一次世界大战仍在进行，流感大流行在美国军事营地与港口城市同时暴发，新奥尔良作为海军重镇成为重灾区之一；这张照片由海军医务系统拍摄，记录的是病房中的一次日常照护。那场大流行后来被写成几百万人的数字，可镜头里只剩一张床、一个俯身照顾患者的人，和一块不知是谁挂起的布帘。这类照片多为银盐印相或玻璃干版拍摄，画面朴素、没有布置，是当时医院记录的常见形态。维基共享资源上的这张照片属于公有领域，可以自由下载与再利用。看这张照片先观察画面中床与人物的位置关系，再找布帘、墙面等环境细节——那是当时医院的标准配置，也是历史最沉的部分藏身的地方。
 ---
 
-![1918 年，一间流感病房](https://20century.chenhua.net/photos/1910s/1918-influenza-ward-a298c76a.jpg)
+![1918 年，一间流感病房](https://photo20c.chenhua.net/photos/1910s/1918-influenza-ward-a298c76a.jpg)
 
 一张 1918 年拍摄的纪实照片：新奥尔良海军医院的一间流感病房，一名患者正在接受治疗。作者为美国海军医务部门，来源为维基共享资源，公有领域。1918 年春，第一次世界大战仍在进行，流感大流行在美国军事营地与港口城市同时暴发，新奥尔良作为海军重镇成为重灾区之一；这张照片由海军医务系统拍摄，记录的是病房中的一次日常照护。那场大流行后来被写成几百万人的数字，可镜头里只剩一张床、一个俯身照顾患者的人，和一块不知是谁挂起的布帘。这类照片多为银盐印相或玻璃干版拍摄，画面朴素、没有布置，是当时医院记录的常见形态。维基共享资源上的这张照片属于公有领域，可以自由下载与再利用。看这张照片先观察画面中床与人物的位置关系，再找布帘、墙面等环境细节——那是当时医院的标准配置，也是历史最沉的部分藏身的地方。

@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1850s/auto-ecd9ef45-3bc43dd6.jpg
+image: https://photo19c.chenhua.net/photos/1850s/auto-ecd9ef45-3bc43dd6.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Basis_van_Shwedagon_stoepa_in_Yangon_Rangoon-Shway-Dagon_Pagoda-Part_of_Base_%28titel_op_object%29%2C_RP-F-F02367.jpg/960px-Basis_van_Shwedagon_stoepa_in_Yangon_Rangoon-Shway-Dagon_Pagoda-Part_of_Base_%28titel_op_object%29%2C_RP-F-F02367.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 8ccd0ef0901fcdb16a7f628f6fcbc9d5674f3f51d125eef4d053fbaacbd9aaf6
 image_width: 960
@@ -88,7 +88,7 @@ note: |-
   看这张照片先看基座的体量与金箔的质感：一张照片拍的是「底座」，但大金塔的完整形象在它之上——这张局部照提醒我们，19 世纪的镜头更爱拍「可进入的部分」，而不是全貌。
 ---
 
-![Basis van Shwedagon stoepa in Yangon R](https://19century.chenhua.net/photos/1850s/auto-ecd9ef45-3bc43dd6.jpg)
+![Basis van Shwedagon stoepa in Yangon R](https://photo19c.chenhua.net/photos/1850s/auto-ecd9ef45-3bc43dd6.jpg)
 
 一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名「Basis van Shwedagon stoepa in Yangon」——仰光大金塔（Shwedagon）基座局部。作者不详，拍摄地点未著录，荷兰国家博物馆藏（编号 RP-F-F02367），经维基共享资源开放，CC0 1.0；载体为蛋白印相，纸与卡纸装裱。
 

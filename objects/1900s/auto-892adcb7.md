@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/objects/1900s/auto-892adcb7-c427157b.jpg
+image: https://photo20c.chenhua.net/objects/1900s/auto-892adcb7-c427157b.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Glaspalast_M%C3%BCnchen_1900_027.jpg/960px-Glaspalast_M%C3%BCnchen_1900_027.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 39c34cf8eb6cf3eae4a9ad592d5421ff0240e6f2e477536135be9ac404841ef4
 image_width: 960
@@ -77,7 +77,7 @@ note: |-
   玻璃宫（Glaspalast）是慕尼黑最大的展览场馆，年度展是德国艺术界的年度大事；官方图录逐件著录展品，是展览史的第一手档案。这一页的题材耐人寻味：一位在阿姆斯特丹犹太区卖黄瓜的商贩被收进慕尼黑大展的图录——都市小贩进入学院视野，是 19 世纪末欧洲绘画的常见题材，也是「他者视角」的记录方式。看这页先读图注：黄瓜贩的身份、地点、职业都被一行德文钉死，而画面里的形象，是被那个年代的慕尼黑视线翻译过的。
 ---
 
-![Glaspalast München 1900 027](https://20century.chenhua.net/objects/1900s/auto-892adcb7-c427157b.jpg)
+![Glaspalast München 1900 027](https://photo20c.chenhua.net/objects/1900s/auto-892adcb7-c427157b.jpg)
 
 一页 1900 年的印刷图录：慕尼黑年度展览（在王家玻璃宫举办）官方图录中的一页，图注为德语「阿姆斯特丹犹太区的黄瓜贩」；图录由慕尼黑艺术者合作社出版，1900 年 6 月 23 日第 2 版。记录署名马克斯·斯特恩，经维基共享资源开放，公有领域。
 

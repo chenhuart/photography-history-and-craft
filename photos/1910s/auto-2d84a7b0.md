@@ -69,7 +69,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-2d84a7b0-1f63d00d.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-2d84a7b0-1f63d00d.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Demonstration_at_the_Red_Cross_Emergency_Ambulance_Station_in_Washington%2C_D.C.%2C_during_the_influenza_pandemic_of_1918_LCCN2016844533_%28cropped%29.jpg/960px-Demonstration_at_the_Red_Cross_Emergency_Ambulance_Station_in_Washington%2C_D.C.%2C_during_the_influenza_pandemic_of_1918_LCCN2016844533_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 69a5923f0a5378f76a214f515c180d5885273e5d1858cfc73d686335caeb57f8
 image_width: 960
@@ -83,6 +83,6 @@ note: |-
   一张 1918 年拍摄的纪实照片，为国会图书馆藏版的裁剪图：华盛顿特区红十字会急救救护车站点在流感大流行期间的一次演示，玻璃干版底片，尺寸 4×5 英寸或更小。作者为国家照片公司，来源为美国国会图书馆，编号 LCCN2016844533，经维基共享资源开放，公有领域。这张裁剪版与全幅照片出自同一底片，裁剪改变了画面重心，让观者的注意力集中在演示的主体上——这是图像流通中的常见操作：同一底片可以被裁成不同版本，用于不同的版面与用途。1918 年流感大流行期间，红十字会救护站是培训与演练的中心，这类照片记录了救护动作的标准化过程。看这张裁剪版先注意画面边缘的切割方式——裁掉了什么、保留了什么，那是图像被重新编辑的痕迹，也是理解这张照片流传史的一层。
 ---
 
-![Demonstration at the Red Cross Emergen](https://20century.chenhua.net/photos/1910s/auto-2d84a7b0-1f63d00d.jpg)
+![Demonstration at the Red Cross Emergen](https://photo20c.chenhua.net/photos/1910s/auto-2d84a7b0-1f63d00d.jpg)
 
 一张 1918 年拍摄的纪实照片，为国会图书馆藏版的裁剪图：华盛顿特区红十字会急救救护车站点在流感大流行期间的一次演示，玻璃干版底片，尺寸 4×5 英寸或更小。作者为国家照片公司，来源为美国国会图书馆，编号 LCCN2016844533，经维基共享资源开放，公有领域。这张裁剪版与全幅照片出自同一底片，裁剪改变了画面重心，让观者的注意力集中在演示的主体上——这是图像流通中的常见操作：同一底片可以被裁成不同版本，用于不同的版面与用途。1918 年流感大流行期间，红十字会救护站是培训与演练的中心，这类照片记录了救护动作的标准化过程。看这张裁剪版先注意画面边缘的切割方式——裁掉了什么、保留了什么，那是图像被重新编辑的痕迹，也是理解这张照片流传史的一层。

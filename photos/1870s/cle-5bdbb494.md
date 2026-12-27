@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-5bdbb494-97e65135.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-5bdbb494-97e65135.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.6.i/2024.6.i_web.jpg
 image_sha256: 8af5c838c02bf8cdfb69a1f82c9701b5a315e0ae17ec50f606de7c3cfee7267a
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先读坡面：山体的植被、岩层与山径如何分布——坡面影像的看点是「可通行性」：哪一段可以走人马、哪一段只剩岩壁；再看山径上有没有人的痕迹，那是画面里唯一的活动线索。
 ---
 
-![Khyber Side of Sarkai Hill](https://19century.chenhua.net/photos/1870s/cle-5bdbb494-97e65135.jpg)
+![Khyber Side of Sarkai Hill](https://photo19c.chenhua.net/photos/1870s/cle-5bdbb494-97e65135.jpg)
 
 一张 1878–80 年间的蛋白印相照片：「Khyber Side of Sarkai Hill」——萨尔凯山的开伯尔一侧。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号 2024.6.i，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 

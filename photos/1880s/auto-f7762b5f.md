@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1880s/auto-f7762b5f-23896a3a.jpg
+image: https://photo19c.chenhua.net/photos/1880s/auto-f7762b5f-23896a3a.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Lavanderas%2C_Mexico_City%2C_ca._1900.jpg/960px-Lavanderas%2C_Mexico_City%2C_ca._1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 9979e24c1c7607376bbd8f32b0159a04fe900e6cfd16675bf92a378b44b3f5f0
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这幅图先看人物的姿态与器皿，再看 Photochrom 的色层——彩色印刷让纪实照片第一次「有了颜色」。Photochrom 的分色制版工艺，让纪实照片第一次「有了颜色」。
 ---
 
-![Lavanderas, Mexico City, ca. 1900](https://19century.chenhua.net/photos/1880s/auto-f7762b5f-23896a3a.jpg)
+![Lavanderas, Mexico City, ca. 1900](https://photo19c.chenhua.net/photos/1880s/auto-f7762b5f-23896a3a.jpg)
 
 一幅彩色石印（Photochrom）印刷品：《Lavanderas, Mexico City》（墨西哥城的洗衣妇），记录署名威廉·亨利·杰克逊（William Henry Jackson），出自美国国会图书馆版画与摄影部，数字编号 cph.3g07193；来源维基共享资源，公有领域。
 

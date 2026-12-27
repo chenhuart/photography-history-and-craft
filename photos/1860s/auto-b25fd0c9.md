@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1860s/auto-b25fd0c9-fa8306f4.jpg
+image: https://photo19c.chenhua.net/photos/1860s/auto-b25fd0c9-fa8306f4.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Disfranchised%21_Melbourne_Punch_comic_1866.jpg/960px-Disfranchised%21_Melbourne_Punch_comic_1866.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 5838d58ffb700f6061bec4b25ad56cae1d6b0453a33b5d6bafa014aca90311ae
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   补充：画面为被剥夺选举权漫画，人物与文字构成主体；观看时先找漫画人物，再看标题文字。
 ---
 
-![Disfranchised! Melbourne Punch comic 1](https://19century.chenhua.net/photos/1860s/auto-b25fd0c9-fa8306f4.jpg)
+![Disfranchised! Melbourne Punch comic 1](https://photo19c.chenhua.net/photos/1860s/auto-b25fd0c9-fa8306f4.jpg)
 
 一帧 1866 年 2 月 1 日的漫画影像：《被剥夺选举权！》（Disfranchised!），出自墨尔本《Punch》漫画杂志。记录署名 Melbourne Punch（维多利亚州 1855–1900 年刊），经维基共享资源开放，公有领域，藏维多利亚州立图书馆报纸馆藏。
 

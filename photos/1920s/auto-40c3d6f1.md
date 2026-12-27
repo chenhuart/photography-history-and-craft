@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-40c3d6f1-6b153d02.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-40c3d6f1-6b153d02.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Mrs._Phoebe_Apperson_Hearst%27s_home%2C_Pleasanton%2C_Cal.-_dining_room_with_table_setting_for_four_LCCN2004677152.jpg/960px-Mrs._Phoebe_Apperson_Hearst%27s_home%2C_Pleasanton%2C_Cal.-_dining_room_with_table_setting_for_four_LCCN2004677152.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: a8466a49fdb084f0c342a63034bddc4bb582eca23432fbc3b42792e74f6abd03
 image_width: 960
@@ -86,7 +86,7 @@ note: |-
   来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先注意餐桌布置与室内装饰：餐具的规整、织物的质感与窗外的光线，说明照片的记录目的是呈现宅邸的体面——一张餐厅照，就是一份生活方式的说明书；注意家具的风格混搭，那是加州牧场贵族的趣味。
 ---
 
-![Mrs. Phoebe Apperson Hearst's home, Pl](https://20century.chenhua.net/photos/1920s/auto-40c3d6f1-6b153d02.jpg)
+![Mrs. Phoebe Apperson Hearst's home, Pl](https://photo20c.chenhua.net/photos/1920s/auto-40c3d6f1-6b153d02.jpg)
 
 一张约 1920 年的照片：加州普莱森顿 Phoebe Apperson Hearst 夫人宅邸的餐厅，四人餐桌布置。记录署名 Frances Benjamin Johnston（1864–1952，美国纪实与肖像摄影先驱），藏美国国会图书馆（编号 LCCN2004677152），公有领域。
 

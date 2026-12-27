@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-f05a48e7-b074b645.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-f05a48e7-b074b645.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Kotkan_satama_1930.jpg/960px-Kotkan_satama_1930.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 8e87ad7231270a4988fa64b35fb502dc819cd751356960a174fe55e59b05f732
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   看这张照片先找码头与船只的关系——港口的功能布局；一张照片里的港口，是芬兰湾南岸的经济窗口，档案网站的存在让地方影像有了系统归宿。
 ---
 
-![Kotkan satama 1930](https://20century.chenhua.net/photos/1930s/auto-f05a48e7-b074b645.jpg)
+![Kotkan satama 1930](https://photo20c.chenhua.net/photos/1930s/auto-f05a48e7-b074b645.jpg)
 
 一张约 1930–1940 年代的芬兰纪实照片：科特卡港（Kotkan satama）。影像出自 vaunut.org 车辆与交通档案网站流通，源站未详署名，约 1930–1940 年代。经维基共享资源开放，公有领域。
 

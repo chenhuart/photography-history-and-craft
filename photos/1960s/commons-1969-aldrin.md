@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://20century.chenhua.net/photos/1960s/commons-1969-aldrin-ba21857c.jpg
+image: https://photo20c.chenhua.net/photos/1960s/commons-1969-aldrin-ba21857c.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Aldrin_Apollo_11.jpg/960px-Aldrin_Apollo_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 43f60ff87400fa7c267590bea082f870f26238266349b2c70c0c84626ed9f1c1
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   补充：画面中镀金面罩反射出举相机的人影，月面灰土与登月舱支腿可见；帧出自维基共享资源档案影像。
 ---
 
-![面罩里映着拍照的人](https://20century.chenhua.net/photos/1960s/commons-1969-aldrin-ba21857c.jpg)
+![面罩里映着拍照的人](https://photo20c.chenhua.net/photos/1960s/commons-1969-aldrin-ba21857c.jpg)
 
 一帧 1969 年 7 月的航天影像：阿波罗 11 号登月期间，登月舱飞行员巴兹·奥尔德林在月球表面行走，位置靠近「鹰」号登月舱的支腿。记录署名尼尔·阿姆斯特朗——照片由他拍摄，来源维基共享资源，公有领域。
 

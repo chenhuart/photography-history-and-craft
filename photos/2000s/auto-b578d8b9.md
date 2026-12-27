@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://21century.chenhua.net/photos/2000s/auto-b578d8b9-9c9e3337.jpg
+image: https://photo21c.chenhua.net/photos/2000s/auto-b578d8b9-9c9e3337.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/STS120LaunchHiRes-edit1.jpg/960px-STS120LaunchHiRes-edit1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 2c5ead6bc171a298063c262f3008baf74a3c46bd7e975ad94d2ec20973936933
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   看这帧影像先找发射台的烟 cloud 与机身的角度：修正倾斜后，画面稳了——但稳的是构图，不是推力。
 ---
 
-![STS120LaunchHiRes-edit1](https://21century.chenhua.net/photos/2000s/auto-b578d8b9-9c9e3337.jpg)
+![STS120LaunchHiRes-edit1](https://photo21c.chenhua.net/photos/2000s/auto-b578d8b9-9c9e3337.jpg)
 
 一帧 2007 年的航天影像：「发现号」航天飞机与 STS-120 七人乘组升空，前往国际空间站交会，源站著录写明发射于肯尼迪航天中心 39A 发射台，东部夏令时间 11 时 38 分 19 秒，记录署名 NASA；此版本经维基共享资源用户 jjron 修正倾斜，公有领域。
 

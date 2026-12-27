@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-2bb4bafd-1aa298c5.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-2bb4bafd-1aa298c5.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/9/91/Avro_Tudor_-_The_Berlin_Airlift_1948_-_1949_HU98417.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: 25b47291deb7c11fe5181da2918bd25fc6fc96f8dbc6d40e6d13edd03f344313
 image_width: 800
@@ -82,7 +82,7 @@ note: |-
   看这张照片先认两架飞机：都铎的椭圆机身与 Halifax 的双发布局——一家航空公司的机队，就这样被战争征成了补给线。
 ---
 
-![Avro Tudor - The Berlin Airlift 1948 -](https://20century.chenhua.net/photos/1940s/auto-2bb4bafd-1aa298c5.jpg)
+![Avro Tudor - The Berlin Airlift 1948 -](https://photo20c.chenhua.net/photos/1940s/auto-2bb4bafd-1aa298c5.jpg)
 
 一张 1948 年的柏林空运纪实照片：一架民航注册的 Avro Tudor C5 型运输机 G-AKBZ「Star Falcon」，属英国南美航空公司（BSAA），在温斯多夫机场；背景中还可见鹰航空公司的 Handley Page Halifax 运输机 G-ALEF「Red Eagle」。记录作者不详（源站未著录），影像属帝国战争博物馆馆藏（编号 HU 98417），经维基共享资源开放，公有领域。
 

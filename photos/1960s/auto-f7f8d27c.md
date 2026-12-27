@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1960s/auto-f7f8d27c-9f302524.jpg
+image: https://photo20c.chenhua.net/photos/1960s/auto-f7f8d27c-9f302524.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/1960s_Maranello_making_cars.jpg/960px-1960s_Maranello_making_cars.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 455c656d98df9ed28455d76acfa8a5969dc1cba7484702ce31bbc599afabcc8f
 image_width: 960
@@ -76,7 +76,7 @@ note: |-
   补充：画面中车间天窗采光，工位与流水线排布清晰，工人在各工位作业；帧出自维基共享资源档案影像。
 ---
 
-![1960s Maranello making cars](https://20century.chenhua.net/photos/1960s/auto-f7f8d27c-9f302524.jpg)
+![1960s Maranello making cars](https://photo20c.chenhua.net/photos/1960s/auto-f7f8d27c-9f302524.jpg)
 
 一张 1960 年的纪实照片，源站著录只有一句「1960s Maranello making cars」：拍的是意大利马拉内罗的法拉利工厂，六十年代初的生产景象。记录未署作者，来源维基共享资源，公有领域。
 

@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1880s/cle-9acb554d-f4aab226.jpg
+image: https://photo19c.chenhua.net/photos/1880s/cle-9acb554d-f4aab226.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2023.121.8.2/2023.121.8.2_web.jpg
 image_sha256: e031c64f2a4373e54745f267815b4bcd0ec3244320c1412214a5880e31437979
 image_width: 900
@@ -70,7 +70,7 @@ note: |-
   象兵队的军官与士兵影像在 Deen Dayal 的占西相册中成组出现：军官帧、士兵帧、行军帧各有分工，构成对这支特殊部队的完整记录，构成对这支特殊部队的完整记录，构成对这支特殊部队的完整记录——一支部队的影像档案，按等级与场合分格拍摄；19 世纪英属印度以大象驮运重炮的编制早已没落，这类影像因此是军事史的活化石。19 世纪英属印度以大象驮运重炮的编制早已没落，这类影像因此是军事史的活化石。看这张照片先比较军官帧与同页士兵帧的差异：排场、队列与姿态的等级感，在这组影像里格外分明——等级不是写在制服上，而是写在站位上。
 ---
 
-![Officers of Elephant Battery, Jhansi (recto)](https://19century.chenhua.net/photos/1880s/cle-9acb554d-f4aab226.jpg)
+![Officers of Elephant Battery, Jhansi (recto)](https://photo19c.chenhua.net/photos/1880s/cle-9acb554d-f4aab226.jpg)
 
 一张约 1882 至 1887 年间的纪实照片：占西象兵队军官合影，位于相片正面。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.8.2），CC0 开放。
 

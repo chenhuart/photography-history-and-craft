@@ -69,7 +69,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-dd42e382-22d6aa9c.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-dd42e382-22d6aa9c.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/2/26/Loading_logs_at_Hall_and_Bishop_Logging_Co_camp%2C_Gettysburg%2C_Washington%2C_ca_1900_%28INDOCC_249%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: 94d694b97e64907e8f149ed1ea8589c5f977a3223dcb97d2b06f026198149822
 image_width: 767
@@ -90,7 +90,7 @@ note: |-
   看这张照片先量原木与人的比例——树的尺度就是这场开发运动的尺度；再找铁路与蒸汽机车：伐木营地的血液是轨道。
 ---
 
-![Loading logs at Hall and Bishop Loggin](https://20century.chenhua.net/photos/1900s/auto-dd42e382-22d6aa9c.jpg)
+![Loading logs at Hall and Bishop Loggin](https://photo20c.chenhua.net/photos/1900s/auto-dd42e382-22d6aa9c.jpg)
 
 一张约 1900 年的纪实照片：华盛顿州盖恩斯堡（Gettysburg, Clallam County）Hall and Bishop 伐木公司的营地装原木场景。记录署名 Axtell，来源维基共享资源，公有领域；源站著录注明照片上的图注文字：「Loading logs, Hall and Bishop camp, Gettysburg, Clallam Co., Wn. No. 106 Axtell Photo」，并标注主题词：伐木、木材工业、铁路、蒸汽机车。
 

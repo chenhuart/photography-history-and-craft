@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-68bf8b96-f208a47d.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-68bf8b96-f208a47d.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Amundsen%27s_expedition_at_the_South_Pole_-_LOC_3c01002u.jpg/960px-Amundsen%27s_expedition_at_the_South_Pole_-_LOC_3c01002u.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 608bd5862d4b87977402ffafa13697d062ffef2c57e6c283a803368b7567d106
 image_width: 960
@@ -78,6 +78,6 @@ note: |-
   一张约 1912 年拍摄的纪实照片：阿蒙森探险队的狗——菲克斯与拉塞辛，据著录是阿蒙森最喜欢的两只雪橇犬。来源为美国国会图书馆，编号 cph.3c01002，经维基共享资源开放，公有领域。阿蒙森远征队以狗拉雪橇与滑雪战术著称，这套后勤系统正是他在南极点竞赛中取胜的关键；雪橇犬的挑选与训练是远征准备的核心环节，这张照片记录的正是其中两只被点名的狗。这类照片多为银盐印相，属于远征队记录的常见形态——动物与人物并置，背景是极地营地。看这张照片先找两只狗的形态与姿态，再看背景中的营地设施与雪橇痕迹——那是南极远征中人与动物合作的实物形态，也是这次远征战术体系的组成部分；被远征者记名的狗，是这套系统中被记住的个体。
 ---
 
-![Amundsen's expedition at the South Pol](https://20century.chenhua.net/photos/1910s/auto-68bf8b96-f208a47d.jpg)
+![Amundsen's expedition at the South Pol](https://photo20c.chenhua.net/photos/1910s/auto-68bf8b96-f208a47d.jpg)
 
 一张约 1912 年拍摄的纪实照片：阿蒙森探险队的狗——菲克斯与拉塞辛，据著录是阿蒙森最喜欢的两只雪橇犬。来源为美国国会图书馆，编号 cph.3c01002，经维基共享资源开放，公有领域。阿蒙森远征队以狗拉雪橇与滑雪战术著称，这套后勤系统正是他在南极点竞赛中取胜的关键；雪橇犬的挑选与训练是远征准备的核心环节，这张照片记录的正是其中两只被点名的狗。这类照片多为银盐印相，属于远征队记录的常见形态——动物与人物并置，背景是极地营地。看这张照片先找两只狗的形态与姿态，再看背景中的营地设施与雪橇痕迹——那是南极远征中人与动物合作的实物形态，也是这次远征战术体系的组成部分；被远征者记名的狗，是这套系统中被记住的个体。

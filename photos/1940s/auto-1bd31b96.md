@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-1bd31b96-9088b975.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-1bd31b96-9088b975.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Landing_Craft_Infantry_ship_%286414576%29.jpg/960px-Landing_Craft_Infantry_ship_%286414576%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 7ecf5e9c4cd797eeae4f66efd99dc2e6e43a0c21112d212241d1be014f94e3f3
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张照片先找剥蚀的痕迹：船体缺失了什么设备、搁浅的姿态如何——一艘被剥光的登陆艇，就是一堂两栖战的成本课。
 ---
 
-![Landing Craft Infantry ship (6414576)](https://20century.chenhua.net/photos/1940s/auto-1bd31b96-9088b975.jpg)
+![Landing Craft Infantry ship (6414576)](https://photo20c.chenhua.net/photos/1940s/auto-1bd31b96-9088b975.jpg)
 
 一张 1944 年的诺曼底纪实照片：步兵登陆艇 LCI-93 在 D 日登陆之后很久，仍搁浅在奥马哈海滩上，已被剥除、废弃。源站著录引 navsource.org 说明其状态；影像由美国海岸警卫队发布（编号 201105-G-G0000-1008），经维基共享资源开放，公有领域。
 

@@ -59,7 +59,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://19century.chenhua.net/photos/1880s/auto-f42bbd37-2bf8cdd6.png
+image: https://photo19c.chenhua.net/photos/1880s/auto-f42bbd37-2bf8cdd6.png
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/a8/The_Deadly_Stampede_on_the_Brooklyn_Bridge.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: 01757e7b4b027a2623e57cf5141a31c18f5d239236c1a547d3cd602bfffefdcf
 image_width: 608
@@ -79,7 +79,7 @@ note: |-
   看这幅插图先找桥面人群的姿态与构图中心——踩踏事件的核心是人群的拥挤与失控，画家的笔触多半聚焦于此；再想新闻图像的立场：事件报道的画既是记录，也是叙事，构图决定读者如何「在场」。构图决定读者如何「在场」，这是新闻插图的叙事力量。
 ---
 
-![The Deadly Stampede on the Brooklyn Bridge](https://19century.chenhua.net/photos/1880s/auto-f42bbd37-2bf8cdd6.png)
+![The Deadly Stampede on the Brooklyn Bridge](https://photo19c.chenhua.net/photos/1880s/auto-f42bbd37-2bf8cdd6.png)
 
 一幅 1883 年的木刻插图：《The Deadly Stampede on the Brooklyn Bridge》（布鲁克林大桥上的致命踩踏），刊于《Frank Leslie Illustrated Newspaper》，纽约；来源维基共享资源，公有领域。
 

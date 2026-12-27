@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-15d67eef-7796993a.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-15d67eef-7796993a.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2019.53/2019.53_web.jpg
 image_sha256: 3676e4abc90d8507b385daca76ca0e60d5627a89c26f5974ef7700f783897df6
 image_width: 689
@@ -72,7 +72,7 @@ note: |-
   看这张照片先读人群与货：劳工的姿态、搬运的工具与市场的摊位如何构成画面——Thomson 的街景从不摆拍主角，主角是劳动本身；再看背景的晨光或雾气，那决定了画面的情绪。
 ---
 
-![Covent Garden Labourers](https://19century.chenhua.net/photos/1870s/cle-15d67eef-7796993a.jpg)
+![Covent Garden Labourers](https://photo19c.chenhua.net/photos/1870s/cle-15d67eef-7796993a.jpg)
 
 一张 1877 年的纪实照片：「Covent Garden Labourers」—— Covent Garden 的劳工。记录署名 John Thomson（苏格兰，1837–1921），来源克利夫兰艺术博物馆，馆藏编号 2019.53，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
 

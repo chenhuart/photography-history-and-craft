@@ -69,7 +69,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-eecc1f49-3e8259ea.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-eecc1f49-3e8259ea.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/WORLD_WAR_1._Soon_after_the_armistice%2C_German_troops_entered_the_Province_of_Lim%2C_Bestanddeelnr_158-0831.jpg/960px-WORLD_WAR_1._Soon_after_the_armistice%2C_German_troops_entered_the_Province_of_Lim%2C_Bestanddeelnr_158-0831.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: b6f5b647a3cb575f25210c109f13f772edc3c3ec725905b5bdb122ca864023c4
 image_width: 960
@@ -89,7 +89,7 @@ note: |-
   来源为荷兰国家档案馆第一次世界大战摄影收藏，CC0 公有领域。看这张照片先注意德军与荷军的队列关系：解除武装的过程被照片记录，双方姿态的差异说明了胜利与失败在停战时刻的具象化；注意装备的堆放方式，那是军事秩序瓦解的视觉证据。
 ---
 
-![WORLD WAR 1. Soon after the armistice, German troops entered the Province of Lim, Bestanddeelnr 158-0831](https://20century.chenhua.net/photos/1910s/auto-eecc1f49-3e8259ea.jpg)
+![WORLD WAR 1. Soon after the armistice, German troops entered the Province of Lim, Bestanddeelnr 158-0831](https://photo20c.chenhua.net/photos/1910s/auto-eecc1f49-3e8259ea.jpg)
 
 一张 1918 年的纪实照片：停战协定签署后不久，德军进入林堡省（荷兰），荷兰军队解除其武装。记录出自荷兰国家档案馆（编号 158-0831），以 CC0 开放；源站著录：德方称此行动为必要之举，由荷方解除武装。
 

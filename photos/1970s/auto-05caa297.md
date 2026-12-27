@@ -67,7 +67,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1970s/auto-05caa297-2f2dca51.jpg
+image: https://photo20c.chenhua.net/photos/1970s/auto-05caa297-2f2dca51.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/TRAINING_-_APOLLO-SOYUZ_TEST_PROJECT_%28ASTP%29_%28MOSCOW%29_%28S74-25259%29.jpg/1920px-TRAINING_-_APOLLO-SOYUZ_TEST_PROJECT_%28ASTP%29_%28MOSCOW%29_%28S74-25259%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 463f9277bd7270bd4cc3b1fa92b06e5be6cd65e6855a2027c6c777739a583461
 image_width: 1600
@@ -84,7 +84,7 @@ note: |-
   补充：四人站成两排，教练器座舱盖敞开，室内照明均匀；帧出自 NASA 档案编号 S74-25259。
 ---
 
-![TRAINING - APOLLO-SOYUZ TEST PROJECT (ASTP) (MOSCOW) (S74-25259)](https://20century.chenhua.net/photos/1970s/auto-05caa297-2f2dca51.jpg)
+![TRAINING - APOLLO-SOYUZ TEST PROJECT (ASTP) (MOSCOW) (S74-25259)](https://photo20c.chenhua.net/photos/1970s/auto-05caa297-2f2dca51.jpg)
 
 一帧 1974 年 6 月的航天影像：阿波罗-联盟测试计划（ASTP）的四名乘组人员站在联盟号飞船教练器旁，摄于莫斯科附近的加加林宇航员训练中心（明星城），编号 S74-25259，NASA 作品，公有领域。源站著录列出人物：美国对接舱飞行员唐纳德·斯莱顿与苏联乘组工程师瓦列里·库巴索夫等。
 

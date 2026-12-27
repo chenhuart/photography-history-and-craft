@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1960s/auto-6e0ba20e-43a91e92.jpg
+image: https://photo20c.chenhua.net/photos/1960s/auto-6e0ba20e-43a91e92.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Mercury_capsule_mock-up_suspended_from_ship_during_water_egress_training_%28s61-03941%29.jpg/960px-Mercury_capsule_mock-up_suspended_from_ship_during_water_egress_training_%28s61-03941%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 8f05ed9b580854e738d538b7bc727be73cac67e1ab9f614145b600e2912e5ca4
 image_width: 960
@@ -88,7 +88,7 @@ note: |-
   看这张影像先看悬吊的模拟舱：舱体在水面上的位置、船的连接——一次溅落回收的保险，是从训练里的每一次悬吊开始的；模拟舱与真舱的唯一区别，是里面没有人——训练用的正是这种区别，溅落保险在训练里先走一遍，悬吊即预演。
 ---
 
-![Mercury capsule mock-up suspended from ship during water egress training (s61-03941)](https://20century.chenhua.net/photos/1960s/auto-6e0ba20e-43a91e92.jpg)
+![Mercury capsule mock-up suspended from ship during water egress training (s61-03941)](https://photo20c.chenhua.net/photos/1960s/auto-6e0ba20e-43a91e92.jpg)
 
 一张 1961 年 4 月 26 日的航天档案影像：水星飞船模拟舱在船上悬挂，用于水上离舱训练——照片拍的是执行紧急水上撤离训练的飞船：送 astronauts Grissom 与 Glenn 赴训练场的船。影像编号 S61-03941，记录署名 NASA 约翰逊航天中心，经维基共享资源开放，公有领域。
 

@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-01c605cf-16fce0ff.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-01c605cf-16fce0ff.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2021.66/2021.66_web.jpg
 image_sha256: 1ec3bc9713df4a6d82b9a64b42113031e45ce44fd3feb468c7e740fdd0f6184a
 image_width: 694
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找人物的眼神与姿态：罗西尼晚年的肖像多带疲惫与沉静——一张照片里的作曲家，他的声音早已传遍欧洲，而他的脸第一次被光留住。
 ---
 
-![Gioachino Antonio Rossini](https://19century.chenhua.net/photos/1850s/cle-01c605cf-16fce0ff.jpg)
+![Gioachino Antonio Rossini](https://photo19c.chenhua.net/photos/1850s/cle-01c605cf-16fce0ff.jpg)
 
 一张 1856 年的照片，源站题名「Gioachino Antonio Rossini」——意大利作曲家罗西尼（1792–1868）的肖像。记录署名 Nadar（法国，1820–1910）——本名加斯帕尔·费利克斯·图尔纳雄，19 世纪最知名的巴黎摄影师之一，现藏克利夫兰艺术博物馆（编号 2021.66），CC0 开放。
 

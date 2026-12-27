@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-89406fac-f65cc760.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-89406fac-f65cc760.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/1900_Interior_View_%28approximately_1900%29_-_DPLA_-_9b38df3cab7f3b9edd646a43179591c6.jpg/960px-1900_Interior_View_%28approximately_1900%29_-_DPLA_-_9b38df3cab7f3b9edd646a43179591c6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: f9cb9d63384229576c2a23b94ea55b36fb34d1c3475ed6f051399dd7d722c7ff
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   看这张照片先找吉他、谱架与书架的组合，再想「起居室」这个词——1900 年的客厅既是接待空间，也是家庭文化的舞台。
 ---
 
-![1900 Interior View (approximately 1900) - DPLA - 9b38df3cab7f3b9edd646a43179591c6](https://20century.chenhua.net/photos/1900s/auto-89406fac-f65cc760.jpg)
+![1900 Interior View (approximately 1900) - DPLA - 9b38df3cab7f3b9edd646a43179591c6](https://photo20c.chenhua.net/photos/1900s/auto-89406fac-f65cc760.jpg)
 
 一张约 1900 年的室内纪实照片：一位手持小册子的女子站在桌旁与书架边，房间里还有一把吉他、一个谱架与一把软垫扶手椅，出自美国数字公共图书馆（DPLA）联合目录，编号 9b38df3cab7f3b9edd646a43179591c6，作者不详，经维基共享资源开放，公有领域。源站著录将照片主题标注为「住宅」「起居室」。
 

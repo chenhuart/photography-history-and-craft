@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-07caef34-605a20ab.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-07caef34-605a20ab.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Four_men_and_a_woman_eating_on_the_deck_of_a_boat%2C_Changde%2C_Hunan%2C_China%2C_ca.1900-1919_%28IMP-YDS-RG008-358-0008-0039%29.jpg/960px-Four_men_and_a_woman_eating_on_the_deck_of_a_boat%2C_Changde%2C_Hunan%2C_China%2C_ca.1900-1919_%28IMP-YDS-RG008-358-0008-0039%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 3c30579895e438110565c9177148c6e63e09653b1acf68c9e8c3ca2b17fed514
 image_width: 960
@@ -88,7 +88,7 @@ note: |-
   看这张照片先注意甲板上的饭桌与船的结构：船身、船篷与人的位置——一船人的饭，就在这么一块甲板上；照片记录的是行旅最普通的一餐。 船身、船篷与人的位置——一船人的饭，就在这么一块甲板上；照片记录的是行旅最普通的一餐，也是水路社会的一个日常切片。
 ---
 
-![Four men and a woman eating on the dec](https://20century.chenhua.net/photos/1900s/auto-07caef34-605a20ab.jpg)
+![Four men and a woman eating on the dec](https://photo20c.chenhua.net/photos/1900s/auto-07caef34-605a20ab.jpg)
 
 一张约 1900 至 1919 年的纪实照片：「Four men and a woman eating on the deck of a boat, Changde, Hunan, China」——中国湖南常德，四名男子与一名女子在船上用餐。记录出自 IMP-YDS 档案（编号 RG008-358-0008-0039），经维基共享资源开放，公有领域。源站著录写明：「在一艘相当大小的 junk（中式帆船）上的用餐时间。注意船主夫人——她在甲板下的「厨房」里准备好了饭——没有和 men 一起吃饭！」
 

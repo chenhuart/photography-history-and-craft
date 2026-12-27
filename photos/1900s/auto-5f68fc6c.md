@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-5f68fc6c-e7549050.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-5f68fc6c-e7549050.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Foundation_for_the_Sikh_gurdwara_at_Landian%2C_Nairobi%2C_Kenya%2C_ca.1900%E2%80%931903.jpg/960px-Foundation_for_the_Sikh_gurdwara_at_Landian%2C_Nairobi%2C_Kenya%2C_ca.1900%E2%80%931903.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 79978a6dc8e1992b41bcc31a6bae8eabd02ab6fe4ff83b215ffc239cac6fbe1a
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张照片先找地基与施工现场：一座信仰建筑的第一锹土，往往就是移民社群安顿下来的第一颗钉子。
 ---
 
-![Foundation for the Sikh gurdwara at La](https://20century.chenhua.net/photos/1900s/auto-5f68fc6c-e7549050.jpg)
+![Foundation for the Sikh gurdwara at La](https://photo20c.chenhua.net/photos/1900s/auto-5f68fc6c-e7549050.jpg)
 
 一张约 1900 至 1903 年的黑白纪实照片：肯尼亚兰迪安（Landian, Nairobi）锡克教谒师所（gurdwara）的地基工程，作者不详（源站未著录），公有领域。源站著录给出研究出处：Gurinder Singh Mann 与 Amarjit Singh Chandan 的研究《论全球锡克教：早期阶段（1900–1950）》。
 

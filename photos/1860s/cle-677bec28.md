@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-677bec28-ce4347b1.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-677bec28-ce4347b1.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.5.23/2024.5.23_web.jpg
 image_sha256: 45de8097ab96d702c6b610963bbf4f1c5df736b4822020cc29688ca3c03662dc
 image_width: 900
@@ -77,7 +77,7 @@ note: |-
   看这张照片先分三层：谷底、山脊、雪线——远景里哪一层最亮；再找峰顶的轮廓：早期的空气透视让远山发白，那是山的高度在照片里的样子。
 ---
 
-![The Upper Himmalayahs. View of Valley from Fallaldasa with Srikanta Pe](https://19century.chenhua.net/photos/1860s/cle-677bec28-ce4347b1.jpg)
+![The Upper Himmalayahs. View of Valley from Fallaldasa with Srikanta Pe](https://photo19c.chenhua.net/photos/1860s/cle-677bec28-ce4347b1.jpg)
 
 一帧摄于 1863 至 1870 年间的喜马拉雅风景照片：曼加谷（Manga Valley）的远景，远处可见 Srikanta 峰。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）——1860 年代在印度与喜马拉雅山旅行拍摄的英国摄影师，其影集是西方世界认识雪山的第一批影像。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.23，以 CC0 开放。
 

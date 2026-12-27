@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-d60188ee-92c18267.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-d60188ee-92c18267.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1995.34/1995.34_web.jpg
 image_sha256: 058427947e33682ddaa76e6d1c63b14de4acb45c2f34e7fa808858f641ef8a92
 image_width: 1178
@@ -72,7 +72,7 @@ note: |-
   格林是这批藏品里少数英年早逝的摄影师，存世影像因此几乎每一帧都有文献分量。看这张照片先找神庙柱廊的进深：格林的镜头会把「空间」拍成「结构」——你能数出柱距，就触摸到了他的考古学。
 ---
 
-![View of Luxor](https://19century.chenhua.net/photos/1850s/cle-d60188ee-92c18267.jpg)
+![View of Luxor](https://photo19c.chenhua.net/photos/1850s/cle-d60188ee-92c18267.jpg)
 
 一张 1854 年的照片：题名「卢克索景观」（View of Luxor），画面主体是埃及卢克索（古底比斯）的景观。记录署名 John Beasley Greene（1832–1856），美国摄影师，现藏克利夫兰艺术博物馆，编号 1995.34，CC0 开放；源站未附著录。
 

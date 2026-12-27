@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-a15f2b75-4dc7d991.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-a15f2b75-4dc7d991.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.5.6/2024.5.6_web.jpg
 image_sha256: d9d0edcf22110ef4a20af04af356a82bc4d1660484dd62ec6875172aa7f33ec7
 image_width: 900
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找道路两旁的建筑：别墅的样式与间距揭示山站社会的密度；再看远山的轮廓——人工道路与自然山景的并置，是山站照片的固定主题。
 ---
 
-![Shimla. The Mall near Rabq Lodge](https://19century.chenhua.net/photos/1860s/cle-a15f2b75-4dc7d991.jpg)
+![Shimla. The Mall near Rabq Lodge](https://photo19c.chenhua.net/photos/1860s/cle-a15f2b75-4dc7d991.jpg)
 
 一帧摄于 1863 至 1870 年间的山站照片：西姆拉，Rabq 别墅附近的 The Mall 林荫道。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.6，以 CC0 开放。
 

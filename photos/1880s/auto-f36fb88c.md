@@ -69,7 +69,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1880s/auto-f36fb88c-9db10b06.jpg
+image: https://photo19c.chenhua.net/photos/1880s/auto-f36fb88c-9db10b06.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Worker_on_his_knees_picking_lemons_in_an_orchard%2C_San_Fernando_Valley%2C_ca.1900_%28CHS-1775%29.jpg/960px-Worker_on_his_knees_picking_lemons_in_an_orchard%2C_San_Fernando_Valley%2C_ca.1900_%28CHS-1775%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 08c94810c988af36c0ed41b6542600c96ceeee5f3892336e73ca13d1fa90986e
 image_width: 960
@@ -91,7 +91,7 @@ note: |-
   看这张照片先看工人的姿势与木箱，再看果树的排列——农业劳动影像的细节，全在身体与工具的配合里。农业劳动影像的细节，全在身体与工具的配合里。
 ---
 
-![Worker on his knees picking lemons in an orchard, San Fernando Valley, ca.1900 (CHS-1775)](https://19century.chenhua.net/photos/1880s/auto-f36fb88c-9db10b06.jpg)
+![Worker on his knees picking lemons in an orchard, San Fernando Valley, ca.1900 (CHS-1775)](https://photo19c.chenhua.net/photos/1880s/auto-f36fb88c-9db10b06.jpg)
 
 一张约 1900 年的摄影影像（记录归入 1885 年）：工人在果园中跪着采摘柠檬，摄于圣费尔南多谷（San Fernando Valley，今洛杉矶北部农业区），记录署名 Widney；来源维基共享资源，公有领域。
 

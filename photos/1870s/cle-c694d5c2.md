@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-c694d5c2-5101d71b.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-c694d5c2-5101d71b.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2019.52/2019.52_web.jpg
 image_sha256: df8b4cd246d82cf20336db8d6ad2da5ad69f73c3bddb669db89e9926cf96eebf
 image_width: 710
@@ -74,7 +74,7 @@ note: |-
   看这张照片先看人物群像的状态——衣着、庇护物与神情；再想汤姆逊的镜头立场：他把灾民当作严肃的记录对象，而非猎奇素材。
 ---
 
-![Sufferers from the Floods](https://19century.chenhua.net/photos/1870s/cle-c694d5c2-5101d71b.jpg)
+![Sufferers from the Floods](https://photo19c.chenhua.net/photos/1870s/cle-c694d5c2-5101d71b.jpg)
 
 一张 1877 年的摄影影像，题名《Sufferers from the Floods》（受灾的灾民），作者为苏格兰摄影家约翰·汤姆逊（John Thomson，1837–1921）；来源为克利夫兰艺术博物馆（馆藏编号 2019.52），CC0 1.0 开放。
 

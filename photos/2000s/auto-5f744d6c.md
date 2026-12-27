@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://21century.chenhua.net/photos/2000s/auto-5f744d6c-f0837222.jpg
+image: https://photo21c.chenhua.net/photos/2000s/auto-5f744d6c-f0837222.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Blue_Marble_Western_Hemisphere.jpg/960px-Blue_Marble_Western_Hemisphere.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 7047fd472382729b72fd6d23cb23ba2bede7639645af15704e48b34eca2e22e3
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   补充：画面为蓝色弹珠西半球版，一天的云与城市灯光构成主体；观看时先找云系分布，再看城市灯光的位置。
 ---
 
-![Blue Marble Western Hemisphere](https://21century.chenhua.net/photos/2000s/auto-5f744d6c-f0837222.jpg)
+![Blue Marble Western Hemisphere](https://photo21c.chenhua.net/photos/2000s/auto-5f744d6c-f0837222.jpg)
 
 一帧 2007 年的影像：「蓝色弹珠」西半球版，源站著录写明发布日期 2007 年 10 月 9 日，NASA 戈达德空间飞行中心的 Reto Stöckli 基于 Terra 卫星 MODIS 仪器与 NOAA 数据制作，记录署名 NASA，公有领域。源站描述写道：一天的云、陆地的形状、活着的海洋、城市灯光作为人类存在的灯塔——这是科学与艺术的融合。
 

@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-fda8dfc2-bcc7a1e5.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-fda8dfc2-bcc7a1e5.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/StateLibQld_1_91388_Crew_aboard_a_sailing_boat_on_the_Brisbane_River_at_Hamilton_Reach%2C_ca._1900.jpg/960px-StateLibQld_1_91388_Crew_aboard_a_sailing_boat_on_the_Brisbane_River_at_Hamilton_Reach%2C_ca._1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 9fb3634453c729fee8f0cfe31a2ba245c9a3999b73d40af959f0f6f1a5be8188
 image_width: 960
@@ -86,7 +86,7 @@ note: |-
   看这张照片先找船员的位置：船上人员的分工与姿态；再看船与河岸的关系——汉密尔顿里奇的河面宽度与两岸景观。
 ---
 
-![StateLibQld 1 91388 Crew aboard a sail](https://20century.chenhua.net/photos/1900s/auto-fda8dfc2-bcc7a1e5.jpg)
+![StateLibQld 1 91388 Crew aboard a sail](https://photo20c.chenhua.net/photos/1900s/auto-fda8dfc2-bcc7a1e5.jpg)
 
 一张约 1900 年的纪实照片：布里斯班河汉密尔顿里奇段（Hamilton Reach）一艘帆船上的船员。记录署名澳大利亚昆士兰州立图书馆（State Library of Queensland），来源维基共享资源，公有领域，藏于 John Oxley Library（编号 1 91388）；源站著录只有一句画面说明：船员在布里斯班河汉密尔顿里奇段的帆船上。
 

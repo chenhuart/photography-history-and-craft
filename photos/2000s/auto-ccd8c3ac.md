@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://21century.chenhua.net/photos/2000s/auto-ccd8c3ac-7df64a13.jpg
+image: https://photo21c.chenhua.net/photos/2000s/auto-ccd8c3ac-7df64a13.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Red_Aurora_as_Seen_from_the_Space_Station_%281990%29.jpg/960px-Red_Aurora_as_Seen_from_the_Space_Station_%281990%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: fe6ae90841049a6b03b3e53523e170c6032784648ec6b725655d17b647b40a07
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这帧影像先找红与绿的分界：一条光带里的两种颜色，就是两层大气的对话。
 ---
 
-![Red Aurora as Seen from the Space Stat](https://21century.chenhua.net/photos/2000s/auto-ccd8c3ac-7df64a13.jpg)
+![Red Aurora as Seen from the Space Stat](https://photo21c.chenhua.net/photos/2000s/auto-ccd8c3ac-7df64a13.jpg)
 
 一帧 2001 年 9 月的航天影像：从空间站拍摄的红色极光，编号 ISS003-E-6816，以数字相机拍摄，由约翰逊航天中心地球科学与影像分析实验室提供，记录署名 NASA 相关档案，公有领域。源站著录写明：红色极光是高能电子从磁层坠入、与原子碰撞的结果，发生在 200 至 500 公里高空，由氧原子发出 6300 埃波长的光。
 

@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-fea1aa3d-2b42532c.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-fea1aa3d-2b42532c.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Miami_and_Erie_Canal_boat%2C_Ohio_%28approximately_1900%29_-_DPLA_-_f952cf2b98d21d51862c62a921c6024b.jpg/960px-Miami_and_Erie_Canal_boat%2C_Ohio_%28approximately_1900%29_-_DPLA_-_f952cf2b98d21d51862c62a921c6024b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 1d8c8ec1e99618a0216c1c0ce1c3b2fde7b4cf7ddbfbce3eaa489e88a1e51f51
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先找桥拱与船的空隙：船过桥的空间就是运河时代的尺度；再看船尾的人——牵引与操舵的分工。
 ---
 
-![Miami and Erie Canal boat, Ohio (approximately 1900) - DPLA - f952cf2b98d21d51862c62a921c6024b](https://20century.chenhua.net/photos/1900s/auto-fea1aa3d-2b42532c.jpg)
+![Miami and Erie Canal boat, Ohio (approximately 1900) - DPLA - f952cf2b98d21d51862c62a921c6024b](https://photo20c.chenhua.net/photos/1900s/auto-fea1aa3d-2b42532c.jpg)
 
 一张约 1900 年的纪实照片：俄亥俄州迈阿密-伊利运河（Miami and Erie Canal）上，一名男子站在运河船尾，船正被拖过一座铁路桥下。记录署名 Dwight Boyer，来源维基共享资源，公有领域，藏于数字公共图书馆联盟（DPLA）；源站著录注明主题词：运河船、铁路桥、迈阿密-伊利运河（俄亥俄州）。
 

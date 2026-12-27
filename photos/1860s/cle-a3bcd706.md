@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-a3bcd706-13b6dbbe.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-a3bcd706-13b6dbbe.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1989.56/1989.56_web.jpg
 image_sha256: e3c4087b801fe31eb4b18f1e8e447f64120083a1a112d1671b9a068e66ad7d7c
 image_width: 704
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找西立面的三层结构：拱廊、玫瑰窗与成排雕像的横向分层；再看塔顶与尖塔——大修前后的差异，在照片里就是哥特复兴的实物证据。
 ---
 
-![Notre Dame de Paris](https://19century.chenhua.net/photos/1860s/cle-a3bcd706-13b6dbbe.jpg)
+![Notre Dame de Paris](https://photo19c.chenhua.net/photos/1860s/cle-a3bcd706-13b6dbbe.jpg)
 
 一帧约摄于 1860 年代初的巴黎建筑照片：巴黎圣母院（Notre Dame de Paris）。记录署名查尔斯·苏利耶（Charles Soulier，1840–1875，法国人）。现藏克利夫兰艺术博物馆，馆藏编号 1989.56，以 CC0 开放。
 

@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-0f79f06c-01f0188b.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-0f79f06c-01f0188b.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Hiram_Bingham_1912_at_Machu_Picchu_%28cropped%29.jpg/960px-Hiram_Bingham_1912_at_Machu_Picchu_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 84f696f388f0180d217313f4c50b996b0cb763ea9bfa3a46eea02fdd6c5d2067
 image_width: 960
@@ -78,6 +78,6 @@ note: |-
   一张 1912 年拍摄的纪实照片：马丘比丘营地的主帐篷与探险队长海勒姆·宾厄姆在工作季节结束时的休息时刻。作者为埃尔伍德·C·厄迪斯，北美科学远征队的副队长，来源为维基共享资源，公有领域。这次探险是宾厄姆在 1912 年组织的耶鲁大学与国家地理学会联合考察，照片后来被收录进宾厄姆本人撰写的探险记述。马丘比丘营地是探险队在遗址上搭建的临时驻地，主帐篷是工作的中心。这类探险照片多为银盐印相，属于当时科学考察的标准记录方式——队员、营地、工作场景都被系统记录，成为后续研究与公众传播的图像基础。看这张照片先找主帐篷与营地布局，再看宾厄姆的位置与姿态——那是探险队长在工作季节结束时的记录方式，也是马丘比丘早期影像史的一部分。
 ---
 
-![Hiram Bingham 1912 at Machu Picchu (cropped)](https://20century.chenhua.net/photos/1910s/auto-0f79f06c-01f0188b.jpg)
+![Hiram Bingham 1912 at Machu Picchu (cropped)](https://photo20c.chenhua.net/photos/1910s/auto-0f79f06c-01f0188b.jpg)
 
 一张 1912 年拍摄的纪实照片：马丘比丘营地的主帐篷与探险队长海勒姆·宾厄姆在工作季节结束时的休息时刻。作者为埃尔伍德·C·厄迪斯，北美科学远征队的副队长，来源为维基共享资源，公有领域。这次探险是宾厄姆在 1912 年组织的耶鲁大学与国家地理学会联合考察，照片后来被收录进宾厄姆本人撰写的探险记述。马丘比丘营地是探险队在遗址上搭建的临时驻地，主帐篷是工作的中心。这类探险照片多为银盐印相，属于当时科学考察的标准记录方式——队员、营地、工作场景都被系统记录，成为后续研究与公众传播的图像基础。看这张照片先找主帐篷与营地布局，再看宾厄姆的位置与姿态——那是探险队长在工作季节结束时的记录方式，也是马丘比丘早期影像史的一部分。

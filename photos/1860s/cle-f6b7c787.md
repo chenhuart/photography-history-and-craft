@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-f6b7c787-7aff5074.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-f6b7c787-7aff5074.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2002.43/2002.43_web.jpg
 image_sha256: d91263633edc135e2f487abd69571d23596f4ca4718b731ef1578e1f61d853d1
 image_width: 1151
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找山谷的轮廓：峭壁、瀑布与云的关系；再看步道方向上的人或痕迹——「观看」本身，就是这类照片的主题。
 ---
 
-![Yosemite Valley from Mariposa Trail](https://19century.chenhua.net/photos/1860s/cle-f6b7c787-7aff5074.jpg)
+![Yosemite Valley from Mariposa Trail](https://photo19c.chenhua.net/photos/1860s/cle-f6b7c787-7aff5074.jpg)
 
 一张约 1865 年的北美纪实照片：从马里波萨步道（Mariposa Trail）眺望约塞米蒂山谷（Yosemite Valley）。记录署名美国摄影家 Charles Leander Weed（1824–1903），现藏克利夫兰艺术博物馆（编号 2002.43），以 CC0 开放。
 

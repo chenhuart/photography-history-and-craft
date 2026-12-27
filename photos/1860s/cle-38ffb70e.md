@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-38ffb70e-0c2d6e79.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-38ffb70e-0c2d6e79.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1992.12/1992.12_web.jpg
 image_sha256: 8f20b6470ff952f49ace0585c81f413c87baf123f112a5464164bfeb6969b0b7
 image_width: 1109
@@ -71,7 +71,7 @@ note: |-
   补充：画面为约塞米蒂新娘面纱瀑布，瀑布与岩壁构成主体；观看时先找瀑布的走向，再看岩壁的形态。
 ---
 
-![Bridal Veil, Yosemite](https://19century.chenhua.net/photos/1860s/cle-38ffb70e-0c2d6e79.jpg)
+![Bridal Veil, Yosemite](https://photo19c.chenhua.net/photos/1860s/cle-38ffb70e-0c2d6e79.jpg)
 
 一张 1865–66 年的照片：《约塞米蒂：新娘面纱瀑布》（Bridal Veil）。记录署名美国摄影师卡尔顿·E·沃特金斯（Carleton E. Watkins，1829–1916），藏克利夫兰艺术博物馆（编号 1992.12），CC0 开放。源站未附著录描述，画面以题名为准。
 

@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-28c47b2e-43085b40.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-28c47b2e-43085b40.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/One_of_the_doffers_Vivian_Cotton_Mills%2C_Cherryville%2C_N.C._Nov._10%2C_1908._L._W._H._LOC_cph.3a29762.jpg/960px-One_of_the_doffers_Vivian_Cotton_Mills%2C_Cherryville%2C_N.C._Nov._10%2C_1908._L._W._H._LOC_cph.3a29762.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 3f8cb696229c8ed58080d2030dc9f03371583a16ee689f05d1e94edefb111310
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先找机器与人体的关系——换梭工要伸手进入怎样的空间；再看工位的拥挤与光线：1908 年南方棉纺厂里，少年的身体就是生产线上的一部分。
 ---
 
-![One of the doffers Vivian Cotton Mills](https://20century.chenhua.net/photos/1900s/auto-28c47b2e-43085b40.jpg)
+![One of the doffers Vivian Cotton Mills](https://photo20c.chenhua.net/photos/1900s/auto-28c47b2e-43085b40.jpg)
 
 一张 1908 年 11 月 10 日拍摄的纪实照片：北卡罗来纳州切里维尔维维安棉纺厂（Vivian Cotton Mills）的一名换梭工（doffer）。记录署名刘易斯·威克斯·海因（Lewis Wickes Hine），照片属美国全国儿童劳动委员会（National Child Labor Committee）档案，藏于美国国会图书馆，编号 cph.3a29762，经维基共享资源开放，公有领域。
 

@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-d9a92bb4-68cf438d.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-d9a92bb4-68cf438d.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.6.a/2024.6.a_web.jpg
 image_sha256: d255da3bb95b3f43877df005fc68ca75691be2662f949282e43429a78591db28
 image_width: 719
@@ -76,7 +76,7 @@ note: |-
   看这张照片先看人物的衣着、佩饰与姿态——埃米尔形象的塑造往往藏在线装与站姿里；再想拍照者与拍摄对象之间隔着怎样的权力关系。
 ---
 
-![Ameer (Shere Ali)](https://19century.chenhua.net/photos/1870s/cle-d9a92bb4-68cf438d.jpg)
+![Ameer (Shere Ali)](https://photo19c.chenhua.net/photos/1870s/cle-d9a92bb4-68cf438d.jpg)
 
 一张 1878 至 1880 年的蛋白印相照片，题名《Ameer (Shere Ali)》（埃米尔谢尔·阿里），记录署名 John Burke；来源为克利夫兰艺术博物馆（馆藏编号 2024.6.a），CC0 1.0 开放。
 

@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1980s/auto-539c5adb-bf06475c.jpg
+image: https://photo20c.chenhua.net/photos/1980s/auto-539c5adb-bf06475c.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/STS-1_Space_Shuttle_Columbia_discarded_external_tank.jpg/960px-STS-1_Space_Shuttle_Columbia_discarded_external_tank.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 850cc7ff3f35a5adcbc375510707fd85dd93f1a00bbd072487e6f05453d50d6e
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   补充：画面中外挂箱底面与分离缝清晰，涂层色橙；帧出自 NASA 档案，由脐带舱内电影相机拍摄。
 ---
 
-![STS-1 Space Shuttle Columbia discarded](https://20century.chenhua.net/photos/1980s/auto-539c5adb-bf06475c.jpg)
+![STS-1 Space Shuttle Columbia discarded](https://photo20c.chenhua.net/photos/1980s/auto-539c5adb-bf06475c.jpg)
 
 一帧 1981 年的航天影像：STS-1 任务中「哥伦比亚号」抛离外部燃料箱，源站著录写明：三台主发动机关机后，外挂箱与轨道器分离，由脐带舱内的电影相机拍下外挂箱底面，机组为约翰·杨与罗伯特·克里彭，NASA，公有领域。
 

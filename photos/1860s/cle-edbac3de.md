@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-edbac3de-30f68db6.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-edbac3de-30f68db6.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2022.58.15/2022.58.15_web.jpg
 image_sha256: 2654da5304e378e598db1fbe5b34a17e3f53363ac08ce654320496caffe6eb9d
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找陵墓与庭院的关系：门廊的进深、穹顶的高度，是读莫卧儿陵墓的基本入口；再看碑刻与几何纹样——伊斯兰陵墓的装饰以书法与几何为主，这是它的身份标识。
 ---
 
-![Mausoleum of the Emperor Hoomayoon, Delhi](https://19century.chenhua.net/photos/1860s/cle-edbac3de-30f68db6.jpg)
+![Mausoleum of the Emperor Hoomayoon, Delhi](https://photo19c.chenhua.net/photos/1860s/cle-edbac3de-30f68db6.jpg)
 
 一张 1865 至 1868 年间拍摄、1869 至 1870 年间刊行的摄影影像：德里胡马雍（Hoomayoon）皇帝之墓。记录署名法国摄影家 Louis-Théophile Marie Rousselet（1845–1929），现藏克利夫兰艺术博物馆（编号 2022.58.15），以 CC0 开放。
 

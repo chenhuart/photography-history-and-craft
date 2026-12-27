@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-c6c7641f-c9a9efb7.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-c6c7641f-c9a9efb7.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Egyptian_views%3B_The_pyramids_of_Gizeh._Photographer_%28Lewis_Larsson%29_near_top_of_Great_Pyramid_LOC_matpc.01497.jpg/960px-Egyptian_views%3B_The_pyramids_of_Gizeh._Photographer_%28Lewis_Larsson%29_near_top_of_Great_Pyramid_LOC_matpc.01497.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 44950b71af482f260bc00abb43de6f8aceb8fe5b048819ebc69d14cd77ff7983
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   源站著录交代了画面：摄影师（源站著录为 Lewis Larsson）位于大金字塔顶端附近。这类「拍摄者入镜」的照片自带元叙事：不仅记录金字塔，还记录「拍摄金字塔」这件事本身。世纪之交的吉萨旅游里，登顶金字塔是冒险项目的顶点，摄影师的现身说法是最有说服力的广告。看这张照片先注意摄影师在金字塔上的位置，再想他与游客金字塔攀登叙事的互证关系。让摄影师本人入镜是当时通行的宣传手法：游客看到拍摄者站在顶端，攀登的可行性就有了证明。这类照片因此也是金字塔旅游史的档案——景观是被这样一步步「拍」成大众景点的。拍摄者入镜的照片在旅游史里是一种自我证明：摄影师站在顶端，等于告诉观者这里可以到达。这类照片与游客攀登的影像互为印证，共同把金字塔变成了大众景点。
 ---
 
-![Egyptian views; The pyramids of Gizeh.](https://20century.chenhua.net/photos/1900s/auto-c6c7641f-c9a9efb7.jpg)
+![Egyptian views; The pyramids of Gizeh.](https://photo20c.chenhua.net/photos/1900s/auto-c6c7641f-c9a9efb7.jpg)
 
 一张 1900 年的纪实照片：摄影师 [Lewis Larsson] 在大金字塔顶部附近。记录出自 Matson 摄影集（G. Eric and Edith Matson Photograph Collection），美国国会图书馆藏，编号 matpc.01497，公有领域。
 

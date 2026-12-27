@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1870s/auto-33c1a05a-3ef6ce4b.jpg
+image: https://photo19c.chenhua.net/photos/1870s/auto-33c1a05a-3ef6ce4b.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Garnier-Pages%2C_Louis-Antoine%2C_Reutlinger%2C_BNF_Gallica.jpg/960px-Garnier-Pages%2C_Louis-Antoine%2C_Reutlinger%2C_BNF_Gallica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 17044f55c8d0f316f4a750efa31ee9ce23adc4014944fd29cf57e3c9e1c79b9c
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这张照片先看面部与姿态：1870 年的 Garnier-Pagès 已年近七旬，照片记录的是政治老人的面容；再看服装与背景——肖像的每个元素都是身份的声明。
 ---
 
-![Garnier-Pages, Louis-Antoine, Reutling](https://19century.chenhua.net/photos/1870s/auto-33c1a05a-3ef6ce4b.jpg)
+![Garnier-Pages, Louis-Antoine, Reutling](https://photo19c.chenhua.net/photos/1870s/auto-33c1a05a-3ef6ce4b.jpg)
 
 一张约 1870 年的肖像照片：法国政治家 Louis-Antoine Garnier-Pagès（1803–1878）。记录署名 Charles Reutlinger 工作室，现藏法国国家图书馆（Gallica），经维基共享资源开放，公有领域。
 

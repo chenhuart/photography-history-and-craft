@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-028ad92f-8cab3cfb.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-028ad92f-8cab3cfb.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/The_Invasion_of_Normandy_1944_B5258.jpg/960px-The_Invasion_of_Normandy_1944_B5258.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 7e5ca0a4ea998b5e84ab79245b3fa306a3f98034ca6246378f981f0ea969d112
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   看这张照片先看坦克与登陆艇的关系：车辆从艇内驶出的姿态、海滩的坡度与远景里的船只，都在说明两栖登陆的技术细节——一场战役，首先是一支船队的工程。
 ---
 
-![The Invasion of Normandy 1944 B5258](https://20century.chenhua.net/photos/1940s/auto-028ad92f-8cab3cfb.jpg)
+![The Invasion of Normandy 1944 B5258](https://photo20c.chenhua.net/photos/1940s/auto-028ad92f-8cab3cfb.jpg)
 
 一张 1944 年的诺曼底纪实照片：1944 年 6 月 7 日，一辆谢尔曼坦克从登陆艇驶出，登上法国的黄金海滩。记录署名米奇利下士（Sgt Midgley），隶属英国陆军第五军电影与摄影队，影像出自帝国战争博物馆馆藏，经维基共享资源开放，公有领域。
 

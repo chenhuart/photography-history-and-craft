@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://21century.chenhua.net/photos/2020s/auto-8d1f51a9-976e449a.jpg
+image: https://photo21c.chenhua.net/photos/2020s/auto-8d1f51a9-976e449a.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Jupiter_Showcases_Auroras%2C_Hazes_%28NIRCam_Closeup%29.jpg/960px-Jupiter_Showcases_Auroras%2C_Hazes_%28NIRCam_Closeup%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: ac70fc9db96d863139af7ef77a2ad7c5b172e13a5a3d593afcedae3fa1f91607
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   看这帧影像先找条带的边缘：条带交汇处像奶油被搅动——木星的「天气」，在红外里是温度地图。
 ---
 
-![Jupiter Showcases Auroras, Hazes (NIRCam Closeup)](https://21century.chenhua.net/photos/2020s/auto-8d1f51a9-976e449a.jpg)
+![Jupiter Showcases Auroras, Hazes (NIRCam Closeup)](https://photo21c.chenhua.net/photos/2020s/auto-8d1f51a9-976e449a.jpg)
 
 一帧 2022 年的影像：韦布空间望远镜近红外相机拍摄的木星特写，源站著录写明木星以增强色呈现，大红斑在画面中显白，条带以霓虹青蓝、periwinkle 蓝紫、浅粉与奶油色交织，记录署名 NASA 詹姆斯·韦布空间望远镜，影像处理 Judy Schmidt，公有领域。
 

@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-6dc1e33d-c930b095.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-6dc1e33d-c930b095.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Tophane_Place_Istanbul.jpg/960px-Tophane_Place_Istanbul.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: f8824954603ed26b911a07ad9683bd7cf0fdd5be0b74f160547a4e366b8c6070
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   看这幅印刷品先找水岸线与船只：蒸汽船与帆船同框是 1890 年代港口的时间胶囊；再看背景的天际线——宣礼塔与圆顶是君士坦丁堡的轮廓标志；最后看套印色彩：Photochrom 的蓝水与赭墙对比，是它的招牌配色。
 ---
 
-![Tophane Place Istanbul](https://19century.chenhua.net/photos/1890s/auto-6dc1e33d-c930b095.jpg)
+![Tophane Place Istanbul](https://photo19c.chenhua.net/photos/1890s/auto-6dc1e33d-c930b095.jpg)
 
 一幅约 1890 至 1900 年的 Photochrom（石印彩色）印刷品：君士坦丁堡（今伊斯坦布尔）托普哈内广场（Tophane / Place de Tophane）。记录出自美国国会图书馆（Library of Congress），编号 LCCN 与 reproduction number LC-DIG-ppmsca-03045，经维基共享资源开放，公有领域；著录标「No known restrictions on publication」，媒介为 photomechanical print: photochrom, color。
 

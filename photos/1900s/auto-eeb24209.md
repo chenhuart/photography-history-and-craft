@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-eeb24209-0c1f9c27.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-eeb24209-0c1f9c27.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Paiute_indian_funeral%2C_showing_a_dog_in_the_foreground%2C_ca.1900_%28CHS-918%29.jpg/960px-Paiute_indian_funeral%2C_showing_a_dog_in_the_foreground%2C_ca.1900_%28CHS-918%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: b943213b4d6e2a3e13429781fd7361ddcc2d270af4dbac007573f3d7cd24e6a5
 image_width: 960
@@ -90,7 +90,7 @@ note: |-
   看这张照片先数人数：二十余人的丧仪规模；再看十字架：两种信仰传统在这张照片里同框的痕迹。
 ---
 
-![Paiute indian funeral, showing a dog i](https://20century.chenhua.net/photos/1900s/auto-eeb24209-0c1f9c27.jpg)
+![Paiute indian funeral, showing a dog i](https://photo20c.chenhua.net/photos/1900s/auto-eeb24209-0c1f9c27.jpg)
 
 一张约 1900 年的纪实照片：帕尤特族（Paiute）印第安人的葬礼，前景有一只狗。记录署名 C.C. Pierce（1861–1946），来源维基共享资源，公有领域，编号 CHS-918；源站著录完整记录了画面：约二十多人——多为妇女与儿童坐着，多为男人与男孩站着——围在一座新掘的墓旁；两座墓以十字架标记，一道木条栅栏围住墓区。
 

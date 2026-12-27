@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-1f294f6c-15509574.png
+image: https://photo20c.chenhua.net/photos/1940s/auto-1f294f6c-15509574.png
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Near_Urakami_Cathedral_in_Naka-machi%2C_Nagasaki_city_-_10_August_1945_-_Yamahata_Y%C5%8Dsuke.png/960px-Near_Urakami_Cathedral_in_Naka-machi%2C_Nagasaki_city_-_10_August_1945_-_Yamahata_Y%C5%8Dsuke.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: da5840cd3336bd0149127574bcb60ab4a4442040d714f079d17f0000c347607b
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   看这张照片先找教堂的残骸：塔楼与墙体剩下什么、周边屋舍的损毁程度——哥特式的骨架立在废墟里，是这张照片最刺眼的部分。
 ---
 
-![Near Urakami Cathedral in Naka-machi, Nagasaki city - 10 August 1945 - Yamahata Yōsuke](https://20century.chenhua.net/photos/1940s/auto-1f294f6c-15509574.png)
+![Near Urakami Cathedral in Naka-machi, Nagasaki city - 10 August 1945 - Yamahata Yōsuke](https://photo20c.chenhua.net/photos/1940s/auto-1f294f6c-15509574.png)
 
 一张 1945 年 8 月 10 日的长崎纪实照片：长崎市中町、浦上天主堂（Urakami Cathedral）一带的街景，灾后的街区在镜头里延展。记录署名山端庸介（Yamahata Yōsuke），源站著录引自岩波书店《日本の写真家 23 山端庸介》（1998 年 7 月 28 日，ISBN 4-00-008363-5），影像经维基共享资源开放，公有领域。
 

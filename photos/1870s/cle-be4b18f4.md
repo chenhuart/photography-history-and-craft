@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-be4b18f4-a292d828.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-be4b18f4-a292d828.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.6.b/2024.6.b_web.jpg
 image_sha256: b8ba883e665a9c36dd04b29ca4df4281e939a0d84543a667e1985988219192d6
 image_width: 900
@@ -79,7 +79,7 @@ note: |-
   看这张照片先逐个数画中人，再对照题名的顺序——合影里谁站中间、谁居侧位，本身就是一种外交姿态的呈现。
 ---
 
-![The Amir Yakub Khan, General Daod Shah, Habeebula Moustafi, Major Cava](https://19century.chenhua.net/photos/1870s/cle-be4b18f4-a292d828.jpg)
+![The Amir Yakub Khan, General Daod Shah, Habeebula Moustafi, Major Cava](https://photo19c.chenhua.net/photos/1870s/cle-be4b18f4-a292d828.jpg)
 
 一张 1878 至 1880 年的蛋白印相照片，题名很长——《The Amir Yakub Khan, General Daod Shah, Habeebula Moustafi, Major Cavagnari, Mr. Jenkyns》，记录的五位人物皆与阿富汗战争末期的英国-阿富汗交涉相关；作者为 John Burke，现藏克利夫兰艺术博物馆（馆藏编号 2024.6.b），CC0 1.0 开放。
 

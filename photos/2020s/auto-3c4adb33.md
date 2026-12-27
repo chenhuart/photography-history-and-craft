@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://21century.chenhua.net/photos/2020s/auto-3c4adb33-9c796849.png
+image: https://photo21c.chenhua.net/photos/2020s/auto-3c4adb33-9c796849.png
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/The_James_Webb_Space_Telescope_First_Image_Review_Meetings_B-Roll_%28SVS14182_-_Webb_First_Images_Review_6_4_2022_SS%29.png/960px-The_James_Webb_Space_Telescope_First_Image_Review_Meetings_B-Roll_%28SVS14182_-_Webb_First_Images_Review_6_4_2022_SS%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 536ab361bdc54c74924eaaf397fa5b993401fb490f50c349260ea407567f7555
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   补充：画面为科学家首次看到韦布影像的现场记录；观看时先找屏幕位置，再看人物的反应——科学史的决定性瞬间，常常拍成这样的现场照。
 ---
 
-![The James Webb Space Telescope First I](https://21century.chenhua.net/photos/2020s/auto-3c4adb33-9c796849.png)
+![The James Webb Space Telescope First I](https://photo21c.chenhua.net/photos/2020s/auto-3c4adb33-9c796849.png)
 
 一帧 2022 年 6 月的影像：科学家在空间望远镜科学研究所首次看到韦布首批影像的现场记录（B-roll），源站著录写明日期 2022 年 6 月 4 日，上传日期 7 月 19 日，记录署名 NASA 科学可视化工作室等团队，公有领域。
 

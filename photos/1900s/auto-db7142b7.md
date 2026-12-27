@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-db7142b7-efed1b42.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-db7142b7-efed1b42.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Exposition_universelle_de_1900._La_f%C3%AAte_de_l%27horticulture%2C_PH24636.jpg/960px-Exposition_universelle_de_1900._La_f%C3%AAte_de_l%27horticulture%2C_PH24636.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 4407d56c1c330e71171e1851cae2717a1e3f89a81338bcf482f2bd1e9a73d254
 image_width: 960
@@ -88,7 +88,7 @@ note: |-
   看这张照片先对准双影：两幅略异的画面就是立体感的来源；再看园艺节的布置——花坛、植物与参观者，博览会园艺的展示逻辑就在画面里。
 ---
 
-![Exposition universelle de 1900. La fêt](https://20century.chenhua.net/photos/1900s/auto-db7142b7-efed1b42.jpg)
+![Exposition universelle de 1900. La fêt](https://photo20c.chenhua.net/photos/1900s/auto-db7142b7-efed1b42.jpg)
 
 一张 1900 年的立体照片：巴黎万国博览会期间的园艺节场景。记录署名工业摄影社（Société Industrielle de Photographie，简称 S.I.P.），来源维基共享资源，CC0 开放；源站著录注明这是立体视图（vue stéréoscopique），银盐（gélatino-bromure）工艺印相，图上手写编号为「96. EXPON 1900」。
 

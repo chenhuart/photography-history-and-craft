@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://20century.chenhua.net/photos/1940s/commons-1944-dday-0b0265f5.jpg
+image: https://photo20c.chenhua.net/photos/1940s/commons-1944-dday-0b0265f5.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Into_the_Jaws_of_Death_23-0455M_edit.jpg/960px-Into_the_Jaws_of_Death_23-0455M_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 10fd1b04991c823773712e41be3662b2231fde5be86048be94ba7ab297977241
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   看这张照片先找涉水的人：士兵弯腰没水、登陆艇在浪中的位置——「死亡之口」的题眼，就写在他们的姿态里。
 ---
 
-![「走进死亡之口」](https://20century.chenhua.net/photos/1940s/commons-1944-dday-0b0265f5.jpg)
+![「走进死亡之口」](https://photo20c.chenhua.net/photos/1940s/commons-1944-dday-0b0265f5.jpg)
 
 一张 1944 年 6 月 6 日的诺曼底官方档案照片：D 日凌晨，美国海岸警卫队操作的 USS Samuel Chase 上放下 LCVP（人员与车辆登陆艇），把陆军第一师第 16 团 A 连的士兵送上奥马哈海滩的 Fox Green 段，士兵们涉水冲向滩头。档案编号 23-0455M，官方标题即「走进死亡之口」（Into the Jaws of Death）。记录署名「Chief」（海岸警卫队首席摄影师），影像经维基共享资源开放，公有领域。
 

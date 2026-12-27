@@ -69,7 +69,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-a34c2a54-19dd5664.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-a34c2a54-19dd5664.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Flickr_-_%E2%80%A6trialsanderrors_-_Minaret_of_the_Bride%2C_Damascus%2C_Holy_Land%2C_ca._1895.jpg/960px-Flickr_-_%E2%80%A6trialsanderrors_-_Minaret_of_the_Bride%2C_Damascus%2C_Holy_Land%2C_ca._1895.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 08491ca76c89a53b2310c422f34da424027ab929d2fb08ee7ad1cb672d545b2a
 image_width: 960
@@ -89,7 +89,7 @@ note: |-
   看这幅印刷品先找宣礼塔与清真寺轮廓：倭马亚清真寺的塔群与 courtyard 是画面主体；再看城市铺展——大马士革的屋顶与棕榈构成绿洲平原；最后看套印色彩：Photochrom 的赭墙与蓝天对比，是它的招牌配色，也是「东方风景」的商品化样式。
 ---
 
-![Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy Land, ca. 1895](https://19century.chenhua.net/photos/1890s/auto-a34c2a54-19dd5664.jpg)
+![Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy Land, ca. 1895](https://photo19c.chenhua.net/photos/1890s/auto-a34c2a54-19dd5664.jpg)
 
 一幅约 1890 至 1900 年的 Photochrom（石印彩色）印刷品：大马士革全景，新娘宣礼塔（Minaret of the Bride）在前。记录作者不详（源站未著录），经维基共享资源开放，公有领域；藏美国国会图书馆，reproduction number LC-DIG-ppmsca-02668，call number LOT 13424, no. 029；媒介著录为 photomechanical print（Photochrom, color），即黑白底片分色套印的彩色印刷。
 

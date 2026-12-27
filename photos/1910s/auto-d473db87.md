@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-d473db87-d414cdb8.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-d473db87-d414cdb8.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/RMS_Titanic_passenger_liner_in_Southampton.jpg/960px-RMS_Titanic_passenger_liner_in_Southampton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 0ec89694ea4ed1b6ad6d7957a270d8e8e531aa5dc3ef5fd1911e1fa4d99c801d
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   来源为维基共享资源，公有领域。看这张照片先注意船体与码头的关系：缆绳、吊臂与岸上人群的尺度对比，说明这张照片的记录重点是『船在港口中』而非出发仪式——这种平常视角在沉船后显得格外沉重：它拍下的正是灾难前最后的日常。
 ---
 
-![RMS Titanic passenger liner in Southam](https://20century.chenhua.net/photos/1910s/auto-d473db87-d414cdb8.jpg)
+![RMS Titanic passenger liner in Southam](https://photo20c.chenhua.net/photos/1910s/auto-d473db87-d414cdb8.jpg)
 
 一张 1912 年的纪实照片：南安普敦港的泰坦尼克号邮轮。记录未署作者，经维基共享资源开放，公有领域；源站著录与 Titanic Landing 项目的幻灯片影像相关。
 

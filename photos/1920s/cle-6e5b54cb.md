@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://20century.chenhua.net/photos/1920s/cle-6e5b54cb-0e50ee9b.jpg
+image: https://photo20c.chenhua.net/photos/1920s/cle-6e5b54cb-0e50ee9b.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2002.69/2002.69_web.jpg
 image_sha256: 67fc41461c103b7747f1ba8865f7bfba3437af2b58c0e4b25cf18cb3665f0c37
 image_width: 731
@@ -74,7 +74,7 @@ note: |-
   看这件作品先分辨它是照片还是速写：Atget 的影像既是文档也是诗，边界模糊；CC0 开放让它成为可自由研究的样本，观看无门槛，正是公共馆藏的意义。
 ---
 
-![Nymphéa](https://20century.chenhua.net/photos/1920s/cle-6e5b54cb-0e50ee9b.jpg)
+![Nymphéa](https://photo20c.chenhua.net/photos/1920s/cle-6e5b54cb-0e50ee9b.jpg)
 
 一张 1922–1923 年的摄影作品：《睡莲》（Nymphéa）。作者 Eugène Atget（1857–1927），法国摄影师，以系统记录巴黎旧建筑、街道与工艺品著称；此件现藏克利夫兰艺术博物馆（馆藏编号 2002.69），以 CC0 开放，源站无详细著录，内容依题名与作者语境推断。
 

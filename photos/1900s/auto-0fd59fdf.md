@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-0fd59fdf-5d3b4b65.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-0fd59fdf-5d3b4b65.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/9/9f/Market_Street%2C_San_Francisco%2C_in_ruins_%281906%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: 2b78019b008b3fa4319eeba7a1f1c3b9ca0baa69a948da3a05fa77a67b62728e
 image_width: 757
@@ -79,7 +79,7 @@ note: |-
   看这张照片先注意街道的走向与两侧废墟的层次：市场街原本的商业立面还在不在——灾难照片的看点在「对比」：什么被烧掉了，什么还立着；一张照片里，一座城市的轴线断了又接。 灾难照片的看点在「对比」：什么被烧掉了，什么还立着；一张照片里，一座城市的轴线断了又接——市场街的重生从这里开始被记录。
 ---
 
-![Market Street, San Francisco, in ruins](https://20century.chenhua.net/photos/1900s/auto-0fd59fdf-5d3b4b65.jpg)
+![Market Street, San Francisco, in ruins](https://photo20c.chenhua.net/photos/1900s/auto-0fd59fdf-5d3b4b65.jpg)
 
 一张 1906 年的纪实照片：「Market Street, San Francisco, in ruins」——灾难后的旧金山市场街。记录出自 H.C. White 公司，经维基共享资源开放，公有领域；照片出自《纽约时报》影像档案（经其在线商店释出）。
 

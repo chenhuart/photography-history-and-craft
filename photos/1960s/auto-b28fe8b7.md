@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1960s/auto-b28fe8b7-5ff6bfb8.jpg
+image: https://photo20c.chenhua.net/photos/1960s/auto-b28fe8b7-5ff6bfb8.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Shepard_Hoisted_from_Mercury_Capsule_-_GPN-2000-001025.jpg/960px-Shepard_Hoisted_from_Mercury_Capsule_-_GPN-2000-001025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: cfc851974fb59f39fa35e68d69c6d9d4087b999cc7cd2c254be4de15ce43f1d2
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   看这张影像先看吊索与座舱：谢泼德被吊起的位置、海面的状态——十五分钟的太空飞行，收尾于这一吊；回收队是海军陆战队直升机机组，吊收是溅落后的标准程序，十五分半的飞行就此收尾。
 ---
 
-![Shepard Hoisted from Mercury Capsule -](https://20century.chenhua.net/photos/1960s/auto-b28fe8b7-5ff6bfb8.jpg)
+![Shepard Hoisted from Mercury Capsule -](https://photo20c.chenhua.net/photos/1960s/auto-b28fe8b7-5ff6bfb8.jpg)
 
 一张 1961 年的航天影像：美国海军陆战队直升机回收队把宇航员艾伦·谢泼德（Alan Shepard）从水星飞船吊起——1961 年 5 月 5 日，谢泼德成为第一个进入太空的美国人，自由 7 号水星飞船执行了 15 分 22 秒的亚轨道飞行；溅落大西洋后，飞船被直升机吊回。影像编号 GPN-2000-001025，记录作者不详（源站未著录），经维基共享资源开放，公有领域。
 

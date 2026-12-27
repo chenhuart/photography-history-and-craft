@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-87fbe9fe-c7f54b3b.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-87fbe9fe-c7f54b3b.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/San_Francisco_Earthquake.jpg/960px-San_Francisco_Earthquake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 536ac0c8f0c6759b17bb3323dfd24bcac9f7c8110261ff90d255578d9f99b15c
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先找街道上的行人与远处的烟光，再想根特的自述——照片里最动人的不是灾难，而是灾难中照常行走的人。
 ---
 
-![San Francisco Earthquake](https://20century.chenhua.net/photos/1900s/auto-87fbe9fe-c7f54b3b.jpg)
+![San Francisco Earthquake](https://photo20c.chenhua.net/photos/1900s/auto-87fbe9fe-c7f54b3b.jpg)
 
 一张 1906 年的纪实照片：旧金山地震灾后的 SACRAMENTO 街（Sacramento St.）景象，出自阿诺德·根特（Arnold Genthe）的摄影，作者为根特本人，图像经维基共享资源开放，公有领域。根特自述（As I Remember）：这张照片显示「地震的结果、火灾的开始与人们的态度」，摄于火灾第一天的清晨，地点在 Powell 街附近 Miles Place（今 Miller Place）。
 

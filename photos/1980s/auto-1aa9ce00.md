@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1980s/auto-1aa9ce00-7c77168b.jpg
+image: https://photo20c.chenhua.net/photos/1980s/auto-1aa9ce00-7c77168b.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/The_Space_Shuttle_Columbia_on_Rogers_Dry_lakebed_at_Edwards_AFB_after_landing_to_complete_its_first_orbital_mission_on_April_14%2C_1981_%28ECN-14697%29.jpg/960px-The_Space_Shuttle_Columbia_on_Rogers_Dry_lakebed_at_Edwards_AFB_after_landing_to_complete_its_first_orbital_mission_on_April_14%2C_1981_%28ECN-14697%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 2f074ad1a2cc128663be50bf2e897e2fae3386e7f512159dd0e87a4434a6d43d
 image_width: 960
@@ -87,7 +87,7 @@ note: |-
   补充：画面中航天飞机位于干湖床中央，四周荒滩开阔，机身热釉瓦色深；帧出自 NASA Armstrong 档案编号 ECN-14697。
 ---
 
-![The Space Shuttle Columbia on Rogers D](https://20century.chenhua.net/photos/1980s/auto-1aa9ce00-7c77168b.jpg)
+![The Space Shuttle Columbia on Rogers D](https://photo20c.chenhua.net/photos/1980s/auto-1aa9ce00-7c77168b.jpg)
 
 一帧 1981 年的航天影像：「哥伦比亚号」完成任务首次轨道飞行后降落在爱德华兹空军基地罗杰斯干湖床，编号 ECN-14697，源站著录记日期为 1981 年 4 月 14 日，记录署名 NASA Armstrong 飞行研究中心，公有领域。源站著录写明：技术人员随后把航天飞机拖回德莱登飞行研究中心做飞行后处理与下次任务准备。
 

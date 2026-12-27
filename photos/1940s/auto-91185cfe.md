@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-91185cfe-53d1db4d.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-91185cfe-53d1db4d.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/81/Dunkirk%29_-_%28Marshall_Plan_Helps_Revive_Dunkirk_-_DPLA_-_66f540a4611d1efff48404254e6eab47.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: 90b0635af9fc3b3b28148bfdeea47ab8530d54a1704c14ba4e50597517c0cad4
 image_width: 845
@@ -81,7 +81,7 @@ note: |-
   看这张照片先看重建的迹象：港口的设施、作业的场面——一座城市的复兴，从码头开始——港口的重启，是敦刻尔克重新接入世界的第一步——码头转，城市才转——援助的第一批机器卸在码头上，复兴就从这里装卸。
 ---
 
-![Dunkirk) - (Marshall Plan Helps Revive](https://20century.chenhua.net/photos/1940s/auto-91185cfe-53d1db4d.jpg)
+![Dunkirk) - (Marshall Plan Helps Revive](https://photo20c.chenhua.net/photos/1940s/auto-91185cfe-53d1db4d.jpg)
 
 一张 1948 年的纪实照片：马歇尔计划帮助敦刻尔克（Dunkirk）复兴。记录署名美国国务院，影像由美国国家档案馆转出（经数字公共图书馆 DPLA 合作项目数字化），经维基共享资源开放，公有领域。
 

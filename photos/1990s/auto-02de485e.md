@@ -64,7 +64,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1990s/auto-02de485e-5c99ba1c.jpg
+image: https://photo20c.chenhua.net/photos/1990s/auto-02de485e-5c99ba1c.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/STS-31_Discovery%2C_lands_on_EAFB_concrete_runway_22.jpg/1920px-STS-31_Discovery%2C_lands_on_EAFB_concrete_runway_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 4d1d00298741a9e0039f7b875483ddd3b2676f91bde348a78d471343f5766180
 image_width: 1593
@@ -81,7 +81,7 @@ note: |-
   补充：画面近处可见机身前段的发动机舱与机头座舱盖，跑道混凝土在前景延伸；帧出自 NASA STS-31 档案，是接地瞬间的侧机位记录。
 ---
 
-![STS-31 Discovery, lands on EAFB concrete runway 22](https://20century.chenhua.net/photos/1990s/auto-02de485e-5c99ba1c.jpg)
+![STS-31 Discovery, lands on EAFB concrete runway 22](https://photo20c.chenhua.net/photos/1990s/auto-02de485e-5c99ba1c.jpg)
 
 一帧 1990 年 4 月的航天影像：「发现号」轨道器（OV-103）在 STS-31 任务后降落在爱德华兹空军基地 22 号混凝土跑道，编号 STS031-S-136，源站著录记前起落架与主起落架接地的瞬间，视角自机身主发动机看向机头，记录署名 NASA，公有领域。
 

@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/objects/1900s/auto-26aef174-216e7e68.jpg
+image: https://photo20c.chenhua.net/objects/1900s/auto-26aef174-216e7e68.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Postcard_of_Izola_1900.jpg/960px-Postcard_of_Izola_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 0f363eae3bf14d3d975dd3c175a1e4859f52bcfc419a85eb12ba633392536a4f
 image_width: 960
@@ -76,7 +76,7 @@ note: |-
   补充：画面为亚得里亚海畔小镇伊佐拉的明信片；观看时先找海岸线的走向，再看镇屋的排布与票面格式——1900 年的邮政图像，是小城的第一张名片。
 ---
 
-![Postcard of Izola 1900](https://20century.chenhua.net/objects/1900s/auto-26aef174-216e7e68.jpg)
+![Postcard of Izola 1900](https://photo20c.chenhua.net/objects/1900s/auto-26aef174-216e7e68.jpg)
 
 一张 1900 年的明信片，画面是亚得里亚海畔小镇伊佐拉。作者不详，源站著录只有一句「Postcard of Izola」，另附奥地利国家图书馆的馆藏编号（AKON/AK109_224）；记录经维基共享资源开放，公有领域。
 

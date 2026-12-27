@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-1ee48dde-05a2144d.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-1ee48dde-05a2144d.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Spinner_in_Vivian_Cotton_Mills._Been_at_it_2_years._Where_will_her_good_looks_be_in_10_years%5E_Cherryville%2C_N.C._-_NARA_-_523111.jpg/960px-Spinner_in_Vivian_Cotton_Mills._Been_at_it_2_years._Where_will_her_good_looks_be_in_10_years%5E_Cherryville%2C_N.C._-_NARA_-_523111.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: dbba6b3b4537acd98dd3b36486d31e03048d1938148f52b07e92067f15507556
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张照片先看人物的年纪与工位——纺机前的站姿、手上的活；再想标题那句反问：摄影在当时不是审美，是证词。
 ---
 
-![Spinner in Vivian Cotton Mills. Been a](https://20century.chenhua.net/photos/1900s/auto-1ee48dde-05a2144d.jpg)
+![Spinner in Vivian Cotton Mills. Been a](https://photo20c.chenhua.net/photos/1900s/auto-1ee48dde-05a2144d.jpg)
 
 一张 1908 年 11 月 10 日拍摄的纪实照片：北卡罗来纳州切里维尔（Cherryville）维维安棉纺厂（Vivian Cotton Mills）里一名细纱工（spinner），底特律出版公司系档案，存于美国国家档案馆，编号 NARA 523111。记录署名刘易斯·海因（Lewis Hine）——美国儿童劳动运动的影像旗手，经维基共享资源开放，公有领域。
 

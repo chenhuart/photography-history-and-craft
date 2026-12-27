@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-1bb5c57f-8e6cc5cf.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-1bb5c57f-8e6cc5cf.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1989.27/1989.27_web.jpg
 image_sha256: 0888694970a87a5c1a0952fefbabd66df7f2691470def489880a63695d608569
 image_width: 1263
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找岩洞与水面的人工痕迹：一座公园被拍成「风景」，而它本身是设计与施工的结果——Marville 拍的是自然的「人造版本」，这种题材在 1858 年还很新——公园是皇帝送给巴黎的礼物，照片是这份礼物的收据。看这张照片先找岩洞与水面的人工痕迹：一座公园被拍成「风景」，而它本身是设计与施工的结果——Marville 拍的是自然的「人造版本」，这种题材在 1858 年还很新——公园是皇帝送给巴黎的礼物，照片是这份礼物的收据。
 ---
 
-![View of the Small Grotto toward the Deer Pond, Bois de Boulogne](https://19century.chenhua.net/photos/1850s/cle-1bb5c57f-8e6cc5cf.jpg)
+![View of the Small Grotto toward the Deer Pond, Bois de Boulogne](https://photo19c.chenhua.net/photos/1850s/cle-1bb5c57f-8e6cc5cf.jpg)
 
 一张 1858 年的照片，源站题名「View of the Small Grotto toward the Deer Pond, Bois de Boulogne」——布洛涅森林小岩洞朝向鹿池的景观。记录署名 Charles Marville（法国，1813–1879），现藏克利夫兰艺术博物馆（编号 1989.27），CC0 开放。
 

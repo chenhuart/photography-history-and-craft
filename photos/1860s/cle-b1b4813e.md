@@ -56,7 +56,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-b1b4813e-fb0e7f55.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-b1b4813e-fb0e7f55.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2021.55/2021.55_web.jpg
 image_sha256: 192562c1d89fab0bbe60df17c32c9e9ee8e499f67e2f5bacf7b1d0b1be4e902e
 image_width: 900
@@ -79,7 +79,7 @@ note: |-
   看这张照片先找桥墩的浇筑状态：哪一部分已完成、哪一部分还在搭架；再看题名的日期——1861 年 7 月 21 日，一个工程瞬间被照片固定成档案。
 ---
 
-![Chemin de fer de Toulouse à Bayonne. Pont de l'Aran (en trois arches de 17m d'ouverture chacune). Situation des travaux au 21 juillet 1861](https://19century.chenhua.net/photos/1860s/cle-b1b4813e-fb0e7f55.jpg)
+![Chemin de fer de Toulouse à Bayonne. Pont de l'Aran (en trois arches de 17m d'ouverture chacune). Situation des travaux au 21 juillet 1861](https://photo19c.chenhua.net/photos/1860s/cle-b1b4813e-fb0e7f55.jpg)
 
 一帧摄于 1861 年的法国工程照片：《图卢兹至巴约铁路，阿朗桥（三孔各十七米跨度）。施工状况，1861 年 7 月 21 日》（Chemin de fer de Toulouse à Bayonne. 阿朗桥…… Situation des travaux au 21 juillet 1861）。记录署名爱德华·鲍尔多斯（Édouard Baldus，1813–1889，法国人）。现藏克利夫兰艺术博物馆，馆藏编号 2021.55，以 CC0 开放。
 

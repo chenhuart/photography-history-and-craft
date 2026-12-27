@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-e4e1a39e-2052541c.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-e4e1a39e-2052541c.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Church_of_the_Syrian_Christians_in_Jerusalem._1900._ppmsca.10707.jpg/960px-Church_of_the_Syrian_Christians_in_Jerusalem._1900._ppmsca.10707.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: c9b9244fb4c4f14dcf22efe42cc68e56f1f4155ed0e0e5f1d480c9c7e765733f
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先找教堂的规模：与周边建筑相比的「little」；再看细部——门楣、窗拱与装饰线脚，是社群审美的最小单元。
 ---
 
-![Church of the Syrian Christians in Jer](https://20century.chenhua.net/photos/1900s/auto-e4e1a39e-2052541c.jpg)
+![Church of the Syrian Christians in Jer](https://photo20c.chenhua.net/photos/1900s/auto-e4e1a39e-2052541c.jpg)
 
 一张 1900 年的纪实照片：耶路撒冷的叙利亚基督徒（Syrian Christians）教堂。记录署名 Underwood & Underwood，来源维基共享资源，公有领域，藏于美国国会图书馆（编号 ppmsca.10707）；源站著录只有一句：「Beautiful little church of the Syrian Christians, Jerusalem, Palestine」。
 

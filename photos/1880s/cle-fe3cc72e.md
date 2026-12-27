@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1880s/cle-fe3cc72e-8a3a55a7.jpg
+image: https://photo19c.chenhua.net/photos/1880s/cle-fe3cc72e-8a3a55a7.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2023.121.13.2/2023.121.13.2_web.jpg
 image_sha256: d189e6b4bd4fdda5d2807711207cdb6a77914376dea3648f0e447d9368a94620
 image_width: 623
@@ -72,7 +72,7 @@ note: |-
   看这张照片先看驼具：鞍鞯、笼头与驮架的形制能判断它属军用还是私乘；再看背景的地貌与植被——骆驼出现的环境，往往就是这帧影像的地理注脚。
 ---
 
-![Captain Bailward's camel (verso, left)](https://19century.chenhua.net/photos/1880s/cle-fe3cc72e-8a3a55a7.jpg)
+![Captain Bailward's camel (verso, left)](https://photo19c.chenhua.net/photos/1880s/cle-fe3cc72e-8a3a55a7.jpg)
 
 一张约 1882 至 87 年拍于南亚的照片：「贝沃德上尉的骆驼」（Captain Bailward’s camel），为达亚尔 album 册页中的一幅，以背面（verso, left）编号 2023.121.13.2 存藏。记录署名拉贾·丁·达亚尔（Raja Deen Dayal，1844–1905），现藏克利夫兰艺术博物馆，以 CC0 开放；源站未附著录，画面内容以题名为据。
 

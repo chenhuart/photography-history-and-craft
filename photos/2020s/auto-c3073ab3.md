@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://21century.chenhua.net/photos/2020s/auto-c3073ab3-aff0c6be.jpg
+image: https://photo21c.chenhua.net/photos/2020s/auto-c3073ab3-aff0c6be.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Perseverance_Landing_Skycrane.jpg/960px-Perseverance_Landing_Skycrane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 1bb55a1c87226ee49dc1996020b04cacb18ac6f90e7c27527463a6a67f470f86
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这帧影像先找缆绳：一根绳子把两台机器连在一起——火星着陆最「细」的一根线，承载着最重的一步。
 ---
 
-![Perseverance Landing Skycrane](https://21century.chenhua.net/photos/2020s/auto-c3073ab3-aff0c6be.jpg)
+![Perseverance Landing Skycrane](https://photo21c.chenhua.net/photos/2020s/auto-c3073ab3-aff0c6be.jpg)
 
 一帧 2021 年 2 月的影像：毅力号火星车着陆过程中的「空中吊车」（Skycrane）阶段，源站著录写明这是高分辨率静态影像，出自多台相机拍摄的着陆视频，相机安装在下降级上，拍摄日 2021 年 2 月 18 日，记录署名 NASA，公有领域。
 

@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-ecbf28b9-9b5a6d50.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-ecbf28b9-9b5a6d50.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.77/2024.77_web.jpg
 image_sha256: f21abd071a9e7e15ec14bf71c757a133a08e89357a3e5c77157961c7428ae242
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找岩壁的凿痕与入口的高差：洞穴建筑的内部空间在照片里几乎不可见，入口就是全部叙事——「接近」的过程被镜头保存为一次仪式。
 ---
 
-![Caves of Karlie: No. 1, The Approach](https://19century.chenhua.net/photos/1850s/cle-ecbf28b9-9b5a6d50.jpg)
+![Caves of Karlie: No. 1, The Approach](https://photo19c.chenhua.net/photos/1850s/cle-ecbf28b9-9b5a6d50.jpg)
 
 一张约 1855 至 1862 年的照片：题名「卡利洞穴：第 1 帧，入口」（Caves of Karlie: No. 1, The Approach），画面主体是印度卡利（Karli）佛教洞穴的入口景观。记录署名 William Johnson（英国摄影师，1852–1868 年在印度活动），现藏克利夫兰艺术博物馆，编号 2024.77，CC0 开放。
 

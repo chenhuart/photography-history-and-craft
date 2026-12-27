@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-f3069fb3-f0a825ba.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-f3069fb3-f0a825ba.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/A_special_coach_of_Taiwan_Railway_1910.jpg/960px-A_special_coach_of_Taiwan_Railway_1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 01bb8a0c2a46a90bc3dd05179f19416b6da977d36f3bee73771998b71f73cb64
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
 
 
 
-![A special coach of Taiwan, China Railway 1910](https://20century.chenhua.net/photos/1910s/auto-f3069fb3-f0a825ba.jpg)
+![A special coach of Taiwan, China Railway 1910](https://photo20c.chenhua.net/photos/1910s/auto-f3069fb3-f0a825ba.jpg)
 
 一张约 1910 年 9 月的纪实照片：中国铁路的特别客车。记录未署作者，出自中国台湾地区总督府交通局铁道部《中国铁路史》下卷（东京：近藤商店活版部，1910 年），经维基共享资源开放，公有领域。
 

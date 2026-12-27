@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-d8471a5e-0b6f8776.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-d8471a5e-0b6f8776.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/East_Melbourne_1900.jpg/960px-East_Melbourne_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 8ac23c1c1672e8927c0ff601b7f76f21b7f2ba08a9206e0ab273b04af0a8b61e
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这幅图先找板球场与周边街道：运动场是 1900 年社区生活的锚点；再看地块划分的密度——那是城市从乡村向街区过渡的证据。
 ---
 
-![East Melbourne 1900](https://20century.chenhua.net/photos/1900s/auto-d8471a5e-0b6f8776.jpg)
+![East Melbourne 1900](https://photo20c.chenhua.net/photos/1900s/auto-d8471a5e-0b6f8776.jpg)
 
 一帧约 1900 年的照片：墨尔本与都市工程局（Melbourne and Metropolitan Board of Works）1900 年出版的东墨尔本（East Melbourne）详图，覆盖 Jolimont Street、Swan Street、Jolimont Road 与 Scotch College 板球场一带，后由东墨尔本历史学会重刊。记录署名墨尔本与都市工程局，来源维基共享资源，公有领域。
 

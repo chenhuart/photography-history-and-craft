@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/1860s-tintype-1b17a689.jpg
+image: https://photo19c.chenhua.net/photos/1860s/1860s-tintype-1b17a689.jpg
 source_image: https://ids.si.edu/ids/deliveryService?id=NMAAHC-2008_9_34
 image_sha256: 1295d0102323c7e54fec5ca1d21cb7f2ddca1fc4ae4863674ac26c3213a8cc8a
 image_width: 1053
@@ -78,7 +78,7 @@ note: |-
   看这张照片先找衣饰与姿态：一张锡版照里的普通人，如何借一块铁皮在档案里留下姓名——这是摄影民主化最朴素的一帧。
 ---
 
-![安迪·威尔逊的锡版照](https://19century.chenhua.net/photos/1860s/1860s-tintype-1b17a689.jpg)
+![安迪·威尔逊的锡版照](https://photo19c.chenhua.net/photos/1860s/1860s-tintype-1b17a689.jpg)
 
 一张 1860 年代的美国锡版照（tintype）：画面主体是一位名为安迪·威尔逊的黑人男子。记录未署作者，现藏史密森尼非裔美国人历史文化国家博物馆，以 CC0 开放；源站未附著录。馆藏记录称他是内战时期被叫作「contraband」（违禁品）的仆役。
 

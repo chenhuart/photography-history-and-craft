@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1880s/auto-bdca00cd-ca43bc79.jpg
+image: https://photo19c.chenhua.net/photos/1880s/auto-bdca00cd-ca43bc79.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Sven_Hedin_on_31_May_1889_%28cropped%29.jpg/960px-Sven_Hedin_on_31_May_1889_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 3f0b2d936962f3f79e82909576f6d0e58340b2df92f5b08f7d0f93a9ddf4d1eb
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这张照片先看裁切后的构图：主体被放大，背景信息减少——裁切改变了观看的焦点，这是图像在流传中被再编辑的例子。裁切版是档案流通中的再编辑，改变了原作的观看焦点。
 ---
 
-![Sven Hedin on 31 May 1889 (cropped)](https://19century.chenhua.net/photos/1880s/auto-bdca00cd-ca43bc79.jpg)
+![Sven Hedin on 31 May 1889 (cropped)](https://photo19c.chenhua.net/photos/1880s/auto-bdca00cd-ca43bc79.jpg)
 
 一张 1889 年 5 月 31 日拍摄的摄影影像（裁切版）：瑞典探险家斯文·赫定（Sven Hedin），记录者 Gösta Florman，中亚；来源维基共享资源，公有领域，藏于挪威国家图书馆。
 

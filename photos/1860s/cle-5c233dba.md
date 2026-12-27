@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-5c233dba-367a3a93.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-5c233dba-367a3a93.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.5.45/2024.5.45_web.jpg
 image_sha256: 01c5491c9e93fd49a0bd9a930fb1acf59033185425fe7a70eae286171ed3df25
 image_width: 900
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找建筑的整体几何：八角形的体量、中央穹顶与门洞的层次——再对照今日实景，留意百余年间周围地貌与植被的变化。
 ---
 
-![Secundra Near Agra. The Mausoleum of the Emperor Akbar](https://19century.chenhua.net/photos/1860s/cle-5c233dba-367a3a93.jpg)
+![Secundra Near Agra. The Mausoleum of the Emperor Akbar](https://photo19c.chenhua.net/photos/1860s/cle-5c233dba-367a3a93.jpg)
 
 一帧摄于 1863 至 1870 年间的印度建筑照片：阿格拉附近的 Secundra（今法特普尔西克里），莫卧儿皇帝阿克巴的陵墓。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）——他在印度的十年是摄影史上传记式的篇章，与合伙人一起把湿版工艺带进喜马拉雅山与恒河流域。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.45，CC0 开放。
 

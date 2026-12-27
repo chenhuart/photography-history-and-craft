@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-29a4f29c-897393ef.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-29a4f29c-897393ef.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.5.24/2024.5.24_web.jpg
 image_sha256: abf71e8a998df5003f6f659dfb6eee34143e14e818ac0afb445bc6bc93c83246
 image_width: 900
@@ -74,7 +74,7 @@ note: |-
   补充：画面为班德普尔峰与朱穆诺特里峰，雪山构成主体；观看时先找两峰的相对位置，再看山体的走向。
 ---
 
-![The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the J](https://19century.chenhua.net/photos/1860s/cle-29a4f29c-897393ef.jpg)
+![The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the J](https://photo19c.chenhua.net/photos/1860s/cle-29a4f29c-897393ef.jpg)
 
 一张 1863–70 年间的照片：《上喜马拉雅：班德普尔峰与朱穆诺特里峰，海拔 20,458 英尺》。记录署名塞缪尔·博恩（Samuel Bourne，1834–1912），藏克利夫兰艺术博物馆（编号 2024.5.24），CC0 开放。源站未附著录描述，画面以题名为准。
 

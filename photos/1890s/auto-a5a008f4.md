@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-a5a008f4-686628e4.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-a5a008f4-686628e4.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Thomas_Edison_by_William_Kennedy_Laurie_Dickson%2C_1890%2C_cyanotype_on_paper%2C_from_the_National_Portrait_Gallery_-_NPG-NPG_2004_51Edison-000005.jpg/960px-Thomas_Edison_by_William_Kennedy_Laurie_Dickson%2C_1890%2C_cyanotype_on_paper%2C_from_the_National_Portrait_Gallery_-_NPG-NPG_2004_51Edison-000005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 0431cd685e9091a4e2413827d2919a05439ae287d922fa112f9291d9219ad46c
 image_width: 960
@@ -86,7 +86,7 @@ note: |-
   看这张肖像先看蓝色调的层次：氰otype 的蓝不是油墨，而是曝光深浅——明暗全在单色里；再看人物的姿态与手：爱迪生的手常被镜头强调，那是发明家的身体语言；最后看背景：实验室还是影棚布景，会说明拍摄的场合。
 ---
 
-![Thomas Edison by William Kennedy Lauri](https://19century.chenhua.net/photos/1890s/auto-a5a008f4-686628e4.jpg)
+![Thomas Edison by William Kennedy Lauri](https://photo19c.chenhua.net/photos/1890s/auto-a5a008f4-686628e4.jpg)
 
 一张 1890 年的氰otype（blueprint /cyanotype）照片：托马斯·爱迪生肖像。记录出自威廉·肯尼迪·迪克森（William Kennedy Laurie Dickson）之手，原片藏美国国家肖像馆（National Portrait Gallery），编号 NPG 2004.51；该馆已明确将此数字影像以 CC0 释出，现经维基共享资源开放。
 

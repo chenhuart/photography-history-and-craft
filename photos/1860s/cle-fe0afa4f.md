@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-fe0afa4f-9134a2fb.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-fe0afa4f-9134a2fb.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1995.236/1995.236_web.jpg
 image_sha256: 88d8c404fa364c81b0000be71a3b1c46503e7d132427bc510299803e6d7b6c57
 image_width: 727
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找乐器：形制、持握方式与演奏姿态；再看人的排列——合奏的位置关系，往往藏着音乐的社会结构。
 ---
 
-![Arab Musicians](https://19century.chenhua.net/photos/1860s/cle-fe0afa4f-9134a2fb.jpg)
+![Arab Musicians](https://photo19c.chenhua.net/photos/1860s/cle-fe0afa4f-9134a2fb.jpg)
 
 一张 1864 年的影像：阿拉伯乐师（Arab Musicians）。记录署名英国摄影家 Ludovico Wolfgang Hart，现藏克利夫兰艺术博物馆（编号 1995.236），以 CC0 开放。
 

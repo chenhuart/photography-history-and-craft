@@ -66,7 +66,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1990s/auto-7f230eb3-31b1a2e1.jpg
+image: https://photo20c.chenhua.net/photos/1990s/auto-7f230eb3-31b1a2e1.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/STS-31_Discovery%2C_Orbiter_Vehicle_%28OV%29_103%2C_lifts_off_from_KSC_LC_Pad_39B.jpg/1920px-STS-31_Discovery%2C_Orbiter_Vehicle_%28OV%29_103%2C_lifts_off_from_KSC_LC_Pad_39B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: de0b39414121a828be10d6b5d44c99a6bfb114b1f293ce4ed33f8d0eca7be77d
 image_width: 1595
@@ -83,7 +83,7 @@ note: |-
   补充：画面中发射台塔架清晰，烟柱浓密，机身稳离台；帧编号 STS031-S-064，出自 NASA 档案影像。
 ---
 
-![STS-31 Discovery, Orbiter Vehicle (OV) 103, lifts off from KSC LC Pad 39B](https://20century.chenhua.net/photos/1990s/auto-7f230eb3-31b1a2e1.jpg)
+![STS-31 Discovery, Orbiter Vehicle (OV) 103, lifts off from KSC LC Pad 39B](https://photo20c.chenhua.net/photos/1990s/auto-7f230eb3-31b1a2e1.jpg)
 
 一帧 1990 年 4 月 24 日的航天影像：「发现号」轨道器（OV-103）从肯尼迪航天中心 39B 发射台升空，STS-31 任务，编号 STS031-S-064。源站著录写明正式发射时间 8 时 33 分 51.0492 秒（东部夏令时间），乘组五名资深宇航员：施赖弗、小博尔登、麦克坎德雷斯、沙利文与霍利，机上携带哈勃空间望远镜，记录署名 NASA，公有领域。
 

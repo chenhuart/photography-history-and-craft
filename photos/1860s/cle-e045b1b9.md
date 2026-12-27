@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-e045b1b9-dac29f3e.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-e045b1b9-dac29f3e.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1992.238/1992.238_web.jpg
 image_sha256: ba64773f4af65ffca6dec02b602b860d6ab99c8ed2370c58a412fbd1b8a11e30
 image_width: 750
@@ -72,7 +72,7 @@ note: |-
   看这张照片先看山体的层次：近景岩石、中景山脊、远景雾霭——地质照片的价值正在于把「深」拍成「远」；再看画面里有没有人，人的比例就是地貌的尺度尺。
 ---
 
-![East Humboldt Mountains, Utah](https://19century.chenhua.net/photos/1860s/cle-e045b1b9-dac29f3e.jpg)
+![East Humboldt Mountains, Utah](https://photo19c.chenhua.net/photos/1860s/cle-e045b1b9-dac29f3e.jpg)
 
 一张 1868 年的北美纪实照片：犹他州东洪堡山脉的风景。记录署名美国摄影家蒂莫西·奥 Sullivan（Timothy H. O Sullivan，1840–1882），现藏克利夫兰艺术博物馆（编号 1992.238），以 CC0 开放。
 

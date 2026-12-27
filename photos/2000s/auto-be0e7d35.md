@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://21century.chenhua.net/photos/2000s/auto-be0e7d35-9e0b9152.jpg
+image: https://photo21c.chenhua.net/photos/2000s/auto-be0e7d35-9e0b9152.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/ISS001-E-5011_-_First_Image_of_Earth_from_the_International_Space_Station_%28972%29.jpg/960px-ISS001-E-5011_-_First_Image_of_Earth_from_the_International_Space_Station_%28972%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: b9d0779027f4865b5ba949611ba95d4279d49b47d7676a670e95ccdc0e2c9ccc
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这帧影像先找编号的序列感：ISS001 是「第一批」——历史感有时就藏在一个编号里；编号是档案的心跳，每一次跳动都算数。编号是档案的心跳，每一次跳动都算数，ISS001 是第一声。
 ---
 
-![ISS001-E-5011 - First Image of Earth f](https://21century.chenhua.net/photos/2000s/auto-be0e7d35-9e0b9152.jpg)
+![ISS001-E-5011 - First Image of Earth f](https://photo21c.chenhua.net/photos/2000s/auto-be0e7d35-9e0b9152.jpg)
 
 一帧 2000 年 11 月的航天影像：国际空间站第 1 期长期考察期间拍摄的地球影像，编号 ISS001-E-5011，源站著录写明画面为美国境内的景象，由约翰逊航天中心地球科学与遥感单元提供，记录署名 NASA 相关档案，公有领域。
 

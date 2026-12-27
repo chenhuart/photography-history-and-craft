@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-cdf6856d-f24b8aef.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-cdf6856d-f24b8aef.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2019.69/2019.69_web.jpg
 image_sha256: 4863b187be818c9178c89144f30171dc9538e6f49589d797716bfcd8fdb59fb3
 image_width: 550
@@ -72,7 +72,7 @@ note: |-
   看这张照片先数格子里的人数与排列方式，再看每一格的边框——拼版照的「整体」是排版出来的，单格的质感才是摄影本身。
 ---
 
-![Mosaique: The Imperial Court of Napoleon III](https://19century.chenhua.net/photos/1860s/cle-cdf6856d-f24b8aef.jpg)
+![Mosaique: The Imperial Court of Napoleon III](https://photo19c.chenhua.net/photos/1860s/cle-cdf6856d-f24b8aef.jpg)
 
 一张约 1866 年的蛋白印相照片：拿破仑三世的宫廷群像马赛克（拼版）作品。记录署名法国摄影家 André Adolphe-Eugène Disdéri（1819–1889），现藏克利夫兰艺术博物馆（编号 2019.69），以 CC0 开放。
 

@@ -75,7 +75,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://19century.chenhua.net/photos/1880s/auto-fcd97dac-cf322dd9.jpg
+image: https://photo19c.chenhua.net/photos/1880s/auto-fcd97dac-cf322dd9.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Vue_de_la_tour_Eiffel_en_construction_le_10_f%C3%A9vrier_1888_en_vue_de_l%27Exposition_universelle_de_1889%2C_7%C3%A8me_arrondissement%2C_PH73441.jpg/1920px-Vue_de_la_tour_Eiffel_en_construction_le_10_f%C3%A9vrier_1888_en_vue_de_l%27Exposition_universelle_de_1889%2C_7%C3%A8me_arrondissement%2C_PH73441.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: a6b76aa41ead1ef12de547ba70970b3684efd824541e7c39457199fd6b0b881a
 image_width: 1600
@@ -95,7 +95,7 @@ note: |-
   看这张照片先找塔基的钢架与施工设施，再看铂版印相特有的银灰色调——早期施工影像的质感，就藏在这种工艺里。早期施工影像的质感，就藏在铂版印相的银灰色调里。这张照片是铁塔影像中最早的记录之一，具有档案价值。
 ---
 
-![Vue de la tour Eiffel en construction le 10 février 1888 en vue de l'Exposition universelle de 1889, 7ème arrondissement, PH73441](https://19century.chenhua.net/photos/1880s/auto-fcd97dac-cf322dd9.jpg)
+![Vue de la tour Eiffel en construction le 10 février 1888 en vue de l'Exposition universelle de 1889, 7ème arrondissement, PH73441](https://photo19c.chenhua.net/photos/1880s/auto-fcd97dac-cf322dd9.jpg)
 
 一张 1888 年 2 月 10 日拍摄的铂版印相（tirage au platine）摄影影像：巴黎第七区埃菲尔铁塔施工现场，记录者伊波利特·布朗卡尔（Hippolyte Blancard，1843–1924）；来源维基共享资源，CC0 开放。
 

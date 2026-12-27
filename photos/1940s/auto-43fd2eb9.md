@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-43fd2eb9-bcae7786.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-43fd2eb9-bcae7786.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/1944_NormandyLST_clean.jpg/960px-1944_NormandyLST_clean.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 0e42f4b683b90bcaa5fb2cbacfe070877dc514cb6b33db86655f7882e9ddf003
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这张照片先看登陆艇与滩头的距离：浪头多高、艇身多近——一次抢滩的几秒钟，决定了步兵上岸时的姿态；这段航程正是 D 日最危险的几百米；而这段航程，正是 D 日最危险的几百米。
 ---
 
-![1944 NormandyLST clean](https://20century.chenhua.net/photos/1940s/auto-43fd2eb9-bcae7786.jpg)
+![1944 NormandyLST clean](https://photo20c.chenhua.net/photos/1940s/auto-43fd2eb9-bcae7786.jpg)
 
 一张 1944 年 6 月 6 日的诺曼底纪实照片：美国海岸警卫队操作的登陆艇 USS Samuel Chase 上放下一艘 LCVP（人员与车辆登陆艇），在法国奥马哈海滩送上美国陆军第一师（「大红一师」）的部队。记录署名海岸警卫队首席摄影师军士（CPHOM）罗伯特·F·萨金特（Robert F. Sargent），影像经维基共享资源开放，公有领域。
 

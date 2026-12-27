@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-f83ef508-331da777.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-f83ef508-331da777.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Mosqu%C3%A9e_de_Paris%2C_souk%2C_caf%C3%A9_maure_-_btv1b531772984.jpg/960px-Mosqu%C3%A9e_de_Paris%2C_souk%2C_caf%C3%A9_maure_-_btv1b531772984.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 0fce7dd9f9273691d7d66d31a8db00035a682117d17a3cc8945d9283a13e0d72
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   看这张照片先看摊位与商品的陈设：所谓「souk」是清真寺建筑里的再造空间，奇观的流水线连布景都分工明确；市集的「真实感」，正是布景工程的产物。
 ---
 
-![Mosquée de Paris, souk, café maure - b](https://20century.chenhua.net/photos/1920s/auto-f83ef508-331da777.jpg)
+![Mosquée de Paris, souk, café maure - b](https://photo20c.chenhua.net/photos/1920s/auto-f83ef508-331da777.jpg)
 
 一张 1927 年 4 月的新闻照片：巴黎大清真寺内的市集（souk）与摩尔咖啡馆场景。影像由法国 Rol 通讯社（Agence Rol）拍摄，属法国国家图书馆新闻照片档案（编号 Rol 118085，属 Pho20Rol 文档集），经维基共享资源开放，公有领域。
 

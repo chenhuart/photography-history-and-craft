@@ -63,7 +63,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1960s/auto-f75a4d9f-c3fa25e2.jpg
+image: https://photo20c.chenhua.net/photos/1960s/auto-f75a4d9f-c3fa25e2.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Florida_from_Gemini_4_spacecraft.jpg/1920px-Florida_from_Gemini_4_spacecraft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 2fd68c9ad9d0b92f3f6e087558a42f597803b667ecbc348232be3362e7c30abd
 image_width: 1337
@@ -80,7 +80,7 @@ note: |-
   补充：画面中佛罗里达海岸线与发射场可见，陆海之间界线分明；帧编号 S65-33249，出自 NASA 档案影像。
 ---
 
-![Florida from Gemini 4 spacecraft](https://20century.chenhua.net/photos/1960s/auto-f75a4d9f-c3fa25e2.jpg)
+![Florida from Gemini 4 spacecraft](https://photo20c.chenhua.net/photos/1960s/auto-f75a4d9f-c3fa25e2.jpg)
 
 一帧 1965 年 6 月的航天影像：从双子座 4 号飞船上望出去的佛罗里达海岸线与肯尼迪角，拍摄时间是任务飞越美国上空期间，编号 S65-33249，NASA 作品，公有领域。飞船以手动哈苏相机取景，记录署名 NASA。
 

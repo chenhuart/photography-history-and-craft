@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-cb4e8993-fc5690db.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-cb4e8993-fc5690db.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Roman_theatre%2C_interior%2C_Orange%2C_Provence%2C_France-LCCN2001698596.jpg/960px-Roman_theatre%2C_interior%2C_Orange%2C_Provence%2C_France-LCCN2001698596.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 3c8c0316a25c0080679b89e0ee2d3492dcf8656eb5c70fa72f5a46deae380412
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   看这张印刷先找舞台墙的残段与拱券的层数，再看观众席的弧线还剩多少——遗址照片的价值，一半在记录现存的样子，一半在让人想象它完整时的尺度。
 ---
 
-![Roman theatre, interior, Orange, Prove](https://19century.chenhua.net/photos/1890s/auto-cb4e8993-fc5690db.jpg)
+![Roman theatre, interior, Orange, Prove](https://photo19c.chenhua.net/photos/1890s/auto-cb4e8993-fc5690db.jpg)
 
 一幅约 1890 至 1900 年间的 Photochrom 彩色印刷：「Roman theatre, interior, Orange, Provence, France」——法国普罗旺斯奥兰治的罗马剧场内部。出自 Photochrom Print Collection，藏美国国会图书馆，经维基共享资源开放，公有领域。
 

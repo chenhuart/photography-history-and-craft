@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-6b2b46a0-436571e8.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-6b2b46a0-436571e8.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Mare_Island_Naval_Shipyard_around_1900.jpg/960px-Mare_Island_Naval_Shipyard_around_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: ab66df1aa72249fac636607f44f595dbc47d952744cbebb389b3983a6c22e43e
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这张照片先找中央的独立号：一艘退役风帆战列舰在海军船厂里停了几十年——它的存在本身就是海军史的一个层位。
 ---
 
-![Mare Island Naval Shipyard around 1900](https://20century.chenhua.net/photos/1900s/auto-6b2b46a0-436571e8.jpg)
+![Mare Island Naval Shipyard around 1900](https://photo20c.chenhua.net/photos/1900s/auto-6b2b46a0-436571e8.jpg)
 
 一张约 1900 年的黑白纪实照片：美国海军马雷岛造船厂（Mare Island Naval Shipyard）全景，位于加利福尼亚州索拉诺县 Vallejo 市，作者不详，出自美国历史建筑调查／历史工程记录（HAER）档案，公有领域。源站著录写明：画面中央可见前风帆战列舰 USS Independence，该舰 1857 至 1914 年间在马雷岛作为接收舰（receiving ship）使用。
 

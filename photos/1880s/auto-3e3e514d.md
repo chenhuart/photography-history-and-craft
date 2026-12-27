@@ -65,7 +65,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://19century.chenhua.net/photos/1880s/auto-3e3e514d-b5e0d5b4.jpg
+image: https://photo19c.chenhua.net/photos/1880s/auto-3e3e514d-b5e0d5b4.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/46/New_York_and_Brooklyn_Bridge_%281883%29_-_Plate_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: 978c9c7f9a73f429f05644e12e49c5f0eb94b4f2a025b6af397983b1da2e2457
 image_width: 1600
@@ -87,7 +87,7 @@ note: |-
   看这幅版画先找五条通道的分层——步行道居中、铁路与车行道分列两侧；再想俯瞰视角的稀缺：全貌只有一个视点能拍全。
 ---
 
-![New York and Brooklyn Bridge (1883) - Plate 2](https://19century.chenhua.net/photos/1880s/auto-3e3e514d-b5e0d5b4.jpg)
+![New York and Brooklyn Bridge (1883) - Plate 2](https://photo19c.chenhua.net/photos/1880s/auto-3e3e514d-b5e0d5b4.jpg)
 
 一幅 1883 年的版画：《New York and Brooklyn Bridge (1883) - Plate 2》（纽约与布鲁克林大桥图版二），作者佚名；来源维基共享资源，公有领域。
 

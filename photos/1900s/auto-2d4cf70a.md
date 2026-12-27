@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-2d4cf70a-8d2969ba.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-2d4cf70a-8d2969ba.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Children_Playing_in_the_Street_in_%C3%85sg%C3%A5rdstrand.jpg/960px-Children_Playing_in_the_Street_in_%C3%85sg%C3%A5rdstrand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: a62adc25976d1fb8ee80a6f66866edf650254357967b136dda9e0efbe3eea691
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张照片先找孩子的游戏与街道的空间关系——街面、房屋与人的比例；再想蒙克的镜头：他用相机记录的世界，后来如何变成画布上的世界。
 ---
 
-![Children Playing in the Street in Åsgå](https://20century.chenhua.net/photos/1900s/auto-2d4cf70a-8d2969ba.jpg)
+![Children Playing in the Street in Åsgå](https://photo20c.chenhua.net/photos/1900s/auto-2d4cf70a-8d2969ba.jpg)
 
 一张 1901 年的纪实照片：挪威奥斯葛兰（Åsgårdstrand）海边小镇街道上玩耍的儿童。记录署名爱德华·蒙克（Edvard Munch）——画家兼业余摄影者，经维基共享资源开放，公有领域。
 

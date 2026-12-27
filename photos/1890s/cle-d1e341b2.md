@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1890s/cle-d1e341b2-fdad5131.jpg
+image: https://photo19c.chenhua.net/photos/1890s/cle-d1e341b2-fdad5131.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1994.279/1994.279_web.jpg
 image_sha256: 6432914cb2f9550acc0dd7bb710f49d1c31c3c20d4e4054f78c31839258c471d
 image_width: 750
@@ -72,7 +72,7 @@ note: |-
   看这张照片先注意山脊线与天空的比例：夏季的正午光把山体的纹理压得平实——一张「到此一游」的照片，也是山地旅游史的档案；这张图记录了那个年代人如何「占领」一座山。
 ---
 
-![Mount Washington, Massachusetts, July 22, 1890](https://19century.chenhua.net/photos/1890s/cle-d1e341b2-fdad5131.jpg)
+![Mount Washington, Massachusetts, July 22, 1890](https://photo19c.chenhua.net/photos/1890s/cle-d1e341b2-fdad5131.jpg)
 
 一张 1890 年 7 月 22 日的照片：「Mount Washington, Massachusetts, July 22, 1890」——华盛顿山。记录署名罗伯特·斯图尔特·雷德菲尔德（Robert Stuart Redfield），藏克利夫兰艺术博物馆，编号 1994.279，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 

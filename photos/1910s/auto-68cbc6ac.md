@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-68cbc6ac-9ec86979.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-68cbc6ac-9ec86979.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Guantanamo_Bay_-_Boxing_match%2C_U.S._Naval_Station.jpg/960px-Guantanamo_Bay_-_Boxing_match%2C_U.S._Naval_Station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: e14e3d49555cb019b396d44995b2600f6036a3afb0f736e4e62c447805325727
 image_width: 960
@@ -75,6 +75,6 @@ note: |-
   一张约 1910 年发行的明信片：关塔那摩湾美国海军基地的一场拳击比赛，机械照相印相明信片，分背式。作者为 H.H. 斯特拉顿，来源为维基共享资源，公有领域。关塔那摩湾是古巴东南部的海军基地，1903 年起美国在此获得租地权并建立海军站；这张明信片把基地内的体育活动印成图像，属于当时海军生活记录的常见题材。分背式明信片是二十世纪初的标准形制：正面图像、背面分两栏，左侧写地址、右侧写留言，廉价而普及。这类明信片多为照相石印或影印工艺，画面影调偏硬但细节尚存。看这张明信片先看正面的图像：拳击台的布局与观众围法，那是二十世纪初体育娱乐的日常形态，也是海军基地内部生活的记录；再看背面的分栏线——那是这张卡片的身份标识。
 ---
 
-![Guantanamo Bay - Boxing match, U.S. Na](https://20century.chenhua.net/photos/1910s/auto-68cbc6ac-9ec86979.jpg)
+![Guantanamo Bay - Boxing match, U.S. Na](https://photo20c.chenhua.net/photos/1910s/auto-68cbc6ac-9ec86979.jpg)
 
 一张约 1910 年发行的明信片：关塔那摩湾美国海军基地的一场拳击比赛，机械照相印相明信片，分背式。作者为 H.H. 斯特拉顿，来源为维基共享资源，公有领域。关塔那摩湾是古巴东南部的海军基地，1903 年起美国在此获得租地权并建立海军站；这张明信片把基地内的体育活动印成图像，属于当时海军生活记录的常见题材。分背式明信片是二十世纪初的标准形制：正面图像、背面分两栏，左侧写地址、右侧写留言，廉价而普及。这类明信片多为照相石印或影印工艺，画面影调偏硬但细节尚存。看这张明信片先看正面的图像：拳击台的布局与观众围法，那是二十世纪初体育娱乐的日常形态，也是海军基地内部生活的记录；再看背面的分栏线——那是这张卡片的身份标识。

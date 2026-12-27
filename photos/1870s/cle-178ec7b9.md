@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-178ec7b9-bed777a9.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-178ec7b9-bed777a9.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.6.dd/2024.6.dd_web.jpg
 image_sha256: 72177f8ec3b887231c46e95fda6424ca60661d8b172a49006048aa08e73226bd
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先排座位与站位：英军军官与地方首领的位置关系如何安排——合影的构图就是外交的构图；再看服饰细节：军装的徽章与地方的头巾、佩饰，是两种权力语言的并置。
 ---
 
-![The Khan of Lalpura and Officers](https://19century.chenhua.net/photos/1870s/cle-178ec7b9-bed777a9.jpg)
+![The Khan of Lalpura and Officers](https://photo19c.chenhua.net/photos/1870s/cle-178ec7b9-bed777a9.jpg)
 
 一张 1878–80 年间的蛋白印相照片：「The Khan of Lalpura and Officers」——拉尔普拉的汗与军官们的合影。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号 2024.6.dd，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 

@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-016d6fdc-a60dbd9e.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-016d6fdc-a60dbd9e.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Drag_Ball_in_Webster_Hall--1920s.jpg/960px-Drag_Ball_in_Webster_Hall--1920s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: c0363f2a813c6d100dafc6f6b5ce912ad7d791d02d26e68c76964e3d63b1ea08
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   来源为维基共享资源，公有领域。看这张照片先注意舞池中的服饰与灯光：1920 年代的变装舞会照片里，夸张的服饰与昏暗的舞厅灯光构成一种『非常规的正常』——照片记录的不是奇景，而是一群人在特定场合做自己的日常。
 ---
 
-![Drag Ball in Webster Hall--1920s](https://20century.chenhua.net/photos/1920s/auto-016d6fdc-a60dbd9e.jpg)
+![Drag Ball in Webster Hall--1920s](https://photo20c.chenhua.net/photos/1920s/auto-016d6fdc-a60dbd9e.jpg)
 
 一张约 1920 年代的照片：纽约格林威治村 Webster Hall 的 Drag Ball 舞会场景。记录未署作者，经维基共享资源开放，公有领域；源站著录：Webster Hall 在 1920 年代多次举办 Drag Ball，活动大获成功，是当时少数允许变装者公开着装的场合，此类活动持续到经济大萧条为止。
 

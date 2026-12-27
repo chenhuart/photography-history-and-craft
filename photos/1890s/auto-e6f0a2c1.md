@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-e6f0a2c1-3ca17813.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-e6f0a2c1-3ca17813.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Taj_Mahal%2C_Agra%2C_India%2C_ca._1900.jpg/960px-Taj_Mahal%2C_Agra%2C_India%2C_ca._1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 3c4671a7adca8a59ea85fd9227c795eaf7fe9bdd74a1d1b859b9cc713ca872af
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这张照片先找取景角度：正立面对称的构图是泰姬陵照片的规约姿势，再注意水面、步道与陵墓的比例——明信片时代的名胜，是被「摆好」的。
 ---
 
-![Taj Mahal, Agra, India, ca. 1900](https://19century.chenhua.net/photos/1890s/auto-e6f0a2c1-3ca17813.jpg)
+![Taj Mahal, Agra, India, ca. 1900](https://photo19c.chenhua.net/photos/1890s/auto-e6f0a2c1-3ca17813.jpg)
 
 一张约 1900 年的照片：「Taj Mahal, Agra, India」——印度阿格拉的泰姬陵。记录署名底特律出版公司（Detroit Publishing Co.），承苏黎世 Photoglob 授权印制，经维基共享资源开放，公有领域；源站著录并给出国会图书馆的数字编号 cph.3g03582。
 

@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-08ff7fa1-27867bb2.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-08ff7fa1-27867bb2.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Lily_Bell_Street_in_Kanda_Jinbocho_1931.jpg/960px-Lily_Bell_Street_in_Kanda_Jinbocho_1931.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 4c26d9a5df2759b5083c15a50b51e2f1c95e6c2f43bf6de2a4d34ac930d7fc58
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   看这张照片先看招牌与建筑风格——复兴年代的街景比战前更规整；一张街道照片里的城市，是经历过灾难后重新组织的城市。
 ---
 
-![Lily Bell Street in Kanda Jinbocho 1931](https://20century.chenhua.net/photos/1930s/auto-08ff7fa1-27867bb2.jpg)
+![Lily Bell Street in Kanda Jinbocho 1931](https://photo20c.chenhua.net/photos/1930s/auto-08ff7fa1-27867bb2.jpg)
 
 一张 1931–1932 年的东京街景照片：神田神保町的铃兰通り（Suzuran-dōri）。源站著录：这是关东大震灾复兴后的神田神保町铃兰街；影像出自《明治・大正・昭和 東京写真大集成》第 149 页。记录未详署名，经维基共享资源开放，公有领域。
 

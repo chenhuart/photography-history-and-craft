@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-2386b6db-cd50d270.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-2386b6db-cd50d270.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Charlotte_Perkins_Gilman_c._1900.jpg/960px-Charlotte_Perkins_Gilman_c._1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: e9cf7b9c7b9fc00bdfd7c94c2893111f8b8ce1f643754689dc7a1fed448b2cb6
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这张照片先读她的目光与衣着——朴素、直接，没有繁复的装饰；再想她的职业：一位靠写作养活自己、又公开谈论女性处境的女作家，在 1900 年的美国意味着什么。
 ---
 
-![Charlotte Perkins Gilman c. 1900](https://20century.chenhua.net/photos/1900s/auto-2386b6db-cd50d270.jpg)
+![Charlotte Perkins Gilman c. 1900](https://photo20c.chenhua.net/photos/1900s/auto-2386b6db-cd50d270.jpg)
 
 一张约 1900 年的纪实照片：美国作家夏洛特·帕金斯·吉尔曼（Charlotte Perkins Gilman）的肖像。记录出自美国国会图书馆摄影与版画部，数字编号 cph.3c06490，经维基共享资源开放，公有领域；相关影像另见查尔斯·弗莱彻·勒米斯（Charles Fletcher Lummis）旧藏与 Adam Cuerden 的数字化整理。
 

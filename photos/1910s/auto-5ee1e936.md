@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-5ee1e936-016608e6.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-5ee1e936-016608e6.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/110_metre_race_-_Olympic_Games_-_1912_LCCN2014691330.jpg/960px-110_metre_race_-_Olympic_Games_-_1912_LCCN2014691330.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: b8b6ced89f48d63b9a675e07a401de27d93539fe8103111ea90d5d4a28ce92f3
 image_width: 960
@@ -78,6 +78,6 @@ note: |-
   一张 1912 年拍摄的新闻照片：1912 年奥运会的一百十米跨栏比赛，玻璃干版底片，尺寸 5×7 英寸或更小，出版者为贝恩新闻社，来源为美国国会图书馆，编号 LCCN2014691330，经维基共享资源开放，公有领域。1912 年斯德哥尔摩奥运会是第五届现代奥运会，田径是其中的核心项目；一百十米跨栏是当时的短跑跨栏项目。贝恩新闻社是二十世纪初主要的新闻图片社，为各国报纸供应新闻照片；奥运会这类国际赛事正是新闻图片社的重点采集对象，这类照片通过电报与胶版快速传向各地。看这张照片先找赛道与栏架的布局，再看选手的奔跑姿态——那是二十世纪初田径技术形态的记录，也是这项运动被新闻摄影记录的早期时刻之一；玻璃底片的颗粒感反而强化了现场的动感。
 ---
 
-![110 metre race - Olympic Games - 1912 LCCN2014691330](https://20century.chenhua.net/photos/1910s/auto-5ee1e936-016608e6.jpg)
+![110 metre race - Olympic Games - 1912 LCCN2014691330](https://photo20c.chenhua.net/photos/1910s/auto-5ee1e936-016608e6.jpg)
 
 一张 1912 年拍摄的新闻照片：1912 年奥运会的一百十米跨栏比赛，玻璃干版底片，尺寸 5×7 英寸或更小，出版者为贝恩新闻社，来源为美国国会图书馆，编号 LCCN2014691330，经维基共享资源开放，公有领域。1912 年斯德哥尔摩奥运会是第五届现代奥运会，田径是其中的核心项目；一百十米跨栏是当时的短跑跨栏项目。贝恩新闻社是二十世纪初主要的新闻图片社，为各国报纸供应新闻照片；奥运会这类国际赛事正是新闻图片社的重点采集对象，这类照片通过电报与胶版快速传向各地。看这张照片先找赛道与栏架的布局，再看选手的奔跑姿态——那是二十世纪初田径技术形态的记录，也是这项运动被新闻摄影记录的早期时刻之一；玻璃底片的颗粒感反而强化了现场的动感。

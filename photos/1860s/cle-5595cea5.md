@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-5595cea5-3ca4068d.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-5595cea5-3ca4068d.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2020.232/2020.232_web.jpg
 image_sha256: 7ffe51835e1fcb786d8bd6279b0306b36f7d77cb96cdf70f6ad58031e17b3054
 image_width: 900
@@ -74,7 +74,7 @@ note: |-
   看这张照片先分辨墓园的空间层：碑石与围墙构成中景，华南的植被与天光垫出远景——那是 1860 年代通商口岸边缘的安静一角，再看影像的暖调与边角痕迹，判断印相的老化状态。
 ---
 
-![Untitled (Happy Valley Cemetery, Hong Kong)](https://19century.chenhua.net/photos/1860s/cle-5595cea5-3ca4068d.jpg)
+![Untitled (Happy Valley Cemetery, Hong Kong)](https://photo19c.chenhua.net/photos/1860s/cle-5595cea5-3ca4068d.jpg)
 
 一帧摄于 1866 至 1873 年间的中国风景照片：馆藏题名无题，括注指向跑马地（Happy Valley）墓园。记录署名威廉·普赖尔·弗洛伊德（William Pryor Floyd，1834 至 1900 年前后，英国人），来源克利夫兰艺术博物馆，馆藏编号 2020.232，以 CC0 开放。
 

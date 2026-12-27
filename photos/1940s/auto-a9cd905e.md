@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-a9cd905e-8e174dd7.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-a9cd905e-8e174dd7.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/0b/Landing_craft_for_Operation_OVERLORD_at_Southampton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: c6707d076e16a2bba40c4266d850c0d86b0270e1b960de6cee9b1d061c5018ef
 image_width: 800
@@ -81,7 +81,7 @@ note: |-
   看这张照片先看队列：登陆艇的排列长度与间距——一条码头的停泊能力，就是战役的出发规模——码头装得下多少船，滩头就站得上多少兵——集结即战役。
 ---
 
-![Landing craft for Operation OVERLORD a](https://20century.chenhua.net/photos/1940s/auto-a9cd905e-8e174dd7.jpg)
+![Landing craft for Operation OVERLORD a](https://photo20c.chenhua.net/photos/1940s/auto-a9cd905e-8e174dd7.jpg)
 
 一张 1944 年 6 月的诺曼底纪实照片：南安普敦码头，为「霸王行动」集结的登陆艇沿泊位排开，等待 D 日。记录署名汉普顿上尉（Lt Hampton J A），皇家海军官方摄影师，影像属帝国战争博物馆馆藏（编号 A 23731），经维基共享资源开放，公有领域。
 

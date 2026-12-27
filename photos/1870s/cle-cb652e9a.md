@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-cb652e9a-84c0aa78.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-cb652e9a-84c0aa78.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.6.oo/2024.6.oo_web.jpg
 image_sha256: e8823e3f87c7d029abe7d604abc502ccc68fda9695ab3723534b2c78dfa21a67
 image_width: 900
@@ -76,7 +76,7 @@ note: |-
   看这张照片先找堡垒的轮廓与平原的地势关系，再注意画面中有没有营地、道路或人群——随军摄影的记录里，行军痕迹常与风景并存。边境堡垒与平原的并置，正是军事地理记录的标准构图。
 ---
 
-![Fort Battye and Plains of Futtiabad](https://19century.chenhua.net/photos/1870s/cle-cb652e9a-84c0aa78.jpg)
+![Fort Battye and Plains of Futtiabad](https://photo19c.chenhua.net/photos/1870s/cle-cb652e9a-84c0aa78.jpg)
 
 一张 1878 至 1880 年的蛋白印相照片，题名《Fort Battye and Plains of Futtiabad》（巴蒂堡与富提阿巴德平原），记录署名 John Burke；来源为克利夫兰艺术博物馆（馆藏编号 2024.6.oo），CC0 1.0 开放。
 

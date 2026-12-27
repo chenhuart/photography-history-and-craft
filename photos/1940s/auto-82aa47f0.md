@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-82aa47f0-d230327c.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-82aa47f0-d230327c.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Workers_on_the_day_shift_at_the_Richmond%2C_California_shipyards_leaving_the_ferry_in_San_Francisco_fsa8b08495u.jpg/960px-Workers_on_the_day_shift_at_the_Richmond%2C_California_shipyards_leaving_the_ferry_in_San_Francisco_fsa8b08495u.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: bef1f68d9e8454b8231bc9e07b4d60cd7ddba0cfb80d80b2106df92035260c7a
 image_width: 960
@@ -86,7 +86,7 @@ note: |-
   看这张照片先看渡轮与人流：下船的人群、码头的方向感——一场战争工业，先要解决人怎么到厂里，渡轮班次就是生产的节拍器——渡轮的班次就是生产的节拍器。
 ---
 
-![Workers on the day shift at the Richmo](https://20century.chenhua.net/photos/1940s/auto-82aa47f0-d230327c.jpg)
+![Workers on the day shift at the Richmo](https://photo20c.chenhua.net/photos/1940s/auto-82aa47f0-d230327c.jpg)
 
 一张 1943 年的纪实照片：加州里士满船坞的日班工人走下旧金山的渡轮，前往对岸的船厂上班。记录署名安·罗森纳（Ann Rosener），属美国农场安全管理局（FSA）战时纪实项目，影像由美国国会图书馆藏（数字编号 fsa.8b08495），经维基共享资源开放，公有领域。
 

@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-d3fcf7df-532e76e7.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-d3fcf7df-532e76e7.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1999.272/1999.272_web.jpg
 image_sha256: 62039cb175659fa40b4a9d0474aa61435974b513e695019876a7931d27c49bea
 image_width: 683
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找眼神：画家用画笔定义了古典的「静」，镜头却记录了一个老人的「动」——皱纹、微表情、目光的方向，绘画里从不容许的东西，照片全给了。
 ---
 
-![Jean Auguste Dominique Ingres](https://19century.chenhua.net/photos/1850s/cle-d3fcf7df-532e76e7.jpg)
+![Jean Auguste Dominique Ingres](https://photo19c.chenhua.net/photos/1850s/cle-d3fcf7df-532e76e7.jpg)
 
 一张 1852 年的照片：题名「让-奥古斯特-多米尼克·安格尔」（Jean Auguste Dominique Ingres），画中人即新古典主义大师安格尔——大卫的学生、德拉克洛瓦的对手，其时已七十余岁，声望如日中天。记录署名 Victor Laisné（1825–1897），法国摄影师，现藏克利夫兰艺术博物馆，编号 1999.272，CC0 开放。
 

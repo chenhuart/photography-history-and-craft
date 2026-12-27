@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-5221dbd5-2fca728d.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-5221dbd5-2fca728d.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1984.17/1984.17_web.jpg
 image_sha256: b5deaf516166ac0512f28c7a02e1e69b1b2ff6eff71736043f1b942acf6ace48
 image_width: 725
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找喷泉的雕塑与建筑背景：一座喷泉的影像等于一份「城镇公共生活」的记录——水、石头、雕像与路过的人，1853 年的布列塔尼小城就这样被一帧画面收进档案；喷泉是城市的心脏，照片替它把心跳留了下来。
 ---
 
-![Fountain of Notre-Dame at Saint-Brieuc, Brittany](https://19century.chenhua.net/photos/1850s/cle-5221dbd5-2fca728d.jpg)
+![Fountain of Notre-Dame at Saint-Brieuc, Brittany](https://photo19c.chenhua.net/photos/1850s/cle-5221dbd5-2fca728d.jpg)
 
 一张约 1853 年的照片，源站题名「Fountain of Notre-Dame at Saint-Brieuc, Brittany」——布列塔尼圣布里厄的圣母喷泉。记录署名 Louis-Rémy Robert（法国，1811–1882），现藏克利夫兰艺术博物馆（编号 1984.17），CC0 开放。
 

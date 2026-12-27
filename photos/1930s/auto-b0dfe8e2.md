@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-b0dfe8e2-7deb3985.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-b0dfe8e2-7deb3985.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Maria_Rasputin_1930.jpg/960px-Maria_Rasputin_1930.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: ab3729cfea803eb26ad960a2ef49d1856a6027eaef4c70f9096213cb8f271ec2
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这张照片先找采访的场景设置——记者与被访者的位置；一张照片里的采访，是历史人物流亡期的形象工程。
 ---
 
-![Maria Rasputin 1930](https://20century.chenhua.net/photos/1930s/auto-b0dfe8e2-7deb3985.jpg)
+![Maria Rasputin 1930](https://photo20c.chenhua.net/photos/1930s/auto-b0dfe8e2-7deb3985.jpg)
 
 一张 1930 年 11 月 10 日的新闻照片：Maria Rasputin 接受采访。影像由法国 Mcurisse 通讯社（Agence de presse Meurisse）拍摄；源站著录：格里高利·拉斯普京之女 Maria Rasputin（1898–1977）接受西班牙杂志《Estampa》记者采访。影像出自法国国家图书馆系统流通。经维基共享资源开放，公有领域。
 

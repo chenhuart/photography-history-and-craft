@@ -62,7 +62,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1990s/auto-3d7063bb-489e33ae.jpg
+image: https://photo20c.chenhua.net/photos/1990s/auto-3d7063bb-489e33ae.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/d/db/Zarya_from_STS-88.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: 716d2ad403bb1e6a5734c409fc97c3741ff2498887ee30437b9895f8afecb5d4
 image_width: 1445
@@ -79,7 +79,7 @@ note: |-
   补充：画面中舱体在黑暗太空里显出亮部，对接口与舷窗轮廓分明；帧编号 STS088-719-059，出自 NASA 档案影像。
 ---
 
-![Zarya from STS-88](https://20century.chenhua.net/photos/1990s/auto-3d7063bb-489e33ae.jpg)
+![Zarya from STS-88](https://photo20c.chenhua.net/photos/1990s/auto-3d7063bb-489e33ae.jpg)
 
 一帧 1998 年 12 月 6 日的航天影像：以黑暗太空为背景，俄罗斯制造的 FGB（即「曙光号」）正接近画面外的「奋进号」航天飞机与美国制造的节点一号「统一号」。源站著录写明：奋进号舱内，STS-88 乘组正为抓取曙光号准备机械臂，等待交会。编号 STS088-719-059，记录署名 NASA，公有领域。
 

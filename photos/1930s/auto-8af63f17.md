@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-8af63f17-956a762e.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-8af63f17-956a762e.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/White_Angel_Breadline%2C_San_Francisco%2C_1932%2C_by_Dorothea_Lange%2C_4.jpg/960px-White_Angel_Breadline%2C_San_Francisco%2C_1932%2C_by_Dorothea_Lange%2C_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 9becf9a8b7dba4a85a712bd205eb792117efd8b24971b49418df72bed191cd82
 image_width: 960
@@ -88,7 +88,7 @@ note: |-
   看这张照片先比较裁剪与未裁剪版的差异——画幅如何改变叙事；一张照片的两个版本，是摄影编辑史的微型案例。
 ---
 
-![White Angel Breadline, San Francisco, 1932, by Dorothea Lange, 4](https://20century.chenhua.net/photos/1930s/auto-8af63f17-956a762e.jpg)
+![White Angel Breadline, San Francisco, 1932, by Dorothea Lange, 4](https://photo20c.chenhua.net/photos/1930s/auto-8af63f17-956a762e.jpg)
 
 一张 1932 年的纪实照片：旧金山「白衣天使」施粥队列（White Angel Breadline），未裁剪版本。摄影出自 Dorothea Lange；源站著录：Lois Jordan，人称「白衣天使」的富有寡妇设立施粥站，三年间喂养超过一百万饥饿男子；此版为未裁剪版（Version not cropped）。影像经现代艺术博物馆等机构收藏流通。经维基共享资源开放，公有领域。
 

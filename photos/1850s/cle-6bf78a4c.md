@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-6bf78a4c-fd5f6a81.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-6bf78a4c-fd5f6a81.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1998.195/1998.195_web.jpg
 image_sha256: 4551266f73ba3f862abf32b44a4db66fd2c10e88ed9858ceaf109c0f96c6ada5
 image_width: 673
@@ -72,7 +72,7 @@ note: |-
   看这张负片先做一件事：把明暗在脑中翻转回来。负片的黑白是倒的，读它需要一点技术史的知识，这正是它作为文献的价值。
 ---
 
-![Self-Portrait (negative)](https://19century.chenhua.net/photos/1850s/cle-6bf78a4c-fd5f6a81.jpg)
+![Self-Portrait (negative)](https://photo19c.chenhua.net/photos/1850s/cle-6bf78a4c-fd5f6a81.jpg)
 
 一张约 1853 年的照片，题名「自画像（负片）」（Self-Portrait, negative）：摄影师自己的影像，且以负片形态存藏。记录署名路易-雷米·罗贝尔（Louis-Rémy Robert，1811–1882），法国摄影师，现藏克利夫兰艺术博物馆，编号 1998.195，CC0 开放；源站未附著录。
 

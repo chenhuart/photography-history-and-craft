@@ -59,7 +59,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1960s/auto-d99f3f9e-e3161d84.jpg
+image: https://photo20c.chenhua.net/photos/1960s/auto-d99f3f9e-e3161d84.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/8c/Gemini_4_crew_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: 545e74283ec6d4e75ea52cdc163b8a4c99cc0c6a51f6d1894f304a1c981afea4
 image_width: 1266
@@ -77,7 +77,7 @@ note: |-
   看这张影像先看两人的排布：舱内服、姓名与站位——一张标准乘组照，就是双子星任务的门面；拍摄于发射前两天，是任务的官方形象记录；双子星乘组照是标准档案格式。
 ---
 
-![Gemini 4 crew portrait](https://20century.chenhua.net/photos/1960s/auto-d99f3f9e-e3161d84.jpg)
+![Gemini 4 crew portrait](https://photo20c.chenhua.net/photos/1960s/auto-d99f3f9e-e3161d84.jpg)
 
 一张 1965 年 6 月 1 日的航天影像：双子星 4 号乘组肖像——左为驾驶员爱德华·H·怀特二世（Edward H. White II），右为指令长詹姆斯·A·麦克迪维特（James A. McDivitt）。记录署名 NASA，影像经维基共享资源开放，公有领域。
 

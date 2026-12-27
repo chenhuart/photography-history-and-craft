@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-a7476d1d-2f22749d.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-a7476d1d-2f22749d.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1997.13/1997.13_web.jpg
 image_sha256: ec982df5919228f73eb8e5418a4bfbbc2dab987a85630115e91637ac3e8f261c
 image_width: 750
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找宫殿立面与港口天际线的比例：王室建筑的尺度感如何被镜头确认——照片替游客完成了「到过」的仪式。
 ---
 
-![The King's Palace, Naples](https://19century.chenhua.net/photos/1850s/cle-a7476d1d-2f22749d.jpg)
+![The King's Palace, Naples](https://photo19c.chenhua.net/photos/1850s/cle-a7476d1d-2f22749d.jpg)
 
 一张 1852 年前的照片：题名「那不勒斯的国王宫殿」（The King’s Palace, Naples），画面主体是那不勒斯的王室建筑。记录署名 George Wilson Bridges 牧师（Reverend George Wilson Bridges，1788–1863），英国圣公会牧师，现藏克利夫兰艺术博物馆，编号 1997.13，CC0 开放。
 

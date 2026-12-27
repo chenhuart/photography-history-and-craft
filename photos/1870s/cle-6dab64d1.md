@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-6dab64d1-213e2bd5.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-6dab64d1-213e2bd5.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2026.63/2026.63_web.jpg
 image_sha256: 43608b9079819f1e1ea834470b4b15e670e89eb31fe8211c0aab93cd6b3de311
 image_width: 736
@@ -72,7 +72,7 @@ note: |-
   看这张照片先读建筑的序列：山门、殿宇与院落如何层层递进——中国寺院影像的看点是「进深」：空间沿中轴线展开的节奏；再看殿前有没有人与器物，那让建筑有了尺度与生机。
 ---
 
-![Yuen Fu Monastery](https://19century.chenhua.net/photos/1870s/cle-6dab64d1-213e2bd5.jpg)
+![Yuen Fu Monastery](https://photo19c.chenhua.net/photos/1870s/cle-6dab64d1-213e2bd5.jpg)
 
 一张 1873 年的纪实照片：「Yuen Fu Monastery」——圆福寺。记录署名 John Thomson（苏格兰，1837–1921），来源克利夫兰艺术博物馆，馆藏编号 2026.63，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
 

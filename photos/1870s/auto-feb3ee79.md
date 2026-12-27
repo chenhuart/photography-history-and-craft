@@ -69,7 +69,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1870s/auto-feb3ee79-6ba3de07.jpg
+image: https://photo19c.chenhua.net/photos/1870s/auto-feb3ee79-6ba3de07.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Interieur_van_de_Wat_Pra_Keo-tempel_%28Tempel_van_de_Smaragdgroene_Boeddha%29_in_Bangkok%2C_RP-F-F01197-AA.jpg/960px-Interieur_van_de_Wat_Pra_Keo-tempel_%28Tempel_van_de_Smaragdgroene_Boeddha%29_in_Bangkok%2C_RP-F-F01197-AA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 2c9cd7cb73b9490271004ecb561eb777af97729020764cb2be9b1b4def5691f9
 image_width: 960
@@ -89,7 +89,7 @@ note: |-
   看这张照片先找光线的来源：殿内自然光如何照亮佛像与立柱；再看壁画与装饰的层次——寺庙内部照片的价值，正在于保存外部看不见的部分。
 ---
 
-![Interieur van de Wat Pra Keo-tempel (Tempel van de Smaragdgroene Boeddha) in Bangkok, RP-F-F01197-AA](https://19century.chenhua.net/photos/1870s/auto-feb3ee79-6ba3de07.jpg)
+![Interieur van de Wat Pra Keo-tempel (Tempel van de Smaragdgroene Boeddha) in Bangkok, RP-F-F01197-AA](https://photo19c.chenhua.net/photos/1870s/auto-feb3ee79-6ba3de07.jpg)
 
 一张 1870 年的东南亚纪实照片：曼谷玉佛寺（Wat Pra Keo，翡翠佛寺）内部。记录出自荷兰国家博物馆（编号 RP-F-F01197-AA），属「东南亚旅行 50 帧」相册，压印标记为 G.R. Lambert 新加坡，以 CC0 开放。
 

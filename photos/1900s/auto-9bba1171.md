@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-9bba1171-fe4ba80f.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-9bba1171-fe4ba80f.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/1/19/Petropavlovsky_Lighthouse_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: d597e981bc3b903e6879425f9a65d6331877bfb3bdc9da4c1490c3439a1c1fa4
 image_width: 900
@@ -79,7 +79,7 @@ note: |-
   看这张照片先找灯塔的塔身结构与周边环境，再想灯塔的命名传统——一座灯塔的名字，往往就是一个社区的信仰史。
 ---
 
-![Petropavlovsky Lighthouse 1900](https://20century.chenhua.net/photos/1900s/auto-9bba1171-fe4ba80f.jpg)
+![Petropavlovsky Lighthouse 1900](https://photo20c.chenhua.net/photos/1900s/auto-9bba1171-fe4ba80f.jpg)
 
 一张约 1900 年的纪实照片：彼得保罗灯塔（Петропавловский маяк / Petropavlovsky Lighthouse），源站俄文著录注明为「二十世纪初照片」（Фото начала XX века），作者不详，图像经维基共享资源开放，公有领域。源站著录给出了出处链接（lot1959.livejournal.com），属网络档案整理后进入共享资源平台的影像。
 

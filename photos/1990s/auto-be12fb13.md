@@ -62,7 +62,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1990s/auto-be12fb13-54e355f6.jpg
+image: https://photo20c.chenhua.net/photos/1990s/auto-be12fb13-54e355f6.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Rendezvous_with_Zarya_-_GPN-2000-001043.jpg/1920px-Rendezvous_with_Zarya_-_GPN-2000-001043.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 4eec6b6cdb7968561f45c1ce4d628d3940d5d27e9e713abe1e388813c0bf7c96
 image_width: 1029
@@ -79,7 +79,7 @@ note: |-
   补充：画面中云海铺底，曙光号与统一号一前一后，轨道器在前景；帧编号 GPN-2000-001043，出自 NASA 档案影像。
 ---
 
-![Rendezvous with Zarya - GPN-2000-001043](https://20century.chenhua.net/photos/1990s/auto-be12fb13-54e355f6.jpg)
+![Rendezvous with Zarya - GPN-2000-001043](https://photo20c.chenhua.net/photos/1990s/auto-be12fb13-54e355f6.jpg)
 
 一帧 1998 年 12 月的航天影像：以厚重云层为背景，俄罗斯制造的 FGB（曙光号）正接近「奋进号」航天飞机与前景中的美国节点一号「统一号」，STS-88 任务，编号 GPN-2000-001043，记录署名 NASA，公有领域。源站著录写明：奋进号舱内乘组正为抓取曙光号准备机械臂，等待精心编排的交会「舞蹈」。
 

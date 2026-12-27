@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-6cbf4748-20ca8677.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-6cbf4748-20ca8677.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Delhi_Durbar%2C_1911.jpg/960px-Delhi_Durbar%2C_1911.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 4b88520c24126cd35d1cbde065229044aecbb73f9628d291612c6024b2b4fe97
 image_width: 960
@@ -78,7 +78,7 @@ note: |-
   来源为维基共享资源，公有领域，可自由使用与复制。看这张照片先找仪式的排场：华盖、礼服与队列的规整度——帝王典礼照片的价值就在这些精心安排的细节里，它拍的不是人，是权力的布景。
 ---
 
-![Delhi Durbar, 1911](https://20century.chenhua.net/photos/1910s/auto-6cbf4748-20ca8677.jpg)
+![Delhi Durbar, 1911](https://photo20c.chenhua.net/photos/1910s/auto-6cbf4748-20ca8677.jpg)
 
 一张 1911 年的纪实照片：英王乔治五世与玛丽王后在德里举行的帝王典礼（Delhi Durbar）。记录未署作者，源自维基共享资源，公有领域。源站著录注明这是一张经跳蚤市场卖家购得的印刷品扫描，画面日期为 1911 年 12 月 12 日。
 

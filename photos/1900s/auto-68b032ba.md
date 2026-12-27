@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-68b032ba-a8a02b29.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-68b032ba-a8a02b29.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Strand_bij_Colombo_%28Ceylon%29_met_palmen_en_bank%2C_RP-F-F01149-QL.jpg/960px-Strand_bij_Colombo_%28Ceylon%29_met_palmen_en_bank%2C_RP-F-F01149-QL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: b1544b7aba6f223a714469c8590cb130114535a440984c4d6f2e4f4eea7e4605
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张照片先找海滩上的人与长椅的排布：殖民海滨的秩序，就摆在这几把长椅的位置上——谁坐哪里，是那个年代社交地图的一部分。
 ---
 
-![Strand bij Colombo (Ceylon) met palmen](https://20century.chenhua.net/photos/1900s/auto-68b032ba-a8a02b29.jpg)
+![Strand bij Colombo (Ceylon) met palmen](https://photo20c.chenhua.net/photos/1900s/auto-68b032ba-a8a02b29.jpg)
 
 一张约 1900 年的黑白纪实照片：锡兰（今斯里兰卡）科伦坡（Colombo）的海滩，有棕榈树与长椅，编号 RP-F-F01149-QL，作者不详，出自阿姆斯特丹国家图书馆收藏，CC0 开放。源站著录写明：照片右下角压印「Plate Ltd. Ceylon copy right」；这张照片属于一本旅行相册，收录苏门答腊与爪哇的活动与名胜，以及往返荷属东印度的行程。
 

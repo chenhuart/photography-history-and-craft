@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-1c8b5c60-597df043.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-1c8b5c60-597df043.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Oklahoman_boy_during_the_Dust_Bowl_era.jpg/960px-Oklahoman_boy_during_the_Dust_Bowl_era.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: b2b0faa48531eb32173a76d3fe73de924132ff9a815263349d93ec99a72b3f18
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张照片先看孩子的脸与背景——人物肖像里的灾难不在画面里，在照片之外；FSA 照片的价值，正在于它让人成为数据的反面。
 ---
 
-![Oklahoman boy during the Dust Bowl era](https://20century.chenhua.net/photos/1930s/auto-1c8b5c60-597df043.jpg)
+![Oklahoman boy during the Dust Bowl era](https://photo20c.chenhua.net/photos/1930s/auto-1c8b5c60-597df043.jpg)
 
 一张 1936 年 4 月的纪实照片：大尘暴时期俄克拉荷马州 Cimarron 县的一位农家之子。摄影出自 Arthur Rothstein，属农业安全局（FSA）项目，影像数字编号 fsa.8b38282，出自美国国会图书馆版画与摄影部。经维基共享资源开放，公有领域。
 

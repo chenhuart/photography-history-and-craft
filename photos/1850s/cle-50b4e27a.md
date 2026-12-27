@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-50b4e27a-777b4e64.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-50b4e27a-777b4e64.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1991.37/1991.37_web.jpg
 image_sha256: 0f9adc3db618de65e5020f2ea93558f03c98d0abc5b9fd894067de451fc731b4
 image_width: 725
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找门楣与工坊的标识：一座瓷器厂的正门被拍成「建筑」——1852 年的照片里，工业建筑也开始拥有自己的肖像；这张入口照因此是塞夫尔厂最早的形象之一，门里的工坊与门外的世界隔着一道门槛。
 ---
 
-![Doorway to Sèvres Factory](https://19century.chenhua.net/photos/1850s/cle-50b4e27a-777b4e64.jpg)
+![Doorway to Sèvres Factory](https://photo19c.chenhua.net/photos/1850s/cle-50b4e27a-777b4e64.jpg)
 
 一张约 1852 年的照片，源站题名「Doorway to Sèvres Factory」——塞夫尔瓷器厂的入口。记录署名 Louis-Rémy Robert（法国，1811–1882），他是巴黎的摄影师与石印工出身，曾为卢浮宫与博物馆拍摄艺术品，现藏克利夫兰艺术博物馆（编号 1991.37），CC0 开放。
 

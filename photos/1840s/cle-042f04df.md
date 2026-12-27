@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1840s/cle-042f04df-9366b969.jpg
+image: https://photo19c.chenhua.net/photos/1840s/cle-042f04df-9366b969.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2022.19/2022.19_web.jpg
 image_sha256: 72c965439612ce230948de534d38ea44fa0d505c5c2ca5c42967e036028e734b
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找神庙建筑的轮廓与尼罗河的光线：菲莱的伊西斯神庙在 19 世纪中期尚未整体迁往阿布辛贝对岸（那是 20 世纪 60–70 年代大坝工程带来的迁移），这帧西南角的全景因此是它更早的样子。
 ---
 
-![Vue générale prise à l'angle sud-ouest, Philoe](https://19century.chenhua.net/photos/1840s/cle-042f04df-9366b969.jpg)
+![Vue générale prise à l'angle sud-ouest, Philoe](https://photo19c.chenhua.net/photos/1840s/cle-042f04df-9366b969.jpg)
 
 一张 1849–50 年的盐纸照片：源站法文题名「Vue générale prise à l’angle sud-ouest, Philoe」（自西南角眺望的菲莱全景）——自西南角眺望的菲莱（Philoe）全景，即埃及尼罗河上的菲莱岛神庙遗迹。记录署名 Maxime Du Camp（法国，1822–1894），他是 1849–50 年随东方旅行写下的埃及—努比亚影像记录的作家，现藏克利夫兰艺术博物馆（编号 2022.19），CC0 开放。
 

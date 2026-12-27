@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-7f45ffe9-3c5ad11c.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-7f45ffe9-3c5ad11c.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/The_London_Blitz%2C_1940_MH26395_2.jpg/960px-The_London_Blitz%2C_1940_MH26395_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 433c1ac12a10b83f38af085e08bfa2d1df91dca2c40c13842f33eef6f5aec1d2
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这张照片先看病床与洋娃娃：孩子的神情、怀里的娃娃——一张儿童病床，就是大轰炸最直接的控诉，病床边的洋娃娃比战报更锋利——病床边的洋娃娃，比战报更锋利。
 ---
 
-![The London Blitz, 1940 MH26395 2](https://20century.chenhua.net/photos/1940s/auto-7f45ffe9-3c5ad11c.jpg)
+![The London Blitz, 1940 MH26395 2](https://photo20c.chenhua.net/photos/1940s/auto-7f45ffe9-3c5ad11c.jpg)
 
 一张 1940 年的伦敦纪实照片：塞西尔·比顿（Cecil Beaton）拍摄——大伦敦儿童医院（Great Ormond Street Hospital for Sick Children）的病床边，三岁女孩艾琳·邓恩（Eileen Dunne）抱着她的洋娃娃坐着；她在 1940 年 9 月的伦敦空袭中受伤。记录为帝国战争博物馆藏的展览印相（编号 MH 26395_2），经维基共享资源开放，公有领域。
 

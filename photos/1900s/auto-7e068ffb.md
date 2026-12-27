@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-7e068ffb-ffaf97f2.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-7e068ffb-ffaf97f2.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Jerusalem._Tvuaat_HaAretz._1900.jpg/960px-Jerusalem._Tvuaat_HaAretz._1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 4ec119a0234333b17d822c8f89d66d190533d96205d10ad761fb81f2b10bf777
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   看这张照片先对照书页编号找到原始出处，再看城市轮廓与建筑——一页书里的 1900 年，比档案更带叙事温度。
 ---
 
-![Jerusalem. Tvuaat HaAretz. 1900](https://20century.chenhua.net/photos/1900s/auto-7e068ffb-ffaf97f2.jpg)
+![Jerusalem. Tvuaat HaAretz. 1900](https://photo20c.chenhua.net/photos/1900s/auto-7e068ffb-ffaf97f2.jpg)
 
 一张 1900 年的纪实照片：耶路撒冷，出自约瑟夫·施瓦茨（Joseph Schwarz）编著的《以色列土地的景象》（Tvuaat HaAretz）一书 1900 年版第 373 页，由亚伯拉罕·摩西·伦茨（Abraham Moses Luncz）刊行，经维基共享资源开放，公有领域。
 

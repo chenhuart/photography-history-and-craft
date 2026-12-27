@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://21century.chenhua.net/photos/2020s/2022-artemis-a8586db0.jpg
+image: https://photo21c.chenhua.net/photos/2020s/2022-artemis-a8586db0.jpg
 source_image: https://images-assets.nasa.gov/image/KSC-20220822-PH-KLS02_0031/KSC-20220822-PH-KLS02_0031~medium.jpg
 image_sha256: 0a60dc0f68f63bb66b37e712cefffb85d8001b0eb780b73498cb781db53a850e
 image_width: 1280
@@ -75,7 +75,7 @@ note: |-
   补充：画面为飞行准备评审现场，人员与设备构成场景；观看时先找评审席的位置，再看设备屏幕。
 ---
 
-![阿尔忒弥斯 I 飞行准备评审](https://21century.chenhua.net/photos/2020s/2022-artemis-a8586db0.jpg)
+![阿尔忒弥斯 I 飞行准备评审](https://photo21c.chenhua.net/photos/2020s/2022-artemis-a8586db0.jpg)
 
 一帧 2022 年 8 月的影像：阿尔忒弥斯 I 任务的飞行准备评审现场，记录署名 NASA，来源同为 NASA，美国政府作品，公有领域。
 

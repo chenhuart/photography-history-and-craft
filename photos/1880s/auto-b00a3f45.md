@@ -62,7 +62,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://19century.chenhua.net/photos/1880s/auto-b00a3f45-0f3d468a.jpg
+image: https://photo19c.chenhua.net/photos/1880s/auto-b00a3f45-0f3d468a.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/70/New_York_and_Brooklyn_Bridge_%281883%29_-_Plate_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: 01992e7c371a38487cca88e47558782320a6e067c801d8fd4def314a783d85e5
 image_width: 1600
@@ -84,7 +84,7 @@ note: |-
   看这幅版画先找桥面的纵深与两端的桥塔，再看缆索的弧线——中央视点把桥的对称性呈现得最完整。系列图版让同一座桥被多个视点记录，构成完整的图像档案。
 ---
 
-![New York and Brooklyn Bridge (1883) - Plate 9](https://19century.chenhua.net/photos/1880s/auto-b00a3f45-0f3d468a.jpg)
+![New York and Brooklyn Bridge (1883) - Plate 9](https://photo19c.chenhua.net/photos/1880s/auto-b00a3f45-0f3d468a.jpg)
 
 一幅 1883 年的版画：《New York and Brooklyn Bridge (1883) - Plate 9》（纽约与布鲁克林大桥图版九），作者佚名；来源维基共享资源，公有领域。
 

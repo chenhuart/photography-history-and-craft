@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-39b9b5da-007e288b.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-39b9b5da-007e288b.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.6.o/2024.6.o_web.jpg
 image_sha256: 2f5b542386d4580288b221f3cfaf35b9cec60fc8db3ffd878ac80aac60a4fc96
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先读遗迹的残存状态：墙体、台基与雕饰还剩多少——十九世纪的「遗迹摄影」常带着凭吊距离；再看遗迹与山口地形的关系，佛教道路的痕迹就藏在这个位置里。
 ---
 
-![Bhuddist Temple at Ali Musjid](https://19century.chenhua.net/photos/1870s/cle-39b9b5da-007e288b.jpg)
+![Bhuddist Temple at Ali Musjid](https://photo19c.chenhua.net/photos/1870s/cle-39b9b5da-007e288b.jpg)
 
 一张 1878–80 年间的蛋白印相照片：「Bhuddist Temple at Ali Musjid」——阿里清真寺的佛寺遗迹。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号 2024.6.o，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 

@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-cb2c852c-1784589e.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-cb2c852c-1784589e.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/a0/PStatue_of_Nurse_Edith_Cavell%2C_1918.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: 1ae41b6cc613623d0fc093ed5067a93ddb2d1a2af1e0cdf6629d971d187a8517
 image_width: 541
@@ -78,7 +78,7 @@ note: |-
   来源为奥克兰图书馆数位收藏，公有领域。看这张照片先注意雕像的基座铭文与人物的站姿：纪念性雕塑的语法在这里一目了然——基座的高度、人物的衣褶与视线方向，都在说『这是一位值得被记住的人』；照片作为新闻影像，记录的是雕像落成或瞻仰的场合。
 ---
 
-![PStatue of Nurse Edith Cavell, 1918](https://20century.chenhua.net/photos/1910s/auto-cb2c852c-1784589e.jpg)
+![PStatue of Nurse Edith Cavell, 1918](https://photo20c.chenhua.net/photos/1910s/auto-cb2c852c-1784589e.jpg)
 
 一张 1918 年 3 月 14 日的新闻照片：护士伊迪丝·卡维尔（Edith Cavell）纪念雕像。记录出自奥克兰《Weekly News》，藏奥克兰图书馆数位收藏（编号 234083），经维基共享资源开放，公有领域。
 

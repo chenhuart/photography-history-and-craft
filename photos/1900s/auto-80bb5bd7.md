@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-80bb5bd7-f04d61d2.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-80bb5bd7-f04d61d2.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Man_sleeping_in_front_of_shop.jpg/960px-Man_sleeping_in_front_of_shop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: dc8682a695ff95f40410d7a6d07f508de06750802b1ed04fe59df33d9d10044b
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张照片先看人物与店铺门面的空间关系，再想 1909 年的多伦多：一个 sleeping 的背影，可能比任何统计数字都更接近这座城市的历史。
 ---
 
-![Man sleeping in front of shop](https://20century.chenhua.net/photos/1900s/auto-80bb5bd7-f04d61d2.jpg)
+![Man sleeping in front of shop](https://photo20c.chenhua.net/photos/1900s/auto-80bb5bd7-f04d61d2.jpg)
 
 一张约 1909 年的纪实照片：一名男子在店铺门前 sleeping（睡着），地点是加拿大多伦多 The Ward 区，出自多伦多市档案馆藏，引用编号 Fonds 1244, Item 2547，署名 William James，经维基共享资源开放，公有领域。
 

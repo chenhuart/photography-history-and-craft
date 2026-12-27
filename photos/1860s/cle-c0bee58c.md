@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-c0bee58c-b3749803.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-c0bee58c-b3749803.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.5.22/2024.5.22_web.jpg
 image_sha256: a31a021b095e99247be96bcb554a37ecdc67a36b5de1033c964839103e436b8e
 image_width: 900
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找谷地的开口与村落的分布：房屋在哪里聚集、田地在哪里展开；再看山脊的层叠——高山谷地照片的纵深，是一层一层山脊叠出来的。
 ---
 
-![The Upper Himmalayahs. View in the Buspa Valley from Sangla](https://19century.chenhua.net/photos/1860s/cle-c0bee58c-b3749803.jpg)
+![The Upper Himmalayahs. View in the Buspa Valley from Sangla](https://photo19c.chenhua.net/photos/1860s/cle-c0bee58c-b3749803.jpg)
 
 一帧摄于 1863 至 1870 年间的喜马拉雅 风景照片：《上喜马拉雅。自 Sangla 望 Buspa 谷》（The Upper Himmalayahs. View in the Buspa Valley from Sangla）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.22，以 CC0 开放。
 

@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-4f4cb36d-e7bcc8f9.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-4f4cb36d-e7bcc8f9.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Port_Blakeley_-_Hall_Brothers%27_Shipyard_-_1900.jpg/960px-Port_Blakeley_-_Hall_Brothers%27_Shipyard_-_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 701f147accc978257d9e1e674528e1b537b3aa4556787755997f60e54a383127
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先找船台与岸线：一家造船厂的空间布局，就是它接单能力的平面图。
 ---
 
-![Port Blakeley - Hall Brothers' Shipyar](https://20century.chenhua.net/photos/1900s/auto-4f4cb36d-e7bcc8f9.jpg)
+![Port Blakeley - Hall Brothers' Shipyar](https://photo20c.chenhua.net/photos/1900s/auto-4f4cb36d-e7bcc8f9.jpg)
 
 一张 1900 年的黑白纪实照片：华盛顿州布莱克利港（Port Blakeley）的霍尔兄弟造船厂，作者不详，出自 1900 年纪念册《西雅图与东方》（Seattle and the Orient）。记录按 Alfred D. Bowen 编辑的版本著录，照片未明确署名，公有领域。源站著录注明：布莱克利港位于华盛顿州班布里奇岛，今拼作 Port Blakely；照片刊于该册第 62 页。
 

@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1860s/auto-2cd4d23f-a2e47ab0.jpg
+image: https://photo19c.chenhua.net/photos/1860s/auto-2cd4d23f-a2e47ab0.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Taming_of_the_Shrew.jpg/960px-Taming_of_the_Shrew.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 78187bca0ff90a14cdd4d1cd7de1f15465b9ab9a8499a235e325781d165ad3d9
 image_width: 960
@@ -78,7 +78,7 @@ note: |-
   看这张照片先找原画的构图：摄影如何把油画的笔触压平为影调——复制得越忠实，越说明博物馆对藏品的「再现」意图。
 ---
 
-![Taming of the Shrew](https://19century.chenhua.net/photos/1860s/auto-2cd4d23f-a2e47ab0.jpg)
+![Taming of the Shrew](https://photo19c.chenhua.net/photos/1860s/auto-2cd4d23f-a2e47ab0.jpg)
 
 一张 1866 年的照片：出自《伦敦新闻画报》1866 年 11 月 3 日刊（第 429 页），记录的是南肯辛顿博物馆（今维多利亚与阿尔伯特博物馆）所藏查尔斯·罗伯特·莱斯利（C. R. Leslie）的画作《驯悍记》场景，摄影者署 William Luson Thomas。来源维基共享资源，公有领域。
 

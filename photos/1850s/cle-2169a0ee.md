@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-2169a0ee-29aaa59d.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-2169a0ee-29aaa59d.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1999.196/1999.196_web.jpg
 image_sha256: 7ae8ac4454ab1ff2edf7a3420d729ca1036245cfbfcc268094060ca0a19a2de9
 image_width: 1199
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找明暗交界：丘陵的剪影与天空的灰阶——一张「暗风景」考验的是曝光与印相的平衡，暗得有层次，才是技术；暗得发闷，就只是底片的问题——这张暗风景因此既考曝光，也考眼光。看这张照片先找明暗交界：丘陵的剪影与天空的灰阶——一张「暗风景」考验的是曝光与印相的平衡，暗得有层次，才是技术；暗得发闷，就只是底片的问题——这张暗风景因此既考曝光，也考眼光。
 ---
 
-![Dark Landscape with Hills](https://19century.chenhua.net/photos/1850s/cle-2169a0ee-29aaa59d.jpg)
+![Dark Landscape with Hills](https://photo19c.chenhua.net/photos/1850s/cle-2169a0ee-29aaa59d.jpg)
 
 一张约 1857 年的照片，源站题名「Dark Landscape with Hills」——暗调丘陵风景。记录署名 Frank Chauvassaignes（法国），现藏克利夫兰艺术博物馆（编号 1999.196），CC0 开放。
 

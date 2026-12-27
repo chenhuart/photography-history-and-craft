@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-42bdff18-bef19a88.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-42bdff18-bef19a88.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Le_Bourget_-_exp%C3%A9rience_de_parachute_-_Mme_Carmen_Soler_et_le_capitaine_Orrlees%2C_inventeur_du_parachute_-_btv1b9038118n.jpg/960px-Le_Bourget_-_exp%C3%A9rience_de_parachute_-_Mme_Carmen_Soler_et_le_capitaine_Orrlees%2C_inventeur_du_parachute_-_btv1b9038118n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: a6fed2cbcd5a145bef1a32d0dfc56a8ee4770f4bd3d38444d3f150061ba912d4
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   来源为法国国家图书馆 Meurisse 影像档案，公有领域。看这张照片先注意试验装备与人物姿态：降落伞的折叠状态与两人的位置关系，说明这是试验前后的准备场景——照片记录的是一次技术验证，也是一次公开表演；注意地面设备与人群，那是试验的公共性。
 ---
 
-![Le Bourget - expérience de parachute -](https://20century.chenhua.net/photos/1920s/auto-42bdff18-bef19a88.jpg)
+![Le Bourget - expérience de parachute -](https://photo20c.chenhua.net/photos/1920s/auto-42bdff18-bef19a88.jpg)
 
 一张 1921 年 1 月 27 日的新闻照片：法国布尔歇（Le Bourget）的降落伞试验——Carmen Soler 女士与降落伞发明者 Orlée 上尉。记录署名 Meurisse 新闻社，藏法国国家图书馆（编号 Meurisse, 86420），公有领域。
 

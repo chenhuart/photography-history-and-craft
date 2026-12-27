@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-0c48b86e-d9c94ceb.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-0c48b86e-d9c94ceb.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Circular_Quay_and_ferries_1920.jpg/960px-Circular_Quay_and_ferries_1920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: aa405382c4904817c6f22adf8876a27c40b3a983a9b232a444947ae349f1b5e0
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   来源为悉尼市档案收藏，公有领域。看这张照片先注意渡轮与码头的密度：船、岸、电车轨道的层次，说明 1920 年悉尼的交通节奏——照片里的码头不是风景，而是一座城市每天要经过无数次的地方；注意船只的类型与班次痕迹，那是港湾生活的节拍器。
 ---
 
-![Circular Quay and ferries 1920](https://20century.chenhua.net/photos/1920s/auto-0c48b86e-d9c94ceb.jpg)
+![Circular Quay and ferries 1920](https://photo20c.chenhua.net/photos/1920s/auto-0c48b86e-d9c94ceb.jpg)
 
 一张 1920 年的纪实照片：悉尼环形码头（Circular Quay）与渡轮。记录未署作者，出自悉尼市档案（编号 A-00006734），经维基共享资源开放，公有领域；源站著录：环形码头是悉尼电车与渡轮交通的心脏。
 

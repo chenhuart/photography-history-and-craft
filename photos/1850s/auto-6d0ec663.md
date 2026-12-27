@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1850s/auto-6d0ec663-84868a22.jpg
+image: https://photo19c.chenhua.net/photos/1850s/auto-6d0ec663-84868a22.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Robert_Louis_Stevenson_daguerreotype_portrait_as_a_child.jpg/960px-Robert_Louis_Stevenson_daguerreotype_portrait_as_a_child.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 4c82b299b2297afc31c012d86b328f6b4aa3e6c81130a17335fd4edae76dde4f
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   看这张照片先对比童年与后来的著名肖像：同一张脸在不同年代的样子——这张约 1850 年的银版里，未来的作家还是个婴儿，而镜头已经替他记下了第一份「出生证明」的影像版。
 ---
 
-![Robert Louis Stevenson daguerreotype p](https://19century.chenhua.net/photos/1850s/auto-6d0ec663-84868a22.jpg)
+![Robert Louis Stevenson daguerreotype p](https://photo19c.chenhua.net/photos/1850s/auto-6d0ec663-84868a22.jpg)
 
 一张约 1850 年的银版肖像，源站题名「Robert Louis Stevenson daguerreotype portrait as a child」：苏格兰小说家、诗人罗伯特·路易斯·史蒂文森（1850–1894）的童年肖像。作者不详，现藏耶鲁大学贝内克珍稀书与手稿图书馆，经维基共享资源开放，公有领域。
 

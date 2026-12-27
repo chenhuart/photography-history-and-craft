@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1890s/cle-dcfd3b29-07b499eb.jpg
+image: https://photo19c.chenhua.net/photos/1890s/cle-dcfd3b29-07b499eb.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1980.35/1980.35_web.jpg
 image_sha256: b64d580128e6b515291d43ece5554d04662c7a392b680e332597ace054411462
 image_width: 743
@@ -72,7 +72,7 @@ note: |-
   看这张照片先注意街道的宽度与立面：阿特杰拍的不是名胜，是普通人每天路过的街——照片把「日常」变成了档案；这张图里的街，名字都还带着「注视」的意思。
 ---
 
-![Rue du Regard](https://19century.chenhua.net/photos/1890s/cle-dcfd3b29-07b499eb.jpg)
+![Rue du Regard](https://photo19c.chenhua.net/photos/1890s/cle-dcfd3b29-07b499eb.jpg)
 
 一张 1899 年的照片：「Rue du Regard」——观察街，巴黎。记录署名欧仁·阿特杰（Eugène Atget），藏克利夫兰艺术博物馆，编号 1980.35，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 

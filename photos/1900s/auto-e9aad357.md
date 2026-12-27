@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-e9aad357-89e9e827.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-e9aad357-89e9e827.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Sanfranciscoearthquake1906.jpg/960px-Sanfranciscoearthquake1906.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 77c22fa4a019af177b7d069d7ff4d7dfd342712dd233eecb71a2cbced54c6482
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   看这张照片先找渡轮大楼塔楼的视角：高处看下去，街道的宽度与废墟的分布一目了然；再看 Market Street 两侧的残存立面——哪些建筑还在。
 ---
 
-![Sanfranciscoearthquake1906](https://20century.chenhua.net/photos/1900s/auto-e9aad357-89e9e827.jpg)
+![Sanfranciscoearthquake1906](https://photo20c.chenhua.net/photos/1900s/auto-e9aad357-89e9e827.jpg)
 
 一张 1906 年的纪实照片：旧金山大地震后的街道。记录署名美国国家档案馆（Still Picture Records LICON 系列），来源维基共享资源，公有领域；源站著录注明：从联合渡轮大楼（Union Ferry Building）的塔楼望下去——Market Street 在 Sacramento Street 与 Third Street 之间，城市仍在冒烟（smoldering）。
 

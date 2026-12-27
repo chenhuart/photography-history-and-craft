@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-dfb17a17-798b7401.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-dfb17a17-798b7401.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/SydneySteel%28Rolling%29MillCa1900.jpg/960px-SydneySteel%28Rolling%29MillCa1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 9fca37ad5c65ebed63673e0da510004289c25bf2fd875a97eb5a0557dfb9f020
 image_width: 960
@@ -78,7 +78,7 @@ note: |-
   这张照片经 1903 年的地方出版物翻印，属于布雷顿角工业史的图像档案；它记录的是加拿大钢铁工业早期的现场。看这张照片先找轧辊与传动机构：那是「Rolling Mill」名称的由来；再看厂房的采光——世纪之交的重工业车间靠天窗与火炬照明。
 ---
 
-![SydneySteel(Rolling)MillCa1900](https://20century.chenhua.net/photos/1900s/auto-dfb17a17-798b7401.jpg)
+![SydneySteel(Rolling)MillCa1900](https://photo20c.chenhua.net/photos/1900s/auto-dfb17a17-798b7401.jpg)
 
 一张约 1900 年的纪实照片：加拿大新斯科舍省悉尼（Sydney）的轧钢厂（Rolling Mill）。记录署名 C. W. Vernon，来源维基共享资源，公有领域；源站著录注明影像翻印自 1903 年多伦多 Nation Publishing 出版的《二十世纪初的布雷顿角》（Cape Breton at the Beginning of the Twentieth Century）。
 

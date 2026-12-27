@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-58f53e6a-6993f2be.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-58f53e6a-6993f2be.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1990.122/1990.122_web.jpg
 image_sha256: 9b66754d85faa64723cf5d8dfc090de93eeecac1f820d66e88e3e191635fa801
 image_width: 1144
@@ -74,7 +74,7 @@ note: |-
   看这帧照片先找前景与远景的分界——19 世纪风景照惯用清晰的近景压住画面，再把视线交给远处的天空；再看影像的暖灰色调，那是蛋白印相的年龄留下的痕迹。
 ---
 
-![Untitled (Landscape)](https://19century.chenhua.net/photos/1860s/cle-58f53e6a-6993f2be.jpg)
+![Untitled (Landscape)](https://photo19c.chenhua.net/photos/1860s/cle-58f53e6a-6993f2be.jpg)
 
 一帧 1860 年代初的无题风景照片：馆藏题名只作 Untitled (Landscape)，记录地归于「跨地域」，作者不详，源站未著录拍摄者。现藏克利夫兰艺术博物馆，馆藏编号 1990.122，以 CC0 开放。
 

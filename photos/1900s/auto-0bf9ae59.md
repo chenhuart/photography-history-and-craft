@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-0bf9ae59-add45f42.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-0bf9ae59-add45f42.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Le_Tonkin_vers_1900_-_Ki%E1%BA%BFn_Tr%C3%BAc_Vi%E1%BB%87t-Vietnam_Architecture_26.jpg/960px-Le_Tonkin_vers_1900_-_Ki%E1%BA%BFn_Tr%C3%BAc_Vi%E1%BB%87t-Vietnam_Architecture_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 36aacba0cd0aa85d2c9b619f513211b16154a8e77ee180a681de54a6490b3634
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先注意画面里的中法建筑并置与人物服饰：殖民城市的样貌，就写在两种建筑传统的交界线上；照片的价值在于记录，而不在于它背后的叙事。
 ---
 
-![Le Tonkin vers 1900 - Kiến Trúc Việt-V](https://20century.chenhua.net/photos/1900s/auto-0bf9ae59-add45f42.jpg)
+![Le Tonkin vers 1900 - Kiến Trúc Việt-V](https://photo20c.chenhua.net/photos/1900s/auto-0bf9ae59-add45f42.jpg)
 
 一张约 1900 年的纪实照片：「Le Tonkin vers 1900」——约 1900 年的东京（越南北部），出自「越南建筑」图录第 26 幅。记录作者不详，经维基共享资源开放，公有领域。源站著录写明：照片展示法兰西保护领下东京社会的样貌，出自一个多世纪前在法国出版的《北圻 1900》（Bắc Kỳ năm 1900）；图录提及河内的法国酒吧、当地第一家酒厂与一位官员的肖像等影像。
 

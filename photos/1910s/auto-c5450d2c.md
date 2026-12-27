@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-c5450d2c-a3a24944.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-c5450d2c-a3a24944.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Portrait_photograph_of_baby_standing_on_chair_1910_%283191530124%29.jpg/960px-Portrait_photograph_of_baby_standing_on_chair_1910_%283191530124%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 8a00e8967c28c3b77d91047610d32664184e93914b215997bbf431db6d983eb7
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   来源为维基共享资源，公有领域。看这张照片先注意影棚背景布与椅子的摆位：背景简洁、道具单一，是棚拍的标准配置——这张照片的价值不在独创性，而在它记录了一个普通家庭在 1910 年为婴儿留影的常规仪式。
 ---
 
-![Portrait photograph of baby standing o](https://20century.chenhua.net/photos/1910s/auto-c5450d2c-a3a24944.jpg)
+![Portrait photograph of baby standing o](https://photo20c.chenhua.net/photos/1910s/auto-c5450d2c-a3a24944.jpg)
 
 一张 1910 年 7 月的摄影棚肖像：站在椅子上的婴儿。记录出自迈阿密大学图书馆数位典藏（Snyder 收藏），照片由 Mrs. Sam Brandenberg 订购，经维基共享资源开放，公有领域；主题词为婴儿、儿童、椅子与肖像摄影。
 

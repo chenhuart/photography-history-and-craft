@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-8440bef5-cfde394a.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-8440bef5-cfde394a.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/3/34/News._V.E._Day_BAnQ_P48S1P12271.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: 3771ea58e3e286c54f3b69c19c970647536776c5088b833352995a47c8c0e3ed
 image_width: 618
@@ -81,7 +81,7 @@ note: |-
   看这张照片先看夜色与灯火：街上的庆祝如何布置、建筑的照明状态——一场庆典，就是城市情绪的直播——灯火管制结束后的夜晚，灯光本身就是庆典的一部分。
 ---
 
-![News. V.E. Day BAnQ P48S1P12271](https://20century.chenhua.net/photos/1940s/auto-8440bef5-cfde394a.jpg)
+![News. V.E. Day BAnQ P48S1P12271](https://photo20c.chenhua.net/photos/1940s/auto-8440bef5-cfde394a.jpg)
 
 一张 1945 年的纪实照片：魁北克省蒙特利尔的圣凯瑟琳街（St. Catherine Street）上，人群庆祝欧洲胜利日（V-E Day）——德国的投降消息传来，战争在欧洲结束，庆祝即刻开始。记录署名康拉德·普瓦里耶（Conrad Poirier），影像属加拿大国家图书馆和档案馆（BAnQ）藏品，经维基共享资源开放，公有领域。
 

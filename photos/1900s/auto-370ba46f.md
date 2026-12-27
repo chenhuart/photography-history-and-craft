@@ -85,7 +85,7 @@ note: |-
   看这张照片先读衣料的纹样与帽子的结构——摄影棚的布景如何衬托人物；再看婴儿的姿态：世纪之交为幼童拍照仍需谨慎摆布，画面里的静止就是曝光时间的痕迹。
 ---
 
-![Portrait of Mrs. Gertrude Steindl and baby, ca.1900 (4585009947)](https://20century.chenhua.net/photos/1900s/auto-370ba46f-1094ae4b.jpg)
+![Portrait of Mrs. Gertrude Steindl and baby, ca.1900 (4585009947)](https://photo20c.chenhua.net/photos/1900s/auto-370ba46f-1094ae4b.jpg)
 
 一张约 1900 年的纪实照片：格特鲁德·施泰德尔夫人（Mrs. Gertrude Steindl，娘家姓布伦南 Brennan）与婴儿的肖像。记录出自澳大利亚昆士兰州立图书馆，摄影者为马里巴勒（Maryborough）的奥莱森与斯特朗照相馆（Olesen and Strong），经维基共享资源开放，无已知版权限制。源站著录描述了画面：母亲身穿刺绣罩衫，头戴布面帽子；婴儿穿着连衣裙、戴着软帽。
 

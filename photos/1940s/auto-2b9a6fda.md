@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-2b9a6fda-4caeced8.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-2b9a6fda-4caeced8.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Women_factory_workers_attending_mass_8d28313v.jpg/960px-Women_factory_workers_attending_mass_8d28313v.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: bd63b0d90149f8023a19260a10c36b12a6ae91646d4fa67b7869ed9e30872e11
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张照片先找与前一帧的差别：机位、人物排布有何变化——连续拍摄让一场普通弥撒有了战时社会学的质感。
 ---
 
-![Women factory workers attending mass 8](https://20century.chenhua.net/photos/1940s/auto-2b9a6fda-4caeced8.jpg)
+![Women factory workers attending mass 8](https://photo20c.chenhua.net/photos/1940s/auto-2b9a6fda-4caeced8.jpg)
 
 一张 1943 年的纪实照片：纽约州布法罗，女工厂工人在上午九点参加弥撒——她们刚下第三班夜班，走进教堂。记录署名玛丽乔利·柯林斯（Marjory Collins），属美国农场安全管理局（FSA）纪实摄影项目，影像由美国国会图书馆版画与摄影部藏（数字编号 fsa.8d28313），经维基共享资源开放，公有领域。
 

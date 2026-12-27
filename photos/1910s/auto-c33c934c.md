@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-c33c934c-6d03d542.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-c33c934c-6d03d542.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/055_glass_plate_photograph_by_Sven_Gustaf_Hellstr%C3%B6m.jpg/960px-055_glass_plate_photograph_by_Sven_Gustaf_Hellstr%C3%B6m.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 7d5218346c9839330ea9ac011a86783e9cf8140e04b47f38363cce372dc7e30c
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   来源为维基共享资源，公有领域。看这张照片先注意花园背景与人物衣着：五月末的北欧光线明亮而低角度，玻璃底片的宽容度让天空容易过曝——这种『过曝的夏天』正是小底片时代的影像特征；注意夫妇俩的姿态与距离，那是那个年代夫妻肖像的惯常分寸。
 ---
 
-![055 glass plate photograph by Sven Gus](https://20century.chenhua.net/photos/1910s/auto-c33c934c-6d03d542.jpg)
+![055 glass plate photograph by Sven Gus](https://photo20c.chenhua.net/photos/1910s/auto-c33c934c-6d03d542.jpg)
 
 一张 1917 年 5 月 28 日的玻璃底片照片：瑞典印刷厂主 Gustaf Adolf Petterson（1865–1942）与妻子 Hedvig（1869–1952）在马尔默 Villa Viking 夏日花园中。记录署名摄影师 Sven Gustaf Hellström，9×12 厘米玻璃底片，经维基共享资源开放，公有领域。
 

@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-432aac70-a73b79fc.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-432aac70-a73b79fc.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/StateLibQld_1_258201_Post_and_Telegraph_offices%2C_Townsville%2C_ca._1900.jpg/960px-StateLibQld_1_258201_Post_and_Telegraph_offices%2C_Townsville%2C_ca._1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 67978f4ae959ec7b797e22deca78fb98deef3c6e45cd66dde28914fe2aaa0378
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张照片先读立面的对称与招牌：哪部分是邮局、哪部分是电报报房；再看门前的人与车：一栈建筑门口，就是小镇信息与物流的集散点。
 ---
 
-![StateLibQld 1 258201 Post and Telegrap](https://20century.chenhua.net/photos/1900s/auto-432aac70-a73b79fc.jpg)
+![StateLibQld 1 258201 Post and Telegrap](https://photo20c.chenhua.net/photos/1900s/auto-432aac70-a73b79fc.jpg)
 
 一张约 1900 年的纪实照片：昆士兰州汤斯维尔（Townsville）的邮政与电报局（Post and Telegraph offices）。记录出自昆士兰州立图书馆约翰·奥克斯利图书馆，经维基共享资源开放，公有领域。
 

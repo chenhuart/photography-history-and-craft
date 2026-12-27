@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-2ab7349e-9c52e5b9.png
+image: https://photo20c.chenhua.net/photos/1910s/auto-2ab7349e-9c52e5b9.png
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Street_scene%2C_Col%C3%B3n%2C_Panama%2C_ca._1910-1920.png/960px-Street_scene%2C_Col%C3%B3n%2C_Panama%2C_ca._1910-1920.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 98aa0817f3b39f153e98f8335242220b1848890bdd921cb407f55deb781a97ea
 image_width: 960
@@ -78,6 +78,6 @@ note: |-
   一张约 1910 至 1920 年间拍摄的纪实照片：巴拿马科隆的街景。作者不详，来源为美国国会图书馆，编号 det.4a24675，经维基共享资源开放，公有领域。科隆是巴拿马运河大西洋侧的门户城市，1904 年正式设市，运河的建设与管理带来了大量国际人口与商业活动，街景因此呈现多元文化交汇的形态——加勒比劳工、商人与本地居民在同一座城市生活，这座城市也因运河而成为西半球重要的转口与补给港。这类街景照片多为银盐印相，属于当时城市记录的常见形态，画面里常有临街的商铺、悬挂的招牌与热带地区特有的遮阳设施。看这张照片先找街道两侧的建筑类型——骑楼、招牌与遮阳设施的差异暗示着不同族群的商业形态；再看行人与车辆的布局，那是运河时代这座城市的日常节奏，也是多元文化在同一街面上留下的痕迹。
 ---
 
-![Street scene, Colón, Panama, ca. 1910-](https://20century.chenhua.net/photos/1910s/auto-2ab7349e-9c52e5b9.png)
+![Street scene, Colón, Panama, ca. 1910-](https://photo20c.chenhua.net/photos/1910s/auto-2ab7349e-9c52e5b9.png)
 
 一张约 1910 至 1920 年间拍摄的纪实照片：巴拿马科隆的街景。作者不详，来源为美国国会图书馆，编号 det.4a24675，经维基共享资源开放，公有领域。科隆是巴拿马运河大西洋侧的门户城市，1904 年正式设市，运河的建设与管理带来了大量国际人口与商业活动，街景因此呈现多元文化交汇的形态——加勒比劳工、商人与本地居民在同一座城市生活，这座城市也因运河而成为西半球重要的转口与补给港。这类街景照片多为银盐印相，属于当时城市记录的常见形态，画面里常有临街的商铺、悬挂的招牌与热带地区特有的遮阳设施。看这张照片先找街道两侧的建筑类型——骑楼、招牌与遮阳设施的差异暗示着不同族群的商业形态；再看行人与车辆的布局，那是运河时代这座城市的日常节奏，也是多元文化在同一街面上留下的痕迹。

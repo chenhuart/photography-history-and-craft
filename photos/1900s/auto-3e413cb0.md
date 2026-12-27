@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-3e413cb0-66142d1d.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-3e413cb0-66142d1d.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Hongkong-_Butterfield_%26_Swire%27s_Office%2C_Chinese_Export_and_Import_Bank%2C_Hongkong_Telegraph_Office%2C_Hongkong_Club%2C_Queen%27s_Building.jpeg/960px-Hongkong-_Butterfield_%26_Swire%27s_Office%2C_Chinese_Export_and_Import_Bank%2C_Hongkong_Telegraph_Office%2C_Hongkong_Club%2C_Queen%27s_Building.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 2f1d6c6ed3c95c869aaf88dc13e7f6bb47656d3771e09b0da4925956122bdac1
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先找各栋建筑的立面与招牌——不同机构的门面如何区分等级；再想街道的密度：一条街上聚集的，是大英帝国在远东的商业神经中枢。
 ---
 
-![Hongkong- Butterfield & Swire's Office](https://20century.chenhua.net/photos/1900s/auto-3e413cb0-66142d1d.jpg)
+![Hongkong- Butterfield & Swire's Office](https://photo20c.chenhua.net/photos/1900s/auto-3e413cb0-66142d1d.jpg)
 
 一张约 1900 年的纪实照片：香港的贸易与机构建筑群——太古洋行（Butterfield 与 Swire 洋行办公室）、对华出口进口银行（Chinese Export and Import Bank）、香港电报局（Hongkong Telegraph Office）、港督俱乐部（Hongkong Club）与皇后大道大厦（Queens Building）。记录未著录拍摄者，出版者为 M. Sternberg，藏于纽约公共图书馆艺术、版画与照片部（Miriam and Ira D. Wallach Division），经维基共享资源开放，公有领域。
 

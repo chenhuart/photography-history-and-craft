@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1880s/auto-3a9da375-e32430e8.jpg
+image: https://photo19c.chenhua.net/photos/1880s/auto-3a9da375-e32430e8.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Portret_van_een_jongeman_in_uniform%2C_RP-F-F00724-13-3.jpg/960px-Portret_van_een_jongeman_in_uniform%2C_RP-F-F00724-13-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 4babe0a9b0e49fcd12f418a6022137cdbffdc9b729f3a218fd216af9832083e1
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先看制服的样式、肩章与领口细节——格式越小，衣饰的信息越密；再想 album 的收藏语境：这张照片曾是谁的亲友册页里的一页。album 页的收藏语境，让一张小小的名片照成为家族记忆的载体。制服、肩章与领口的细节，是身份判断的全部线索。
 ---
 
-![Portret van een jongeman in uniform, R](https://19century.chenhua.net/photos/1880s/auto-3a9da375-e32430e8.jpg)
+![Portret van een jongeman in uniform, R](https://photo19c.chenhua.net/photos/1880s/auto-3a9da375-e32430e8.jpg)
 
 一张约 1880 至 1920 年间的 carte-de-visite 肖像照片：一位穿制服的年轻人，出自荷兰国家档案馆（Rijksmuseum，编号 RP-F-F00724-13-3），底片署名摄影师 Dirk Pander；来源维基共享资源，CC0 开放。
 

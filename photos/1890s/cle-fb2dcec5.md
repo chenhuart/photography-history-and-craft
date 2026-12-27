@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1890s/cle-fb2dcec5-e690ef65.jpg
+image: https://photo19c.chenhua.net/photos/1890s/cle-fb2dcec5-e690ef65.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1999.108/1999.108_web.jpg
 image_sha256: 5dc18ff5df1dfa68ef0f485fe4a44d51efa81ca3afdcf2110758a7b60da920b5
 image_width: 648
@@ -72,7 +72,7 @@ note: |-
   看这张照片先注意人与货物的关系：搬运的姿态、担子与筐的位置——劳动照片的看点不在人物表情，而在动作的结构；这张照片记录的是一个行业最重的那一段。
 ---
 
-![Fish Porters](https://19century.chenhua.net/photos/1890s/cle-fb2dcec5-e690ef65.jpg)
+![Fish Porters](https://photo19c.chenhua.net/photos/1890s/cle-fb2dcec5-e690ef65.jpg)
 
 一张约 1890 年代末的照片：「Fish Porters」——鱼贩搬运工。记录署名保罗·热尼亚（Paul Géniaux），藏克利夫兰艺术博物馆，编号 1999.108，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 

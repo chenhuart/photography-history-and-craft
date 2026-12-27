@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-7b7b9afd-2db91968.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-7b7b9afd-2db91968.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.5.2/2024.5.2_web.jpg
 image_sha256: 56dd0790b640ce7667cbe051f7bf4cc2bfba20b1d7fde232c56199242cd33f5a
 image_width: 900
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找河谷的走向：山脊的层叠如何形成纵深；再看林木覆盖的高度——喜马拉雅南坡的植被分界，是照片里最诚实的地理信息。
 ---
 
-![Shimla. The Yarrows and Neighboring Hills](https://19century.chenhua.net/photos/1860s/cle-7b7b9afd-2db91968.jpg)
+![Shimla. The Yarrows and Neighboring Hills](https://photo19c.chenhua.net/photos/1860s/cle-7b7b9afd-2db91968.jpg)
 
 一帧摄于 1863 至 1870 年间的山景照片：西姆拉，雅罗河（Yarrow）与邻近山峦（The Yarrows and Neighboring Hills）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.2，以 CC0 开放。
 

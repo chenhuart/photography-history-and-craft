@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-b9b41b6b-a07d195b.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-b9b41b6b-a07d195b.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Actresses_travelling_on_the_Klondike_Gold_Rush.jpg/960px-Actresses_travelling_on_the_Klondike_Gold_Rush.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 4969e5bd2991d19db14a515ba213f20c90f63ce08295094e2b0c459556e3433f
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这张照片先找行装：行李、衣物与随身包裹如何交代这趟路程的量级，再看人物的姿态与方向——一张照片里，一条著名的路正在被走过去。
 ---
 
-![Actresses travelling on the Klondike G](https://19century.chenhua.net/photos/1890s/auto-b9b41b6b-a07d195b.jpg)
+![Actresses travelling on the Klondike G](https://photo19c.chenhua.net/photos/1890s/auto-b9b41b6b-a07d195b.jpg)
 
 一张 1898 年的纪实照片：「Actresses travelling on the Klondike Gold Rush」——正在克朗代克淘金之路上旅行的女演员们。记录署名 F. La Roche，约 1898 年刊行，经维基共享资源开放，公有领域。源站著录写明画面题名另有「Actresses en route to the Klondike」，刊于 1898 年出版的《En Route to the Klondike》一书、出版方为芝加哥的 Conkey Company，照片即取自该书插图。
 

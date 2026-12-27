@@ -69,7 +69,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-b894dff2-dd4e094b.png
+image: https://photo20c.chenhua.net/photos/1910s/auto-b894dff2-dd4e094b.png
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Train_wreck_at_Hammond_Circus_Train_Wreck%2C_at_Hammond%2C_Indiana_June_22%2C_1918.png/960px-Train_wreck_at_Hammond_Circus_Train_Wreck%2C_at_Hammond%2C_Indiana_June_22%2C_1918.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 9fddf20df9da8509d0f64e8ae9666bce4c655314d15f3de6c953bf01a826f7ce
 image_width: 960
@@ -87,7 +87,7 @@ note: |-
   来源为 DPLA 数字收藏（报纸影像），公有领域。看这张照片先注意残骸的堆叠与救援人群的分布：1918 年的事故报道照片还带着『新闻证据』的朴素目的——记录现场、说明损失，不渲染，这张照片正处在摄影新闻伦理的形成期。
 ---
 
-![Train wreck at Hammond Circus Train Wr](https://20century.chenhua.net/photos/1910s/auto-b894dff2-dd4e094b.png)
+![Train wreck at Hammond Circus Train Wr](https://photo20c.chenhua.net/photos/1910s/auto-b894dff2-dd4e094b.png)
 
 一张 1918 年 6 月 22 日的新闻照片：印第安纳州哈蒙德市『哈蒙德马戏团列车事故』现场。记录出自 East Oregonian 报纸的图片说明，经维基共享资源开放，公有领域；源站著录：一列满载乘客的卧铺车厢列车在加里附近被一列高速返回的空普尔曼列车撞及，约百人遇难，照片显示的是压着遇难者的残骸。
 

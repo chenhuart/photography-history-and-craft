@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1880s/cle-6c314e4b-6bd64484.jpg
+image: https://photo19c.chenhua.net/photos/1880s/cle-6c314e4b-6bd64484.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2023.121.2/2023.121.2_web.jpg
 image_sha256: 6192687d3afb848f41e3c4816244448b08866368f98bf66d7c3b4362b8f6b0e8
 image_width: 672
@@ -73,7 +73,7 @@ note: |-
   同一帧页正面上下载着雷瓦两名不同顾客的影像——个人肖像与家庭合影并置，直观呈现工作室在土邦城镇的客户构成：既有单帧订拍，也有整套家庭档案。看这张照片先比较两帧的排场：单人像的背景处理更简洁，家庭合影则动用更多座位与道具——预算与人数决定影像的规格，这条法则在 19 世纪的工作室里普遍适用；而不同社群的影像同页并存，也让这册页成为土邦社会构成的直观标本。一页纸上是小镇的社会结构——不同社群同框的瞬间，被工作室随手记下。一页纸上拼出小镇的社会结构——拼页的深意尽在其中。
 ---
 
-![Ramkishore Singh, Rewa (recto, top); Mowhri Rahman Alli Khan family, R](https://19century.chenhua.net/photos/1880s/cle-6c314e4b-6bd64484.jpg)
+![Ramkishore Singh, Rewa (recto, top); Mowhri Rahman Alli Khan family, R](https://photo19c.chenhua.net/photos/1880s/cle-6c314e4b-6bd64484.jpg)
 
 一张约 1882 至 1887 年间的多帧拼页相片：正面顶部为雷瓦（Rewa）的兰基肖尔·辛格（Ramkishore Singh），底部为 Mowhri Rahman Alli Khan 家庭。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.2），CC0 开放。
 

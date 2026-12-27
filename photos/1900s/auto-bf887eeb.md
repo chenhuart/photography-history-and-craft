@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-bf887eeb-fbfac3c2.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-bf887eeb-fbfac3c2.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Moloen_med_kranpram%2C_Vads%C3%B8_-_fo30141512010030.jpg/960px-Moloen_med_kranpram%2C_Vads%C3%B8_-_fo30141512010030.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 2627b275537948c175d627161007ade1423965588d60e7cf441c8718d717c217
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   源站著录交代了背景：图像来自挪威国家档案馆的港务局档案，关键词包括海岸、港口建设、起重机、船只。瓦德瑟位于芬兰马克（Finnmark）地区，是挪威北极圈内的港口小镇；港务档案照片记录的是北极港口建设的历史。看这张照片先注意码头结构与起重机的形制，再想北极港口的作业环境——极夜、冰封与有限的施工窗口。港务局档案的影像以工程记录为目的：码头、起重机与驳船的尺寸、位置与用途都被如实存档。这类照片是北欧北极港口建设史的第一手材料，也记录了极地作业的季节性。北极港口的建设照片带着一种时间压力感：施工窗口短暂，每一张照片都是抢出来的记录。起重机驳船与码头的组合显示了当时港口工程的典型方案——用浮动设施对抗冰封与潮汐。
 ---
 
-![Moloen med kranpram, Vadsø - fo3014151](https://20century.chenhua.net/photos/1900s/auto-bf887eeb-fbfac3c2.jpg)
+![Moloen med kranpram, Vadsø - fo3014151](https://photo20c.chenhua.net/photos/1900s/auto-bf887eeb-fbfac3c2.jpg)
 
 一张 1900 至 1910 年间的纪实照片：挪威瓦德瑟（Vadsø）的码头与起重机驳船（kranpram）。记录出自挪威国家档案馆（Riksarkivet），来源为 Havnedirektoratet（港务局）档案，经维基共享资源开放，公有领域。
 

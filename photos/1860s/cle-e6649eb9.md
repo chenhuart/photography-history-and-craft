@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-e6649eb9-eb915d31.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-e6649eb9-eb915d31.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2026.55/2026.55_web.jpg
 image_sha256: 58a56cf2a0d4f88d97f2b9a495d6d71ce5a1a9e9e686c5a360574a9ff575b1a4
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找墙与山脊的关系：长城的走向如何被地形决定；再看有没有人——1860 年代的长城上，行人往往是最能说明「墙还在用」的细节。
 ---
 
-![Great Wall of China Panorama](https://19century.chenhua.net/photos/1860s/cle-e6649eb9-eb915d31.jpg)
+![Great Wall of China Panorama](https://photo19c.chenhua.net/photos/1860s/cle-e6649eb9-eb915d31.jpg)
 
 一张约 1860 年的中国纪实照片：万里长城的全景。作者不详（源站未著录），现藏克利夫兰艺术博物馆（编号 2026.55），以 CC0 开放。
 

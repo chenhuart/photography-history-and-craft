@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-3d1f1c9e-b0a39c9a.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-3d1f1c9e-b0a39c9a.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Poston%2C_Arizona._Adobe_factory._Women_workers_carrying_adobe_to_the_mixing_table._-_NARA_-_536673.jpg/960px-Poston%2C_Arizona._Adobe_factory._Women_workers_carrying_adobe_to_the_mixing_table._-_NARA_-_536673.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: e339ca4e2445677389e5febe55f415de701fdedb97eae2ffd037282b34e35419
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   看这张照片先看她们的姿态：搬砖的女工、搅拌台的布局——一座营中砖厂，就是隔离营经济最朴素的剖面。
 ---
 
-![Poston, Arizona. Adobe factory. Women workers carrying adobe to the mixing table.](https://20century.chenhua.net/photos/1940s/auto-3d1f1c9e-b0a39c9a.jpg)
+![Poston, Arizona. Adobe factory. Women workers carrying adobe to the mixing table.](https://photo20c.chenhua.net/photos/1940s/auto-3d1f1c9e-b0a39c9a.jpg)
 
 一张 1943 年 1 月 3 日的纪实照片：亚利桑那州波斯顿（Poston）日裔隔离营的土砖厂，女工人们把土砖搬上搅拌台。记录署名弗朗西斯·斯图尔特（Francis Stewart），影像属美国国家档案馆（NARA）藏品，经维基共享资源开放，公有领域。
 

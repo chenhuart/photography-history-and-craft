@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-8a154b4c-837adf19.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-8a154b4c-837adf19.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Helga_Marie_Ring_Reusch_-_Children_Playing_Outdoor_-_NG.K%26H.B.07385_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg/960px-Helga_Marie_Ring_Reusch_-_Children_Playing_Outdoor_-_NG.K%26H.B.07385_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 9aff86435f4f139308e8026205697975eb0236127085e62fb9787d80976fbeb6
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先找儿童与棚屋的位置关系，再想「玩耍」在 1900 年成为拍摄主题的意义——儿童不再是缩小的大人，而是被单独注视的生命阶段。
 ---
 
-![Helga Marie Ring Reusch - Children Pla](https://20century.chenhua.net/photos/1900s/auto-8a154b4c-837adf19.jpg)
+![Helga Marie Ring Reusch - Children Pla](https://photo20c.chenhua.net/photos/1900s/auto-8a154b4c-837adf19.jpg)
 
 一张约 1900 年代的照片：户外玩耍的儿童（Barn som leker ute / Children Playing Outdoor），作者为 Helga Marie Ring Reusch，出自挪威国立博物馆（Nasjonalmuseet for kunst, arkitektur og design）收藏，编号 NG.K&H.B.07385，经维基共享资源开放，公有领域。源站年代著录为「presumably 1900s」（推定 1900 年代），题名含挪威语与英语双语，说明其入藏后的整理脉络。
 

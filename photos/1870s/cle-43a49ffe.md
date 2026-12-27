@@ -55,7 +55,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-43a49ffe-b78c7fe8.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-43a49ffe-b78c7fe8.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2022.424.a/2022.424.a_web.jpg
 image_sha256: 5f69c70ae1dc3b327715d8b587fb3bd9f001487c83550313bd5023f6ba5f893b
 image_width: 900
@@ -76,7 +76,7 @@ note: |-
   看这张照片先排人物：士兵、轿中被抬者、劳工的位置与视线方向——三类人物同框却不互动，这种「并置而不交流」正是殖民现场影像的典型结构；再看轿的形制，那是判断地点与年代的关键物证。
 ---
 
-![Untitled (British soldiers, man on palequin, and indgenous workers, recto)](https://19century.chenhua.net/photos/1870s/cle-43a49ffe-b78c7fe8.jpg)
+![Untitled (British soldiers, man on palequin, and indgenous workers, recto)](https://photo19c.chenhua.net/photos/1870s/cle-43a49ffe-b78c7fe8.jpg)
 
 一张 1870–80 年代的照片：「不列颠士兵、乘担架轿者与本地劳工（正面）」——未题名的合影。记录作者不详（源站未著录），来源克利夫兰艺术博物馆，馆藏编号 2022.424.a，CC0 1.0 开放。源站著录为简式，画面依题名收敛描述。
 

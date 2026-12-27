@@ -72,7 +72,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://21century.chenhua.net/photos/2020s/auto-e55c2b70-84915b0d.jpg
+image: https://photo21c.chenhua.net/photos/2020s/auto-e55c2b70-84915b0d.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Iss071e490546_%28July_31%2C_2024%29_---_The_Aurora_Australis_silhouettes_the_Soyuz_MS-25_crew_ship_in_this_photograph_from_the_International_Space_Station_as_it_soared_272_miles_above_the_Indian_Ocean_halfway_between_Austral.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 70cf97614b380d9688f4894dca53d54986dcf0213b936402ac94529519817e25
 image_width: 960
@@ -91,7 +91,7 @@ note: |-
   看这帧影像先找飞船的返回舱与轨道舱轮廓：三个舱室的剪影，是「联盟」六十年不变的形状。
 ---
 
-![Iss071e490546 (July 31, 2024) --- The Aurora Australis silhouettes the Soyuz MS-25 crew ship in this photograph from the International Space](https://21century.chenhua.net/photos/2020s/auto-e55c2b70-84915b0d.jpg)
+![Iss071e490546 (July 31, 2024) --- The Aurora Australis silhouettes the Soyuz MS-25 crew ship in this photograph from the International Space](https://photo21c.chenhua.net/photos/2020s/auto-e55c2b70-84915b0d.jpg)
 
 一帧 2024 年 7 月的航天影像：国际空间站上的南半球极光把联盟 MS-25 号载人飞船衬成剪影，空间站飞越印度洋上空 437 公里处，编号 iss071e490546，记录署名 NASA 约翰逊航天中心，公有领域。与同任务的加拿大臂剪影版同属一次观测。
 

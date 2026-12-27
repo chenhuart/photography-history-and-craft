@@ -69,7 +69,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1880s/auto-cbf75041-05c70ab3.jpg
+image: https://photo19c.chenhua.net/photos/1880s/auto-cbf75041-05c70ab3.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Miami_and_Erie_Canal_Lock_photographs_-_DPLA_-_02d6f9c193ca64978e408b5e50a34a5d_%28page_2%29.jpg/960px-Miami_and_Erie_Canal_Lock_photographs_-_DPLA_-_02d6f9c193ca64978e408b5e50a34a5d_%28page_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 0a0efc4bb0b979d888a80e1b13c694c214376554eb90e011c54f7b3559b07fd2
 image_width: 960
@@ -91,7 +91,7 @@ note: |-
   看这张照片先找闸室的闸门与水位结构，再看两岸地形——船闸的工作原理，在照片里是看得见的阶梯。船闸影像记录的是基础设施黄金期的日常，也是运河时代的存档。
 ---
 
-![Miami and Erie Canal Lock photographs - DPLA - 02d6f9c193ca64978e408b5e50a34a5d (page 2)](https://19century.chenhua.net/photos/1880s/auto-cbf75041-05c70ab3.jpg)
+![Miami and Erie Canal Lock photographs - DPLA - 02d6f9c193ca64978e408b5e50a34a5d (page 2)](https://photo19c.chenhua.net/photos/1880s/auto-cbf75041-05c70ab3.jpg)
 
 一张约 1880 年的摄影影像：迈阿密-伊利运河船闸（Miami and Erie Canal Lock），出自数字公共图书馆联盟（DPLA）馆藏系列第 2 页，北美；来源维基共享资源，公有领域。
 

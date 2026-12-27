@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-abb007c1-15755728.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-abb007c1-15755728.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.5.33/2024.5.33_web.jpg
 image_sha256: b133e7347ab4ea7b5fa8539a2d038641c8741ff5d38a1258ecfc27a8740ab0ae
 image_width: 900
@@ -77,7 +77,7 @@ note: |-
   看这张照片先找陵墓与周围废墟的关系：残存的墙体如何围合墓室；再看建筑表面的风化痕迹——遗址照片的价值，正在于记录那一刻的时间层。
 ---
 
-![Delhi. Tomb of the Emperor Shums ooo deen Allomsh, Builder of the Koot](https://19century.chenhua.net/photos/1860s/cle-abb007c1-15755728.jpg)
+![Delhi. Tomb of the Emperor Shums ooo deen Allomsh, Builder of the Koot](https://photo19c.chenhua.net/photos/1860s/cle-abb007c1-15755728.jpg)
 
 一帧摄于 1863 至 1870 年间的德里遗址照片：旧德里废墟中的陵墓——《德里。 Shums ooo deen Allomsh 皇帝之墓，库图卜高塔的建造者》（Tomb of the Emperor Shums ooo deen Allomsh, Builder of the Kootub Minar in the Ruins of Old Delhi）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.33，以 CC0 开放。
 

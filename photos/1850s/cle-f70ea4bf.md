@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-f70ea4bf-2d195168.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-f70ea4bf-2d195168.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2022.12/2022.12_web.jpg
 image_sha256: 57fbd7a50d37ad26e74736e9027f67b17778eb23b62a2110c5a1938b81787261
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找背景与光：无名肖像的价值不在「像谁」，而在「怎么拍」——发型、衣领与布的柔光，是 1850 年代所有女性肖像共享的语法。摄影师佚名、姓名不存，这张无名女子的像因此成为「无数无名者」的代表——档案里最庞大的一个群体。
 ---
 
-![Portrait of a Young Woman](https://19century.chenhua.net/photos/1850s/cle-f70ea4bf-2d195168.jpg)
+![Portrait of a Young Woman](https://photo19c.chenhua.net/photos/1850s/cle-f70ea4bf-2d195168.jpg)
 
 一张约 1855 至 1860 年的照片：题名「年轻女子像」（Portrait of a Young Woman），画面主体是一位年轻女性。记录未署作者，现藏克利夫兰艺术博物馆，编号 2022.12，CC0 开放；源站未附著录。
 

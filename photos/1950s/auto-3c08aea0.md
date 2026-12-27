@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1950s/auto-3c08aea0-1efd8881.jpg
+image: https://photo20c.chenhua.net/photos/1950s/auto-3c08aea0-1efd8881.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Gilera_assembly_line_-_ca._1960s.jpg/960px-Gilera_assembly_line_-_ca._1960s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 0d2fcee85d91070338e64e4443f1c394862a82041562453b95e98dab6cff6ec9
 image_width: 960
@@ -78,7 +78,7 @@ note: |-
   看这张照片先看装配线：传送带上的车架、工位上的工人——一条流水线，就是战后意大利工业奇迹的剖面，人与车架的节奏一致，1960 年代的意大利制造就是这样流动起来的，装配线即经济奇迹。
 ---
 
-![Gilera assembly line - ca. 1960s](https://20century.chenhua.net/photos/1950s/auto-3c08aea0-1efd8881.jpg)
+![Gilera assembly line - ca. 1960s](https://photo20c.chenhua.net/photos/1950s/auto-3c08aea0-1efd8881.jpg)
 
 一张约 1960 年代的纪实照片：意大利阿科尔（Arcore）的 Gilera 工厂，Gilera Giubileo 摩托车的装配线。记录作者不详（源站未著录），影像经 gilera.com 提供，经维基共享资源开放，公有领域。源站著录的年代区间为 1959 至 1970 年之间。
 

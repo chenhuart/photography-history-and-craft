@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1880s/cle-dcf9dc74-da66ed89.jpg
+image: https://photo19c.chenhua.net/photos/1880s/cle-dcf9dc74-da66ed89.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2023.121.4/2023.121.4_web.jpg
 image_sha256: 122bf4085b48d7a6b50d908096ea42c807eb06f665c0dae28a47eb458e3801ce
 image_width: 900
@@ -75,7 +75,7 @@ note: |-
   看这张照片先看分幅线：同一张纸上的两个场景各自题名、各自构图，说明它从册页中裁出；再看教堂内景的光源来自何处——那是判断拍摄时间与技术条件的线索。
 ---
 
-![Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser, Ne](https://19century.chenhua.net/photos/1880s/cle-dcf9dc74-da66ed89.jpg)
+![Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser, Ne](https://photo19c.chenhua.net/photos/1880s/cle-dcf9dc74-da66ed89.jpg)
 
 一张约 1882 至 87 年拍于南亚的照片，出自 albumen（蛋白印相）册页，一张相纸分左右两幅：右侧是纳穆奇（Neemuch）的教堂内景，左侧是纳穆奇福尔瓦瑟医生（Dr. Falwasser）之墓。记录署名拉贾·丁·达亚尔（Raja Deen Dayal，1844–1905），现藏克利夫兰艺术博物馆，编号 2023.121.4，以 CC0 开放；源站未附著录，画面内容以题名为据。
 

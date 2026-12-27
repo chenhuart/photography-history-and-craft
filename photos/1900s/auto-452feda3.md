@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-452feda3-1f8858af.png
+image: https://photo20c.chenhua.net/photos/1900s/auto-452feda3-1f8858af.png
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Musicians_Jilala_music_in_Morocco%2C_1900.png/960px-Musicians_Jilala_music_in_Morocco%2C_1900.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 21ef664537e15383c17b89e169850065a9974c1dc125fa0228eab1b60fe3e526
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这张照片先读乐器与姿态：鼓的形制、吹奏者的口型、身体的节奏；再想教团的空间：仪式在何处发生——清真寺、扎维亚（zawiya）还是旷野。
 ---
 
-![Musicians Jilala music in Morocco, 1900](https://20century.chenhua.net/photos/1900s/auto-452feda3-1f8858af.png)
+![Musicians Jilala music in Morocco, 1900](https://photo20c.chenhua.net/photos/1900s/auto-452feda3-1f8858af.png)
 
 一张 1900 年的纪实照片：摩洛哥吉拉莱（Jilala）苏非教团的乐师。记录未著录拍摄者，源站注明为法国殖民时期的影像（French colonial image），经维基共享资源开放，公有领域。
 

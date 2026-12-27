@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-d031b83f-c941f108.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-d031b83f-c941f108.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Clifford_Turpin%2C_1912_Fowler-Gage_biplane_crash%2C_Meadows_Race-Track%2C_Seattle.jpg/960px-Clifford_Turpin%2C_1912_Fowler-Gage_biplane_crash%2C_Meadows_Race-Track%2C_Seattle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 4a6e70ef08cf965e6030ab92091ec0dd6a1e70e3c1ff5ebbce17586e11e8ccb4
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   来源为维基共享资源，公有领域。看这张照片先注意飞机与看台之间的距离：照片拍于撞击前，这个『即将』的瞬间让影像有了纪实之外的张力——它记录的不是灾难本身，而是灾难前最后的平常；注意飞机的高度与姿态，那是判断事故原因的视觉线索。
 ---
 
-![Clifford Turpin, 1912 Fowler-Gage bipl](https://20century.chenhua.net/photos/1910s/auto-d031b83f-c941f108.jpg)
+![Clifford Turpin, 1912 Fowler-Gage bipl](https://photo20c.chenhua.net/photos/1910s/auto-d031b83f-c941f108.jpg)
 
 一张 1912 年 5 月 30 日的纪实照片：Clifford Turpin 的 Fowler-Gage 双翼机坠毁于西雅图 Meadows 赛马场的观众看台。记录未署作者，经维基共享资源开放，公有领域；源站著录：照片拍摄于飞机撞上看台之前。
 

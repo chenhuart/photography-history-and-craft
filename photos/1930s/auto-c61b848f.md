@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-c61b848f-ba8247fb.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-c61b848f-ba8247fb.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Photograph_of_Quinaielt_Indian_Johnnie_Saux%2C_1936_-_NARA_-_519172.jpg/960px-Photograph_of_Quinaielt_Indian_Johnnie_Saux%2C_1936_-_NARA_-_519172.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: f2da0f1f62ee3c7d19d224b7941075b0aeee58dd6e7003ca802e91736c86678d
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   看这张照片先找人物与鱼的关系——渔获的尺度与姿态；一张照片里的原住民，是联邦档案视线下的他者，也是自己生活的主人。
 ---
 
-![Photograph of Quinaielt Indian Johnnie](https://20century.chenhua.net/photos/1930s/auto-c61b848f-ba8247fb.jpg)
+![Photograph of Quinaielt Indian Johnnie](https://photo20c.chenhua.net/photos/1930s/auto-c61b848f-ba8247fb.jpg)
 
 一张 1936 年的纪实照片：Quinaielt 原住民 Johnnie Saux 手持狗鲑（dog salmon），地点为华盛顿州 Taholah。影像出自美国国家档案馆（编号 NARA 519172）；源站著录原始说明：Johnnie Saux, a Quinaielt, holding a dog salmon, Taholah, Washington。记录未详署名，经维基共享资源开放，公有领域。
 

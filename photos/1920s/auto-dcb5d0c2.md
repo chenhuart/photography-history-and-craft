@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-dcb5d0c2-074dd200.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-dcb5d0c2-074dd200.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/La_procession_-_Plaque_de_verascope_-_Land%C3%A9da_-_13_juin_1920_-_btv1b10108637b_%282_of_2%29.jpg/960px-La_procession_-_Plaque_de_verascope_-_Land%C3%A9da_-_13_juin_1920_-_btv1b10108637b_%282_of_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 6016b130caa71b24f96b7fc559cbf3cb8778caa151e6d9cc2805eaa389a6925f
 image_width: 960
@@ -87,7 +87,7 @@ note: |-
   看这张照片先想立体观看：双影合一后，游行的纵深感会跳出来——那是平面照片给不了的；观看方式本身就是工艺史，立体镜是家庭里的「VR」。
 ---
 
-![La procession - Plaque de verascope -](https://20century.chenhua.net/photos/1920s/auto-dcb5d0c2-074dd200.jpg)
+![La procession - Plaque de verascope -](https://photo20c.chenhua.net/photos/1920s/auto-dcb5d0c2-074dd200.jpg)
 
 一张 1920 年 6 月 13 日的立体照片：法国菲尼斯泰尔省朗代达（Landéda）的天主教宗教游行。影像为 Verascope 立体玻璃版（plaque de verascope），由法国国家图书馆数字化，属其合作 digitisation 项目（文档集 GMBrst001），经维基共享资源开放，公有领域。
 

@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://21century.chenhua.net/photos/2010s/auto-abb31fcf-c90e61e6.jpg
+image: https://photo21c.chenhua.net/photos/2010s/auto-abb31fcf-c90e61e6.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site.jpg/960px-Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: d32f7717c6ffd1e998745b42787944d7a6b2ea1bf820f45e4a46b28257cc4a02
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   看这帧自拍先找钻探痕迹：地面上的孔与旁边松散的尾料——一台机器在另一颗行星上留下的「施工现场」。
 ---
 
-![Curiosity Self-Portrait at 'Big Sky' D](https://21century.chenhua.net/photos/2010s/auto-abb31fcf-c90e61e6.jpg)
+![Curiosity Self-Portrait at 'Big Sky' D](https://photo21c.chenhua.net/photos/2010s/auto-abb31fcf-c90e61e6.jpg)
 
 一帧 2015 年 10 月的影像：好奇号火星车在「Big Sky」钻探点的自拍，源站著录写明这是火星太阳日 1126（2015 年 10 月 6 日，太平洋夏令时间）由机械臂末端的火星手持透镜成像仪（MAHLI）拍摄的数十帧合成，任务是钻探夏普山的「第五口」样品，记录署名 NASA，公有领域。
 

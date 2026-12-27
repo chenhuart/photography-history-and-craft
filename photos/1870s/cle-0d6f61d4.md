@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-0d6f61d4-f7a538cc.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-0d6f61d4-f7a538cc.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2019.50/2019.50_web.jpg
 image_sha256: d9b5bd510adf60067e157678d3133f7489333e1685c76061696de2507256dd46
 image_width: 710
@@ -72,7 +72,7 @@ note: |-
   看这张照片先分三层：征兵的官方场面在哪、候征或围观的人站在哪、背景建筑如何点出威斯敏斯特——社会纪实的读法，是从人群的位置关系读起，而不是先找主角。
 ---
 
-![Recruiting Sergeants at Westminster](https://19century.chenhua.net/photos/1870s/cle-0d6f61d4-f7a538cc.jpg)
+![Recruiting Sergeants at Westminster](https://photo19c.chenhua.net/photos/1870s/cle-0d6f61d4-f7a538cc.jpg)
 
 一张 1877 年的纪实照片：「Recruiting Sergeants at Westminster」——威斯敏斯特的征兵场景。记录署名 John Thomson（苏格兰，1837–1921），来源克利夫兰艺术博物馆，馆藏编号 2019.50，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
 

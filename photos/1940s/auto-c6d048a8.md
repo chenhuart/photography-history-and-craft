@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-c6d048a8-f11d6863.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-c6d048a8-f11d6863.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Life_of_a_Marshall_plan_Secretary_in_Paris_-_DPLA_-_6a90c6144687164ee7d970e82411d00c.jpg/960px-Life_of_a_Marshall_plan_Secretary_in_Paris_-_DPLA_-_6a90c6144687164ee7d970e82411d00c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 1b6548c6a5a3f6c547e8fa658397c796d5f9718b150d53d72d511ba1330a3dd2
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张照片先找办公与生活的细节：案头的文件、窗外的巴黎——经济援助的运转，靠的是秘书桌上的纸页——计划再大，也要一页一页地办——秘书的纸堆是计划的底座——每一份文书都是援助的经手痕迹。
 ---
 
-![Life of a Marshall plan Secretary in P](https://20century.chenhua.net/photos/1940s/auto-c6d048a8-f11d6863.jpg)
+![Life of a Marshall plan Secretary in P](https://photo20c.chenhua.net/photos/1940s/auto-c6d048a8-f11d6863.jpg)
 
 一张 1948 年的纪实照片：巴黎一位马歇尔计划秘书的生活场景。记录署名美国国务院，影像由美国国家档案馆转出（经数字公共图书馆 DPLA 合作项目数字化），经维基共享资源开放，公有领域。
 

@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://20century.chenhua.net/photos/1900s/1900-women-91e3cdf6.jpg
+image: https://photo20c.chenhua.net/photos/1900s/1900-women-91e3cdf6.jpg
 source_image: https://ids.si.edu/ids/deliveryService?id=NMAAHC-2011_36_106_001
 image_sha256: 5f8077a88a7cd324a8d7f20b2f438f72c00bdfdc96dcd160c4bfe324ee67ba06
 image_width: 1072
@@ -76,7 +76,7 @@ note: |-
   「未识别」不是缺陷，它就是绝大多数人留在历史里的方式：被看见过，没被记住。看这张照片先看两人的衣着与坐姿——那种郑重，是给镜头的，也是给后人的；照片里没有名字，但有一整个时代的气息。
 ---
 
-![两位没有留下姓名的女子](https://20century.chenhua.net/photos/1900s/1900-women-91e3cdf6.jpg)
+![两位没有留下姓名的女子](https://photo20c.chenhua.net/photos/1900s/1900-women-91e3cdf6.jpg)
 
 一张约 1900 年的橱柜卡片照：两位没有留下姓名的女子。记录出自史密森尼非裔美国人历史文化馆，经 Smithsonian Open Access 开放，CC0 1.0，作者不详。画面里，两人穿戴整齐、并肩坐好，显然为这一天做过准备；可馆藏标题只写「两位未识别的女子」。
 

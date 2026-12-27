@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://20century.chenhua.net/photos/1940s/commons-1945-hiroshima-84bebe79.jpg
+image: https://photo20c.chenhua.net/photos/1940s/commons-1945-hiroshima-84bebe79.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Hiroshima_aerial_view_after_atomic_bomb_8-1945.jpeg/960px-Hiroshima_aerial_view_after_atomic_bomb_8-1945.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 0121dab5f0004b0efb25f47d7302816af6a77907cc52e1abcdfc623f56bc23dd
 image_width: 960
@@ -77,7 +77,7 @@ note: |-
   看这张航拍先找残存的轮廓：爆炸中心与边缘的界限在哪里、还立着的结构有哪些——一张被抹平的图，不需要任何细节就足够沉重——航拍档案因此成为原爆影像中最特殊的一类：不是现场，而是尺度。
 ---
 
-![广岛，轰炸之后](https://20century.chenhua.net/photos/1940s/commons-1945-hiroshima-84bebe79.jpg)
+![广岛，轰炸之后](https://photo20c.chenhua.net/photos/1940s/commons-1945-hiroshima-84bebe79.jpg)
 
 一张 1945 年 8 月的广岛航拍影像：从空中俯瞰原子弹爆炸后的城市，画面几乎看不出细节，只有一整片被抹平的区域。记录署名美国海军（U.S. Navy），属官方航拍档案，经维基共享资源开放，公有领域。
 

@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-8c26d5bc-338a7f8e.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-8c26d5bc-338a7f8e.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Chionin%2C_Kyoto_%28NYPL_Hades-2360229-4044028%29_%28cropped%29.jpg/960px-Chionin%2C_Kyoto_%28NYPL_Hades-2360229-4044028%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 7386b4eb31dcce72475a37026607ff5972e7ab329e2ae005fa185e6aeee425ac
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这张裁切版先注意构图与全幅版的差异——裁切改变视角，也改变叙事的重点；再找石阶与建筑的关系。
 ---
 
-![Chionin, Kyoto (NYPL Hades-2360229-4044028) (cropped)](https://20century.chenhua.net/photos/1900s/auto-8c26d5bc-338a7f8e.jpg)
+![Chionin, Kyoto (NYPL Hades-2360229-4044028) (cropped)](https://photo20c.chenhua.net/photos/1900s/auto-8c26d5bc-338a7f8e.jpg)
 
 一张约 1900 年的日本明信片：京都知恩院（Chionin）石阶景观，由纽约公共图书馆扫描（Scan by NYPL），经维基共享资源开放，公有领域，编号 Hades-2360229-4044028（cropped，裁切版本）。这是同一明信片图像的裁切变体，与另一版知恩院明信片记录同源。
 

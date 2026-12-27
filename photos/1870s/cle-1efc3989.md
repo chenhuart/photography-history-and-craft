@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-1efc3989-f2a77497.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-1efc3989-f2a77497.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2010.8/2010.8_web.jpg
 image_sha256: 44ef01f7d5da52c12b3625a550ca3cdad07b6df0591bceb282690dc296a86395
 image_width: 1263
@@ -72,7 +72,7 @@ note: |-
   看这张照片先读人与羊的关系：休憩的姿态是真是假、羊是否入戏——类型片的看点，在于劳动被安排成「休憩」的那个瞬间；再看背景的天空与地平线，那是构图的留白。
 ---
 
-![Two Shepherdesses Resting with Two Sheep](https://19century.chenhua.net/photos/1870s/cle-1efc3989-f2a77497.jpg)
+![Two Shepherdesses Resting with Two Sheep](https://photo19c.chenhua.net/photos/1870s/cle-1efc3989-f2a77497.jpg)
 
 一张 1870 年代末的蛋白印相照片：「两位牧羊女与两只羊的休憩」（原题 Two Shepherdesses Resting with Two Sheep）。记录署名 Auguste Giraudon 工作室的创作者（法国），来源克利夫兰艺术博物馆，馆藏编号 2010.8，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
 

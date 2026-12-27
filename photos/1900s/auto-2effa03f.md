@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-2effa03f-da2fb0e4.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-2effa03f-da2fb0e4.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Victoria_Terminus%2C_Bombay_%28c._1900%29.jpg/960px-Victoria_Terminus%2C_Bombay_%28c._1900%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: e411356b9f187359fd0dc2667a9a1e2a350e05d60c5209ec9de835b88d8bf3cf
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   看这张照片先读车站立面的尖拱与穹顶——哥特骨架上开着印度的花纹；再想幻灯片的年代：1900 年前后的客厅里，孟买是这样被看见的。
 ---
 
-![Victoria Terminus, Bombay (c. 1900)](https://20century.chenhua.net/photos/1900s/auto-2effa03f-da2fb0e4.jpg)
+![Victoria Terminus, Bombay (c. 1900)](https://photo20c.chenhua.net/photos/1900s/auto-2effa03f-da2fb0e4.jpg)
 
 一张约 1900 年的幻灯片影像：印度孟买的维多利亚终点站（Victoria Terminus，即今贾特拉帕蒂·希瓦吉终点站，Chatrapati Shivaji Terminus）。记录未著录拍摄者，源站注明这是个人收藏的幻灯片组照之一，同组还有北爱尔兰、传教工作与基督教青年会（YMCA）相关的条目；手写在幻灯片上的题注是「Bombay G.I.P Ry Station」（孟买孟买—品得—希瓦吉铁路车站）。经维基共享资源开放，公有领域。
 

@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-c29f94d6-6275e441.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-c29f94d6-6275e441.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/StateLibQld_2_159178_Man_receiving_a_haircut_on_a_farm_in_the_Blackall_District%2C_Queensland%2C_1900-1910.jpg/960px-StateLibQld_2_159178_Man_receiving_a_haircut_on_a_farm_in_the_Blackall_District%2C_Queensland%2C_1900-1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 5a00bae12e3441ac28561b22c1089c3c8df68dba86125c9103cef81d0b1f3c3c
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   源站著录交代了场景：一名男子在农场户外理发，时间是周日。内陆牧场（the bush）的生活记录影像多由巡回摄影师或社区记录者拍摄：理发是日常需求，户外操作是资源有限下的实用选择。看这张照片先注意理发的工具与操作方式，再找农场环境的细节——内陆生活的自足性就藏在这样的日常场景里。Blackall 是昆士兰内陆的牧业镇，巡回理发师是内陆生活的常见职业。随片说明把理发归入「周日消遣」，记录了劳动之余的自我打理——内陆生活的尊严就藏在这样的细节里。内陆理发的影像在澳大利亚牧业史里是生活史的注脚：巡回理发师、户外操作与周日时间，共同构成丛林生活的节奏。照片里的工具与姿态值得细看——那是资源有限时代的实用美学。
 ---
 
-![StateLibQld 2 159178 Man receiving a h](https://20century.chenhua.net/photos/1900s/auto-c29f94d6-6275e441.jpg)
+![StateLibQld 2 159178 Man receiving a h](https://photo20c.chenhua.net/photos/1900s/auto-c29f94d6-6275e441.jpg)
 
 一张 1900 至 1910 年间的纪实照片：昆士兰州 Blackall 地区农场里正在理发的男子。记录出自昆士兰州立图书馆 John Oxley 图书馆，经维基共享资源开放，公有领域，编号 StateLibQld 2 159178；随片说明为「丛林里的周日消遣」。
 

@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1880s/cle-8b12ffa3-fb458557.jpg
+image: https://photo19c.chenhua.net/photos/1880s/cle-8b12ffa3-fb458557.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2023.121.2.1/2023.121.2.1_web.jpg
 image_sha256: abab2bf222a1f7cfe82da6da74bc71df59245fe68fe770f9c5347d42646c4095
 image_width: 900
@@ -70,7 +70,7 @@ note: |-
   兰基肖尔·辛格与同页底部的 Mowhri Rahman Alli Khan 家庭，是 Deen Dayal 在雷瓦土邦拍摄的两组订单拼在一帧上的实例——印度教姓名与穆斯林姓名的家庭并置，一册之中可见土邦城镇的社群构成；单帧与家庭帧同页，也提示两位顾客可能分属不同社群或不同阶层的委托。看这张照片先看人物的服饰与头饰：名字与身份的对应只能在影像细节里核实，这类拼页的价值恰在于它保留了不同社群同框的瞬间——一页纸上是一个小镇的社会结构。一页纸上是一个小镇的社会结构——拼页的价值恰在社群同框。名字与身份的对应只能在影像细节里核实——拼页因此更珍贵。
 ---
 
-![Ramkishore Singh, Rewa (recto, top)](https://19century.chenhua.net/photos/1880s/cle-8b12ffa3-fb458557.jpg)
+![Ramkishore Singh, Rewa (recto, top)](https://photo19c.chenhua.net/photos/1880s/cle-8b12ffa3-fb458557.jpg)
 
 一张约 1882 至 1887 年间的多帧拼页相片：雷瓦（Rewa）的兰基肖尔·辛格（Ramkishore Singh），位于相片正面上部。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.2.1），CC0 开放。
 

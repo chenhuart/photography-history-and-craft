@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://21century.chenhua.net/photos/2010s/2012-earth-9fa9235f.jpg
+image: https://photo21c.chenhua.net/photos/2010s/2012-earth-9fa9235f.jpg
 source_image: https://images-assets.nasa.gov/image/iss030e119777/iss030e119777~medium.jpg
 image_sha256: 6777461110ada680104f0ad624f3f4617a8966f6ccc70bc9d345000876674cf5
 image_width: 1280
@@ -75,7 +75,7 @@ note: |-
   补充：画面中没有国界线与地名，只有云系与海面的色阶；观看时先找云系的走向，再看海面深浅的分布。
 ---
 
-![从国际空间站看下去](https://21century.chenhua.net/photos/2010s/2012-earth-9fa9235f.jpg)
+![从国际空间站看下去](https://photo21c.chenhua.net/photos/2010s/2012-earth-9fa9235f.jpg)
 
 一帧 2012 年 3 月 3 日在近地轨道拍摄的航天影像：画面里没有国界线，没有地名，只有云系与海面。记录署名 NASA，来源同为 NASA，原始影像属远征 30 期乘员的地球观测记录，美国政府作品，公有领域。
 

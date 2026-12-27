@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-ec96b2cc-f3938cd3.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-ec96b2cc-f3938cd3.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Indiana_family_photo%2C_c._1900.jpg/960px-Indiana_family_photo%2C_c._1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 22cbbe46a30c5283408845fc0eb46e3231ff4243353ace531f4a16aa0b9ba5a8
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这张照片先数人数：家庭的规模与构成；再找马车的细节——车厢里的姿势与服饰，是照片时代的仪式感。
 ---
 
-![Indiana family photo, c. 1900](https://20century.chenhua.net/photos/1900s/auto-ec96b2cc-f3938cd3.jpg)
+![Indiana family photo, c. 1900](https://photo20c.chenhua.net/photos/1900s/auto-ec96b2cc-f3938cd3.jpg)
 
 一张约 1900 年的纪实照片：印第安纳州一个家庭的合影。记录作者不详，来源维基共享资源，公有领域；源站著录只有一句：An Indiana family posing, c. 1900，并附一处旧照片售卖网页链接，画面显示一家人坐在一辆马车（wagon）中摆姿势。
 

@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-18bee095-db6515c0.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-18bee095-db6515c0.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/To_the_South_Pole._Captain_Scott%27s_own_story_told_from_his_journals_%28Page_248%29_BHL48505436.jpg/960px-To_the_South_Pole._Captain_Scott%27s_own_story_told_from_his_journals_%28Page_248%29_BHL48505436.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 4f279aa3306843930e17ace6d1b4325a99d660900996bc0997f325ee76578da5
 image_width: 960
@@ -78,6 +78,6 @@ note: |-
   一张 1913 年出版的书籍插图：《奔向南极点：斯科特船长的故事》中的影像，由斯科特本人的日记讲述，插图出自第 248 页。作者为爱德华·拉特克利夫·高夫·罗素·埃文斯，合著者与摄影者还包括伦纳德·赫胥黎、赫伯特·庞廷与罗伯特·法尔肯·斯科特，来源为维基共享资源，公有领域，图像采自生物多样性和图书馆数字版。这本书是斯科特远征叙事的一部分，插图把远征的文字记录与影像档案结合在一起。1913 年斯科特一队在返程中全部遇难，这本书出版时远征已成挽歌，文字与照片共同构成了英国南极探险史的经典叙述。看这张插图先找画面中的人物与装备布局，再看图版说明——书籍插图的价值在于图文互证，这张照片的叙事位置正是斯科特日记中某一天或某一段的记录。
 ---
 
-![To the South Pole. Captain Scott's own](https://20century.chenhua.net/photos/1910s/auto-18bee095-db6515c0.jpg)
+![To the South Pole. Captain Scott's own](https://photo20c.chenhua.net/photos/1910s/auto-18bee095-db6515c0.jpg)
 
 一张 1913 年出版的书籍插图：《奔向南极点：斯科特船长的故事》中的影像，由斯科特本人的日记讲述，插图出自第 248 页。作者为爱德华·拉特克利夫·高夫·罗素·埃文斯，合著者与摄影者还包括伦纳德·赫胥黎、赫伯特·庞廷与罗伯特·法尔肯·斯科特，来源为维基共享资源，公有领域，图像采自生物多样性和图书馆数字版。这本书是斯科特远征叙事的一部分，插图把远征的文字记录与影像档案结合在一起。1913 年斯科特一队在返程中全部遇难，这本书出版时远征已成挽歌，文字与照片共同构成了英国南极探险史的经典叙述。看这张插图先找画面中的人物与装备布局，再看图版说明——书籍插图的价值在于图文互证，这张照片的叙事位置正是斯科特日记中某一天或某一段的记录。

@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-ad2002b9-c392bdc9.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-ad2002b9-c392bdc9.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.5.27/2024.5.27_web.jpg
 image_sha256: 3ac9e61d1f61b4516fd227e854758541ff9bbc9355bceed8ffff95408f24c43a
 image_width: 900
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找城市的天际线：哪一座是清真寺的穹顶或尖塔、哪一段是城墙；再看拍摄点的高度——从住宅望出去的城市，视角本身就说明摄影师的处境。
 ---
 
-![The City of Lahore. Another View Taken from Huzeer Khan's House](https://19century.chenhua.net/photos/1860s/cle-ad2002b9-c392bdc9.jpg)
+![The City of Lahore. Another View Taken from Huzeer Khan's House](https://photo19c.chenhua.net/photos/1860s/cle-ad2002b9-c392bdc9.jpg)
 
 一帧摄于 1863 至 1870 年间的印度城市照片：《拉合尔城。自 Huzeer Khan 住宅拍摄的又一处景观》（The City of Lahore. Another View Taken from Huzeer Khan 的住宅）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.27，以 CC0 开放。
 

@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-571a4b0f-1735374c.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-571a4b0f-1735374c.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/San_Francisco_City_Hall_1906-04-20.jpg/960px-San_Francisco_City_Hall_1906-04-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: bf378b3834aee90b48ad866f2623b980d4f9b394056c372539376102eb90dc1c
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   看这张照片先找残墙与瓦砾的层次：一场地震加一场大火之后，城市的记忆就压在这几层断壁之间。
 ---
 
-![San Francisco City Hall 1906-04-20](https://20century.chenhua.net/photos/1900s/auto-571a4b0f-1735374c.jpg)
+![San Francisco City Hall 1906-04-20](https://photo20c.chenhua.net/photos/1900s/auto-571a4b0f-1735374c.jpg)
 
 一张 1906 年 4 月 20 日的黑白纪实照片：旧金山旧市政厅（San Francisco City Hall）废墟，记录署名 Walter Curran Mendenhall，出自美国地质调查局（USGS）摄影图书馆，编号 Mendenhall, W.C. 707（数字文件 mwc00707），公有领域。源站著录写明：照片摄于 4 月 20 日，即 4 月 18 日旧金山大地震之后；数字文件经过透视校正、降噪与锐化处理。
 

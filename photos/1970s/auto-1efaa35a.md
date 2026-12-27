@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1970s/auto-1efaa35a-408a2103.jpg
+image: https://photo20c.chenhua.net/photos/1970s/auto-1efaa35a-408a2103.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Photograph_by_Skylab_2_Solar_eruption_%28flare%29_%28ARC-1973-AC79-7110%29.jpg/960px-Photograph_by_Skylab_2_Solar_eruption_%28flare%29_%28ARC-1973-AC79-7110%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 9327dfcc8920a3b50cb887203eb6ce7ef3e638763e804053e4e0144f13b19d27
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   补充：画面中太阳表面亮核醒目，延伸结构呈丝状向外展开；帧出自艾姆斯研究中心编目影像，编号见记录字段，是乘组在轨记录。
 ---
 
-![Photograph by Skylab 2 Solar eruption (flare) (ARC-1973-AC79-7110)](https://20century.chenhua.net/photos/1970s/auto-1efaa35a-408a2103.jpg)
+![Photograph by Skylab 2 Solar eruption (flare) (ARC-1973-AC79-7110)](https://photo20c.chenhua.net/photos/1970s/auto-1efaa35a-408a2103.jpg)
 
 一帧 1973 年 6 月的航天影像：天空实验室 2 号乘组拍摄的太阳耀斑（flare），拍摄日源站著录为 1973 年 6 月 10 日，编号 ARC-1973-AC79-7110，由艾姆斯研究中心编目，NASA 作品，公有领域。
 

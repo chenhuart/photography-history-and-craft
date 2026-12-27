@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-cbed82dd-4cd38f2d.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-cbed82dd-4cd38f2d.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Panama_Canal_construction_LCCN2006680089.jpg/960px-Panama_Canal_construction_LCCN2006680089.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 3745d6c38a08a8d7b65f1cee29b6f273ce2c089f58a4a68ed97ee4f3a869eca9
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先找施工机械与土方的规模：蒸汽铲、轨道与炸开的岩壁同框——在没有现代起重机的年代，这种『把山搬走』的画面就是工程能力的全部证明；注意画面里的人，他们与机械的尺寸对比说明劳动的真实密度。
 ---
 
-![Panama Canal construction LCCN20066800](https://20century.chenhua.net/photos/1910s/auto-cbed82dd-4cd38f2d.jpg)
+![Panama Canal construction LCCN20066800](https://photo20c.chenhua.net/photos/1910s/auto-cbed82dd-4cd38f2d.jpg)
 
 一张约 1913 年的新闻照片：巴拿马运河施工场景。记录出自美国国会图书馆（编号 LCCN2006680089），经维基共享资源开放，公有领域。
 

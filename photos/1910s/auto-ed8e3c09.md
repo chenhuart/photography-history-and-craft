@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-ed8e3c09-e9afeb10.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-ed8e3c09-e9afeb10.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Playground_LCCN2016819579.jpg/960px-Playground_LCCN2016819579.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: caec64f46b43587ff27a6a4a706bad0fa783fcf6e2a9232ac1527db0db254998
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   来源为美国国会图书馆 National Photo Company 收藏，公有领域。看这张照片先注意游乐设施与人群的关系：器械的简单与场地的开阔说明这是早期公共游乐空间——照片的价值不在猎奇，而在记录城市如何为儿童与市民分配空间；注意场地的边界与周边建筑，那是城市空间的切片，也是公共政策落地的现场。
 ---
 
-![Playground LCCN2016819579](https://20century.chenhua.net/photos/1910s/auto-ed8e3c09-e9afeb10.jpg)
+![Playground LCCN2016819579](https://photo20c.chenhua.net/photos/1910s/auto-ed8e3c09-e9afeb10.jpg)
 
 一张约 1918 至 1920 年间的新闻照片：一处游乐场（Playground）。记录署名 National Photo Company 收藏，藏美国国会图书馆，玻璃底片 4×5 英寸，公有领域。
 

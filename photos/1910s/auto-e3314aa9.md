@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-e3314aa9-cf1b8cdc.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-e3314aa9-cf1b8cdc.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/056_glass_plate_photograph_by_Sven_Gustaf_Hellstr%C3%B6m.jpg/960px-056_glass_plate_photograph_by_Sven_Gustaf_Hellstr%C3%B6m.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: c8a414b2c47cbe70323900f38a420a32e366e8ace958d50138568e9dbd034beb
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   来源为维基共享资源，公有领域。看这张照片先注意 9×12 厘米小幅面的构图：小底片意味着近距拍摄与浅景深，人物的面部成为画面中心——这种『小底片的大脸』是那个年代私人照片的典型亲密感；注意未婚妻的姿态与表情，那是被拍摄者的自然状态。
 ---
 
-![056 glass plate photograph by Sven Gus](https://20century.chenhua.net/photos/1910s/auto-e3314aa9-cf1b8cdc.jpg)
+![056 glass plate photograph by Sven Gus](https://photo20c.chenhua.net/photos/1910s/auto-e3314aa9-cf1b8cdc.jpg)
 
 一张 1917 年 5 月 28 日的玻璃底片照片：摄影师 Sven Gustaf Hellström 与其未婚妻 Märta Bergvall 在马尔默 Villa Viking 花园中。记录出自 Hellström 的玻璃底片收藏，9×12 厘米，经维基共享资源开放，公有领域；源站著录：两人是 Doris Pettersson 夫妇及其未婚夫 Gustaf Lindahl 的朋友，五旬节期间受邀到花园聚会。
 

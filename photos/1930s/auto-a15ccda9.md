@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-a15ccda9-e45b05fa.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-a15ccda9-e45b05fa.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Hindenburg_wreckage_1937.jpg/960px-Hindenburg_wreckage_1937.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 1702e85413a790ab97cd3f70efdabba62c485089af360e1cffd39fffb6f0b61e
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   1937 年 5 月 6 日焚毁后，残骸记录持续到次日；航拍提供地面照片没有的全局信息，Wide World Photos 的图片社体系使这张照片进入全球报刊，是灾难影像序列的收尾章节。看这张照片先找残骸的分布——航拍视角下的灾难现场全貌；一张照片里的残骸，是飞艇时代的终点站。
 ---
 
-![Hindenburg wreckage 1937](https://20century.chenhua.net/photos/1930s/auto-a15ccda9-e45b05fa.jpg)
+![Hindenburg wreckage 1937](https://photo20c.chenhua.net/photos/1930s/auto-a15ccda9-e45b05fa.jpg)
 
 一张 1937 年 5 月 7 日的新闻照片：兴登堡号残骸的航拍。摄影出自 Wide World Photos；源站著录：这是坠毁次日上午拍摄的兴登堡号残骸航拍照片。影像经维基共享资源开放，公有领域。
 

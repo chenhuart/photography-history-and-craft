@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-4704e9ef-99f17ebb.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-4704e9ef-99f17ebb.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.5.28/2024.5.28_web.jpg
 image_sha256: 717e6cfa94bc1a3d0ba41adbc324b7dc7cc9c150941618f6b24404d890b7c53c
 image_width: 900
@@ -71,7 +71,7 @@ note: |-
   补充：画面为德里皇帝宫殿私厅内部，厅堂与装饰构成主体；观看时先找厅堂的结构，再看装饰的分布。
 ---
 
-![Delhi. The Emperor's Palace. Interior of Dewani in Private Hall](https://19century.chenhua.net/photos/1860s/cle-4704e9ef-99f17ebb.jpg)
+![Delhi. The Emperor's Palace. Interior of Dewani in Private Hall](https://photo19c.chenhua.net/photos/1860s/cle-4704e9ef-99f17ebb.jpg)
 
 一张 1863–70 年间的照片：《德里：皇帝宫殿，私厅（Dewani）内部》。记录署名塞缪尔·博恩（Samuel Bourne，1834–1912），藏克利夫兰艺术博物馆（编号 2024.5.28），CC0 开放。源站未附著录描述，画面以题名为准。
 

@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-4aabd982-b96a68ea.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-4aabd982-b96a68ea.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2002.36/2002.36_web.jpg
 image_sha256: 3e5eefa4fb2dc56550b85eaca23dc365207e807f65da1bad22fd2de171d7a5dc
 image_width: 769
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找调色板上的颜色与画笔的握法：一张「艺术家」照片的重点不在脸，而在手与工具——1855 年的摄影已经懂得，道具就是身份的注脚；调色板与画笔入镜，等于艺术家在照片里给自己写了一份简历。
 ---
 
-![Artist with His Palette and Brushes](https://19century.chenhua.net/photos/1850s/cle-4aabd982-b96a68ea.jpg)
+![Artist with His Palette and Brushes](https://photo19c.chenhua.net/photos/1850s/cle-4aabd982-b96a68ea.jpg)
 
 一张约 1855 年的照片，源站题名「Artist with His Palette and Brushes」——带着调色板与画笔的艺术家。作者不详，现藏克利夫兰艺术博物馆（编号 2002.36），CC0 开放。
 

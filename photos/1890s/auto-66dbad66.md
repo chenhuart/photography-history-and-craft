@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-66dbad66-e58ac13b.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-66dbad66-e58ac13b.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/StateLibQld_2_201815_Three_children_playing_with_their_toys_in_the_backyard%2C_1890-1900.jpg/960px-StateLibQld_2_201815_Three_children_playing_with_their_toys_in_the_backyard%2C_1890-1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 6f0ce72ee41befb8d21327f769d88322e4545fda8a651ed113f737d9418e7ada
 image_width: 960
@@ -88,7 +88,7 @@ note: |-
   看这张照片先找玩具的形制：三轮车的木轮与黄包车的拉杆，都是 1890 年代工业设计的儿童版；再看孩子的姿势差异——坐者、拉者、旁观者，游戏的分工一目了然；最后看后院的植被与围栏，那是殖民地家庭的户外空间。
 ---
 
-![StateLibQld 2 201815 Three children pl](https://19century.chenhua.net/photos/1890s/auto-66dbad66-e58ac13b.jpg)
+![StateLibQld 2 201815 Three children pl](https://photo19c.chenhua.net/photos/1890s/auto-66dbad66-e58ac13b.jpg)
 
 一张约 1890 至 1900 年的照片：三个孩子在后院玩玩具。记录署名 M. 穆勒（Muller, E），藏昆士兰州立图书馆约翰·奥克斯利图书馆，编号 StateLibQld 2 201815，经维基共享资源开放，公有领域。源站著录描述：右侧男孩坐在三轮车上，另一个孩子拉着坐在黄包车（人力车）里的更小的弟弟；地上的玩具包括摇马等。
 

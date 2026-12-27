@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-4a06c04e-d82d97a7.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-4a06c04e-d82d97a7.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.5.39/2024.5.39_web.jpg
 image_sha256: 5b94daff582dad55f035352a9aebf356df00177e3d43e0a756fa87a4feefffdc
 image_width: 900
@@ -71,7 +71,7 @@ note: |-
   补充：画面为阿格拉环绕泰姬陵的花园大门，门与园圃构成主体；观看时先找大门的形制，再看园圃的布局。
 ---
 
-![Agra. The Gateway of the Gardens Surrounding the Taj](https://19century.chenhua.net/photos/1860s/cle-4a06c04e-d82d97a7.jpg)
+![Agra. The Gateway of the Gardens Surrounding the Taj](https://photo19c.chenhua.net/photos/1860s/cle-4a06c04e-d82d97a7.jpg)
 
 一张 1863–70 年间的照片：《阿格拉：环绕泰姬陵的花园大门》。记录署名塞缪尔·博恩（Samuel Bourne，1834–1912），藏克利夫兰艺术博物馆（编号 2024.5.39），CC0 开放。源站未附著录描述，画面以题名为准。
 

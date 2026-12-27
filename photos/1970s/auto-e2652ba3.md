@@ -67,7 +67,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1970s/auto-e2652ba3-c308ea90.jpg
+image: https://photo20c.chenhua.net/photos/1970s/auto-e2652ba3-c308ea90.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Historic_Handshake_-_GPN-2000-001052.jpg/1920px-Historic_Handshake_-_GPN-2000-001052.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: e8af2eb37b1d66a0b17187a07e71f9991db5950517dd105e718e09c577d71f92
 image_width: 1600
@@ -84,7 +84,7 @@ note: |-
   补充：画面中两舱口打开，两人隔着适配器舱口握手，舱内设备可见；帧编号 GPN-2000-001052，出自 NASA 档案影像。
 ---
 
-![Historic Handshake - GPN-2000-001052](https://20century.chenhua.net/photos/1970s/auto-e2652ba3-c308ea90.jpg)
+![Historic Handshake - GPN-2000-001052](https://photo20c.chenhua.net/photos/1970s/auto-e2652ba3-c308ea90.jpg)
 
 一帧 1975 年 7 月 17 日的航天影像：太空握手的原始记录——阿波罗指令长斯塔福德与联盟指令长列昂诺夫在通用对接适配器（UDA）舱口打开后握手，编号 GPN-2000-001052，NASA 作品，公有领域。源站著录写明：斯塔福德在 UDA 内，列昂诺夫在联盟号轨道舱内。
 

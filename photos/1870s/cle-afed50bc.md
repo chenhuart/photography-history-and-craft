@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-afed50bc-d9753119.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-afed50bc-d9753119.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.6.vv/2024.6.vv_web.jpg
 image_sha256: e88cc41d85bc57774a61d7a1164de1ef788a97ab42d159fd2c969ab95e492252
 image_width: 900
@@ -74,7 +74,7 @@ note: |-
   看这张照片先别急于找「情节」——源站没有提供画面说明——不妨先注意蛋白印相特有的柔和影调与纸纹质感，再把题名当作坐标：这是 1870 年代末南亚影像档案里的一格。
 ---
 
-![Cabulese](https://19century.chenhua.net/photos/1870s/cle-afed50bc-d9753119.jpg)
+![Cabulese](https://photo19c.chenhua.net/photos/1870s/cle-afed50bc-d9753119.jpg)
 
 一张约 1878 至 1880 年的蛋白印相照片，题名《Cabulese》，作者署名 John Burke，记录归属跨地域，现藏克利夫兰艺术博物馆（馆藏编号 2024.6.vv），以 CC0 1.0 开放。
 

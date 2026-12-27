@@ -56,7 +56,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-10acabe2-f4b8bfd7.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-10acabe2-f4b8bfd7.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.5.10/2024.5.10_web.jpg
 image_sha256: 234a903be1752812d46407a05c7195afdcdd1a20db3412344e2e8234291e92d9
 image_width: 900
@@ -76,7 +76,7 @@ note: |-
   补充：画面为希姆拉冬季教堂与围场，雪景与教堂构成主体；观看时先找教堂的位置，再看围场的排布。
 ---
 
-![Shimla. View of the Church from Mount Jakko Looking West with Part of the Mall in Winter](https://19century.chenhua.net/photos/1860s/cle-10acabe2-f4b8bfd7.jpg)
+![Shimla. View of the Church from Mount Jakko Looking West with Part of the Mall in Winter](https://photo19c.chenhua.net/photos/1860s/cle-10acabe2-f4b8bfd7.jpg)
 
 一张 1863–70 年间的照片：《希姆拉：自贾科山西望教堂，前景为部分围场（冬季）》。记录署名塞缪尔·博恩（Samuel Bourne，1834–1912），藏克利夫兰艺术博物馆（编号 2024.5.10），CC0 开放。源站未附著录描述，画面以题名为准。
 

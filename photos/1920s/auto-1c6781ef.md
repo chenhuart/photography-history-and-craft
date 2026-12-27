@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-1c6781ef-2562491b.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-1c6781ef-2562491b.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Genthe_-_Royal_Street_French_Quarter_New_Orleans_1920s_-_View_With_Wagon.jpg/960px-Genthe_-_Royal_Street_French_Quarter_New_Orleans_1920s_-_View_With_Wagon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 3a8ef1a54e09a6547c14b997072c316b825a082c2bbb730431d92991e87ae8fc
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   来源为维基共享资源，公有领域。看这张照片先注意马车与梯子的层次：1923 年的法国区还在用马车运输，而屋顶工人正在修缮建筑——新旧交通与建筑的叠合，让这张照片有了城市转型期的时间深度；注意屋顶的天际线，那是法国区的建筑特征。
 ---
 
-![Genthe - Royal Street French Quarter N](https://20century.chenhua.net/photos/1920s/auto-1c6781ef-2562491b.jpg)
+![Genthe - Royal Street French Quarter N](https://photo20c.chenhua.net/photos/1920s/auto-1c6781ef-2562491b.jpg)
 
 一张 1923 年的纪实照片：新奥尔良法国区 Royal Street 1200 号街段，屋顶、梯上工人与街景中的马车。记录署名摄影师 Arnold Genthe，藏美国国会图书馆，经维基共享资源开放，公有领域。
 

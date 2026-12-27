@@ -69,7 +69,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-8a92fc6e-14859714.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-8a92fc6e-14859714.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Contributions_du_Jardin_botanique_de_Rio_de_Janeiro_%281901%29_%2820686134675%29.jpg/960px-Contributions_du_Jardin_botanique_de_Rio_de_Janeiro_%281901%29_%2820686134675%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 8e45f83a3ac439a0de6c3234c0ce2fe85d4ed6198d99aa5bc0bf86f18a092023
 image_width: 960
@@ -89,7 +89,7 @@ note: |-
   看这张记录先找出版信息与植物园题名，再想一本法文丛刊背后的巴西植物学网络——热带的实验室，用的是欧洲的语言。
 ---
 
-![Contributions du Jardin botanique de R](https://20century.chenhua.net/photos/1900s/auto-8a92fc6e-14859714.jpg)
+![Contributions du Jardin botanique de R](https://photo20c.chenhua.net/photos/1900s/auto-8a92fc6e-14859714.jpg)
 
 一张 1901 年出版的里约热内卢植物园丛刊（Contributions du Jardin botanique de Rio de Janeiro）影像，作者为里约热内卢植物园（Jardim Botânico do Rio de Janeiro）与植物园研究员 J. Barbosa Rodrigues（若昂·巴尔博萨·罗德里格斯，1842—1909），出版方为 L’Étoile du Sud（南之星），哈佛图书馆贡献数字化，经维基共享资源开放。
 

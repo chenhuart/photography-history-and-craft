@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-56cfd95b-d6e8acd0.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-56cfd95b-d6e8acd0.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/The_Haytian_Building_-_Chicago_World%27s_Fair_1893.jpg/960px-The_Haytian_Building_-_Chicago_World%27s_Fair_1893.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: d759077b886960fc6e5bad6d91cc466fb95f14d093b1678520650354b015b6c3
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   看这张照片先找建筑的形制与位置：它离白城主轴多远，就是离「文明叙事」多远；再看门前的参观者——他们的好奇与距离 是世博会观看政治的一部分；最后找招牌与旗帜，那是展馆身份的标识。
 ---
 
-![The Haytian Building - Chicago World's](https://19century.chenhua.net/photos/1890s/auto-56cfd95b-d6e8acd0.jpg)
+![The Haytian Building - Chicago World's](https://photo19c.chenhua.net/photos/1890s/auto-56cfd95b-d6e8acd0.jpg)
 
 一张 1893 年的照片：芝加哥世博会的海地馆（The Haytian Building）。记录作者不详（源站未著录），经维基共享资源开放，公有领域；藏系出自一本 1894 年 1 月由历史出版公司出版、J. W. Buel 著的书——书中收录三百幅世博会照片；此图由一位朋友借阅后经 Flickr 上传共享，现署名 Aussie~mobs。
 

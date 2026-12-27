@@ -69,7 +69,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-8ff7cc8a-f66fdd7a.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-8ff7cc8a-f66fdd7a.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Maison_%C3%A9ventr%C3%A9e_par_une_bombe_de_zeppelin%2C_place_Cormeille_%C3%A0_Levallois_%2821-3-15%29_-_btv1b6933634g.jpg/960px-Maison_%C3%A9ventr%C3%A9e_par_une_bombe_de_zeppelin%2C_place_Cormeille_%C3%A0_Levallois_%2821-3-15%29_-_btv1b6933634g.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: f4b7587c519ca345751118ac01fe5bb24218c187a4b4c0a1cdb5a8cca2b2f90d
 image_width: 960
@@ -87,7 +87,7 @@ note: |-
   来源为法国国家图书馆 Rol 影像档案（编号 Rol, 44200 系列），公有领域。看这张照片先对比残骸的分布范围：炸弹落点周围的碎砖与坍塌程度，能大致反推爆炸当量——这类现场照片在 1915 年兼具新闻与信息功能，让报纸读者第一次『看见』空袭的破坏方式，恐惧被换算成了可见的砖石。
 ---
 
-![Maison éventrée par une bombe de zeppe](https://20century.chenhua.net/photos/1910s/auto-8ff7cc8a-f66fdd7a.jpg)
+![Maison éventrée par une bombe de zeppe](https://photo20c.chenhua.net/photos/1910s/auto-8ff7cc8a-f66fdd7a.jpg)
 
 一张 1915 年 3 月 21 日的新闻照片：勒瓦卢瓦-佩雷 Cormeille 广场，被齐柏林炸弹炸开的房屋（另一编号版本）。记录署名 Agence Rol 新闻摄影社，藏法国国家图书馆，公有领域；主题词为『空中轰炸』与『战争破坏』。
 

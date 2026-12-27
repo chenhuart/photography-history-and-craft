@@ -58,7 +58,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1930s/auto-5cd23f0c-de103c10.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-5cd23f0c-de103c10.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/fe/Hoover_Dam_1935.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: 06f0a5c6f71e09f32100f48db78ab80da72c6faeaef867169057fe38e2e8757e
 image_width: 940
@@ -78,7 +78,7 @@ note: |-
   1935 年水坝开始蓄水，进水塔与坝体是画面核心；国家档案馆与胡佛总统图书馆的收藏覆盖施工全程，这批照片既是工程档案也是新政视觉史，日期精确到日是其特征。看这张照片先找坝体与峡谷的关系——混凝土坝在峡谷中的尺度；一张照片里的坝，是那个年代国家能力的物证。
 ---
 
-![Hoover Dam 1935](https://20century.chenhua.net/photos/1930s/auto-5cd23f0c-de103c10.jpg)
+![Hoover Dam 1935](https://photo20c.chenhua.net/photos/1930s/auto-5cd23f0c-de103c10.jpg)
 
 一张 1935 年 5 月 27 日的纪实照片：胡佛水坝（当时称 Boulder Dam）从亚利桑那侧向下游方向眺望。影像出自美国国家档案馆（编号 31-al21-244），地点为 Boulder Canyon。记录未详署名，经维基共享资源开放，公有领域。
 

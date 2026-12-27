@@ -63,7 +63,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1990s/auto-3c907fc2-4e0f5174.jpg
+image: https://photo20c.chenhua.net/photos/1990s/auto-3c907fc2-4e0f5174.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/STS-31_crew_poses_on_EAFB_concrete_runway_after_egressing_Discovery.jpg/1920px-STS-31_crew_poses_on_EAFB_concrete_runway_after_egressing_Discovery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: e85c1de7ce198ebce8f45919971cbad1f451d9eafa56bcf01000d36c48798462
 image_width: 1595
@@ -80,7 +80,7 @@ note: |-
   补充：画面中五人并排站立，身后发现号轮胎与机身热釉瓦清晰；帧编号 STS031-S-130，出自 NASA 档案影像。
 ---
 
-![STS-31 crew poses on EAFB concrete runway after egressing Discovery](https://20century.chenhua.net/photos/1990s/auto-3c907fc2-4e0f5174.jpg)
+![STS-31 crew poses on EAFB concrete runway after egressing Discovery](https://photo20c.chenhua.net/photos/1990s/auto-3c907fc2-4e0f5174.jpg)
 
 一帧 1990 年 4 月 29 日的航天影像：STS-31 乘组在爱德华兹空军基地混凝土跑道旁、发现号轨道器前合影，编号 STS031-S-130。源站著录写明五人自左至右为霍利、小博尔登、沙利文、施赖弗与麦克坎德雷斯，任务顺利完成五天飞行。记录署名 NASA，公有领域。
 

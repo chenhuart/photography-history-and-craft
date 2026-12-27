@@ -69,7 +69,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-e590fdf7-b20922a1.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-e590fdf7-b20922a1.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Wreck_of_Farallon%2C_Iliamna_Bay-_unloading_from_the_wreck%2C_1910_%28THWAITES_127%29.jpeg/960px-Wreck_of_Farallon%2C_Iliamna_Bay-_unloading_from_the_wreck%2C_1910_%28THWAITES_127%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 81b58d27c39a91387eea067bfa6ce05bc6753c07118145acc22a303332b2da08
 image_width: 960
@@ -87,7 +87,7 @@ note: |-
   来源为维基共享资源，公有领域。看这张照片先注意卸载现场的环境：冬季湾岸、船只残骸与人力搬运同框——这批照片没有专业摄影的构图，但正是这种仓促与寒冷，让它成为海难现场最可信的记录；注意人物衣着与工具，那是求生的全部家当。
 ---
 
-![Wreck of Farallon, Iliamna Bay- unload](https://20century.chenhua.net/photos/1910s/auto-e590fdf7-b20922a1.jpg)
+![Wreck of Farallon, Iliamna Bay- unload](https://photo20c.chenhua.net/photos/1910s/auto-e590fdf7-b20922a1.jpg)
 
 一张 1910 年的纪实照片：阿拉斯加蒸汽船『Farallon』号在 Iliamna Bay 失事后，人员从沉船卸载物资。记录署名 John E. Thwaites，藏华盛顿大学图书馆（PH Coll 247.52），经维基共享资源开放，公有领域；源站著录：Thwaites 本人即遇难乘客之一。
 

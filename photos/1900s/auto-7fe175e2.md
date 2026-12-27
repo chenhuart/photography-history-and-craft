@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-7fe175e2-4b605bd7.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-7fe175e2-4b605bd7.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Jerusalem_panorama_early_twentieth_century2.jpg/960px-Jerusalem_panorama_early_twentieth_century2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: c8cfc0f37776ab3af071b2d60d8c86e48cd6a945210a035eb654fd9a794b6bef
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先按著录的方位找城墙与两座清真寺的相对位置，再数城墙内的建筑密度——一张全景图就是一座城市的剖面说明书。
 ---
 
-![Jerusalem panorama early twentieth cen](https://20century.chenhua.net/photos/1900s/auto-7fe175e2-4b605bd7.jpg)
+![Jerusalem panorama early twentieth cen](https://photo20c.chenhua.net/photos/1900s/auto-7fe175e2-4b605bd7.jpg)
 
 一张二十世纪初摄于耶路撒冷的全景照片：从东南方向眺望全城，画面中可见城墙、圆顶清真寺（Dome of the Rock）与阿克萨清真寺，出自美国 colonies（American Colony）耶路撒冷照相部，美国国会图书馆藏，数字编号 ppmsca.18901，经维基共享资源开放，公有领域。
 

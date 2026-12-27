@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1870s/auto-723aaee4-9bd4eeda.png
+image: https://photo19c.chenhua.net/photos/1870s/auto-723aaee4-9bd4eeda.png
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Railroad1860.png/960px-Railroad1860.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 097de702845ebf6d866f67b7ed72537a1cea971c6fd789e65466240e040dad29
 image_width: 960
@@ -77,7 +77,7 @@ note: |-
   看这张照片先找高架桥的结构：铸铁桁架与桥墩的高度；再看火车的位置——画面里的火车既是主角也是尺度，桥的高度靠它来证明。
 ---
 
-![Railroad1860](https://19century.chenhua.net/photos/1870s/auto-723aaee4-9bd4eeda.png)
+![Railroad1860](https://photo19c.chenhua.net/photos/1870s/auto-723aaee4-9bd4eeda.png)
 
 一张 1876 至 1885 年间的北美纪实照片：行驶在怀俄明州戴尔溪铁高架桥（Dale Creek Iron Viaduct）上的火车。记录署名美国摄影家 Charles Roscoe Savage，经维基共享资源开放，公有领域。
 

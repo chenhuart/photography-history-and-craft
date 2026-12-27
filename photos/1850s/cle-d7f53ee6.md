@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-d7f53ee6-0e92e563.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-d7f53ee6-0e92e563.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1986.193/1986.193_web.jpg
 image_sha256: 193773546b44ad15bff9dbca40989949b5642441cc6d7baeba67980433ae6e6e
 image_width: 750
@@ -72,7 +72,7 @@ note: |-
   Frith 后来把尼罗河影像做成商业出版，「看见埃及」从此成为一门生意。看这张照片先找神庙立面的双份结构：孔孟布是「一庙两神」，柱廊与壁龛的对称里藏着两套崇拜——镜头替你把这重秩序收进一帧。
 ---
 
-![Kom Ombo](https://19century.chenhua.net/photos/1850s/cle-d7f53ee6-0e92e563.jpg)
+![Kom Ombo](https://photo19c.chenhua.net/photos/1850s/cle-d7f53ee6-0e92e563.jpg)
 
 一张约 1858 年的照片：题名「孔孟布」（Kom Ombo），画面主体是埃及尼罗河东岸的孔孟布神庙。记录署名 Francis Frith（1822–1898），英国摄影师，现藏克利夫兰艺术博物馆，编号 1986.193，CC0 开放。
 

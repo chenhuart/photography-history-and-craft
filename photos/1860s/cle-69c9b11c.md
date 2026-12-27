@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-69c9b11c-28aeec3e.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-69c9b11c-28aeec3e.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.5.49/2024.5.49_web.jpg
 image_sha256: 4afcf57337588f606894fd08fb546a039fcd43e4700f3f2bb4f755933ac30e2c
 image_width: 900
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找河面上的船：船型与桅杆数目透露航线与货类；再看码头建筑的立面——海关与仓库的尺度，就是一座港口城市的权力地图。
 ---
 
-![Calcutta. The Custom House Landing Place. Shipping in the River Hoogly](https://19century.chenhua.net/photos/1860s/cle-69c9b11c-28aeec3e.jpg)
+![Calcutta. The Custom House Landing Place. Shipping in the River Hoogly](https://photo19c.chenhua.net/photos/1860s/cle-69c9b11c-28aeec3e.jpg)
 
 一帧摄于 1863 至 1870 年间的加尔各答港景照片：海关码头（The Custom House Landing Place），胡格利河（Hoogly）上的船只。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.49，以 CC0 开放。
 

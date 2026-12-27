@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-0c59af24-dd5470b5.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-0c59af24-dd5470b5.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1987.29/1987.29_web.jpg
 image_sha256: fdad464041f7b48ec64e20296389a36d1cb90ea0246654984bd82442b2093c81
 image_width: 676
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找岩石的轮廓与海面的光：一块被拍成「风景」的海岸——1852 年的照片里，地质与审美已经分不开，照片本身就是观看方式；海岬、岩石、天光，三样东西各占画面三分之一，构图干净得像教科书。
 ---
 
-![Rocks at Livermead near Torquay (England)](https://19century.chenhua.net/photos/1850s/cle-0c59af24-dd5470b5.jpg)
+![Rocks at Livermead near Torquay (England)](https://photo19c.chenhua.net/photos/1850s/cle-0c59af24-dd5470b5.jpg)
 
 一张约 1852 年的照片，源站题名「Rocks at Livermead near Torquay (England)」——英格兰托基附近利弗米德的岩石。记录署名 John Dillwyn Llewelyn（英国，1810–1882），他是威尔士的科学家与早期摄影家，现藏克利夫兰艺术博物馆（编号 1987.29），CC0 开放。
 

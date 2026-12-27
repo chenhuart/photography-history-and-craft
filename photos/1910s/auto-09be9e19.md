@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-09be9e19-bdee9a1f.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-09be9e19-bdee9a1f.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Titanic_in_Southampton.jpg/960px-Titanic_in_Southampton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 08c518b3e7bcbf763ec3fea44fa25dc53bce69a5720746091e6ec559c4e02b4f
 image_width: 960
@@ -73,6 +73,6 @@ note: |-
   一张 1912 年 4 月 10 日拍摄的纪实照片：「泰坦尼克号」停靠在南安普敦码头，记录这艘豪华邮轮首航前的最后时刻。作者不详，来源为维基共享资源，公有领域。这张照片与同批次的「离开南安普敦」系列照片拍摄于同一天，属于码头边记录的银盐印相。四天之后，这艘船在首航途中撞上冰山沉没，船上两千二百余人只有约七百人获救，因此这批照片成为她离开英国前最后的影像之一。泰坦尼克系列的码头照片多由岸上拍摄者、送行人群或邻近船只记录，画面里常有缆绳、跳板与聚集的人群——那是远洋客轮时代港口的标准场景，也是这场海难被反复回望时的起点。看这张照片先找船体与码头的连接处——缆绳与跳板的位置暗示着船的状态；再看烟囱冒烟的方向，那往往也暗示着船的行动状态。
 ---
 
-![Titanic in Southampton](https://20century.chenhua.net/photos/1910s/auto-09be9e19-bdee9a1f.jpg)
+![Titanic in Southampton](https://photo20c.chenhua.net/photos/1910s/auto-09be9e19-bdee9a1f.jpg)
 
 一张 1912 年 4 月 10 日拍摄的纪实照片：「泰坦尼克号」停靠在南安普敦码头，记录这艘豪华邮轮首航前的最后时刻。作者不详，来源为维基共享资源，公有领域。这张照片与同批次的「离开南安普敦」系列照片拍摄于同一天，属于码头边记录的银盐印相。四天之后，这艘船在首航途中撞上冰山沉没，船上两千二百余人只有约七百人获救，因此这批照片成为她离开英国前最后的影像之一。泰坦尼克系列的码头照片多由岸上拍摄者、送行人群或邻近船只记录，画面里常有缆绳、跳板与聚集的人群——那是远洋客轮时代港口的标准场景，也是这场海难被反复回望时的起点。看这张照片先找船体与码头的连接处——缆绳与跳板的位置暗示着船的状态；再看烟囱冒烟的方向，那往往也暗示着船的行动状态。

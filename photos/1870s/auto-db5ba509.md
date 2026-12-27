@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1870s/auto-db5ba509-33a96638.jpg
+image: https://photo19c.chenhua.net/photos/1870s/auto-db5ba509-33a96638.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Schepen_en_roeiboten_in_de_haven_van_Singapore_Harbour%2C_S.pore_%28titel_op_object%29%2C_RP-F-F01197-AE.jpg/960px-Schepen_en_roeiboten_in_de_haven_van_Singapore_Harbour%2C_S.pore_%28titel_op_object%29%2C_RP-F-F01197-AE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 76f6738c4d51d075694b2d33670205501a53a8b02053518fc0e638203a7b4add
 image_width: 960
@@ -89,7 +89,7 @@ note: |-
   看这张照片先找船的种类：西式帆船、蒸汽船与舢板的并存；再看码头与水面——港口照片的价值，正在于保存多种交通方式同框的瞬间。
 ---
 
-![Schepen en roeiboten in de haven van S](https://19century.chenhua.net/photos/1870s/auto-db5ba509-33a96638.jpg)
+![Schepen en roeiboten in de haven van S](https://photo19c.chenhua.net/photos/1870s/auto-db5ba509-33a96638.jpg)
 
 一张 1870 年的东南亚纪实照片：新加坡港（Singapore Harbour）的船只与舢板。记录出自荷兰国家博物馆（编号 RP-F-F01197-AE），属「东南亚旅行 50 帧」相册，压印标记为 G.R. Lambert 新加坡，照片背面有负片编号「6」，以 CC0 开放。
 

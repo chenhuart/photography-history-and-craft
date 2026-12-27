@@ -55,7 +55,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-06a426ad-e302712e.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-06a426ad-e302712e.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1992.331/1992.331_web.jpg
 image_sha256: f00f5623253083c50b6c7d6968fff07d97a96e3275756df4c7a87118503a49c4
 image_width: 1162
@@ -76,7 +76,7 @@ note: |-
   看这张照片先看两种斯芬克斯的排列：成排的石兽在沙漠之光里延伸——一张照片同时记录了考古现场与摄影术的精确，这是「为记录而拍」的早期范本——斯芬克斯在沙土里等了千年，等来第一批为它们拍照的人。
 ---
 
-![Sphinxes with a Human Head and with a Ram Head at Point Y. Karnak (Thebes)](https://19century.chenhua.net/photos/1850s/cle-06a426ad-e302712e.jpg)
+![Sphinxes with a Human Head and with a Ram Head at Point Y. Karnak (Thebes)](https://photo19c.chenhua.net/photos/1850s/cle-06a426ad-e302712e.jpg)
 
 一张 1851–52 年的照片，源站题名「Sphinxes with a Human Head and with a Ram Head at Point Y. Karnak (Thebes)」——卡尔纳克（底比斯）Y 点的人首与羊首斯芬克斯。记录署名 Félix Teynard（法国，1817–1892），现藏克利夫兰艺术博物馆（编号 1992.331），CC0 开放。
 

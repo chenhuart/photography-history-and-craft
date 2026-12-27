@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-41669dcf-032a8948.png
+image: https://photo20c.chenhua.net/photos/1940s/auto-41669dcf-032a8948.png
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/80-G-285176-_Normandy_Invasion%2C_Mulberries%2C_June_1944.png/960px-80-G-285176-_Normandy_Invasion%2C_Mulberries%2C_June_1944.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: c5159414e4be4b835ca14f43562fc9b209c995ee19721ac7b5d5be4371b103a3
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这张照片先找码头结构：浮箱码头如何拼在海上、LST 靠泊的姿态——一座人造港口的诞生，就在这张照片里——没有码头，登陆再多兵也得堆在滩头。
 ---
 
-![80-G-285176- Normandy Invasion, Mulber](https://20century.chenhua.net/photos/1940s/auto-41669dcf-032a8948.png)
+![80-G-285176- Normandy Invasion, Mulber](https://photo20c.chenhua.net/photos/1940s/auto-41669dcf-032a8948.png)
 
 一张 1944 年 6 月的诺曼底纪实照片： USS LST-543 成为第一艘在诺曼底海岸 Loebnitz 码头卸载的登陆舰，码头属于美国「桑树」（Mulberry）人工港的构件。记录出自美国海军官方摄影（编号 80-G-285176），经维基共享资源开放，公有领域。
 

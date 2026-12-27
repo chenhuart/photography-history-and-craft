@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-c4ab91d8-c3a27056.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-c4ab91d8-c3a27056.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Partial_view_of_Machu_Picchu_in_1911.jpg/960px-Partial_view_of_Machu_Picchu_in_1911.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: c50654bc35ffda2d90b186646d094f80ff6592103824c0a3e3f98a96be2a2981
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   来源为维基共享资源，公有领域。看这张照片先找植被掩埋的边界：哪些石墙已露出、哪些还埋在土坡里——1911 年的马丘比丘还不是今天游客所见的遗址，照片记录的正是这个被误读的中间状态；对照 1912 年的照片，你会对『发现』这个词有新的理解。
 ---
 
-![Partial view of Machu Picchu in 1911](https://20century.chenhua.net/photos/1910s/auto-c4ab91d8-c3a27056.jpg)
+![Partial view of Machu Picchu in 1911](https://photo20c.chenhua.net/photos/1910s/auto-c4ab91d8-c3a27056.jpg)
 
 一张 1911 年的照片：马丘比丘的部分城址景象。记录署名 H. L. Tucker，关联 Bingham 考察队影像报告，经维基共享资源开放，公有领域；源站著录：与次年照片对比，可见 1912 年考察队清理废墟所耗费的巨大精力。
 

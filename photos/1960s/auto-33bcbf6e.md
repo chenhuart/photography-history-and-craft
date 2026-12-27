@@ -64,7 +64,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1960s/auto-33bcbf6e-7c416228.jpg
+image: https://photo20c.chenhua.net/photos/1960s/auto-33bcbf6e-7c416228.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/LIFTOFF_-_GEMINI-TITAN_%28GT%29-4_-_CAPE_%28S65-29601%29.jpg/1920px-LIFTOFF_-_GEMINI-TITAN_%28GT%29-4_-_CAPE_%28S65-29601%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: ed5b10c14c2b85bd96ef7177fbfdc41310985c5b338b4404e089d9eea39f4cd8
 image_width: 1600
@@ -82,7 +82,7 @@ note: |-
   看这张影像先看尾焰与烟柱：火箭离台的瞬间、发射台的规模——一场发射的全部力量，都在这一帧的底部；远景让 GT-4 的发射成为可测量的事件，发射档案常以远景记录，尾焰与烟柱是力量最直接的证据。
 ---
 
-![LIFTOFF - GEMINI-TITAN (GT)-4 - CAPE (S65-29601)](https://20century.chenhua.net/photos/1960s/auto-33bcbf6e-7c416228.jpg)
+![LIFTOFF - GEMINI-TITAN (GT)-4 - CAPE (S65-29601)](https://photo20c.chenhua.net/photos/1960s/auto-33bcbf6e-7c416228.jpg)
 
 一张 1965 年 6 月 3 日的航天档案影像：双子星-泰坦 4 号（GT-4）飞船从卡纳维拉尔角 19 号发射台升空的远景。影像编号 S65-29601，记录署名 NASA，经维基共享资源开放，公有领域。源站著录写明：发射于东部时间上午 10:16，双子星 4 号载着指令长麦克迪维特与驾驶员怀特，执行四天、绕地 62 圈、总计 97 小时 56 分的任务。
 

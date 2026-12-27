@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-cff9bb90-7a46ff67.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-cff9bb90-7a46ff67.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Brands_of_the_California_ranches%2C_ca.1840-1900.jpg/960px-Brands_of_the_California_ranches%2C_ca.1840-1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: d368a959e48e59a961d9314d4413e0cdfa5e28c97617fdb24f928a7051e9f7ac
 image_width: 960
@@ -87,7 +87,7 @@ note: |-
   看这张照片先找品牌符号那一列：每个牧场的标记各不相同——那是写在纸上的牲畜产权；再看年份列：1833、1836、1852——牧场时代的年代刻度。
 ---
 
-![Brands of the California ranches, ca.1](https://20century.chenhua.net/photos/1900s/auto-cff9bb90-7a46ff67.jpg)
+![Brands of the California ranches, ca.1](https://photo20c.chenhua.net/photos/1900s/auto-cff9bb90-7a46ff67.jpg)
 
 一帧约 1900 年的纪实照片：一页表格的影像——加利福尼亚早期牧场及其注册的牲畜品牌符号。记录出自 Title Insurance and Trust 与 C.C. Pierce 摄影合集（1860–1960），来源维基共享资源，公有领域。
 

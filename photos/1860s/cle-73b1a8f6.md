@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-73b1a8f6-565b21e6.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-73b1a8f6-565b21e6.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2018.495/2018.495_web.jpg
 image_sha256: f7449bbcca1cb83d2d1797ec102bfdfb0dd4c372a1c637aafc888892c2c58c41
 image_width: 900
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找树的体量与人的比例：一棵树如何成为画面的锚；再看人物的姿态与朝向——他们是在劳作、歇息还是路过，姿态里藏着 1869 年印度的日常。
 ---
 
-![Landscape with Tree and Three Men, India](https://19century.chenhua.net/photos/1860s/cle-73b1a8f6-565b21e6.jpg)
+![Landscape with Tree and Three Men, India](https://photo19c.chenhua.net/photos/1860s/cle-73b1a8f6-565b21e6.jpg)
 
 一帧摄于 1869 年的印度风景照片：《有树与三人的风景，印度》（Landscape with Tree and Three Men, India）。记录署名约翰·爱德华·萨谢（John Edward Saché，1824–1900，德裔摄影师）——19 世纪中叶在印度活动，以孟买与印度中部的人物、风景影像著称。现藏克利夫兰艺术博物馆，馆藏编号 2018.495，以 CC0 开放。
 

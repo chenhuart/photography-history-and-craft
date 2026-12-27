@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-79bc30a7-2d135077.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-79bc30a7-2d135077.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1996.10/1996.10_web.jpg
 image_sha256: f1a1b4ba87ed2de6ca8bacc70144cbadcdda01e3a5256e9ce1189961aacf8bed
 image_width: 1263
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找石材的接缝与风化：萨尔茨曼的看点在于把圣地拍成「可读的建筑」——你能分辨出砌块，就能分辨出他看世界的方式。
 ---
 
-![Tomb of the Virgin, Jerusalem](https://19century.chenhua.net/photos/1850s/cle-79bc30a7-2d135077.jpg)
+![Tomb of the Virgin, Jerusalem](https://photo19c.chenhua.net/photos/1850s/cle-79bc30a7-2d135077.jpg)
 
 一张 1854 年的照片：题名「圣母之墓，耶路撒冷」（Tomb of the Virgin, Jerusalem），画面主体是耶路撒冷的一处圣地。记录署名奥古斯特·萨尔茨曼（Auguste Salzmann，1824–1872），法国摄影师，现藏克利夫兰艺术博物馆，编号 1996.10，CC0 开放。
 

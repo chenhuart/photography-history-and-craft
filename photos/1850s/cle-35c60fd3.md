@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-35c60fd3-5c36bd81.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-35c60fd3-5c36bd81.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1991.162/1991.162_web.jpg
 image_sha256: e4431b014d2da0a0b8a50a5e4fdf77e246853c47853f13182455f1e0fc847e12
 image_width: 1263
@@ -72,7 +72,7 @@ note: |-
   看这张照片先看动物的姿态与谷仓的光：一张无题的农场动物照片，没有主角也没有故事——这正是它的价值：1850 年代的乡村日常，就这样被蛋白相纸留住。
 ---
 
-![Untitled (Farm Animals)](https://19century.chenhua.net/photos/1850s/cle-35c60fd3-5c36bd81.jpg)
+![Untitled (Farm Animals)](https://photo19c.chenhua.net/photos/1850s/cle-35c60fd3-5c36bd81.jpg)
 
 一张 1850 年代的蛋白印相照片，源站题名「Untitled (Farm Animals)」——无题农场动物。记录署名 Adolphe Braun（法国，1812–1877），他是阿尔萨斯的织物设计师出身、后来以大规模摄影出版闻名的摄影家，现藏克利夫兰艺术博物馆（编号 1991.162），CC0 开放。
 

@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1970s/auto-d4c0bef5-cb56ebaf.jpg
+image: https://photo20c.chenhua.net/photos/1970s/auto-d4c0bef5-cb56ebaf.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Apollo_17_Blue_Marble_original_orientation_%28AS17-148-22727%29.jpg/960px-Apollo_17_Blue_Marble_original_orientation_%28AS17-148-22727%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 579e4cd7ba629f4d3494f67fa314b30bd6e1c6eac7f9769740aaee2f636a47a5
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   补充：画面中南极白色极冠在上，地中海区域可见，为原始朝向版本；帧编号 AS17-148-22727，出自 NASA 档案。
 ---
 
-![Apollo 17 Blue Marble original orienta](https://20century.chenhua.net/photos/1970s/auto-d4c0bef5-cb56ebaf.jpg)
+![Apollo 17 Blue Marble original orienta](https://photo20c.chenhua.net/photos/1970s/auto-d4c0bef5-cb56ebaf.jpg)
 
 一帧 1972 年 12 月的航天影像：阿波罗 17 号「蓝色弹珠」的原始朝向版本，编号 AS17-148-22727。NASA 原始说明写明：这是飞船驶向月球途中的地球影像，画面自地中海区域延至南极极冠——这是阿波罗航迹第一次让南极极冠进入镜头。记录署名 NASA，公有领域。
 

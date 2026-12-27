@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-01fc05ab-4fa69c03.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-01fc05ab-4fa69c03.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1999.51/1999.51_web.jpg
 image_sha256: 36f83a1a0f894dbfb8d78eed83cce38fd424f9c74dae8573d28069aca351b308
 image_width: 1166
@@ -72,7 +72,7 @@ note: |-
   看这张照片先看坐姿与水流的关系：人是被安排进风景的，而不是风景的中心——这种「人小景大」的布局，正是 19 世纪风景摄影向绘画学习的地方——溪流与坐影相映，风景照从此有了「人在自然中」的叙事。看这种照片，看的其实是摄影师的眼光；没有标题的约束，照片才最接近「为看而拍」的本意——一张风景里的闲坐者，让「自然」有了可以对照的比例尺。
 ---
 
-![Landscape with Seated Figure on Stream Bank](https://19century.chenhua.net/photos/1850s/cle-01fc05ab-4fa69c03.jpg)
+![Landscape with Seated Figure on Stream Bank](https://photo19c.chenhua.net/photos/1850s/cle-01fc05ab-4fa69c03.jpg)
 
 一张约 1856 年的照片，源站题名「Landscape with Seated Figure on Stream Bank」——溪流岸边坐着一个人的风景。记录署名 Frank Chauvassaignes（法国），现藏克利夫兰艺术博物馆（编号 1999.51），CC0 开放。
 

@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-2bc165ca-c8c55fb8.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-2bc165ca-c8c55fb8.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Factory_workers_going_home_at_4_p.m.8d45280v.jpg/960px-Factory_workers_going_home_at_4_p.m.8d45280v.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: d09782350c68423d189cafa75f58a8c4fc01c8a9dfa2f6bdd8d2225fd7b6f095
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这张照片先看人流的方向：下班的人群往哪里去、穿着什么——战时工业城市的时钟，写在工人的脚步上。
 ---
 
-![Factory workers going home at 4 p.m.8d](https://20century.chenhua.net/photos/1940s/auto-2bc165ca-c8c55fb8.jpg)
+![Factory workers going home at 4 p.m.8d](https://photo20c.chenhua.net/photos/1940s/auto-2bc165ca-c8c55fb8.jpg)
 
 一张 1943 年 6 月的纪实照片：纽约州奥斯威戈（Oswego），工厂工人在下午四点下班回家，人流涌出厂房。记录署名玛丽乔利·柯林斯（Marjory Collins），属美国农场安全管理局（FSA）纪实项目，影像由美国国会图书馆版画与摄影部藏（数字编号 fsa.8d45280），经维基共享资源开放，公有领域。
 

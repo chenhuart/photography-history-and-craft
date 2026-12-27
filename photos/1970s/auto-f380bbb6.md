@@ -70,7 +70,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1970s/auto-f380bbb6-abac6615.jpg
+image: https://photo20c.chenhua.net/photos/1970s/auto-f380bbb6-abac6615.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/AST-31-2611_-_Apollo_Soyuz_Test_Project_-_Apollo_Soyuz_Test_Project%2C_Soyuz_Apollo_Shadow%2C_Artificial_Solar_Eclipse_%28MA-148%29_-_NARA_-_16634529.jpg/1920px-AST-31-2611_-_Apollo_Soyuz_Test_Project_-_Apollo_Soyuz_Test_Project%2C_Soyuz_Apollo_Shadow%2C_Artificial_Solar_Eclipse_%28MA-148%29_-_NARA_-_16634529.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 47c4abf109905ca682a14159e4937135372b67ea23990d693ebd1dbab5b77466
 image_width: 1600
@@ -87,7 +87,7 @@ note: |-
   补充：画面为档案记录，技术参数表完整，相机改装痕迹可见；帧编号 AST-31-2611，出自 NARA 档案。
 ---
 
-![AST-31-2611 - Apollo Soyuz Test Project - Apollo Soyuz Test Project, Soyuz Apollo Shadow, Artificial Solar Eclipse (MA-148) - NARA - 16634529](https://20century.chenhua.net/photos/1970s/auto-f380bbb6-abac6615.jpg)
+![AST-31-2611 - Apollo Soyuz Test Project - Apollo Soyuz Test Project, Soyuz Apollo Shadow, Artificial Solar Eclipse (MA-148) - NARA - 16634529](https://photo20c.chenhua.net/photos/1970s/auto-f380bbb6-abac6615.jpg)
 
 一张 1975 年 7 月的航天影像档案：阿波罗-联盟测试计划中的「联盟-阿波罗阴影、人工日食」拍摄记录，编号 AST-31-2611，出自美国国家档案与文件署（NARA），公有领域，作者未著录。源站著录保留了完整的技术参数：第 57 圈，世界时 20:12:05，入轨时间 88 小时 15 分，相机为尼康 35 毫米单镜头反光相机（NASA 改装版），胶片为 35 毫米 Ektachrome。
 

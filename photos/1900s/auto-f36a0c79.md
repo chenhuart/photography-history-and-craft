@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-f36a0c79-566a0c3d.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-f36a0c79-566a0c3d.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/64/Indian_troops_at_Temple_of_Heaven_Peking_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: 84e110469fdc4a2d92a0e5a26f53adbb787f524dbeac171a190bc9e8ee5ce495
 image_width: 960
@@ -86,7 +86,7 @@ note: |-
   看这张照片先找天坛的标志性建筑：蓝色琉璃瓦与白色栏杆的画面辨识度高；再看士兵与建筑的比例——皇家祭坛与外国军队同框的历史时刻。
 ---
 
-![Indian troops at Temple of Heaven Peki](https://20century.chenhua.net/photos/1900s/auto-f36a0c79-566a0c3d.jpg)
+![Indian troops at Temple of Heaven Peki](https://photo20c.chenhua.net/photos/1900s/auto-f36a0c79-566a0c3d.jpg)
 
 一张 1900 年的纪实照片：北京天坛的印度军队。记录作者不详，来源维基共享资源，公有领域；源站著录注明：出自 G. Richardson 爵士 1897 至 1901 年间汇编的一册 104 张照片相册；第三次中国战争（义和团运动）期间，孟加拉枪骑兵团（16th Bengal Lancers）作为联军一部前往北京，解围被围困的各国公使馆，该团率先抵达美国公使馆，并以赠礼表达敬意。
 

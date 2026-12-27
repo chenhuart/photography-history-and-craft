@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-eca4adf6-88d757fa.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-eca4adf6-88d757fa.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1995.180.a/1995.180.a_web.jpg
 image_sha256: 8b76b82f625ae533111cd3f1dc606a3163a0c248d3db4d2c3e94a3d0b8a0f560
 image_width: 669
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找路的消失点：道路如何被引向山口与远景——山路的构图永远在「路」与「目的地」之间做文章，recto 与 verso 的对照更是难得的观看游戏。温泉镇在 19 世纪中叶是比利牛斯山麓的疗养地，山路影像因此兼有地理记录与社交风景的双重心境。
 ---
 
-![Road to Eaux-Chaudes, Pyrenees (recto)](https://19century.chenhua.net/photos/1850s/cle-eca4adf6-88d757fa.jpg)
+![Road to Eaux-Chaudes, Pyrenees (recto)](https://photo19c.chenhua.net/photos/1850s/cle-eca4adf6-88d757fa.jpg)
 
 一张约 1855 年的照片：题名「通往温泉镇之路，比利牛斯山（正面）」（Road to Eaux-Chaudes, Pyrenees, recto），画面主体是比利牛斯山通往温泉镇的道路。记录署名 Farnham Maxwell Lyte（1828–1906），英国摄影师，现藏克利夫兰艺术博物馆，编号 1995.180.a，CC0 开放；题名中的 recto（正面）提示这可能是一张双面照片或 albumen 卡片的正面，背面或另有记录。
 

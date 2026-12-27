@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-bf4e8366-6d54a132.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-bf4e8366-6d54a132.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Fijian_native_trading_with_white_traders.jpg/960px-Fijian_native_trading_with_white_traders.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: c7d7005e4335ca2bc6cf6cd0ab581837125ff453f095e30b28a364ce009156e4
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   源站著录交代了来源：这张图片出自新西兰总理 Seddon 南太访问的官方记录出版物。政府出版物里的影像带有明确的叙事目的：记录殖民地的贸易与「文明接触」。看这张照片先注意交易双方的物品与姿态，再想出版语境——官方影像里的「交易」既是经济记录也是政治表达。Seddon 总理的南太访问是新西兰外交史的重要事件，官方出版物里的照片是访问的视觉档案。交易场景的影像在殖民语境里常被用来论证「接触」的成果，读这类照片需要保留一层批判。交易场景的影像在殖民语境里常被用来论证接触的成果，但照片里的物品与姿态同样可以读作本地经济的韧性。读这类照片需要保留一层批判：谁的视角，为了什么而记录。
 ---
 
-![Fijian native trading with white trade](https://20century.chenhua.net/photos/1900s/auto-bf4e8366-6d54a132.jpg)
+![Fijian native trading with white trade](https://photo20c.chenhua.net/photos/1900s/auto-bf4e8366-6d54a132.jpg)
 
 一张约 1900 年的纪实照片：斐济本地人与欧洲 trader 交易的场景。记录出自 Richard John Seddon（新西兰总理）1900 年出访 Tonga、 Fiji 等地的官方出版物插图（John Mackay 政府印刷厂出版，第 177 页），经维基共享资源开放，公有领域。
 

@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-1d2f28ec-4c130556.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-1d2f28ec-4c130556.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Blinde_vrouwelijke_straatmuzikant_A_Blind_Street_Musician_%28titel_op_object%29%2C_RP-F-2001-7-1570-47.jpg/960px-Blinde_vrouwelijke_straatmuzikant_A_Blind_Street_Musician_%28titel_op_object%29%2C_RP-F-2001-7-1570-47.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 034faedfb8cd0690c7786b7731737f19274ebf983a425e5252d9590e0867addd
 image_width: 960
@@ -88,7 +88,7 @@ note: |-
   看这张照片先读印文残句，再找画面里的乐器与手：盲人的手指往往在「听」音乐——那个姿态是这类影像最动人的细节；最后看服装的完整度：体面的衣着与残缺的视力的反差，正是题词要讲的故事。
 ---
 
-![Blinde vrouwelijke straatmuzikant A Bl](https://19century.chenhua.net/photos/1890s/auto-1d2f28ec-4c130556.jpg)
+![Blinde vrouwelijke straatmuzikant A Bl](https://photo19c.chenhua.net/photos/1890s/auto-1d2f28ec-4c130556.jpg)
 
 一张约 1895 年的照片，荷兰题材「盲眼女街头音乐家」（Blinde vrouwelijke straatmuzikant / A Blind Street Musician）：源站著录标为 photomechanische afdruk（机械感光印刷品），藏荷兰国家博物馆（Rijksmuseum），编号 RP-F-2001-7-1570-47，经维基共享资源开放，CC0。著录另录一行印出的文字：「Corresponding with (...) humble situation.」
 

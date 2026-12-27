@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/1863-soldier-49ec9415.jpg
+image: https://photo19c.chenhua.net/photos/1860s/1863-soldier-49ec9415.jpg
 source_image: https://ids.si.edu/ids/deliveryService?id=SAAM-2000.47.31_1
 image_sha256: 1d32710e7d18830f9886fc94772e244386f9d8819cb04a8d8822cb8c3b3f1843
 image_width: 900
@@ -77,7 +77,7 @@ note: |-
   看这张照片先找军装与装备：躺姿的内战士兵没有战斗，只有疲惫——战争摄影最动人的往往不是冲锋，而是冲锋之间的间隙。
 ---
 
-![躺着的士兵](https://19century.chenhua.net/photos/1860s/1863-soldier-49ec9415.jpg)
+![躺着的士兵](https://photo19c.chenhua.net/photos/1860s/1863-soldier-49ec9415.jpg)
 
 一张约 1863 年的美国内战照片：馆藏题名《躺着的士兵》，画面主体是一名躺卧的士兵。记录未署作者，现藏史密森尼美国艺术博物馆，以 CC0 开放；源站未附著录，画面信息以题名为据。
 

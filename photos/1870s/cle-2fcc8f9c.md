@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-2fcc8f9c-281a6d8d.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-2fcc8f9c-281a6d8d.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2002.48/2002.48_web.jpg
 image_sha256: 6efe3c081f19b296f8a6bf5d43b86a30e65136b8532f8c12d6fb7d6beb9542b9
 image_width: 656
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找河：科罗拉多河在峡谷深处如何成为一条细线——从崖顶看下去，河流被压缩成刻度；再看崖壁的层理，每一层都是被拍摄下来的地质年代。
 ---
 
-![Looking South into the Grand Canyon, Colorado River, Sheavwitz](https://19century.chenhua.net/photos/1870s/cle-2fcc8f9c-281a6d8d.jpg)
+![Looking South into the Grand Canyon, Colorado River, Sheavwitz](https://photo19c.chenhua.net/photos/1870s/cle-2fcc8f9c-281a6d8d.jpg)
 
 一张 1872 年的纪实照片：「Looking South into the Grand Canyon, Colorado River, Sheavwitz」——南望大峡谷，科罗拉多河，Sheavwitz。记录署名 William H. Bell（美国，1830–1910），来源克利夫兰艺术博物馆，馆藏编号 2002.48，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
 

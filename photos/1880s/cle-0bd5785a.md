@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1880s/cle-0bd5785a-9df88338.jpg
+image: https://photo19c.chenhua.net/photos/1880s/cle-0bd5785a-9df88338.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2023.121.19/2023.121.19_web.jpg
 image_sha256: 9fc6a4d03470c2c0f66c904f04a1ac5cfb84dd2c0381a0cd30962ed7a67dacfd
 image_width: 685
@@ -70,7 +70,7 @@ note: |-
   1880 年代西姆拉是英属印度官员的夏季度假地，摄影师为过往军官与文官拍摄单帧肖像，是工作室的主要业务之一；把多张肖像拼在一页纸上出售，既方便携带又压低单价，是那个年代影像商品化的直接证据——一张相纸卖出多份肖像。看这张照片先比较上下两帧的姿态与背景：都是正面端坐的正式肖像，但布景与服装的差异，透露出度假地与驻地的分别；同一页上的两个名字，也提示顾客可能互不相识——拼页是生产方式，不是社交关系。一纸两帧的拼页，把两位顾客的肖像钉在同一张纸上——商品时代影像的第一次批量流通。
 ---
 
-![Col. F. G. Oldham (recto, top); Mr. Nowell, Shimla (recto, bottom)](https://19century.chenhua.net/photos/1880s/cle-0bd5785a-9df88338.jpg)
+![Col. F. G. Oldham (recto, top); Mr. Nowell, Shimla (recto, bottom)](https://photo19c.chenhua.net/photos/1880s/cle-0bd5785a-9df88338.jpg)
 
 一张约 1882 至 1887 年间的多帧拼页相片：一纸两面各载多帧——正面上下分别为奥尔迪姆上校（Col. F. G. Oldham）与西姆拉的诺韦尔先生（Mr. Nowell）肖像。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.19），CC0 开放。
 

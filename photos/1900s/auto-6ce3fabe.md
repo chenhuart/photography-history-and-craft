@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-6ce3fabe-0656387d.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-6ce3fabe-0656387d.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Alice_Roosevelt_Longworth_wedding_gown.jpg/960px-Alice_Roosevelt_Longworth_wedding_gown.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 37d7e1096964e47173eaa2f0b8d7f13b6638f5a52d6783afc6367c9fc78f577f
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这张照片先找礼服的廓形与细节：1906 年的婚纱廓形——S 形裙身、蕾丝与拖尾——就是一个爱德华时代上流婚礼的全部语法。
 ---
 
-![Alice Roosevelt Longworth wedding gown](https://20century.chenhua.net/photos/1900s/auto-6ce3fabe-0656387d.jpg)
+![Alice Roosevelt Longworth wedding gown](https://photo20c.chenhua.net/photos/1900s/auto-6ce3fabe-0656387d.jpg)
 
 一张 1906 年的黑白纪实照片：爱丽丝·罗斯福·朗沃思（Alice Roosevelt Longworth）的婚礼礼服，记录署名 Frances Benjamin Johnston（1864–1952，美国摄影师），出自美国国会图书馆版画与摄影部，数字编号 cph.3b29772，公有领域。源站著录写明：这是爱丽丝·罗斯福·朗沃思的婚纱。
 

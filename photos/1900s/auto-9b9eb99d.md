@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-9b9eb99d-8832a082.png
+image: https://photo20c.chenhua.net/photos/1900s/auto-9b9eb99d-8832a082.png
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Williamsburg_Bridge_from_Brooklyn.png/960px-Williamsburg_Bridge_from_Brooklyn.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 1cb2bbaa3bb53bcc77595184206af955b1726d62d617d79565f25ea98186c076
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张照片先找大桥的塔架与索股结构，再想「新桥」这个词——一座桥的落成，改变的是两岸人每天的通勤路线。
 ---
 
-![Williamsburg Bridge from Brooklyn](https://20century.chenhua.net/photos/1900s/auto-9b9eb99d-8832a082.png)
+![Williamsburg Bridge from Brooklyn](https://photo20c.chenhua.net/photos/1900s/auto-9b9eb99d-8832a082.png)
 
 一张约 1900 年的纪实照片：从布鲁克林方向望去的威廉斯堡大桥（Williamsburg Bridge），出自底特律出版公司摄影收藏（Detroit Publishing Company Photograph Collection），美国国会图书馆藏，数字编号 det.4a09796，经维基共享资源开放，公有领域。源站著录说明：这是东河上的新桥（New East River bridge）。
 

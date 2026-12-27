@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-54f2ff83-7824f20e.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-54f2ff83-7824f20e.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Zanzibar_1900_to_1920.jpg/960px-Zanzibar_1900_to_1920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 58e55f952c3b5167fdf8ae9116ffad70cf505afbf1a53404858aef17043621c5
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这张照片先找香蕉摊的陈设与人物——市集的经济学在照片里；一张照片里的市场，是印度洋贸易网络的末端节点。
 ---
 
-![Zanzibar 1900 to 1920](https://20century.chenhua.net/photos/1930s/auto-54f2ff83-7824f20e.jpg)
+![Zanzibar 1900 to 1920](https://photo20c.chenhua.net/photos/1930s/auto-54f2ff83-7824f20e.jpg)
 
 一张约 1936 年的纪实照片：桑给巴尔市场中的香蕉摊。出自 Matson Photo Service 收藏（美国国会图书馆编号 matpc.07422）。记录未详署名，经维基共享资源开放，公有领域。
 

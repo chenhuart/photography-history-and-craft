@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-1e01cc77-3f6c8abe.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-1e01cc77-3f6c8abe.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Hindenburg_disaster_%282%29.jpg/960px-Hindenburg_disaster_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 82e45f0afc0191888d623e0e0ee3fdf589c6bbe97ce3769df2efc72df4fe138f
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这张照片先比较两张同系列照片的姿态差异——上仰与水平的两张，把灾难的时间轴显影出来；单张照片是新闻，序列才是历史。
 ---
 
-![Hindenburg disaster (2)](https://20century.chenhua.net/photos/1930s/auto-1e01cc77-3f6c8abe.jpg)
+![Hindenburg disaster (2)](https://photo20c.chenhua.net/photos/1930s/auto-1e01cc77-3f6c8abe.jpg)
 
 一张 1937 年 5 月 6 日的新闻照片：兴登堡号飞艇燃烧场景之二。摄影出自 Arthur Cofod Jr.；源站著录：飞艇左侧视角，约四分之三的艇身起火且保持水平——灾难发生在着陆过程中。影像经维基共享资源开放，公有领域。
 

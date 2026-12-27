@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1870s/auto-77deb069-97e035d2.jpg
+image: https://photo19c.chenhua.net/photos/1870s/auto-77deb069-97e035d2.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/HMS_Boadicea%2C_under_repair_in_the_graving_dock%2C_Table_Bay%2C_Cape_of_Good_Hope%2C_NG-2005-26.jpg/960px-HMS_Boadicea%2C_under_repair_in_the_graving_dock%2C_Table_Bay%2C_Cape_of_Good_Hope%2C_NG-2005-26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 93496073617951b37ff887684a8a1f8dd7fd9cce5537ac5763c49ef278bbdf69
 image_width: 960
@@ -88,7 +88,7 @@ note: |-
   看这张照片先找干船坞的结构：坞墙、闸门与舰体的关系；再读题记——16 门炮、4140 吨，数字是读一艘战舰的入口。
 ---
 
-![HMS Boadicea, under repair in the grav](https://19century.chenhua.net/photos/1870s/auto-77deb069-97e035d2.jpg)
+![HMS Boadicea, under repair in the grav](https://photo19c.chenhua.net/photos/1870s/auto-77deb069-97e035d2.jpg)
 
 一张 1875 年的影像：好望角桌湾（Table Bay）干船坞中维修中的英国战舰 HMS Boadicea。记录出自荷兰国家博物馆（编号 NG-2005-26），经维基共享资源开放，CC0 许可。
 

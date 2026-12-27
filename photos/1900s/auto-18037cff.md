@@ -71,7 +71,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-18037cff-c2c343b2.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-18037cff-c2c343b2.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/La_Rue_des_nations%2C_Exposition_Universelle_1900_%28cropped%29._Pavillon_royal_de_l%27Espagne.jpg/960px-La_Rue_des_nations%2C_Exposition_Universelle_1900_%28cropped%29._Pavillon_royal_de_l%27Espagne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: baf445d247bb68f010cfce5d5972d64c0a1ce564d07d6b8d0414c8a0a7b6b437
 image_width: 960
@@ -89,7 +89,7 @@ note: |-
   看这张照片先注意西班牙王宫的立面与街道的透视：各国馆并置的排场——「民族街」的名字，就是它的策展逻辑；一张照片里，一条街的宽度装下了半个世界。
 ---
 
-![La Rue des nations, Exposition Univers](https://20century.chenhua.net/photos/1900s/auto-18037cff-c2c343b2.jpg)
+![La Rue des nations, Exposition Univers](https://photo20c.chenhua.net/photos/1900s/auto-18037cff-c2c343b2.jpg)
 
 一张约 1900 年的纪实照片：「La Rue des nations, Exposition Universelle 1900」——1900 年巴黎世界博览会的「民族街」，画面为西班牙王宫（Pavillon royal de l’Espagne）。记录出自布朗大学图书馆（数字 ID 1303846758468752），经维基共享资源开放，公有领域。源站著录写明：民族街位于塞纳河左岸、埃菲尔铁塔与荣军院广场之间，容纳了博览会的大多数外国馆，部分位于 Trocadéro 花园。
 

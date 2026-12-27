@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-da7bee83-cb92650f.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-da7bee83-cb92650f.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Berlin%2C_%E2%80%94_Schlo%C3%9F.jpg/960px-Berlin%2C_%E2%80%94_Schlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 9d014606a071d6c9dd9c982313167f3f2b5c9b6148da241ec01cc40826eabc56
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   看这张照片先看河岸与宫殿的比例关系——拆掉之前再看，柏林的天际线缺了最重的一笔；城市照片的残酷，在于它总在为消失作证。
 ---
 
-![Berlin, — Schloß](https://20century.chenhua.net/photos/1920s/auto-da7bee83-cb92650f.jpg)
+![Berlin, — Schloß](https://photo20c.chenhua.net/photos/1920s/auto-da7bee83-cb92650f.jpg)
 
 一张约 1925 年的柏林城市照片：柏林城市宫（Berliner Schloss，旧王宫）与施普雷河。影像出自私人收藏，记录署名 PSB，约 1925 年，经维基共享资源开放，公有领域。
 

@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-d7e731c9-13ed121a.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-d7e731c9-13ed121a.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Japanese_children_Tokyo_1945_SLNSW_FL9537385.jpg/960px-Japanese_children_Tokyo_1945_SLNSW_FL9537385.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: b0197493490199cf690af94bf75131c5eeef3aea6b480d71d2c3d2bbba218195
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这张照片先看孩子与废墟：孩子们的衣着、周围残垣的规模——一群孩子站在废墟里，一座城市的战争状态就无需多言。
 ---
 
-![Japanese children Tokyo 1945 SLNSW FL9](https://20century.chenhua.net/photos/1940s/auto-d7e731c9-13ed121a.jpg)
+![Japanese children Tokyo 1945 SLNSW FL9](https://photo20c.chenhua.net/photos/1940s/auto-d7e731c9-13ed121a.jpg)
 
 一张 1945 年 11 月 21 日的东京纪实照片：废墟中的日本儿童。记录署名雷·奥尔森（Ray Olson），为银盐胶片负片（vintage film negative），属新南威尔士州立图书馆藏品，经维基共享资源开放，公有领域。
 

@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-c9f843e3-686a582a.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-c9f843e3-686a582a.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.6.g/2024.6.g_web.jpg
 image_sha256: a9b7fb119d6998f5d8bd4ac60f6b2d762e205ad25a44a5a1f301f2ad122e6442
 image_width: 900
@@ -76,7 +76,7 @@ note: |-
   看这张照片先找山口走向与村舍分布，再想照片的用途——边境地理在 1870 年代是军事与外交情报的一部分，照片即档案。
 ---
 
-![Kadm Villages and Pass, Left of Jumrood](https://19century.chenhua.net/photos/1870s/cle-c9f843e3-686a582a.jpg)
+![Kadm Villages and Pass, Left of Jumrood](https://photo19c.chenhua.net/photos/1870s/cle-c9f843e3-686a582a.jpg)
 
 一张 1870 年的蛋白印相照片，题名《Kadm Villages and Pass, Left of Jumrood》（Jumrood 左侧的 Kadm 村庄与山口），记录署名 John Burke；来源为克利夫兰艺术博物馆（馆藏编号 2024.6.g），CC0 1.0 开放。
 

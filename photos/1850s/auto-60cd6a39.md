@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1850s/auto-60cd6a39-b3636f3c.jpg
+image: https://photo19c.chenhua.net/photos/1850s/auto-60cd6a39-b3636f3c.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Gezicht_op_de_achterzijde_van_de_Taj_Mahal_in_Agra_Agra-Taj-Mahal_back_view_%28titel_op_object%29%2C_RP-F-F02434.jpg/960px-Gezicht_op_de_achterzijde_van_de_Taj_Mahal_in_Agra_Agra-Taj-Mahal_back_view_%28titel_op_object%29%2C_RP-F-F02434.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: a3aa3d5afffcf21f35671bef72f0199d3dac2630666a498073c2c6b161de151b
 image_width: 960
@@ -88,7 +88,7 @@ note: |-
   看这张照片先找陵墓背面与正面视角的区别：对称的立面、穹顶与尖塔的角度——泰姬陵被拍了上百年，每张都是一次重新定位；背面照少见，正因为游客多从正面与水中倒影取景。
 ---
 
-![Gezicht op de achterzijde van de Taj M](https://19century.chenhua.net/photos/1850s/auto-60cd6a39-b3636f3c.jpg)
+![Gezicht op de achterzijde van de Taj M](https://photo19c.chenhua.net/photos/1850s/auto-60cd6a39-b3636f3c.jpg)
 
 一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名「Gezicht op de achterzijde van de Taj Mahal in Agra」——泰姬陵的背面景观。作者不详，荷兰国家博物馆藏（编号 RP-F-F02434），经维基共享资源开放，CC0。源站著录注明载体为蛋白印相（albuminedruk），纸与卡纸装裱。
 

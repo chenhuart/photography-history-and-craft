@@ -66,7 +66,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1970s/auto-36af7e7b-5ef704cc.jpg
+image: https://photo20c.chenhua.net/photos/1970s/auto-36af7e7b-5ef704cc.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/The_ASTP_Apollo_Command_Module_nears_a_touchdown_in_the_Central_Pacific_Ocean.jpg/1920px-The_ASTP_Apollo_Command_Module_nears_a_touchdown_in_the_Central_Pacific_Ocean.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 533d54f6abb5dc158fd342cfecd5e7077b447454d770e2a884d70ba52a1b2da7
 image_width: 1600
@@ -84,7 +84,7 @@ note: |-
   看这帧影像先找舱体下方的伞具与尾焰：航天器的「最后一英里」，靠的是五十年前的降落伞工艺。
 ---
 
-![The ASTP Apollo Command Module nears a touchdown in the Central Pacific Ocean](https://20century.chenhua.net/photos/1970s/auto-36af7e7b-5ef704cc.jpg)
+![The ASTP Apollo Command Module nears a touchdown in the Central Pacific Ocean](https://photo20c.chenhua.net/photos/1970s/auto-36af7e7b-5ef704cc.jpg)
 
 一帧 1975 年 7 月的航天影像：阿波罗指令舱在中太平洋上空接近溅落点，舱内是斯塔福德、布兰德与斯莱顿三名美国宇航员，任务为美苏阿波罗-联盟测试计划的对接飞行，源站著录记溅落时间为 1975 年 7 月 24 日下午 4 时 18 分（中部夏令时间），地点在夏威夷群岛附近。记录署名 NASA，公有领域。
 

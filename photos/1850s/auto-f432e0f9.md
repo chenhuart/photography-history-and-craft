@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1850s/auto-f432e0f9-10a31054.jpg
+image: https://photo19c.chenhua.net/photos/1850s/auto-f432e0f9-10a31054.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Bookbinder%27s_Fillet.jpg/960px-Bookbinder%27s_Fillet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 9e26aefb242193470cc74482b2b04d5f883afbe383cff6b6563322343f5eaf73
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这张照片先看轮盘与木柄的比例：一件手工工具的完整形制——烫金线轮在今天的精装书里已绝迹，这张照片是它作为「行业文物」的最后形象之一。
 ---
 
-![Bookbinder's Fillet](https://19century.chenhua.net/photos/1850s/auto-f432e0f9-10a31054.jpg)
+![Bookbinder's Fillet](https://photo19c.chenhua.net/photos/1850s/auto-f432e0f9-10a31054.jpg)
 
 一张约 1850–1900 年间的照片，源站题名「Bookbinders’ Fillet」：装订工用的烫金线轮——带 直径约 3 ⅞ 英寸的黄铜轮盘与 17 英寸木柄的斜角单线烫具。密苏里历史博物馆藏（馆藏图片档案），经维基共享资源开放，公有领域。
 

@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-3b8d775c-25846720.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-3b8d775c-25846720.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/H.H._Kohlsaat_Bakery_Company%2C_Chicago%2C_early_20th_century_%28NBY_914%29.jpg/960px-H.H._Kohlsaat_Bakery_Company%2C_Chicago%2C_early_20th_century_%28NBY_914%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 2f24fb582b4e6b6dca84e680576c5bfc0c0d7ad4902b8ae7cad8c30a0f5b3e80
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   看这张照片先读店面与招牌：面包房的门面如何展示产品；再想背面的那句话：一张照片能做的最后的事，就是替消失的建筑留一个坐标。
 ---
 
-![H.H. Kohlsaat Bakery Company, Chicago, early 20th century (NBY 914)](https://20century.chenhua.net/photos/1900s/auto-3b8d775c-25846720.jpg)
+![H.H. Kohlsaat Bakery Company, Chicago, early 20th century (NBY 914)](https://photo20c.chenhua.net/photos/1900s/auto-3b8d775c-25846720.jpg)
 
 一张约 1900 至 1925 年间的纪实照片：芝加哥 H. H. 科爾萨特定面包公司（H.H. Kohlsaat Bakery Company）。记录出自 P. H. 斯隆（Sloan, Percy H., 1867-）的摄影档案，属新伯里图书馆（Newberry Library）芝加哥馆藏，编号 NBY 914，经维基共享资源开放，公有领域。
 

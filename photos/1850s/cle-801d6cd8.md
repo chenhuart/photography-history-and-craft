@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-801d6cd8-8faf5f5e.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-801d6cd8-8faf5f5e.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1992.221/1992.221_web.jpg
 image_sha256: 40e208222171130f1221da662d349a188074dad3e52ee7b8ccde5e173f655b9f
 image_width: 1263
@@ -72,7 +72,7 @@ note: |-
   看这张照片先分层：水面、庙宇轮廓、远景天际线——水塘的倒影与岸上的石雕如何在同一帧里互相印证，是这类影像最好的看点。Biggs 的相机也是身份的一部分：上校的行装里带着暗房，行军与拍摄同行。
 ---
 
-![Tank and Temples at Bunshunkuree](https://19century.chenhua.net/photos/1850s/cle-801d6cd8-8faf5f5e.jpg)
+![Tank and Temples at Bunshunkuree](https://photo19c.chenhua.net/photos/1850s/cle-801d6cd8-8faf5f5e.jpg)
 
 一张约 1857 年的照片：题名「本顺克里的水塘与寺庙」（Tank and Temples at Bunshunkuree），画面主体是印度德干地区的水塘与印度教寺庙群。记录署名 Thomas Biggs 上校（Col. Thomas Biggs，1822–1905），英国军官兼摄影师，现藏克利夫兰艺术博物馆，编号 1992.221，CC0 开放。
 

@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-5fb1d914-2b9604e6.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-5fb1d914-2b9604e6.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2022.33/2022.33_web.jpg
 image_sha256: af4cd599e0e41145c134df633a55d4d1d72d4d645d50efdb32939a7418967e3e
 image_width: 900
@@ -74,7 +74,7 @@ note: |-
   看这张照片先数桥拱：跨度与墩高揭示当时的结构逻辑；再看桥面上下的空间关系——工程影像的价值正在于把「怎么建起来的」拍成一页可查阅的图。
 ---
 
-![Lyon. Viaduc du Rhône](https://19century.chenhua.net/photos/1860s/cle-5fb1d914-2b9604e6.jpg)
+![Lyon. Viaduc du Rhône](https://photo19c.chenhua.net/photos/1860s/cle-5fb1d914-2b9604e6.jpg)
 
 一帧约 1860 年的法国桥梁照片：里昂，罗讷河高架桥（Viaduc du Rhône）。记录署名爱德华·鲍尔多斯（Édouard Baldus，1813–1889，法国人）——第二帝国时期最重要的官方摄影师之一，铁路、公共工程与古典建筑的档案大多出自他的手。现藏克利夫兰艺术博物馆，馆藏编号 2022.33，以 CC0 开放。
 

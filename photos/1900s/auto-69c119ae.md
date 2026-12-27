@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-69c119ae-e37626db.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-69c119ae-e37626db.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Funeral_procession_of_Vicente_Arce%2C_Mission_San_Juan_Capistrano%2C_California%2C_1900_%28CHS-957%29.jpg/960px-Funeral_procession_of_Vicente_Arce%2C_Mission_San_Juan_Capistrano%2C_California%2C_1900_%28CHS-957%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 7fd93217bbdf8bded6a5b28b9aecec78e2fdaa6059ebc9d9fcda4dbbd24339a1
 image_width: 960
@@ -88,7 +88,7 @@ note: |-
   看这张照片先找敲钟的老人与抬棺的行列：一场葬礼里的两套传统——教堂的钟与本地的哀荣——同时在进行。
 ---
 
-![Funeral procession of Vicente Arce, Mi](https://20century.chenhua.net/photos/1900s/auto-69c119ae-e37626db.jpg)
+![Funeral procession of Vicente Arce, Mi](https://photo20c.chenhua.net/photos/1900s/auto-69c119ae-e37626db.jpg)
 
 一张 1900 年的黑白纪实照片：加利福尼亚州圣胡安卡皮斯特拉诺传教站（Mission San Juan Capistrano）为 Vicente Arce 举行的送葬行列，编号 CHS-957，记录署名 George P. Thresher，公有领域。源站著录写道：背景中一位名叫 Acu 的老人正以传统方式敲响钟楼的钟；六名抬棺人抬着棺木。
 

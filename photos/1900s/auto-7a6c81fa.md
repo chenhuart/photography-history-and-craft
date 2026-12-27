@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-7a6c81fa-aa0a1f46.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-7a6c81fa-aa0a1f46.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Berlin%2C_Tierarzneischule%2C_Anatomisches_Theater%2C_Innenraum%2C_1909.jpg/960px-Berlin%2C_Tierarzneischule%2C_Anatomisches_Theater%2C_Innenraum%2C_1909.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 08bf69a92c5b4b64da4f3f8e6a67be39819543a535195d79b75b73cf5a08b6d7
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张照片先找环形看台的层数与中央解剖区的位置，再想一座十八世纪建筑如何支撑起十九世纪末的兽医教育。
 ---
 
-![Berlin, Tierarzneischule, Anatomisches](https://20century.chenhua.net/photos/1900s/auto-7a6c81fa-aa0a1f46.jpg)
+![Berlin, Tierarzneischule, Anatomisches](https://photo20c.chenhua.net/photos/1900s/auto-7a6c81fa-aa0a1f46.jpg)
 
 一张 1909 年的纪实照片：柏林兽医学校（Tierarzneischule）解剖剧场（Anatomisches Theater）的内景，出自普鲁士皇家测量图片所（Königlich Preußische Meßbildanstalt），经维基共享资源开放，公有领域。源站著录说明：这座建筑建于 1789 至 1790 年，属早期古典主义风格，建筑师为卡尔·戈特哈德·朗汉斯（Carl Gotthard Langhans）；照片收录于《 circa 1900 年的柏林》（Berlin um 1900）图录。
 

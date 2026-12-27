@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-d903defc-9c9d558b.png
+image: https://photo20c.chenhua.net/photos/1910s/auto-d903defc-9c9d558b.png
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/RMS_Titanic_in_Southampton.png/960px-RMS_Titanic_in_Southampton.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 1551aaffd866f3cf3e693bc494ce8103310e449d371cf0f40e1d02bd2f2ff7ab
 image_width: 960
@@ -77,7 +77,7 @@ note: |-
   来源为维基共享资源，公有领域。看这张照片先注意船体线条与烟囱比例：泰坦尼克号的三脚桅与四烟囱是白星顶级邮轮的标志——照片里的每一处结构都是那个时代船舶工程自信的显影；注意船体的吃水线，那是乘客与船员都看不见的 technical 细节。
 ---
 
-![RMS Titanic in Southampton](https://20century.chenhua.net/photos/1910s/auto-d903defc-9c9d558b.png)
+![RMS Titanic in Southampton](https://photo20c.chenhua.net/photos/1910s/auto-d903defc-9c9d558b.png)
 
 一张 1912 年 4 月 10 日的纪实照片：南安普敦的泰坦尼克号。记录未署作者，据源站著录出自荷兰邮轮史网站 Liners.dk 的影像档案，经维基共享资源开放，公有领域。
 

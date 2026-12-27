@@ -69,7 +69,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-6631ceb8-2897e633.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-6631ceb8-2897e633.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Buddhist_procession%2C_Shanghai%2C_Shanghai_Shi%2C_China%2C_ca.1900-1919_%28IMP-YDS-RG008-358-0008-0025%29.jpg/960px-Buddhist_procession%2C_Shanghai%2C_Shanghai_Shi%2C_China%2C_ca.1900-1919_%28IMP-YDS-RG008-358-0008-0025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: afec04cd3092137eea67bcf76f278c16830016733fc89e7973952772240942f4
 image_width: 960
@@ -87,7 +87,7 @@ note: |-
   看这张照片先找乐队与神像的位置：一场游行的秩序，是由乐器、神像与香客的相对位置排定的。
 ---
 
-![Buddhist procession, Shanghai, Shangha](https://20century.chenhua.net/photos/1900s/auto-6631ceb8-2897e633.jpg)
+![Buddhist procession, Shanghai, Shangha](https://photo20c.chenhua.net/photos/1900s/auto-6631ceb8-2897e633.jpg)
 
 一张约 1900 至 1919 年的黑白纪实照片：上海的一次佛教游行，编号 IMP-YDS-RG008-358-0008-0025，作者不详，公有领域。源站著录给出图说：「这是一张上海某种佛教游行的照片。僧侣们带着尖锐的笛子乐队，他们是佛教徒（剃发）。一次神像游行。」照片出自 Olive 等人文件中的幻灯片（lantern slides）说明文字。
 

@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-a26cc6ec-29345e53.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-a26cc6ec-29345e53.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.5.1/2024.5.1_web.jpg
 image_sha256: f97df7bce6e7e48bb9e724e2e6626cf6dc98053c3a32c196aaa512e8bfa31108
 image_width: 900
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找山脊的走向：哪一道是 Jakko、哪一道在更远处；再看西侧地平线——望西的画面里，远方往往连着平原的边界，那是山站看世界的方向。
 ---
 
-![Shimla. From Mount Jakko, Looking West](https://19century.chenhua.net/photos/1860s/cle-a26cc6ec-29345e53.jpg)
+![Shimla. From Mount Jakko, Looking West](https://photo19c.chenhua.net/photos/1860s/cle-a26cc6ec-29345e53.jpg)
 
 一帧摄于 1863 至 1870 年间的山景照片：西姆拉，从 Jakko 山望西（From Mount Jakko, Looking West）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.1，以 CC0 开放。
 

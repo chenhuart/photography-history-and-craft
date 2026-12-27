@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-7c8c9aae-642231db.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-7c8c9aae-642231db.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Jardine_Matheson_Building_The_Bund_Old_Pic.jpg/960px-Jardine_Matheson_Building_The_Bund_Old_Pic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: a847b240dc4fa9ae2294a9c99de220c40898146adfdaddb926b5cc5f92db2829
 image_width: 960
@@ -77,7 +77,7 @@ note: |-
   来源为维基共享资源，公有领域。看这张照片先注意建筑立面与街道尺度的关系：西洋古典主义立面与亚洲城市街道的并置，说明外滩作为租界空间的特殊性——照片拍下的是一栋楼，也是半殖民城市的历史地层；注意街道上的交通工具与行人，那是 1920 年代上海的日常。
 ---
 
-![Jardine Matheson Building The Bund Old](https://20century.chenhua.net/photos/1920s/auto-7c8c9aae-642231db.jpg)
+![Jardine Matheson Building The Bund Old](https://photo20c.chenhua.net/photos/1920s/auto-7c8c9aae-642231db.jpg)
 
 一张约 1920 至 40 年代的照片：上海外滩怡和洋行大楼（Jardine Matheson Building）。记录未署作者，出自上海历史影像网站 virtualshanghai.net 的档案，经维基共享资源开放，公有领域；源站著录：民国时期的外滩怡和洋行大楼。
 

@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1960s/auto-a631cf2e-3eed8f82.jpg
+image: https://photo20c.chenhua.net/photos/1960s/auto-a631cf2e-3eed8f82.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Apollo_11_Crew.jpg/960px-Apollo_11_Crew.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: ca5ecaaabe44970503486fb4a6b478a6881ae96809755f2278d6504829f8455c
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   看这张影像先看三人的排布：制服、姓名牌与站位——一张出发前的乘组照，就是登月任务的人力构成表；三人分工在一句从左至右的著录里说得清清楚楚，肖像即任务结构，三人一帧就是任务的全部配置。
 ---
 
-![Apollo 11 Crew](https://20century.chenhua.net/photos/1960s/auto-a631cf2e-3eed8f82.jpg)
+![Apollo 11 Crew](https://photo20c.chenhua.net/photos/1960s/auto-a631cf2e-3eed8f82.jpg)
 
 一张 1969 年 4 月 14 日的航天影像：阿波罗 11 号登月任务乘组——从左至右为指令长尼尔·A·阿姆斯特朗、指令舱驾驶员迈克尔·柯林斯、登月舱驾驶员埃德温·E·奥尔德林。记录署名 NASA，影像出自 NASA 载人航天画廊（Human Space Flight Gallery），经维基共享资源开放，公有领域。
 

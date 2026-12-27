@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-ef7fdc4e-0163d424.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-ef7fdc4e-0163d424.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.6.ww/2024.6.ww_web.jpg
 image_sha256: 95285c4b01319677cf2f0d5234e6bd2e632e3dccdceee90f4ee580d0ff947306
 image_width: 900
@@ -74,7 +74,7 @@ note: |-
   看这张照片先找城墙的走向与要塞的高差，再看 Residency 的位置——城墙上谁在内、谁在外，是 1879 年喀布尔政治局势的图像化呈现。城堡、城墙与使团驻地同框，本身就是政治关系的图像呈现。
 ---
 
-![South Wall, Bala Hissar & Residency](https://19century.chenhua.net/photos/1870s/cle-ef7fdc4e-0163d424.jpg)
+![South Wall, Bala Hissar & Residency](https://photo19c.chenhua.net/photos/1870s/cle-ef7fdc4e-0163d424.jpg)
 
 一张 1878 至 1880 年的蛋白印相照片，题名《South Wall, Bala Hissar & Residency》（南城墙、BALA HISSAR 与驻节公所），记录署名 John Burke；来源为克利夫兰艺术博物馆（馆藏编号 2024.6.ww），CC0 1.0 开放。
 

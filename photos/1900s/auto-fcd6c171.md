@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-fcd6c171-6364149f.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-fcd6c171-6364149f.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Uniformed_Letter_Carrier_with_Child_in_Mailbag.jpg/960px-Uniformed_Letter_Carrier_with_Child_in_Mailbag.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 781060a101fbd6b4c975bdd017e2b6db9c6c6af6087b17a5e1abec53ca7e3faf
 image_width: 960
@@ -88,7 +88,7 @@ note: |-
   看这张照片先找制服与邮包：邮政身份的视觉标识；再想著录里的真实事件：包裹邮政时代孩子寄送的禁令——幽默照片背后的制度边界。
 ---
 
-![Uniformed Letter Carrier with Child in Mailbag](https://20century.chenhua.net/photos/1900s/auto-fcd6c171-6364149f.jpg)
+![Uniformed Letter Carrier with Child in Mailbag](https://photo20c.chenhua.net/photos/1900s/auto-fcd6c171-6364149f.jpg)
 
 一张约 1900 年的纪实照片：一名穿制服的城市邮差，邮差包里装着一个孩子。记录作者不详，来源维基共享资源，公有领域；源站著录完整记录了画面：这名城市邮差为一个幽默照片摆姿势，邮差包里装着一个小男孩；1913 年包裹邮政服务推出后，至少有两个孩子随这项服务寄出（孩子衣服上贴着邮票，随铁路邮车与城市邮差被送到目的地），邮政总长很快颁布规定禁止。
 

@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-d3214e8d-c8354850.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-d3214e8d-c8354850.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Bad-Kreuznach-Stadthaus-Postamt-postcard-1900.jpg/960px-Bad-Kreuznach-Stadthaus-Postamt-postcard-1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 53b96fe6c59804f811ac6aa463a702cdb42d0b0af29ae9cefcd1075927c9322f
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这张明信片先看票面与画面：建筑占了多大版面、手写区域留了多少——一张卡的排版就是它的用途说明；再对照市政厅与邮政局的位置关系：行政与通信在小镇生活中的分量。
 ---
 
-![Bad-Kreuznach-Stadthaus-Postamt-postca](https://20century.chenhua.net/photos/1900s/auto-d3214e8d-c8354850.jpg)
+![Bad-Kreuznach-Stadthaus-Postamt-postca](https://photo20c.chenhua.net/photos/1900s/auto-d3214e8d-c8354850.jpg)
 
 一张 1900 年的明信片：德国巴特克罗伊茨纳赫（Bad Kreuznach）的市政厅与邮政局。记录署名 McLeod，来源维基共享资源，公有领域，属 Wolfgang Mohr 明信片合集；源站著录只有一句地点说明，画面以建筑主体为主。
 

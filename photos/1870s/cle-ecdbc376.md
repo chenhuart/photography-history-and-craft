@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-ecdbc376-674fec0a.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-ecdbc376-674fec0a.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2026.64/2026.64_web.jpg
 image_sha256: e258048e4865933a4c23aa438417ae8626f2ec8c24f849808bed20b52fbfeabf
 image_width: 900
@@ -76,7 +76,7 @@ note: |-
   看这张照片先找崖壁的层理与植被的分布，再看水与山的关系——武夷山题材的看点，是丹霞绝壁与溪谷的对照。
 ---
 
-![Cliff Faces in the Wuyi Mountains](https://19century.chenhua.net/photos/1870s/cle-ecdbc376-674fec0a.jpg)
+![Cliff Faces in the Wuyi Mountains](https://photo19c.chenhua.net/photos/1870s/cle-ecdbc376-674fec0a.jpg)
 
 一张约 1870 年的摄影影像，题名《Cliff Faces in the Wuyi Mountains》（武夷山崖壁），记录署名 Tung Hing（华籍摄影师，活跃于 1860 至 1870 年代）；来源为克利夫兰艺术博物馆（馆藏编号 2026.64），CC0 1.0 开放。
 

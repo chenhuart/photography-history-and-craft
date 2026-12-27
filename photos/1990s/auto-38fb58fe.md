@@ -67,7 +67,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1990s/auto-38fb58fe-fc48c902.jpg
+image: https://photo20c.chenhua.net/photos/1990s/auto-38fb58fe-fc48c902.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Hubble_Space_Telescope_%28HST%29_grappled_by_Discovery%27s_RMS_during_STS-31_checkout.jpg/1920px-Hubble_Space_Telescope_%28HST%29_grappled_by_Discovery%27s_RMS_during_STS-31_checkout.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: f3d76a13437f9ec253214938a13ad1cbddc3dbb8da416783807cd3bc44129262
 image_width: 1600
@@ -84,7 +84,7 @@ note: |-
   补充：画面中机械臂末端抓持望远镜，太阳翼沿支撑系统收拢；帧编号 STS031-10-019，出自 NASA 档案影像。
 ---
 
-![Hubble Space Telescope (HST) grappled by Discovery's RMS during STS-31 checkout](https://20century.chenhua.net/photos/1990s/auto-38fb58fe-fc48c902.jpg)
+![Hubble Space Telescope (HST) grappled by Discovery's RMS during STS-31 checkout](https://photo20c.chenhua.net/photos/1990s/auto-38fb58fe-fc48c902.jpg)
 
 一帧 1990 年 4 月 25 日的航天影像：哈勃空间望远镜被「发现号」的远程机械臂（RMS）抓住，置于部署前位置，编号 STS031-10-019，记录署名 NASA，公有领域。源站著录写明：检查程序期间，太阳翼板与高增益天线将展开，右舷太阳翼与两天线沿支撑系统模块外壳收拢。
 

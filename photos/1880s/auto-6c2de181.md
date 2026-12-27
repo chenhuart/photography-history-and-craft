@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1880s/auto-6c2de181-50af9311.jpg
+image: https://photo19c.chenhua.net/photos/1880s/auto-6c2de181-50af9311.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Sven_Hedin_on_31_May_1889.jpg/960px-Sven_Hedin_on_31_May_1889.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: e5a5882a50d10176b381131750d03ed56b7b11ac9c602954ad1843b6617c9c43
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这张照片先看人物的衣着与装备——探险影像的细节都在装备与装束里；再想照片的语境：这不是影棚肖像，而是荒野中的工作记录。随队摄影是早期科学考察的标准配置，照片即考察日志的视觉部分。
 ---
 
-![Sven Hedin on 31 May 1889](https://19century.chenhua.net/photos/1880s/auto-6c2de181-50af9311.jpg)
+![Sven Hedin on 31 May 1889](https://photo19c.chenhua.net/photos/1880s/auto-6c2de181-50af9311.jpg)
 
 一张 1889 年 5 月 31 日拍摄的摄影影像：瑞典探险家斯文·赫定（Sven Hedin），记录者署名 Gösta Florman，中亚；来源维基共享资源，公有领域，藏于挪威国家图书馆。
 

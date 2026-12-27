@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-318de5bf-57e4f12d.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-318de5bf-57e4f12d.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Swimming_pool%2C_competition%2C_boat%2C_bathing_suit%2C_men_Fortepan_14314.jpg/960px-Swimming_pool%2C_competition%2C_boat%2C_bathing_suit%2C_men_Fortepan_14314.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 23e3ea9c46c70b82e49e3d10b0cb968f49476cc8a5325cff630e15e8668712a8
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张照片先找泳池与比赛的位置关系——公共体育的空间组织；一张照片里的泳池，是城市夏季生活的基础设施。
 ---
 
-![Swimming pool, competition, boat, bath](https://20century.chenhua.net/photos/1930s/auto-318de5bf-57e4f12d.jpg)
+![Swimming pool, competition, boat, bath](https://photo20c.chenhua.net/photos/1930s/auto-318de5bf-57e4f12d.jpg)
 
 一张约 1930 年的布达佩斯纪实照片：游泳池、比赛、小船、泳装与男性，夏季题材。影像出自匈牙利 Fortepong 开放图片库（编号 14314），源站以标签著录要素，记录未署名作者，经维基共享资源开放，公有领域。
 

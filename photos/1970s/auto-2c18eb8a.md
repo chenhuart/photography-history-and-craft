@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1970s/auto-2c18eb8a-66d024a9.jpg
+image: https://photo20c.chenhua.net/photos/1970s/auto-2c18eb8a-66d024a9.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/The_Blue_Marble_4463x4163.jpg/960px-The_Blue_Marble_4463x4163.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: ec6904789de872e40ad4b53c53b493707b89925d06e583c16c17ec3091dee744
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   补充：画面中蓝色球体居于中央，南极白色弧边在下，非洲轮廓清晰；帧编号 AS17-148-22727，出自 NASA 档案。
 ---
 
-![The Blue Marble 4463x4163](https://20century.chenhua.net/photos/1970s/auto-2c18eb8a-66d024a9.jpg)
+![The Blue Marble 4463x4163](https://photo20c.chenhua.net/photos/1970s/auto-2c18eb8a-66d024a9.jpg)
 
 一帧 1972 年 12 月的航天影像：著名的「蓝色弹珠」——1972 年 12 月 7 日阿波罗 17 号乘组在飞往月球的途中、距地球约 29,400 公里处拍摄的地球全貌，画面涵盖非洲、南极洲与阿拉伯半岛。编号 AS17-148-22727，NASA 作品，公有领域。
 

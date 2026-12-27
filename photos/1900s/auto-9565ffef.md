@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-9565ffef-e126c7ac.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-9565ffef-e126c7ac.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Eug%C3%A8ne_Atget%2C_Staircase%2C_H%C3%B4tel_de_Brinvilliers%2C_rue_Charles_V_-_Getty_Museum.jpg/960px-Eug%C3%A8ne_Atget%2C_Staircase%2C_H%C3%B4tel_de_Brinvilliers%2C_rue_Charles_V_-_Getty_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 8dbc41a7549ed342cbb989afb18d06de69e6ad29d350b52e6c581cbed228b611
 image_width: 960
@@ -90,7 +90,7 @@ note: |-
   看这张照片先找楼梯的曲线与铁艺栏杆，再读著录里那句「仅存的美好」——阿特杰拍的不是建筑的美，是时间经过建筑的痕迹。
 ---
 
-![Eugène Atget, Staircase, Hôtel de Brin](https://20century.chenhua.net/photos/1900s/auto-9565ffef-e126c7ac.jpg)
+![Eugène Atget, Staircase, Hôtel de Brin](https://photo20c.chenhua.net/photos/1900s/auto-9565ffef-e126c7ac.jpg)
 
 一张约 1900 年的纪实照片：巴黎查理五街（rue Charles V）的布兰维利耶府邸（Hôtel de Brinvilliers）楼梯，作者欧仁·阿特杰（Eugène Atget），现藏盖蒂博物馆（Getty Museum），经维基共享资源开放，公有领域。源站著录说明：这座优雅的楼梯盘旋而下进入一座建于 1630 年的住宅门厅；到阿特杰拍摄时，这座疏于维护的建筑已明显破败——灰泥与石作污损严重，瓷砖磨损肮脏，华丽的铁艺栏杆是其中仅存的美好。
 

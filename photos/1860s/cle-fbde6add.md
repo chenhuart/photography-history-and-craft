@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-fbde6add-b10ec329.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-fbde6add-b10ec329.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2022.58.11/2022.58.11_web.jpg
 image_sha256: 9b912a3ff70ee047762ad54ab80e929950652ee36b52093e81f77ce6cbe5151b
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找园林的布局：树木的行距、水道的走向、陵墓在画面中的位置——园林照片的价值，在于保存了建筑与自然的设计关系。
 ---
 
-![A View in the Gardens, Secundra](https://19century.chenhua.net/photos/1860s/cle-fbde6add-b10ec329.jpg)
+![A View in the Gardens, Secundra](https://photo19c.chenhua.net/photos/1860s/cle-fbde6add-b10ec329.jpg)
 
 一张 1865 至 1868 年间拍摄、1869 至 1870 年间刊行的摄影影像： sikandra（Secundra） gardens 中的一景。记录署名法国摄影家 Louis-Théophile Marie Rousselet（1845–1929），现藏克利夫兰艺术博物馆（编号 2022.58.11），以 CC0 开放。
 

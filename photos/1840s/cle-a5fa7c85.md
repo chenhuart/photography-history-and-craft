@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1840s/cle-a5fa7c85-aae63cc8.jpg
+image: https://photo19c.chenhua.net/photos/1840s/cle-a5fa7c85-aae63cc8.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1997.145/1997.145_web.jpg
 image_sha256: fca73c534e067063940b12b154e6a461847c8c31507826d45411aa9ed70e90e4
 image_width: 1204
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找残塔与海岸线的关系：墙体断口的轮廓在天空里勾出形状——废墟被拍成「风景」而不是「事故现场」，这种眼光本身就是 19 世纪的产物——废墟不是被摧毁的对象，而是被观看的对象，这是照片为它做的第一次「正名」。
 ---
 
-![St. Andrews Castle, from the Southeast](https://19century.chenhua.net/photos/1840s/cle-a5fa7c85-aae63cc8.jpg)
+![St. Andrews Castle, from the Southeast](https://photo19c.chenhua.net/photos/1840s/cle-a5fa7c85-aae63cc8.jpg)
 
 一张 1846 年的照片：源站题名「St. Andrews Castle, from the Southeast」——自东南方向眺望的圣安德鲁斯城堡。记录署名 David Octavius Hill（英国，1802–1870），现藏克利夫兰艺术博物馆（编号 1997.145），CC0 开放。
 

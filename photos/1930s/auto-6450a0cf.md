@@ -59,7 +59,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1930s/auto-6450a0cf-f5c873ae.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-6450a0cf-f5c873ae.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/e2/Intake_Towers_Hoover_Dam_Lake_Mead_1935.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: 62b7e993ffedbc6a322108b795ff280817106d26316ce2ae65d4db9ae105d4f1
 image_width: 915
@@ -79,7 +79,7 @@ note: |-
   看这张照片先找进水塔底部的水位线——一张照片里的水位，是水库生命的第一条记录；工程照片的精确，藏在方位与日期标签里。
 ---
 
-![Intake Towers Hoover Dam Lake Mead 1935](https://20century.chenhua.net/photos/1930s/auto-6450a0cf-f5c873ae.jpg)
+![Intake Towers Hoover Dam Lake Mead 1935](https://photo20c.chenhua.net/photos/1930s/auto-6450a0cf-f5c873ae.jpg)
 
 一张 1935 年 6 月 24 日的纪实照片：胡佛水坝进水塔（Intake Towers）与米德湖，从亚利桑那侧黑峡谷向下游方向拍摄，显示进水塔底部的水库水位。影像出自美国国家档案馆（编号 31-al21-260），地点为 Boulder Canyon。记录未详署名，经维基共享资源开放，公有领域。
 

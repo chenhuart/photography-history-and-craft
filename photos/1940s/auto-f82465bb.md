@@ -69,7 +69,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-f82465bb-3ffe0b45.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-f82465bb-3ffe0b45.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/45/Avro_Tudor_-_Airflight_at_Wunstorf_-_The_Berlin_Airlift_1948_-_1949_HU98411.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: b32bfe140f3e062667a2a8d3462b780cabeb123749007df81a7eb1714085fce8
 image_width: 800
@@ -87,7 +87,7 @@ note: |-
   看这张照片先看机型与注册号：图多尔的机身线条、G-AGRY 的民航标识——一架民航客机的滑行姿态，就是柏林空运的日常一帧。
 ---
 
-![Avro Tudor - Airflight at Wunstorf - T](https://20century.chenhua.net/photos/1940s/auto-f82465bb-3ffe0b45.jpg)
+![Avro Tudor - Airflight at Wunstorf - T](https://photo20c.chenhua.net/photos/1940s/auto-f82465bb-3ffe0b45.jpg)
 
 一张 1948 年 11 月的柏林空运纪实照片：一架民航注册的 Avro Tudor II 型运输机 G-AGRY，属 Airflight 公司（老板为二战时期皇家空军第 8 大队指挥官唐纳德·贝内特空军准将），正在温斯多夫机场滑行。记录作者不详（源站未著录），影像属帝国战争博物馆馆藏（编号 HU 98411），经维基共享资源开放，公有领域。
 

@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-2037a8ec-ace6a817.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-2037a8ec-ace6a817.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/42/Group_portrait_%28approximately_1900%29_-_DPLA_-_8a41e182a6527b39aa6055a1eb25d561.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: 8ef1e8145531db8ae2244535c546eeec2448e51d0bafa0f731c0a6179c894da7
 image_width: 748
@@ -80,7 +80,7 @@ note: |-
   看这张照片先读衣饰与道具：谁的服装最正式、谁的年纪最小；再想无名合影的命运——它从某个家庭的相册流入公共档案，成为任何人都能检索的「1900 年左右」。
 ---
 
-![Group portrait (approximately 1900) - DPLA - 8a41e182a6527b39aa6055a1eb25d561](https://20century.chenhua.net/photos/1900s/auto-2037a8ec-ace6a817.jpg)
+![Group portrait (approximately 1900) - DPLA - 8a41e182a6527b39aa6055a1eb25d561](https://photo20c.chenhua.net/photos/1900s/auto-2037a8ec-ace6a817.jpg)
 
 一张约 1900 年的纪实照片：一组室内合影。记录出自数字公共图书馆联盟（DPLA）的目录档案，维基共享资源开放，公有领域。源站的著录只有主题词：男人、女人、女孩、肖像、室内、住所——没有人名、地点与拍摄者，连年代也只作「约 1900」。
 

@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-e6b95ec6-5f02a397.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-e6b95ec6-5f02a397.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.6.k/2024.6.k_web.jpg
 image_sha256: da0aad0c48144260ad697d10ea9c52237b34c52d64a83efb44790b207c913932
 image_width: 900
@@ -76,7 +76,7 @@ note: |-
   看这张照片先找山口的走向与道路痕迹，再看远近山脊的层次——从堡垒看出去的全景，本身就是防御工事的说明书。
 ---
 
-![General View from Ali Musjid](https://19century.chenhua.net/photos/1870s/cle-e6b95ec6-5f02a397.jpg)
+![General View from Ali Musjid](https://photo19c.chenhua.net/photos/1870s/cle-e6b95ec6-5f02a397.jpg)
 
 一张 1878 至 1880 年的蛋白印相照片，题名《General View from Ali Musjid》（自阿里马斯吉德远望），记录署名 John Burke；来源为克利夫兰艺术博物馆（馆藏编号 2024.6.k），CC0 1.0 开放。
 

@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-06deaf23-3bca3f80.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-06deaf23-3bca3f80.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2022.78/2022.78_web.jpg
 image_sha256: 6ac99cb4023a501ee7cd6e5f673d4ed7633d4d9c669c9ecc62635a22e1f66f52
 image_width: 701
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找招牌与幌子的层次：文字、图形与位置的组合；再看人流与摊贩——广告的效力，最终要看它被谁看见。
 ---
 
-![Street Advertising](https://19century.chenhua.net/photos/1870s/cle-06deaf23-3bca3f80.jpg)
+![Street Advertising](https://photo19c.chenhua.net/photos/1870s/cle-06deaf23-3bca3f80.jpg)
 
 一张 1876 至 1877 年间的纪实照片：街头广告（Street Advertising）。记录署名苏格兰摄影家 John Thomson（1837–1921），现藏克利夫兰艺术博物馆（编号 2022.78），以 CC0 开放。
 

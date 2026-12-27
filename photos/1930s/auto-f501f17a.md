@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-f501f17a-a776780c.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-f501f17a-a776780c.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Photograph_-_Group_Aboard_Ship%2C_Chinese%2C_circa_1930s-1940s.jpg/960px-Photograph_-_Group_Aboard_Ship%2C_Chinese%2C_circa_1930s-1940s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: cf83e390532ef3ff1098ee64bb5647b866a6c935d87a3bff15587d92e2222068
 image_width: 960
@@ -87,7 +87,7 @@ note: |-
   看这张照片先找船上的人物排位与服饰——航程中的家族影像；一张照片里的船，是离散社群的移动家园，合影是他们对「在一起」的坚持。
 ---
 
-![Photograph - Group Aboard Ship, Chines](https://20century.chenhua.net/photos/1930s/auto-f501f17a-a776780c.jpg)
+![Photograph - Group Aboard Ship, Chines](https://photo20c.chenhua.net/photos/1930s/auto-f501f17a-a776780c.jpg)
 
 一张约 1930–1940 年代的船上合影照片：中国乘客群体。影像出自维多利亚博物馆（Museums Victoria）收藏；源站著录：照片中成人与儿童在船上合影，人物以中国面孔为主，可能是 Gung（龚）家族成员——该家族在 1920–1950 年代往返于澳大利亚与中国之间，其收藏记录了他们的经历。记录未详署名，经维基共享资源开放，公有领域。
 

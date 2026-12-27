@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-bfc92e73-384ad4ed.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-bfc92e73-384ad4ed.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/British_radio_station_5XX%2C_1925_photo_by_Kadel_%26_Herbert.jpg/960px-British_radio_station_5XX%2C_1925_photo_by_Kadel_%26_Herbert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: b283130d627fb7dd31964a16b2eebabd1cf102205074b8cc11c32105625883f1
 image_width: 960
@@ -87,7 +87,7 @@ note: |-
   看这张照片先找双桅天线与机房——两根杆子撑起的不只是信号，还有跨大西洋媒体竞争的开局；照片里的天线高度，就是那个年代的传播野心。
 ---
 
-![British radio station 5XX, 1925 photo by Kadel & Herbert](https://20century.chenhua.net/photos/1920s/auto-bfc92e73-384ad4ed.jpg)
+![British radio station 5XX, 1925 photo by Kadel & Herbert](https://photo20c.chenhua.net/photos/1920s/auto-bfc92e73-384ad4ed.jpg)
 
 一张 1925 年的新闻照片：英国戴维特里（Daventry）的 5XX 广播电台。摄影出自 Kadel & Herbert 图片社；源站引图注：该台功率 25 千瓦，位于海拔约 600 英尺处，两座 500 英尺高的桅杆天线即将让「约翰牛」与「山姆大叔」互相放送娱乐节目。经维基共享资源开放，公有领域。
 

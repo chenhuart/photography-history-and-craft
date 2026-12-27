@@ -89,7 +89,7 @@ note: |-
   来源为澳大利亚国家图书馆收藏，无已知版权限制。看这张照片先注意面具与眼睛的关系：金属框内的双眼是画面唯一清晰的部位——这张肖像的全部力量就在于此：极地的严酷被压缩进一副面具的尺寸里；注意面具边缘的霜，那是户外环境的直接证据。
 ---
 
-![The meteorologist with an ice-mask (Australasian Antarctic Expedition, 1911-1914) (6173948894)](https://20century.chenhua.net/photos/1910s/auto-a9d2a7e0-863bd18e.jpg)
+![The meteorologist with an ice-mask (Australasian Antarctic Expedition, 1911-1914) (6173948894)](https://photo20c.chenhua.net/photos/1910s/auto-a9d2a7e0-863bd18e.jpg)
 
 一张约 1913 年的照片：戴着冰面具（ice-mask）的气象观测员，奥 australasian 南极探险队（1911–1914）。记录署名摄影师 Frank Hurley，藏澳大利亚国家图书馆（John George Hunter 南极收藏），刊于 Mawson《The Home of the Blizzard》第 104 页，无已知版权限制；源站著录：气象观测员为 C. T. Madigan。
 

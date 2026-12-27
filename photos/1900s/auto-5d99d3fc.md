@@ -69,7 +69,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-5d99d3fc-47183835.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-5d99d3fc-47183835.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/View_of_E_Street%2C_S.W.%2C_North_side%2C_looking_East_from_Delaware_Avenue%2C_showing_a_grocery_store_on_the_corner_LCCN2016647106.jpg/960px-View_of_E_Street%2C_S.W.%2C_North_side%2C_looking_East_from_Delaware_Avenue%2C_showing_a_grocery_store_on_the_corner_LCCN2016647106.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 05e27cc14e83b4a221ed2d0343d9096d6d3cefcda9b2825eb149cb0013c4634f
 image_width: 960
@@ -87,7 +87,7 @@ note: |-
   看这张照片先找街角店的门面与人行道上的货箱：世纪之交美国城市的街角经济，就写在一间杂货店的招牌上——街角是街区的最小经济单元，也是它的社交中心。
 ---
 
-![View of E Street, S.W., North side, lo](https://20century.chenhua.net/photos/1900s/auto-5d99d3fc-47183835.jpg)
+![View of E Street, S.W., North side, lo](https://photo20c.chenhua.net/photos/1900s/auto-5d99d3fc-47183835.jpg)
 
 一张 1901 年的玻璃底片照片：从特拉华大道（Delaware Avenue）东望 E 街西南（S.W.）北侧，街角一家杂货店，编号 LCCN2016647106，美国国会图书馆藏，玻璃底片 13×18 厘米（5×7 英寸格式），公有领域。源站著录给出馆藏链接与题名。
 

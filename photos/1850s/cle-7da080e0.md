@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-7da080e0-3c3af185.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-7da080e0-3c3af185.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2002.37/2002.37_web.jpg
 image_sha256: 185134d15aa69d9a8492b4812d9bd2352cff17f5e754a61e5a7e8f72a0a4fe50
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张合影先找两人的距离与手的位置：亲密是 19 世纪镜头里的稀缺表达——身体语言越克制，越说明那个年代对「自然」的定义与今天不同。
 ---
 
-![The Music Teacher and His Wife](https://19century.chenhua.net/photos/1850s/cle-7da080e0-3c3af185.jpg)
+![The Music Teacher and His Wife](https://photo19c.chenhua.net/photos/1850s/cle-7da080e0-3c3af185.jpg)
 
 一张约 1850 年代的照片：题名「音乐教师及其妻」（The Music Teacher and His Wife），画面主体是一对夫妇。记录未署作者，现藏克利夫兰艺术博物馆，编号 2002.37，CC0 开放；源站未附著录。馆藏另有一张题名相同的单人照（编号 2002.37.a），疑为同一拍摄场合的分组底片。
 

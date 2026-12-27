@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-7d51d7e2-61c270c1.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-7d51d7e2-61c270c1.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/As_the_shift_changes%2C_workers_pour_out_of_the_shipyards_8b07454v.jpg/960px-As_the_shift_changes%2C_workers_pour_out_of_the_shipyards_8b07454v.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 1a1523f2e29324e38125618f91e3d39c5b947470f163e2b6ece9b38594d982a7
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这张照片先找人流：涌出厂门的工人密度、换班的时刻感——一场没有白昼的战争生产，就写在厂门口。
 ---
 
-![As the shift changes, workers pour out](https://20century.chenhua.net/photos/1940s/auto-7d51d7e2-61c270c1.jpg)
+![As the shift changes, workers pour out](https://photo20c.chenhua.net/photos/1940s/auto-7d51d7e2-61c270c1.jpg)
 
 一张 1942 年的纪实照片：威斯康星州马尼托沃克（Manitowoc）的造船厂，换班时分工人涌出厂区——这里建造的潜艇按每天二十四小时、每周七天的节奏生产。记录署名安·罗森纳（Ann Rosener），属美国农场安全管理局（FSA）战时纪实项目，影像由美国国会图书馆藏（数字编号 fsa.8b07454），经维基共享资源开放，公有领域。
 

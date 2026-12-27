@@ -73,7 +73,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1980s/auto-3129feb8-8ed281a2.jpg
+image: https://photo20c.chenhua.net/photos/1980s/auto-3129feb8-8ed281a2.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Space_Shuttle_astronauts_John_Young_and_Robert_Crippen_%28in_tan_space_suits%29_are_greeted_by_members_of_the_ground_crew_after_stepping_off_the_Space_Shuttle_Columbia_after_STS-1_%28EC81-15177%29.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 93b3c8adc485516ed3dc05f2fe00f7f24de16afd8a94b1f604f72daba9ce66ef
 image_width: 960
@@ -90,7 +90,7 @@ note: |-
   补充：画面中两人身着棕褐色航天服并肩而行，舷梯与地面团队同在前景；帧编号 EC81-15177，出自 NASA Armstrong 档案。
 ---
 
-![Space Shuttle astronauts John Young an](https://20century.chenhua.net/photos/1980s/auto-3129feb8-8ed281a2.jpg)
+![Space Shuttle astronauts John Young an](https://photo20c.chenhua.net/photos/1980s/auto-3129feb8-8ed281a2.jpg)
 
 一帧 1981 年的航天影像：STS-1 结束后，约翰·杨与罗伯特·克里彭走下「哥伦比亚号」，与地面团队成员打招呼，编号 EC81-15177，源站著录以「欢迎回家」为题，记录署名 NASA Armstrong 飞行研究中心，公有领域。两人穿着棕褐色航天服，刚完成人类第一次航天飞机飞行。
 

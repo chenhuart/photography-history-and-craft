@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://20century.chenhua.net/photos/1930s/commons-1930-shanghai-c11273b3.jpg
+image: https://photo20c.chenhua.net/photos/1930s/commons-1930-shanghai-c11273b3.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/b/b1/Shanghai_Nanking_Road_1930s.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 image_sha256: 79301e657a601d9d3c0d0f3898f8e9c05b3a3ba7b65b7689f9de1453f97e552e
 image_width: 800
@@ -78,7 +78,7 @@ note: |-
   看这张照片先读招牌——字体、语言与行业；一张照片里的街，比很多大事记都更接近当时，这是城市影像的民主性。
 ---
 
-![南京路，1930 年代](https://20century.chenhua.net/photos/1930s/commons-1930-shanghai-c11273b3.jpg)
+![南京路，1930 年代](https://photo20c.chenhua.net/photos/1930s/commons-1930-shanghai-c11273b3.jpg)
 
 一张 1930 年代上海南京路的街景照片：招牌、电车与行人构成主体。记录未署名作者，经维基共享资源开放，公有领域。原注写道：招牌、电车、行人，一条街把自己的年代写得清清楚楚，反倒不太需要日期。
 

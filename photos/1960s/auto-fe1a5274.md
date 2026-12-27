@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1960s/auto-fe1a5274-b4660349.jpg
+image: https://photo20c.chenhua.net/photos/1960s/auto-fe1a5274-b4660349.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Odprtje_otro%C5%A1kega_vrtca_v_Ulici_heroja_Nandeta_na_Teznem_1960_%282%29.jpg/960px-Odprtje_otro%C5%A1kega_vrtca_v_Ulici_heroja_Nandeta_na_Teznem_1960_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 492469451f46bf4ed2cd841a357bf75a98fb76f00a12d05e420298be57806e3b
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   补充：画面中横幅与人群环绕幼儿园建筑，社区集会场面可见；帧编号 230425，出自当地报纸存档影像。
 ---
 
-![Odprtje otroškega vrtca v Ulici heroja](https://20century.chenhua.net/photos/1960s/auto-fe1a5274-b4660349.jpg)
+![Odprtje otroškega vrtca v Ulici heroja](https://photo20c.chenhua.net/photos/1960s/auto-fe1a5274-b4660349.jpg)
 
 一张 1960 年 3 月的纪实照片：南斯拉夫（今斯洛文尼亚）特兹内村英雄楠代特街一所幼儿园的开园典礼，画面应为一场社区集会。记录署名 Dragiša Modrinjak，照片由当地报纸《Večer》以编号 230425 存档，经维基共享资源开放，公有领域。
 

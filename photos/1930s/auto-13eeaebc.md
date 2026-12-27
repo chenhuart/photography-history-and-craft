@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-13eeaebc-4e27691a.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-13eeaebc-4e27691a.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Maastricht%2C_Ambachtsschool_St_Maartenslaan%2C_smeden_%26_lassen%2C_1930.jpg/960px-Maastricht%2C_Ambachtsschool_St_Maartenslaan%2C_smeden_%26_lassen%2C_1930.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 08ed6415c21c05c3e086b12758db41aad82ff267c71bde187868815fed7833ad
 image_width: 960
@@ -87,7 +87,7 @@ note: |-
   看这张照片先找锻工设备与焊枪的位置——教学空间里的机器排列，是技术教育史的物证；一张教室照片，记录了一个时代的工匠养成。
 ---
 
-![Maastricht, Ambachtsschool St Maartens](https://20century.chenhua.net/photos/1930s/auto-13eeaebc-4e27691a.jpg)
+![Maastricht, Ambachtsschool St Maartens](https://photo20c.chenhua.net/photos/1930s/auto-13eeaebc-4e27691a.jpg)
 
 一张 1930 年的荷兰纪实照片：马斯特里赫特工艺学校（Ambachtsschool St Maartenslaan）的锻工与焊接教室。源站著录：这是该校位于 Sint Maartenslaan 的实习教室，用于锻铁与焊接技术教学；画面最左侧为教师 L.H. van Bilsen。影像出自马斯特里赫特历史收藏（RHCL Maastricht，GAM 281），摄影署名 Banser。经维基共享资源开放，公有领域。
 

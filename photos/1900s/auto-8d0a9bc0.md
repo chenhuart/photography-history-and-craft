@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-8d0a9bc0-1fa86b02.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-8d0a9bc0-1fa86b02.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Madagascar-Types_de_femmes_tanala.jpg/960px-Madagascar-Types_de_femmes_tanala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: b457f3bdb6336a850a10716c1d8978e6d134d16aadca06149a1327df3c961fc5
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这张照片先看服饰与姿态的细节，再想「类型」这个词的份量——照片记录的是人，分类是时代给他们的标签。
 ---
 
-![Madagascar-Types de femmes tanala](https://20century.chenhua.net/photos/1900s/auto-8d0a9bc0-1fa86b02.jpg)
+![Madagascar-Types de femmes tanala](https://photo20c.chenhua.net/photos/1900s/auto-8d0a9bc0-1fa86b02.jpg)
 
 一张约 1900 年的纪实照片：马达加斯加东海岸的 tanala 女性类型（Types de femmes tanala），作者 Paul Couadou（1863—1929），出自私人收藏，图像经维基共享资源开放，公有领域。源站法文著录标明拍摄地为马达加斯加东岸（Côté Est），主题为「tanala 女性类型」。
 

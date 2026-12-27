@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-45437cda-872193bf.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-45437cda-872193bf.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Tokyo_street_stal_1945_SLNSW_FL9537650.jpg/960px-Tokyo_street_stal_1945_SLNSW_FL9537650.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 4f2cb01d379c3ad61b0eac109a5d1bc236be9ee0670dc932e9f243965de6e51a
 image_width: 960
@@ -80,7 +80,7 @@ note: |-
   看这张照片先看摊位与背景：摊子的简陋与街景的残破如何同框——一座被炸平的城市，先从路边摊重新活起——生计比废墟恢复得快——生计比废墟先恢复。
 ---
 
-![Tokyo street stal 1945 SLNSW FL9537650](https://20century.chenhua.net/photos/1940s/auto-45437cda-872193bf.jpg)
+![Tokyo street stal 1945 SLNSW FL9537650](https://photo20c.chenhua.net/photos/1940s/auto-45437cda-872193bf.jpg)
 
 一张 1945 年 11 月 21 日的东京纪实照片：战后的东京街头，一个路边摊（street stall）在废墟边开张。记录署名雷·奥尔森（Ray Olson），为银盐胶片负片（vintage film negative），属新南威尔士州立图书馆藏品，经维基共享资源开放，公有领域。
 

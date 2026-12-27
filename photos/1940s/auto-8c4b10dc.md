@@ -68,7 +68,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-8c4b10dc-6610aa21.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-8c4b10dc-6610aa21.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Holland_House_library_after_an_air_raid.jpg/960px-Holland_House_library_after_an_air_raid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 8be5df49a84985a89cd639813340f017b94d54d4e5bc0148360c355d985677bb
 image_width: 960
@@ -87,7 +87,7 @@ note: |-
   看这张照片先看火后的建筑：塔楼的残损、东翼与图书馆的保存状态——一座十七世纪宅邸的火灾现场，就是文化财产战争的现场记录。
 ---
 
-![Holland House library after an air rai](https://20century.chenhua.net/photos/1940s/auto-8c4b10dc-6610aa21.jpg)
+![Holland House library after an air rai](https://photo20c.chenhua.net/photos/1940s/auto-8c4b10dc-6610aa21.jpg)
 
 一张 1940 年的伦敦纪实照片：荷兰宫（Holland House）在空袭之后——这座伊尔切斯特勋爵的历史性十七世纪宅邸遭严重焚毁：一枚燃烧弹在塔楼起火，「大口径炸弹」（Molotoff breadbasket）与燃烧弹雨落在建筑上，消防员保住了东翼未完全焚毁，图书馆亦遭波及。记录出自 Fox Photos 图片社的哈里森（Harrison）之手，底片后入藏 Hulton Archive、由 Getty Images 购得，影像经维基共享资源开放，公有领域。
 

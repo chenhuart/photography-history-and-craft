@@ -69,7 +69,7 @@ audit:
   reason: 源站日期与公有领域许可逐项核对
   checks_passed: 4
   checks_applicable: 4
-image: https://20century.chenhua.net/photos/1990s/auto-a21c35b7-a89380cf.jpg
+image: https://photo20c.chenhua.net/photos/1990s/auto-a21c35b7-a89380cf.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/STS-31_Hubble_Space_Telescope_%28HST%29_pre-deployment_procedures_aboard_Discovery.jpg/1920px-STS-31_Hubble_Space_Telescope_%28HST%29_pre-deployment_procedures_aboard_Discovery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 7cd7bc064ea32ad7505a21eac4b860f4c540c3aeafa992bd14f9633fe2fbfa60
 image_width: 1586
@@ -86,7 +86,7 @@ note: |-
   补充：画面中展开杆与把手细节清晰，太阳翼半展，机械臂稳持镜体；帧编号 STS031-76-023，出自 NASA 档案影像。
 ---
 
-![STS-31 Hubble Space Telescope (HST) pre-deployment procedures aboard Discovery](https://20century.chenhua.net/photos/1990s/auto-a21c35b7-a89380cf.jpg)
+![STS-31 Hubble Space Telescope (HST) pre-deployment procedures aboard Discovery](https://photo20c.chenhua.net/photos/1990s/auto-a21c35b7-a89380cf.jpg)
 
 一帧 1990 年 4 月 25 日的航天影像：STS-31 任务中哈勃空间望远镜的部署前程序，编号 STS031-76-023。源站著录写明：机械臂末端执行器抓持的望远镜被保持在「附翼部署位置」，太阳翼双稳态盒已解除锁扣，展开杆开始舒展太阳翼，次级部署机构的把手可见。记录署名 NASA，公有领域。
 

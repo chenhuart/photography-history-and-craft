@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-79e7ef89-2839bc29.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-79e7ef89-2839bc29.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1986.15/1986.15_web.jpg
 image_sha256: ca954524ed13333dff77b51c3813228e9cd5ba9712905f53634e9cc77c92c72b
 image_width: 1263
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找钟楼与屋顶线：哥特城市的天际线是信仰与市民社会共同的产物——看鲍尔多斯如何把它们收进一个取景框。
 ---
 
-![Amiens](https://19century.chenhua.net/photos/1850s/cle-79e7ef89-2839bc29.jpg)
+![Amiens](https://photo19c.chenhua.net/photos/1850s/cle-79e7ef89-2839bc29.jpg)
 
 一张 1855 年的照片：题名「亚眠」（Amiens），画面主体是法国北部城市亚眠的街景。记录署名爱德华·鲍尔多斯（Édouard Baldus，1813–1889），法国摄影师，现藏克利夫兰艺术博物馆，编号 1986.15，CC0 开放；源站未附著录。
 

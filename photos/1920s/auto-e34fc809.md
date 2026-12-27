@@ -66,7 +66,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-e34fc809-bd20c352.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-e34fc809-bd20c352.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Norman_Lindsay_and_Rose_Lindsay_ca._1920_photographer_Harold_Cazneaux_A4219096r.jpg/960px-Norman_Lindsay_and_Rose_Lindsay_ca._1920_photographer_Harold_Cazneaux_A4219096r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: c4bb7233d2094a55450d45a548b51c83f77d9a2c2d07e5f2f7f6dad43e64f75c
 image_width: 960
@@ -86,7 +86,7 @@ note: |-
   看这张照片先看光线如何落在人物与植被上——澳洲阳光下的摄影，连阴影都带着湿度；合影的姿态，是文化夫妻的公共形象管理。
 ---
 
-![Norman Lindsay and Rose Lindsay ca. 19](https://20century.chenhua.net/photos/1920s/auto-e34fc809-bd20c352.jpg)
+![Norman Lindsay and Rose Lindsay ca. 19](https://photo20c.chenhua.net/photos/1920s/auto-e34fc809-bd20c352.jpg)
 
 一张约 1920 年的银盐照片：澳大利亚艺术家 Norman Lindsay 与妻子 Rose 在悉尼 Springwood 的合影。摄影出自 Harold Cazneaux——澳大利亚现代主义摄影的先驱；现藏新南威尔士州立图书馆（编号 P1/996），经维基共享资源开放，公有领域。
 

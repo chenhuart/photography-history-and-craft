@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-fcef6019-48b6472f.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-fcef6019-48b6472f.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2022.58.30/2022.58.30_web.jpg
 image_sha256: 3bb506aec54e4b9ceffa29c5a82c85bb18ca54a95895c76ad34d305c0cd5b921
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找建筑的形式：廊柱、百叶窗、屋顶的形制，是读殖民建筑的基本线索；再看花园与道路——住宅照片里的环境，往往比住宅本身更能说明时代。
 ---
 
-![European House, Allahabad](https://19century.chenhua.net/photos/1860s/cle-fcef6019-48b6472f.jpg)
+![European House, Allahabad](https://photo19c.chenhua.net/photos/1860s/cle-fcef6019-48b6472f.jpg)
 
 一张 1865 至 1868 年间拍摄、1869 至 1870 年间刊行的摄影影像：阿拉哈巴德（Allahabad）的一座欧洲人住宅。记录署名法国摄影家 Louis-Théophile Marie Rousselet（1845–1929），现藏克利夫兰艺术博物馆（编号 2022.58.30），以 CC0 开放。
 

@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-4ac6743b-8049df3d.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-4ac6743b-8049df3d.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Seattle_Daily_Times_office_-_1900.jpg/960px-Seattle_Daily_Times_office_-_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 376e0c3c949a0b8dc221c6825703e7b76b4eb7a398854d5b8a9ae080d43eb209
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   看这张照片先找招牌与橱窗：一家报纸的门面，就是它在城市商业街上的位置。
 ---
 
-![Seattle Daily Times office - 1900](https://20century.chenhua.net/photos/1900s/auto-4ac6743b-8049df3d.jpg)
+![Seattle Daily Times office - 1900](https://photo20c.chenhua.net/photos/1900s/auto-4ac6743b-8049df3d.jpg)
 
 一张 1900 年的黑白纪实照片：《西雅图每日时报》（The Seattle Daily Times）营业部，作者不详，出自 1900 年纪念册《西雅图与东方》（Seattle and the Orient）。记录按 Alfred D. Bowen 编辑的版本著录，照片未署名，公有领域。
 

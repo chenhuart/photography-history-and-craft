@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-56cf4db1-51598e29.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-56cf4db1-51598e29.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/The_headquater_of_Red_cross_society_of_Japan%2C_Tokyo_1910.jpg/960px-The_headquater_of_Red_cross_society_of_Japan%2C_Tokyo_1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: a803ae724ffe248c05042c521c9e53650b4efb96e915ac2995875d371f1b23b3
 image_width: 960
@@ -76,6 +76,6 @@ note: |-
   一张 1910 年拍摄的纪实照片：日本赤十字社总部，东京，作者为望月小太郎。照片出自《今日日本：1910 年伦敦英日博览会纪念册》，由东京的自由新闻社出版，来源为维基共享资源，公有领域。1910 年伦敦英日博览会展出日本的商品、工艺与文化，纪念册是面向英国读者的图像介绍；日本赤十字社总部是这家机构在东京的办公地点，照片中世纪末的西方建筑样式反映了明治时代日本「和洋折中」的建筑潮流——公共机构多采用西式砖石或木构洋风建筑。望月小太郎是当时活跃的东京摄影者，这类纪念册照片多为银盐印相，属于机构影像档案的常见形态。看这张照片先找建筑的立面样式——窗户、山墙与入口的配置暗示着西式建筑语言；再看门前的人物与车辆，那是机构日常的记录方式，也是明治日本向西方展示自己的媒介之一。
 ---
 
-![The headquater of Red cross society of Japan, Tokyo 1910](https://20century.chenhua.net/photos/1910s/auto-56cf4db1-51598e29.jpg)
+![The headquater of Red cross society of Japan, Tokyo 1910](https://photo20c.chenhua.net/photos/1910s/auto-56cf4db1-51598e29.jpg)
 
 一张 1910 年拍摄的纪实照片：日本赤十字社总部，东京，作者为望月小太郎。照片出自《今日日本：1910 年伦敦英日博览会纪念册》，由东京的自由新闻社出版，来源为维基共享资源，公有领域。1910 年伦敦英日博览会展出日本的商品、工艺与文化，纪念册是面向英国读者的图像介绍；日本赤十字社总部是这家机构在东京的办公地点，照片中世纪末的西方建筑样式反映了明治时代日本「和洋折中」的建筑潮流——公共机构多采用西式砖石或木构洋风建筑。望月小太郎是当时活跃的东京摄影者，这类纪念册照片多为银盐印相，属于机构影像档案的常见形态。看这张照片先找建筑的立面样式——窗户、山墙与入口的配置暗示着西式建筑语言；再看门前的人物与车辆，那是机构日常的记录方式，也是明治日本向西方展示自己的媒介之一。

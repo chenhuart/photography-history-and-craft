@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-65febf73-a138d7d5.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-65febf73-a138d7d5.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2026.73/2026.73_web.jpg
 image_sha256: 6d7da42185c4a8bbcada4a9c0a391105a0db1640967c5e84ac135354c50aeb28
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先读动势：桨的倾斜方向与水花的形态如何交代「竞」——龙舟照的看点是速度的瞬间凝固；再看舟与岸的关系：观看的人群在画面里占多大位置，那决定了它是赛事记录还是节景。
 ---
 
-![Dragon Boat Race](https://19century.chenhua.net/photos/1870s/cle-65febf73-a138d7d5.jpg)
+![Dragon Boat Race](https://photo19c.chenhua.net/photos/1870s/cle-65febf73-a138d7d5.jpg)
 
 一张约 1870 年的照片：「Dragon Boat Race」——龙舟竞渡。记录署名 A Chan（又作 Ya Zhen？，中国，活跃于 1870–80 年代），来源克利夫兰艺术博物馆，馆藏编号 2026.73，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
 

@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1870s/cle-dd69f00c-e1cce1fa.jpg
+image: https://photo19c.chenhua.net/photos/1870s/cle-dd69f00c-e1cce1fa.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.6.ii/2024.6.ii_web.jpg
 image_sha256: c03f2dc323d9be3ed97241175a1373b0da6deb6883ca045325dc6492e1a1fa1c
 image_width: 900
@@ -76,7 +76,7 @@ note: |-
   看这张照片先找园林的布局——树列、路径与水法；再看有没有人物入镜，贾拉拉巴德的花园景里，行军与驻防的痕迹可能就在画面边缘。
 ---
 
-![View in the Large Garden, Jellalabad](https://19century.chenhua.net/photos/1870s/cle-dd69f00c-e1cce1fa.jpg)
+![View in the Large Garden, Jellalabad](https://photo19c.chenhua.net/photos/1870s/cle-dd69f00c-e1cce1fa.jpg)
 
 一张 1878 至 1880 年的蛋白印相照片，题名《View in the Large Garden, Jellalabad》（贾拉拉巴德的大花园景），记录署名 John Burke；来源为克利夫兰艺术博物馆（馆藏编号 2024.6.ii），CC0 1.0 开放。
 

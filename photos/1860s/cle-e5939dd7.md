@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1860s/cle-e5939dd7-e541e681.jpg
+image: https://photo19c.chenhua.net/photos/1860s/cle-e5939dd7-e541e681.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2024.5.8/2024.5.8_web.jpg
 image_sha256: 67a25bff0cd5f4fc1b027e0a76324fbf2b9e6b24dc274e677463236f9208c9b4
 image_width: 900
@@ -72,7 +72,7 @@ note: |-
   看这张照片先看建筑与山势的关系：别墅如何借坡就势、门窗朝哪个方向；再看花园与道路——住宅照片里的环境，往往比住宅本身更能说明时代。
 ---
 
-![Shimla. Sir Hugh Rose's Bungalow at Mahasso](https://19century.chenhua.net/photos/1860s/cle-e5939dd7-e541e681.jpg)
+![Shimla. Sir Hugh Rose's Bungalow at Mahasso](https://photo19c.chenhua.net/photos/1860s/cle-e5939dd7-e541e681.jpg)
 
 一张 1863 至 1870 年间拍摄的南亚纪实照片：西姆拉（Shimla）马哈苏（Mahasso）的休·罗斯（Hugh Rose）爵士别墅。记录署名英国摄影家 Samuel Bourne（1834–1912），现藏克利夫兰艺术博物馆（编号 2024.5.8），以 CC0 开放。
 

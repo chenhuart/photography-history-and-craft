@@ -70,7 +70,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1960s/auto-727fe2eb-7eeb7274.jpg
+image: https://photo20c.chenhua.net/photos/1960s/auto-727fe2eb-7eeb7274.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Attempted_Recovery_-_Mercury_Spacecraft_-_End_-_Mercury-Redstone_%28MR%29-4_Mission_%28S61-02820%29.jpg/960px-Attempted_Recovery_-_Mercury_Spacecraft_-_End_-_Mercury-Redstone_%28MR%29-4_Mission_%28S61-02820%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: aeab7131b44ceeeac86ee5d4295060b98c9cf90257df80438f9473a3368ff740
 image_width: 960
@@ -88,7 +88,7 @@ note: |-
   看这张影像先看直升机与座舱：座舱入水的深度、直升机被拉低的位置——一次失败的回收，就拍在沉没前的最后几秒；座舱进水后越来越重，直升机几乎贴到水面，最终只能放弃回收——档案里也收着失败的帧，回收失败同样是任务史。
 ---
 
-![Attempted Recovery - Mercury Spacecraf](https://20century.chenhua.net/photos/1960s/auto-727fe2eb-7eeb7274.jpg)
+![Attempted Recovery - Mercury Spacecraf](https://photo20c.chenhua.net/photos/1960s/auto-727fe2eb-7eeb7274.jpg)
 
 一张 1961 年 7 月 21 日的航天档案影像：水星-红石 4 号（MR-4）任务末段的回收——海军陆战队直升机被灌满水的座舱重量拉到几乎贴近水面，最终不得不放弃回收；画面后方可见回收舰。影像编号 S61-02820，记录署名 NASA 约翰逊航天中心，经维基共享资源开放，公有领域。
 

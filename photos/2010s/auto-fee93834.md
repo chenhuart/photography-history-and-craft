@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://21century.chenhua.net/photos/2010s/auto-fee93834-e5052cd0.jpg
+image: https://photo21c.chenhua.net/photos/2010s/auto-fee93834-e5052cd0.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/James_Webb_Space_Telescope_Mirror37.jpg/960px-James_Webb_Space_Telescope_Mirror37.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 2651a65047848ca9ebbfbd3b54a1055e82d1e0afffe15252142e7dd27dfa1755
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   看这帧影像先找镜面的镀金反光：金色不是装饰，是镀层——红外望远镜的镜面必须反射红外，金是教科书答案。
 ---
 
-![James Webb Space Telescope Mirror37](https://21century.chenhua.net/photos/2010s/auto-fee93834-e5052cd0.jpg)
+![James Webb Space Telescope Mirror37](https://photo21c.chenhua.net/photos/2010s/auto-fee93834-e5052cd0.jpg)
 
 一帧 2010 年 7 月的影像：詹姆斯·韦布空间望远镜第 37 号镜坯在低温测试中的画面，源站著录写明镜面将经历低至 24 开尔文的温度，以测量镜面形状随冷却的变化，记录署名 NASA/MSFC/David Higginbotham/Emmett Given，公有领域。
 

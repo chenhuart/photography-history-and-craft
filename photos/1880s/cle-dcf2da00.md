@@ -56,7 +56,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1880s/cle-dcf2da00-c270bd9e.jpg
+image: https://photo19c.chenhua.net/photos/1880s/cle-dcf2da00-c270bd9e.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2023.121.10/2023.121.10_web.jpg
 image_sha256: 75746fc2989f6acec908f753f4c973aaf714b398c82369d8089a90e9ae89554b
 image_width: 446
@@ -75,7 +75,7 @@ note: |-
   这册页把三种不同的建筑与场景拼在一页上：行政官邸、牧师住宅与一帧无题影像——官方、宗教与日常在一张纸上同框，是 1880 年代驻地城镇的浓缩切片。Deen Dayal 的拼页生产方式让一张相纸承载多份记忆，也让后世得以按页重构当时的空间秩序；一页拼页就是一份驻地社会的地图。看这张照片先数页上各帧的位置与内容：建筑影像的拼贴不是随意组合——它本身就是驻地社会的地图；认出每帧属于谁，就读懂了那年的城镇。按页重构那年的空间秩序，是老照片留给观看者的作业。
 ---
 
-![Commissioner's house, Jhansi (recto); Reverend Holcomb's Bungalow (verso, top); Untitled (verso, bottom)](https://19century.chenhua.net/photos/1880s/cle-dcf2da00-c270bd9e.jpg)
+![Commissioner's house, Jhansi (recto); Reverend Holcomb's Bungalow (verso, top); Untitled (verso, bottom)](https://photo19c.chenhua.net/photos/1880s/cle-dcf2da00-c270bd9e.jpg)
 
 一张约 1882 至 1887 年间的多帧拼页相片：一纸多帧的拼页——正面为占西（Jhansi）专员公署（Commissioner’s house），背面顶部为霍姆库姆牧师（Reverend Holcomb）的居所，背面底部另载一帧无题影像。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.10），CC0 开放。
 

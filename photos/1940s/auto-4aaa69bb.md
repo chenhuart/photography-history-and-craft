@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1940s/auto-4aaa69bb-53e18756.jpg
+image: https://photo20c.chenhua.net/photos/1940s/auto-4aaa69bb-53e18756.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Broadcasting_records_over_the_radio%2C_1940s.jpg/960px-Broadcasting_records_over_the_radio%2C_1940s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 4555142ee5fc05005827a59018c4eae335310df2528a9e03c24ae9254fa8cced
 image_width: 960
@@ -81,7 +81,7 @@ note: |-
   看这张照片先看控制台：转盘上的唱片、麦克风的位置——一个播音员的工位，就是 1940 年代电台的最小全景——声音的工业从这里起步——播音室是电台的最小现场——声音的工业，从这里开始。
 ---
 
-![Broadcasting records over the radio, 1](https://20century.chenhua.net/photos/1940s/auto-4aaa69bb-53e18756.jpg)
+![Broadcasting records over the radio, 1](https://photo20c.chenhua.net/photos/1940s/auto-4aaa69bb-53e18756.jpg)
 
 一张 1940 年代的纪实照片：一位电台播音员坐在控制台前，转盘上放着唱片，正在播音。记录出自芬兰广播公司（Yle）档案馆，源站著录注明照片的估计年代在十年之内，影像经维基共享资源开放，公有领域。
 

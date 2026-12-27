@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-d415edb0-acf9f263.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-d415edb0-acf9f263.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Armistice_Day_in_London%2C_11_November_1918_Q47852.jpg/960px-Armistice_Day_in_London%2C_11_November_1918_Q47852.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: f31a0a5ec06bdeb30c0c984b3ddb23e55fe30c756b4e493fbb2164db1b758a26
 image_width: 960
@@ -83,7 +83,7 @@ note: |-
   来源为帝国战争博物馆藏第一次世界大战摄影档案，公有领域。看这张照片先注意人群的方向与密度：所有目光都朝向宫殿——停战消息由王室宣布，人群的身体语言（聚集、仰头、挥手）就是那一刻集体情绪的直接显影；数一数画面里的人头，那是欢呼的规模。
 ---
 
-![Armistice Day in London, 11 November 1](https://20century.chenhua.net/photos/1910s/auto-d415edb0-acf9f263.jpg)
+![Armistice Day in London, 11 November 1](https://photo20c.chenhua.net/photos/1910s/auto-d415edb0-acf9f263.jpg)
 
 一张 1918 年 11 月 11 日的纪实照片：伦敦白金汉宫外的停战日人群。记录署名美国官方摄影师，藏帝国战争博物馆（编号 Q47852），公有领域。
 

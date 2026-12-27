@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1920s/auto-d9fad3f2-79536b1e.jpg
+image: https://photo20c.chenhua.net/photos/1920s/auto-d9fad3f2-79536b1e.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/WRNY%2C_New_York%27s_Latest_Broadcaster%2C_1925.jpg/960px-WRNY%2C_New_York%27s_Latest_Broadcaster%2C_1925.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: f66fe4ebc116cbf784ffe2cb7cb9cc1f4c0a3b2f100ad06cb74c01c7a6e6038c
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这张照片先找大厦顶部与发射设施的关联——在摩天楼顶装发射机，是二十年代城市技术的浪漫想象，也是真实的工程挑战；一张照片里的天线，撑起了一个行业的开局。
 ---
 
-![WRNY, New York's Latest Broadcaster, 1](https://20century.chenhua.net/photos/1920s/auto-d9fad3f2-79536b1e.jpg)
+![WRNY, New York's Latest Broadcaster, 1](https://photo20c.chenhua.net/photos/1920s/auto-d9fad3f2-79536b1e.jpg)
 
 一张 1925 年 7 月 5 日的新闻照片：纽约最新广播电台 WRNY。《纽约时报》当日配文：500 瓦发射机位于罗斯福大厦顶部，波长 258.5 米。影像经维基共享资源开放，公有领域。
 

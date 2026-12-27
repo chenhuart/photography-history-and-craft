@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-562f0f4d-39d85a58.jpg
+image: https://photo20c.chenhua.net/photos/1900s/auto-562f0f4d-39d85a58.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/A_crucifix_at_Mission_Santa_Cruz%2C_New_Mexico%2C_ca.1900_%28CHS-4352%29.jpg/960px-A_crucifix_at_Mission_Santa_Cruz%2C_New_Mexico%2C_ca.1900_%28CHS-4352%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: e3acdabb6816cf065f5e2dfe42230c8708485231a2ee6e5232fb1d7c15ae88d0
 image_width: 960
@@ -85,7 +85,7 @@ note: |-
   看这张照片先找十字架的倾斜与系布：一件宗教器物在世俗环境里的位置，往往比它的姿态更能说明它的年代。
 ---
 
-![A crucifix at Mission Santa Cruz, New Mexico, ca.1900 (CHS-4352)](https://20century.chenhua.net/photos/1900s/auto-562f0f4d-39d85a58.jpg)
+![A crucifix at Mission Santa Cruz, New Mexico, ca.1900 (CHS-4352)](https://photo20c.chenhua.net/photos/1900s/auto-562f0f4d-39d85a58.jpg)
 
 一张约 1900 年的黑白纪实照片：新墨西哥州圣克鲁斯传教站（Mission Santa Cruz）的一座十字架，编号 CHS-4352。记录署名 George Wharton James（1858–1923），公有领域。源站著录写道：一座大型十字架斜靠着外墙，像身上系着布；十字架立在木质门廊上，背景可见木门与堆放的木材。
 

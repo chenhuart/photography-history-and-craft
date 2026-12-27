@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-c0dce706-3d07d7a3.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-c0dce706-3d07d7a3.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Horacio_Coppola_-_Buenos_Aires_1936_-_Rivadavia_y_Misiones.jpg/960px-Horacio_Coppola_-_Buenos_Aires_1936_-_Rivadavia_y_Misiones.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 8c714e38c03b2a37e6aad6b6bd8dac5dadb8a66d421e5f563a32c2bb9a1e417f
 image_width: 960
@@ -84,7 +84,7 @@ note: |-
   1936 年布宜诺斯艾利斯的街角酒吧（boliche）是社区生活的核心；Coppola（1906–2012）是阿根廷现代摄影先驱，这部为建城四百年编辑的摄影集以新视角记录城市，这张照片是其中一帧。看这张照片先找街角的空间形态——路口酒吧的社会角色；一张照片里的街角，是南美城市生活的舞台。
 ---
 
-![Horacio Coppola - Buenos Aires 1936 - Rivadavia y Misiones](https://20century.chenhua.net/photos/1930s/auto-c0dce706-3d07d7a3.jpg)
+![Horacio Coppola - Buenos Aires 1936 - Rivadavia y Misiones](https://photo20c.chenhua.net/photos/1930s/auto-c0dce706-3d07d7a3.jpg)
 
 一张 1936 年的布宜诺斯艾利斯街景照片：Rivadavia 与 Misiones 街角的酒吧（Bar en la esquina）。摄影出自 Horacio Coppola；影像出自《Buenos Aires 1936: visión fotográfica por Horacio Coppola》（布宜诺斯艾利斯市政府出版，1936 年，为纪念建城四百年编辑）。经维基共享资源开放，公有领域。
 

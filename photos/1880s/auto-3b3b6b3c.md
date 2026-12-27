@@ -67,7 +67,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1880s/auto-3b3b6b3c-a0ba74e6.jpg
+image: https://photo19c.chenhua.net/photos/1880s/auto-3b3b6b3c-a0ba74e6.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Grafkamers_rond_de_Grote_Pagode%2C_Rangoon%2C_Myanmar%2C_RP-F-00-6382-1.jpg/960px-Grafkamers_rond_de_Grote_Pagode%2C_Rangoon%2C_Myanmar%2C_RP-F-00-6382-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: a1074f4af21dabe7401977918c6f470f96a2b75a60ee4eee76168e6c8574d1c7
 image_width: 960
@@ -87,7 +87,7 @@ note: |-
   看这张照片先找大金塔的金色塔尖与周边小龛的层次，再看棕榈树的位置——圣地景观的尺度感，就藏在大塔与小龛的对比里。手写题记说明这张照片曾被收藏者系统命名，属于档案化的影像。
 ---
 
-![Grafkamers rond de Grote Pagode, Rango](https://19century.chenhua.net/photos/1880s/auto-3b3b6b3c-a0ba74e6.jpg)
+![Grafkamers rond de Grote Pagode, Rango](https://photo19c.chenhua.net/photos/1880s/auto-3b3b6b3c-a0ba74e6.jpg)
 
 一张 1880 年的摄影影像：仰光大金塔周边的龛室与 shrine，摄于缅甸（约 1880 年），出自荷兰国家档案馆相册（Rijksmuseum，编号 RP-F-00-6382-1）；来源维基共享资源，CC0 开放。
 

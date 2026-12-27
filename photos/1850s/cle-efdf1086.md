@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-efdf1086-1b23ba51.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-efdf1086-1b23ba51.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1983.198/1983.198_web.jpg
 image_sha256: 2763a146a927178de7ebde03102addc8156d8a92ecdd7af3f1d2bf9eb6282716
 image_width: 666
@@ -72,7 +72,7 @@ note: |-
   看这张照片先找面部与姿态的「表演性」：给小说家拍照，本质上是一次文学形象的定稿——纳达尔的镜头与大仲马的笔都在经营同一个「作者神话」。
 ---
 
-![Alexandre Dumas père (1802–1870)](https://19century.chenhua.net/photos/1850s/cle-efdf1086-1b23ba51.jpg)
+![Alexandre Dumas père (1802–1870)](https://photo19c.chenhua.net/photos/1850s/cle-efdf1086-1b23ba51.jpg)
 
 一张 1855 年的盐纸照片：题名「大仲马（1802–1870）」（Alexandre Dumas père），画中人即法国通俗小说大师、《基督山伯爵》与《三个火枪手》的作者。记录署名纳达尔（Nadar，1820–1910），现藏克利夫兰艺术博物馆，编号 1983.198，CC0 开放。
 

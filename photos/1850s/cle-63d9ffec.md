@@ -54,7 +54,7 @@ audit:
   reason: 全部适用的交叉校验通过（9 项）
   checks_passed: 9
   checks_applicable: 9
-image: https://19century.chenhua.net/photos/1850s/cle-63d9ffec-ee5edb25.jpg
+image: https://photo19c.chenhua.net/photos/1850s/cle-63d9ffec-ee5edb25.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1995.233/1995.233_web.jpg
 image_sha256: 5afd9be540b090b5df45c8f077aa3bef1696bc76096ce857e6ae2ac660701ae2
 image_width: 1150
@@ -72,7 +72,7 @@ note: |-
   看这张照片先数石拱的层数与跨度，再找天际线：古渡槽如何被当作「风景」拍摄，本身就是 19 世纪摄影态度的标本。
 ---
 
-![Roman Aqueduct, Beaunant, France](https://19century.chenhua.net/photos/1850s/cle-63d9ffec-ee5edb25.jpg)
+![Roman Aqueduct, Beaunant, France](https://photo19c.chenhua.net/photos/1850s/cle-63d9ffec-ee5edb25.jpg)
 
 一张约 1857 年拍于法国的照片：画面主体是罗马时期遗留的博讷桥渡槽（Roman Aqueduct, Beaunant），法国南部的古代引水工程遗存。记录署名 F. Chabrol（法国摄影师），现藏克利夫兰艺术博物馆，编号 1995.233，以 CC0 开放；源站未另附著录，画面内容以馆藏题名为据。
 

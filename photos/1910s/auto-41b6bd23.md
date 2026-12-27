@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-41b6bd23-8cfae98c.jpg
+image: https://photo20c.chenhua.net/photos/1910s/auto-41b6bd23-8cfae98c.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Panama_Canal_Gatun_Locks_1913.JPG/960px-Panama_Canal_Gatun_Locks_1913.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 14e3f72c5767f7bc5c1fcddf9db0b8d2e4d8f56b653f7a1ce1de042403d7705c
 image_width: 960
@@ -77,6 +77,6 @@ note: |-
   一张约 1913 年拍摄的纪实照片：巴拿马运河加通船闸，出自地峡历史学会收藏。来源为美国国会图书馆，编号 pan.6a24002，经维基共享资源开放，公有领域。加通船闸是巴拿马运河工程中规模最大的船闸群，通过三级水位升降让船只翻越地峡，是整条运河技术难度的集中体现；1913 年运河接近完工，船闸是当时工程成就的象征。地峡历史学会是巴拿马地方性的历史收藏机构，他们的影像收藏记录了运河建设的关键阶段，后由国会图书馆数字化。船闸所在的加通湖靠大坝蓄水而成，湖面比海平面高出约二十六米，三级船闸逐级抬升再逐级下降，船只翻越地峡全靠这套水梯。这类照片多为银盐印相，属于工程档案摄影的常见形态。看这张照片先找船闸的巨型混凝土结构与闸门的布局，再看水面与闸室的高度关系——那是船闸运作的原理可视化，也是这项世纪工程的尺度感。
 ---
 
-![Panama Canal Gatun Locks 1913](https://20century.chenhua.net/photos/1910s/auto-41b6bd23-8cfae98c.jpg)
+![Panama Canal Gatun Locks 1913](https://photo20c.chenhua.net/photos/1910s/auto-41b6bd23-8cfae98c.jpg)
 
 一张约 1913 年拍摄的纪实照片：巴拿马运河加通船闸，出自地峡历史学会收藏。来源为美国国会图书馆，编号 pan.6a24002，经维基共享资源开放，公有领域。加通船闸是巴拿马运河工程中规模最大的船闸群，通过三级水位升降让船只翻越地峡，是整条运河技术难度的集中体现；1913 年运河接近完工，船闸是当时工程成就的象征。地峡历史学会是巴拿马地方性的历史收藏机构，他们的影像收藏记录了运河建设的关键阶段，后由国会图书馆数字化。船闸所在的加通湖靠大坝蓄水而成，湖面比海平面高出约二十六米，三级船闸逐级抬升再逐级下降，船只翻越地峡全靠这套水梯。这类照片多为银盐印相，属于工程档案摄影的常见形态。看这张照片先找船闸的巨型混凝土结构与闸门的布局，再看水面与闸室的高度关系——那是船闸运作的原理可视化，也是这项世纪工程的尺度感。

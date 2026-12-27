@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1930s/auto-6ff1dde2-cd7a3412.jpg
+image: https://photo20c.chenhua.net/photos/1930s/auto-6ff1dde2-cd7a3412.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/1930_Shanghai.jpg/960px-1930_Shanghai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 61be2bdd98c749f1a2f2203d1fc208416cb8de38f8b1c807042a7e5529213fde
 image_width: 960
@@ -79,7 +79,7 @@ note: |-
   看这张照片先找建筑群的轮廓与江面船只——外滩全景是上海开港史的图像总结；一张照片里的天际线，是半殖民地都市的复杂面孔。
 ---
 
-![1930 Shanghai](https://20century.chenhua.net/photos/1930s/auto-6ff1dde2-cd7a3412.jpg)
+![1930 Shanghai](https://photo20c.chenhua.net/photos/1930s/auto-6ff1dde2-cd7a3412.jpg)
 
 一张 1930 年的中国纪实照片：上海外滩全景。影像出自美国陆军通信兵（US Signal Corps）体系，记录地点为上海。经维基共享资源开放，公有领域。
 

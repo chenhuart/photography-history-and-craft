@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://19century.chenhua.net/photos/1890s/auto-06fb6b4c-e32cb190.jpg
+image: https://photo19c.chenhua.net/photos/1890s/auto-06fb6b4c-e32cb190.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Bernese_Alps%2C_from_Stanserhorn%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701118.jpg/960px-Bernese_Alps%2C_from_Stanserhorn%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701118.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 528e0073749085890a9ef78231530ec46556ab7b1485d3499c4fc2e52df64cca
 image_width: 960
@@ -82,7 +82,7 @@ note: |-
   看这幅印刷品先找色彩的分层：Photochrom 的色由套印网点构成，近看有细密的纹理；再看雪线的高度——1900 年前后的冰川形态与今天不同，山脊的裸露岩石与冰川覆盖都是气候记录。
 ---
 
-![Bernese Alps, from Stanserhorn, Bernes](https://19century.chenhua.net/photos/1890s/auto-06fb6b4c-e32cb190.jpg)
+![Bernese Alps, from Stanserhorn, Bernes](https://photo19c.chenhua.net/photos/1890s/auto-06fb6b4c-e32cb190.jpg)
 
 一幅约 1890 至 1900 年的 Photochrom（石印彩色）印刷品：从瑞士施坦瑟峰（Stanserhorn）眺望伯尔尼高地的阿尔卑斯山景。记录出自 Photochrom 印刷品集，编号 16989，属美国国会图书馆藏；底片与印相由底特律出版公司（Detroit Publishing Co.）于 1905 年编目，现经维基共享资源开放，公有领域。
 
