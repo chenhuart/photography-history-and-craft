@@ -34,7 +34,12 @@
   "allowed_content_types": [
     "painting",
     "print",
-    "drawing"
+    "drawing",
+    "fresco",
+    "mosaic",
+    "manuscript",
+    "textile",
+    "relief"
   ],
   "allowed_mediums": [
     "油画",
@@ -114,179 +119,95 @@
     "panel"
   ],
   "properties": {
-    "id": {
+    "purpose_zh": {
       "type": "string",
-      "pattern": "^[a-z0-9][a-z0-9-]*$"
+      "minLength": 4,
+      "description": "为什么补它（中文一句话）"
     },
-    "collection": {
-      "const": "paintings"
-    },
-    "content_type": {
-      "enum": [
-        "painting",
-        "print",
-        "drawing"
-      ]
-    },
-    "type_evidence": {
+    "purpose_en": {
       "type": "string",
-      "minLength": 1
+      "minLength": 8,
+      "description": "Why this record is included (English one-liner)"
     },
-    "title": {
+    "why_here_zh": {
       "type": "string",
-      "minLength": 1
+      "description": "80–150 字：指向时代/作者/故事/技法/用途之一"
     },
-    "title_en": {
+    "why_here_en": {
       "type": "string",
-      "minLength": 1
+      "description": "80–150 words English equivalent"
     },
-    "year": {
-      "type": "integer",
-      "minimum": 300,
-      "maximum": 1799
-    },
-    "date_label": {
-      "type": "string",
-      "minLength": 1
-    },
-    "era": {
-      "type": "string",
-      "minLength": 1
-    },
-    "period": {
-      "type": "string",
-      "pattern": "^\\d{3,4}s$"
-    },
-    "region": {
-      "type": "string",
-      "minLength": 1
-    },
-    "medium": {
-      "type": "string",
-      "minLength": 1
-    },
-    "topic": {
-      "type": "string",
-      "minLength": 1
-    },
-    "curation_theme": {
-      "type": "string",
-      "minLength": 1
-    },
-    "license": {
-      "type": "string",
-      "minLength": 1
-    },
-    "license_url": {
-      "type": "string",
-      "format": "uri"
-    },
-    "rights_status": {
-      "enum": [
-        "PD",
-        "CC0",
-        "CC-BY",
-        "CC-BY-SA",
-        "NONCOMMERCIAL",
-        "LINK_ONLY"
-      ]
-    },
-    "image": {
-      "type": "string",
-      "format": "uri"
-    },
-    "image_credit": {
-      "type": "string",
-      "minLength": 1
-    },
-    "attribution_status": {
-      "enum": [
-        "confirmed",
-        "attributed",
-        "workshop",
-        "circle",
-        "copy",
-        "uncertain"
-      ]
-    },
-    "version_status": {
-      "enum": [
-        "original",
-        "copy",
-        "later-version",
-        "unknown"
-      ]
-    },
-    "object_year": {
-      "type": [
-        "integer",
-        "null"
-      ]
-    },
-    "year_basis": {
-      "enum": [
-        "original",
-        "object",
-        "unknown"
-      ]
-    },
-    "provenance_note": {
-      "type": "string"
-    },
-    "images": {
+    "story_routes": {
       "type": "array",
       "items": {
-        "type": "object",
-        "required": [
-          "role",
-          "path",
-          "alt_zh",
-          "alt_en"
-        ],
-        "properties": {
-          "role": {
-            "enum": [
-              "hero",
-              "detail-left",
-              "detail-mid",
-              "detail-right",
-              "recto",
-              "verso",
-              "panel"
-            ]
-          },
-          "path": {
-            "type": "string",
-            "minLength": 1
-          },
-          "caption_zh": {
-            "type": "string"
-          },
-          "caption_en": {
-            "type": "string"
-          },
-          "alt_zh": {
-            "type": "string",
-            "minLength": 1
-          },
-          "alt_en": {
-            "type": "string",
-            "minLength": 1
-          },
-          "width": {
-            "type": "integer"
-          },
-          "height": {
-            "type": "integer"
-          }
-        }
-      }
+        "type": "string"
+      },
+      "description": "故事线 slug 列表（Stage 7 路线）"
     },
-    "evidence": {
-      "type": "object"
+    "technique_tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "技法/材料标本标签（100 个标签体系）"
     },
-    "audit": {
-      "type": "object"
+    "collection_tier": {
+      "type": "string",
+      "enum": [
+        "anchor",
+        "core",
+        "context"
+      ]
+    },
+    "record_class": {
+      "type": "string",
+      "enum": [
+        "painting",
+        "photograph",
+        "artwork_reproduction",
+        "map_or_document",
+        "event_reference",
+        "prephotography",
+        "object",
+        "link"
+      ]
+    },
+    "key_facts_zh": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "3–5 条关键事实中英对照（中文）"
+    },
+    "key_facts_en": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "3–5 条关键事实中英对照（英文）"
+    },
+    "sources_extra": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      },
+      "description": "可选附加来源（≥2 可靠来源，馆藏/机构/学术）"
     }
-  }
+  },
+  "allowed_collection_tiers": [
+    "anchor",
+    "core",
+    "context"
+  ],
+  "allowed_record_classes": [
+    "painting",
+    "photograph",
+    "artwork_reproduction",
+    "map_or_document",
+    "event_reference",
+    "prephotography",
+    "object",
+    "link"
+  ],
+  "stage0b_note": "Stage 0B schema extension: purpose/why_here/story_routes/technique_tags/collection_tier/record_class are optional for legacy records and required for new records added from Stage 1 onward."
 }

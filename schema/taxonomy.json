@@ -115,5 +115,21 @@
     "城市与日常": "市集、街巷、劳动、节庆与宫廷生活",
     "文字与观看": "长卷、题跋、手抄本与版画文字",
     "材料与技法": "金箔、矿物颜料、壁画、绢本与版画线"
-  }
+  },
+  "collection_tier": {
+    "anchor": "锚点：开线或不可替代",
+    "core": "核心：支撑阶段目标的主体条目",
+    "context": "语境：补充说明、边缘或争议样本"
+  },
+  "record_class": {
+    "painting": "绘画/版画/手稿等架上与平面艺术",
+    "photograph": "真实摄影作品",
+    "artwork_reproduction": "绘画、版画、雕塑等艺术品的复制图像",
+    "map_or_document": "地图、图表、报纸、文件等文献图像",
+    "event_reference": "事件相关参考图，未达到摄影或艺术品归类",
+    "prephotography": "摄影术诞生前的摄影前史图像",
+    "object": "器物与实物",
+    "link": "无图外链索引卡"
+  },
+  "technique_tags_note": "Stage 0B 起使用稳定的英文 slug 标签，详见 workspace/Stage0B-技法标签体系.md；每条新增记录 1–5 个。"
 }

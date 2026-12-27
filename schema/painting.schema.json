@@ -21,7 +21,12 @@
   "allowed_content_types": [
     "painting",
     "print",
-    "drawing"
+    "drawing",
+    "fresco",
+    "mosaic",
+    "manuscript",
+    "textile",
+    "relief"
   ],
   "allowed_mediums": [
     "油画",
@@ -68,5 +73,97 @@
     "城市与日常",
     "文字与观看",
     "材料与技法"
-  ]
+  ],
+  "properties": {
+    "purpose_zh": {
+      "type": "string",
+      "minLength": 4,
+      "description": "为什么补它（中文一句话）"
+    },
+    "purpose_en": {
+      "type": "string",
+      "minLength": 8,
+      "description": "Why this record is included (English one-liner)"
+    },
+    "why_here_zh": {
+      "type": "string",
+      "description": "80–150 字：指向时代/作者/故事/技法/用途之一"
+    },
+    "why_here_en": {
+      "type": "string",
+      "description": "80–150 words English equivalent"
+    },
+    "story_routes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "故事线 slug 列表（Stage 7 路线）"
+    },
+    "technique_tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "技法/材料标本标签（100 个标签体系）"
+    },
+    "collection_tier": {
+      "type": "string",
+      "enum": [
+        "anchor",
+        "core",
+        "context"
+      ]
+    },
+    "record_class": {
+      "type": "string",
+      "enum": [
+        "painting",
+        "photograph",
+        "artwork_reproduction",
+        "map_or_document",
+        "event_reference",
+        "prephotography",
+        "object",
+        "link"
+      ]
+    },
+    "key_facts_zh": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "3–5 条关键事实中英对照（中文）"
+    },
+    "key_facts_en": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "3–5 条关键事实中英对照（英文）"
+    },
+    "sources_extra": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      },
+      "description": "可选附加来源（≥2 可靠来源，馆藏/机构/学术）"
+    }
+  },
+  "allowed_collection_tiers": [
+    "anchor",
+    "core",
+    "context"
+  ],
+  "allowed_record_classes": [
+    "painting",
+    "photograph",
+    "artwork_reproduction",
+    "map_or_document",
+    "event_reference",
+    "prephotography",
+    "object",
+    "link"
+  ],
+  "stage0b_note": "Stage 0B schema extension: purpose/why_here/story_routes/technique_tags/collection_tier/record_class are optional for legacy records and required for new records added from Stage 1 onward."
 }
