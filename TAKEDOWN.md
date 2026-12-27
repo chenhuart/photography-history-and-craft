@@ -1,6 +1,6 @@
 # 权利通知与下架
 
-如果你认为本仓库或对应站点中的任何图片、文字、翻译、编辑说明或页面设计侵犯了你的权利，请通过本仓库的 Issue 提交通知，标题以 `[takedown]` 或 `[Takedown]` 开头；也可使用总仓库入口：https://github.com/chenhuanet/core/issues/ 。
+如果你认为本仓库或对应站点中的任何图片、文字、翻译、编辑说明或页面设计侵犯了你的权利，请通过本仓库的 Issue 提交通知，标题以 `[takedown]` 或 `[Takedown]` 开头；也可使用总仓库入口：https://github.com/chenhuart/ai-image-generation-guide/issues/ 。
 
 ## 请在 issue 里提供
 
