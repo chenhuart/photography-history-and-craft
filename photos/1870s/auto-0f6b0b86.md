@@ -37,10 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T10:00:40'
   raw_license: Public domain
   credit: Alfred "Abel" Saint-Ange Briquet (1833-1926)
-  description: Tizoc Stone on Display in Mexico City Stereo Card | Stereo card of
-    Aztec sculpture on display at the old museum in Mexico City in the late 19th century.
-    | Stereo card by Alfred "Abel" Saint-Ange Briquet (1833-1926). Via [1] | between
-    circa 1877 and circa 1900 date QS:P,+1500-00-00T00:00:00Z/6,P1319,+1877-00-00T00:00:00Z/9,P1326,+1900-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Tizoc Stone on Display in Mexico City Stereo Card | Stereo card of Aztec sculpture on display at
+    the old museum in Mexico City in the late 19th century. | Stereo card by Alfred "Abel" Saint-Ange Briquet (1833-1926).
+    Via [1] | between circa 1877 and circa 1900 date QS:P,+1500-00-00T00:00:00Z/6,P1319,+1877-00-00T00:00:00Z/9,P1326,+1900-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1877'
   source_ref: File:Tizoc Stone on Display in Mexico City Stereo Card.jpg
   file_or_record: File:Tizoc Stone on Display in Mexico City Stereo Card.jpg
@@ -73,12 +72,15 @@ image_original_sha256: 3c4d831e6feb1d081135e00c558b952ccc13e88939fb0975135a3a1fb
 image_processing: long-edge-1600-q82
 title_original: 'Tizoc Stone on Display in Mexico City '
 title_note: 按源站描述补全题名
-note: |-
-  一张 1877 至 1900 年间制作的立体照片卡：墨西哥城展出的提索克巨石（Tizoc Stone）。记录署名法国摄影家 Alfred Saint-Ange Briquet（1833–1926），经维基共享资源开放，公有领域。
-  
+note: '一张 1877 至 1900 年间制作的立体照片卡：墨西哥城展出的提索克巨石（Tizoc Stone）。记录署名法国摄影家 Alfred Saint-Ange Briquet（1833–1926），经维基共享资源开放，公有领域。
+
+
   源站著录写明：这是阿兹特克雕塑在墨西哥城旧博物馆展出的立体照片卡，由 Briquet 拍摄。立体照片卡是 19 世纪最流行的居家观图形式：双影像经立体镜观看，大脑合成深度——那张年代，「3D」不靠眼镜，靠光学与大脑。提索克巨石是阿兹特克最重要的雕塑之一，被陈列于博物馆即成为「民族遗产」的见证；这类立体卡把远方的文物搬进客厅，是那个年代「纸上博物馆」的一部分，也是家庭娱乐的工业产品。
-  
-  看这张照片先找雕塑的轮廓：巨石的体量与雕刻纹样；再看立体卡的双影像结构——左右两帧略有偏移，正是深度感的来源。
+
+
+  看这张照片先找雕塑的轮廓：巨石的体量与雕刻纹样；再看立体卡的双影像结构——左右两帧略有偏移，正是深度感的来源。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Tizoc Stone on Display in Mexico City Stereo Card](https://photo19c.chenhua.net/photos/1870s/auto-0f6b0b86-3c4d831e.jpg)

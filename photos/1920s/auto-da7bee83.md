@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T12:11:08'
   raw_license: Public domain
   credit: PSB
-  description: Berlin, — Schloß | Berliner Schloss (alter Königliches Schloss) u.
-    Spree | Collection personnelle | Cica 1925
+  description: Berlin, — Schloß | Berliner Schloss (alter Königliches Schloss) u. Spree | Collection personnelle
+    | Cica 1925
   date_original: '1925'
   source_ref: File:Berlin, — Schloß.jpg
   file_or_record: File:Berlin, — Schloß.jpg
@@ -69,14 +69,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: cb92650f9825092b7ee6a8f57211fdea08d2bddd4bf0575c41491a562ffd128b
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1925 年的柏林城市照片：柏林城市宫（Berliner Schloss，旧王宫）与施普雷河。影像出自私人收藏，记录署名 PSB，约 1925 年，经维基共享资源开放，公有领域。
-  
+note: '一张约 1925 年的柏林城市照片：柏林城市宫（Berliner Schloss，旧王宫）与施普雷河。影像出自私人收藏，记录署名 PSB，约 1925 年，经维基共享资源开放，公有领域。
+
+
   画面以宫殿与河流构成主体：柏林城市宫的体量与施普雷河的走向构成城市景观的骨架；照片出版于私人收藏的数字化，题名与署名信息简洁，画面细节即是全部证据。
-  
+
+
   二十年代中期的柏林是魏玛共和国的首都，城市宫与施普雷河的组合是城市名片式景观；这座宫殿于 1950 年被东德拆除，故此照更具档案价值——它记录的建筑已不在，照片成为城市记忆的底片，观看即凭吊。
-  
-  看这张照片先看河岸与宫殿的比例关系——拆掉之前再看，柏林的天际线缺了最重的一笔；城市照片的残酷，在于它总在为消失作证。
+
+
+  看这张照片先看河岸与宫殿的比例关系——拆掉之前再看，柏林的天际线缺了最重的一笔；城市照片的残酷，在于它总在为消失作证。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Berlin, — Schloß](https://photo20c.chenhua.net/photos/1920s/auto-da7bee83-cb92650f.jpg)

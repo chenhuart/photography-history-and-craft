@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Rufe Davis Radio Rube press photo c.1940"
-title_original: "Rufe Davis Radio Rube press photo c.19"
+title: Rufe Davis Radio Rube press photo c.1940
+title_original: Rufe Davis Radio Rube press photo c.19
 title_note: 按源站题名补全
 year: 1940
 date_label: '1940'
@@ -39,9 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T10:04:22'
   raw_license: Public domain
   credit: N/A studio
-  description: Rufe Davis Radio Rube press photo c.1940 | This was a press photo of
-    actor Rufe Davis. This image was meant for publicity and is believed to be in
-    the public domain. | eBay archive | circa 1940 date QS:P,+1940-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Rufe Davis Radio Rube press photo c.1940 | This was a press photo of actor Rufe Davis. This image
+    was meant for publicity and is believed to be in the public domain. | eBay archive | circa 1940 date QS:P,+1940-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1940'
   source_ref: File:Rufe Davis Radio Rube press photo c.1940.jpg
   file_or_record: File:Rufe Davis Radio Rube press photo c.1940.jpg
@@ -72,12 +71,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 517e09d9c20d035a2b2601b1636f91d1908cb1ad4817206448520d811c86a6e9
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1940 年的艺人宣传照：美国演员鲁夫·戴维斯（Rufe Davis）的电台肖像。源站著录写明，这是一张用于宣传的 press photo，据信已进入公有领域；记录署名「N/A studio」（未著录摄影室），影像经维基共享资源开放，公有领域。
-  
-  1940 年前后正是美国广播的黄金年代：电台捧红歌手、乐队与喜剧演员，明星与广播网互相成就，宣传照（publicity photo）因此成为行业标准品——摄影室布光、摆姿，交给电台节目单与报刊刊登，流程与后来的艺人宣传物料一脉相承。这张照片来自 eBay 档案的流转记录，原始摄影室已不可考，属于宣传照体系里来源模糊的一例——明星照的流通史，往往比照片本身更耐看。
-  
-  看这张照片先看布光与姿态：摄影室棚拍的典型打光、面对镜头的表情——一张 1940 年的明星照，就是一件为电台喇叭时代定制的视觉商品。
+note: '一张约 1940 年的艺人宣传照：美国演员鲁夫·戴维斯（Rufe Davis）的电台肖像。源站著录写明，这是一张用于宣传的 press photo，据信已进入公有领域；记录署名「N/A studio」（未著录摄影室），影像经维基共享资源开放，公有领域。
+
+
+  1940 年前后正是美国广播的黄金年代：电台捧红歌手、乐队与喜剧演员，明星与广播网互相成就，宣传照（publicity photo）因此成为行业标准品——摄影室布光、摆姿，交给电台节目单与报刊刊登，流程与后来的艺人宣传物料一脉相承。这张照片来自
+  eBay 档案的流转记录，原始摄影室已不可考，属于宣传照体系里来源模糊的一例——明星照的流通史，往往比照片本身更耐看。
+
+
+  看这张照片先看布光与姿态：摄影室棚拍的典型打光、面对镜头的表情——一张 1940 年的明星照，就是一件为电台喇叭时代定制的视觉商品。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Rufe Davis Radio Rube press photo c.19](https://photo20c.chenhua.net/photos/1940s/auto-16a8c6bf-517e09d9.jpg)

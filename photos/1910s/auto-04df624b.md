@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Amundsen's expedition at the South Pole"
-title_original: "Amundsen's expedition at the South Pol"
+title: Amundsen's expedition at the South Pole
+title_original: Amundsen's expedition at the South Pol
 title_note: 按源站题名补全
 year: 1912
 date_label: '1912'
@@ -39,13 +39,11 @@ license_snapshot:
   fetched_at: '2026-11-09T07:25:02'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: 'Amundsen''s expedition at the South Pole - LOC 3b17881u | Discovery
-    and explorations of the South Pole by Capt. Roald Amundsen and crew, 1910-11:
-    A photograph of another of the expedition''s camps on the way to pole. | This
-    image is available from the United States Library of Congress ''s Prints and Photographs
-    division under the digital ID cph.3b17881 . This tag does not indicate the copyright
-    status of the attached work. A normal copyright tag is still required. See Commons:Licensing
-    . | 1912-05-23'
+  description: 'Amundsen''s expedition at the South Pole - LOC 3b17881u | Discovery and explorations of the South
+    Pole by Capt. Roald Amundsen and crew, 1910-11: A photograph of another of the expedition''s camps on the way
+    to pole. | This image is available from the United States Library of Congress ''s Prints and Photographs division
+    under the digital ID cph.3b17881 . This tag does not indicate the copyright status of the attached work. A normal
+    copyright tag is still required. See Commons:Licensing . | 1912-05-23'
   date_original: '1912'
   source_ref: File:Amundsen's expedition at the South Pole - LOC 3b17881u.jpg
   file_or_record: File:Amundsen's expedition at the South Pole - LOC 3b17881u.jpg
@@ -76,8 +74,10 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: a004d6218111980f2df553f0ef3d72e2bb8cade8b82bbd0e60b0b564ea4cfbd9
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1911 至 1912 年间拍摄的纪实照片：罗阿尔德·阿蒙森探险队在通往南极点的途中的另一处营地。来源为美国国会图书馆摄影与版画部门，编号 cph.3b17881，经维基共享资源开放，公有领域。阿蒙森远征队于 1910 至 1912 年间完成人类首次抵达南极点的任务，比斯科特一行早了约五周；沿途营地的照片多由队员拍摄，记录了雪屋、狗拉雪橇与补给线。这类影像在当时多用于向公众展示远征的细节，后多被冲洗成明信片或印入书籍。国会图书馆把这张照片收进摄影与版画部门，是它作为公共档案被保存的痕迹。看这张照片先找营地的布局与雪屋的形态，再看狗与雪橇的位置——阿蒙森的远征以狗拉雪橇与滑雪战术著称，这套后勤系统正是他取胜的关键。
+note: 一张约 1911 至 1912 年间拍摄的纪实照片：罗阿尔德·阿蒙森探险队在通往南极点的途中的另一处营地。来源为美国国会图书馆摄影与版画部门，编号 cph.3b17881，经维基共享资源开放，公有领域。阿蒙森远征队于
+  1910 至 1912 年间完成人类首次抵达南极点的任务，比斯科特一行早了约五周；沿途营地的照片多由队员拍摄，记录了雪屋、狗拉雪橇与补给线。这类影像在当时多用于向公众展示远征的细节，后多被冲洗成明信片或印入书籍。国会图书馆把这张照片收进摄影与版画部门，是它作为公共档案被保存的痕迹。看这张照片先找营地的布局与雪屋的形态，再看狗与雪橇的位置——阿蒙森的远征以狗拉雪橇与滑雪战术著称，这套后勤系统正是他取胜的关键。
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Amundsen's expedition at the South Pol](https://photo20c.chenhua.net/photos/1910s/auto-04df624b-a004d621.jpg)

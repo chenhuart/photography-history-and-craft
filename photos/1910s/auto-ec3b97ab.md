@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T09:34:02'
   raw_license: Public domain
   credit: 'Titanic_in_Southampton.jpg : unknown derivative work: César'
-  description: 'Titanic in Southampton (cropped) | Titanic at the docks of Southampton.
-    | This file was derived from: Titanic in Southampton.jpg : | 1912-04-10'
+  description: 'Titanic in Southampton (cropped) | Titanic at the docks of Southampton. | This file was derived
+    from: Titanic in Southampton.jpg : | 1912-04-10'
   date_original: '1912'
   source_ref: File:Titanic in Southampton (cropped).jpg
   file_or_record: File:Titanic in Southampton (cropped).jpg
@@ -69,12 +69,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 1e90287d1b6e1d3b4b221fd786ed9e112c0d8223c0f0d12cb57c2dc2a583ea01
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1912 年 4 月 10 日的纪实照片：南安普敦码头边的泰坦尼克号（裁切版本）。记录未署作者，经维基共享资源开放，公有领域；源站著录：此文件由更宽的原始版本裁切而来。
-  
+note: '一张 1912 年 4 月 10 日的纪实照片：南安普敦码头边的泰坦尼克号（裁切版本）。记录未署作者，经维基共享资源开放，公有领域；源站著录：此文件由更宽的原始版本裁切而来。
+
+
   裁切版的存在说明原始影像在流传中被反复编辑——为适应版面、构图或主题，图像的边缘被不断收拢。这张泰坦尼克号的裁切照片把视线集中于船体本身，码头环境的细节被部分移除，是一种典型的图像再利用：每次裁切都是对原图叙事的一次重写。
-  
-  来源为维基共享资源，公有领域。看这张照片先注意裁切边缘：船体与画框的关系被重新安排，原图中码头与人群的上下文被削弱——裁切改变的不只是画面，还有观看的焦点与叙事的指向；对比原始宽幅版，体会裁切如何把一艘船变成孤立的主体。
+
+
+  来源为维基共享资源，公有领域。看这张照片先注意裁切边缘：船体与画框的关系被重新安排，原图中码头与人群的上下文被削弱——裁切改变的不只是画面，还有观看的焦点与叙事的指向；对比原始宽幅版，体会裁切如何把一艘船变成孤立的主体。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Titanic in Southampton (cropped)](https://photo20c.chenhua.net/photos/1910s/auto-ec3b97ab-1e90287d.jpg)

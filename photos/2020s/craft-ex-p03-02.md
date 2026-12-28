@@ -36,14 +36,15 @@ license_snapshot:
   fetched_at: '2026-12-11T22:42:16'
   raw_license: CC BY-SA 4.0
   credit: Own work
-  description: This close-up photograph captures three delicate white flowers—likely from the same plant—with five pristine petals each and subtle yellow centers.
+  description: This close-up photograph captures three delicate white flowers—likely from the same plant—with five
+    pristine petals each and subtle yellow centers.
   date_original: '2025-12-01 10:36:04'
-  source_ref: 'File:Tranquil White Blossoms in Soft Focus.jpg'
-  file_or_record: 'File:Tranquil White Blossoms in Soft Focus.jpg'
+  source_ref: File:Tranquil White Blossoms in Soft Focus.jpg
+  file_or_record: File:Tranquil White Blossoms in Soft Focus.jpg
 evidence:
   claim: 2025 柔焦中的白花
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:Tranquil White Blossoms in Soft Focus.jpg'
+  catalog_id: File:Tranquil White Blossoms in Soft Focus.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Tranquil_White_Blossoms_in_Soft_Focus.jpg
   checked_at: '2026-12-11'
   status: 已核对源站著录
@@ -59,11 +60,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Tranquil_White_Blossoms_in_Soft_Focus.jpg/1920px-Tranquil_White_Blossoms_in_Soft_Focus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/43/Tranquil_White_Blossoms_in_Soft_Focus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2025 年 12 月 1 日上午拍摄的柔焦花卉照片：柔焦里的白色花簇，Derk29 摄，CC BY-SA 4.0 授权；源站题名即「柔焦中的白色花朵」。
+note: '一张 2025 年 12 月 1 日上午拍摄的柔焦花卉照片：柔焦里的白色花簇，Derk29 摄，CC BY-SA 4.0 授权；源站题名即「柔焦中的白色花朵」。
+
   原注的读法是「虚化是选择不是失败」：同一支镜头收小光圈，这些花会全部站直。大光圈浅景深让主体锐利、焦平面之外全部溶解；柔焦是选择不是失败——这张全柔焦的白色花簇，正是「选择虚化」的极端样本：没有清晰主体，整帧都是氛围。景深控制练习的另一面就在这里：什么时候收小光圈，什么时候放开。
+
   这张全柔焦的白色花簇，正是「选择虚化」的极端样本：没有清晰主体，整帧都是氛围——景深控制练习的另一面就在这里：什么时候收小光圈，什么时候放开。
-  看这张照片先找「虚化」的意图：整帧没有一处锐利——这是故意的选择，不是失手；同一支镜头收小光圈，花会全部站直。
+
+  看这张照片先找「虚化」的意图：整帧没有一处锐利——这是故意的选择，不是失手；同一支镜头收小光圈，花会全部站直。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

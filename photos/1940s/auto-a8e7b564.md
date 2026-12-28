@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Corn Shipment) - (Corn Feed Imported Under the Marshall Plan - DPLA - 2256fac5e306cf09debe9667ce457298"
-title_original: "Corn Shipment) - (Corn Feed Imported U"
+title: Corn Shipment) - (Corn Feed Imported Under the Marshall Plan - DPLA - 2256fac5e306cf09debe9667ce457298
+title_original: Corn Shipment) - (Corn Feed Imported U
 title_note: 按源站题名补全
 year: 1948
 date_label: '1948'
@@ -39,22 +39,17 @@ license_snapshot:
   fetched_at: '2026-11-08T22:15:16'
   raw_license: Public domain
   credit: Department of State. Agency for International Development. 1961-10/1/1979
-  description: 'Corn Shipment] - [Corn Feed Imported Under the Marshall Plan | This
-    file was contributed to Wikimedia Commons by National Archives and Records Administration
-    as part of a cooperation project. The donation was facilitated by the Digital
-    Public Library of America , via its partner Digital Public Library of America
-    . Record in source catalog DPLA identifier: 2256fac5e306cf09debe9667ce457298 National
-    Archives Identifier: 19973979 | 1948-01-01/1967-12-31'
+  description: 'Corn Shipment] - [Corn Feed Imported Under the Marshall Plan | This file was contributed to Wikimedia
+    Commons by National Archives and Records Administration as part of a cooperation project. The donation was facilitated
+    by the Digital Public Library of America , via its partner Digital Public Library of America . Record in source
+    catalog DPLA identifier: 2256fac5e306cf09debe9667ce457298 National Archives Identifier: 19973979 | 1948-01-01/1967-12-31'
   date_original: '1948'
-  source_ref: File:Corn Shipment) - (Corn Feed Imported Under the Marshall Plan -
-    DPLA - 2256fac5e306cf09debe9667ce457298.jpg
-  file_or_record: File:Corn Shipment) - (Corn Feed Imported Under the Marshall Plan
-    - DPLA - 2256fac5e306cf09debe9667ce457298.jpg
+  source_ref: File:Corn Shipment) - (Corn Feed Imported Under the Marshall Plan - DPLA - 2256fac5e306cf09debe9667ce457298.jpg
+  file_or_record: File:Corn Shipment) - (Corn Feed Imported Under the Marshall Plan - DPLA - 2256fac5e306cf09debe9667ce457298.jpg
 evidence:
   claim: 1948 《Corn Shipment) - (Corn Feed Imported U》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Corn Shipment) - (Corn Feed Imported Under the Marshall Plan -
-    DPLA - 2256fac5e306cf09debe9667ce457298.jpg
+  catalog_id: File:Corn Shipment) - (Corn Feed Imported Under the Marshall Plan - DPLA - 2256fac5e306cf09debe9667ce457298.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Corn_Shipment)_-_(Corn_Feed_Imported_Under_the_Marshall_Plan_-_DPLA_-_2256fac5e306cf09debe9667ce457298.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -78,12 +73,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 430e6a7ac08882afcdc9deabf879113a8dcc4b06b6dcda4ba0785204e1822472
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1948 年的纪实照片：马歇尔计划下的玉米饲料进口——美国玉米作为援助物资运抵欧洲。记录署名美国国务院，影像由美国国家档案馆转出（经数字公共图书馆 DPLA 合作项目数字化），经维基共享资源开放，公有领域。
-  
-  1948 年的欧洲面临严重的粮食与饲料短缺：牲畜缺料意味着肉类与奶制品短缺，直接威胁民生；马歇尔计划把粮食与饲料列为援助重点，美国的玉米、小麦以贷款与赠予方式输入欧洲。这批照片出自国务院公共影像档案，记录的是援助链上最基础的一环—— 饲料的抵达，就是民生恢复的起点——人先吃饭，牲畜先吃料，一船粮就是一个冬天。
-  
-  看这张照片先看玉米与装卸场面：袋装粮料的堆积、码头的作业——一船玉米的重量，就是一个冬天的口粮。
+note: '一张 1948 年的纪实照片：马歇尔计划下的玉米饲料进口——美国玉米作为援助物资运抵欧洲。记录署名美国国务院，影像由美国国家档案馆转出（经数字公共图书馆 DPLA 合作项目数字化），经维基共享资源开放，公有领域。
+
+
+  1948 年的欧洲面临严重的粮食与饲料短缺：牲畜缺料意味着肉类与奶制品短缺，直接威胁民生；马歇尔计划把粮食与饲料列为援助重点，美国的玉米、小麦以贷款与赠予方式输入欧洲。这批照片出自国务院公共影像档案，记录的是援助链上最基础的一环——
+  饲料的抵达，就是民生恢复的起点——人先吃饭，牲畜先吃料，一船粮就是一个冬天。
+
+
+  看这张照片先看玉米与装卸场面：袋装粮料的堆积、码头的作业——一船玉米的重量，就是一个冬天的口粮。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Corn Shipment) - (Corn Feed Imported U](https://photo20c.chenhua.net/photos/1940s/auto-a8e7b564-430e6a7a.jpg)

@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Harriet Bosse Strindberg To Damascus 1900"
-title_original: "Harriet Bosse Strindberg To Damascus 1"
+title: Harriet Bosse Strindberg To Damascus 1900
+title_original: Harriet Bosse Strindberg To Damascus 1
 title_note: 按源站题名补全
 year: 1900
 date_label: '1900'
@@ -39,10 +39,9 @@ license_snapshot:
   fetched_at: '2026-11-09T07:26:16'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Harriet Bosse Strindberg To Damascus 1900 | Photograph of the actress
-    Harriet Bosse as the Lady in the première of August Strindberg's To Damascus at
-    the Royal Dramatic Theatre in Stockholm in 1900. | Scanned from Michael Meyer,
-    Strindberg | Created and published in 1900.
+  description: Harriet Bosse Strindberg To Damascus 1900 | Photograph of the actress Harriet Bosse as the Lady in
+    the première of August Strindberg's To Damascus at the Royal Dramatic Theatre in Stockholm in 1900. | Scanned
+    from Michael Meyer, Strindberg | Created and published in 1900.
   date_original: '1900'
   source_ref: File:Harriet Bosse Strindberg To Damascus 1900.jpg
   file_or_record: File:Harriet Bosse Strindberg To Damascus 1900.jpg
@@ -73,10 +72,14 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: d7033d620962cb33d04f23959cb15afcdb3c0eca72d2ae3f726221707878b47c
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1900 年的纪实照片：演员 Harriet Bosse 在斯特林堡戏剧《到大马士革去》（To Damascus）中的舞台照。记录署名作者不详，图片扫描自 Michael Meyer 的 Strindberg 传记，1900 年创作并出版，经维基共享资源开放，公有领域。
-  
-  源站著录交代了场景：Bosse 饰演剧中的「 Lady 」，摄于 1900 年斯德哥尔摩皇家剧院的首演。Harriet Bosse 与 Strindberg 后来结为夫妻，这张照片记录的是她艺术生涯的起点。舞台照是戏剧史的基础材料：演员的妆造、姿态与布景都在一帧里。看这张照片先注意人物的姿态与服饰，再想《到大马士革去》的首演背景——斯特林堡晚期戏剧的首演现场。《到大马士革去》是 Strindberg 晚期的表现主义先声之作，首演时并未引起轰动。这张舞台照因此有了双重价值：它记录了一位女演员的起点，也记录了一部后来被重估的戏剧的首演现场。舞台照的形制在 1900 年前后趋于成熟：正面或四分之三侧面的姿态、戏服细节与剧场布景的暗示，都服务于让观众辨认角色。这张照片的价值正在于它记录了首演现场的一个确定瞬间。
+note: '一张 1900 年的纪实照片：演员 Harriet Bosse 在斯特林堡戏剧《到大马士革去》（To Damascus）中的舞台照。记录署名作者不详，图片扫描自 Michael Meyer 的 Strindberg
+  传记，1900 年创作并出版，经维基共享资源开放，公有领域。
+
+
+  源站著录交代了场景：Bosse 饰演剧中的「 Lady 」，摄于 1900 年斯德哥尔摩皇家剧院的首演。Harriet Bosse 与 Strindberg 后来结为夫妻，这张照片记录的是她艺术生涯的起点。舞台照是戏剧史的基础材料：演员的妆造、姿态与布景都在一帧里。看这张照片先注意人物的姿态与服饰，再想《到大马士革去》的首演背景——斯特林堡晚期戏剧的首演现场。《到大马士革去》是
+  Strindberg 晚期的表现主义先声之作，首演时并未引起轰动。这张舞台照因此有了双重价值：它记录了一位女演员的起点，也记录了一部后来被重估的戏剧的首演现场。舞台照的形制在 1900 年前后趋于成熟：正面或四分之三侧面的姿态、戏服细节与剧场布景的暗示，都服务于让观众辨认角色。这张照片的价值正在于它记录了首演现场的一个确定瞬间。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Harriet Bosse Strindberg To Damascus 1](https://photo20c.chenhua.net/photos/1900s/auto-bbc51d71-d7033d62.jpg)

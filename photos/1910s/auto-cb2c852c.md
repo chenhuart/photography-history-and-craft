@@ -37,8 +37,7 @@ license_snapshot:
   fetched_at: '2026-11-09T10:21:59'
   raw_license: Public domain
   credit: Auckland Weekly News
-  description: PStatue of Nurse Edith Cavell, 1918 | Statue of Nurse Edith Cavell
-    | https://kura.aucklandlibraries.govt.nz/digital/collection/photos/id/234083/rec/1
+  description: PStatue of Nurse Edith Cavell, 1918 | Statue of Nurse Edith Cavell | https://kura.aucklandlibraries.govt.nz/digital/collection/photos/id/234083/rec/1
     | 1918-03-14
   date_original: '1918'
   source_ref: File:PStatue of Nurse Edith Cavell, 1918.jpg
@@ -70,12 +69,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 1784589e8f50c0040b0e12237b3cfa6d659b6b46f94b9018876a0a81df95e05e
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1918 年 3 月 14 日的新闻照片：护士伊迪丝·卡维尔（Edith Cavell）纪念雕像。记录出自奥克兰《Weekly News》，藏奥克兰图书馆数位收藏（编号 234083），经维基共享资源开放，公有领域。
-  
+note: '一张 1918 年 3 月 14 日的新闻照片：护士伊迪丝·卡维尔（Edith Cavell）纪念雕像。记录出自奥克兰《Weekly News》，藏奥克兰图书馆数位收藏（编号 234083），经维基共享资源开放，公有领域。
+
+
   卡维尔是比利时护士，一战期间因协助协约国士兵逃亡被德军处决（1915 年 10 月），其遇害成为协约国宣传的重要事件；纪念雕像在 1918 年前后于多地设立，新西兰的这张照片记录了雕像场景——一位护士的名字被铸入青铜，成为战争道德叙事的公共符号，也是协约国宣传机器的一部分。
-  
-  来源为奥克兰图书馆数位收藏，公有领域。看这张照片先注意雕像的基座铭文与人物的站姿：纪念性雕塑的语法在这里一目了然——基座的高度、人物的衣褶与视线方向，都在说『这是一位值得被记住的人』；照片作为新闻影像，记录的是雕像落成或瞻仰的场合。
+
+
+  来源为奥克兰图书馆数位收藏，公有领域。看这张照片先注意雕像的基座铭文与人物的站姿：纪念性雕塑的语法在这里一目了然——基座的高度、人物的衣褶与视线方向，都在说『这是一位值得被记住的人』；照片作为新闻影像，记录的是雕像落成或瞻仰的场合。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![PStatue of Nurse Edith Cavell, 1918](https://photo20c.chenhua.net/photos/1910s/auto-cb2c852c-1784589e.jpg)

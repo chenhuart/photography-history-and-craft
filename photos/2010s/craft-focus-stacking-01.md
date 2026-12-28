@@ -38,12 +38,12 @@ license_snapshot:
   credit: Own work
   description: Aquilegia flower - 2018-07-25 composite of 29 images via focus stacking.
   date_original: '2018-07-25 12:30:28'
-  source_ref: 'File:Aquilegia vulgaris - 2018-07-25 composite of 23 images via focus stacking.jpg'
-  file_or_record: 'File:Aquilegia vulgaris - 2018-07-25 composite of 23 images via focus stacking.jpg'
+  source_ref: File:Aquilegia vulgaris - 2018-07-25 composite of 23 images via focus stacking.jpg
+  file_or_record: File:Aquilegia vulgaris - 2018-07-25 composite of 23 images via focus stacking.jpg
 evidence:
   claim: 2018 耧斗菜 23 帧焦点堆栈
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:Aquilegia vulgaris - 2018-07-25 composite of 23 images via focus stacking.jpg'
+  catalog_id: File:Aquilegia vulgaris - 2018-07-25 composite of 23 images via focus stacking.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Aquilegia_vulgaris_-_2018-07-25_composite_of_23_images_via_focus_stacking.jpg
   checked_at: '2026-12-11'
   status: 已核对源站著录
@@ -59,12 +59,17 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Aquilegia_vulgaris_-_2018-07-25_composite_of_23_images_via_focus_stacking.jpg/1920px-Aquilegia_vulgaris_-_2018-07-25_composite_of_23_images_via_focus_stacking.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/ab/Aquilegia_vulgaris_-_2018-07-25_composite_of_23_images_via_focus_stacking.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2018 年 7 月 25 日合成的耧斗菜照片：23 帧焦点堆栈（focus stacking）合成，Franz van Duns 摄，CC BY-SA 4.0 授权；源站题名注明「23 张图片经焦点堆栈合成」。
+note: '一张 2018 年 7 月 25 日合成的耧斗菜照片：23 帧焦点堆栈（focus stacking）合成，Franz van Duns 摄，CC BY-SA 4.0 授权；源站题名注明「23 张图片经焦点堆栈合成」。
+
   原注的定位是微距景深的唯一解法：从花苞到枯荚全程清晰——微距摄影里单张最大光圈也换不来的全景深，靠的是逐层清晰、后期合成。植物从花苞到枯荚横跨很大纵深，单张拍摄无论收多小光圈，总有一段脱焦；堆栈拍 23 张不同焦点的照片，每一层都对上焦再合并，才能得到全程清晰。
+
   这是微距摄影的标准后期工艺，也是「多帧合成」最日常的用途。
+
   堆栈拍 23 张不同焦点的照片，每一层都对上焦再合并，才能得到全程清晰——微距摄影里单张最大光圈也换不来的全景深，靠的是逐层清晰、后期合成。
-  看这张样张先找全景深：从花苞到枯荚每一层都清晰——单张做不到，堆栈做得到，这就是多帧合成的意义。
+
+  看这张样张先找全景深：从花苞到枯荚每一层都清晰——单张做不到，堆栈做得到，这就是多帧合成的意义。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

@@ -36,15 +36,12 @@ classification: heuristic（按检索词与题名推断，可校正）；reclass
 license_snapshot:
   fetched_at: '2026-11-09T11:28:40'
   raw_license: Public domain
-  credit: NASA. Photo taken by either Harrison Schmitt or Ron Evans (of the Apollo
-    17 crew).
-  description: 'The Blue Marble 4463x4163 | " The Blue Marble " is a famous photograph
-    of the Earth taken on December 7, 1972 by the crew of the Apollo 17 spacecraft
-    en route to the Moon at a distance of about 29,400 kilometres (18,300 mi). It
-    shows Africa , Antarctica , and the Arabian Peninsula . | This image or video
-    was catalogued by Lyndon B. Johnson Space Center of the United States National
-    Aeronautics and Space Administration (NASA) under Photo ID: AS17-148-22727 . |
-    1972-12-07'
+  credit: NASA. Photo taken by either Harrison Schmitt or Ron Evans (of the Apollo 17 crew).
+  description: 'The Blue Marble 4463x4163 | " The Blue Marble " is a famous photograph of the Earth taken on December
+    7, 1972 by the crew of the Apollo 17 spacecraft en route to the Moon at a distance of about 29,400 kilometres
+    (18,300 mi). It shows Africa , Antarctica , and the Arabian Peninsula . | This image or video was catalogued
+    by Lyndon B. Johnson Space Center of the United States National Aeronautics and Space Administration (NASA)
+    under Photo ID: AS17-148-22727 . | 1972-12-07'
   date_original: '1972'
   source_ref: File:The Blue Marble 4463x4163.jpg
   file_or_record: File:The Blue Marble 4463x4163.jpg
@@ -75,11 +72,17 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 66d024a987e85d4fa50b0923eabb6bf955aeb880c78b8a0ea5886ec1730fc12a
 image_processing: long-edge-1600-q82
-note: |-
-  一帧 1972 年 12 月的航天影像：著名的「蓝色弹珠」——1972 年 12 月 7 日阿波罗 17 号乘组在飞往月球的途中、距地球约 29,400 公里处拍摄的地球全貌，画面涵盖非洲、南极洲与阿拉伯半岛。编号 AS17-148-22727，NASA 作品，公有领域。
-  这是人类最后一次载人登月任务途中拍下的地球：当时飞船正驶向月球，摄影成了顺手的记录。此后几十年，再没有任务能从这个距离随手拍下完整的地球——这帧影像因此成了「地球肖像」的绝唱，也是环境运动时代被反复引用的图像。来源与拍摄者的具体归属在档案里有不同说法，记录按 NASA 著录保留。
+note: '一帧 1972 年 12 月的航天影像：著名的「蓝色弹珠」——1972 年 12 月 7 日阿波罗 17 号乘组在飞往月球的途中、距地球约 29,400 公里处拍摄的地球全貌，画面涵盖非洲、南极洲与阿拉伯半岛。编号
+  AS17-148-22727，NASA 作品，公有领域。
+
+  这是人类最后一次载人登月任务途中拍下的地球：当时飞船正驶向月球，摄影成了顺手的记录。此后几十年，再没有任务能从这个距离随手拍下完整的地球——这帧影像因此成了「地球肖像」的绝唱，也是环境运动时代被反复引用的图像。来源与拍摄者的具体归属在档案里有不同说法，记录按
+  NASA 著录保留。
+
   看这帧影像先找南极的白色弧边：那是这颗行星最安静也最远的一侧，在照片里第一次显得「可以一眼看完」。
-  补充：画面中蓝色球体居于中央，南极白色弧边在下，非洲轮廓清晰；帧编号 AS17-148-22727，出自 NASA 档案。
+
+  补充：画面中蓝色球体居于中央，南极白色弧边在下，非洲轮廓清晰；帧编号 AS17-148-22727，出自 NASA 档案。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![The Blue Marble 4463x4163](https://photo20c.chenhua.net/photos/1970s/auto-2c18eb8a-66d024a9.jpg)

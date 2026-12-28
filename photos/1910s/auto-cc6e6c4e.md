@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T10:13:09'
   raw_license: Public domain
   credit: Bain News Service, publisher
-  description: 'Astra Torres, Airship LCCN2014698570 | Title: Astra Torres, Airship
-    Abstract/medium: 1 negative : glass ; 5 x 7 in. or smaller. | Library of Congress
-    Catalog: https://lccn.loc.gov/2014698570 Image download: https://cdn.loc.gov/service/pnp/ggbain/18500/18534v.jpg
-    Original url: https://www.loc.gov/pictures/item/2014698570/ | 1910'
+  description: 'Astra Torres, Airship LCCN2014698570 | Title: Astra Torres, Airship Abstract/medium: 1 negative
+    : glass ; 5 x 7 in. or smaller. | Library of Congress Catalog: https://lccn.loc.gov/2014698570 Image download:
+    https://cdn.loc.gov/service/pnp/ggbain/18500/18534v.jpg Original url: https://www.loc.gov/pictures/item/2014698570/
+    | 1910'
   date_original: '1910'
   source_ref: File:Astra Torres, Airship LCCN2014698570.jpg
   file_or_record: File:Astra Torres, Airship LCCN2014698570.jpg
@@ -71,12 +71,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 65db7d0cf0c5d3bd39a8ea876c2f65d477effcf76d6e90a01064ceef47f23dba
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1910 年的新闻照片：Astra Torres 飞艇。记录署名 Bain News Service，藏美国国会图书馆，玻璃底片 5×7 英寸，公有领域。
-  
+note: '一张约 1910 年的新闻照片：Astra Torres 飞艇。记录署名 Bain News Service，藏美国国会图书馆，玻璃底片 5×7 英寸，公有领域。
+
+
   1910 年前后，飞艇与早期飞机同属『航空新奇事物』，贝因图片社为美国报纸供应大量飞行相关照片；Astra Torres 飞艇的影像属于这一新闻图像流——无论其具体来历与归属如何，它记录了公众对轻型航空器的好奇与媒体对飞行新闻的追逐：那个年代的每一艘新奇飞行器，都值得上照片。
-  
-  来源为美国国会图书馆贝因新闻社收藏，公有领域。看这张照片先注意飞艇的外形与地面人群的关系：艇身的长度与围观者的密度形成对比——1910 年的飞艇照片里，观众总是比机器更抢镜，因为『看飞艇』本身就是那个年代的城市娱乐；留意人群仰头的角度，那是奇观的观看姿势。
+
+
+  来源为美国国会图书馆贝因新闻社收藏，公有领域。看这张照片先注意飞艇的外形与地面人群的关系：艇身的长度与围观者的密度形成对比——1910 年的飞艇照片里，观众总是比机器更抢镜，因为『看飞艇』本身就是那个年代的城市娱乐；留意人群仰头的角度，那是奇观的观看姿势。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Astra Torres, Airship LCCN2014698570](https://photo20c.chenhua.net/photos/1910s/auto-cc6e6c4e-65db7d0c.jpg)

@@ -4,8 +4,7 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: Commercial Street, Canton (recto); Untitled (man being carried in sedan chair,
-  verso)
+title: Commercial Street, Canton (recto); Untitled (man being carried in sedan chair, verso)
 year: 1860
 date_label: c. 1860s & c. 1880s
 era: 19世纪
@@ -39,8 +38,7 @@ license_snapshot:
   raw_license: CC0
   asserted_by: 克利夫兰艺术博物馆
 evidence:
-  claim: c. 1860s & c. 1880s，Commercial Street, Canton (recto); Untitled (man being
-    carried in seda。
+  claim: c. 1860s & c. 1880s，Commercial Street, Canton (recto); Untitled (man being carried in seda。
   basis: 馆方开放数据著录（CC0）
   catalog_id: '2022.425'
   reference_url: https://www.clevelandart.org/art/2022.425
@@ -66,15 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: cd203bb791e2078b966a120c910705f745d26c61a521b58c83b9a72d957d9d6d
 image_processing: long-edge-1600-q82
-title_original: Commercial Street, Canton (recto); Untitled (man being carried in
-  seda…
+title_original: Commercial Street, Canton (recto); Untitled (man being carried in seda…
 title_note: 按 Cleveland 对象页补全
-note: |-
-  一帧约 1860 年代拍摄、背面另有一帧约 1880 年代影像的摄影作品：广州的商业街景；背面一帧为轿子抬人的场景。记录署名中国摄影家 Lai Fong（阿芳照相馆，约 1839–1890），现藏克利夫兰艺术博物馆（编号 2022.425），以 CC0 开放。
-  
+note: '一帧约 1860 年代拍摄、背面另有一帧约 1880 年代影像的摄影作品：广州的商业街景；背面一帧为轿子抬人的场景。记录署名中国摄影家 Lai Fong（阿芳照相馆，约 1839–1890），现藏克利夫兰艺术博物馆（编号
+  2022.425），以 CC0 开放。
+
+
   1860 年代的广州是通商口岸，街景影像多面向外国顾客与访华商人群体：临街商铺、幌子、行人与轿子是这类照片最常见的内容，背面加拍一帧是当时照片销售的常见做法。Lai Fong 即阿芳——十九世纪活跃于广州的中国摄影家之一，其作品是早期中国本土商业摄影的代表。这张照片的罕见处在于正反两面各存一个瞬间：正面是街道的日常，背面是轿中的人。
-  
-  看这张照片先找商铺招牌与行人的服饰：中外混处的痕迹、轿子的形制，都是读 1860 年代广州的具体入口。
+
+
+  看这张照片先找商铺招牌与行人的服饰：中外混处的痕迹、轿子的形制，都是读 1860 年代广州的具体入口。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Commercial Street, Canton (recto); Untitled (man being carried in sedan chair, verso)](https://photo19c.chenhua.net/photos/1860s/cle-c56cad85-cd203bb7.jpg)

@@ -37,10 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T10:07:32'
   raw_license: Public domain
   credit: International News Soundphoto
-  description: Flaming Hindenburg wreckage 1937 | Photo of the flaming wreckage of
-    the airship Hindenburg on the ground at Lakehurst, New Jersey, May 6, 1937. The
-    men in white hats seen at lower left appear to be sailors from the Navy operation
-    at Lakehurst. | eBay front back | 1937-05-07
+  description: Flaming Hindenburg wreckage 1937 | Photo of the flaming wreckage of the airship Hindenburg on the
+    ground at Lakehurst, New Jersey, May 6, 1937. The men in white hats seen at lower left appear to be sailors
+    from the Navy operation at Lakehurst. | eBay front back | 1937-05-07
   date_original: '1937'
   source_ref: File:Flaming Hindenburg wreckage 1937.jpg
   file_or_record: File:Flaming Hindenburg wreckage 1937.jpg
@@ -71,14 +70,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: f28bc071185f7501082bf4a2678ba12a6aea0ef8682930d054cbcac230062bbf
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1937 年 5 月 6 日（拍摄于 5 月 7 日归档）的新闻照片：兴登堡号燃烧的残骸。摄影出自 International News Soundphoto；源站著录：飞艇残骸在新泽西州莱克赫斯特地面燃烧，画面左下可见戴白帽的人员，疑似莱克赫斯特海军部队的水兵。影像经维基共享资源开放，公有领域。
-  
+note: '一张 1937 年 5 月 6 日（拍摄于 5 月 7 日归档）的新闻照片：兴登堡号燃烧的残骸。摄影出自 International News Soundphoto；源站著录：飞艇残骸在新泽西州莱克赫斯特地面燃烧，画面左下可见戴白帽的人员，疑似莱克赫斯特海军部队的水兵。影像经维基共享资源开放，公有领域。
+
+
   画面以燃烧的残骸为主体：地面火焰、残骸构件与戴白帽的人员构成场景；白帽人员的著录提供了现场人物线索——海军人员在场的细节，说明灾难响应的军事参与。
-  
+
+
   1937 年 5 月 6 日兴登堡号焚毁后，海军部队参与现场处置；International News Soundphoto 的图片社体系使这张照片进入全球报刊；与同批其他灾难题材照片互为版本，构成完整的影像记录。
-  
-  看这张照片先找戴白帽的人员——灾难现场的角色分布；一张照片里的火与人群，是飞艇时代终点的完整叙事。
+
+
+  看这张照片先找戴白帽的人员——灾难现场的角色分布；一张照片里的火与人群，是飞艇时代终点的完整叙事。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Flaming Hindenburg wreckage 1937](https://photo20c.chenhua.net/photos/1930s/auto-b3049cf6-f28bc071.jpg)

@@ -4,8 +4,7 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: Portrait of Billie Holiday and Mister, Downbeat, New York, N.Y., ca. Feb. 1947
-  (LOC, 5020400274, cropped)
+title: Portrait of Billie Holiday and Mister, Downbeat, New York, N.Y., ca. Feb. 1947 (LOC, 5020400274, cropped)
 year: 1947
 date_label: '1947'
 era: 20世纪
@@ -38,24 +37,22 @@ license_snapshot:
   fetched_at: '2026-11-09T09:23:23'
   raw_license: Public domain
   credit: William P. Gottlieb
-  description: 'Portrait of Billie Holiday and Mister, Downbeat, New York, N.Y., ca.
-    Feb. 1947 (LOC, 5020400274, cropped) | Gottlieb, William P., 1917-, photographer.
-    [Portrait of Billie Holiday and Mister, Downbeat, New York, N.Y., ca. Feb. 1947]
-    1 negative : b&w ; 2 1/4 x 2 1/4 in. Notes: Gottlieb Collection Assignment No.
-    268 Reference print available in Music Division, Library of Congress. Purchase
-    William P. Gottlieb Forms part of: William P. Gottlieb Collection (Library of
-    Congress). Subjects: Holiday, Billie, 1915-1959 Mister Women jazz musicians--1940-1950.
-    Jazz singers--1940-1950. Boxers (Dogs)--1940'
+  description: 'Portrait of Billie Holiday and Mister, Downbeat, New York, N.Y., ca. Feb. 1947 (LOC, 5020400274,
+    cropped) | Gottlieb, William P., 1917-, photographer. [Portrait of Billie Holiday and Mister, Downbeat, New
+    York, N.Y., ca. Feb. 1947] 1 negative : b&w ; 2 1/4 x 2 1/4 in. Notes: Gottlieb Collection Assignment No. 268
+    Reference print available in Music Division, Library of Congress. Purchase William P. Gottlieb Forms part of:
+    William P. Gottlieb Collection (Library of Congress). Subjects: Holiday, Billie, 1915-1959 Mister Women jazz
+    musicians--1940-1950. Jazz singers--1940-1950. Boxers (Dogs)--1940'
   date_original: '1947'
-  source_ref: File:Portrait of Billie Holiday and Mister, Downbeat, New York, N.Y.,
-    ca. Feb. 1947 (LOC, 5020400274, cropped).jpg
-  file_or_record: File:Portrait of Billie Holiday and Mister, Downbeat, New York,
-    N.Y., ca. Feb. 1947 (LOC, 5020400274, cropped).jpg
+  source_ref: File:Portrait of Billie Holiday and Mister, Downbeat, New York, N.Y., ca. Feb. 1947 (LOC, 5020400274,
+    cropped).jpg
+  file_or_record: File:Portrait of Billie Holiday and Mister, Downbeat, New York, N.Y., ca. Feb. 1947 (LOC, 5020400274,
+    cropped).jpg
 evidence:
   claim: 1947 《Portrait of Billie Holiday and Mister,》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Portrait of Billie Holiday and Mister, Downbeat, New York, N.Y.,
-    ca. Feb. 1947 (LOC, 5020400274, cropped).jpg
+  catalog_id: File:Portrait of Billie Holiday and Mister, Downbeat, New York, N.Y., ca. Feb. 1947 (LOC, 5020400274,
+    cropped).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Portrait_of_Billie_Holiday_and_Mister,_Downbeat,_New_York,_N.Y.,_ca._Feb._1947_(LOC,_5020400274,_cropped).jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -81,12 +78,17 @@ image_original_sha256: 6791d57208b6f67bcc99c1b2c7670d82db72f3e4cfee28025e92c860b
 image_processing: long-edge-1600-q82
 title_original: Portrait of Billie Holiday and Mister,
 title_note: 按源站描述补全题名
-note: |-
-  一张约 1947 年 2 月的爵士乐肖像照：歌手比莉·霍利迪（Billie Holiday）与一位「先生」（Mister）在纽约 Downbeat 俱乐部的合影。记录署名为国会图书馆藏，属威廉·P·戈特利布（William P. Gottlieb）爵士摄影集，底片为黑白、规格 2¼×2¼ 英寸，经维基共享资源开放，公有领域。
-  
-  比莉·霍利迪是 1940 年代最具影响力的美国歌手之一，Downbeat 是纽约她的常驻演出场所之一；戈特利布的俱乐部肖像系列把舞台上的瞬间定格为档案，这批底片后来成为爵士乐视觉史的核心收藏。裁切版本的画面更集中于人物本身，把俱乐部的背景压缩到最少——一张 1947 年的霍利迪，就是战后爵士黄金年代的一张脸。
-  
-  看这张肖像先看人物的姿态与眼神：霍利迪的神情、画面裁切后的构图——爵士歌手肖像的魔力，全在她的表情里——那是 1947 年的霍利迪，也是爵士史的定格。
+note: '一张约 1947 年 2 月的爵士乐肖像照：歌手比莉·霍利迪（Billie Holiday）与一位「先生」（Mister）在纽约 Downbeat 俱乐部的合影。记录署名为国会图书馆藏，属威廉·P·戈特利布（William
+  P. Gottlieb）爵士摄影集，底片为黑白、规格 2¼×2¼ 英寸，经维基共享资源开放，公有领域。
+
+
+  比莉·霍利迪是 1940 年代最具影响力的美国歌手之一，Downbeat 是纽约她的常驻演出场所之一；戈特利布的俱乐部肖像系列把舞台上的瞬间定格为档案，这批底片后来成为爵士乐视觉史的核心收藏。裁切版本的画面更集中于人物本身，把俱乐部的背景压缩到最少——一张
+  1947 年的霍利迪，就是战后爵士黄金年代的一张脸。
+
+
+  看这张肖像先看人物的姿态与眼神：霍利迪的神情、画面裁切后的构图——爵士歌手肖像的魔力，全在她的表情里——那是 1947 年的霍利迪，也是爵士史的定格。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Portrait of Billie Holiday and Mister, Downbeat, New York, N.Y., ca. Feb. 1947 (LOC, 5020400274, cropped)](https://photo20c.chenhua.net/photos/1940s/auto-5cac422d-6791d572.jpg)

@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Life of a Marshall plan Secretary in Paris - DPLA - 6a90c6144687164ee7d970e82411d00c"
-title_original: "Life of a Marshall plan Secretary in P"
+title: Life of a Marshall plan Secretary in Paris - DPLA - 6a90c6144687164ee7d970e82411d00c
+title_original: Life of a Marshall plan Secretary in P
 title_note: 按源站题名补全
 year: 1948
 date_label: '1948'
@@ -39,12 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T09:58:18'
   raw_license: Public domain
   credit: Department of State. Agency for International Development. 1961-10/1/1979
-  description: 'Life of a Marshall plan Secretary in Paris | This file was contributed
-    to Wikimedia Commons by National Archives and Records Administration as part of
-    a cooperation project. The donation was facilitated by the Digital Public Library
-    of America , via its partner Digital Public Library of America . Record in source
-    catalog DPLA identifier: 6a90c6144687164ee7d970e82411d00c National Archives Identifier:
-    19995617 | 1948-01-01/1967-12-31'
+  description: 'Life of a Marshall plan Secretary in Paris | This file was contributed to Wikimedia Commons by National
+    Archives and Records Administration as part of a cooperation project. The donation was facilitated by the Digital
+    Public Library of America , via its partner Digital Public Library of America . Record in source catalog DPLA
+    identifier: 6a90c6144687164ee7d970e82411d00c National Archives Identifier: 19995617 | 1948-01-01/1967-12-31'
   date_original: '1948'
   source_ref: File:Life of a Marshall plan Secretary in Paris - DPLA - 6a90c6144687164ee7d970e82411d00c.jpg
   file_or_record: File:Life of a Marshall plan Secretary in Paris - DPLA - 6a90c6144687164ee7d970e82411d00c.jpg
@@ -75,12 +73,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: f11d6863577c756144a8647faa6e5405c48e4b565ffd79590b97ad63807dad41
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1948 年的纪实照片：巴黎一位马歇尔计划秘书的生活场景。记录署名美国国务院，影像由美国国家档案馆转出（经数字公共图书馆 DPLA 合作项目数字化），经维基共享资源开放，公有领域。
-  
+note: '一张 1948 年的纪实照片：巴黎一位马歇尔计划秘书的生活场景。记录署名美国国务院，影像由美国国家档案馆转出（经数字公共图书馆 DPLA 合作项目数字化），经维基共享资源开放，公有领域。
+
+
   1948 年的巴黎是马歇尔计划驻欧办公的枢纽城市之一：援助分配、物资协调与对法沟通都在此进行，「秘书」是机构里的文职角色，承担文书、联络与翻译等职能。这批照片出自国务院公共影像档案，拍摄对象是援助体系里的普通职员——办公室的日常、巴黎的街景，把经济计划还原为具体的人的工作与生活。
-  
-  看这张照片先找办公与生活的细节：案头的文件、窗外的巴黎——经济援助的运转，靠的是秘书桌上的纸页——计划再大，也要一页一页地办——秘书的纸堆是计划的底座——每一份文书都是援助的经手痕迹。
+
+
+  看这张照片先找办公与生活的细节：案头的文件、窗外的巴黎——经济援助的运转，靠的是秘书桌上的纸页——计划再大，也要一页一页地办——秘书的纸堆是计划的底座——每一份文书都是援助的经手痕迹。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Life of a Marshall plan Secretary in P](https://photo20c.chenhua.net/photos/1940s/auto-c6d048a8-f11d6863.jpg)

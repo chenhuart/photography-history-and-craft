@@ -37,24 +37,19 @@ license_snapshot:
   fetched_at: '2026-11-09T07:30:44'
   raw_license: Public domain
   credit: File URL IIIF manifest Catalog record
-  description: Stevens Blacksmith Shop, Grand Rapids, Ohio (approximately 1900) -
-    DPLA - aa32d418c7bcecb3896536232a5e6c86 | A horse if being shoed at the Stevens
-    Blacksmith Shop. The blacksmith, wearing a dark shirt, lighter colored trousers,
-    and an apron, is working on the horses left hind hoof. He is holding the horse's
-    hoof in his left hand and a blacksmith's tool in his right hand. A second man,
-    dressed in dark clothes and a hat, is standing at the horse's head and holding
-    its reins. The men and horse are standing in front of the blacksmith shop's open
-    door. The shop is a wooden building with a multipane
+  description: Stevens Blacksmith Shop, Grand Rapids, Ohio (approximately 1900) - DPLA - aa32d418c7bcecb3896536232a5e6c86
+    | A horse if being shoed at the Stevens Blacksmith Shop. The blacksmith, wearing a dark shirt, lighter colored
+    trousers, and an apron, is working on the horses left hind hoof. He is holding the horse's hoof in his left
+    hand and a blacksmith's tool in his right hand. A second man, dressed in dark clothes and a hat, is standing
+    at the horse's head and holding its reins. The men and horse are standing in front of the blacksmith shop's
+    open door. The shop is a wooden building with a multipane
   date_original: '1900'
-  source_ref: File:Stevens Blacksmith Shop, Grand Rapids, Ohio (approximately 1900)
-    - DPLA - aa32d418c7bcecb3896536232a5e6c86.jpg
-  file_or_record: File:Stevens Blacksmith Shop, Grand Rapids, Ohio (approximately
-    1900) - DPLA - aa32d418c7bcecb3896536232a5e6c86.jpg
+  source_ref: File:Stevens Blacksmith Shop, Grand Rapids, Ohio (approximately 1900) - DPLA - aa32d418c7bcecb3896536232a5e6c86.jpg
+  file_or_record: File:Stevens Blacksmith Shop, Grand Rapids, Ohio (approximately 1900) - DPLA - aa32d418c7bcecb3896536232a5e6c86.jpg
 evidence:
   claim: 1900 《Stevens Blacksmith Shop, Grand Rapids,》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Stevens Blacksmith Shop, Grand Rapids, Ohio (approximately 1900)
-    - DPLA - aa32d418c7bcecb3896536232a5e6c86.jpg
+  catalog_id: File:Stevens Blacksmith Shop, Grand Rapids, Ohio (approximately 1900) - DPLA - aa32d418c7bcecb3896536232a5e6c86.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Stevens_Blacksmith_Shop,_Grand_Rapids,_Ohio_(approximately_1900)_-_DPLA_-_aa32d418c7bcecb3896536232a5e6c86.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -80,14 +75,18 @@ image_original_sha256: 8963c215603bc4182affd5b52d9b2acfe44d068f8b89485280f2db4bf
 image_processing: long-edge-1600-q82
 title_original: Stevens Blacksmith Shop, Grand Rapids,
 title_note: 按源站描述补全题名
-note: |-
-  一张约 1900 年的纪实照片：俄亥俄州大急流城（Grand Rapids）的史蒂文斯铁匠铺（Stevens Blacksmith Shop），出自数字公共图书馆（DPLA）联合目录，编号 aa32d418c7bcecb3896536232a5e6c86，作者不详，经维基共享资源开放，公有领域。源站著录描述：一匹马正在被钉蹄铁，铁匠穿着深色衬衫、浅色裤子与围裙，左手握的马蹄、右手持铁匠工具；另一名穿深色衣服的男子在旁。
-  
+note: '一张约 1900 年的纪实照片：俄亥俄州大急流城（Grand Rapids）的史蒂文斯铁匠铺（Stevens Blacksmith Shop），出自数字公共图书馆（DPLA）联合目录，编号 aa32d418c7bcecb3896536232a5e6c86，作者不详，经维基共享资源开放，公有领域。源站著录描述：一匹马正在被钉蹄铁，铁匠穿着深色衬衫、浅色裤子与围裙，左手握的马蹄、右手持铁匠工具；另一名穿深色衣服的男子在旁。
+
+
   铁匠铺是前工业时代乡镇的标配：钉蹄、修农具、制马蹄铁，铁匠服务于农业运输的全部需求。这张照片记录了钉蹄作业的完整过程——源站著录对铁匠动作的描述（握蹄、持工具）细致到可视为作业手册，说明照片拍摄时带有记录工艺的目的。大急流城在十九世纪末是密歇根州的工业城市，铁匠铺照片因此也是城市手工业史的档案。
-  
+
+
   DPLA 的收藏来自各地图书馆与档案馆的数字化。公有领域意味着可自由研究。
-  
-  看这张照片先找铁匠的手部动作与马的状态，再想一个细节：照片里没有人看镜头——这才是真正的作业现场，不是摆拍的手艺展示。
+
+
+  看这张照片先找铁匠的手部动作与马的状态，再想一个细节：照片里没有人看镜头——这才是真正的作业现场，不是摆拍的手艺展示。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Stevens Blacksmith Shop, Grand Rapids, Ohio (approximately 1900) - DPLA - aa32d418c7bcecb3896536232a5e6c86](https://photo20c.chenhua.net/photos/1900s/auto-9e10c4c7-8963c215.jpg)

@@ -37,7 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T12:20:35'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: A special coach of Taiwan, China Railway 1910 | ​中国台湾铁路特别客车。 | 中国台湾地区总督府交通局铁道部.《中国台湾铁路史》下卷. 東京：近藤商店活版部. 1910. | 1910-09
+  description: A special coach of Taiwan, China Railway 1910 | ​中国台湾铁路特别客车。 | 中国台湾地区总督府交通局铁道部.《中国台湾铁路史》下卷. 東京：近藤商店活版部.
+    1910. | 1910-09
   date_original: '1910'
   source_ref: File:A special coach of Taiwan, China Railway 1910.jpg
   file_or_record: File:A special coach of Taiwan, China Railway 1910.jpg
@@ -68,12 +69,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: f0a825bad60655343a19696b31591d0cd7bc31deeaaf3395c4d5466c2bb27e69
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1910 年 9 月的纪实照片：中国铁路的特别客车。记录未署作者，出自中国台湾地区总督府交通局铁道部《中国铁路史》下卷（东京：近藤商店活版部，1910 年），经维基共享资源开放，公有领域。
-  
+note: '一张约 1910 年 9 月的纪实照片：中国铁路的特别客车。记录未署作者，出自中国台湾地区总督府交通局铁道部《中国铁路史》下卷（东京：近藤商店活版部，1910 年），经维基共享资源开放，公有领域。
+
+
   1910 年前后，中国台湾地区铁路在总督府铁道部管理下持续扩展，特别客车（special coach）为临时加挂或专列车辆，常用于要员出行与特殊运输；这张照片出自官方铁道史出版物，是日治初期铁路建设的图像档案之一：官方出版物的插图功能就是为工程成就留存证据。
-  
-  来源为维基共享资源，公有领域。看这张照片先注意客车车厢的形制与车站环境：车窗、包厢与站台设施的细节，能反映 1910 年代铁路客运的标准配置——照片拍下的是一节车厢，也是铁路作为现代基础设施的早期样貌；注意车厢的装饰等级，那是特别客车的身份标识。
+
+
+  来源为维基共享资源，公有领域。看这张照片先注意客车车厢的形制与车站环境：车窗、包厢与站台设施的细节，能反映 1910 年代铁路客运的标准配置——照片拍下的是一节车厢，也是铁路作为现代基础设施的早期样貌；注意车厢的装饰等级，那是特别客车的身份标识。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

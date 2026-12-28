@@ -64,12 +64,16 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 639686cd5de4e7ad3f6415307b1ae4cbec489dbd95792464b53b32c13e886213
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1854 年的照片：题名「耶路撒冷阿拉伯街区街道」（Street in the Arab Quarter, Jerusalem），画面主体是耶路撒冷阿拉伯区的一条街道。记录署名奥古斯特·萨尔茨曼（Auguste Salzmann，1824–1872），法国摄影师，现藏克利夫兰艺术博物馆，编号 1990.120，CC0 开放。
-  
+note: '一张 1854 年的照片：题名「耶路撒冷阿拉伯街区街道」（Street in the Arab Quarter, Jerusalem），画面主体是耶路撒冷阿拉伯区的一条街道。记录署名奥古斯特·萨尔茨曼（Auguste
+  Salzmann，1824–1872），法国摄影师，现藏克利夫兰艺术博物馆，编号 1990.120，CC0 开放。
+
+
   1854 年前后，萨尔茨曼作为法国官方考察队成员在圣地系统拍摄，是耶路撒冷摄影史的开创者之一。他的镜头既对准石材与遗迹，也对准日常生活：阿拉伯区的街道、市场与居民构成「活的古城」——与冷峻的遗迹形成互补。19 世纪中叶的耶路撒冷是奥斯曼城市，宗教圣地与市井生活共处一城，欧洲观察者带着「东方学」的滤镜取景，但也留下了难以替代的市井记录。湿版时代户外曝光以秒计，行人反而成了「静止的流」，这张街景因此是早期城市纪实标本。
-  
-  看这张照片先看街道的纵深与两侧建筑：石墙的质感与阴影的分布——萨尔茨曼拍生活也拍石材，两个耶路撒冷在同一帧里。
+
+
+  看这张照片先看街道的纵深与两侧建筑：石墙的质感与阴影的分布——萨尔茨曼拍生活也拍石材，两个耶路撒冷在同一帧里。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Street in the Arab Quarter, Jerusalem](https://photo19c.chenhua.net/photos/1850s/cle-e95e47a1-639686cd.jpg)

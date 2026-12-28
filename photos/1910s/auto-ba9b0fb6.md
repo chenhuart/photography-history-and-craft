@@ -37,9 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T12:20:12'
   raw_license: Public domain
   credit: 望月小太郎
-  description: Red cross hospital, Tokyo, Japan 1910 | 日本赤十字病院 1910 | "Japan to-day;
-    a souvenir of the Anglo-Japanese exhibition held in London 1910" by Mochizuki
-    Kotaro 望月小太郎, Tokyo, "The Liberal news agency", 1910 | 1910
+  description: Red cross hospital, Tokyo, Japan 1910 | 日本赤十字病院 1910 | "Japan to-day; a souvenir of the Anglo-Japanese
+    exhibition held in London 1910" by Mochizuki Kotaro 望月小太郎, Tokyo, "The Liberal news agency", 1910 | 1910
   date_original: '1910'
   source_ref: File:Red cross hospital, Tokyo, Japan 1910.jpg
   file_or_record: File:Red cross hospital, Tokyo, Japan 1910.jpg
@@ -70,12 +69,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: daf7798f42a30f8f43707beee13a221cec1a214afc512b0c9b1ca4eb575d1434
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1910 年的纪实照片：东京日本赤十字病院。记录署名望月小太郎，刊于 1910 年伦敦英日博览会纪念册《Japan to-day》，东京『The Liberal news agency』发行，经维基共享资源开放，公有领域。
-  
+note: '一张 1910 年的纪实照片：东京日本赤十字病院。记录署名望月小太郎，刊于 1910 年伦敦英日博览会纪念册《Japan to-day》，东京『The Liberal news agency』发行，经维基共享资源开放，公有领域。
+
+
   1910 年伦敦英日博览会是英国为展示大日本帝国现代成就而办的展览，纪念册以图文向英国公众呈现『今日日本』；这张赤十字病院照片正是其中一页——医院的影像被选入博览会出版物，本身就是一种国家形象工程：现代医疗机构是近代化叙事的核心展品，向殖民地的观众演示『文明』的进度。
-  
-  来源为维基共享资源，公有领域。看这张照片先注意建筑的形制与庭院布局：西式病院建筑与日式庭院环境的结合，正是明治日本『和魂洋才』在医疗设施上的体现——一张照片拍下了一个国家的自我更新，也拍下了它希望被看见的样子。
+
+
+  来源为维基共享资源，公有领域。看这张照片先注意建筑的形制与庭院布局：西式病院建筑与日式庭院环境的结合，正是明治日本『和魂洋才』在医疗设施上的体现——一张照片拍下了一个国家的自我更新，也拍下了它希望被看见的样子。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Red cross hospital, Tokyo, Japan 1910](https://photo20c.chenhua.net/photos/1910s/auto-ba9b0fb6-daf7798f.jpg)

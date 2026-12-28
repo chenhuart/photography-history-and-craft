@@ -37,8 +37,7 @@ license_snapshot:
   fetched_at: '2026-11-09T09:33:50'
   raw_license: Public domain
   credit: Kōyō Ishikawa
-  description: Cafe Street, Kouenji, 01,1936 | Cafe Street, Kouenji | 「石川光陽写真展図録」
-    | 1936
+  description: Cafe Street, Kouenji, 01,1936 | Cafe Street, Kouenji | 「石川光陽写真展図録」 | 1936
   date_original: '1936'
   source_ref: File:Cafe Street, Kouenji, 01,1936.jpg
   file_or_record: File:Cafe Street, Kouenji, 01,1936.jpg
@@ -69,14 +68,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: dff5ce79cf5559113dc3a3c0f6c185a6da24fa2e53bdd5bfe6b4a0c76031eb46
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1936 年的东京纪实照片：公园通り（Kōenji）的咖啡馆街（Cafe Street）。摄影出自 Kōyō Ishikawa（石川光阳）；影像出自《石川光陽写真展図録》。记录未详署名，经维基共享资源开放，公有领域。
-  
+note: '一张 1936 年的东京纪实照片：公园通り（Kōenji）的咖啡馆街（Cafe Street）。摄影出自 Kōyō Ishikawa（石川光阳）；影像出自《石川光陽写真展図録》。记录未详署名，经维基共享资源开放，公有领域。
+
+
   画面以咖啡馆街为主体：公园通り的店铺、招牌与行人构成场景；石川光阳是日本现代摄影史重要人物，这张照片出自其写真展图录，说明作品被艺术史叙述收录。
-  
+
+
   1936 年东京的公园通り（今高円寺一带）是住宅与商业混合区，咖啡馆街是都市休闲文化空间；石川光阳（1906–1985）的战前摄影记录东京日常，这张照片因此是都市生活史与摄影史的双重档案，展览图录的出版确认其艺术价值。
-  
-  看这张照片先看招牌与街道尺度——咖啡馆街的休闲氛围；一张照片里的街，是昭和东京的都市生活切片，摄影家的名字让无名街道有了艺术生命。
+
+
+  看这张照片先看招牌与街道尺度——咖啡馆街的休闲氛围；一张照片里的街，是昭和东京的都市生活切片，摄影家的名字让无名街道有了艺术生命。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Cafe Street, Kouenji, 01,1936](https://photo20c.chenhua.net/photos/1930s/auto-fc9ad8cd-dff5ce79.jpg)

@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "East and West Shaking hands at the laying of last rail Union Pacific Railroad - Restoration"
-title_original: "East and West Shaking hands at the lay"
+title: East and West Shaking hands at the laying of last rail Union Pacific Railroad - Restoration
+title_original: East and West Shaking hands at the lay
 title_note: 按源站题名补全
 year: 1869
 date_label: '1869'
@@ -39,23 +39,19 @@ license_snapshot:
   fetched_at: '2026-11-08T22:13:03'
   raw_license: Public domain
   credit: Andrew J. Russell / Adam Cuerden
-  description: '"East and West Shaking Hands at Laying Last Rail" label QS:Len,""East
-    and West Shaking Hands at Laying Last Rail"" label QS:Lar,"«الشرق والغرب يتصافحان
-    بعد وضع آخر سكَّة» لاتحاد سكك حديد المُحيط الهادئ." | The ceremony for the driving
-    of the golden spike at Promontory Summit, Utah on May 10, 1869; completion of
-    the First Transcontinental Railroad . At center left, Samuel S. Montague , Central
-    Pacific Railroad, shakes hands with Grenville M. Dodge , Union Pacific Railroad
-    (center right). | Yale University Libraries | 10 May 1869 date QS:P571,+1869-05-10T00:00:00Z/11'
+  description: '"East and West Shaking Hands at Laying Last Rail" label QS:Len,""East and West Shaking Hands at
+    Laying Last Rail"" label QS:Lar,"«الشرق والغرب يتصافحان بعد وضع آخر سكَّة» لاتحاد سكك حديد المُحيط الهادئ."
+    | The ceremony for the driving of the golden spike at Promontory Summit, Utah on May 10, 1869; completion of
+    the First Transcontinental Railroad . At center left, Samuel S. Montague , Central Pacific Railroad, shakes
+    hands with Grenville M. Dodge , Union Pacific Railroad (center right). | Yale University Libraries | 10 May
+    1869 date QS:P571,+1869-05-10T00:00:00Z/11'
   date_original: '1869'
-  source_ref: File:East and West Shaking hands at the laying of last rail Union Pacific
-    Railroad - Restoration.jpg
-  file_or_record: File:East and West Shaking hands at the laying of last rail Union
-    Pacific Railroad - Restoration.jpg
+  source_ref: File:East and West Shaking hands at the laying of last rail Union Pacific Railroad - Restoration.jpg
+  file_or_record: File:East and West Shaking hands at the laying of last rail Union Pacific Railroad - Restoration.jpg
 evidence:
   claim: 1869 《East and West Shaking hands at the lay》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:East and West Shaking hands at the laying of last rail Union Pacific
-    Railroad - Restoration.jpg
+  catalog_id: File:East and West Shaking hands at the laying of last rail Union Pacific Railroad - Restoration.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:East_and_West_Shaking_hands_at_the_laying_of_last_rail_Union_Pacific_Railroad_-_Restoration.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -79,11 +75,16 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: e409fb03ca6aaed56d8cb8fcdced185a04a893dbc5a0c89c9a197782dc771f44
 image_processing: long-edge-1600-q82
-note: |-
-  一帧 1869 年的修复版历史影像：《东西握手：铺设最后铁轨》。记录署名拉塞尔（Andrew J. Russell）原作、Adam Cuerden 修复，经维基共享资源开放，公有领域。源站著录说明：此为 1869 年 5 月 10 日犹他州 promontory summit 金钉典礼，即第一条横贯大陆铁路完工仪式；画面中央偏左为中央太平洋方面的塞缪尔·S·蒙塔古。
+note: '一帧 1869 年的修复版历史影像：《东西握手：铺设最后铁轨》。记录署名拉塞尔（Andrew J. Russell）原作、Adam Cuerden 修复，经维基共享资源开放，公有领域。源站著录说明：此为 1869
+  年 5 月 10 日犹他州 promontory summit 金钉典礼，即第一条横贯大陆铁路完工仪式；画面中央偏左为中央太平洋方面的塞缪尔·S·蒙塔古。
+
   拉塞尔时任联合太平洋铁路的官方摄影师，典礼现场由他留影；「东西握手」是典礼的官方命名——两线会师象征被截开的海岸与海岸重新接合。本件经数字修复，去除了原底片的损斑。
+
   看这帧图先找握手的人与金色铁钉的位置：典礼把工程瞬间仪式化，修复版则让 1869 年的细节重新可读——原底片上的时间痕迹本身也是历史的一部分。
-  补充：画面为东西握手铺设最后铁轨，修复版影像；观看时先找铁轨的走向，再看人物群的位置。
+
+  补充：画面为东西握手铺设最后铁轨，修复版影像；观看时先找铁轨的走向，再看人物群的位置。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![East and West Shaking hands at the lay](https://photo19c.chenhua.net/photos/1860s/auto-d7ba2ffe-e409fb03.jpg)

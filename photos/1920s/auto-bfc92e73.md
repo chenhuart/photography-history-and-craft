@@ -32,19 +32,16 @@ commercial_ok: true
 usage_code: U1
 fetched_at: '2026-11-08T22:25:26'
 upstream: commons
-classification: heuristic（按检索词与题名推断，可校正）；region 由 regionfix v1.0 按整词词库校正；provenance
-  v1.0 补齐 rights
+classification: heuristic（按检索词与题名推断，可校正）；region 由 regionfix v1.0 按整词词库校正；provenance v1.0 补齐 rights
 license_snapshot:
   fetched_at: '2026-11-08T22:25:26'
   raw_license: Public domain
   credit: Kadel & Herbert
-  description: British radio station 5XX, 1925 photo by Kadel & Herbert | Caption
-    text says "England's New Super-Broadcaster Now On The Air. At Daventry, England,
-    which is approximately the geographical centre of the island, is located station
-    5XX, rated at 25 kilowatts. The station is 600 feet above sea level and from the
-    two masts, themselves 500 feet high, John Bull plans to exchange entertainment
-    with Uncle Sam this Winter. The wavelength is 1,600 meters." | The New York Times,
-    August 30, 1925 | 1925-08-30
+  description: British radio station 5XX, 1925 photo by Kadel & Herbert | Caption text says "England's New Super-Broadcaster
+    Now On The Air. At Daventry, England, which is approximately the geographical centre of the island, is located
+    station 5XX, rated at 25 kilowatts. The station is 600 feet above sea level and from the two masts, themselves
+    500 feet high, John Bull plans to exchange entertainment with Uncle Sam this Winter. The wavelength is 1,600
+    meters." | The New York Times, August 30, 1925 | 1925-08-30
   date_original: '1925'
   source_ref: File:British radio station 5XX, 1925 photo by Kadel & Herbert.jpg
   file_or_record: File:British radio station 5XX, 1925 photo by Kadel & Herbert.jpg
@@ -77,14 +74,19 @@ image_original_sha256: 384ad4edd5519d83ab5501dabf5f828c1d9dd4e253ea392e7068210d9
 image_processing: long-edge-1600-q82
 title_original: 'British radio station 5XX, 1925 photo '
 title_note: 按源站描述补全题名
-note: |-
-  一张 1925 年的新闻照片：英国戴维特里（Daventry）的 5XX 广播电台。摄影出自 Kadel & Herbert 图片社；源站引图注：该台功率 25 千瓦，位于海拔约 600 英尺处，两座 500 英尺高的桅杆天线即将让「约翰牛」与「山姆大叔」互相放送娱乐节目。经维基共享资源开放，公有领域。
-  
+note: '一张 1925 年的新闻照片：英国戴维特里（Daventry）的 5XX 广播电台。摄影出自 Kadel & Herbert 图片社；源站引图注：该台功率 25 千瓦，位于海拔约 600 英尺处，两座 500
+  英尺高的桅杆天线即将让「约翰牛」与「山姆大叔」互相放送娱乐节目。经维基共享资源开放，公有领域。
+
+
   画面主体是电台设施：两座高耸的桅杆天线与机房建筑；图片社的图注把技术参数与拟人化叙事（约翰牛与山姆大叔）写在一起，技术报道因此带着时代的情绪。
-  
+
+
   二十年代中期正是英国广播公司（BBC）前身时代，大功率中波台是跨国广播试验的前线；图片社跟拍电台设施，供报刊图文并茂地报道「无线电奇观」，这张照片就是行业报道的配图样本，也是早期跨国广播竞争的图像证据。
-  
-  看这张照片先找双桅天线与机房——两根杆子撑起的不只是信号，还有跨大西洋媒体竞争的开局；照片里的天线高度，就是那个年代的传播野心。
+
+
+  看这张照片先找双桅天线与机房——两根杆子撑起的不只是信号，还有跨大西洋媒体竞争的开局；照片里的天线高度，就是那个年代的传播野心。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![British radio station 5XX, 1925 photo by Kadel & Herbert](https://photo20c.chenhua.net/photos/1920s/auto-bfc92e73-384ad4ed.jpg)

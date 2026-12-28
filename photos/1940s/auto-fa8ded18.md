@@ -37,9 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T12:11:48'
   raw_license: Public domain
   credit: אין מידע
-  description: PikiWiki Israel 6890 School of Magdiel | Children when the break in
-    the courtyard | muni. hod hasharon via the PikiWiki - Israel free image collection
-    project | between 1940 and 1945 date QS:P,+1940-00-00T00:00:00Z/8,P1319,+1940-00-00T00:00:00Z/9,P1326,+1945-00-00T00:00:00Z/9
+  description: PikiWiki Israel 6890 School of Magdiel | Children when the break in the courtyard | muni. hod hasharon
+    via the PikiWiki - Israel free image collection project | between 1940 and 1945 date QS:P,+1940-00-00T00:00:00Z/8,P1319,+1940-00-00T00:00:00Z/9,P1326,+1945-00-00T00:00:00Z/9
   date_original: '1940'
   source_ref: File:PikiWiki Israel 6890 School of Magdiel.jpg
   file_or_record: File:PikiWiki Israel 6890 School of Magdiel.jpg
@@ -70,12 +69,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 8a1757df579d8b14e5d5f97ffc0c2292b84d12ea8b3ff08fa2461b321e70efd5
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1940 至 1945 年的纪实照片：马格迪尔（Magdiel）学校的庭院里，孩子们在课间休息。记录作者不详（源站未著录），影像经 PikiWiki（以色列自由图像集合项目）收录，由霍隆市（Hod Hasharon）渠道转发，经维基共享资源开放，公有领域。
-  
+note: '一张约 1940 至 1945 年的纪实照片：马格迪尔（Magdiel）学校的庭院里，孩子们在课间休息。记录作者不详（源站未著录），影像经 PikiWiki（以色列自由图像集合项目）收录，由霍隆市（Hod Hasharon）渠道转发，经维基共享资源开放，公有领域。
+
+
   1940 年代的以色列地区（巴勒斯坦）正值二战与建国前夜：新移民持续涌入，学校是社区的核心设施，马格迪尔这类基布兹与社区学校承担教育与新移民子弟培养的功能。这批照片经由当代数字化项目进入公共流通，记录的是那个年代以色列社区教育的日常——庭院、课间与孩子的休息。
-  
-  看这张照片先看庭院场景：孩子的分布、课间活动的姿态——一张校园照片，就是一个社区的明日名单——课间休息里的孩子，就是战后社区的明天——庭院里的休息时光，是那个年代最平常也最珍贵的画面。
+
+
+  看这张照片先看庭院场景：孩子的分布、课间活动的姿态——一张校园照片，就是一个社区的明日名单——课间休息里的孩子，就是战后社区的明天——庭院里的休息时光，是那个年代最平常也最珍贵的画面。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![PikiWiki Israel 6890 School of Magdiel](https://photo20c.chenhua.net/photos/1940s/auto-fa8ded18-8a1757df.jpg)

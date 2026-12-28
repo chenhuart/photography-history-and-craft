@@ -37,9 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T12:20:16'
   raw_license: Public domain
   credit: Scan by NYPL
-  description: Chionin, Kyoto (NYPL Hades-2360229-4044028) | Japanese postcard of
-    the stairs of Chionin Temple in Kyoto | https://digitalcollections.nypl.org/items/c261ef12-e4c1-3577-e040-e00a18067776
-    | 1900
+  description: Chionin, Kyoto (NYPL Hades-2360229-4044028) | Japanese postcard of the stairs of Chionin Temple in
+    Kyoto | https://digitalcollections.nypl.org/items/c261ef12-e4c1-3577-e040-e00a18067776 | 1900
   date_original: '1900'
   source_ref: File:Chionin, Kyoto (NYPL Hades-2360229-4044028).jpg
   file_or_record: File:Chionin, Kyoto (NYPL Hades-2360229-4044028).jpg
@@ -72,14 +71,18 @@ image_original_sha256: 6491b31142f7030b99d5f793d1be0b5c1de22064d614bedd2cca26cc8
 image_processing: long-edge-1600-q82
 title_original: Chionin, Kyoto (NYPL Hades-2360229-404
 title_note: 按源站描述补全题名
-note: |-
-  一张约 1900 年的日本明信片：京都知恩院（Chionin）的石阶景观，由纽约公共图书馆扫描（Scan by NYPL），经维基共享资源开放，公有领域，编号 Hades-2360229-4044028。
-  
+note: '一张约 1900 年的日本明信片：京都知恩院（Chionin）的石阶景观，由纽约公共图书馆扫描（Scan by NYPL），经维基共享资源开放，公有领域，编号 Hades-2360229-4044028。
+
+
   知恩院是京都净土宗大本山，法然宗祖之道场，其参道石阶规模宏大，登高而望是江户以来京都寺社景观的经典视角。明信片是明治末年至大正年间最流行的图像媒介：印刷好的风景照片加手写问候，从京都寄往日本各地与海外，这张卡的画面即属此类量产风景图像。
-  
+
+
   二十世纪初的京都明信片生产已与照相版印刷工艺结合，图像经过制版与油墨转印，与直接底片印相的质感不同——色调更平、轮廓更概括，但也因此更适合批量流通。纽约公共图书馆的收藏使其成为全球可检索的亚洲文献资源。
-  
-  看这张明信片先看石阶的走向与两侧建筑的层次，再想明信片这个载体本身：一张卡片的尺寸里，装着二十世纪初京都的旅游经济。
+
+
+  看这张明信片先看石阶的走向与两侧建筑的层次，再想明信片这个载体本身：一张卡片的尺寸里，装着二十世纪初京都的旅游经济。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Chionin, Kyoto (NYPL Hades-2360229-4044028)](https://photo20c.chenhua.net/photos/1900s/auto-70da3cf0-6491b311.jpg)

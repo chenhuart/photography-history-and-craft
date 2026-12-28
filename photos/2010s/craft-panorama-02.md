@@ -7,7 +7,7 @@ review_status: clean
 title: Dyrhólaey, Suðurland, Islandia, 2014-08-17, DD 149-151 PAN.JPG
 title_zh: 冰岛 Dyrhólaey 全景
 year: 2014
-date_label: 'Taken on 17 August 2014, 18:07:50'
+date_label: Taken on 17 August 2014, 18:07:50
 era: 21世纪
 kind: 当代
 theme: 技艺
@@ -37,14 +37,15 @@ license_snapshot:
   fetched_at: '2026-12-11T13:53:22'
   raw_license: CC BY-SA 4.0
   credit: Own work
-  description: Coastline in the direction of Selfoss (East) from the top of the Dyrhólaey peninsula, Suðurland, Iceland
-  date_original: 'Taken on 17 August 2014, 18:07:50'
-  source_ref: 'File:Dyrhólaey, Suðurland, Islandia, 2014-08-17, DD 149-151 PAN.JPG'
-  file_or_record: 'File:Dyrhólaey, Suðurland, Islandia, 2014-08-17, DD 149-151 PAN.JPG'
+  description: Coastline in the direction of Selfoss (East) from the top of the Dyrhólaey peninsula, Suðurland,
+    Iceland
+  date_original: Taken on 17 August 2014, 18:07:50
+  source_ref: File:Dyrhólaey, Suðurland, Islandia, 2014-08-17, DD 149-151 PAN.JPG
+  file_or_record: File:Dyrhólaey, Suðurland, Islandia, 2014-08-17, DD 149-151 PAN.JPG
 evidence:
   claim: 2014 冰岛 Dyrhólaey 全景
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:Dyrhólaey, Suðurland, Islandia, 2014-08-17, DD 149-151 PAN.JPG'
+  catalog_id: File:Dyrhólaey, Suðurland, Islandia, 2014-08-17, DD 149-151 PAN.JPG
   reference_url: https://commons.wikimedia.org/wiki/File:Dyrh%C3%B3laey,_Su%C3%B0urland,_Islandia,_2014-08-17,_DD_149-151_PAN.JPG
   checked_at: '2026-12-11'
   status: 已核对源站著录
@@ -60,11 +61,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Dyrh%C3%B3laey%2C_Su%C3%B0urland%2C_Islandia%2C_2014-08-17%2C_DD_149-151_PAN.JPG/1920px-Dyrh%C3%B3laey%2C_Su%C3%B0urland%2C_Islandia%2C_2014-08-17%2C_DD_149-151_PAN.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/f1/Dyrh%C3%B3laey%2C_Su%C3%B0urland%2C_Islandia%2C_2014-08-17%2C_DD_149-151_PAN.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2014 年 8 月 17 日傍晚拍摄的全景照片：冰岛 Dyrhólaey 海蚀拱门的接片全景，Diego Delso 摄，CC BY-SA 4.0 授权；源站编号含「PAN」——即全景接片。
+note: '一张 2014 年 8 月 17 日傍晚拍摄的全景照片：冰岛 Dyrhólaey 海蚀拱门的接片全景，Diego Delso 摄，CC BY-SA 4.0 授权；源站编号含「PAN」——即全景接片。
+
   原注的读法是「接片的难点」：多帧合成加透视校正，海岸线的弧度一览无余。全景接片用多帧拼出宽幅画面，难点在重叠区对齐与透视一致——节点 rotation 没调好，接出来就是断裂的地平线。冰岛南海岸的 Dyrhólaey 以海蚀拱门闻名，超宽视角正是它的正确打开方式：海岸线的弧度只有横幅才展得开，单帧无论如何也装不下。
+
   看这张全景先查地平线：拱门与海岸线是否连贯——接缝藏在重叠区里，接片的质量就在这一条线上；再看透视是否一致，透视对了，弧度才圆。
-  海蚀拱门在横幅里占据画面一侧，海岸线以完整弧度延伸——单帧装不下的场面在接片里摊开，拱门与海岸的连贯性正是检验接缝质量的标尺。
+
+  海蚀拱门在横幅里占据画面一侧，海岸线以完整弧度延伸——单帧装不下的场面在接片里摊开，拱门与海岸的连贯性正是检验接缝质量的标尺。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

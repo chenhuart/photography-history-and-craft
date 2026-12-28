@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Great Exhibition, Agricutlural Implements, HF Talbot, 1851"
-title_original: "Great Exhibition, Agricutlural Impleme"
+title: Great Exhibition, Agricutlural Implements, HF Talbot, 1851
+title_original: Great Exhibition, Agricutlural Impleme
 title_note: 按源站题名补全
 year: 1851
 date_label: '1851'
@@ -39,10 +39,9 @@ license_snapshot:
   fetched_at: '2026-11-08T22:13:21'
   raw_license: Public domain
   credit: William Henry Fox Talbot
-  description: Great Exhibition, Agricutlural Implements, HF Talbot, 1851 | Mounted
-    Calotype depicting a scene from the Great Exhibition of 1851. From Henry Fox Talbot's
-    presentation report, Spicer Brothers, Wholesale Stationers, W. Clowes & Sons,
-    Printers, 1852. | Bonhams | 1851
+  description: Great Exhibition, Agricutlural Implements, HF Talbot, 1851 | Mounted Calotype depicting a scene from
+    the Great Exhibition of 1851. From Henry Fox Talbot's presentation report, Spicer Brothers, Wholesale Stationers,
+    W. Clowes & Sons, Printers, 1852. | Bonhams | 1851
   date_original: '1851'
   source_ref: File:Great Exhibition, Agricutlural Implements, HF Talbot, 1851.jpg
   file_or_record: File:Great Exhibition, Agricutlural Implements, HF Talbot, 1851.jpg
@@ -73,12 +72,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 17806c32680e1d946dd84a789dfd3fd8b79e5154018297d678337efbbe48ca1b
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1851 年的卡洛法照片（ mounted calotype），源站题名「Great Exhibition, Agricutlural Implements, HF Talbot, 1851」：画面记录 1851 年伦敦万国工业博览会上的农具展区。记录署名 William Henry Fox Talbot，源站著录说明照片出自 Talbot 的呈报报告，由 Spicer Brothers 装订、W. Clowes & Sons 印刷，1852 年出版；影像经维基共享资源开放，公有领域。
-  
-  1851 年水晶宫博览会把农业机器与工业机器并排陈列——农具的机械化是那次展览的重要叙事。Talbot 用相机为展品建档：卡洛法的纸负片可以复制印相，摄影第一次成为「给机器画像」的可靠手段；这些照片后来随报告出版，成为博览会文献的一部分。同一组 Talbot 照片还包括真空制糖设备等工业展品。
-  
-  看这张照片先找农具的排列与说明牌的位置：机器被当作「展品」陈列，本身就是一个时代宣言——农业从手工变成了可以被拍照的对象，这在 1851 年值得记录下来。
+note: '一张 1851 年的卡洛法照片（ mounted calotype），源站题名「Great Exhibition, Agricutlural Implements, HF Talbot, 1851」：画面记录
+  1851 年伦敦万国工业博览会上的农具展区。记录署名 William Henry Fox Talbot，源站著录说明照片出自 Talbot 的呈报报告，由 Spicer Brothers 装订、W. Clowes & Sons
+  印刷，1852 年出版；影像经维基共享资源开放，公有领域。
+
+
+  1851 年水晶宫博览会把农业机器与工业机器并排陈列——农具的机械化是那次展览的重要叙事。Talbot 用相机为展品建档：卡洛法的纸负片可以复制印相，摄影第一次成为「给机器画像」的可靠手段；这些照片后来随报告出版，成为博览会文献的一部分。同一组
+  Talbot 照片还包括真空制糖设备等工业展品。
+
+
+  看这张照片先找农具的排列与说明牌的位置：机器被当作「展品」陈列，本身就是一个时代宣言——农业从手工变成了可以被拍照的对象，这在 1851 年值得记录下来。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Great Exhibition, Agricutlural Impleme](https://photo19c.chenhua.net/photos/1850s/auto-6b6f71a7-17806c32.jpg)

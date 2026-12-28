@@ -37,12 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-09T11:39:38'
   raw_license: Public domain
   credit: Mathew Benjamin Brady
-  description: 'Face detail, from- Ambrose Burnside (cropped) | "Portrait of Maj.
-    Gen. Ambrose E. Burnside, officer of the Federal Army". Negative: glass, wet collodion.
-    | This image is available from the United States Library of Congress ''s Prints
-    and Photographs division under the digital ID cwpb.05368 . This tag does not indicate
-    the copyright status of the attached work. A normal copyright tag is still required.
-    See Commons:Licensing . | between 1860 and 1865 date QS:P,+1860-00-00T00:00:00Z/8,P1319,+1860-00-00T00:00:00Z/9,P1326,+1865-00-00T00:00:00Z/9'
+  description: 'Face detail, from- Ambrose Burnside (cropped) | "Portrait of Maj. Gen. Ambrose E. Burnside, officer
+    of the Federal Army". Negative: glass, wet collodion. | This image is available from the United States Library
+    of Congress ''s Prints and Photographs division under the digital ID cwpb.05368 . This tag does not indicate
+    the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing .
+    | between 1860 and 1865 date QS:P,+1860-00-00T00:00:00Z/8,P1319,+1860-00-00T00:00:00Z/9,P1326,+1865-00-00T00:00:00Z/9'
   date_original: '1860'
   source_ref: File:Face detail, from- Ambrose Burnside (cropped).jpg
   file_or_record: File:Face detail, from- Ambrose Burnside (cropped).jpg
@@ -75,12 +74,16 @@ image_original_sha256: e94b7ca0a74c0e2c6874b2ca119b1fd85d0e13aeaf22ab35a7f1bc805
 image_processing: long-edge-1600-q82
 title_original: Face detail, from- Ambrose Burnside (c
 title_note: 按源站描述补全题名
-note: |-
-  一帧 1860 年的纪实照片影像：《安布罗斯·伯恩赛德面部特写》（裁切局部）。记录署名布雷迪（Mathew Benjamin Brady），经维基共享资源开放，公有领域。源站著录：此为「联邦军军官安布罗斯·E·伯恩赛德少将肖像」，底片为玻璃湿版；数字版由美国国会图书馆摄影版画部以编号 cwpb.05368 开放。
-  
+note: '一帧 1860 年的纪实照片影像：《安布罗斯·伯恩赛德面部特写》（裁切局部）。记录署名布雷迪（Mathew Benjamin Brady），经维基共享资源开放，公有领域。源站著录：此为「联邦军军官安布罗斯·E·伯恩赛德少将肖像」，底片为玻璃湿版；数字版由美国国会图书馆摄影版画部以编号
+  cwpb.05368 开放。
+
+
   布雷迪的「布雷迪工作室」在美国内战期间系统拍摄了大量将领与战地肖像，是当时政治影像档案的主体。湿版火棉胶工艺要求在玻璃上现涂现拍，曝光与冲洗须趁药剂湿润完成，战地摄影师甚至以此随行拍摄。本件经裁切，只保留面部，属馆藏数字化的常见处理方式。
-  
-  看这张照片先回到完整肖像：面部特写放大了军装领口与佩饰，也放大了一个问题——内战将领的影像如何被工作室塑造成公众记忆里的将军形象。
+
+
+  看这张照片先回到完整肖像：面部特写放大了军装领口与佩饰，也放大了一个问题——内战将领的影像如何被工作室塑造成公众记忆里的将军形象。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Face detail, from- Ambrose Burnside (cropped)](https://photo19c.chenhua.net/photos/1860s/auto-65798bdf-e94b7ca0.jpg)

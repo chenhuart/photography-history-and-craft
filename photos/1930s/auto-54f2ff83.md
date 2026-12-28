@@ -37,11 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T07:22:57'
   raw_license: Public domain
   credit: Matson Photo Service
-  description: '[Zanzibar. Banana stand in the market] | This image is available from
-    the United States Library of Congress ''s Prints and Photographs division under
-    the digital ID matpc.07422 . This tag does not indicate the copyright status of
-    the attached work. A normal copyright tag is still required. See Commons:Licensing
-    . | circa 1936 date QS:P571,+1936-00-00T00:00:00Z/9,P1480,Q5727902'
+  description: '[Zanzibar. Banana stand in the market] | This image is available from the United States Library
+    of Congress ''s Prints and Photographs division under the digital ID matpc.07422 . This tag does not indicate
+    the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing .
+    | circa 1936 date QS:P571,+1936-00-00T00:00:00Z/9,P1480,Q5727902'
   date_original: '1936'
   source_ref: File:Zanzibar 1900 to 1920.jpg
   file_or_record: File:Zanzibar 1900 to 1920.jpg
@@ -72,14 +71,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 7824f20e5292aa9bc12296400f6644f5b1ad9ed197edb17e6cea414bf2ccbbbb
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1936 年的纪实照片：桑给巴尔市场中的香蕉摊。出自 Matson Photo Service 收藏（美国国会图书馆编号 matpc.07422）。记录未详署名，经维基共享资源开放，公有领域。
-  
+note: '一张约 1936 年的纪实照片：桑给巴尔市场中的香蕉摊。出自 Matson Photo Service 收藏（美国国会图书馆编号 matpc.07422）。记录未详署名，经维基共享资源开放，公有领域。
+
+
   画面以市场与香蕉摊构成主体：摊位、水果与可能的交易者构成场景；马特森影像体系以系统记录中东与东非市场著称，这张照片是其中关于桑给巴尔的记录，图像与出版著录共同保存了市集形态。
-  
+
+
   约 1936 年的桑给巴尔是东非贸易港口，丁香与香蕉是主要出口物产；市场照片记录了印度洋贸易城市的日常经济；Matson Photo Service 的收藏覆盖亚非地区，这批照片是殖民时代东非社会史的重要图像档案。
-  
-  看这张照片先找香蕉摊的陈设与人物——市集的经济学在照片里；一张照片里的市场，是印度洋贸易网络的末端节点。
+
+
+  看这张照片先找香蕉摊的陈设与人物——市集的经济学在照片里；一张照片里的市场，是印度洋贸易网络的末端节点。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Zanzibar 1900 to 1920](https://photo20c.chenhua.net/photos/1930s/auto-54f2ff83-7824f20e.jpg)

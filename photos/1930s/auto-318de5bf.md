@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Swimming pool, competition, boat, bathing suit, men Fortepan 14314"
-title_original: "Swimming pool, competition, boat, bath"
+title: Swimming pool, competition, boat, bathing suit, men Fortepan 14314
+title_original: Swimming pool, competition, boat, bath
 title_note: 按源站题名补全
 year: 1930
 date_label: '1930'
@@ -39,13 +39,11 @@ license_snapshot:
   fetched_at: '2026-11-09T09:30:50'
   raw_license: Public domain
   credit: 'FOTO:Fortepan — ID 14314 : Adományozó/Donor: Unknown.'
-  description: 'Swimming pool, competition, boat, bathing suit, men Fortepan 14314
-    | Tags: swimming pool, competition, boat, bathing suit, men | http://www.fortepan.hu/_photo/download/fortepan_20614.jpg
-    | 1930'
+  description: 'Swimming pool, competition, boat, bathing suit, men Fortepan 14314 | Tags: swimming pool, competition,
+    boat, bathing suit, men | http://www.fortepan.hu/_photo/download/fortepan_20614.jpg | 1930'
   date_original: '1930'
   source_ref: File:Swimming pool, competition, boat, bathing suit, men Fortepan 14314.jpg
-  file_or_record: File:Swimming pool, competition, boat, bathing suit, men Fortepan
-    14314.jpg
+  file_or_record: File:Swimming pool, competition, boat, bathing suit, men Fortepan 14314.jpg
 evidence:
   claim: 1930 《Swimming pool, competition, boat, bath》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
@@ -73,14 +71,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 57e4f12dd24ce3607cf24730c15e763b620c2a224df65be553fbb827088be44c
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1930 年的布达佩斯纪实照片：游泳池、比赛、小船、泳装与男性，夏季题材。影像出自匈牙利 Fortepong 开放图片库（编号 14314），源站以标签著录要素，记录未署名作者，经维基共享资源开放，公有领域。
-  
+note: '一张约 1930 年的布达佩斯纪实照片：游泳池、比赛、小船、泳装与男性，夏季题材。影像出自匈牙利 Fortepong 开放图片库（编号 14314），源站以标签著录要素，记录未署名作者，经维基共享资源开放，公有领域。
+
+
   标签即画面：泳池与比赛者是主体，小船、泳装与男性构成场景要素；这张照片与同库其他夏季照片（如 18212）同属休闲档案，记录了世纪三十年代初匈牙利的公共游泳文化。
-  
+
+
   1930 年布达佩斯的公共泳池与游泳比赛是城市生活的一部分，Fortepan 系统收录这类日常影像；照片的价值在于记录普通人的夏季组织方式——比赛、小船与泳装构成的休闲图谱。
-  
-  看这张照片先找泳池与比赛的位置关系——公共体育的空间组织；一张照片里的泳池，是城市夏季生活的基础设施。
+
+
+  看这张照片先找泳池与比赛的位置关系——公共体育的空间组织；一张照片里的泳池，是城市夏季生活的基础设施。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Swimming pool, competition, boat, bath](https://photo20c.chenhua.net/photos/1930s/auto-318de5bf-57e4f12d.jpg)

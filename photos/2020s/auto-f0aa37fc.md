@@ -4,8 +4,7 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: Astronaut Bob Hines took this picture of the waning crescent moon on May 8,
-  2022 (waning-crescent-moon)
+title: Astronaut Bob Hines took this picture of the waning crescent moon on May 8, 2022 (waning-crescent-moon)
 year: 2025
 date_label: '2025'
 era: 21世纪
@@ -38,24 +37,19 @@ license_snapshot:
   fetched_at: '2026-11-09T11:30:22'
   raw_license: Public domain
   credit: NASA/Bob Hines
-  description: 'Astronaut Bob Hines took this picture of the waning crescent moon
-    on May 8, 2022 (waning-crescent-moon) | NASA astronaut Bob Hines took this picture
-    of the waning crescent moon on May 8, 2022, as the International Space Station
-    flew into an orbital sunrise 260 miles above the Atlantic Ocean off the northwest
-    coast of the United States. Since the station became operational in November 2000,
-    crew members have produced hundreds of thousands of images of our Moon and Earth
-    through Crew Earth Observations. Image credit: NASA/Bob Hines | Waning Crescent
-    Moon | 25 June 2025, 18:31:57 (upload date) - '
+  description: 'Astronaut Bob Hines took this picture of the waning crescent moon on May 8, 2022 (waning-crescent-moon)
+    | NASA astronaut Bob Hines took this picture of the waning crescent moon on May 8, 2022, as the International
+    Space Station flew into an orbital sunrise 260 miles above the Atlantic Ocean off the northwest coast of the
+    United States. Since the station became operational in November 2000, crew members have produced hundreds of
+    thousands of images of our Moon and Earth through Crew Earth Observations. Image credit: NASA/Bob Hines | Waning
+    Crescent Moon | 25 June 2025, 18:31:57 (upload date) - '
   date_original: '2025'
-  source_ref: File:Astronaut Bob Hines took this picture of the waning crescent moon
-    on May 8, 2022 (waning-crescent-moon).jpg
-  file_or_record: File:Astronaut Bob Hines took this picture of the waning crescent
-    moon on May 8, 2022 (waning-crescent-moon).jpg
+  source_ref: File:Astronaut Bob Hines took this picture of the waning crescent moon on May 8, 2022 (waning-crescent-moon).jpg
+  file_or_record: File:Astronaut Bob Hines took this picture of the waning crescent moon on May 8, 2022 (waning-crescent-moon).jpg
 evidence:
   claim: 2025 《Astronaut Bob Hines took this picture 》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Astronaut Bob Hines took this picture of the waning crescent moon
-    on May 8, 2022 (waning-crescent-moon).jpg
+  catalog_id: File:Astronaut Bob Hines took this picture of the waning crescent moon on May 8, 2022 (waning-crescent-moon).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Astronaut_Bob_Hines_took_this_picture_of_the_waning_crescent_moon_on_May_8,_2022_(waning-crescent-moon).jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -81,11 +75,16 @@ image_original_sha256: 1f93f4b324880f10d5469628d76555b88c8752539b89a03debdf48250
 image_processing: long-edge-1600-q82
 title_original: 'Astronaut Bob Hines took this picture '
 title_note: 按源站描述补全题名
-note: |-
-  一帧 2022 年 5 月的航天影像：NASA 宇航员 Bob Hines 拍摄的残月，源站著录写明拍摄于 2022 年 5 月 8 日，国际空间站飞入轨道日出，地点在美国西北海岸外的大西洋上空 418 公里处；自 2000 年 11 月空间站运营以来，乘组持续拍摄地球与天空影像，记录署名 NASA/Bob Hines，公有领域。
+note: '一帧 2022 年 5 月的航天影像：NASA 宇航员 Bob Hines 拍摄的残月，源站著录写明拍摄于 2022 年 5 月 8 日，国际空间站飞入轨道日出，地点在美国西北海岸外的大西洋上空 418 公里处；自
+  2000 年 11 月空间站运营以来，乘组持续拍摄地球与天空影像，记录署名 NASA/Bob Hines，公有领域。
+
   「轨道日出」是空间站乘组每天经历 16 次的现象：从夜侧转入昼侧，太阳 quickly 跃出地平线。这帧影像拍的是日出前后的残月——月亮与太阳同框的机会窗口极短，拍到靠的是运气与坚持。宇航员摄影的传统由此延续：每天的地球、每次的日出，都是「日常」被记录成档案。
+
   空间站每天绕地球约十六圈，日出日落的交替频率远高于地面——宇航员对「轨道光线」的适应，是长期驻留任务中视觉环境管理的重要一环。
-  看这帧影像先找月亮与地平线的角度：残月的缺口朝哪边，就是太阳方位的提示——一帧照片里的天文课。
+
+  看这帧影像先找月亮与地平线的角度：残月的缺口朝哪边，就是太阳方位的提示——一帧照片里的天文课。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Astronaut Bob Hines took this picture of the waning crescent moon on May 8, 2022 (waning-crescent-moon)](https://photo21c.chenhua.net/photos/2020s/auto-f0aa37fc-1f93f4b3.jpg)

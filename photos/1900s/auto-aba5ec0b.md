@@ -37,24 +37,19 @@ license_snapshot:
   fetched_at: '2026-11-09T10:00:41'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: 'Group of soldiers firing cannons over city of Zacateca, Mexico, ca.1900
-    (CHS-631) | Group of soldiers firing cannons over city of Zacateca, Mexico, ca.1900
-    Photograph of a group of 12 soldiers firing cannons over the city of Zacateca,
-    Mexico, ca.1900. They are on top of a hill overlooking the town. White smoke from
-    one recently fired cannon obscures half of the view of the city. One of the soldiers
-    is wearing a darker uniform than the rest (the commanding officer?). Call number
-    : CHS-631 Filename : CHS-631 Coverage date : circa 1900 Part of collection : California
-    Historical Society Collection'
+  description: 'Group of soldiers firing cannons over city of Zacateca, Mexico, ca.1900 (CHS-631) | Group of soldiers
+    firing cannons over city of Zacateca, Mexico, ca.1900 Photograph of a group of 12 soldiers firing cannons over
+    the city of Zacateca, Mexico, ca.1900. They are on top of a hill overlooking the town. White smoke from one
+    recently fired cannon obscures half of the view of the city. One of the soldiers is wearing a darker uniform
+    than the rest (the commanding officer?). Call number : CHS-631 Filename : CHS-631 Coverage date : circa 1900
+    Part of collection : California Historical Society Collection'
   date_original: '1900'
-  source_ref: File:Group of soldiers firing cannons over city of Zacateca, Mexico,
-    ca.1900 (CHS-631).jpg
-  file_or_record: File:Group of soldiers firing cannons over city of Zacateca, Mexico,
-    ca.1900 (CHS-631).jpg
+  source_ref: File:Group of soldiers firing cannons over city of Zacateca, Mexico, ca.1900 (CHS-631).jpg
+  file_or_record: File:Group of soldiers firing cannons over city of Zacateca, Mexico, ca.1900 (CHS-631).jpg
 evidence:
   claim: 1900 《Group of soldiers firing cannons over 》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Group of soldiers firing cannons over city of Zacateca, Mexico,
-    ca.1900 (CHS-631).jpg
+  catalog_id: File:Group of soldiers firing cannons over city of Zacateca, Mexico, ca.1900 (CHS-631).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Group_of_soldiers_firing_cannons_over_city_of_Zacateca,_Mexico,_ca.1900_(CHS-631).jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -80,10 +75,13 @@ image_original_sha256: 419e5a99aa972ce9b371b83164d05f228b5063077a8a5368487895096
 image_processing: long-edge-1600-q82
 title_original: 'Group of soldiers firing cannons over '
 title_note: 按源站描述补全题名
-note: |-
-  一张约 1900 年的纪实照片：十二名士兵在俯瞰墨西哥萨卡特卡斯（Zacateca）城的山头上向城市方向鸣放 cannons。记录署名作者不详，来源维基共享资源，公有领域，编号 CHS-631。
-  
-  源站著录交代了画面：士兵们站在可以俯瞰全城的山顶上，一门刚鸣放过的 cannons 冒出的白烟遮住了半座城的视野。这类影像多与军事行动或庆典有关——1900 年前后墨西哥正处于动荡期，士兵鸣炮的场景可能是军事行动的记录，也可能是仪式性的放礼炮。看这张照片先注意烟的方向与城市的相对位置，再数士兵与 cannons 的分布——画面里的火药味是解读场景的关键。这类山顶炮阵的影像在世纪之交的拉美多与军事政变、起义或庆典相关，拍摄者往往是随军摄影师或本地报馆人员。白烟遮城的画面有一种偶然的美感，但照片背后的火药史值得追问。
+note: '一张约 1900 年的纪实照片：十二名士兵在俯瞰墨西哥萨卡特卡斯（Zacateca）城的山头上向城市方向鸣放 cannons。记录署名作者不详，来源维基共享资源，公有领域，编号 CHS-631。
+
+
+  源站著录交代了画面：士兵们站在可以俯瞰全城的山顶上，一门刚鸣放过的 cannons 冒出的白烟遮住了半座城的视野。这类影像多与军事行动或庆典有关——1900 年前后墨西哥正处于动荡期，士兵鸣炮的场景可能是军事行动的记录，也可能是仪式性的放礼炮。看这张照片先注意烟的方向与城市的相对位置，再数士兵与
+  cannons 的分布——画面里的火药味是解读场景的关键。这类山顶炮阵的影像在世纪之交的拉美多与军事政变、起义或庆典相关，拍摄者往往是随军摄影师或本地报馆人员。白烟遮城的画面有一种偶然的美感，但照片背后的火药史值得追问。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Group of soldiers firing cannons over city of Zacateca, Mexico, ca.1900 (CHS-631)](https://photo20c.chenhua.net/photos/1900s/auto-aba5ec0b-419e5a99.jpg)

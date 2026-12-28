@@ -37,8 +37,7 @@ license_snapshot:
   fetched_at: '2026-11-08T20:01:14'
   raw_license: pd
   credit: U.S. Navy National Museum of Naval Aviation photo No. 1987.096.001.112
-  description: Aerial view of the destuction at Hiroshima, Japan, caused by the atomic
-    bomb dropped on the city.
+  description: Aerial view of the destuction at Hiroshima, Japan, caused by the atomic bomb dropped on the city.
   date_original: 1945-08
   source_ref: null
   file_or_record: File:Hiroshima aerial view after atomic bomb 8-1945.jpeg
@@ -69,12 +68,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 84bebe79a08cdd10feee677011656bb83c4b783264b0acde2208ce7b2d78bb18
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1945 年 8 月的广岛航拍影像：从空中俯瞰原子弹爆炸后的城市，画面几乎看不出细节，只有一整片被抹平的区域。记录署名美国海军（U.S. Navy），属官方航拍档案，经维基共享资源开放，公有领域。
-  
+note: '一张 1945 年 8 月的广岛航拍影像：从空中俯瞰原子弹爆炸后的城市，画面几乎看不出细节，只有一整片被抹平的区域。记录署名美国海军（U.S. Navy），属官方航拍档案，经维基共享资源开放，公有领域。
+
+
   1945 年 8 月 6 日，美国海军飞机投下原子弹，广岛市区瞬间被毁；这类航拍由军方执行，用途是任务记录与效果评估。画面里的「平」不是构图，而是毁灭的尺度：建筑、街道与树木在爆炸中心被整体抹去，只余灰白，航拍让这场灾难第一次以行星的视角被看见——从空中看，城市像一张被擦掉的纸。
-  
-  看这张航拍先找残存的轮廓：爆炸中心与边缘的界限在哪里、还立着的结构有哪些——一张被抹平的图，不需要任何细节就足够沉重——航拍档案因此成为原爆影像中最特殊的一类：不是现场，而是尺度。
+
+
+  看这张航拍先找残存的轮廓：爆炸中心与边缘的界限在哪里、还立着的结构有哪些——一张被抹平的图，不需要任何细节就足够沉重——航拍档案因此成为原爆影像中最特殊的一类：不是现场，而是尺度。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![广岛，轰炸之后](https://photo20c.chenhua.net/photos/1940s/commons-1945-hiroshima-84bebe79.jpg)

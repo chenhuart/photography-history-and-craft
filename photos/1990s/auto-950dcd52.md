@@ -37,8 +37,7 @@ license_snapshot:
   fetched_at: '2026-11-16T19:57:50'
   raw_license: Public domain
   credit: http://spaceflight.nasa.gov/gallery/images/shuttle/sts-88/html/s88e5043.html
-  description: Backdropped against the darkness of space, Zarya approaches the Space
-    Shuttle Endeavour
+  description: Backdropped against the darkness of space, Zarya approaches the Space Shuttle Endeavour
   date_original: '1998-12-06'
   source_ref: File:Zarya approach.jpg
   file_or_record: File:Zarya approach.jpg
@@ -69,11 +68,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 30fc4d2c24c0629b42476397e615a6d0aadab73fc089cbf2cf17278b34996685
 image_processing: long-edge-1600-q82
-note: |-
-  一帧 1998 年 12 月 6 日的航天影像：以黑暗太空为背景，「曙光号」正接近「奋进号」航天飞机，STS-88 任务，记录署名 NASA，公有领域。源站著录写明这是交会过程中的画面。
+note: '一帧 1998 年 12 月 6 日的航天影像：以黑暗太空为背景，「曙光号」正接近「奋进号」航天飞机，STS-88 任务，记录署名 NASA，公有领域。源站著录写明这是交会过程中的画面。
+
   曙光号此时已独立在轨飞行两周，等待被奋进号接住；这帧影像拍的是「接近」阶段的远景：一个舱段在黑暗里显出轮廓，向相机、向轨道器靠近。国际空间站的第一次合体，全部戏剧性都压缩在这种缓慢的靠近里——没有配乐，只有姿态控制发动机的微小脉冲。
+
   看这帧影像先找舱体的亮部与对接口：黑暗里的金属轮廓，是「物体」在太空里最诚实的样子——没有背景，没有参照，只剩形状。
-  补充：画面中舱体亮部与对接口朝向相机，背景为黑暗太空，无地面参照；帧出自 NASA 档案，摄于 1998 年 12 月 6 日交会阶段。
+
+  补充：画面中舱体亮部与对接口朝向相机，背景为黑暗太空，无地面参照；帧出自 NASA 档案，摄于 1998 年 12 月 6 日交会阶段。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Zarya approach](https://photo20c.chenhua.net/photos/1990s/auto-950dcd52-30fc4d2c.jpg)

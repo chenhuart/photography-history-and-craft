@@ -64,14 +64,19 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: ca2c3947f7e8fe02fc8bc0ff87a042712d938f585857a5607003de802488ca7d
 image_processing: long-edge-1600-q82
-note: |-
-  一帧摄于 1865 至 1868 年间、并于 1869 至 1870 年出版的印度建筑照片：《德里， Pirthi Raj 的柱廊内部》（Colonnades of Pirthi Raj, Interior View, Delhi）。记录署名路易–泰奥菲尔·玛丽·卢梭（Louis-Théophile Marie Rousselet，1845–1929，法国人）。现藏克利夫兰艺术博物馆，馆藏编号 2022.58.19，以 CC0 开放。
-  
+note: '一帧摄于 1865 至 1868 年间、并于 1869 至 1870 年出版的印度建筑照片：《德里， Pirthi Raj 的柱廊内部》（Colonnades of Pirthi Raj, Interior View,
+  Delhi）。记录署名路易–泰奥菲尔·玛丽·卢梭（Louis-Théophile Marie Rousselet，1845–1929，法国人）。现藏克利夫兰艺术博物馆，馆藏编号 2022.58.19，以 CC0 开放。
+
+
   源站未另附画面著录；从题名可知画面是一处柱廊的内部：成排的柱子、拱券与光影构成德里穆斯林建筑的内部空间。Pirthi Raj 为 19 世纪转写名，所指应为德里旧城内的一处建筑遗迹群。就年代推断，这张多为蛋白印相。卢梭的影集擅长内部视角：柱廊的纵深与光线是其典型题材。
-  
+
+
   1860 年代的德里柱廊常被用作居所与仓库，照片记录的「再利用」状态本身即历史——帝国建筑的余生，在照片里清晰可见。CC0 许可下，这张照片可自由使用。
-  
-  看这张照片先找柱列的透视：柱子如何把视线带向深处；再看光从哪一侧进来——内部照片的光影，就是空间的方向标。
+
+
+  看这张照片先找柱列的透视：柱子如何把视线带向深处；再看光从哪一侧进来——内部照片的光影，就是空间的方向标。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Colonnades of Pirthi Raj, Interior View, Delhi](https://photo19c.chenhua.net/photos/1860s/cle-b3feeb33-ca2c3947.jpg)

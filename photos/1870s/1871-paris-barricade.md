@@ -36,26 +36,20 @@ classification: provenance v1.0 补齐 rights
 license_snapshot:
   fetched_at: '2026-11-08T21:27:00'
   raw_license: CC0
-  credit: Attribué à Braquehais, Auguste Bruno (Dieppe, 18–01–1823 - La Celle-Saint-Cloud,
-    1875), photographe
-  description: 'La Commune 1871. Barricade rue de Castiglione, 1er arrondissement,
-    Paris. PH20145 | Auteur(s): Attribué à Braquehais, Auguste Bruno (Dieppe, 18–01–1823
-    - La Celle-Saint-Cloud, 1875), photographe Autres titres : La Commune - Barricade
-    rue Castiglione (Titre inscrit (lettre)), Barricade de la rue St Corentin (Titre
-    inscrit (lettre)) Date de production: En 1871 Type(s) d''objet(s): Photographie,
-    Arts graphiques Dénomination(s): Photographie Matériaux et techniques: Tirage
-    sur papier albuminé Dimensions - Oeuvre: Hauteur : 16 cm Largeur : 21.4 cm Dimensions
+  credit: Attribué à Braquehais, Auguste Bruno (Dieppe, 18–01–1823 - La Celle-Saint-Cloud, 1875), photographe
+  description: 'La Commune 1871. Barricade rue de Castiglione, 1er arrondissement, Paris. PH20145 | Auteur(s): Attribué
+    à Braquehais, Auguste Bruno (Dieppe, 18–01–1823 - La Celle-Saint-Cloud, 1875), photographe Autres titres : La
+    Commune - Barricade rue Castiglione (Titre inscrit (lettre)), Barricade de la rue St Corentin (Titre inscrit
+    (lettre)) Date de production: En 1871 Type(s) d''objet(s): Photographie, Arts graphiques Dénomination(s): Photographie
+    Matériaux et techniques: Tirage sur papier albuminé Dimensions - Oeuvre: Hauteur : 16 cm Largeur : 21.4 cm Dimensions
     - Montage ancien: Hauteur : 27.2 cm Large'
   date_original: '1871'
-  source_ref: File:La Commune 1871. Barricade rue de Castiglione, 1er arrondissement,
-    Paris. PH20145.jpg
-  file_or_record: File:La Commune 1871. Barricade rue de Castiglione, 1er arrondissement,
-    Paris. PH20145.jpg
+  source_ref: File:La Commune 1871. Barricade rue de Castiglione, 1er arrondissement, Paris. PH20145.jpg
+  file_or_record: File:La Commune 1871. Barricade rue de Castiglione, 1er arrondissement, Paris. PH20145.jpg
 evidence:
   claim: 1871 年巴黎公社卡斯蒂廖内街街垒，Commons 文件页著录
   basis: Wikimedia Commons 文件页著录（题名含 1871、Barricade rue de Castiglione）
-  catalog_id: File:La Commune 1871. Barricade rue de Castiglione, 1er arrondissement,
-    Paris. PH20145.jpg
+  catalog_id: File:La Commune 1871. Barricade rue de Castiglione, 1er arrondissement, Paris. PH20145.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:La_Commune_1871._Barricade_rue_de_Castiglione,_1er_arrondissement,_Paris._PH20145.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -79,12 +73,17 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 11e748b4b8f9250f426d395da53a06acea1f1f17b541f3cd5c6b8e7170b5b33a
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1871 年的纪实照片：巴黎公社期间的卡斯蒂廖内街（rue de Castiglione）街垒，第一区。记录署名Auguste Bruno Braquehais（迪耶普 1823–拉塞勒圣克卢 1875），或归于其名下，现藏巴黎市历史图书馆（编号 PH20145），以 CC0 开放。
-  
-  源站著录写明：1871 年，街垒位于第一区的卡斯蒂廖内街，另附两个别名——「公社：卡斯蒂廖内街街垒」与「圣科朗坦街街垒」。街垒是用铺路石与家具垒起的临时工事，巴黎公社时期街头最常见的事件痕迹。1871 年 3 月至 5 月，巴黎公社在七十余座街垒上与政府对峙，Braquehais 是最早拍摄街垒的摄影家之一——照片里多是石料、木料与街景，没有冲锋，只有筑垒的日常。起义最长的那段时间，其实是等待。
-  
-  看这张照片先找街垒的材料：铺路石、门板、家具的混合堆叠，是读一座城市防御方式的入口；街名留下来了，垒石头的人没有。
+note: '一张 1871 年的纪实照片：巴黎公社期间的卡斯蒂廖内街（rue de Castiglione）街垒，第一区。记录署名Auguste Bruno Braquehais（迪耶普 1823–拉塞勒圣克卢 1875），或归于其名下，现藏巴黎市历史图书馆（编号
+  PH20145），以 CC0 开放。
+
+
+  源站著录写明：1871 年，街垒位于第一区的卡斯蒂廖内街，另附两个别名——「公社：卡斯蒂廖内街街垒」与「圣科朗坦街街垒」。街垒是用铺路石与家具垒起的临时工事，巴黎公社时期街头最常见的事件痕迹。1871 年 3 月至 5
+  月，巴黎公社在七十余座街垒上与政府对峙，Braquehais 是最早拍摄街垒的摄影家之一——照片里多是石料、木料与街景，没有冲锋，只有筑垒的日常。起义最长的那段时间，其实是等待。
+
+
+  看这张照片先找街垒的材料：铺路石、门板、家具的混合堆叠，是读一座城市防御方式的入口；街名留下来了，垒石头的人没有。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![卡斯蒂廖内街的街垒](https://photo19c.chenhua.net/photos/1870s/1871-paris-barricade-11e748b4.jpg)

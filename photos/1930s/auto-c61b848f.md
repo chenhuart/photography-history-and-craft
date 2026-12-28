@@ -37,13 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-09T09:57:45'
   raw_license: Public domain
   credit: Unknown author Unknown author or not provided
-  description: 'Photograph of Quinaielt Indian Johnnie Saux | Scope and content: Original
-    caption: Johnnie Saux, a Quinaielt, holding a dog salmon, Taholah, Washington.
-    | U.S. National Archives and Records Administration | 1936 date QS:P571,+1936-00-00T00:00:00Z/9'
+  description: 'Photograph of Quinaielt Indian Johnnie Saux | Scope and content: Original caption: Johnnie Saux,
+    a Quinaielt, holding a dog salmon, Taholah, Washington. | U.S. National Archives and Records Administration
+    | 1936 date QS:P571,+1936-00-00T00:00:00Z/9'
   date_original: '1936'
   source_ref: File:Photograph of Quinaielt Indian Johnnie Saux, 1936 - NARA - 519172.jpg
-  file_or_record: File:Photograph of Quinaielt Indian Johnnie Saux, 1936 - NARA -
-    519172.jpg
+  file_or_record: File:Photograph of Quinaielt Indian Johnnie Saux, 1936 - NARA - 519172.jpg
 evidence:
   claim: 1936 《Photograph of Quinaielt Indian Johnnie》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
@@ -71,14 +70,20 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: ba8247fbf9745aa4356c800539d07106b03ec4018b09614b9567017041064895
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1936 年的纪实照片：Quinaielt 原住民 Johnnie Saux 手持狗鲑（dog salmon），地点为华盛顿州 Taholah。影像出自美国国家档案馆（编号 NARA 519172）；源站著录原始说明：Johnnie Saux, a Quinaielt, holding a dog salmon, Taholah, Washington。记录未详署名，经维基共享资源开放，公有领域。
-  
-  画面以人物与鱼构成主体：Johnnie Saux 手持狗鲑的形象；照片出自美国原住民事务相关档案（与 George LaVatta 档案同体系），记录了太平洋西北海岸原住民的渔业生活——狗鲑（ryindicynchus keta）是当地重要渔获。
-  
+note: '一张 1936 年的纪实照片：Quinaielt 原住民 Johnnie Saux 手持狗鲑（dog salmon），地点为华盛顿州 Taholah。影像出自美国国家档案馆（编号 NARA 519172）；源站著录原始说明：Johnnie
+  Saux, a Quinaielt, holding a dog salmon, Taholah, Washington。记录未详署名，经维基共享资源开放，公有领域。
+
+
+  画面以人物与鱼构成主体：Johnnie Saux 手持狗鲑的形象；照片出自美国原住民事务相关档案（与 George LaVatta 档案同体系），记录了太平洋西北海岸原住民的渔业生活——狗鲑（ryindicynchus
+  keta）是当地重要渔获。
+
+
   1936 年华盛顿州 Taholah 是 Quinaielt（Quinault）原住民聚居地；这批照片出自联邦机构的档案体系，记录了原住民社群的经济生活；档案的命名方式（以个人姓名记录）在今天是伦理讨论的对象，观看时需意识到其语境。
-  
-  看这张照片先找人物与鱼的关系——渔获的尺度与姿态；一张照片里的原住民，是联邦档案视线下的他者，也是自己生活的主人。
+
+
+  看这张照片先找人物与鱼的关系——渔获的尺度与姿态；一张照片里的原住民，是联邦档案视线下的他者，也是自己生活的主人。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Photograph of Quinaielt Indian Johnnie](https://photo20c.chenhua.net/photos/1930s/auto-c61b848f-ba8247fb.jpg)

@@ -37,10 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-08T20:01:14'
   raw_license: cc-by-sa-3.0
   credit: Juggling_on_the_Berlin_Wall_1.jpg
-  description: Juggling on the Berlin Wall on 16. November 1989. The black, white
-    and red graffitti banner on the wall below the juggler depicts a pair of marching
-    hammers, an allusion to the film Pink Floyd The Wall . The text sprayed over the
-    banner rea
+  description: Juggling on the Berlin Wall on 16. November 1989. The black, white and red graffitti banner on the
+    wall below the juggler depicts a pair of marching hammers, an allusion to the film Pink Floyd The Wall . The
+    text sprayed over the banner rea
   date_original: '1989-11-16'
   source_ref: null
   file_or_record: File:Juggling on the Berlin Wall 1a.jpg
@@ -71,11 +70,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: d5de7b518698d16dcfd5b84b0c9111c043fbbcfc6f09d43336963a21e639bf91
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1989 年 11 月的纪实照片：柏林墙尚未倒塌，有人已经站上去玩起了杂耍。记录未署作者，来源维基共享资源，CC BY-SA 3.0 授权。源站著录写明：墙下黑红三色的涂鸦横幅绘有一对冲锋锤，影射电影《迷墙》，横幅上另有喷绘文字。
+note: '一张 1989 年 11 月的纪实照片：柏林墙尚未倒塌，有人已经站上去玩起了杂耍。记录未署作者，来源维基共享资源，CC BY-SA 3.0 授权。源站著录写明：墙下黑红三色的涂鸦横幅绘有一对冲锋锤，影射电影《迷墙》，横幅上另有喷绘文字。
+
   1989 年 11 月 9 日墙开放后，柏林墙从「死亡带」变成广场：有人 climb 上去跳舞，有人喷漆，有人表演。这帧杂耍影像是那个冬天的即兴注脚——历史转折最动人的证物常常不是官方照片，而是某个人的即兴：一堵原本用来分隔的东西，忽然变成了舞台。
+
   看这张照片先找墙上的涂鸦：杂耍者在上面，锤与标语在下面——一层墙的「内容」，比墙本身更响。
-  补充：画面中表演者立于墙顶，下方黑红三色涂鸦横幅绘有冲锋锤与喷绘文字；帧出自维基共享资源档案影像。
+
+  补充：画面中表演者立于墙顶，下方黑红三色涂鸦横幅绘有冲锋锤与喷绘文字；帧出自维基共享资源档案影像。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![有人在柏林墙上玩杂耍](https://photo20c.chenhua.net/photos/1980s/commons-1989-berlin-d5de7b51.jpg)

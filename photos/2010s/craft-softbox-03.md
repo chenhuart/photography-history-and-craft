@@ -38,12 +38,12 @@ license_snapshot:
   credit: Own work
   description: PhotoSEL LS21E52 Softbox Studio Lighting Kit.
   date_original: '2013-09-13 12:16:47'
-  source_ref: 'File:PhotoSEL LS21E52 Softbox Studio Lighting Kit.JPG'
-  file_or_record: 'File:PhotoSEL LS21E52 Softbox Studio Lighting Kit.JPG'
+  source_ref: File:PhotoSEL LS21E52 Softbox Studio Lighting Kit.JPG
+  file_or_record: File:PhotoSEL LS21E52 Softbox Studio Lighting Kit.JPG
 evidence:
   claim: 2013 柔光箱影室灯光套组
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:PhotoSEL LS21E52 Softbox Studio Lighting Kit.JPG'
+  catalog_id: File:PhotoSEL LS21E52 Softbox Studio Lighting Kit.JPG
   reference_url: https://commons.wikimedia.org/wiki/File:PhotoSEL_LS21E52_Softbox_Studio_Lighting_Kit.JPG
   checked_at: '2026-12-10'
   status: 已核对源站著录
@@ -59,12 +59,17 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/PhotoSEL_LS21E52_Softbox_Studio_Lighting_Kit.JPG/1920px-PhotoSEL_LS21E52_Softbox_Studio_Lighting_Kit.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/f9/PhotoSEL_LS21E52_Softbox_Studio_Lighting_Kit.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2013 年 9 月 13 日拍摄的器材照片：一套完整的柔光箱灯光设备（PhotoSEL LS21E52 灯光套组），Katie Chan 摄，CC BY-SA 3.0 授权。
+note: '一张 2013 年 9 月 13 日拍摄的器材照片：一套完整的柔光箱灯光设备（PhotoSEL LS21E52 灯光套组），Katie Chan 摄，CC BY-SA 3.0 授权。
+
   原注的读法是「便携布光」：含灯架、柔光箱与灯头，适合外拍人像的便携布光。柔光箱把闪光的硬光变成大面积柔光：光源面积越大，阴影越软；圆形出光面在眼中形成圆形眼神光，方形出光面形成方形眼神光——柔光箱是影室人像最常用的修饰方式。
+
   整套设备摆开的样子，就是一套灯光系统的完整清单：从灯头到出光面，每一件都参与决定光的软硬与方向。
+
   看这套设备先数件数：灯架、灯头、柔光箱、引闪各一件——外拍布光的便携性，就藏在件数与收纳体积里。
-  灯架、灯头与柔光箱成套摆开，件数与收纳形态清晰可辨——便携布光的完整清单被直接记录，外拍配置的物质基础一目了然。
+
+  灯架、灯头与柔光箱成套摆开，件数与收纳形态清晰可辨——便携布光的完整清单被直接记录，外拍配置的物质基础一目了然。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

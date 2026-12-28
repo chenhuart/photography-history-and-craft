@@ -36,15 +36,13 @@ classification: heuristic（按检索词与题名推断，可校正）；provena
 license_snapshot:
   fetched_at: '2026-11-08T22:22:26'
   raw_license: Public domain
-  credit: This file was contributed to Wikimedia Commons by Columbus Metropolitan
-    Library as part of a cooperation project. The do
-  description: Unidentified baby photograph | Photograph of a baby wearing a cloth
-    diaper. Photograph was produced by the studio Goble & Wenzel. Henry Wenzel (1863-1925)
-    was born in Columbus on January 11, 1863. He worked as a photographer at Goble
-    & Wenzel studio from 1890-1891. He was working in Plain City in 1900 and died
-    in Columbus on December 4, 1925. Partner was M.A. Goble | This file was contributed
-    to Wikimedia Commons by Columbus Metropolitan Library as part of a cooperation
-    project. The donation was facilitated by the Digital Public Library of America
+  credit: This file was contributed to Wikimedia Commons by Columbus Metropolitan Library as part of a cooperation
+    project. The do
+  description: Unidentified baby photograph | Photograph of a baby wearing a cloth diaper. Photograph was produced
+    by the studio Goble & Wenzel. Henry Wenzel (1863-1925) was born in Columbus on January 11, 1863. He worked as
+    a photographer at Goble & Wenzel studio from 1890-1891. He was working in Plain City in 1900 and died in Columbus
+    on December 4, 1925. Partner was M.A. Goble | This file was contributed to Wikimedia Commons by Columbus Metropolitan
+    Library as part of a cooperation project. The donation was facilitated by the Digital Public Library of America
     , via its partner Ohio Digital Network . Recor
   date_original: '1890'
   source_ref: File:Unidentified baby photograph - DPLA - 2ea045e2514cb5bdc3aa15a95dc44f39.jpg
@@ -78,12 +76,17 @@ image_original_sha256: da7d23d1c0ba20dee4cd729f34aa4ae8a7208def7790435388d17726f
 image_processing: long-edge-1600-q82
 title_original: 'Unidentified baby photograph - DPLA - '
 title_note: 去除题名尾随空格
-note: |-
-  一张约 1890 年的照片：一名身份不明的婴儿，身着布尿布。记录出自哥伦布市立图书馆（Columbus Metropolitan Library），经其合作项目贡献至维基共享资源（DPLA），公有领域；编号 2ea045e2514cb5bdc3aa15a95dc44f39。源站著录说明：照片由 Goble & Wenzel 影室制作；亨利·文泽尔（Henry Wenzel，1863–1925）1890–1891 年在该影室任摄影师，1900 年在 Plain City 工作，1925 年卒于哥伦布；合伙人为 M. A. 戈布尔。
-  
+note: '一张约 1890 年的照片：一名身份不明的婴儿，身着布尿布。记录出自哥伦布市立图书馆（Columbus Metropolitan Library），经其合作项目贡献至维基共享资源（DPLA），公有领域；编号 2ea045e2514cb5bdc3aa15a95dc44f39。源站著录说明：照片由
+  Goble & Wenzel 影室制作；亨利·文泽尔（Henry Wenzel，1863–1925）1890–1891 年在该影室任摄影师，1900 年在 Plain City 工作，1925 年卒于哥伦布；合伙人为 M.
+  A. 戈布尔。
+
+
   19 世纪末的美国，婴儿摄影是影室的重要业务：婴儿潮、家庭纪念与摄影民主化让「孩子的照片」成为中产家庭的常规支出。Goble & Wenzel 是哥伦布（俄亥俄州）的本地影室，著录甚至追到文泽尔的生卒与职业轨迹——一张无名婴儿照因此有了地方摄影史的坐标：影室的名字、合伙人与摄影师的流动，构成小城影像经济的微观史。
-  
-  看这张照片先找包裹与姿势：布尿布的缠绕方式是 1890 年代婴儿照的标准语法；再看背景道具：篮子、玩具或布景布，那是影室的「儿童角」；最后看影室题字或背标——Goble & Wenzel 的印记是它身份的证明。
+
+
+  看这张照片先找包裹与姿势：布尿布的缠绕方式是 1890 年代婴儿照的标准语法；再看背景道具：篮子、玩具或布景布，那是影室的「儿童角」；最后看影室题字或背标——Goble & Wenzel 的印记是它身份的证明。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Unidentified baby photograph - DPLA -](https://photo19c.chenhua.net/photos/1890s/auto-b82d93cd-da7d23d1.jpg)

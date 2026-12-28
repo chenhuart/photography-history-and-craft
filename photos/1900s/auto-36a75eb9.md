@@ -4,8 +4,8 @@ collection: photos
 content_type: postcard
 type_evidence: 源站描述/题名：明信片或照相印刷
 review_status: clean
-title: "Entry - Great Mosque of Kairouan - Postcard 1900"
-title_original: "Entry - Great Mosque of Kairouan - Pos"
+title: Entry - Great Mosque of Kairouan - Postcard 1900
+title_original: Entry - Great Mosque of Kairouan - Pos
 title_note: 按源站题名补全
 year: 1900
 date_label: '1900'
@@ -39,8 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T12:09:53'
   raw_license: Public domain
   credit: Orientalist
-  description: 'Entry - Great Mosque of Kairouan - Postcard 1900 | Tunisia : Entry
-    of the Great Mosque of Kairouan : Postcard from 1900 | Old Postcard | 1900'
+  description: 'Entry - Great Mosque of Kairouan - Postcard 1900 | Tunisia : Entry of the Great Mosque of Kairouan
+    : Postcard from 1900 | Old Postcard | 1900'
   date_original: '1900'
   source_ref: File:Entry - Great Mosque of Kairouan - Postcard 1900.jpg
   file_or_record: File:Entry - Great Mosque of Kairouan - Postcard 1900.jpg
@@ -71,12 +71,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: df9715f17bcc6822bb695509314aded197b960596492e951d0ac3bf3a3c159f0
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1900 年的明信片影像：突尼斯凯鲁万大清真寺（Great Mosque of Kairouan）的入口。记录未著录拍摄者，明信片署名「东方主义者」（Orientalist），经维基共享资源开放，公有领域。
-  
+note: '一张 1900 年的明信片影像：突尼斯凯鲁万大清真寺（Great Mosque of Kairouan）的入口。记录未著录拍摄者，明信片署名「东方主义者」（Orientalist），经维基共享资源开放，公有领域。
+
+
   凯鲁万是伊斯兰世界最古老的城邑之一，建于公元六世纪末；其大清真寺是北非马格里布地区最重要的伊斯兰建筑，庭院、宣礼塔与拱门构成标准范例。1900 年的突尼斯是法国保护国（1881 年起），欧洲视角的「东方主义」影像大量流通：清真寺、集市、庭院被拍成明信片，寄给殖民地的亲友或作为旅行的纪念。这帧「入口」影像的价值在门：清真寺的入口本身就是一部建筑等级史——门槛、门框、门扇的尺度决定进入者的身体经验。
-  
-  看这张明信片先读门的形制：拱券、雕刻与门板的材质；再想明信片的媒介：一张卡片的尺寸里，一座千年清真寺被压缩成旅游纪念品。
+
+
+  看这张明信片先读门的形制：拱券、雕刻与门板的材质；再想明信片的媒介：一张卡片的尺寸里，一座千年清真寺被压缩成旅游纪念品。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Entry - Great Mosque of Kairouan - Pos](https://photo20c.chenhua.net/photos/1900s/auto-36a75eb9-df9715f1.jpg)

@@ -4,8 +4,7 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: Poston, Arizona. Adobe factory. Women workers carrying adobe to the mixing
-  table.
+title: Poston, Arizona. Adobe factory. Women workers carrying adobe to the mixing table.
 year: 1943
 date_label: '1943'
 era: 20世纪
@@ -38,19 +37,16 @@ license_snapshot:
   fetched_at: '2026-11-09T12:03:33'
   raw_license: Public domain
   credit: Francis Stewart
-  description: Poston, Arizona. Adobe factory. Women workers carrying adobe to the
-    mixing table. | U.S. National Archives and Records Administration | 3 January
-    1943 date QS:P571,+1943-01-03T00:00:00Z/11
+  description: Poston, Arizona. Adobe factory. Women workers carrying adobe to the mixing table. | U.S. National
+    Archives and Records Administration | 3 January 1943 date QS:P571,+1943-01-03T00:00:00Z/11
   date_original: '1943'
-  source_ref: File:Poston, Arizona. Adobe factory. Women workers carrying adobe to
-    the mixing table. - NARA - 536673.jpg
-  file_or_record: File:Poston, Arizona. Adobe factory. Women workers carrying adobe
-    to the mixing table. - NARA - 536673.jpg
+  source_ref: File:Poston, Arizona. Adobe factory. Women workers carrying adobe to the mixing table. - NARA - 536673.jpg
+  file_or_record: File:Poston, Arizona. Adobe factory. Women workers carrying adobe to the mixing table. - NARA
+    - 536673.jpg
 evidence:
   claim: 1943 《Poston, Arizona. Adobe factory. Women 》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Poston, Arizona. Adobe factory. Women workers carrying adobe to
-    the mixing table. - NARA - 536673.jpg
+  catalog_id: File:Poston, Arizona. Adobe factory. Women workers carrying adobe to the mixing table. - NARA - 536673.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Poston,_Arizona._Adobe_factory._Women_workers_carrying_adobe_to_the_mixing_table._-_NARA_-_536673.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -76,12 +72,15 @@ image_original_sha256: b0a39c9a5bdd1ac831e69c6a957e895b3b196305060e948f22936362b
 image_processing: long-edge-1600-q82
 title_original: 'Poston, Arizona. Adobe factory. Women '
 title_note: 按源站描述补全题名
-note: |-
-  一张 1943 年 1 月 3 日的纪实照片：亚利桑那州波斯顿（Poston）日裔隔离营的土砖厂，女工人们把土砖搬上搅拌台。记录署名弗朗西斯·斯图尔特（Francis Stewart），影像属美国国家档案馆（NARA）藏品，经维基共享资源开放，公有领域。
-  
+note: '一张 1943 年 1 月 3 日的纪实照片：亚利桑那州波斯顿（Poston）日裔隔离营的土砖厂，女工人们把土砖搬上搅拌台。记录署名弗朗西斯·斯图尔特（Francis Stewart），影像属美国国家档案馆（NARA）藏品，经维基共享资源开放，公有领域。
+
+
   1942 年罗斯福签署第 9066 号行政令，把约十二万日裔美国人强制关进西部隔离营，波斯顿是其中一处；营中居民在铁丝网的围限内自营生计，土砖厂就是隔离营内的小规模工业之一。斯图尔特是 FSA 驻西南部的摄影师，他的照片留下了隔离营日常的一层：被囚禁的人仍在劳动、仍在组织生产——土砖取自营地附近的土场，砖厂与搅拌台都是居民自建的设施。这张照片的重量，全在它的语境里：劳动与囚禁同框。
-  
-  看这张照片先看她们的姿态：搬砖的女工、搅拌台的布局——一座营中砖厂，就是隔离营经济最朴素的剖面。
+
+
+  看这张照片先看她们的姿态：搬砖的女工、搅拌台的布局——一座营中砖厂，就是隔离营经济最朴素的剖面。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Poston, Arizona. Adobe factory. Women workers carrying adobe to the mixing table.](https://photo20c.chenhua.net/photos/1940s/auto-3d1f1c9e-b0a39c9a.jpg)

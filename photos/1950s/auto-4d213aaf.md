@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T09:30:53'
   raw_license: Public domain
   credit: 毎日新聞社「日本の肖像」・「毎日グラフ」1950年6月10日号
-  description: Takatsukasa Wedding 1950 5 20 | 昭和天皇の皇女・和子内親王の結婚式。貞明皇后・香淳皇后・昭和天皇も列席している。
-    | 毎日新聞社「日本の肖像」・「毎日グラフ」1950年6月10日号 | 1950-05-20
+  description: Takatsukasa Wedding 1950 5 20 | 昭和天皇の皇女・和子内親王の結婚式。貞明皇后・香淳皇后・昭和天皇も列席している。 | 毎日新聞社「日本の肖像」・「毎日グラフ」1950年6月10日号
+    | 1950-05-20
   date_original: '1950'
   source_ref: File:Takatsukasa Wedding 1950 5 20.jpg
   file_or_record: File:Takatsukasa Wedding 1950 5 20.jpg
@@ -69,12 +69,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 8f5f8ce85c0301c822856ed2484def2e03bd20b726d5cb9bca83a7ad28e1d333
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1950 年 5 月 20 日的东京纪实照片：昭和天皇的皇女和子内亲王的婚礼——贞明皇后、香淳皇后与昭和天皇均列席。记录出自每日新闻社「日本の肖像」・「毎日グラフ」1950 年 6 月 10 日号，影像经维基共享资源开放，公有领域。
-  
+note: '一张 1950 年 5 月 20 日的东京纪实照片：昭和天皇的皇女和子内亲王的婚礼——贞明皇后、香淳皇后与昭和天皇均列席。记录出自每日新闻社「日本の肖像」・「毎日グラフ」1950 年 6 月 10 日号，影像经维基共享资源开放，公有领域。
+
+
   1950 年的日本处于战后重建期，皇室仪式是公众生活的重要事件：和子内亲王的婚礼由毎日新闻社摄影报道，「日本の肖像」与「毎日グラフ」是战后日本有影响的摄影画报，用影像报道社会事件。照片记录了仪式的场面与列席的皇室成员——新闻摄影把皇室的公共仪式转译成大众媒体图像，画报的版面让仪式进入千家万户。
-  
-  看这张照片先看仪式场面：列席者的位置与着装——一场 1950 年的皇室婚礼，就是战后日本公共仪式的标准记录，镜头既拍人也拍礼，1950 年的皇室婚礼被完整存档。
+
+
+  看这张照片先看仪式场面：列席者的位置与着装——一场 1950 年的皇室婚礼，就是战后日本公共仪式的标准记录，镜头既拍人也拍礼，1950 年的皇室婚礼被完整存档。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Takatsukasa Wedding 1950 5 20](https://photo20c.chenhua.net/photos/1950s/auto-4d213aaf-8f5f8ce8.jpg)

@@ -4,8 +4,7 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: The center part of the Hondōri street Hiroshima City scattered corpses - 7
-  August 1945 - Kishida Mitsugi
+title: The center part of the Hondōri street Hiroshima City scattered corpses - 7 August 1945 - Kishida Mitsugi
 year: 1945
 date_label: '1945'
 era: 20世纪
@@ -38,19 +37,19 @@ license_snapshot:
   fetched_at: '2026-11-08T22:15:01'
   raw_license: Public domain
   credit: Kishida Mitsugi
-  description: The center part of the Hondōri street Hiroshima City scattered corpses
-    - 7 August 1945 - Kishida Mitsugi | 死体が散乱する広島市本通り付近 | 小松健一・新藤健一編『決定版 広島原爆写真集』勉誠出版、2015年08月06日、
-    ISBN 978-4-585-27023-2 | Taken on 7 August 1945
+  description: The center part of the Hondōri street Hiroshima City scattered corpses - 7 August 1945 - Kishida
+    Mitsugi | 死体が散乱する広島市本通り付近 | 小松健一・新藤健一編『決定版 広島原爆写真集』勉誠出版、2015年08月06日、 ISBN 978-4-585-27023-2 | Taken on 7 August
+    1945
   date_original: '1945'
-  source_ref: File:The center part of the Hondōri street Hiroshima City scattered
-    corpses - 7 August 1945 - Kishida Mitsugi.png
-  file_or_record: File:The center part of the Hondōri street Hiroshima City scattered
-    corpses - 7 August 1945 - Kishida Mitsugi.png
+  source_ref: File:The center part of the Hondōri street Hiroshima City scattered corpses - 7 August 1945 - Kishida
+    Mitsugi.png
+  file_or_record: File:The center part of the Hondōri street Hiroshima City scattered corpses - 7 August 1945 -
+    Kishida Mitsugi.png
 evidence:
   claim: 1945 《The center part of the Hondōri street 》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:The center part of the Hondōri street Hiroshima City scattered
-    corpses - 7 August 1945 - Kishida Mitsugi.png
+  catalog_id: File:The center part of the Hondōri street Hiroshima City scattered corpses - 7 August 1945 - Kishida
+    Mitsugi.png
   reference_url: https://commons.wikimedia.org/wiki/File:The_center_part_of_the_Hond%C5%8Dri_street_Hiroshima_City_scattered_corpses_-_7_August_1945_-_Kishida_Mitsugi.png
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -76,6 +75,8 @@ image_original_sha256: eb1d170c85eec8980e88692973ff563f6076aec4bdedd1c2728ca65cb
 image_processing: long-edge-1600-q82
 title_original: 'The center part of the Hondōri street '
 title_note: 按源站描述补全题名
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![The center part of the Hondōri street Hiroshima City scattered corpses - 7 August 1945 - Kishida Mitsugi](https://photo20c.chenhua.net/photos/1940s/auto-fcdea7ef-eb1d170c.png)

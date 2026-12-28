@@ -64,12 +64,16 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 5dc9ad2c9744097fafe3571a3e2c6fe2b034d93d3e128e5f19a9ce0cd9688763
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1898 至 1899 年的照片：「Bear Lake, LVRR」——熊湖，利哈伊谷铁路。记录署名威廉·H. 劳（William H. Rau），藏克利夫兰艺术博物馆，编号 1988.88，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
-  
+note: '一张约 1898 至 1899 年的照片：「Bear Lake, LVRR」——熊湖，利哈伊谷铁路。记录署名威廉·H. 劳（William H. Rau），藏克利夫兰艺术博物馆，编号 1988.88，CC0 1.0
+  开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
+
+
   LVRR 即利哈伊谷铁路，是宾夕法尼亚州东部的重要线路；劳为铁路公司拍摄沿线风景，熊湖一类的题材属于「铁路广告摄影」——湖光、山林与线路同框，乘客与潜在客户从车厢里看到的就是这种画面。这类照片既是风景，也是产业档案：湖的景色被铁路重新讲述了一遍，风景成为线路的宣传资产。
-  
-  看这张照片先注意岸线与远景的层次：铁路风景照的构图常把水体放在前景、山脊放在远景——熊湖之所以入画，是因为它正好在车窗的取景框里；这张照片的构图，就是旅客的目光。
+
+
+  看这张照片先注意岸线与远景的层次：铁路风景照的构图常把水体放在前景、山脊放在远景——熊湖之所以入画，是因为它正好在车窗的取景框里；这张照片的构图，就是旅客的目光。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Bear Lake, LVRR](https://photo19c.chenhua.net/photos/1890s/cle-fabda08d-5dc9ad2c.jpg)

@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T10:01:48'
   raw_license: Public domain
   credit: Roman Boldyrev from Oakville, ON, Canada
-  description: Baseball game - 1908 (21449833746) | Fonds 1244, Item 1057 (from City
-    of Toronto Archives) | Baseball game - 1908 | 1910-01-01 00:00
+  description: Baseball game - 1908 (21449833746) | Fonds 1244, Item 1057 (from City of Toronto Archives) | Baseball
+    game - 1908 | 1910-01-01 00:00
   date_original: '1910'
   source_ref: File:Baseball game - 1908 (21449833746).jpg
   file_or_record: File:Baseball game - 1908 (21449833746).jpg
@@ -69,12 +69,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 461d9cca351f2650f57687fa941993ac6f33baa8c1fd5290fd9aa9bcc8519364
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1910 年的纪实照片：一场棒球赛（源站题名标注 1908，档案日期标注 1910 年）。记录关联 Roman Boldyrev（加拿大安大略省 Oakville），出自多伦多市档案 Fonds 1244（编号 1057），经维基共享资源开放，公有领域。
-  
+note: '一张约 1910 年的纪实照片：一场棒球赛（源站题名标注 1908，档案日期标注 1910 年）。记录关联 Roman Boldyrev（加拿大安大略省 Oakville），出自多伦多市档案 Fonds 1244（编号
+  1057），经维基共享资源开放，公有领域。
+
+
   世纪之交的北美，棒球是跨越边境的普及运动，小镇球队的比赛常被地方档案与私人收藏记录下来；这张照片出自多伦多市档案的棒球影像序列，记录了那个年代社区体育的日常场景——没有大牌球星，只有比赛本身，这类照片是体育社会史最真实的底料。
-  
-  来源为多伦多市档案收藏，公有领域。看这张照片先找球员的装备与场地条件：手套、球棒与土场的质感，能判断这是正式比赛还是业余聚会——档案照片的价值正在于记录『非著名』的比赛；注意观众的衣着与位置，那是社区体育的社交结构。
+
+
+  来源为多伦多市档案收藏，公有领域。看这张照片先找球员的装备与场地条件：手套、球棒与土场的质感，能判断这是正式比赛还是业余聚会——档案照片的价值正在于记录『非著名』的比赛；注意观众的衣着与位置，那是社区体育的社交结构。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Baseball game - 1908 (21449833746)](https://photo20c.chenhua.net/photos/1910s/auto-d32ecc83-461d9cca.jpg)

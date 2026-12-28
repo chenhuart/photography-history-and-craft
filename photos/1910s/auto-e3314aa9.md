@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "056 glass plate photograph by Sven Gustaf Hellström"
-title_original: "056 glass plate photograph by Sven Gus"
+title: 056 glass plate photograph by Sven Gustaf Hellström
+title_original: 056 glass plate photograph by Sven Gus
 title_note: 按源站题名补全
 year: 1917
 date_label: '1917'
@@ -39,13 +39,11 @@ license_snapshot:
   fetched_at: '2026-11-09T10:14:44'
   raw_license: Public domain
   credit: Sven Gustaf Hellström
-  description: '056 glass plate photograph by Sven Gustaf Hellström | Sven Gustaf
-    Hellström (kamerans ägare) och hans fästmö Märta Bergvall. De var vänner till
-    Doris Pettersson och hennes fästman Gustaf Lindahl och pingsten 1917 bjudna till
-    Doris föräldrars sommarträdgård Villa Viking på Linnégatan 141 i Nya Bellevue
-    i Malmö, där bilden är tagen. Fotografiet är en glasplåt i format 9 x 12 cm. Samtida
-    påskrift på papperskopia: "117. Annandag pingst 28 maj 1917." | Håkan Skogsjö
-    | 1917-05-28'
+  description: '056 glass plate photograph by Sven Gustaf Hellström | Sven Gustaf Hellström (kamerans ägare) och
+    hans fästmö Märta Bergvall. De var vänner till Doris Pettersson och hennes fästman Gustaf Lindahl och pingsten
+    1917 bjudna till Doris föräldrars sommarträdgård Villa Viking på Linnégatan 141 i Nya Bellevue i Malmö, där
+    bilden är tagen. Fotografiet är en glasplåt i format 9 x 12 cm. Samtida påskrift på papperskopia: "117. Annandag
+    pingst 28 maj 1917." | Håkan Skogsjö | 1917-05-28'
   date_original: '1917'
   source_ref: File:056 glass plate photograph by Sven Gustaf Hellström.jpg
   file_or_record: File:056 glass plate photograph by Sven Gustaf Hellström.jpg
@@ -76,12 +74,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: cf1b8cdc2133fa46521fcd88185be51836376b77583de2831371cc193d9071fc
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1917 年 5 月 28 日的玻璃底片照片：摄影师 Sven Gustaf Hellström 与其未婚妻 Märta Bergvall 在马尔默 Villa Viking 花园中。记录出自 Hellström 的玻璃底片收藏，9×12 厘米，经维基共享资源开放，公有领域；源站著录：两人是 Doris Pettersson 夫妇及其未婚夫 Gustaf Lindahl 的朋友，五旬节期间受邀到花园聚会。
-  
+note: '一张 1917 年 5 月 28 日的玻璃底片照片：摄影师 Sven Gustaf Hellström 与其未婚妻 Märta Bergvall 在马尔默 Villa Viking 花园中。记录出自 Hellström
+  的玻璃底片收藏，9×12 厘米，经维基共享资源开放，公有领域；源站著录：两人是 Doris Pettersson 夫妇及其未婚夫 Gustaf Lindahl 的朋友，五旬节期间受邀到花园聚会。
+
+
   这批底片由 Hellström 本人拥有并保存，记录了他与未婚妻参加朋友聚会的场景——玻璃干板时代，摄影师本人也是家庭影像的消费者；同一批照片里既有被拍的客人，也有自拍留念的摄影师，两种身份在同一场合重叠：相机在谁手里，谁就掌握叙事权。
-  
-  来源为维基共享资源，公有领域。看这张照片先注意 9×12 厘米小幅面的构图：小底片意味着近距拍摄与浅景深，人物的面部成为画面中心——这种『小底片的大脸』是那个年代私人照片的典型亲密感；注意未婚妻的姿态与表情，那是被拍摄者的自然状态。
+
+
+  来源为维基共享资源，公有领域。看这张照片先注意 9×12 厘米小幅面的构图：小底片意味着近距拍摄与浅景深，人物的面部成为画面中心——这种『小底片的大脸』是那个年代私人照片的典型亲密感；注意未婚妻的姿态与表情，那是被拍摄者的自然状态。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![056 glass plate photograph by Sven Gus](https://photo20c.chenhua.net/photos/1910s/auto-e3314aa9-cf1b8cdc.jpg)

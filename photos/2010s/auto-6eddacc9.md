@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "ISS-44 Night Earth Observation of an Aurora Australis"
-title_original: "ISS-44 Night Earth Observation of an A"
+title: ISS-44 Night Earth Observation of an Aurora Australis
+title_original: ISS-44 Night Earth Observation of an A
 title_note: 按源站题名补全
 year: 2015
 date_label: '2015'
@@ -39,10 +39,9 @@ license_snapshot:
   fetched_at: '2026-11-08T22:00:06'
   raw_license: Public domain
   credit: NASA/Scott Kelly
-  description: ISS-44 Night Earth Observation of an Aurora Australis | This Night
-    Earth Observation of an Aurora Australis was captured by NASA astronaut Scott
-    Kelly of Expedition 44 on the International Space Station. | https://www.flickr.com/photos/nasa2explore/20252206074/
-    | 2015-07-13
+  description: ISS-44 Night Earth Observation of an Aurora Australis | This Night Earth Observation of an Aurora
+    Australis was captured by NASA astronaut Scott Kelly of Expedition 44 on the International Space Station. |
+    https://www.flickr.com/photos/nasa2explore/20252206074/ | 2015-07-13
   date_original: '2015'
   source_ref: File:ISS-44 Night Earth Observation of an Aurora Australis.jpg
   file_or_record: File:ISS-44 Night Earth Observation of an Aurora Australis.jpg
@@ -73,12 +72,16 @@ image_century: 21century
 image_repo: 21century
 image_original_sha256: 7994905d668eb27bdb89eb7e3c3584cce167a9d533adc7bf0ee58a3222799424
 image_processing: long-edge-1600-q82
-note: |-
-  一帧 2015 年 7 月的航天影像：国际空间站第 44 期长期考察乘组的夜间地球观测——南半球极光，由 NASA 宇航员斯科特·凯利拍摄，源站著录记拍摄日 2015 年 7 月 13 日，记录署名 NASA/Scott Kelly，公有领域。
-  
+note: '一帧 2015 年 7 月的航天影像：国际空间站第 44 期长期考察乘组的夜间地球观测——南半球极光，由 NASA 宇航员斯科特·凯利拍摄，源站著录记拍摄日 2015 年 7 月 13 日，记录署名 NASA/Scott
+  Kelly，公有领域。
+
+
   夜间观测是宇航员摄影的「加时赛」：白天的轨道拍地表，夜晚的轨道拍城市灯光、闪电与极光——凯利这帧拍的是南半球极光在夜侧的边缘。空间站上的夜晚比白天短得多，一次轨道只有几十分钟的夜段，拍到什么全凭运气与坚持；运气是条件，坚持是选择，这张照片两个都占了。
-  
-  看这帧影像先找极光与城市光的对比：一种来自太阳，一种来自人类——夜侧的地球，两种光在同一个画面里；太阳的光与人的光，在轨道上第一次平起平坐。太阳的光与人的光在轨道上第一次平起平坐，这帧影像拍了平权。
+
+
+  看这帧影像先找极光与城市光的对比：一种来自太阳，一种来自人类——夜侧的地球，两种光在同一个画面里；太阳的光与人的光，在轨道上第一次平起平坐。太阳的光与人的光在轨道上第一次平起平坐，这帧影像拍了平权。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![ISS-44 Night Earth Observation of an A](https://photo21c.chenhua.net/photos/2010s/auto-6eddacc9-7994905d.jpg)

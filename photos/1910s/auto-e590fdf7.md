@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Wreck of Farallon, Iliamna Bay- unloading from the wreck, 1910 (THWAITES 127)"
-title_original: "Wreck of Farallon, Iliamna Bay- unload"
+title: Wreck of Farallon, Iliamna Bay- unloading from the wreck, 1910 (THWAITES 127)
+title_original: Wreck of Farallon, Iliamna Bay- unload
 title_note: 按源站题名补全
 year: 1910
 date_label: '1910'
@@ -39,23 +39,18 @@ license_snapshot:
   fetched_at: '2026-11-09T09:57:15'
   raw_license: Public domain
   credit: John E. Thwaites
-  description: 'Wreck of Farallon, Iliamna Bay: unloading from the wreck, 1910 | The
-    Alaska Steamship Co.''s steam schooner Farallon which serviced southeastern Alaska
-    was wrecked in Iliamna Bay on January 5, 1910. John Thwaites was among the shipwrecked
-    passengers . PH Coll 247.52 Subjects (LCTGM): Alaska Steamship Co.--People--Alaska
-    Subjects (LCSH): Shipwreck victims--Alaska--Iliamna Bay; Survival after airplane
-    accidents, shipwrecks, etc.--Alaska--Iliamna Bay | John E. Thwaites Photographs
-    of Alaska | 1910 date QS:P571,+1910-00-00T00:00:00Z/9'
+  description: 'Wreck of Farallon, Iliamna Bay: unloading from the wreck, 1910 | The Alaska Steamship Co.''s steam
+    schooner Farallon which serviced southeastern Alaska was wrecked in Iliamna Bay on January 5, 1910. John Thwaites
+    was among the shipwrecked passengers . PH Coll 247.52 Subjects (LCTGM): Alaska Steamship Co.--People--Alaska
+    Subjects (LCSH): Shipwreck victims--Alaska--Iliamna Bay; Survival after airplane accidents, shipwrecks, etc.--Alaska--Iliamna
+    Bay | John E. Thwaites Photographs of Alaska | 1910 date QS:P571,+1910-00-00T00:00:00Z/9'
   date_original: '1910'
-  source_ref: File:Wreck of Farallon, Iliamna Bay- unloading from the wreck, 1910
-    (THWAITES 127).jpeg
-  file_or_record: File:Wreck of Farallon, Iliamna Bay- unloading from the wreck, 1910
-    (THWAITES 127).jpeg
+  source_ref: File:Wreck of Farallon, Iliamna Bay- unloading from the wreck, 1910 (THWAITES 127).jpeg
+  file_or_record: File:Wreck of Farallon, Iliamna Bay- unloading from the wreck, 1910 (THWAITES 127).jpeg
 evidence:
   claim: 1910 《Wreck of Farallon, Iliamna Bay- unload》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Wreck of Farallon, Iliamna Bay- unloading from the wreck, 1910
-    (THWAITES 127).jpeg
+  catalog_id: File:Wreck of Farallon, Iliamna Bay- unloading from the wreck, 1910 (THWAITES 127).jpeg
   reference_url: https://commons.wikimedia.org/wiki/File:Wreck_of_Farallon,_Iliamna_Bay-_unloading_from_the_wreck,_1910_(THWAITES_127).jpeg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -79,12 +74,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: b20922a10dd8387320a9f61aac6c7cf62aa865fc61ec2d5f80ef0854c4d34030
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1910 年的纪实照片：阿拉斯加蒸汽船『Farallon』号在 Iliamna Bay 失事后，人员从沉船卸载物资。记录署名 John E. Thwaites，藏华盛顿大学图书馆（PH Coll 247.52），经维基共享资源开放，公有领域；源站著录：Thwaites 本人即遇难乘客之一。
-  
+note: '一张 1910 年的纪实照片：阿拉斯加蒸汽船『Farallon』号在 Iliamna Bay 失事后，人员从沉船卸载物资。记录署名 John E. Thwaites，藏华盛顿大学图书馆（PH Coll 247.52），经维基共享资源开放，公有领域；源站著录：Thwaites
+  本人即遇难乘客之一。
+
+
   Farallon 号是阿拉斯加蒸汽船公司服务东南阿拉斯加的沿海蒸汽船，1910 年 1 月 5 日在 Iliamna Bay 失事；Thwaites 作为乘客亲历海难并拍下这批照片——他是受害者、记录者与档案贡献者的三重身份持有者，这使照片具有当事人影像的特殊分量：灾难的见证者亲自保存了证据。
-  
-  来源为维基共享资源，公有领域。看这张照片先注意卸载现场的环境：冬季湾岸、船只残骸与人力搬运同框——这批照片没有专业摄影的构图，但正是这种仓促与寒冷，让它成为海难现场最可信的记录；注意人物衣着与工具，那是求生的全部家当。
+
+
+  来源为维基共享资源，公有领域。看这张照片先注意卸载现场的环境：冬季湾岸、船只残骸与人力搬运同框——这批照片没有专业摄影的构图，但正是这种仓促与寒冷，让它成为海难现场最可信的记录；注意人物衣着与工具，那是求生的全部家当。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Wreck of Farallon, Iliamna Bay- unload](https://photo20c.chenhua.net/photos/1910s/auto-e590fdf7-b20922a1.jpg)

@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Grafkamers rond de Grote Pagode, Rangoon, Myanmar"
-title_original: "Grafkamers rond de Grote Pagode, Rango"
+title: Grafkamers rond de Grote Pagode, Rangoon, Myanmar
+title_original: Grafkamers rond de Grote Pagode, Rango
 title_note: 按源站题名补全
 year: 1880
 date_label: '1880'
@@ -39,14 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-09T11:32:11'
   raw_license: CC0
   credit: Rijksmuseum
-  description: 'Grafkamers rond de Grote Pagode, Rangoon, Myanmar, RP-F-00-6382-1
-    | Identificatie Titel(s): Heiligdommen rond de Schwedagonpagode, Yangon, Myanmar
-    Objecttype: foto albumblad Objectnummer: RP-F-00-6382-1 Opschriften / Merken:
-    onderschrift, recto, handgeschreven: ‘Shrines round the great Pagoda, Rangoon’
-    Omschrijving: Pagode met grafkamers en palmbomen, genomen vanaf een open plaats.
-    Het land heet sinds 1989 officieel Unie van Myanmar, daarvoor heette het Birma.
-    De hoofdstad is sinds 7 november 2005 officieel het centraal gelegen Naypyidaw
-    (bij Pyinmana), zij het dat de verhuizing op die datum p'
+  description: 'Grafkamers rond de Grote Pagode, Rangoon, Myanmar, RP-F-00-6382-1 | Identificatie Titel(s): Heiligdommen
+    rond de Schwedagonpagode, Yangon, Myanmar Objecttype: foto albumblad Objectnummer: RP-F-00-6382-1 Opschriften
+    / Merken: onderschrift, recto, handgeschreven: ‘Shrines round the great Pagoda, Rangoon’ Omschrijving: Pagode
+    met grafkamers en palmbomen, genomen vanaf een open plaats. Het land heet sinds 1989 officieel Unie van Myanmar,
+    daarvoor heette het Birma. De hoofdstad is sinds 7 november 2005 officieel het centraal gelegen Naypyidaw (bij
+    Pyinmana), zij het dat de verhuizing op die datum p'
   date_original: '1880'
   source_ref: File:Grafkamers rond de Grote Pagode, Rangoon, Myanmar, RP-F-00-6382-1.jpg
   file_or_record: File:Grafkamers rond de Grote Pagode, Rangoon, Myanmar, RP-F-00-6382-1.jpg
@@ -77,14 +75,19 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: a0ba74e6fe50e103ecf7c850c57e17f96002583c0a0abe648c0b4edebc73e63c
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1880 年的摄影影像：仰光大金塔周边的龛室与 shrine，摄于缅甸（约 1880 年），出自荷兰国家档案馆相册（Rijksmuseum，编号 RP-F-00-6382-1）；来源维基共享资源，CC0 开放。
-  
+note: '一张 1880 年的摄影影像：仰光大金塔周边的龛室与 shrine，摄于缅甸（约 1880 年），出自荷兰国家档案馆相册（Rijksmuseum，编号 RP-F-00-6382-1）；来源维基共享资源，CC0
+  开放。
+
+
   源站著录交代了画面与题记：自一处开阔地拍摄大金塔（Shwedagon Pagoda）与周边的龛室（grafkamers）及棕榈树；照片正面有手写题记「Shrines round the great Pagoda, Rangoon」。大金塔是缅甸佛教圣地，塔基周边环绕小龛、神龛与纪念室，信徒在此供奉祈祷——这张照片记录的正是圣地外围的宗教景观。
-  
+
+
   19 世纪下半叶，缅甸先后经历三次英缅战争，1886 年上缅甸被并入英属印度；这类照片属于殖民时代东南亚宗教地理的影像记录。
-  
-  看这张照片先找大金塔的金色塔尖与周边小龛的层次，再看棕榈树的位置——圣地景观的尺度感，就藏在大塔与小龛的对比里。手写题记说明这张照片曾被收藏者系统命名，属于档案化的影像。
+
+
+  看这张照片先找大金塔的金色塔尖与周边小龛的层次，再看棕榈树的位置——圣地景观的尺度感，就藏在大塔与小龛的对比里。手写题记说明这张照片曾被收藏者系统命名，属于档案化的影像。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Grafkamers rond de Grote Pagode, Rango](https://photo19c.chenhua.net/photos/1880s/auto-3b3b6b3c-a0ba74e6.jpg)

@@ -37,12 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-08T22:22:12'
   raw_license: Public domain
   credit: Charles Fletcher Lummis / Adam Cuerden
-  description: Charlotte Perkins Gilman c. 1900 | Photographic portrait of Charlotte
-    Perkins Gilman , American author, c. 1900. | This image is available from the
-    United States Library of Congress 's Prints and Photographs division under the
-    digital ID cph.3c06490 . This tag does not indicate the copyright status of the
-    attached work. A normal copyright tag is still required. See Commons:Licensing
-    . | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Charlotte Perkins Gilman c. 1900 | Photographic portrait of Charlotte Perkins Gilman , American author,
+    c. 1900. | This image is available from the United States Library of Congress 's Prints and Photographs division
+    under the digital ID cph.3c06490 . This tag does not indicate the copyright status of the attached work. A normal
+    copyright tag is still required. See Commons:Licensing . | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1900'
   source_ref: File:Charlotte Perkins Gilman c. 1900.jpg
   file_or_record: File:Charlotte Perkins Gilman c. 1900.jpg
@@ -74,12 +72,16 @@ image_repo: 20century
 image_original_sha256: cd50d270174643c5bf9f746db698ebe330ea27ab76f7e300dada000772fc894e
 image_processing: long-edge-1600-q82
 topic_note: 人工按题名/画面复核校正
-note: |-
-  一张约 1900 年的纪实照片：美国作家夏洛特·帕金斯·吉尔曼（Charlotte Perkins Gilman）的肖像。记录出自美国国会图书馆摄影与版画部，数字编号 cph.3c06490，经维基共享资源开放，公有领域；相关影像另见查尔斯·弗莱彻·勒米斯（Charles Fletcher Lummis）旧藏与 Adam Cuerden 的数字化整理。
-  
+note: '一张约 1900 年的纪实照片：美国作家夏洛特·帕金斯·吉尔曼（Charlotte Perkins Gilman）的肖像。记录出自美国国会图书馆摄影与版画部，数字编号 cph.3c06490，经维基共享资源开放，公有领域；相关影像另见查尔斯·弗莱彻·勒米斯（Charles
+  Fletcher Lummis）旧藏与 Adam Cuerden 的数字化整理。
+
+
   吉尔曼（1860–1935）是世纪之交美国最重要的公共知识分子之一：女性主义理论家、小说家，《黄色壁纸》的作者。约 1900 年正是她写作的活跃期——丧偶、分居、以写作为生，同时以演讲和期刊文章介入社会议题。这张肖像的价值在于把一位思想者的面孔留存下来：她不是沙龙里的装饰，而是以笔为工具的公共行动者，照片记录的是「作家的职业形象」而非社交名媛的装扮。
-  
-  看这张照片先读她的目光与衣着——朴素、直接，没有繁复的装饰；再想她的职业：一位靠写作养活自己、又公开谈论女性处境的女作家，在 1900 年的美国意味着什么。
+
+
+  看这张照片先读她的目光与衣着——朴素、直接，没有繁复的装饰；再想她的职业：一位靠写作养活自己、又公开谈论女性处境的女作家，在 1900 年的美国意味着什么。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Charlotte Perkins Gilman c. 1900](https://photo20c.chenhua.net/photos/1900s/auto-2386b6db-cd50d270.jpg)

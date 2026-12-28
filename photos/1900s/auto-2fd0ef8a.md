@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Aboriginal man, Bilin Bilin, sitting outside a tent at the Deebing Creek Aboriginal Mission, ca. 1900"
-title_original: "Aboriginal man, Bilin Bilin, sitting o"
+title: Aboriginal man, Bilin Bilin, sitting outside a tent at the Deebing Creek Aboriginal Mission, ca. 1900
+title_original: Aboriginal man, Bilin Bilin, sitting o
 title_note: 按源站题名补全
 year: 1900
 date_label: '1900'
@@ -39,22 +39,20 @@ license_snapshot:
   fetched_at: '2026-11-09T09:38:30'
   raw_license: Public domain
   credit: Unindentified
-  description: Aboriginal man, Bilin Bilin, sitting outside a tent at the Deebing
-    Creek Aboriginal Mission, ca. 1900 | Aboriginal man, Bilin Bilin, sitting outside
-    a tent at the Deebing Creek Aboriginal Mission, ca. 1900 | Aboriginal man, Bilin
-    Bilin, sitting outside a tent at the Deebing Creek Aboriginal Mission, ca. 1900
-    . John Oxley Library, State Library of Queensland. Retrieved on 15 May 2018 .
-    | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Aboriginal man, Bilin Bilin, sitting outside a tent at the Deebing Creek Aboriginal Mission, ca.
+    1900 | Aboriginal man, Bilin Bilin, sitting outside a tent at the Deebing Creek Aboriginal Mission, ca. 1900
+    | Aboriginal man, Bilin Bilin, sitting outside a tent at the Deebing Creek Aboriginal Mission, ca. 1900 . John
+    Oxley Library, State Library of Queensland. Retrieved on 15 May 2018 . | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1900'
-  source_ref: File:Aboriginal man, Bilin Bilin, sitting outside a tent at the Deebing
-    Creek Aboriginal Mission, ca. 1900.jpg
-  file_or_record: File:Aboriginal man, Bilin Bilin, sitting outside a tent at the
-    Deebing Creek Aboriginal Mission, ca. 1900.jpg
+  source_ref: File:Aboriginal man, Bilin Bilin, sitting outside a tent at the Deebing Creek Aboriginal Mission,
+    ca. 1900.jpg
+  file_or_record: File:Aboriginal man, Bilin Bilin, sitting outside a tent at the Deebing Creek Aboriginal Mission,
+    ca. 1900.jpg
 evidence:
   claim: 1900 《Aboriginal man, Bilin Bilin, sitting o》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Aboriginal man, Bilin Bilin, sitting outside a tent at the Deebing
-    Creek Aboriginal Mission, ca. 1900.jpg
+  catalog_id: File:Aboriginal man, Bilin Bilin, sitting outside a tent at the Deebing Creek Aboriginal Mission,
+    ca. 1900.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Aboriginal_man,_Bilin_Bilin,_sitting_outside_a_tent_at_the_Deebing_Creek_Aboriginal_Mission,_ca._1900.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -78,12 +76,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 850a6d3213b10f66d28e669f560f534e3bebfcfe7bb738a4dddc3c7962fbf536
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1900 年的纪实照片：迪宾溪原住民传教会（Deebing Creek Aboriginal Mission）一位名叫比林·比林（Bilin Bilin）的原住民男子，坐在帐篷外。记录未著录拍摄者，藏于昆士兰州立图书馆约翰·奥克斯利图书馆，经维基共享资源开放，公有领域。
-  
-  源站著录交代了机构背景：迪宾溪传教会是布里斯班附近为原住民设立的基督教传教机构，属于十九世纪末至二十世纪初澳大利亚各地「保护—同化」政策的一部分——原住民被迁离传统土地，在传教会里生活、劳动并接受宗教教育。这张照片因此处在双重语境里：一方面它是一个个体（Bilin Bilin）被记录，另一方面它是机构观看与治理的产物。今天读这类影像，需要同时看到人物的尊严与制度的压迫。
-  
-  看这张照片先读人物的姿态与衣着——传统身体与传教会服装如何并置；再想帐篷的背景：一座传教会的日常空间，也是政策落地的现场。
+note: '一张约 1900 年的纪实照片：迪宾溪原住民传教会（Deebing Creek Aboriginal Mission）一位名叫比林·比林（Bilin Bilin）的原住民男子，坐在帐篷外。记录未著录拍摄者，藏于昆士兰州立图书馆约翰·奥克斯利图书馆，经维基共享资源开放，公有领域。
+
+
+  源站著录交代了机构背景：迪宾溪传教会是布里斯班附近为原住民设立的基督教传教机构，属于十九世纪末至二十世纪初澳大利亚各地「保护—同化」政策的一部分——原住民被迁离传统土地，在传教会里生活、劳动并接受宗教教育。这张照片因此处在双重语境里：一方面它是一个个体（Bilin
+  Bilin）被记录，另一方面它是机构观看与治理的产物。今天读这类影像，需要同时看到人物的尊严与制度的压迫。
+
+
+  看这张照片先读人物的姿态与衣着——传统身体与传教会服装如何并置；再想帐篷的背景：一座传教会的日常空间，也是政策落地的现场。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Aboriginal man, Bilin Bilin, sitting o](https://photo20c.chenhua.net/photos/1900s/auto-2fd0ef8a-850a6d32.jpg)

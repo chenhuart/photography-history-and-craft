@@ -4,8 +4,8 @@ collection: photos
 content_type: print
 type_evidence: 来源/描述：Photochrom 彩色印刷
 review_status: clean
-title: "The theatre, interior, Monte Carlo, Riviera"
-title_original: "The theatre, interior, Monte Carlo, Ri"
+title: The theatre, interior, Monte Carlo, Riviera
+title_original: The theatre, interior, Monte Carlo, Ri
 title_note: 按源站题名补全
 year: 1890
 date_label: '1890'
@@ -39,8 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T07:29:31'
   raw_license: Public domain
   credit: Photochrom Print Collection
-  description: 'The theatre, interior, Monte Carlo, Riviera | Library of Congress
-    Catalog: http://lccn.loc.gov/2001699315 | between 1890 and 1900 date QS:P571,+1500-00-00T00:00:00Z/6,P1319,+1890-00-00T00:00:00Z/9,P1326,+1900-00-00T00:00:00Z/9'
+  description: 'The theatre, interior, Monte Carlo, Riviera | Library of Congress Catalog: http://lccn.loc.gov/2001699315
+    | between 1890 and 1900 date QS:P571,+1500-00-00T00:00:00Z/6,P1319,+1890-00-00T00:00:00Z/9,P1326,+1900-00-00T00:00:00Z/9'
   date_original: '1890'
   source_ref: File:The theatre, interior, Monte Carlo, Riviera-LCCN2001699315.jpg
   file_or_record: File:The theatre, interior, Monte Carlo, Riviera-LCCN2001699315.jpg
@@ -71,12 +71,16 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: c25a2fbfae5b6e86eca56a2f0794c67d6d207bde36c96be535f2ee9595ca8ca0
 image_processing: long-edge-1600-q82
-note: |-
-  一幅约 1890 至 1900 年的 Photochrom（石印彩色）印刷品：蒙特卡洛（Monte Carlo）剧院内部。记录出自 Photochrom 印刷品集，藏美国国会图书馆，编号 LCCN2001699315，经维基共享资源开放，公有领域；源站著录仅此一句，无更多描述。
-  
-  蒙特卡洛在 1860 年代由卡罗三世亲王从博彩废城改造成南法里维埃拉的娱乐首都：歌剧院（加尼叶宫Salle Garnier，加尼叶设计，1878 年落成）1879 年开幕，歌剧院、赌场与酒店构成公国的财政支柱——以税收免税吸引欧洲贵族，娱乐业成了国家生意。Photochrom 在 1890 年代把蒙特卡洛的歌剧院内部以彩色印刷品行销，金色包厢、天鹅绒与吊灯正是套印工艺的拿手戏；此帧因此是「奢华旅游」的图像档案。
-  
-  看这幅印刷品先找包厢的排列：歌剧院的包厢层级就是社交层级；再看吊灯与镜面的色彩——Photochrom 的金属色套印是否到位；最后找观众或空场——空场的剧院更考验画家的空间感，也说明这是为「建筑」而非「演出」拍的。
+note: '一幅约 1890 至 1900 年的 Photochrom（石印彩色）印刷品：蒙特卡洛（Monte Carlo）剧院内部。记录出自 Photochrom 印刷品集，藏美国国会图书馆，编号 LCCN2001699315，经维基共享资源开放，公有领域；源站著录仅此一句，无更多描述。
+
+
+  蒙特卡洛在 1860 年代由卡罗三世亲王从博彩废城改造成南法里维埃拉的娱乐首都：歌剧院（加尼叶宫Salle Garnier，加尼叶设计，1878 年落成）1879 年开幕，歌剧院、赌场与酒店构成公国的财政支柱——以税收免税吸引欧洲贵族，娱乐业成了国家生意。Photochrom
+  在 1890 年代把蒙特卡洛的歌剧院内部以彩色印刷品行销，金色包厢、天鹅绒与吊灯正是套印工艺的拿手戏；此帧因此是「奢华旅游」的图像档案。
+
+
+  看这幅印刷品先找包厢的排列：歌剧院的包厢层级就是社交层级；再看吊灯与镜面的色彩——Photochrom 的金属色套印是否到位；最后找观众或空场——空场的剧院更考验画家的空间感，也说明这是为「建筑」而非「演出」拍的。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![The theatre, interior, Monte Carlo, Ri](https://photo19c.chenhua.net/photos/1890s/auto-68a7e90a-c25a2fbf.jpg)

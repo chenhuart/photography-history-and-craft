@@ -64,12 +64,16 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 48c3ed4faf477befbf72ccfa4564616d0346cf5a1e4545d2d321228cde9af382
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1851 年的照片：题名「新温泉路峡谷」(Gorge de la Nouvelle Route des Eaux-Chaudes)，画面主体是法国比利牛斯山区温泉路沿线的一条峡谷。记录署名 John Stewart（1800–1887），旅英摄影师，现藏克利夫兰艺术博物馆，编号 2021.68，CC0 开放；源站未附著录。
-  
+note: '一张约 1851 年的照片：题名「新温泉路峡谷」(Gorge de la Nouvelle Route des Eaux-Chaudes)，画面主体是法国比利牛斯山区温泉路沿线的一条峡谷。记录署名 John Stewart（1800–1887），旅英摄影师，现藏克利夫兰艺术博物馆，编号
+  2021.68，CC0 开放；源站未附著录。
+
+
   温泉镇（Eaux-Chaudes 等）是比利牛斯山疗养胜地在 19 世纪的雏形，山路与桥梁随之修建，「新路线」的题名本身就带着工程与旅游的双重气息。摄影诞生初期（1839 年起）山地即是热门题材：取景需要徒步与搬运器材，峡谷的陡峭既是拍摄限制也是构图资源。斯图尔特长年活跃于英国上流摄影圈，其山地图像兼具地形记录功能。湿版时代户外曝光以秒计，峡谷水面的处理尤其考验技术。
-  
-  看这张照片先找路线：路的消失点在哪里，水声似乎就在画面里——风景照的纵深永远靠一条被引导的视线。
+
+
+  看这张照片先找路线：路的消失点在哪里，水声似乎就在画面里——风景照的纵深永远靠一条被引导的视线。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Gorge de la Nouvelle Route des Eaux-Chaudes](https://photo19c.chenhua.net/photos/1850s/cle-7c9d7d4a-48c3ed4f.jpg)

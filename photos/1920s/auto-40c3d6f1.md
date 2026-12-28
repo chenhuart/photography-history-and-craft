@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Mrs. Phoebe Apperson Hearst's home, Pleasanton, Cal.- dining room with table setting for four"
-title_original: "Mrs. Phoebe Apperson Hearst's home, Pl"
+title: Mrs. Phoebe Apperson Hearst's home, Pleasanton, Cal.- dining room with table setting for four
+title_original: Mrs. Phoebe Apperson Hearst's home, Pl
 title_note: 按源站题名补全
 year: 1920
 date_label: '1920'
@@ -39,22 +39,20 @@ license_snapshot:
   fetched_at: '2026-11-09T12:26:05'
   raw_license: Public domain
   credit: Johnston, Frances Benjamin, 1864-1952, photographer
-  description: 'Mrs. Phoebe Apperson Hearst''s home, Pleasanton, Cal.- dining room
-    with table setting for four LCCN2004677152 | Title: Mrs. Phoebe Apperson Hearst''s
-    home, Pleasanton, Cal.: dining room with table setting for four Abstract/medium:
-    1 photographic print. | Library of Congress Catalog: https://lccn.loc.gov/2004677152
-    Image download: https://cdn.loc.gov/service/pnp/cph/3b00000/3b02000/3b02400/3b02482r.jpg
+  description: 'Mrs. Phoebe Apperson Hearst''s home, Pleasanton, Cal.- dining room with table setting for four LCCN2004677152
+    | Title: Mrs. Phoebe Apperson Hearst''s home, Pleasanton, Cal.: dining room with table setting for four Abstract/medium:
+    1 photographic print. | Library of Congress Catalog: https://lccn.loc.gov/2004677152 Image download: https://cdn.loc.gov/service/pnp/cph/3b00000/3b02000/3b02400/3b02482r.jpg
     Original url: https://www.loc.gov/pictures/item/2004677152/ | 1920'
   date_original: '1920'
-  source_ref: File:Mrs. Phoebe Apperson Hearst's home, Pleasanton, Cal.- dining room
-    with table setting for four LCCN2004677152.jpg
-  file_or_record: File:Mrs. Phoebe Apperson Hearst's home, Pleasanton, Cal.- dining
-    room with table setting for four LCCN2004677152.jpg
+  source_ref: File:Mrs. Phoebe Apperson Hearst's home, Pleasanton, Cal.- dining room with table setting for four
+    LCCN2004677152.jpg
+  file_or_record: File:Mrs. Phoebe Apperson Hearst's home, Pleasanton, Cal.- dining room with table setting for
+    four LCCN2004677152.jpg
 evidence:
   claim: 1920 《Mrs. Phoebe Apperson Hearst's home, Pl》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Mrs. Phoebe Apperson Hearst's home, Pleasanton, Cal.- dining room
-    with table setting for four LCCN2004677152.jpg
+  catalog_id: File:Mrs. Phoebe Apperson Hearst's home, Pleasanton, Cal.- dining room with table setting for four
+    LCCN2004677152.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Mrs._Phoebe_Apperson_Hearst%27s_home,_Pleasanton,_Cal.-_dining_room_with_table_setting_for_four_LCCN2004677152.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -78,12 +76,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 6b153d0200152e7aec6627c0207042b522523d7209d41dea9c207bdf7716d8a3
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1920 年的照片：加州普莱森顿 Phoebe Apperson Hearst 夫人宅邸的餐厅，四人餐桌布置。记录署名 Frances Benjamin Johnston（1864–1952，美国纪实与肖像摄影先驱），藏美国国会图书馆（编号 LCCN2004677152），公有领域。
-  
+note: '一张约 1920 年的照片：加州普莱森顿 Phoebe Apperson Hearst 夫人宅邸的餐厅，四人餐桌布置。记录署名 Frances Benjamin Johnston（1864–1952，美国纪实与肖像摄影先驱），藏美国国会图书馆（编号
+  LCCN2004677152），公有领域。
+
+
   Johnston 是美国早期最重要的职业女摄影师之一，记录了从南方重建到好莱坞的各个层面；Phoebe Hearst 是出版巨头与慈善家，其普莱森顿牧场宅邸是加州社交生活的中心。这张餐厅照片是 Johnston 宅邸建筑摄影系列中的一帧，记录了镀金时代晚期的室内生活——空间即阶层宣言。
-  
-  来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先注意餐桌布置与室内装饰：餐具的规整、织物的质感与窗外的光线，说明照片的记录目的是呈现宅邸的体面——一张餐厅照，就是一份生活方式的说明书；注意家具的风格混搭，那是加州牧场贵族的趣味。
+
+
+  来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先注意餐桌布置与室内装饰：餐具的规整、织物的质感与窗外的光线，说明照片的记录目的是呈现宅邸的体面——一张餐厅照，就是一份生活方式的说明书；注意家具的风格混搭，那是加州牧场贵族的趣味。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Mrs. Phoebe Apperson Hearst's home, Pl](https://photo20c.chenhua.net/photos/1920s/auto-40c3d6f1-6b153d02.jpg)

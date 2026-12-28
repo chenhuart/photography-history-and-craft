@@ -37,15 +37,13 @@ license_snapshot:
   fetched_at: '2026-11-16T19:45:06'
   raw_license: Public domain
   credit: Great Images in NASA Description
-  description: On January 28, 1986, the Space Shuttle Challenger and her seven-member
-    crew were lost when a ruptured O-ring in the right Solid Rocket Booster caused
-    an explosion soon after launch. After the accident, search and recovery teams
-    worked for months to bring debris from Shuttle to impoundment areas at the Kennedy
-    Space Center and the Cape Canaveral Air Force Station, where reconstruction teams
-    separated the pieces of the orbiter from those of the External Tank and the Solid
-    Rocket Boosters. Taped squares on the floor turned the impoundment areas into
-    a grid in which the reconstruction teams could piece together the Shuttle debris
-    like a puzzle with many missing segments. Shown here is the reassembled Orbiter.
+  description: On January 28, 1986, the Space Shuttle Challenger and her seven-member crew were lost when a ruptured
+    O-ring in the right Solid Rocket Booster caused an explosion soon after launch. After the accident, search and
+    recovery teams worked for months to bring debris from Shuttle to impoundment areas at the Kennedy Space Center
+    and the Cape Canaveral Air Force Station, where reconstruction teams separated the pieces of the orbiter from
+    those of the External Tank and the Solid Rocket Boosters. Taped squares on the floor turned the impoundment
+    areas into a grid in which the reconstruction teams could piece together the Shuttle debris like a puzzle with
+    many missing segments. Shown here is the reassembled Orbiter.
   date_original: '1986-04-09'
   source_ref: File:STS-51-L Recovered Debris (Orbiter) - GPN-2004-00002.jpg
   file_or_record: File:STS-51-L Recovered Debris (Orbiter) - GPN-2004-00002.jpg
@@ -76,11 +74,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 21c0e3212e305f110c36bed7e8b20cbd0475e540639d6b1495ca551629d83f18
 image_processing: long-edge-1600-q82
-note: |-
-  一帧航天影像：挑战者号回收残骸中的轨道器部件，编号 GPN-2004-00002。源站著录写明：1986 年 1 月 28 日挑战者与七名乘组因右侧固体火箭助推器 O 型环失效失事，搜救队历时数月把残骸从大西洋运回肯尼迪航天中心与卡纳维拉尔角的扣留区，重建团队在此分离、拼合残骸以查明原因。
+note: '一帧航天影像：挑战者号回收残骸中的轨道器部件，编号 GPN-2004-00002。源站著录写明：1986 年 1 月 28 日挑战者与七名乘组因右侧固体火箭助推器 O 型环失效失事，搜救队历时数月把残骸从大西洋运回肯尼迪航天中心与卡纳维拉尔角的扣留区，重建团队在此分离、拼合残骸以查明原因。
+
   「回收残骸」是事故调查最沉默也最繁重的部分：数月里，打捞船与潜水员从海底取出成百上千块碎片，编号、登记、拼合——挑战者号的解体序列就是这样一块一块被还原的。这帧影像拍的是拼合之前：残骸陈列，等待被解读。
+
   看这帧影像先找碎片的边缘：断裂的形状会说话——材料如何断，决定事故如何被解释。
-  补充：画面中残骸陈列于扣留区，碎片边缘变形清晰，编号标记可见；帧编号 GPN-2004-00002，出自 NASA 档案影像。
+
+  补充：画面中残骸陈列于扣留区，碎片边缘变形清晰，编号标记可见；帧编号 GPN-2004-00002，出自 NASA 档案影像。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![STS-51-L Recovered Debris (Orbiter) - GPN-2004-00002](https://photo20c.chenhua.net/photos/1980s/auto-d2ab9b5f-21c0e321.jpg)

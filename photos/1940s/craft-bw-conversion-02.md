@@ -7,7 +7,7 @@ review_status: clean
 title: Ansel Adams - Farm workers and Mt. Williamson.jpg
 title_zh: 亚当斯：农工与威廉姆森山
 year: 1943
-date_label: '1943 date QS:P571,+1943-00-00T00:00:00Z/9'
+date_label: 1943 date QS:P571,+1943-00-00T00:00:00Z/9
 era: 20世纪
 kind: 历史影像
 theme: 历史
@@ -26,7 +26,7 @@ page_url: https://commons.wikimedia.org/wiki/File:Ansel_Adams_-_Farm_workers_and
 page_url_basis: 文件页著录
 license: Public domain
 license_raw: null
-license_url: 
+license_url: null
 tier: L1
 rights_status: CC 授权
 commercial_ok: true
@@ -37,14 +37,15 @@ license_snapshot:
   fetched_at: '2026-12-10T21:55:10'
   raw_license: Public domain
   credit: This image is available from the United States Library of Congress 's Prints and Photographs divisio
-  description: 'Original caption: Farm, farm workers, Mt. Williamson in background, Manzanar Relocation Center, California.'
-  date_original: '1943 date QS:P571,+1943-00-00T00:00:00Z/9'
-  source_ref: 'File:Ansel Adams - Farm workers and Mt. Williamson.jpg'
-  file_or_record: 'File:Ansel Adams - Farm workers and Mt. Williamson.jpg'
+  description: 'Original caption: Farm, farm workers, Mt. Williamson in background, Manzanar Relocation Center,
+    California.'
+  date_original: 1943 date QS:P571,+1943-00-00T00:00:00Z/9
+  source_ref: File:Ansel Adams - Farm workers and Mt. Williamson.jpg
+  file_or_record: File:Ansel Adams - Farm workers and Mt. Williamson.jpg
 evidence:
   claim: 1943 亚当斯：农工与威廉姆森山
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:Ansel Adams - Farm workers and Mt. Williamson.jpg'
+  catalog_id: File:Ansel Adams - Farm workers and Mt. Williamson.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Ansel_Adams_-_Farm_workers_and_Mt._Williamson.jpg
   checked_at: '2026-12-10'
   status: 已核对源站著录
@@ -60,10 +61,12 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Ansel_Adams_-_Farm_workers_and_Mt._Williamson.jpg/1920px-Ansel_Adams_-_Farm_workers_and_Mt._Williamson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/9/94/Ansel_Adams_-_Farm_workers_and_Mt._Williamson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张安塞尔·亚当斯 1943 年拍摄的农工与威廉姆森山黑白照片：记录来源维基共享资源，公有领域。画面呈现内华达山脉威廉姆森山下的农工场景——亚当斯在 1940 年代为农业安全署（FSA 的视觉档案延伸）与个人项目拍摄了大量农业与劳工影像；从彩色场景到黑白影调的转换，本质是红绿蓝通道的加权重组：绿色植被在黑白里变暗、红黄暖色变亮，滤镜与通道权重决定「什么变亮什么变暗」。黑白不是去掉颜色，是重新分配影调：彩色场景转黑白时，红镜压暗天空、黄镜提亮皮肤、绿镜拉开植被——滤镜决定哪种颜色变亮哪种变暗。亚当斯的区域曝光法把黑白影调分级推到极致：从纯黑到纯白分十个区，每个区有独立的曝光与显影策略。
-  
-  这张照片先看人物与山的比例——劳动的尺度感；再看天空的影调——滤镜选择的直接证据。
+note: '一张安塞尔·亚当斯 1943 年拍摄的农工与威廉姆森山黑白照片：记录来源维基共享资源，公有领域。画面呈现内华达山脉威廉姆森山下的农工场景——亚当斯在 1940 年代为农业安全署（FSA 的视觉档案延伸）与个人项目拍摄了大量农业与劳工影像；从彩色场景到黑白影调的转换，本质是红绿蓝通道的加权重组：绿色植被在黑白里变暗、红黄暖色变亮，滤镜与通道权重决定「什么变亮什么变暗」。黑白不是去掉颜色，是重新分配影调：彩色场景转黑白时，红镜压暗天空、黄镜提亮皮肤、绿镜拉开植被——滤镜决定哪种颜色变亮哪种变暗。亚当斯的区域曝光法把黑白影调分级推到极致：从纯黑到纯白分十个区，每个区有独立的曝光与显影策略。
+
+
+  这张照片先看人物与山的比例——劳动的尺度感；再看天空的影调——滤镜选择的直接证据。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

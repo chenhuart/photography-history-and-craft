@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Buddhist procession, Shanghai, Shanghai Shi, China, ca.1900-1919"
-title_original: "Buddhist procession, Shanghai, Shangha"
+title: Buddhist procession, Shanghai, Shanghai Shi, China, ca.1900-1919
+title_original: Buddhist procession, Shanghai, Shangha
 title_note: 按源站题名补全
 year: 1900
 date_label: '1900'
@@ -39,23 +39,19 @@ license_snapshot:
   fetched_at: '2026-11-09T10:02:39'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: 'Buddhist procession, Shanghai, Shanghai Shi, China, ca.1900-1919 (IMP-YDS-RG008-358-0008-0025)
-    | Buddhist procession, Shanghai, Shanghai Shi, China, ca.1900-1919 "This is a
-    picture of a Buddhist procession of some kind in Shanghai. The priests, with their
-    orchestra of shrill flutes, are Buddhists (shaved heads). An idol procession.";
-    Captions for this set of lantern slides from the papers of Oliver and Jennie Logan,
-    American Presbyterian missionaries in Hunan, were provided by their daughter Elsa.
-    Subject (aat) : general views Photographer : Unidentified Filename : IMP-YDS-RG008-358-0008-0025 '
+  description: 'Buddhist procession, Shanghai, Shanghai Shi, China, ca.1900-1919 (IMP-YDS-RG008-358-0008-0025) |
+    Buddhist procession, Shanghai, Shanghai Shi, China, ca.1900-1919 "This is a picture of a Buddhist procession
+    of some kind in Shanghai. The priests, with their orchestra of shrill flutes, are Buddhists (shaved heads).
+    An idol procession."; Captions for this set of lantern slides from the papers of Oliver and Jennie Logan, American
+    Presbyterian missionaries in Hunan, were provided by their daughter Elsa. Subject (aat) : general views Photographer
+    : Unidentified Filename : IMP-YDS-RG008-358-0008-0025 '
   date_original: '1900'
-  source_ref: File:Buddhist procession, Shanghai, Shanghai Shi, China, ca.1900-1919
-    (IMP-YDS-RG008-358-0008-0025).jpg
-  file_or_record: File:Buddhist procession, Shanghai, Shanghai Shi, China, ca.1900-1919
-    (IMP-YDS-RG008-358-0008-0025).jpg
+  source_ref: File:Buddhist procession, Shanghai, Shanghai Shi, China, ca.1900-1919 (IMP-YDS-RG008-358-0008-0025).jpg
+  file_or_record: File:Buddhist procession, Shanghai, Shanghai Shi, China, ca.1900-1919 (IMP-YDS-RG008-358-0008-0025).jpg
 evidence:
   claim: 1900 《Buddhist procession, Shanghai, Shangha》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Buddhist procession, Shanghai, Shanghai Shi, China, ca.1900-1919
-    (IMP-YDS-RG008-358-0008-0025).jpg
+  catalog_id: File:Buddhist procession, Shanghai, Shanghai Shi, China, ca.1900-1919 (IMP-YDS-RG008-358-0008-0025).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Buddhist_procession,_Shanghai,_Shanghai_Shi,_China,_ca.1900-1919_(IMP-YDS-RG008-358-0008-0025).jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -79,12 +75,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 2897e6337a1beb303fd8d1c7c1179f461f26e1edc871e1ed11ad29c57c575190
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1900 至 1919 年的黑白纪实照片：上海的一次佛教游行，编号 IMP-YDS-RG008-358-0008-0025，作者不详，公有领域。源站著录给出图说：「这是一张上海某种佛教游行的照片。僧侣们带着尖锐的笛子乐队，他们是佛教徒（剃发）。一次神像游行。」照片出自 Olive 等人文件中的幻灯片（lantern slides）说明文字。
-  
+note: '一张约 1900 至 1919 年的黑白纪实照片：上海的一次佛教游行，编号 IMP-YDS-RG008-358-0008-0025，作者不详，公有领域。源站著录给出图说：「这是一张上海某种佛教游行的照片。僧侣们带着尖锐的笛子乐队，他们是佛教徒（剃发）。一次神像游行。」照片出自
+  Olive 等人文件中的幻灯片（lantern slides）说明文字。
+
+
   世纪之交的上海，佛教与民间信仰的游行仍是城市生活的重要景观：神像、仪仗、乐队与香客构成游行的全部要素；这张照片的记录来自幻灯片说明，提示它曾用于讲演或教学的展示。幻灯片的「图说」是那个年代影像知识传播的常见形式——照片与文字互为注脚。照片经维基共享资源开放，公有领域。
-  
-  看这张照片先找乐队与神像的位置：一场游行的秩序，是由乐器、神像与香客的相对位置排定的。
+
+
+  看这张照片先找乐队与神像的位置：一场游行的秩序，是由乐器、神像与香客的相对位置排定的。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Buddhist procession, Shanghai, Shangha](https://photo20c.chenhua.net/photos/1900s/auto-6631ceb8-2897e633.jpg)

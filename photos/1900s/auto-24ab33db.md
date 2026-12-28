@@ -37,14 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-09T10:17:57'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Nuthurst Primary School, West Sussex, England - 19th century | St Andrew's
-    Primary School on Nuthurst Street looking north in Nuthurst , West Sussex , England.
-    The school was built as a National School in 1856 on the site of a previous school
-    established in 1824. This new mixed school, shown here, was of one classroom for
-    76 pupils, and a teacher's house. The school was extended at the rear in 1961.
-    Despite its age, the school is unlisted. The postcard photograph is from the second
-    half of the 19th century, with no indication of photographer or publisher. The
-    edges of the card have been trimme
+  description: Nuthurst Primary School, West Sussex, England - 19th century | St Andrew's Primary School on Nuthurst
+    Street looking north in Nuthurst , West Sussex , England. The school was built as a National School in 1856
+    on the site of a previous school established in 1824. This new mixed school, shown here, was of one classroom
+    for 76 pupils, and a teacher's house. The school was extended at the rear in 1961. Despite its age, the school
+    is unlisted. The postcard photograph is from the second half of the 19th century, with no indication of photographer
+    or publisher. The edges of the card have been trimme
   date_original: '1900'
   source_ref: File:Nuthurst Primary School, West Sussex, England - 19th century.jpg
   file_or_record: File:Nuthurst Primary School, West Sussex, England - 19th century.jpg
@@ -77,12 +75,15 @@ image_original_sha256: 8d098036fa34db776ff9d3016f28b7ea6f1743df3e2dfb9508f73d8e6
 image_processing: long-edge-1600-q82
 title_original: 'Nuthurst Primary School, West Sussex, '
 title_note: 按源站描述补全题名
-note: |-
-  一张约 1900 年的明信片影像：英格兰西萨塞克斯郡纳赫斯特（Nuthurst）的圣安德鲁小学（St Andrew  Primary School）。记录未著录拍摄者，经维基共享资源开放，公有领域。
-  
+note: '一张约 1900 年的明信片影像：英格兰西萨塞克斯郡纳赫斯特（Nuthurst）的圣安德鲁小学（St Andrew  Primary School）。记录未著录拍摄者，经维基共享资源开放，公有领域。
+
+
   源站著录交代了学校的身世：它最初作为国民学校（National School）建于 1856 年，址在更早一所 1824 年学校的旧址上；后来改建为一所单教室的混合学校，可容纳 76 名学生，另配教师住宅，其后又在后侧扩建。也就是说，这张明信片记录的是英国乡村教育体系里最标准的形态：一间教室、一位教师、一个教区——「国民学校」运动正是十九世纪英国普及初等教育的主力。明信片媒介又加了一层时代语境：世纪之交的乡村风景与建筑是旅游记忆的载体，学校这类「地方机构」也进入方寸卡面。
-  
-  看这张明信片先找教室的窗户与门——单教室学校如何采光与分隔空间；再想 76 名学生挤在一间教室里意味着什么：世纪之交乡村教育的真实规模。
+
+
+  看这张明信片先找教室的窗户与门——单教室学校如何采光与分隔空间；再想 76 名学生挤在一间教室里意味着什么：世纪之交乡村教育的真实规模。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Nuthurst Primary School, West Sussex, England - 19th century](https://photo20c.chenhua.net/photos/1900s/auto-24ab33db-8d098036.jpg)

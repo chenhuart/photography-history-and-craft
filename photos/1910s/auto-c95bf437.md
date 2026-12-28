@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Blanche Scott in biplane over Dominguez Field at the Air Meet 1912 CHS-11726"
-title_original: "Blanche Scott in biplane over Domingue"
+title: Blanche Scott in biplane over Dominguez Field at the Air Meet 1912 CHS-11726
+title_original: Blanche Scott in biplane over Domingue
 title_note: 按源站题名补全
 year: 1912
 date_label: '1912'
@@ -39,24 +39,19 @@ license_snapshot:
   fetched_at: '2026-11-09T11:44:35'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Blanche Scott in biplane over Dominguez Field at the Air Meet 1912
-    CHS-11726 | Photograph of Miss Blanche Stuart Scott in the air over Dominguez
-    Field at the Air Meet, 1912. Scott's Curtiss biplane is at center and is climbing
-    towards the camera. It is silhouetted against a cloudy background. Many spectators
-    are watching America's fist female aviator from grandstands at right, and several
-    more are standing on the runway at center. The left side of the runway is lined
-    with early-model automobiles. A caption below the image reads"Man's dream of transportation
-    above the earth is exemplified by th
+  description: Blanche Scott in biplane over Dominguez Field at the Air Meet 1912 CHS-11726 | Photograph of Miss
+    Blanche Stuart Scott in the air over Dominguez Field at the Air Meet, 1912. Scott's Curtiss biplane is at center
+    and is climbing towards the camera. It is silhouetted against a cloudy background. Many spectators are watching
+    America's fist female aviator from grandstands at right, and several more are standing on the runway at center.
+    The left side of the runway is lined with early-model automobiles. A caption below the image reads"Man's dream
+    of transportation above the earth is exemplified by th
   date_original: '1912'
-  source_ref: File:Blanche Scott in biplane over Dominguez Field at the Air Meet 1912
-    CHS-11726.jpg
-  file_or_record: File:Blanche Scott in biplane over Dominguez Field at the Air Meet
-    1912 CHS-11726.jpg
+  source_ref: File:Blanche Scott in biplane over Dominguez Field at the Air Meet 1912 CHS-11726.jpg
+  file_or_record: File:Blanche Scott in biplane over Dominguez Field at the Air Meet 1912 CHS-11726.jpg
 evidence:
   claim: 1912 《Blanche Scott in biplane over Domingue》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Blanche Scott in biplane over Dominguez Field at the Air Meet 1912
-    CHS-11726.jpg
+  catalog_id: File:Blanche Scott in biplane over Dominguez Field at the Air Meet 1912 CHS-11726.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Blanche_Scott_in_biplane_over_Dominguez_Field_at_the_Air_Meet_1912_CHS-11726.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -80,12 +75,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 0573c503911091c2f9702dfdf3fbdf603cf0c27f430b87b88b28051ceabffda7
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1912 年的照片：女飞行员 Blanche Stuart Scott 驾驶寇蒂斯双翼机飞过多明格斯飞行场。记录未署作者，经维基共享资源开放，公有领域；源站著录：飞机居中朝镜头爬升，逆光呈剪影，右侧看台大量观众观看这位美国首位女飞行员。
-  
+note: '一张约 1912 年的照片：女飞行员 Blanche Stuart Scott 驾驶寇蒂斯双翼机飞过多明格斯飞行场。记录未署作者，经维基共享资源开放，公有领域；源站著录：飞机居中朝镜头爬升，逆光呈剪影，右侧看台大量观众观看这位美国首位女飞行员。
+
+
   Blanche Stuart Scott 是美国第一位职业女飞行员，1910 年代在美国各地飞行集会上表演；1912 年的多明格斯集会是她职业生涯的代表性场合。这张照片以剪影构图记录了她在空中的瞬间——观众、看台与飞机同框，构成早期航空表演的完整场景。
-  
-  来源为维基共享资源，公有领域。看这张照片先注意剪影效果：飞机在多云天空的逆光下成为黑色轮廓，这种处理让照片有了海报感——女飞行员的形象被光线放大成一种时代象征，而非单纯的技术记录。
+
+
+  来源为维基共享资源，公有领域。看这张照片先注意剪影效果：飞机在多云天空的逆光下成为黑色轮廓，这种处理让照片有了海报感——女飞行员的形象被光线放大成一种时代象征，而非单纯的技术记录。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Blanche Scott in biplane over Domingue](https://photo20c.chenhua.net/photos/1910s/auto-c95bf437-0573c503.jpg)

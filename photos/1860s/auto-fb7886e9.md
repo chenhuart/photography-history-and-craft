@@ -37,12 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-09T11:39:42'
   raw_license: Public domain
   credit: Mathew Benjamin Brady
-  description: 'Face detail, Ambrose Burnside (cropped) | "Portrait of Maj. Gen. Ambrose
-    E. Burnside, officer of the Federal Army". Negative: glass, wet collodion. | This
-    image is available from the United States Library of Congress ''s Prints and Photographs
-    division under the digital ID cwpb.05368 . This tag does not indicate the copyright
-    status of the attached work. A normal copyright tag is still required. See Commons:Licensing
-    . | between 1860 and 1865 date QS:P,+1860-00-00T00:00:00Z/8,P1319,+1860-00-00T00:00:00Z/9,P1326,+1865-00-00T00:00:00Z/9'
+  description: 'Face detail, Ambrose Burnside (cropped) | "Portrait of Maj. Gen. Ambrose E. Burnside, officer of
+    the Federal Army". Negative: glass, wet collodion. | This image is available from the United States Library
+    of Congress ''s Prints and Photographs division under the digital ID cwpb.05368 . This tag does not indicate
+    the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing .
+    | between 1860 and 1865 date QS:P,+1860-00-00T00:00:00Z/8,P1319,+1860-00-00T00:00:00Z/9,P1326,+1865-00-00T00:00:00Z/9'
   date_original: '1860'
   source_ref: File:Face detail, Ambrose Burnside (cropped).jpg
   file_or_record: File:Face detail, Ambrose Burnside (cropped).jpg
@@ -75,11 +74,16 @@ image_original_sha256: 269b36639b1f04a5161fe77ff47ce39ac9e1563df8095cc7a759cef33
 image_processing: long-edge-1600-q82
 title_original: Face detail, Ambrose Burnside (cropped…
 title_note: 按 Commons 文件名补全
-note: |-
-  一帧 1860 年的纪实照片影像：《面部特写，安布罗斯·伯恩赛德》（裁切）。记录署名布雷迪（Mathew Benjamin Brady），经维基共享资源开放，公有领域。源站著录：此为「联邦军军官安布罗斯·E·伯恩赛德少将肖像」，底片为玻璃湿版；数字版由美国国会图书馆摄影版画部以编号 cwpb.05368 开放，与同组另两件面部特写属同一底片的裁切。
+note: '一帧 1860 年的纪实照片影像：《面部特写，安布罗斯·伯恩赛德》（裁切）。记录署名布雷迪（Mathew Benjamin Brady），经维基共享资源开放，公有领域。源站著录：此为「联邦军军官安布罗斯·E·伯恩赛德少将肖像」，底片为玻璃湿版；数字版由美国国会图书馆摄影版画部以编号
+  cwpb.05368 开放，与同组另两件面部特写属同一底片的裁切。
+
   布雷迪工作室在 1860 年前后为联邦军将领批量留影，同一底片裁切出不同景别的版本，是当时照片销售的常见做法。湿版玻璃底片的影像密度高，裁切特写仍能保留军装与面部细节。
+
   看这张照片先对比完整肖像与特写的取景差异：裁切改变了叙事重心——全景讲职位，特写讲面孔；同一张底片，两种阅读方式。
-  补充：画面为伯恩赛德面部特写裁切版，玻璃湿版底片；观看时先找面部细节，再看裁切范围。
+
+  补充：画面为伯恩赛德面部特写裁切版，玻璃湿版底片；观看时先找面部细节，再看裁切范围。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Face detail, Ambrose Burnside (cropped)](https://photo19c.chenhua.net/photos/1860s/auto-fb7886e9-269b3663.jpg)

@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Captain Robert F. Scott's party \"at the south pole\", 1911 (exbt-iceberg-46)"
-title_original: "Captain Robert F. Scott's party \"at th"
+title: Captain Robert F. Scott's party "at the south pole", 1911 (exbt-iceberg-46)
+title_original: Captain Robert F. Scott's party "at th
 title_note: 按源站题名补全
 year: 1911
 date_label: '1911'
@@ -39,14 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-08T22:20:10'
   raw_license: Public domain
   credit: Bowers, H. R. (Henry Robertson), 1883-1912
-  description: 'Captain Robert F. Scott''s party "at the south pole", 1911 (exbt-iceberg-46)
-    | Captain Robert F. Scott''s party "at the south pole", 1911 Captain Robert F.
-    Scott''s party "at the south pole", 1911. Left to right -- Captain Oates, Lieutenant
-    Bowers, Captain Scott, Dr. Wilson, P.O. Evans. From p. 280 in the book: Herbert
-    G. Pontin. The great white south; or, With Scott in the Antarctic, being an account
-    of experiences with Captain Scott''s South Pole Expedition and of the nature life
-    of the Antarctic. New York: R.M. McBride & Company, 1923. Geographic Subject (Continent)
-    : Antarctica Photographer : '
+  description: 'Captain Robert F. Scott''s party "at the south pole", 1911 (exbt-iceberg-46) | Captain Robert F.
+    Scott''s party "at the south pole", 1911 Captain Robert F. Scott''s party "at the south pole", 1911. Left to
+    right -- Captain Oates, Lieutenant Bowers, Captain Scott, Dr. Wilson, P.O. Evans. From p. 280 in the book: Herbert
+    G. Pontin. The great white south; or, With Scott in the Antarctic, being an account of experiences with Captain
+    Scott''s South Pole Expedition and of the nature life of the Antarctic. New York: R.M. McBride & Company, 1923.
+    Geographic Subject (Continent) : Antarctica Photographer : '
   date_original: '1911'
   source_ref: File:Captain Robert F. Scott's party "at the south pole", 1911 (exbt-iceberg-46).jpg
   file_or_record: File:Captain Robert F. Scott's party "at the south pole", 1911 (exbt-iceberg-46).jpg
@@ -77,12 +75,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: a1b55fe23194bd10619c4af682b285f6e6a059faf5b3bfa37e689d638af2fb60
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1911 至 1912 年的照片：Scott 船长的南极点队伍，自左至右为 Oates、Bowers、Scott、Wilson 医生与 Evans。记录关联 H. R. Bowers（1883–1912）与 Herbert Ponting 的南极影像出版，刊于 Ponting《The Great White South》第 280 页，经维基共享资源开放，公有领域。
-  
+note: '一张约 1911 至 1912 年的照片：Scott 船长的南极点队伍，自左至右为 Oates、Bowers、Scott、Wilson 医生与 Evans。记录关联 H. R. Bowers（1883–1912）与
+  Herbert Ponting 的南极影像出版，刊于 Ponting《The Great White South》第 280 页，经维基共享资源开放，公有领域。
+
+
   Scott 探险队 1912 年 1 月抵达南极点，发现阿蒙森旗帜后返程，全员在补给耗尽中遇难；这批由 Bowers、Ponting 等人拍摄的影像随著作出版，成为公众认识这次探险的主要视觉来源。照片中五人并立的姿态，是探险影像中最著名的集体构图之一：它被反复刊行，成为那次未竟之旅的官方形象。
-  
-  来源为维基共享资源，公有领域。看这张照片先注意五人的站位与风雪中的衣着：毛皮与护目镜的包裹方式说明了极地的严酷，而旗帜与标语的缺席让画面显得克制——这是一张关于『人』而非『风景』的照片；注意每个人的面部，五张脸之后是五种不同的死亡方式。
+
+
+  来源为维基共享资源，公有领域。看这张照片先注意五人的站位与风雪中的衣着：毛皮与护目镜的包裹方式说明了极地的严酷，而旗帜与标语的缺席让画面显得克制——这是一张关于『人』而非『风景』的照片；注意每个人的面部，五张脸之后是五种不同的死亡方式。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Captain Robert F. Scott's party "at th](https://photo20c.chenhua.net/photos/1910s/auto-9db41e2d-a1b55fe2.jpg)

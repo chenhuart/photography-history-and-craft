@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "WRNY, New York's Latest Broadcaster, 1925"
-title_original: "WRNY, New York's Latest Broadcaster, 1"
+title: WRNY, New York's Latest Broadcaster, 1925
+title_original: WRNY, New York's Latest Broadcaster, 1
 title_note: 按源站题名补全
 year: 1925
 date_label: '1925'
@@ -39,9 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T10:11:34'
   raw_license: Public domain
   credit: The New York Times
-  description: WRNY, New York's Latest Broadcaster, 1925 | Caption text says "The
-    500-watt Transmitter Is Located Atop the Hotel Roosevelt. The Wave Length is 258.5
-    meters" | The New York Times, July 5, 1925 | 07-05-1925
+  description: WRNY, New York's Latest Broadcaster, 1925 | Caption text says "The 500-watt Transmitter Is Located
+    Atop the Hotel Roosevelt. The Wave Length is 258.5 meters" | The New York Times, July 5, 1925 | 07-05-1925
   date_original: '1925'
   source_ref: File:WRNY, New York's Latest Broadcaster, 1925.jpg
   file_or_record: File:WRNY, New York's Latest Broadcaster, 1925.jpg
@@ -72,14 +71,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 79536b1e3510e2bcdf3b76c47c819c3920a89a46142ee941ad8086902ce6b635
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1925 年 7 月 5 日的新闻照片：纽约最新广播电台 WRNY。《纽约时报》当日配文：500 瓦发射机位于罗斯福大厦顶部，波长 258.5 米。影像经维基共享资源开放，公有领域。
-  
+note: '一张 1925 年 7 月 5 日的新闻照片：纽约最新广播电台 WRNY。《纽约时报》当日配文：500 瓦发射机位于罗斯福大厦顶部，波长 258.5 米。影像经维基共享资源开放，公有领域。
+
+
   画面记录发射设施与大厦的关联：照片出版于时报，图像与配文互相作证，构成完整的新闻档案单元；技术参数（500 瓦、258.5 米）由报章文字补全，照片因此是「技术新闻」的早期样本。
-  
+
+
   1925 年是美国商业广播前夜：纽约大报社与广播电台互相借势，时报的摄影记录既是新闻也是行业档案；WRNY 后来成为纽约知名电台，这张照片即其早期影像，记录了城市广播业的起步时刻。
-  
-  看这张照片先找大厦顶部与发射设施的关联——在摩天楼顶装发射机，是二十年代城市技术的浪漫想象，也是真实的工程挑战；一张照片里的天线，撑起了一个行业的开局。
+
+
+  看这张照片先找大厦顶部与发射设施的关联——在摩天楼顶装发射机，是二十年代城市技术的浪漫想象，也是真实的工程挑战；一张照片里的天线，撑起了一个行业的开局。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![WRNY, New York's Latest Broadcaster, 1](https://photo20c.chenhua.net/photos/1920s/auto-d9fad3f2-79536b1e.jpg)

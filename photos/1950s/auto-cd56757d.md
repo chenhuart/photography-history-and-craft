@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Kastrup Airport CPH, Copenhagen. Flight kitchen 1950s, 1960s"
-title_original: "Kastrup Airport CPH, Copenhagen. Fligh"
+title: Kastrup Airport CPH, Copenhagen. Flight kitchen 1950s, 1960s
+title_original: Kastrup Airport CPH, Copenhagen. Fligh
 title_note: 按源站题名补全
 year: 1950
 date_label: '1950'
@@ -39,13 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-09T10:03:17'
   raw_license: Public domain
   credit: SAS Scandinavian Airlines
-  description: Kastrup Airport CPH, Copenhagen. Flight kitchen 1950s, 1960s (1) |
-    Kastrup Airport CPH, Copenhagen, Denmark. Flight kitchen 1950s, 1960s. | http://images.flysas.com
-    | circa 1950 date QS:P,+1950-00-00T00:00:00Z/9,P1480,Q5727902 s/1960s
+  description: Kastrup Airport CPH, Copenhagen. Flight kitchen 1950s, 1960s (1) | Kastrup Airport CPH, Copenhagen,
+    Denmark. Flight kitchen 1950s, 1960s. | http://images.flysas.com | circa 1950 date QS:P,+1950-00-00T00:00:00Z/9,P1480,Q5727902
+    s/1960s
   date_original: '1950'
   source_ref: File:Kastrup Airport CPH, Copenhagen. Flight kitchen 1950s, 1960s (1).jpg
-  file_or_record: File:Kastrup Airport CPH, Copenhagen. Flight kitchen 1950s, 1960s
-    (1).jpg
+  file_or_record: File:Kastrup Airport CPH, Copenhagen. Flight kitchen 1950s, 1960s (1).jpg
 evidence:
   claim: 1950 《Kastrup Airport CPH, Copenhagen. Fligh》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
@@ -73,12 +72,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: aaf2551bc3781d4b6c47d9593421910aa16b1529310b243a6d7b4948d0ae03c3
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1950 至 60 年代的纪实照片：丹麦哥本哈根，卡斯楚普机场（Kastrup Airport，CPH）的机上配餐厨房——SAS 斯堪的纳维亚航空公司的机组在厨房内准备航班餐食，属于同系列的一组照片之一。记录署名 SAS Scandinavian Airlines，影像经维基共享资源开放，公有领域。
-  
+note: '一张约 1950 至 60 年代的纪实照片：丹麦哥本哈根，卡斯楚普机场（Kastrup Airport，CPH）的机上配餐厨房——SAS 斯堪的纳维亚航空公司的机组在厨房内准备航班餐食，属于同系列的一组照片之一。记录署名
+  SAS Scandinavian Airlines，影像经维基共享资源开放，公有领域。
+
+
   1950 年代是民航业起飞期：跨国航线扩张、机上餐食成为航空服务的一部分，配餐厨房按航班量准备餐点。SAS 是北欧的联合航空公司，这组厨房照片是系列的第一帧，记录的是配餐作业的起点环节——编号 (1) 说明拍摄者按顺序存档。
-  
-  看这张照片先看餐车与备餐台：厨房里的初始状态——配餐流程的第一帧，就是机上服务的起点，一切从空台开始，系列的第一帧记录的就是这个起点，空台意味着一天配餐的开端，第一帧是流程的起点，也是整个配餐链条的开端。
+
+
+  看这张照片先看餐车与备餐台：厨房里的初始状态——配餐流程的第一帧，就是机上服务的起点，一切从空台开始，系列的第一帧记录的就是这个起点，空台意味着一天配餐的开端，第一帧是流程的起点，也是整个配餐链条的开端。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Kastrup Airport CPH, Copenhagen. Fligh](https://photo20c.chenhua.net/photos/1950s/auto-cd56757d-aaf2551b.jpg)

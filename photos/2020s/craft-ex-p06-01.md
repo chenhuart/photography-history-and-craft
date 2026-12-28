@@ -25,7 +25,7 @@ page_url: https://commons.wikimedia.org/wiki/File:Flash_shutter_dragging_with_a_
 page_url_basis: 文件页著录
 license: CC0
 license_raw: null
-license_url: 
+license_url: null
 tier: L1
 rights_status: CC 授权
 commercial_ok: true
@@ -36,14 +36,15 @@ license_snapshot:
   fetched_at: '2026-12-11T22:42:16'
   raw_license: CC0
   credit: Own work
-  description: The effect of "dragging the shutter" for a flash photograph, where flash is used to stabilize the subject while long shutter time and camera movement "drags" the ambient light not captured by the flas
+  description: The effect of "dragging the shutter" for a flash photograph, where flash is used to stabilize the
+    subject while long shutter time and camera movement "drags" the ambient light not captured by the flas
   date_original: '2026-08-27 15:14:48'
-  source_ref: 'File:Flash shutter dragging with a tortoiseshell cat.jpg'
-  file_or_record: 'File:Flash shutter dragging with a tortoiseshell cat.jpg'
+  source_ref: File:Flash shutter dragging with a tortoiseshell cat.jpg
+  file_or_record: File:Flash shutter dragging with a tortoiseshell cat.jpg
 evidence:
   claim: 2026 闪灯慢门的玳瑁猫
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:Flash shutter dragging with a tortoiseshell cat.jpg'
+  catalog_id: File:Flash shutter dragging with a tortoiseshell cat.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Flash_shutter_dragging_with_a_tortoiseshell_cat.jpg
   checked_at: '2026-12-11'
   status: 已核对源站著录
@@ -59,11 +60,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Flash_shutter_dragging_with_a_tortoiseshell_cat.jpg/1920px-Flash_shutter_dragging_with_a_tortoiseshell_cat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/79/Flash_shutter_dragging_with_a_tortoiseshell_cat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2026 年 8 月 27 日下午拍摄的照片：闪灯加慢门拖影的玳瑁猫，Yoshyoshyoshyosh 摄，CC0 授权；源站题名即「闪灯慢门拖影与一只玳瑁猫」。
+note: '一张 2026 年 8 月 27 日下午拍摄的照片：闪灯加慢门拖影的玳瑁猫，Yoshyoshyoshyosh 摄，CC0 授权；源站题名即「闪灯慢门拖影与一只玳瑁猫」。
+
   原注的读法是「补光与拖影的同框示范」：主体被闪光凝固、环境被慢门记录——闪灯加慢门拖影，主体被闪光凝固、环境被慢门拉成光带。前帘同步与后帘同步决定拖影在主体前还是后；内置闪光触发是闪光系统的最小单元。玳瑁猫是这种技法的常见测试对象：它的好动让凝固与拖影的对比格外明显。
+
   玳瑁猫是这种技法的常见测试对象：它的好动让凝固与拖影的对比格外明显——主体被闪光凝固、环境被慢门拉成光带，两种曝光叠在同一帧里。
-  看这张照片先找「凝固」与「拖影」的分界：猫的边缘清晰（闪光凝固），背景有光带（慢门记录）——两种曝光叠在同一帧里。
+
+  看这张照片先找「凝固」与「拖影」的分界：猫的边缘清晰（闪光凝固），背景有光带（慢门记录）——两种曝光叠在同一帧里。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

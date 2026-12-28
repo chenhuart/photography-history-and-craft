@@ -37,20 +37,16 @@ license_snapshot:
   fetched_at: '2026-11-08T22:20:11'
   raw_license: No restrictions
   credit: National Library of Australia from Canberra, Australia
-  description: Taking hold of the camera at the South Pole, 14th December, 1911 (26544158928)
-    | Searle, E. W. (Edward William), 1887-1955 Persistent URL nla.gov.au/nla.obj-142166626
-    | Taking hold of the camera at the South Pole, 14th December, 1911 | 1911-01-01
-    00:00
+  description: Taking hold of the camera at the South Pole, 14th December, 1911 (26544158928) | Searle, E. W. (Edward
+    William), 1887-1955 Persistent URL nla.gov.au/nla.obj-142166626 | Taking hold of the camera at the South Pole,
+    14th December, 1911 | 1911-01-01 00:00
   date_original: '1911'
-  source_ref: File:Taking hold of the camera at the South Pole, 14th December, 1911
-    (26544158928).jpg
-  file_or_record: File:Taking hold of the camera at the South Pole, 14th December,
-    1911 (26544158928).jpg
+  source_ref: File:Taking hold of the camera at the South Pole, 14th December, 1911 (26544158928).jpg
+  file_or_record: File:Taking hold of the camera at the South Pole, 14th December, 1911 (26544158928).jpg
 evidence:
   claim: 1911 《Taking hold of the camera at the South》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Taking hold of the camera at the South Pole, 14th December, 1911
-    (26544158928).jpg
+  catalog_id: File:Taking hold of the camera at the South Pole, 14th December, 1911 (26544158928).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Taking_hold_of_the_camera_at_the_South_Pole,_14th_December,_1911_(26544158928).jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -64,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image:
+image: null
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Taking_hold_of_the_camera_at_the_South_Pole%2C_14th_December%2C_1911_%2826544158928%29.jpg/960px-Taking_hold_of_the_camera_at_the_South_Pole%2C_14th_December%2C_1911_%2826544158928%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: fe94e14a30768b304525a41565b96ffca3aa65f5cd4068640006178498772d8c
 image_width: 960
@@ -74,8 +70,10 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: bde292f3b0bf862ff6ac98fcc5871ecb7a2493272147e92958aefe49939616f0
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1911 年 12 月 14 日拍摄的纪实照片：南极点，记录「握住相机」的瞬间。作者为澳大利亚国家图书馆，来源为维基共享资源，声明为「无已知版权限制」。源站著录把作者记为 E. W. 瑟尔。1911 年 12 月 14 日，罗阿尔德·阿蒙森探险队成为人类首支抵达南极点的队伍；这张照片属于远征影像档案的一部分，记录了队员在极寒中操作相机的场景。这类南极照片多为玻璃干版或干版拍摄，低温对胶片与操作都是考验，能按时曝光本身就是一种技术成就。澳大利亚国家图书馆把这张照片收进馆藏，是它作为公共档案被保存的痕迹。看这张照片先找人物与相机的位置关系——握持的姿态暗示着操作的难度；再看背景中的冰雪地平线，那是南极点附近的标准景观，也是这次远征的地理坐标。
+note: 一张 1911 年 12 月 14 日拍摄的纪实照片：南极点，记录「握住相机」的瞬间。作者为澳大利亚国家图书馆，来源为维基共享资源，声明为「无已知版权限制」。源站著录把作者记为 E. W. 瑟尔。1911 年 12
+  月 14 日，罗阿尔德·阿蒙森探险队成为人类首支抵达南极点的队伍；这张照片属于远征影像档案的一部分，记录了队员在极寒中操作相机的场景。这类南极照片多为玻璃干版或干版拍摄，低温对胶片与操作都是考验，能按时曝光本身就是一种技术成就。澳大利亚国家图书馆把这张照片收进馆藏，是它作为公共档案被保存的痕迹。看这张照片先找人物与相机的位置关系——握持的姿态暗示着操作的难度；再看背景中的冰雪地平线，那是南极点附近的标准景观，也是这次远征的地理坐标。
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Taking hold of the camera at the South](https://photo20c.chenhua.net/photos/1910s/auto-10dfaa2b-bde292f3.jpg)

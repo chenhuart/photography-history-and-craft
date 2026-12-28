@@ -37,24 +37,22 @@ license_snapshot:
   fetched_at: '2026-11-09T10:00:23'
   raw_license: CC0
   credit: Rijksmuseum
-  description: 'Toegangspoort tot de Taj Mahal in Agra Agra-exterior of Entrancegate
-    to Taj-Mahal (titel op object), RP-F-F02435 | Identificatie Titel(s): Toegangspoort
-    tot de Taj Mahal in Agra. Agra-exterior of Entrancegate to Taj-Mahal (titel op
-    object) Objecttype: foto Objectnummer: RP-F-F02435 Vervaardiging Vervaardiger:
-    fotograaf: anoniem Plaats vervaardiging: onbekend Datering: 1850 - 1900 Fysieke
-    kenmerken: albuminedruk Materiaal: papier karton Techniek: albuminedruk Afmetingen:
-    foto: h 221 mm × b 284 mm, blad: h 237 mm × b 318 mm Onderwerp Wat: gate, entrance
-    Waar: Taj Mahal Verwerving en rechten Verw'
+  description: 'Toegangspoort tot de Taj Mahal in Agra Agra-exterior of Entrancegate to Taj-Mahal (titel op object),
+    RP-F-F02435 | Identificatie Titel(s): Toegangspoort tot de Taj Mahal in Agra. Agra-exterior of Entrancegate
+    to Taj-Mahal (titel op object) Objecttype: foto Objectnummer: RP-F-F02435 Vervaardiging Vervaardiger: fotograaf:
+    anoniem Plaats vervaardiging: onbekend Datering: 1850 - 1900 Fysieke kenmerken: albuminedruk Materiaal: papier
+    karton Techniek: albuminedruk Afmetingen: foto: h 221 mm × b 284 mm, blad: h 237 mm × b 318 mm Onderwerp Wat:
+    gate, entrance Waar: Taj Mahal Verwerving en rechten Verw'
   date_original: '1850'
-  source_ref: File:Toegangspoort tot de Taj Mahal in Agra Agra-exterior of Entrancegate
-    to Taj-Mahal (titel op object), RP-F-F02435.jpg
-  file_or_record: File:Toegangspoort tot de Taj Mahal in Agra Agra-exterior of Entrancegate
-    to Taj-Mahal (titel op object), RP-F-F02435.jpg
+  source_ref: File:Toegangspoort tot de Taj Mahal in Agra Agra-exterior of Entrancegate to Taj-Mahal (titel op object),
+    RP-F-F02435.jpg
+  file_or_record: File:Toegangspoort tot de Taj Mahal in Agra Agra-exterior of Entrancegate to Taj-Mahal (titel
+    op object), RP-F-F02435.jpg
 evidence:
   claim: 1850 《Toegangspoort tot de Taj Mahal in Agra》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Toegangspoort tot de Taj Mahal in Agra Agra-exterior of Entrancegate
-    to Taj-Mahal (titel op object), RP-F-F02435.jpg
+  catalog_id: File:Toegangspoort tot de Taj Mahal in Agra Agra-exterior of Entrancegate to Taj-Mahal (titel op object),
+    RP-F-F02435.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Toegangspoort_tot_de_Taj_Mahal_in_Agra_Agra-exterior_of_Entrancegate_to_Taj-Mahal_(titel_op_object),_RP-F-F02435.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -78,12 +76,16 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: e1d361a9ed999ea0c063d822b918898fe3becef4f8137fa9920ce57ec5c7edbc
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名「Toegangspoort tot de Taj Mahal in Agra」——泰姬陵的入口大门。作者不详，拍摄地点未著录，荷兰国家博物馆藏（编号 RP-F-F02435），经维基共享资源开放，CC0；载体为蛋白印相，纸与卡纸装裱。
-  
+note: '一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名「Toegangspoort tot de Taj Mahal in Agra」——泰姬陵的入口大门。作者不详，拍摄地点未著录，荷兰国家博物馆藏（编号
+  RP-F-F02435），经维基共享资源开放，CC0；载体为蛋白印相，纸与卡纸装裱。
+
+
   入口大门（darwaza）是泰姬陵建筑群的中轴起点：穿过它，陵墓才在视野尽头展开——这个「先门后墓」的序列是莫卧儿陵墓设计的经典手法。19 世纪中后期，这张门被欧洲游客反复拍摄，是泰姬陵影像里最常见的角度之一；荷兰国家博物馆的这批照片属于英属印度时期档案，作者佚名。
-  
-  看这张照片先找大门与远处穹顶的对位：门框是「画框」，穹顶是「画心」——一张照片把建筑序列压缩成单帧，看时不妨把这条中轴线在心里走一遍；入口大门在 19 世纪的图像里反复出现，因为它就是泰姬陵的「封面」。
+
+
+  看这张照片先找大门与远处穹顶的对位：门框是「画框」，穹顶是「画心」——一张照片把建筑序列压缩成单帧，看时不妨把这条中轴线在心里走一遍；入口大门在 19 世纪的图像里反复出现，因为它就是泰姬陵的「封面」。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Toegangspoort tot de Taj Mahal in Agra](https://photo19c.chenhua.net/photos/1850s/auto-aa9dbaeb-e1d361a9.jpg)

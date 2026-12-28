@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "A cat sitting in the fairlead of the barque PAMIR, 1947"
-title_original: "A cat sitting in the fairlead of the b"
+title: A cat sitting in the fairlead of the barque PAMIR, 1947
+title_original: A cat sitting in the fairlead of the b
 title_note: 按源站题名补全
 year: 1947
 date_label: '1947'
@@ -39,14 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-09T07:25:47'
   raw_license: No restrictions
   credit: Australian National Maritime Museum on The Commons
-  description: A cat sitting in the fairlead of the barque PAMIR, 1947 (8183697984)
-    | Between 1900 and the 1950s, Sydney photographer Sam Hood took hundreds of photographs
-    of ships and their crew for souvenirs of their visit or to send home to families.
-    This photograph depicts a ship's cat on the PAMIR, one of the largest commercial
-    sailing ships on world routes. Cargoes of grain provided happy hunting grounds.
-    The four-masted German barque was the flagship for Sydney's Australia Day regatta,
-    which was held on the public holiday on 27 January 1947. The vessel, along with
-    a naval gunboat, was moored at Kurrab
+  description: A cat sitting in the fairlead of the barque PAMIR, 1947 (8183697984) | Between 1900 and the 1950s,
+    Sydney photographer Sam Hood took hundreds of photographs of ships and their crew for souvenirs of their visit
+    or to send home to families. This photograph depicts a ship's cat on the PAMIR, one of the largest commercial
+    sailing ships on world routes. Cargoes of grain provided happy hunting grounds. The four-masted German barque
+    was the flagship for Sydney's Australia Day regatta, which was held on the public holiday on 27 January 1947.
+    The vessel, along with a naval gunboat, was moored at Kurrab
   date_original: '1947'
   source_ref: File:A cat sitting in the fairlead of the barque PAMIR, 1947 (8183697984).jpg
   file_or_record: File:A cat sitting in the fairlead of the barque PAMIR, 1947 (8183697984).jpg
@@ -67,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image:
+image: null
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/A_cat_sitting_in_the_fairlead_of_the_barque_PAMIR%2C_1947_%288183697984%29.jpg/960px-A_cat_sitting_in_the_fairlead_of_the_barque_PAMIR%2C_1947_%288183697984%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: c74372334b52dfea49e48ddf496b8d93231474d994502f5525abddf1b9dd6412
 image_width: 960
@@ -77,12 +75,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 22cef411a74bede23fe8a78eb5e81b137e198285b140462cf0a555b4b324a2b6
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1947 年的纪实照片：三桅帆船「帕米尔号」（PAMIR）的系缆孔（fairlead）里坐着一只猫。源站著录写明：1900 至 1950 年代间，悉尼摄影师山姆·胡德（Sam Hood）为到访悉尼的船只与船员拍摄了数百张照片，供船员留念或寄回家中；这张照片拍的就是当时世界航线上最大的商船之一的船猫——谷物货舱是它的捕猎场。记录出自澳大利亚国家海事博物馆的 Commons 项目，经维基共享资源开放，无已知版权限制。
-  
+note: '一张 1947 年的纪实照片：三桅帆船「帕米尔号」（PAMIR）的系缆孔（fairlead）里坐着一只猫。源站著录写明：1900 至 1950 年代间，悉尼摄影师山姆·胡德（Sam Hood）为到访悉尼的船只与船员拍摄了数百张照片，供船员留念或寄回家中；这张照片拍的就是当时世界航线上最大的商船之一的船猫——谷物货舱是它的捕猎场。记录出自澳大利亚国家海事博物馆的
+  Commons 项目，经维基共享资源开放，无已知版权限制。
+
+
   帆船时代的船猫是航运文化的经典角色：船载猫捕鼠护货，与船员共同远航；帕米尔号这类大型商船到访悉尼时，摄影师为船员拍留念照是当时的惯例。这张猫照属于「船与船员」影像体系里最轻松的一页——大船、缆孔与一只猫。
-  
-  看这张照片先看猫的位置：系缆孔里猫的姿态、缆绳与船体——一只船猫，就是帆船时代航运生活的温柔注脚。
+
+
+  看这张照片先看猫的位置：系缆孔里猫的姿态、缆绳与船体——一只船猫，就是帆船时代航运生活的温柔注脚。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![A cat sitting in the fairlead of the b](https://photo20c.chenhua.net/photos/1940s/auto-ce0acff1-22cef411.jpg)

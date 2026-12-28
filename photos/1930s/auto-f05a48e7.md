@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T10:03:58'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Kotkan satama 1930 | Kotkan satama 1930-luvulla | http://vaunut.org/kuva/72783?s=1
-    | between 1930 and 1940 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1930-00-00T00:00:00Z/9,P1326,+1940-00-00T00:00:00Z/9
+  description: Kotkan satama 1930 | Kotkan satama 1930-luvulla | http://vaunut.org/kuva/72783?s=1 | between 1930
+    and 1940 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1930-00-00T00:00:00Z/9,P1326,+1940-00-00T00:00:00Z/9
   date_original: '1930'
   source_ref: File:Kotkan satama 1930.jpg
   file_or_record: File:Kotkan satama 1930.jpg
@@ -69,14 +69,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: b074b6457bc06da13ca5917e30360f7a587a32a32209033a670961e5183a0c8a
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1930–1940 年代的芬兰纪实照片：科特卡港（Kotkan satama）。影像出自 vaunut.org 车辆与交通档案网站流通，源站未详署名，约 1930–1940 年代。经维基共享资源开放，公有领域。
-  
+note: '一张约 1930–1940 年代的芬兰纪实照片：科特卡港（Kotkan satama）。影像出自 vaunut.org 车辆与交通档案网站流通，源站未详署名，约 1930–1940 年代。经维基共享资源开放，公有领域。
+
+
   画面以港口为主体：码头、水域与可能的船只、仓库构成场景；科特卡是芬兰东南部的港口城市，这张照片记录了其港口形态，是芬兰交通与地方史的档案。
-  
+
+
   约 1930–1940 年代的科特卡是芬兰重要港口与工业城镇；vaunut.org 是芬兰车辆与交通史档案网站，说明照片的收藏脉络；港口照片因此是芬兰经济史与地方史的交叉材料，冬季港口的 Ice 作业也可能在画面中。
-  
-  看这张照片先找码头与船只的关系——港口的功能布局；一张照片里的港口，是芬兰湾南岸的经济窗口，档案网站的存在让地方影像有了系统归宿。
+
+
+  看这张照片先找码头与船只的关系——港口的功能布局；一张照片里的港口，是芬兰湾南岸的经济窗口，档案网站的存在让地方影像有了系统归宿。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Kotkan satama 1930](https://photo20c.chenhua.net/photos/1930s/auto-f05a48e7-b074b645.jpg)

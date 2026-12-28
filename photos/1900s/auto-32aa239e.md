@@ -32,29 +32,23 @@ commercial_ok: true
 usage_code: U1
 fetched_at: '2026-11-08T22:23:42'
 upstream: commons
-classification: heuristic（按检索词与题名推断，可校正）；region 由 regionfix v1.0 按整词词库校正；provenance
-  v1.0 补齐 rights
+classification: heuristic（按检索词与题名推断，可校正）；region 由 regionfix v1.0 按整词词库校正；provenance v1.0 补齐 rights
 license_snapshot:
   fetched_at: '2026-11-08T22:23:42'
   raw_license: Public domain
   credit: Mensing, Charles F., 1880-1950
-  description: 'Miami and Erie Canal, Waterville, Ohio (approximately 1900) - DPLA
-    - e770049c940868734abaec86f6a8635b | In the late 1800''s shipping grain and other
-    goods from Waterville, Ohio to Cincinnati on the Miami and Erie Canal took four
-    days and five nights. The canal boats were towed by mule teams and their driver.
-    Terms associated with the photograph are: mules | towing | Miami and Erie Canal
-    (Waterville, Ohio) | canals | canal boats | File URL IIIF manifest Catalog record
-    | 1900'
+  description: 'Miami and Erie Canal, Waterville, Ohio (approximately 1900) - DPLA - e770049c940868734abaec86f6a8635b
+    | In the late 1800''s shipping grain and other goods from Waterville, Ohio to Cincinnati on the Miami and Erie
+    Canal took four days and five nights. The canal boats were towed by mule teams and their driver. Terms associated
+    with the photograph are: mules | towing | Miami and Erie Canal (Waterville, Ohio) | canals | canal boats | File
+    URL IIIF manifest Catalog record | 1900'
   date_original: '1900'
-  source_ref: File:Miami and Erie Canal, Waterville, Ohio (approximately 1900) - DPLA
-    - e770049c940868734abaec86f6a8635b.jpg
-  file_or_record: File:Miami and Erie Canal, Waterville, Ohio (approximately 1900)
-    - DPLA - e770049c940868734abaec86f6a8635b.jpg
+  source_ref: File:Miami and Erie Canal, Waterville, Ohio (approximately 1900) - DPLA - e770049c940868734abaec86f6a8635b.jpg
+  file_or_record: File:Miami and Erie Canal, Waterville, Ohio (approximately 1900) - DPLA - e770049c940868734abaec86f6a8635b.jpg
 evidence:
   claim: 1900 《Miami and Erie Canal, Waterville, Ohio》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Miami and Erie Canal, Waterville, Ohio (approximately 1900) - DPLA
-    - e770049c940868734abaec86f6a8635b.jpg
+  catalog_id: File:Miami and Erie Canal, Waterville, Ohio (approximately 1900) - DPLA - e770049c940868734abaec86f6a8635b.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Miami_and_Erie_Canal,_Waterville,_Ohio_(approximately_1900)_-_DPLA_-_e770049c940868734abaec86f6a8635b.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -78,12 +72,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 9baec91901f4c7a2fbbf039060acf0d02521557bcacd2fd9bf123d0571c5ceab
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1900 年的纪实照片：俄亥俄州沃特维尔（Waterville）的迈阿密—伊利运河（Miami and Erie Canal）。记录署名查尔斯·F·门辛（Charles F. Mensing，1880–1950），藏于数字公共图书馆联盟（DPLA），经维基共享资源开放，公有领域。
-  
+note: '一张约 1900 年的纪实照片：俄亥俄州沃特维尔（Waterville）的迈阿密—伊利运河（Miami and Erie Canal）。记录署名查尔斯·F·门辛（Charles F. Mensing，1880–1950），藏于数字公共图书馆联盟（DPLA），经维基共享资源开放，公有领域。
+
+
   源站著录给出了一段运输史的背景：十九世纪末从沃特维尔把谷物与货物经运河运往辛辛那提，要四个白天加五个夜晚；运河船由骡队与赶骡人牵引。这张照片记录的正是这种运输方式：骡子在岸上走，船在水里跟，船夫在船头或岸上控制方向。迈阿密—伊利运河是俄亥俄早期的生命线，二十世纪初被铁路与公路取代，运河照片因此成为「前工业运输」的视觉档案。
-  
-  看这张照片先找骡队与船的连线：挽具、绳索、距离——一种慢速物流如何运转；再想河面的宽度与船的尺寸：运河时代的「 freight 」就是这几米宽的水道。
+
+
+  看这张照片先找骡队与船的连线：挽具、绳索、距离——一种慢速物流如何运转；再想河面的宽度与船的尺寸：运河时代的「 freight 」就是这几米宽的水道。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Miami and Erie Canal, Waterville, Ohio](https://photo20c.chenhua.net/photos/1900s/auto-32aa239e-9baec919.jpg)

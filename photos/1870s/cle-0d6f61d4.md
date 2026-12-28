@@ -64,12 +64,16 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: f7a538cce5a0594395642c4d5c96fe3615cc002016a649798e4849b91728dfe6
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1877 年的纪实照片：「Recruiting Sergeants at Westminster」——威斯敏斯特的征兵场景。记录署名 John Thomson（苏格兰，1837–1921），来源克利夫兰艺术博物馆，馆藏编号 2019.50，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
-  
+note: '一张 1877 年的纪实照片：「Recruiting Sergeants at Westminster」——威斯敏斯特的征兵场景。记录署名 John Thomson（苏格兰，1837–1921），来源克利夫兰艺术博物馆，馆藏编号
+  2019.50，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
+
+
   Thomson 是苏格兰摄影先驱，1870 年代曾周游东亚记录风土，也回到伦敦拍摄街头底层生活；这批 1877 年的照片多属他在伦敦的社会纪实。威斯敏斯特是伦敦的政治中心，征兵场景出现在这里，说明照片记录的是城市与国家机器的交汇面——队列、告示与围观者，都是十九世纪后期都市动员的日常景观。当时的照片多为蛋白印相：以蛋清与盐调感光纸分版接触印相，画面呈银褐色调，适合收藏册流通。
-  
-  看这张照片先分三层：征兵的官方场面在哪、候征或围观的人站在哪、背景建筑如何点出威斯敏斯特——社会纪实的读法，是从人群的位置关系读起，而不是先找主角。
+
+
+  看这张照片先分三层：征兵的官方场面在哪、候征或围观的人站在哪、背景建筑如何点出威斯敏斯特——社会纪实的读法，是从人群的位置关系读起，而不是先找主角。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Recruiting Sergeants at Westminster](https://photo19c.chenhua.net/photos/1870s/cle-0d6f61d4-f7a538cc.jpg)

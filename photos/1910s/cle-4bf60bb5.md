@@ -4,8 +4,7 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: Untitled (Semi-Circle of Children, Central Girl Dressed as an Angel Holding
-  the Baby Jesus)
+title: Untitled (Semi-Circle of Children, Central Girl Dressed as an Angel Holding the Baby Jesus)
 year: 1910
 date_label: c. 1910s
 era: 20世纪
@@ -39,8 +38,7 @@ license_snapshot:
   raw_license: CC0
   asserted_by: 克利夫兰艺术博物馆
 evidence:
-  claim: c. 1910s，Untitled (Semi-Circle of Children, Central Girl Dressed as an Angel
-    Ho。
+  claim: c. 1910s，Untitled (Semi-Circle of Children, Central Girl Dressed as an Angel Ho。
   basis: 馆方开放数据著录（CC0）
   catalog_id: '2022.342'
   reference_url: https://www.clevelandart.org/art/2022.342
@@ -66,15 +64,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 688b8756f15d874caadcd123e69e2d43ee5798a81bb0790c1c4cdf09090e9315
 image_processing: long-edge-1600-q82
-title_original: Untitled (Semi-Circle of Children, Central Girl Dressed as an Angel
-  Ho…
+title_original: Untitled (Semi-Circle of Children, Central Girl Dressed as an Angel Ho…
 title_note: 按 Cleveland 对象页补全
-note: |-
-  一张约 1910 年代的照片：一组儿童围成半圆，中央女孩装扮成天使怀抱圣婴耶稣。记录署名 Andrés and Francisco Hernández（哥斯达黎加摄影作坊，活跃于约 1910 至 30 年代），藏克利夫兰艺术博物馆（编号 2022.342），以 CC0 开放；源站著录未提供画面说明，此处依题名与工艺类别展开。
-  
+note: '一张约 1910 年代的照片：一组儿童围成半圆，中央女孩装扮成天使怀抱圣婴耶稣。记录署名 Andrés and Francisco Hernández（哥斯达黎加摄影作坊，活跃于约 1910 至 30 年代），藏克利夫兰艺术博物馆（编号
+  2022.342），以 CC0 开放；源站著录未提供画面说明，此处依题名与工艺类别展开。
+
+
   拉美 20 世纪初的摄影作坊常承接教会与社区的仪式摄影：圣诞马槽剧、圣婴像与天使装扮是常见的题材，儿童扮演天使的群像照片既是家庭纪念也是社区档案。两位 Hernández 的作坊以中美洲的影像记录见长，这类照片进入了今天的艺术馆藏。
-  
-  来源为克利夫兰艺术博物馆开放数据，CC0 1.0。看这张照片先注意天使装扮与圣婴道具：布翼、头冠与怀抱的娃娃，构成一套仪式性的图像语言——照片记录的不是一次游戏，而是一场被镜头保存的社区信仰实践。
+
+
+  来源为克利夫兰艺术博物馆开放数据，CC0 1.0。看这张照片先注意天使装扮与圣婴道具：布翼、头冠与怀抱的娃娃，构成一套仪式性的图像语言——照片记录的不是一次游戏，而是一场被镜头保存的社区信仰实践。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Untitled (Semi-Circle of Children, Central Girl Dressed as an Angel Holding the Baby Jesus)](https://photo20c.chenhua.net/photos/1910s/cle-4bf60bb5-688b8756.jpg)

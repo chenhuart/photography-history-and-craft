@@ -37,17 +37,14 @@ license_snapshot:
   fetched_at: '2026-11-09T07:33:33'
   raw_license: Public domain
   credit: African American Photographs Assembled for 1900 Paris Exposition
-  description: 'Fisk University, Nashville, Tenn., 1900 - library interior LCCN2001705788
-    | Title: Fisk University, Nashville, Tenn., 1900 - library interior Physical description:
-    1 photographic print. Notes: Reportedly displayed as part of the American Negro
-    exhibit at the Paris Exposition of 1900.; Title and other information transcribed
-    from caption card. | Library of Congress Catalog: http://lccn.loc.gov/2001705788
-    Image download: http://lcweb2.loc.gov/service/pnp/cph/3a30000/3a38000/3a38900/3a38972r.jpg
+  description: 'Fisk University, Nashville, Tenn., 1900 - library interior LCCN2001705788 | Title: Fisk University,
+    Nashville, Tenn., 1900 - library interior Physical description: 1 photographic print. Notes: Reportedly displayed
+    as part of the American Negro exhibit at the Paris Exposition of 1900.; Title and other information transcribed
+    from caption card. | Library of Congress Catalog: http://lccn.loc.gov/2001705788 Image download: http://lcweb2.loc.gov/service/pnp/cph/3a30000/3a38000/3a38900/3a38972r.jpg
     Original url: http://hdl.loc.gov/loc.pnp/cph.3a38972 | 1900'
   date_original: '1900'
   source_ref: File:Fisk University, Nashville, Tenn., 1900 - library interior LCCN2001705788.jpg
-  file_or_record: File:Fisk University, Nashville, Tenn., 1900 - library interior
-    LCCN2001705788.jpg
+  file_or_record: File:Fisk University, Nashville, Tenn., 1900 - library interior LCCN2001705788.jpg
 evidence:
   claim: 1900 《Fisk University, Nashville, Tenn., 190》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
@@ -77,10 +74,13 @@ image_original_sha256: 5d885449e19dfd9fd0afa200b7d049c412af270f1c2117847bc3fff96
 image_processing: long-edge-1600-q82
 title_original: Fisk University, Nashville, Tenn., 190
 title_note: 按源站描述补全题名
-note: |-
-  一张 1900 年的纪实照片：田纳西州纳什维尔 Fisk 大学的图书馆内部。记录出自美国国会图书馆「为 1900 年巴黎博览会汇编的非裔美国人照片」，编号 LCCN2001705788，公有领域。
-  
-  源站著录交代了用途：这批照片「据报道作为 1900 年巴黎博览会美国 Negro exhibit 的一部分展出」——Fisk 大学是战后重建时期最重要的非裔美国人高等教育机构之一，图书馆影像是向国际观众展示非裔美国人教育成就的展品。看这张照片先找书架、阅览桌与读者的排布——图书馆空间是机构形象的浓缩；再想这批照片的展览语境，那是 1900 年跨文化展示政治的一部分。Fisk 大学由北方教会机构于内战结束后创建，其图书馆与印刷所在重建时期是非裔美国人教育成就的象征。这批照片被选入巴黎博览会展览，本身就是一份关于展示与被展示的历史文件。
+note: '一张 1900 年的纪实照片：田纳西州纳什维尔 Fisk 大学的图书馆内部。记录出自美国国会图书馆「为 1900 年巴黎博览会汇编的非裔美国人照片」，编号 LCCN2001705788，公有领域。
+
+
+  源站著录交代了用途：这批照片「据报道作为 1900 年巴黎博览会美国 Negro exhibit 的一部分展出」——Fisk 大学是战后重建时期最重要的非裔美国人高等教育机构之一，图书馆影像是向国际观众展示非裔美国人教育成就的展品。看这张照片先找书架、阅览桌与读者的排布——图书馆空间是机构形象的浓缩；再想这批照片的展览语境，那是
+  1900 年跨文化展示政治的一部分。Fisk 大学由北方教会机构于内战结束后创建，其图书馆与印刷所在重建时期是非裔美国人教育成就的象征。这批照片被选入巴黎博览会展览，本身就是一份关于展示与被展示的历史文件。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Fisk University, Nashville, Tenn., 1900 - library interior LCCN2001705788](https://photo20c.chenhua.net/photos/1900s/auto-ad1dd333-5d885449.jpg)

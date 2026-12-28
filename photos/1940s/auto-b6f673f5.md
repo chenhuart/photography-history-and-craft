@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Marshall Plan Wives Fund - DPLA - 1e0c523e634ca471d71eb889fe68d7f0"
-title_original: "Marshall Plan Wives Fund - DPLA - 1e0c"
+title: Marshall Plan Wives Fund - DPLA - 1e0c523e634ca471d71eb889fe68d7f0
+title_original: Marshall Plan Wives Fund - DPLA - 1e0c
 title_note: 按源站题名补全
 year: 1948
 date_label: '1948'
@@ -39,12 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T09:58:17'
   raw_license: Public domain
   credit: Department of State. Agency for International Development. 1961-10/1/1979
-  description: 'Marshall Plan Wives Fund | This file was contributed to Wikimedia
-    Commons by National Archives and Records Administration as part of a cooperation
-    project. The donation was facilitated by the Digital Public Library of America
-    , via its partner Digital Public Library of America . Record in source catalog
-    DPLA identifier: 1e0c523e634ca471d71eb889fe68d7f0 National Archives Identifier:
-    20002056 | 1948-01-01/1967-12-31'
+  description: 'Marshall Plan Wives Fund | This file was contributed to Wikimedia Commons by National Archives and
+    Records Administration as part of a cooperation project. The donation was facilitated by the Digital Public
+    Library of America , via its partner Digital Public Library of America . Record in source catalog DPLA identifier:
+    1e0c523e634ca471d71eb889fe68d7f0 National Archives Identifier: 20002056 | 1948-01-01/1967-12-31'
   date_original: '1948'
   source_ref: File:Marshall Plan Wives Fund - DPLA - 1e0c523e634ca471d71eb889fe68d7f0.jpg
   file_or_record: File:Marshall Plan Wives Fund - DPLA - 1e0c523e634ca471d71eb889fe68d7f0.jpg
@@ -75,12 +73,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: fc240bc13f0f518db8f117de177bfaa13faa72e0c444521200f9aaf2a1a16724
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1948 年的纪实照片：马歇尔计划妻子基金（Marshall Plan Wives Fund）相关场景。记录署名美国国务院，影像由美国国家档案馆转出（经数字公共图书馆 DPLA 合作项目数字化，馆藏编号 20002056），经维基共享资源开放，公有领域。
-  
+note: '一张 1948 年的纪实照片：马歇尔计划妻子基金（Marshall Plan Wives Fund）相关场景。记录署名美国国务院，影像由美国国家档案馆转出（经数字公共图书馆 DPLA 合作项目数字化，馆藏编号
+  20002056），经维基共享资源开放，公有领域。
+
+
   1948 年的马歇尔计划不仅面向国家与机器，也面向人：驻欧外交与援助人员的家属福利、社群支持属于计划软性的一面，「妻子基金」这类名目反映了援助体系对随任家属的关注。这批照片出自国务院公共影像档案，记录的是经济援助计划里较少被展示的部分——人道的、社群的维度。
-  
-  看这张照片先找场景的细节：活动或人物的状态、背景的环境——一场经济计划的另一面，是人对人的照顾——援助的不只是物资，还有家属与社群——人道的维度藏在名目里——基金的名字比物资清单更软。
+
+
+  看这张照片先找场景的细节：活动或人物的状态、背景的环境——一场经济计划的另一面，是人对人的照顾——援助的不只是物资，还有家属与社群——人道的维度藏在名目里——基金的名字比物资清单更软。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Marshall Plan Wives Fund - DPLA - 1e0c](https://photo20c.chenhua.net/photos/1940s/auto-b6f673f5-fc240bc1.jpg)

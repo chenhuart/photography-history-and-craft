@@ -37,10 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T09:28:46'
   raw_license: Public domain
   credit: Ray Olson
-  description: Tokyo street stal 1945 SLNSW FL9537650 | Street Stall, Tokyo, 21 November
-    1945, by Ray Olson, vintage film negative, State Library of New South Wales, [
-    https://collection.sl.nsw.gov.au/record/nmQZwXPn/K2aPM6zvqRKAa ON 388/Box 017/Item
-    031 | State Library of New South Wales, [ https://collection.sl.nsw.gov.au/record/nmQZwXPn/K2aPM6zvqRKAa
+  description: Tokyo street stal 1945 SLNSW FL9537650 | Street Stall, Tokyo, 21 November 1945, by Ray Olson, vintage
+    film negative, State Library of New South Wales, [ https://collection.sl.nsw.gov.au/record/nmQZwXPn/K2aPM6zvqRKAa
+    ON 388/Box 017/Item 031 | State Library of New South Wales, [ https://collection.sl.nsw.gov.au/record/nmQZwXPn/K2aPM6zvqRKAa
     ON 388/Box 017/Item 031 | 21 November 1945
   date_original: '1945'
   source_ref: File:Tokyo street stal 1945 SLNSW FL9537650.jpg
@@ -72,12 +71,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 872193bf9299262c425ea710560f3d2f4b6ff24c18ca2355fdab98e0a8bc5d38
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1945 年 11 月 21 日的东京纪实照片：战后的东京街头，一个路边摊（street stall）在废墟边开张。记录署名雷·奥尔森（Ray Olson），为银盐胶片负片（vintage film negative），属新南威尔士州立图书馆藏品，经维基共享资源开放，公有领域。
-  
+note: '一张 1945 年 11 月 21 日的东京纪实照片：战后的东京街头，一个路边摊（street stall）在废墟边开张。记录署名雷·奥尔森（Ray Olson），为银盐胶片负片（vintage film negative），属新南威尔士州立图书馆藏品，经维基共享资源开放，公有领域。
+
+
   正规供给体系尚未恢复，街头生意维持着城市的日常运转。1945 年底的东京，黑市与路边摊是战败初期城市经济的真实形态。奥尔森的这批东京照片收录于澳大利亚的图书馆系统，属于战后同盟国占领期的影像记录之一，奥尔森以负片存档：镜头对准的不只是废墟，还有废墟边上重新开张的生活——恢复从街边开始，烟火气是最先回来的东西。
-  
-  看这张照片先看摊位与背景：摊子的简陋与街景的残破如何同框——一座被炸平的城市，先从路边摊重新活起——生计比废墟恢复得快——生计比废墟先恢复。
+
+
+  看这张照片先看摊位与背景：摊子的简陋与街景的残破如何同框——一座被炸平的城市，先从路边摊重新活起——生计比废墟恢复得快——生计比废墟先恢复。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Tokyo street stal 1945 SLNSW FL9537650](https://photo20c.chenhua.net/photos/1940s/auto-45437cda-872193bf.jpg)

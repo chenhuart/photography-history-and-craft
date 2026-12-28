@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "StateLibQld 1 258201 Post and Telegraph offices, Townsville, ca. 1900"
-title_original: "StateLibQld 1 258201 Post and Telegrap"
+title: StateLibQld 1 258201 Post and Telegraph offices, Townsville, ca. 1900
+title_original: StateLibQld 1 258201 Post and Telegrap
 title_note: 按源站题名补全
 year: 1900
 date_label: '1900'
@@ -39,19 +39,15 @@ license_snapshot:
   fetched_at: '2026-11-08T22:00:35'
   raw_license: Public domain
   credit: Item is held by John Oxley Library, State Library of Queensland.
-  description: StateLibQld 1 258201 Post and Telegraph offices, Townsville, ca. 1900
-    | Post and Telegraph offices, Townsville, ca. 1900. | Item is held by John Oxley
-    Library, State Library of Queensland. | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
+  description: StateLibQld 1 258201 Post and Telegraph offices, Townsville, ca. 1900 | Post and Telegraph offices,
+    Townsville, ca. 1900. | Item is held by John Oxley Library, State Library of Queensland. | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1900'
-  source_ref: File:StateLibQld 1 258201 Post and Telegraph offices, Townsville, ca.
-    1900.jpg
-  file_or_record: File:StateLibQld 1 258201 Post and Telegraph offices, Townsville,
-    ca. 1900.jpg
+  source_ref: File:StateLibQld 1 258201 Post and Telegraph offices, Townsville, ca. 1900.jpg
+  file_or_record: File:StateLibQld 1 258201 Post and Telegraph offices, Townsville, ca. 1900.jpg
 evidence:
   claim: 1900 《StateLibQld 1 258201 Post and Telegrap》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:StateLibQld 1 258201 Post and Telegraph offices, Townsville, ca.
-    1900.jpg
+  catalog_id: File:StateLibQld 1 258201 Post and Telegraph offices, Townsville, ca. 1900.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:StateLibQld_1_258201_Post_and_Telegraph_offices,_Townsville,_ca._1900.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -75,12 +71,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: a73b79fc789e10b4d5de0b82c069623f749a9244ab40a1bb822fc8f914d486d1
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1900 年的纪实照片：昆士兰州汤斯维尔（Townsville）的邮政与电报局（Post and Telegraph offices）。记录出自昆士兰州立图书馆约翰·奥克斯利图书馆，经维基共享资源开放，公有领域。
-  
+note: '一张约 1900 年的纪实照片：昆士兰州汤斯维尔（Townsville）的邮政与电报局（Post and Telegraph offices）。记录出自昆士兰州立图书馆约翰·奥克斯利图书馆，经维基共享资源开放，公有领域。
+
+
   邮政与电报合一是世纪之交公共通信的标准形态：一栈建筑同时承担信件、包裹与电报业务，是城镇的「信息心脏」。汤斯维尔是昆士兰北部最重要的港口与城镇，铁路、糖业与航运在此交汇；通信设施的规模直接反映一个城镇的行政与商业地位。这类政府建筑照片属于地方影像档案的常规品类：它们记录的不只是建筑，还有「谁在这里管理信息」——邮政局的存在本身就是国家渗透地方的痕迹。
-  
-  看这张照片先读立面的对称与招牌：哪部分是邮局、哪部分是电报报房；再看门前的人与车：一栈建筑门口，就是小镇信息与物流的集散点。
+
+
+  看这张照片先读立面的对称与招牌：哪部分是邮局、哪部分是电报报房；再看门前的人与车：一栈建筑门口，就是小镇信息与物流的集散点。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![StateLibQld 1 258201 Post and Telegrap](https://photo20c.chenhua.net/photos/1900s/auto-432aac70-a73b79fc.jpg)

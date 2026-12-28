@@ -4,8 +4,9 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "John Francis McCormack by Arnold Genthe, c. 1920, gelatin silver print, from the National Portrait Gallery - NPG-NPG 77 339"
-title_original: "John Francis McCormack by Arnold Genth"
+title: John Francis McCormack by Arnold Genthe, c. 1920, gelatin silver print, from the National Portrait Gallery
+  - NPG-NPG 77 339
+title_original: John Francis McCormack by Arnold Genth
 title_note: 按源站题名补全
 year: 1920
 date_label: '1920'
@@ -39,21 +40,20 @@ license_snapshot:
   fetched_at: '2026-11-08T22:10:19'
   raw_license: Public domain
   credit: Arnold Genthe
-  description: John Francis McCormack by Arnold Genthe, c. 1920, gelatin silver print,
-    from the National Portrait Gallery - NPG-NPG 77 339 | John Francis McCormack by
-    Arnold Genthe, c. 1920, gelatin silver print, from the National Portrait Gallery
-    which has explicitly released this digital image under the CC0 license. ( https://npg.si.edu/object/npg_NPG.77.339
+  description: John Francis McCormack by Arnold Genthe, c. 1920, gelatin silver print, from the National Portrait
+    Gallery - NPG-NPG 77 339 | John Francis McCormack by Arnold Genthe, c. 1920, gelatin silver print, from the
+    National Portrait Gallery which has explicitly released this digital image under the CC0 license. ( https://npg.si.edu/object/npg_NPG.77.339
     ) | National Portrait Gallery | circa 1920 date QS:P,+1920-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1920'
-  source_ref: File:John Francis McCormack by Arnold Genthe, c. 1920, gelatin silver
-    print, from the National Portrait Gallery - NPG-NPG 77 339.jpg
-  file_or_record: File:John Francis McCormack by Arnold Genthe, c. 1920, gelatin silver
-    print, from the National Portrait Gallery - NPG-NPG 77 339.jpg
+  source_ref: File:John Francis McCormack by Arnold Genthe, c. 1920, gelatin silver print, from the National Portrait
+    Gallery - NPG-NPG 77 339.jpg
+  file_or_record: File:John Francis McCormack by Arnold Genthe, c. 1920, gelatin silver print, from the National
+    Portrait Gallery - NPG-NPG 77 339.jpg
 evidence:
   claim: 1920 《John Francis McCormack by Arnold Genth》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:John Francis McCormack by Arnold Genthe, c. 1920, gelatin silver
-    print, from the National Portrait Gallery - NPG-NPG 77 339.jpg
+  catalog_id: File:John Francis McCormack by Arnold Genthe, c. 1920, gelatin silver print, from the National Portrait
+    Gallery - NPG-NPG 77 339.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:John_Francis_McCormack_by_Arnold_Genthe,_c._1920,_gelatin_silver_print,_from_the_National_Portrait_Gallery_-_NPG-NPG_77_339.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -77,14 +77,19 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 450c06405092abc814b24ff3f972be26a2a97a4d7bc1375b5baf43252e60938f
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1920 年的银盐肖像照片：男中音歌唱家 John Francis McCormack。摄影出自 Arnold Genthe——以旧金山华人社区影像与现代主义肖像著称的摄影师；画面藏于美国国家肖像画廊（编号 NPG-NPG 77 339），该馆以 CC0 释出数字影像，经维基共享资源开放。
-  
+note: '一张约 1920 年的银盐肖像照片：男中音歌唱家 John Francis McCormack。摄影出自 Arnold Genthe——以旧金山华人社区影像与现代主义肖像著称的摄影师；画面藏于美国国家肖像画廊（编号
+  NPG-NPG 77 339），该馆以 CC0 释出数字影像，经维基共享资源开放。
+
+
   画面是艺术家肖像的形制：人物半身、光影分明、背景处理克制；Genthe 的肖像以画意摄影的语言拍摄，面部的柔光与背景的虚化构成统一调性。
-  
+
+
   McCormack 是二十世纪前期最卖座的圣乐与歌剧男中音之一，其唱片与音乐会横跨欧美；Genthe 的肖像多为艺术家留影，灯光与构图带着画意摄影的余韵，照片的功能是确立艺术家的公众形象。
-  
-  看这张照片先看面部光与背景的处理——那是「摄影作为艺术」主张的样本：名人肖像不靠头衔布景，靠光影立传；一张好肖像，让人先看见人，再看见职业。
+
+
+  看这张照片先看面部光与背景的处理——那是「摄影作为艺术」主张的样本：名人肖像不靠头衔布景，靠光影立传；一张好肖像，让人先看见人，再看见职业。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![John Francis McCormack by Arnold Genth](https://photo20c.chenhua.net/photos/1920s/auto-c47cb437-450c0640.jpg)

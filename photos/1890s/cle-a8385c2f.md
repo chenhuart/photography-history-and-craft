@@ -38,8 +38,7 @@ license_snapshot:
   raw_license: CC0
   asserted_by: 克利夫兰艺术博物馆
 evidence:
-  claim: c. 1890–1910，India. Calcutta. Harrison Road I with Group of Jogees, after
-    photo by 。
+  claim: c. 1890–1910，India. Calcutta. Harrison Road I with Group of Jogees, after photo by 。
   basis: 馆方开放数据著录（CC0）
   catalog_id: '2019.186'
   reference_url: https://www.clevelandart.org/art/2019.186
@@ -65,15 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 394f845a748ce2c075ae60d014fded6248e9963fb2576bb107f63cab1890640d
 image_processing: long-edge-1600-q82
-title_original: 'India. Calcutta. Harrison Road I with Group of Jogees, after photo
-  by '
+title_original: 'India. Calcutta. Harrison Road I with Group of Jogees, after photo by '
 title_note: 去除题名尾随空格
-note: |-
-  一张约 1890 至 1910 年的照片：「India. Calcutta. Harrison Road with Group of Jogees」——印度加尔各答的哈里森路，一组托钵修行者（Jogees）。记录出自苏黎世 Photoglob 公司，藏克利夫兰艺术博物馆，编号 2019.186，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
-  
+note: '一张约 1890 至 1910 年的照片：「India. Calcutta. Harrison Road with Group of Jogees」——印度加尔各答的哈里森路，一组托钵修行者（Jogees）。记录出自苏黎世
+  Photoglob 公司，藏克利夫兰艺术博物馆，编号 2019.186，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
+
+
   哈里森路是世纪末加尔各答的商业街道之一；Photoglob 的光刻彩色画片以「城市+人群」为经典配方——街道交代空间，人群交代「民族志」，这是殖民时代视觉消费的通例。Jogees 指印度教苦行或云游的修行者，在街头入画，正符合这类出版品的异域叙事；城市与修行者同框，构成「印度印象」的标准画面。
-  
-  看这张照片先注意修行者群体的位置：他们在街道画面里是主角还是点缀——这个比例，就是那个年代观看印度的方式；照片把加尔各答的街与街头的人，一起装进了出版品。
+
+
+  看这张照片先注意修行者群体的位置：他们在街道画面里是主角还是点缀——这个比例，就是那个年代观看印度的方式；照片把加尔各答的街与街头的人，一起装进了出版品。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![India. Calcutta. Harrison Road I with Group of Jogees, after photo by](https://photo19c.chenhua.net/photos/1890s/cle-a8385c2f-394f845a.jpg)

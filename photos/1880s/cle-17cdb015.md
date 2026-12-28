@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Managing staff of Meprs. Glover & Co. at Sindh Bridge (recto, top); Untitled: Woman on horse (verso, right)"
-title_original: "Managing staff of Meprs. Glover & Co. at Sindh Bridge (recto, top); Un"
+title: 'Managing staff of Meprs. Glover & Co. at Sindh Bridge (recto, top); Untitled: Woman on horse (verso, right)'
+title_original: Managing staff of Meprs. Glover & Co. at Sindh Bridge (recto, top); Un
 title_note: 按源站题名补全
 year: 1882
 date_label: c. 1882–87
@@ -40,8 +40,7 @@ license_snapshot:
   raw_license: CC0
   asserted_by: 克利夫兰艺术博物馆
 evidence:
-  claim: c. 1882–87，Managing staff of Meprs. Glover & Co. at Sindh Bridge (recto,
-    top); Un。
+  claim: c. 1882–87，Managing staff of Meprs. Glover & Co. at Sindh Bridge (recto, top); Un。
   basis: 馆方开放数据著录（CC0）
   catalog_id: 2023.121.16
   reference_url: https://www.clevelandart.org/art/2023.121.16
@@ -67,10 +66,14 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 8975e71a0fb82647e29523a66b55a889cad920f07219e723582c820152d1df54
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1882 至 1887 年间的多帧拼页相片：正面顶部为信德桥梁工程公司（Messrs. Glover & Co.）的管理职员合影，背面右侧另载一帧无题的骑马女性影像。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.16），CC0 开放。
-  
-  信德桥梁公司参与 19 世纪印度河桥梁与铁路工程建设，为工程公司拍摄全体职员，是摄影师面向企业的标准品类——团体照既是公司档案，也是工作室的样品；正背面各载不同题材，说明这册页被当作移动样片使用，一页之上并置组织与个人两条产品线。看这张照片先比较两帧：职员的队列合影与骑马女性的单人像，一为组织、一为个人，这种并置本身就是 1880 年代驻地影像市场的缩影——顾客要什么，页上就有什么。组织与个人、工程与骑术同页并置——一张拼页，就是驻地影像市场的全景图。
+note: '一张约 1882 至 1887 年间的多帧拼页相片：正面顶部为信德桥梁工程公司（Messrs. Glover & Co.）的管理职员合影，背面右侧另载一帧无题的骑马女性影像。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号
+  2023.121.16），CC0 开放。
+
+
+  信德桥梁公司参与 19 世纪印度河桥梁与铁路工程建设，为工程公司拍摄全体职员，是摄影师面向企业的标准品类——团体照既是公司档案，也是工作室的样品；正背面各载不同题材，说明这册页被当作移动样片使用，一页之上并置组织与个人两条产品线。看这张照片先比较两帧：职员的队列合影与骑马女性的单人像，一为组织、一为个人，这种并置本身就是
+  1880 年代驻地影像市场的缩影——顾客要什么，页上就有什么。组织与个人、工程与骑术同页并置——一张拼页，就是驻地影像市场的全景图。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Managing staff of Meprs. Glover & Co. at Sindh Bridge (recto, top); Un](https://photo19c.chenhua.net/photos/1880s/cle-17cdb015-8975e71a.jpg)

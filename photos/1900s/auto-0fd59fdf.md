@@ -37,9 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T12:05:15'
   raw_license: Public domain
   credit: The H.C. White Company
-  description: Market Street, San Francisco, in ruins (1906) | Market Street in San
-    Francisco in ruins after the 1906 San Francisco earthquake . | The New York Times
-    photo archive, via their online store, here | 1906
+  description: Market Street, San Francisco, in ruins (1906) | Market Street in San Francisco in ruins after the
+    1906 San Francisco earthquake . | The New York Times photo archive, via their online store, here | 1906
   date_original: '1906'
   source_ref: File:Market Street, San Francisco, in ruins (1906).jpg
   file_or_record: File:Market Street, San Francisco, in ruins (1906).jpg
@@ -71,12 +70,15 @@ image_repo: 20century
 image_original_sha256: 5d3b4b65555a430b90ee9a48f5fd4e239344c7a7827a705c40f06e75b63a1541
 image_processing: long-edge-1600-q82
 topic_note: 人工按题名/画面复核校正
-note: |-
-  一张 1906 年的纪实照片：「Market Street, San Francisco, in ruins」——灾难后的旧金山市场街。记录出自 H.C. White 公司，经维基共享资源开放，公有领域；照片出自《纽约时报》影像档案（经其在线商店释出）。
-  
+note: '一张 1906 年的纪实照片：「Market Street, San Francisco, in ruins」——灾难后的旧金山市场街。记录出自 H.C. White 公司，经维基共享资源开放，公有领域；照片出自《纽约时报》影像档案（经其在线商店释出）。
+
+
   1906 年 4 月 18 日的地震与随后大火摧毁了旧金山商业中心区，市场街是城市的主轴，灾后影像多出自新闻摄影机构与专业摄影公司——H.C. White 公司是世纪之交的纪实摄影公司，以灾害、新闻与风景影像著称。这类照片属于灾难新闻档案：废墟的宽度、方向的迷失与重建的开端，被一张一张拍下来供报纸刊用。
-  
-  看这张照片先注意街道的走向与两侧废墟的层次：市场街原本的商业立面还在不在——灾难照片的看点在「对比」：什么被烧掉了，什么还立着；一张照片里，一座城市的轴线断了又接。 灾难照片的看点在「对比」：什么被烧掉了，什么还立着；一张照片里，一座城市的轴线断了又接——市场街的重生从这里开始被记录。
+
+
+  看这张照片先注意街道的走向与两侧废墟的层次：市场街原本的商业立面还在不在——灾难照片的看点在「对比」：什么被烧掉了，什么还立着；一张照片里，一座城市的轴线断了又接。 灾难照片的看点在「对比」：什么被烧掉了，什么还立着；一张照片里，一座城市的轴线断了又接——市场街的重生从这里开始被记录。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Market Street, San Francisco, in ruins](https://photo20c.chenhua.net/photos/1900s/auto-0fd59fdf-5d3b4b65.jpg)

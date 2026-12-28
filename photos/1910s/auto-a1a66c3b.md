@@ -37,12 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-09T09:37:01'
   raw_license: Public domain
   credit: Bain News Service
-  description: Charles Albert Bender 1910 | Charles Albert (Chief) Bender , of the
-    Philadelphia Athletics baseball team, three-quarter length portrait | This image
-    is available from the United States Library of Congress 's Prints and Photographs
-    division under the digital ID cph.3b43947 . This tag does not indicate the copyright
-    status of the attached work. A normal copyright tag is still required. See Commons:Licensing
-    . | circa 1910 date QS:P,+1910-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Charles Albert Bender 1910 | Charles Albert (Chief) Bender , of the Philadelphia Athletics baseball
+    team, three-quarter length portrait | This image is available from the United States Library of Congress 's
+    Prints and Photographs division under the digital ID cph.3b43947 . This tag does not indicate the copyright
+    status of the attached work. A normal copyright tag is still required. See Commons:Licensing . | circa 1910
+    date QS:P,+1910-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1910'
   source_ref: File:Charles Albert Bender 1910.jpg
   file_or_record: File:Charles Albert Bender 1910.jpg
@@ -74,12 +73,15 @@ image_repo: 20century
 image_original_sha256: d2f95fdaea6a907472aac0f648b89021ecfc2ab61129d55810a3531cc0edc690
 image_processing: long-edge-1600-q82
 topic_note: 人工按题名/画面复核校正
-note: |-
-  一张 1910 年的新闻照片：费城运动家队棒球手 Charles Albert Bender 的三四分之一身肖像。记录署名 Bain News Service，藏美国国会图书馆版画与照片部（数字号 cph.3b43947），公有领域。
-  
+note: '一张 1910 年的新闻照片：费城运动家队棒球手 Charles Albert Bender 的三四分之一身肖像。记录署名 Bain News Service，藏美国国会图书馆版画与照片部（数字号 cph.3b43947），公有领域。
+
+
   Bender 是 1910 年代美国职棒大联盟最著名的投手之一，效力费城运动家队期间以高速投球与左手技巧闻名，后来入选棒球名人堂；Bain 图片社作为纽约最早的新闻图片机构，为报纸与明星建立形象系统，球员肖像正是其体育摄影的主力产品——明星照片是那个年代体育商业化的初级形态。
-  
-  来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先注意姿势与装备：手套、球帽与站姿构成一个投手的自我呈现——1910 年的体育明星照还没有后来的商业包装，但已能看出『运动员作为公众人物』的雏形；三四分之一身的裁切，正是肖像的标准景别。
+
+
+  来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先注意姿势与装备：手套、球帽与站姿构成一个投手的自我呈现——1910 年的体育明星照还没有后来的商业包装，但已能看出『运动员作为公众人物』的雏形；三四分之一身的裁切，正是肖像的标准景别。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Charles Albert Bender 1910](https://photo20c.chenhua.net/photos/1910s/auto-a1a66c3b-d2f95fda.jpg)

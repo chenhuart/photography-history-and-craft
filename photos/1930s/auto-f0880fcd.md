@@ -37,7 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T12:20:40'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: School for Aboriginal Children in Nanō, Taiwan, China under Japanese rule | "School for Young Savages" ( Bandō Kyōikusho ) in Nanō, Suō District, Taihoku Prefecture, Taiwan, China under Japanese rule. The school was established for the local Atayal children, and later became the Nan'ao Elementary School in present-day Nan'ao Township, Yilan County. | 中国台湾写真大观 | between 1933 and 1937 date QS:P,+1933-00-00T00:00:00Z/8,P1319,+1933-00-00T00:00:00Z/9,P1326,+1937-00-00T00:00:00Z/9
+  description: School for Aboriginal Children in Nanō, Taiwan, China under Japanese rule | "School for Young Savages"
+    ( Bandō Kyōikusho ) in Nanō, Suō District, Taihoku Prefecture, Taiwan, China under Japanese rule. The school
+    was established for the local Atayal children, and later became the Nan'ao Elementary School in present-day
+    Nan'ao Township, Yilan County. | 中国台湾写真大观 | between 1933 and 1937 date QS:P,+1933-00-00T00:00:00Z/8,P1319,+1933-00-00T00:00:00Z/9,P1326,+1937-00-00T00:00:00Z/9
   date_original: '1933'
   source_ref: File:School for Aboriginal Children in Nanō, Taiwan, China under Japanese rule.jpg
   file_or_record: File:School for Aboriginal Children in Nanō, Taiwan, China under Japanese rule.jpg
@@ -68,14 +71,19 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 492e8f331486a13dfe8741fe74908d15f75230cd8adb5eefe9bc855fbd2affe1
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1933–1937 年的中国台湾纪实照片：日治时期南澳（Nanō）的「番童教育所」。影像出自《中国台湾写真大观》。源站著录：「番童教育所」（Bandō Kyōikusho）设于台北州苏澳郡南澳，为当地 Atayal（泰雅尔）族儿童设立，后成为今宜兰县南澳乡南澳国小前身。记录未详署名，经维基共享资源开放，公有领域。
-  
+note: '一张约 1933–1937 年的中国台湾纪实照片：日治时期南澳（Nanō）的「番童教育所」。影像出自《中国台湾写真大观》。源站著录：「番童教育所」（Bandō Kyōikusho）设于台北州苏澳郡南澳，为当地
+  Atayal（泰雅尔）族儿童设立，后成为今宜兰县南澳乡南澳国小前身。记录未详署名，经维基共享资源开放，公有领域。
+
+
   画面以学校场景为主体：学童、教室或校舍环境构成场景；照片的殖民教育语境由著录明确——「番童教育所」是日治时期对原住民儿童同化教育机构的命名，今天观看需意识到其历史语境。
-  
+
+
   1930 年代日治政府在台湾推行原住民教育政策，南澳的「番童教育所」是其中实例；这批照片出自写真集出版，是殖民教育史的档案；今日南澳国小延续了该校址，照片因此也是教育制度变迁的记录。
-  
-  看这张照片先找学童与校舍——殖民教育机构的现场；一张照片里的学校，是历史需要诚实面对的段落：教育既是启蒙也是治理工具，观看者须同时看见两面。
+
+
+  看这张照片先找学童与校舍——殖民教育机构的现场；一张照片里的学校，是历史需要诚实面对的段落：教育既是启蒙也是治理工具，观看者须同时看见两面。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

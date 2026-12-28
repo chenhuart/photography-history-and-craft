@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Procession for the Fiesta de San Esteban (Saint Stephen), Acoma Pueblo, ca.1900 (CHS-4522)"
-title_original: "Procession for the Fiesta de San Esteb"
+title: Procession for the Fiesta de San Esteban (Saint Stephen), Acoma Pueblo, ca.1900 (CHS-4522)
+title_original: Procession for the Fiesta de San Esteb
 title_note: 按源站题名补全
 year: 1900
 date_label: '1900'
@@ -39,24 +39,19 @@ license_snapshot:
   fetched_at: '2026-11-09T10:02:31'
   raw_license: Public domain
   credit: George Wharton James , 1858—1923
-  description: 'Procession for the Fiesta de San Esteban (Saint Stephen), Acoma Pueblo,
-    ca.1900 (CHS-4522) | Procession for the Fiesta de San Esteban (Saint Stephen),
-    Acoma Pueblo, ca.1900 Photograph of a procession for the Fiesta de San Esteban
-    (Saint Stephen), Acoma Pueblo, ca.1900. A large group of people are walking in
-    a procession on the right side of the road between the high walls of the adjacent
-    pueblo adobes. Some of the women carry parasols. The rafter tails are exposed,
-    and ladders lean against the walls providing access to upper levels. Some observers
+  description: 'Procession for the Fiesta de San Esteban (Saint Stephen), Acoma Pueblo, ca.1900 (CHS-4522) | Procession
+    for the Fiesta de San Esteban (Saint Stephen), Acoma Pueblo, ca.1900 Photograph of a procession for the Fiesta
+    de San Esteban (Saint Stephen), Acoma Pueblo, ca.1900. A large group of people are walking in a procession on
+    the right side of the road between the high walls of the adjacent pueblo adobes. Some of the women carry parasols.
+    The rafter tails are exposed, and ladders lean against the walls providing access to upper levels. Some observers
     sit on the roofs. A round kiln (?) is visible '
   date_original: '1900'
-  source_ref: File:Procession for the Fiesta de San Esteban (Saint Stephen), Acoma
-    Pueblo, ca.1900 (CHS-4522).jpg
-  file_or_record: File:Procession for the Fiesta de San Esteban (Saint Stephen), Acoma
-    Pueblo, ca.1900 (CHS-4522).jpg
+  source_ref: File:Procession for the Fiesta de San Esteban (Saint Stephen), Acoma Pueblo, ca.1900 (CHS-4522).jpg
+  file_or_record: File:Procession for the Fiesta de San Esteban (Saint Stephen), Acoma Pueblo, ca.1900 (CHS-4522).jpg
 evidence:
   claim: 1900 《Procession for the Fiesta de San Esteb》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Procession for the Fiesta de San Esteban (Saint Stephen), Acoma
-    Pueblo, ca.1900 (CHS-4522).jpg
+  catalog_id: File:Procession for the Fiesta de San Esteban (Saint Stephen), Acoma Pueblo, ca.1900 (CHS-4522).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Procession_for_the_Fiesta_de_San_Esteban_(Saint_Stephen),_Acoma_Pueblo,_ca.1900_(CHS-4522).jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -80,14 +75,19 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: f5cfe3abb78b1a0b0ef325b832e457c25621f4eed11e65133ff90921763f66a7
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1900 年的纪实照片：美国新墨西哥州阿科马普韦布洛（Acoma Pueblo）的圣斯蒂芬节日（Fiesta de San Esteban）游行队伍，记录署名乔治·惠顿·詹姆斯（George Wharton James，1858—1923）——他是那个年代奔走于美国西南部的摄影家与民族志记录者，以拍摄普韦布洛原住民的宗教与生活仪式著称。作品经维基共享资源开放，公有领域，编号 CHS-4522。
-  
+note: '一张约 1900 年的纪实照片：美国新墨西哥州阿科马普韦布洛（Acoma Pueblo）的圣斯蒂芬节日（Fiesta de San Esteban）游行队伍，记录署名乔治·惠顿·詹姆斯（George Wharton
+  James，1858—1923）——他是那个年代奔走于美国西南部的摄影家与民族志记录者，以拍摄普韦布洛原住民的宗教与生活仪式著称。作品经维基共享资源开放，公有领域，编号 CHS-4522。
+
+
   源站著录描述：一大群人在两旁的普韦布洛高墙之间沿道路右侧行进。画面因此有两个层次：作为主体的人群队列，与作为背景的高耸土坯墙——阿科马建在孤立岩丘之上，其石砌土坯建筑层叠而上，是北美最古老的人类聚居地之一。
-  
+
+
   圣斯蒂芬节是阿科马历年的守护神节庆，天主教圣人与普韦布洛传统在这一带长期交织；詹姆斯的照片是这类仪式最早的影像记录之一。
-  
-  看这张照片先数队列的规模与朝向，再看两侧高墙如何把人群夹在中间——墙即建筑，建筑即信仰共同体的边界。
+
+
+  看这张照片先数队列的规模与朝向，再看两侧高墙如何把人群夹在中间——墙即建筑，建筑即信仰共同体的边界。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Procession for the Fiesta de San Esteb](https://photo20c.chenhua.net/photos/1900s/auto-6e72acfa-f5cfe3ab.jpg)

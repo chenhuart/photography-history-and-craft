@@ -36,11 +36,9 @@ classification: 按 STS-51-L 挑战者号任务归入
 license_snapshot:
   fetched_at: '2026-11-16T19:45:03'
   raw_license: Public domain
-  credit: http://science.ksc.nasa.gov/mirrors/images/html/STS51L.htm ( direct link
-    )
-  description: Mission Control in Houston during the launch of STS-51-L. Flight director
-    Jay H. Greene (upper left), CAPCOM 2 Frederick Gregory (lower left), and CAPCOM
-    1 Richard O. Covey.
+  credit: http://science.ksc.nasa.gov/mirrors/images/html/STS51L.htm ( direct link )
+  description: Mission Control in Houston during the launch of STS-51-L. Flight director Jay H. Greene (upper left),
+    CAPCOM 2 Frederick Gregory (lower left), and CAPCOM 1 Richard O. Covey.
   date_original: Taken on 28 January 1986
   source_ref: File:STS-51-L mcc 01.jpg
   file_or_record: File:STS-51-L mcc 01.jpg
@@ -71,11 +69,17 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 4b113d86338bfb3e96b79dd91ba6ce1a45675198e34119043c6f03df7da39a6e
 image_processing: long-edge-1600-q82
-note: |-
-  一帧 1986 年 1 月 28 日的航天影像：休斯敦任务控制室内 STS-51-L 发射期间的画面，源站著录点名了在场者：飞行总监杰伊·格林、CAPCOM 2 弗雷德里克·格雷戈里与 CAPCOM 1 理查德·科维。记录署名 NASA，公有领域。
-  任务控制室是航天任务的「第二驾驶舱」：飞行总监坐镇，CAPCOM（航天通话员）负责与轨道上的乘组语音往来。发射时刻的控制室既紧张又秩序井然——这帧影像拍下的正是这种秩序：屏幕、耳机、白板，灾难发生前几分钟，这里的一切如常运转。后来每次回顾 STS-51-L，控制室影像都是「当时地面并不知道」的注脚。
+note: '一帧 1986 年 1 月 28 日的航天影像：休斯敦任务控制室内 STS-51-L 发射期间的画面，源站著录点名了在场者：飞行总监杰伊·格林、CAPCOM 2 弗雷德里克·格雷戈里与 CAPCOM 1 理查德·科维。记录署名
+  NASA，公有领域。
+
+  任务控制室是航天任务的「第二驾驶舱」：飞行总监坐镇，CAPCOM（航天通话员）负责与轨道上的乘组语音往来。发射时刻的控制室既紧张又秩序井然——这帧影像拍下的正是这种秩序：屏幕、耳机、白板，灾难发生前几分钟，这里的一切如常运转。后来每次回顾
+  STS-51-L，控制室影像都是「当时地面并不知道」的注脚。
+
   看这帧影像先找格林的位置：所有人的座位朝向同一块屏幕，方向就是权力与责任的方向。
-  补充：画面中控制室屏幕与耳机可见，人员面向同一方向；帧出自 NASA 档案，摄于发射期间。
+
+  补充：画面中控制室屏幕与耳机可见，人员面向同一方向；帧出自 NASA 档案，摄于发射期间。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![STS-51-L mcc 01](https://photo20c.chenhua.net/photos/1980s/auto-ace8d99a-4b113d86.jpg)

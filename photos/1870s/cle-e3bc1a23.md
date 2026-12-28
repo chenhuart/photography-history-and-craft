@@ -64,16 +64,22 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: fdaf3ea36933998163c5b201872ac312ab17db62db22a31577ab4c6bf39bcf5b
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1878 至 1880 年的蛋白印相照片，题名《Bassaule, the Hill of Caves》（巴萨莱，洞穴之山），记录署名 John Burke；来源为克利夫兰艺术博物馆（馆藏编号 2024.6.ff），CC0 1.0 开放。
-  
+note: '一张 1878 至 1880 年的蛋白印相照片，题名《Bassaule, the Hill of Caves》（巴萨莱，洞穴之山），记录署名 John Burke；来源为克利夫兰艺术博物馆（馆藏编号 2024.6.ff），CC0
+  1.0 开放。
+
+
   源站未提供画面著录，可确认的信息来自题名与摄影师背景：Burke 是常驻印度的爱尔兰摄影师，这批照片属于他在第二次英阿战争期间随英军拍摄的西北边境记录；Bassaule（巴萨莱）为地名音译，「洞穴之山」提示画面主体是一座多洞穴的山体——岩壁上的洞窟在南亚与中亚的山地传统中常作居所、修行地或防御之所。
-  
+
+
   蛋白印相是当时随军记录的主流工艺，便于成册与存档。
-  
+
+
   这类影像的价值在于：山居与岩穴的利用方式，被摄影者一并记录进地理档案。
-  
-  看这张照片先找山体上的洞穴分布，再看坡面与植被——洞穴之山的看点，是人工凿迹与自然山势的叠合。
+
+
+  看这张照片先找山体上的洞穴分布，再看坡面与植被——洞穴之山的看点，是人工凿迹与自然山势的叠合。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Bassaule, the Hill of Caves](https://photo19c.chenhua.net/photos/1870s/cle-e3bc1a23-fdaf3ea3.jpg)

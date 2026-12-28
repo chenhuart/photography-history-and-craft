@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Holland House library after an air raid"
-title_original: "Holland House library after an air rai"
+title: Holland House library after an air raid
+title_original: Holland House library after an air rai
 title_note: 按源站题名补全
 year: 1940
 date_label: '1940'
@@ -38,16 +38,14 @@ classification: heuristic（按检索词与题名推断，可校正）
 license_snapshot:
   fetched_at: '2026-11-09T10:09:24'
   raw_license: Public domain
-  credit: Harrison for Fox Photos Limited [1] (collection later acquired by Hulton
-    Archive, subsequently purchased by Getty Images
-  description: 'Holland House library after an air raid | Original caption: "HOLLAND
-    HOUSE BADLY BURNED. WS/57. Holland House, Lord Ilchester''s historic 17th. Century
-    house, has been damaged during the recent air raids on London. An oil bomb started
-    a fire on one of the towers and a ''Molotoff breadbasket'' and a shower of incendiaries
-    fell on the building. Firemen saved the east wing from complete destruction, but
-    the rest of the house is a shell. Holland House, just off Kensington High-street,
-    was London''s great Whig salon in the 18th century and the home of Charles James
-    Fox, and also earlier, of Joseph Addi'
+  credit: Harrison for Fox Photos Limited [1] (collection later acquired by Hulton Archive, subsequently purchased
+    by Getty Images
+  description: 'Holland House library after an air raid | Original caption: "HOLLAND HOUSE BADLY BURNED. WS/57.
+    Holland House, Lord Ilchester''s historic 17th. Century house, has been damaged during the recent air raids
+    on London. An oil bomb started a fire on one of the towers and a ''Molotoff breadbasket'' and a shower of incendiaries
+    fell on the building. Firemen saved the east wing from complete destruction, but the rest of the house is a
+    shell. Holland House, just off Kensington High-street, was London''s great Whig salon in the 18th century and
+    the home of Charles James Fox, and also earlier, of Joseph Addi'
   date_original: '1940'
   source_ref: File:Holland House library after an air raid.jpg
   file_or_record: File:Holland House library after an air raid.jpg
@@ -79,12 +77,16 @@ image_repo: 20century
 image_original_sha256: 6610aa21a459560c6a5e756279c79b586c53ee0e1c6ed2144e249491f276dbe9
 image_processing: long-edge-1600-q82
 topic_note: 人工按题名/画面复核校正
-note: |-
-  一张 1940 年的伦敦纪实照片：荷兰宫（Holland House）在空袭之后——这座伊尔切斯特勋爵的历史性十七世纪宅邸遭严重焚毁：一枚燃烧弹在塔楼起火，「大口径炸弹」（Molotoff breadbasket）与燃烧弹雨落在建筑上，消防员保住了东翼未完全焚毁，图书馆亦遭波及。记录出自 Fox Photos 图片社的哈里森（Harrison）之手，底片后入藏 Hulton Archive、由 Getty Images 购得，影像经维基共享资源开放，公有领域。
-  
+note: '一张 1940 年的伦敦纪实照片：荷兰宫（Holland House）在空袭之后——这座伊尔切斯特勋爵的历史性十七世纪宅邸遭严重焚毁：一枚燃烧弹在塔楼起火，「大口径炸弹」（Molotoff breadbasket）与燃烧弹雨落在建筑上，消防员保住了东翼未完全焚毁，图书馆亦遭波及。记录出自
+  Fox Photos 图片社的哈里森（Harrison）之手，底片后入藏 Hulton Archive、由 Getty Images 购得，影像经维基共享资源开放，公有领域。
+
+
   荷兰宫是肯辛顿的历史建筑，1900 年前后曾作为图书馆与文化场所使用；1940 年代的不列颠轰炸中，许多贵族宅邸与公共建筑被焚毁，这类损失既包括物质，也包括文化记忆。照片由商业图片社记录并流通，说明战时损毁报道已形成专业的新闻摄影产业。
-  
-  看这张照片先看火后的建筑：塔楼的残损、东翼与图书馆的保存状态——一座十七世纪宅邸的火灾现场，就是文化财产战争的现场记录。
+
+
+  看这张照片先看火后的建筑：塔楼的残损、东翼与图书馆的保存状态——一座十七世纪宅邸的火灾现场，就是文化财产战争的现场记录。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Holland House library after an air rai](https://photo20c.chenhua.net/photos/1940s/auto-8c4b10dc-6610aa21.jpg)

@@ -7,7 +7,7 @@ review_status: clean
 title: Dülmen, Kirchspiel, Felder und Wiesen -- 2021 -- 7415 (bw).jpg
 title_zh: 田野的黑白影调
 year: 2021
-date_label: 'Taken on 16 April 2021, 16:47'
+date_label: Taken on 16 April 2021, 16:47
 era: 21世纪
 kind: 当代
 theme: 技艺
@@ -38,13 +38,13 @@ license_snapshot:
   raw_license: CC BY-SA 4.0
   credit: Own work
   description: Neusträßer Bruch in Kirchspiel, Dülmen , North Rhine-Westphalia , Germany
-  date_original: 'Taken on 16 April 2021, 16:47'
-  source_ref: 'File:Dülmen, Kirchspiel, Felder und Wiesen -- 2021 -- 7415 (bw).jpg'
-  file_or_record: 'File:Dülmen, Kirchspiel, Felder und Wiesen -- 2021 -- 7415 (bw).jpg'
+  date_original: Taken on 16 April 2021, 16:47
+  source_ref: File:Dülmen, Kirchspiel, Felder und Wiesen -- 2021 -- 7415 (bw).jpg
+  file_or_record: File:Dülmen, Kirchspiel, Felder und Wiesen -- 2021 -- 7415 (bw).jpg
 evidence:
   claim: 2021 田野的黑白影调
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:Dülmen, Kirchspiel, Felder und Wiesen -- 2021 -- 7415 (bw).jpg'
+  catalog_id: File:Dülmen, Kirchspiel, Felder und Wiesen -- 2021 -- 7415 (bw).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Kirchspiel,_Felder_und_Wiesen_--_2021_--_7415_(bw).jpg
   checked_at: '2026-12-11'
   status: 已核对源站著录
@@ -60,11 +60,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/D%C3%BClmen%2C_Kirchspiel%2C_Felder_und_Wiesen_--_2021_--_7415_%28bw%29.jpg/1920px-D%C3%BClmen%2C_Kirchspiel%2C_Felder_und_Wiesen_--_2021_--_7415_%28bw%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/5f/D%C3%BClmen%2C_Kirchspiel%2C_Felder_und_Wiesen_--_2021_--_7415_%28bw%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2021 年 4 月 16 日下午拍摄的照片：杜尔门田野的黑白版，Dietmar Rabich 摄，CC BY-SA 4.0 授权；源站题名即「杜尔门、Kirchspiel，田野与草地 2024（黑白）」。
+note: '一张 2021 年 4 月 16 日下午拍摄的照片：杜尔门田野的黑白版，Dietmar Rabich 摄，CC BY-SA 4.0 授权；源站题名即「杜尔门、Kirchspiel，田野与草地 2024（黑白）」。
+
   原注的读法是「暗房的局部权力」：天空压暗、前景提亮，影调的轻重全靠手——加减光练习的风景卷。局部加减光练习：放大时局部遮挡或额外曝光，压暗天空或提亮主体；减光与加光是暗房的局部权力。田野的黑白版里，天空压暗让云层的层次更突出，前景提亮让田野的纹理更清楚——同一张底片，两种权力分配。
+
   田野的黑白版里，天空压暗让云层的层次更突出，前景提亮让田野的纹理更清楚——同一张底片，两种权力分配，这就是加减光的暗房手艺。
-  看这张黑白先找「手」的痕迹：天空与田野的明暗分配是否自然——加减光做得好，看不出加过减过，只看到更对的层次。
+
+  看这张黑白先找「手」的痕迹：天空与田野的明暗分配是否自然——加减光做得好，看不出加过减过，只看到更对的层次。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

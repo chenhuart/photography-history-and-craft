@@ -37,9 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-08T22:17:09'
   raw_license: Public domain
   credit: Kimbei Kusakabe
-  description: Ginza in 1880s | Ginza in 1880s | Japanese book "Bakumatsu and Meiji
-    era through Photographs" published by Sekai Bunka Publishing Inc. | 1880s date
-    QS:P,+1880-00-00T00:00:00Z/8
+  description: Ginza in 1880s | Ginza in 1880s | Japanese book "Bakumatsu and Meiji era through Photographs" published
+    by Sekai Bunka Publishing Inc. | 1880s date QS:P,+1880-00-00T00:00:00Z/8
   date_original: '1880'
   source_ref: File:Ginza in 1880s.JPG
   file_or_record: File:Ginza in 1880s.JPG
@@ -70,14 +69,19 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 69b2cea5f0e2616b99a240735a296c5d4055181bd7bb0a43aa9c03237f641ca0
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1880 年代（约 1880 年）的摄影影像：东京银座街景，记录署名草壁金兵卫（Kimbei Kusakabe），东亚；来源维基共享资源，公有领域。
-  
-  源站著录提供了出版线索：这张照片收入日本书籍《幕末与明治时代 photograph 集》（『幕末・明治時代』，世界文化出版刊）——即作为明治照片的汇编影像流通。银座在 1870 年代经历大火后以砖造建筑重新规划，是东京最先「现代化」的街区，洋行、料亭与店铺沿街展开；1880 年代的银座照片因此常带砖造街屋与新店招的景观。
-  
+note: '一张 1880 年代（约 1880 年）的摄影影像：东京银座街景，记录署名草壁金兵卫（Kimbei Kusakabe），东亚；来源维基共享资源，公有领域。
+
+
+  源站著录提供了出版线索：这张照片收入日本书籍《幕末与明治时代 photograph 集》（『幕末・明治時代』，世界文化出版刊）——即作为明治照片的汇编影像流通。银座在 1870 年代经历大火后以砖造建筑重新规划，是东京最先「现代化」的街区，洋行、料亭与店铺沿街展开；1880
+  年代的银座照片因此常带砖造街屋与新店招的景观。
+
+
   这类影像的价值在于：银座是明治日本「近代街景」的样板，照片既是城市记录，也是时代情绪。
-  
-  看这张照片先找砖造建筑与街面铺装的轮廓，再看店招与行人衣着——新旧并存，是明治银座街景的关键特征。这类收入画册的影像，多经制版后流通，是明治城市图像的标准载体。
+
+
+  看这张照片先找砖造建筑与街面铺装的轮廓，再看店招与行人衣着——新旧并存，是明治银座街景的关键特征。这类收入画册的影像，多经制版后流通，是明治城市图像的标准载体。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Ginza in 1880s](https://photo19c.chenhua.net/photos/1880s/auto-14b0f8a3-69b2cea5.jpg)

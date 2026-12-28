@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "View of Ibinokuchi-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke"
-title_original: "View of Ibinokuchi-machi, Nagasaki Cit"
+title: View of Ibinokuchi-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke
+title_original: View of Ibinokuchi-machi, Nagasaki Cit
 title_note: 按源站题名补全
 year: 1945
 date_label: '1945'
@@ -39,19 +39,15 @@ license_snapshot:
   fetched_at: '2026-11-09T10:20:05'
   raw_license: Public domain
   credit: Yamahata Yōsuke
-  description: View of Ibinokuchi-machi, Nagasaki City - 10 August 1945 - Yamahata
-    Yōsuke | 1945年8月10日、長崎市井樋ノ口町の光景 | 『日本の写真家 23 山端庸介』岩波書店、1998年7月28日、 ISBN 4-00-008363-5
-    | 1945-08-10
+  description: View of Ibinokuchi-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke | 1945年8月10日、長崎市井樋ノ口町の光景
+    | 『日本の写真家 23 山端庸介』岩波書店、1998年7月28日、 ISBN 4-00-008363-5 | 1945-08-10
   date_original: '1945'
-  source_ref: File:View of Ibinokuchi-machi, Nagasaki City - 10 August 1945 - Yamahata
-    Yōsuke.png
-  file_or_record: File:View of Ibinokuchi-machi, Nagasaki City - 10 August 1945 -
-    Yamahata Yōsuke.png
+  source_ref: File:View of Ibinokuchi-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke.png
+  file_or_record: File:View of Ibinokuchi-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke.png
 evidence:
   claim: 1945 《View of Ibinokuchi-machi, Nagasaki Cit》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:View of Ibinokuchi-machi, Nagasaki City - 10 August 1945 - Yamahata
-    Yōsuke.png
+  catalog_id: File:View of Ibinokuchi-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke.png
   reference_url: https://commons.wikimedia.org/wiki/File:View_of_Ibinokuchi-machi,_Nagasaki_City_-_10_August_1945_-_Yamahata_Y%C5%8Dsuke.png
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -75,12 +71,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 9cfb32d03a459e8d1bb2a85138e030fec86351fe29f6d3471f9559b7debace52
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1945 年 8 月 10 日的长崎纪实照片：长崎市井樋之口町（Ibinokuchi-machi）的街景，灾后的街区状态被逐处记录。记录署名山端庸介（Yamahata Yōsuke），源站著录引自岩波书店《日本の写真家 23 山端庸介》（1998 年 7 月 28 日，ISBN 4-00-008363-5），影像经维基共享资源开放，公有领域。
-  
+note: '一张 1945 年 8 月 10 日的长崎纪实照片：长崎市井樋之口町（Ibinokuchi-machi）的街景，灾后的街区状态被逐处记录。记录署名山端庸介（Yamahata Yōsuke），源站著录引自岩波书店《日本の写真家
+  23 山端庸介》（1998 年 7 月 28 日，ISBN 4-00-008363-5），影像经维基共享资源开放，公有领域。
+
+
   8 月 9 日长崎遭原子弹轰炸后，山端庸介是少数留在市区记录灾况的本地摄影师之一；这帧井樋之口町摄于轰炸次日，属于他长崎记录的一组。本地摄影师的镜头记录的不是宏观损毁评估，而是街道与房屋的具体状态——废墟里的门牌、倒下的围墙，让灾难有了可触摸的尺度——街道的名字与房屋的残骸，是比统计更深的记忆，也是本地视角的证据。
-  
-  看这张照片先找街区的细节：房屋倒塌的形态、还立着的结构与瓦砾的分布——一条街的受损程度，比统计数字更直观。
+
+
+  看这张照片先找街区的细节：房屋倒塌的形态、还立着的结构与瓦砾的分布——一条街的受损程度，比统计数字更直观。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![View of Ibinokuchi-machi, Nagasaki Cit](https://photo20c.chenhua.net/photos/1940s/auto-882a49be-9cfb32d0.png)

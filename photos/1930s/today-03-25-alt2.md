@@ -32,12 +32,20 @@ evidence:
   file_page: https://commons.wikimedia.org/wiki/File:TriangleFireengine_crop.jpg
 audit:
   checked: '2026-11-16'
-note: |-
-  这是1934年3月25日「纽约三角内衣工厂火灾」主题的相关历史影像。从文件名推断，它拍的是三角火灾现场的消防车特写（Triangle Fireengine crop）；记录署名George Grantham Bain Collection（贝恩图库），来源维基共享资源，公有领域。
-  
+note: '这是1934年3月25日「纽约三角内衣工厂火灾」主题的相关历史影像。从文件名推断，它拍的是三角火灾现场的消防车特写（Triangle Fireengine crop）；记录署名George Grantham Bain
+  Collection（贝恩图库），来源维基共享资源，公有领域。
+
+
   图像与主题直接相关：1911年3月25日的三角火灾是纽约历史上最致命的工业灾难之一，146名工人（多为移民青年女性）丧生——这张照片记录的应该是火灾现场的消防车，与主题锚同日（3月25日），属于火灾事件的核心影像。
-  
-  看消防车照片先找车辆与现场：1911年的消防设备——当时的消防能力不足以控制这样的大火；这张照片记录的是灾难应对的第一现场，也是理解火灾后果的关键材料——1911年的消防能力面对八层高楼无能为力，消防车到场时火势已无法控制；这张特写因此是灾难史里「技术局限」的注脚。
+
+
+  看消防车照片先找车辆与现场：1911年的消防设备——当时的消防能力不足以控制这样的大火；这张照片记录的是灾难应对的第一现场，也是理解火灾后果的关键材料——1911年的消防能力面对八层高楼无能为力，消防车到场时火势已无法控制；这张特写因此是灾难史里「技术局限」的注脚。'
+record_class: photograph
+record_class_confidence: high
+record_class_basis: Stage0B round24 ai keyword heuristic (not human verified)
+event_group_topic: 纽约三角内衣工厂火灾
+event_group_size: 6
+event_audit_review_status: ai_heuristic
 ---
 
 与「纽约三角内衣工厂火灾」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

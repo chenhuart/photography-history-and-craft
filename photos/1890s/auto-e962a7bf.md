@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "A room in the New England Cabin - Chicago World's Fair 1893"
-title_original: "A room in the New England Cabin - Chic"
+title: A room in the New England Cabin - Chicago World's Fair 1893
+title_original: A room in the New England Cabin - Chic
 title_note: 按源站题名补全
 year: 1893
 date_label: '1893'
@@ -39,14 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-09T11:40:18'
   raw_license: Public domain
   credit: Aussie~mobs
-  description: 'A room in the New England Cabin - Chicago World''s Fair 1893 | Published
-    in January 1894 by The Historical Publishing Company, author J. W. Buel, this
-    book contains 300 photographs of every aspect of the fair. The World''s Fair:
-    Columbian Exposition (also known as the Chicago World''s Fair) was a world''s
-    fair held in Chicago in 1893 to celebrate the 400th anniversary of Christopher
-    Columbus'' arrival in the New World in 1492. At the core of the fair was an area
-    that quickly became known as the White City for its buildings with white stucco
-    siding and its streets illuminated by electric lights. | h'
+  description: 'A room in the New England Cabin - Chicago World''s Fair 1893 | Published in January 1894 by The
+    Historical Publishing Company, author J. W. Buel, this book contains 300 photographs of every aspect of the
+    fair. The World''s Fair: Columbian Exposition (also known as the Chicago World''s Fair) was a world''s fair
+    held in Chicago in 1893 to celebrate the 400th anniversary of Christopher Columbus'' arrival in the New World
+    in 1492. At the core of the fair was an area that quickly became known as the White City for its buildings with
+    white stucco siding and its streets illuminated by electric lights. | h'
   date_original: '1893'
   source_ref: File:A room in the New England Cabin - Chicago World's Fair 1893.jpg
   file_or_record: File:A room in the New England Cabin - Chicago World's Fair 1893.jpg
@@ -77,12 +75,16 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 5556e53a31fb107ce5b664f4b8ae59ba153aa7e52ee1b0acded728bc206bf129
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1893 年的纪实照片：「A room in the New England Cabin – Chicago World’s Fair」——芝加哥世博会内「新英格兰小屋」的一间房间。出自 1894 年 1 月 Historical Publishing Company 出版、J. W. Buel 所著的世博会图录，经维基共享资源开放，公有领域。1893 年的哥伦布纪念博览会上，各州与各国以建筑叙述自己的身份。
-  
+note: '一张 1893 年的纪实照片：「A room in the New England Cabin – Chicago World’s Fair」——芝加哥世博会内「新英格兰小屋」的一间房间。出自 1894 年 1
+  月 Historical Publishing Company 出版、J. W. Buel 所著的世博会图录，经维基共享资源开放，公有领域。1893 年的哥伦布纪念博览会上，各州与各国以建筑叙述自己的身份。
+
+
   「新英格兰小屋」是一间按新英格兰传统民居式样搭建的展屋：以一间农舍般的室内空间，把一个地区的建筑传统与生活方式摆进展厅——世博会不仅是机器与奇观的展会，也是地区形象的舞台。照片记录的是布景的内部：陈设、墙面与光线，都是为观众安排的，观众走进去看到的「乡村」，是被搭出来的。
-  
-  看这张照片先注意房间的透视与陈设的布局：一间「农舍」被原样搬进博览会，家具与壁炉的位置就是策展的语言——地区叙事，是用一间屋子讲的。
+
+
+  看这张照片先注意房间的透视与陈设的布局：一间「农舍」被原样搬进博览会，家具与壁炉的位置就是策展的语言——地区叙事，是用一间屋子讲的。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![A room in the New England Cabin - Chic](https://photo19c.chenhua.net/photos/1890s/auto-e962a7bf-5556e53a.jpg)

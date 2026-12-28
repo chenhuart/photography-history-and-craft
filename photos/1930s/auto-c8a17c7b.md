@@ -37,13 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-09T10:07:29'
   raw_license: Public domain
   credit: Gus Pasquarella
-  description: Hindenburg burning, 1937 | FILE--This photo, taken during the initial
-    explosion of the Hindenburg, shows the 804-foot German zeppelin just before subsequent
-    explosions sent the ship crashing to the ground at Lakehurst Naval Air Station
-    in Lakehurst, N.J., 6 May 1937. The roaring flames silhouette two men, at right
-    atop the mooring mast, dangerously close to the blasts. The scene stimulated NBC
-    radio broadcaster Herbert Morrison to give a memorable and highly emotion account
-    of the disaster. (US NAVY) | US NAVY | 1937-05-06
+  description: Hindenburg burning, 1937 | FILE--This photo, taken during the initial explosion of the Hindenburg,
+    shows the 804-foot German zeppelin just before subsequent explosions sent the ship crashing to the ground at
+    Lakehurst Naval Air Station in Lakehurst, N.J., 6 May 1937. The roaring flames silhouette two men, at right
+    atop the mooring mast, dangerously close to the blasts. The scene stimulated NBC radio broadcaster Herbert Morrison
+    to give a memorable and highly emotion account of the disaster. (US NAVY) | US NAVY | 1937-05-06
   date_original: '1937'
   source_ref: File:Hindenburg burning, 1937.jpg
   file_or_record: File:Hindenburg burning, 1937.jpg
@@ -74,14 +72,19 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: d826376b4e2eca48ffec85e151100df8445fc959ef5ce42c46467044e14013d9
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1937 年 5 月 6 日的新闻照片：兴登堡号燃烧，初始爆炸瞬间。摄影出自 Gus Pasquarella；源站著录：这张照片摄于兴登堡号初始爆炸期间，显示这艘 804 英尺长的德国飞艇在后续爆炸使其坠地之前；咆哮的火焰勾勒出右侧系留塔顶上的两人剪影，他们 dangerously 接近爆炸。场景刺激了 NBC 广播的现场报道。影像经维基共享资源开放，公有领域。
-  
+note: '一张 1937 年 5 月 6 日的新闻照片：兴登堡号燃烧，初始爆炸瞬间。摄影出自 Gus Pasquarella；源站著录：这张照片摄于兴登堡号初始爆炸期间，显示这艘 804 英尺长的德国飞艇在后续爆炸使其坠地之前；咆哮的火焰勾勒出右侧系留塔顶上的两人剪影，他们
+  dangerously 接近爆炸。场景刺激了 NBC 广播的现场报道。影像经维基共享资源开放，公有领域。
+
+
   画面以火焰与系留塔构成主体：燃烧的飞艇、塔顶两人的剪影构成场景；两人的剪影是这张照片的视觉焦点与人性焦点——灾难中的在场者，照片因此从工程记录变成人的记录。
-  
+
+
   1937 年 5 月 6 日兴登堡号焚毁；NBC 广播记者 Herbert Morrison 的现场报道（「oh, the humanity!」）与照片共同构成灾难的媒体记忆；Pasquarella 的这张照片是流传最广的版本之一，系留塔上的身影成为标志性细节。
-  
-  看这张照片先找系留塔顶的两人剪影——灾难中的在场者；一张照片里的剪影，是飞艇时代终点的人性坐标。
+
+
+  看这张照片先找系留塔顶的两人剪影——灾难中的在场者；一张照片里的剪影，是飞艇时代终点的人性坐标。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Hindenburg burning, 1937](https://photo20c.chenhua.net/photos/1930s/auto-c8a17c7b-d826376b.jpg)

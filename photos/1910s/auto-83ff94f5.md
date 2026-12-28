@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Slavic coal miner in Pittsburgh district, 1910"
-title_original: "Slavic coal miner in Pittsburgh distri"
+title: Slavic coal miner in Pittsburgh district, 1910
+title_original: Slavic coal miner in Pittsburgh distri
 title_note: 按源站题名补全
 year: 1910
 date_label: '1910'
@@ -39,9 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T09:25:07'
   raw_license: Public domain
   credit: Lewis Hine
-  description: Slavic coal miner in Pittsburgh district, 1910 | Slavic coal miner
-    in Pittsburgh district, 1910. | https://digitalcollections.nypl.org/items/510d47d9-4dcd-a3d9-e040-e00a18064a99
-    | 1910
+  description: Slavic coal miner in Pittsburgh district, 1910 | Slavic coal miner in Pittsburgh district, 1910.
+    | https://digitalcollections.nypl.org/items/510d47d9-4dcd-a3d9-e040-e00a18064a99 | 1910
   date_original: '1910'
   source_ref: File:Slavic coal miner in Pittsburgh district, 1910.jpg
   file_or_record: File:Slavic coal miner in Pittsburgh district, 1910.jpg
@@ -72,12 +71,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 526257516e58c525e10088af616b9fa52ccb5c6dccc849ea8ce2acee975f1e0c
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1910 年的纪实照片：匹兹堡矿区的一位斯拉夫族矿工。记录署名刘易斯·海因（Lewis Hine），藏纽约公共图书馆数位典藏，经维基共享资源开放，公有领域。
-  
+note: '一张 1910 年的纪实照片：匹兹堡矿区的一位斯拉夫族矿工。记录署名刘易斯·海因（Lewis Hine），藏纽约公共图书馆数位典藏，经维基共享资源开放，公有领域。
+
+
   1908 年起，海因受美国全国童工委员会委托，深入工厂、矿区与移民社区拍摄劳工影像；1910 年前后他在匹兹堡矿区记录下大批东欧与南欧移民矿工——他们的面孔、伤疤与黑灰是工业革命最沉默的证词。这批照片与精确的著录一起，成为后来童工与劳工改革立法的直接证据：照片不是艺术创作，而是社会调查的视觉文书。
-  
-  来源为维基共享资源，公有领域。看这张照片先注意矿尘之下人物的脸与手：海因的镜头不回避疲惫——他不是为美学拍摄，而是为社会证据拍摄；这张面孔的重量来自它背后的立法史，也来自拍摄者与被摄者之间那种克制的尊重。
+
+
+  来源为维基共享资源，公有领域。看这张照片先注意矿尘之下人物的脸与手：海因的镜头不回避疲惫——他不是为美学拍摄，而是为社会证据拍摄；这张面孔的重量来自它背后的立法史，也来自拍摄者与被摄者之间那种克制的尊重。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Slavic coal miner in Pittsburgh distri](https://photo20c.chenhua.net/photos/1910s/auto-83ff94f5-52625751.jpg)

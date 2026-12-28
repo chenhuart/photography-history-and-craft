@@ -37,9 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T12:03:12'
   raw_license: Public domain
   credit: Miscellaneous Items in High Demand, PPOC, Library of Congress
-  description: 'Panama Canal construction LCCN2006680089 | Title: Panama Canal construction
-    Abstract/medium: 1 photographic print. | Library of Congress Catalog: https://lccn.loc.gov/2006680089
-    Image download: https://cdn.loc.gov/service/pnp/cph/3a50000/3a52000/3a52000/3a52001r.jpg
+  description: 'Panama Canal construction LCCN2006680089 | Title: Panama Canal construction Abstract/medium: 1 photographic
+    print. | Library of Congress Catalog: https://lccn.loc.gov/2006680089 Image download: https://cdn.loc.gov/service/pnp/cph/3a50000/3a52000/3a52000/3a52001r.jpg
     Original url: https://www.loc.gov/pictures/item/2006680089/ | 1913'
   date_original: '1913'
   source_ref: File:Panama Canal construction LCCN2006680089.jpg
@@ -71,12 +70,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 4cd38f2d4b0778f3ed9429b7b48f3d58d5eca9ed37b3d7a0a17a02d2cd8bf38a
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1913 年的新闻照片：巴拿马运河施工场景。记录出自美国国会图书馆（编号 LCCN2006680089），经维基共享资源开放，公有领域。
-  
+note: '一张约 1913 年的新闻照片：巴拿马运河施工场景。记录出自美国国会图书馆（编号 LCCN2006680089），经维基共享资源开放，公有领域。
+
+
   巴拿马运河 1914 年通航前的最后冲刺阶段，国会图书馆系统收录了大量工程照片作为文献记录；这批照片涵盖峡道开挖、船闸浇筑与蒸汽铲作业等场景，构成运河工程最完整的图像档案之一。照片由国会图书馆收藏，成为美国工程叙事的国家记忆——一项国际工程的影像，最终被存入国家图书馆。
-  
-  来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先找施工机械与土方的规模：蒸汽铲、轨道与炸开的岩壁同框——在没有现代起重机的年代，这种『把山搬走』的画面就是工程能力的全部证明；注意画面里的人，他们与机械的尺寸对比说明劳动的真实密度。
+
+
+  来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先找施工机械与土方的规模：蒸汽铲、轨道与炸开的岩壁同框——在没有现代起重机的年代，这种『把山搬走』的画面就是工程能力的全部证明；注意画面里的人，他们与机械的尺寸对比说明劳动的真实密度。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Panama Canal construction LCCN20066800](https://photo20c.chenhua.net/photos/1910s/auto-cbed82dd-4cd38f2d.jpg)

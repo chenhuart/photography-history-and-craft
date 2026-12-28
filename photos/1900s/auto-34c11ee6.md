@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "View of interior of grocery store, from outside, Guayaquil, Ecuador"
-title_original: "View of interior of grocery store, fro"
+title: View of interior of grocery store, from outside, Guayaquil, Ecuador
+title_original: View of interior of grocery store, fro
 title_note: 按源站题名补全
 year: 1907
 date_label: '1907'
@@ -39,21 +39,17 @@ license_snapshot:
   fetched_at: '2026-11-09T09:40:14'
   raw_license: Public domain
   credit: Underwood & Underwood.
-  description: 'View of interior of grocery store, from outside, Guayaquil, Ecuador
-    LCCN92515804 | Title: View of interior of grocery store, from outside, Guayaquil,
-    Ecuador Abstract/medium: 1 photographic print : stereograph, unmounted. | Library
-    of Congress Catalog: https://lccn.loc.gov/92515804 Image download: https://cdn.loc.gov/service/pnp/cph/3c00000/3c06000/3c06000/3c06061v.jpg
+  description: 'View of interior of grocery store, from outside, Guayaquil, Ecuador LCCN92515804 | Title: View of
+    interior of grocery store, from outside, Guayaquil, Ecuador Abstract/medium: 1 photographic print : stereograph,
+    unmounted. | Library of Congress Catalog: https://lccn.loc.gov/92515804 Image download: https://cdn.loc.gov/service/pnp/cph/3c00000/3c06000/3c06000/3c06061v.jpg
     Original url: https://www.loc.gov/pictures/item/92515804/ | 1907'
   date_original: '1907'
-  source_ref: File:View of interior of grocery store, from outside, Guayaquil, Ecuador
-    LCCN92515804.jpg
-  file_or_record: File:View of interior of grocery store, from outside, Guayaquil,
-    Ecuador LCCN92515804.jpg
+  source_ref: File:View of interior of grocery store, from outside, Guayaquil, Ecuador LCCN92515804.jpg
+  file_or_record: File:View of interior of grocery store, from outside, Guayaquil, Ecuador LCCN92515804.jpg
 evidence:
   claim: 1907 《View of interior of grocery store, fro》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:View of interior of grocery store, from outside, Guayaquil, Ecuador
-    LCCN92515804.jpg
+  catalog_id: File:View of interior of grocery store, from outside, Guayaquil, Ecuador LCCN92515804.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:View_of_interior_of_grocery_store,_from_outside,_Guayaquil,_Ecuador_LCCN92515804.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -77,12 +73,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 54583a0ceaea61d52b9b2be3d32ec31be7f596f982a7a4e4cb38cfab5858207d
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1907 年的立体照片（stereograph）：厄瓜多尔瓜亚基尔（Guayaquil）一家杂货店的内部，从店外望向店内。记录出自安德伍德与安德伍德公司（Underwood & Underwood），藏于美国国会图书馆，编号 LCCN92515804，单张未装裱，经维基共享资源开放，公有领域。
-  
+note: '一张 1907 年的立体照片（stereograph）：厄瓜多尔瓜亚基尔（Guayaquil）一家杂货店的内部，从店外望向店内。记录出自安德伍德与安德伍德公司（Underwood & Underwood），藏于美国国会图书馆，编号
+  LCCN92515804，单张未装裱，经维基共享资源开放，公有领域。
+
+
   Underwood & Underwood 是世纪之交美国最大的立体图与新闻图片出版商之一，其全球采集的影像支撑了美国的「世界知识」市场。立体照片以左右略偏移的双帧拍摄，经立体镜观看可呈现深度——这是当时家庭「环游世界」的主流媒介。这张照片的视角很特别：从店外向内看，杂货店的货架、柜台与进货通道被纳入一个取景框，像把店铺的内部当作橱窗展示。
-  
-  看这张照片先找双帧的边缘与视角差——立体影像的秘密就在这里；再读店内的商品陈列：货架上有什么、柜台多深，一家热带港口城市的杂货店如何组织空间。
+
+
+  看这张照片先找双帧的边缘与视角差——立体影像的秘密就在这里；再读店内的商品陈列：货架上有什么、柜台多深，一家热带港口城市的杂货店如何组织空间。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![View of interior of grocery store, fro](https://photo20c.chenhua.net/photos/1900s/auto-34c11ee6-54583a0c.jpg)

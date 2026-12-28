@@ -38,8 +38,7 @@ license_snapshot:
   raw_license: CC0
   asserted_by: 克利夫兰艺术博物馆
 evidence:
-  claim: c. 1882–87，B. c/o Devonshire Regiment, Jhansi (recto); Staff of Messrs. Glover
-    & 。
+  claim: c. 1882–87，B. c/o Devonshire Regiment, Jhansi (recto); Staff of Messrs. Glover & 。
   basis: 馆方开放数据著录（CC0）
   catalog_id: 2023.121.15
   reference_url: https://www.clevelandart.org/art/2023.121.15
@@ -65,13 +64,15 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: b676402fe909001606a3f66492e36bb33e4262ee45260b5d62fc201b31de8378
 image_processing: long-edge-1600-q82
-title_original: 'B. c/o Devonshire Regiment, Jhansi (recto); Staff of Messrs. Glover
-  & '
+title_original: 'B. c/o Devonshire Regiment, Jhansi (recto); Staff of Messrs. Glover & '
 title_note: 去除题名尾随空格
-note: |-
-  一张约 1882 至 1887 年间的多帧拼页相片：正面为德文郡团（Devonshire Regiment）驻占西（Jhansi）部队，背面另载格洛弗公司（Messrs. Glover）职员影像。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.15），CC0 开放。
-  
-  英属印度驻军中，德文郡团这类英军团队定期换防，团队合影随军官携带流转；工作室同时承接军事团体与企业职员的订单，两种顾客在页上并置，一张相册的页面因此常混载不同社群——军人、文员、工程公司同页，正是驻地社会的全景切片。看这张照片先比较正背两帧：军人的队列与文员的排布，两种组织的影像语言在同一页纸上并行——队列的间距、坐姿的规整度，都是各自组织纪律的体现；这是驻地社会结构的微缩标本，一页纸读出两种组织——队列与坐姿，都是各自纪律的投影。
+note: '一张约 1882 至 1887 年间的多帧拼页相片：正面为德文郡团（Devonshire Regiment）驻占西（Jhansi）部队，背面另载格洛弗公司（Messrs. Glover）职员影像。记录署名 Raja
+  Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.15），CC0 开放。
+
+
+  英属印度驻军中，德文郡团这类英军团队定期换防，团队合影随军官携带流转；工作室同时承接军事团体与企业职员的订单，两种顾客在页上并置，一张相册的页面因此常混载不同社群——军人、文员、工程公司同页，正是驻地社会的全景切片。看这张照片先比较正背两帧：军人的队列与文员的排布，两种组织的影像语言在同一页纸上并行——队列的间距、坐姿的规整度，都是各自组织纪律的体现；这是驻地社会结构的微缩标本，一页纸读出两种组织——队列与坐姿，都是各自纪律的投影。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![B. c/o Devonshire Regiment, Jhansi (recto); Staff of Messrs. Glover &](https://photo19c.chenhua.net/photos/1880s/cle-6d7ec5e6-b676402f.jpg)

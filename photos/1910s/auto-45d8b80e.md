@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Inside workers shaft -6 Pennsylvania Coal Company,. LOC nclc.01144"
-title_original: "Inside workers shaft -6 Pennsylvania C"
+title: Inside workers shaft -6 Pennsylvania Coal Company,. LOC nclc.01144
+title_original: Inside workers shaft -6 Pennsylvania C
 title_note: 按源站题名补全
 year: 1911
 date_label: '1911'
@@ -39,12 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T10:15:21'
   raw_license: Public domain
   credit: Lewis Hine
-  description: 'Inside workers shaft -6 Pennsylvania Coal Company,. LOC nclc.01144
-    | Title: Inside workers shaft #6 Pennsylvania Coal Company,. Abstract: Photographs
-    from the records of the National Child Labor Committee (U.S.) Physical description:
-    1 photographic print. Notes: Boys.; Coal miners. | Library of Congress Catalog:
-    https://www.loc.gov/pictures/item/ncl2004002627/PP Original url: http://hdl.loc.gov/loc.pnp/nclc.01144
-    | 1911'
+  description: 'Inside workers shaft -6 Pennsylvania Coal Company,. LOC nclc.01144 | Title: Inside workers shaft
+    #6 Pennsylvania Coal Company,. Abstract: Photographs from the records of the National Child Labor Committee
+    (U.S.) Physical description: 1 photographic print. Notes: Boys.; Coal miners. | Library of Congress Catalog:
+    https://www.loc.gov/pictures/item/ncl2004002627/PP Original url: http://hdl.loc.gov/loc.pnp/nclc.01144 | 1911'
   date_original: '1911'
   source_ref: File:Inside workers shaft -6 Pennsylvania Coal Company,. LOC nclc.01144.jpg
   file_or_record: File:Inside workers shaft -6 Pennsylvania Coal Company,. LOC nclc.01144.jpg
@@ -75,8 +73,10 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 6593051a6b16a5fdbe56012144bf5fee7e80955135ae3abcf96f285346478e2f
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1911 年拍摄的纪实照片：宾夕法尼亚Coal公司六号矿井内部，记录矿井下的工作场景。作者为刘易斯·海因，美国社会纪实摄影的先驱，照片出自国家儿童劳工委员会的档案记录，编号 nclc.01144，来源为美国国会图书馆，经维基共享资源开放，公有领域。1911 年前后，海因受国家儿童劳工委员会委托，深入工厂、矿井与玻璃厂拍摄童工与恶劣的工作条件，这些照片直接推动了美国儿童劳工立法；六号矿井的照片记录了男孩矿工在井下的日常——黑暗、狭窄、高危，而他们的年龄往往只有十几岁。海因的摄影方法是先取得信任再拍摄，画面因此具有现场感而非猎奇。看这张照片先找矿井通道的尺度与支撑结构，再注意人物在画面中的位置与劳动姿态——那是童工劳动的实物证据，也是纪实摄影改变立法的起点。
+note: 一张 1911 年拍摄的纪实照片：宾夕法尼亚Coal公司六号矿井内部，记录矿井下的工作场景。作者为刘易斯·海因，美国社会纪实摄影的先驱，照片出自国家儿童劳工委员会的档案记录，编号 nclc.01144，来源为美国国会图书馆，经维基共享资源开放，公有领域。1911
+  年前后，海因受国家儿童劳工委员会委托，深入工厂、矿井与玻璃厂拍摄童工与恶劣的工作条件，这些照片直接推动了美国儿童劳工立法；六号矿井的照片记录了男孩矿工在井下的日常——黑暗、狭窄、高危，而他们的年龄往往只有十几岁。海因的摄影方法是先取得信任再拍摄，画面因此具有现场感而非猎奇。看这张照片先找矿井通道的尺度与支撑结构，再注意人物在画面中的位置与劳动姿态——那是童工劳动的实物证据，也是纪实摄影改变立法的起点。
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Inside workers shaft -6 Pennsylvania C](https://photo20c.chenhua.net/photos/1910s/auto-45d8b80e-6593051a.jpg)

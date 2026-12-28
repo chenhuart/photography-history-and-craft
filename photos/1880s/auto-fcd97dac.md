@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: Vue de la tour Eiffel en construction le 10 février 1888 en vue de l'Exposition
-  universelle de 1889, 7ème arrondissement, PH73441
+title: Vue de la tour Eiffel en construction le 10 février 1888 en vue de l'Exposition universelle de 1889, 7ème
+  arrondissement, PH73441
 year: 1888
 date_label: '1888-02-10'
 era: 19世纪
@@ -38,30 +38,27 @@ license_snapshot:
   fetched_at: '2026-11-16T20:05:30'
   raw_license: CC0
   credit: https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/vue-de-la-tour-eiffel-en-construction-le-10-fevrier-1888-en-vue-de-l#infos-principales
-  description: 'Auteur(s): Blancard, Hippolyte (1843 - 1924), photographe Autre titre:
-    La Seine 6628 / 721. Tour Eiffel en construction le 10 février 1888 (en largeur).
-    - Cl. 1298. (Titre inscrit (lettre)) Date de production: En 10–02–1888 Datation
-    en siècle: 2e moitié du 19e siècle Type(s) d''objet(s): Photographie, Arts graphiques
-    Dénomination(s): Photographie Matériaux et techniques: Tirage au platine Dimensions
-    - Oeuvre: Hauteur : 15 cm Largeur : 22.2 cm Dimensions - Montage ancien: Hauteur
-    : 21.5 cm Largeur : 26.7 cm Description: Tirage placé sur montage ancien grâce
-    à un système d''encoches. Marques, inscriptions, poinçons: Inscription - Inscription
-    au recto et au verso Description iconographique: Vue de la tour Eiffel en construction
-    le 10 février 1888 en vue de l''Exposition universelle de 1889, 7ème arrondissement,
-    Paris Mode d''acquisition: Don manuel Nom du donateur, testateur, vendeur: Rousseau,
-    Maurice Institution: Musée Carnavalet, Histoire de Paris Numéro d’inventaire:
+  description: 'Auteur(s): Blancard, Hippolyte (1843 - 1924), photographe Autre titre: La Seine 6628 / 721. Tour
+    Eiffel en construction le 10 février 1888 (en largeur). - Cl. 1298. (Titre inscrit (lettre)) Date de production:
+    En 10–02–1888 Datation en siècle: 2e moitié du 19e siècle Type(s) d''objet(s): Photographie, Arts graphiques
+    Dénomination(s): Photographie Matériaux et techniques: Tirage au platine Dimensions - Oeuvre: Hauteur : 15 cm
+    Largeur : 22.2 cm Dimensions - Montage ancien: Hauteur : 21.5 cm Largeur : 26.7 cm Description: Tirage placé
+    sur montage ancien grâce à un système d''encoches. Marques, inscriptions, poinçons: Inscription - Inscription
+    au recto et au verso Description iconographique: Vue de la tour Eiffel en construction le 10 février 1888 en
+    vue de l''Exposition universelle de 1889, 7ème arrondissement, Paris Mode d''acquisition: Don manuel Nom du
+    donateur, testateur, vendeur: Rousseau, Maurice Institution: Musée Carnavalet, Histoire de Paris Numéro d’inventaire:
     PH73441 IIIF Manifest: https://apicollections.parismusees.paris.fr/iiif/320352593/manifest'
   date_original: En 10–02–1888
-  source_ref: File:Vue de la tour Eiffel en construction le 10 février 1888 en vue
-    de l'Exposition universelle de 1889, 7ème arrondissement, PH73441.jpg
-  file_or_record: File:Vue de la tour Eiffel en construction le 10 février 1888 en
-    vue de l'Exposition universelle de 1889, 7ème arrondissement, PH73441.jpg
+  source_ref: File:Vue de la tour Eiffel en construction le 10 février 1888 en vue de l'Exposition universelle de
+    1889, 7ème arrondissement, PH73441.jpg
+  file_or_record: File:Vue de la tour Eiffel en construction le 10 février 1888 en vue de l'Exposition universelle
+    de 1889, 7ème arrondissement, PH73441.jpg
 evidence:
-  claim: 1888-02-10 《Vue de la tour Eiffel en construction le 10 février 1888 en vue
-    de l'Exposition universelle de 1889, 7ème arrondissement, PH73441》，维基共享资源文件页著录
+  claim: 1888-02-10 《Vue de la tour Eiffel en construction le 10 février 1888 en vue de l'Exposition universelle
+    de 1889, 7ème arrondissement, PH73441》，维基共享资源文件页著录
   basis: Wikimedia Commons 文件页著录（题名、日期、许可逐项核对）
-  catalog_id: File:Vue de la tour Eiffel en construction le 10 février 1888 en vue
-    de l'Exposition universelle de 1889, 7ème arrondissement, PH73441.jpg
+  catalog_id: File:Vue de la tour Eiffel en construction le 10 février 1888 en vue de l'Exposition universelle de
+    1889, 7ème arrondissement, PH73441.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Vue_de_la_tour_Eiffel_en_construction_le_10_f%C3%A9vrier_1888_en_vue_de_l%27Exposition_universelle_de_1889%2C_7%C3%A8me_arrondissement%2C_PH73441.jpg
   checked_at: '2026-11-16'
   status: 已核对源站著录
@@ -85,14 +82,20 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: cf322dd947b846f18f09c59959a349f3aa00a5206448a77f24e87758fdff5551
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1888 年 2 月 10 日拍摄的铂版印相（tirage au platine）摄影影像：巴黎第七区埃菲尔铁塔施工现场，记录者伊波利特·布朗卡尔（Hippolyte Blancard，1843–1924）；来源维基共享资源，CC0 开放。
-  
-  源站著录交代了载体与题记：照片有手写题记「La Seine 6628 / 721. Tour Eiffel en construction le 10 février 1888」，工艺为铂印相（platine）——铂版印相以氯铂酸盐感光，影调冷灰、层次极宽，是 19 世纪后半叶档案与艺术摄影的高端工艺；布朗卡尔是巴黎摄影师，这张照片记录了铁塔施工早期（1888 年 2 月）的塔基与下层钢结构。
-  
+note: '一张 1888 年 2 月 10 日拍摄的铂版印相（tirage au platine）摄影影像：巴黎第七区埃菲尔铁塔施工现场，记录者伊波利特·布朗卡尔（Hippolyte Blancard，1843–1924）；来源维基共享资源，CC0
+  开放。
+
+
+  源站著录交代了载体与题记：照片有手写题记「La Seine 6628 / 721. Tour Eiffel en construction le 10 février 1888」，工艺为铂印相（platine）——铂版印相以氯铂酸盐感光，影调冷灰、层次极宽，是
+  19 世纪后半叶档案与艺术摄影的高端工艺；布朗卡尔是巴黎摄影师，这张照片记录了铁塔施工早期（1888 年 2 月）的塔基与下层钢结构。
+
+
   1888 年初，塔身尚处施工前半程，照片因此是工程最早期的图像记录之一。
-  
-  看这张照片先找塔基的钢架与施工设施，再看铂版印相特有的银灰色调——早期施工影像的质感，就藏在这种工艺里。早期施工影像的质感，就藏在铂版印相的银灰色调里。这张照片是铁塔影像中最早的记录之一，具有档案价值。
+
+
+  看这张照片先找塔基的钢架与施工设施，再看铂版印相特有的银灰色调——早期施工影像的质感，就藏在这种工艺里。早期施工影像的质感，就藏在铂版印相的银灰色调里。这张照片是铁塔影像中最早的记录之一，具有档案价值。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Vue de la tour Eiffel en construction le 10 février 1888 en vue de l'Exposition universelle de 1889, 7ème arrondissement, PH73441](https://photo19c.chenhua.net/photos/1880s/auto-fcd97dac-cf322dd9.jpg)

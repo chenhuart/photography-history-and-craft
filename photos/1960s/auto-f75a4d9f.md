@@ -37,12 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-16T19:46:12'
   raw_license: Public domain
   credit: https://www.flickr.com/photos/nasa2explore/9350506103/in/album-72157635042158450/
-  description: S65-33249 (3-7 June 1965) --- The coast line of Florida and the Cape
-    Kennedy area can be seen in this image taken from the Gemini-4 spacecraft during
-    one of its passes over the United States. The photograph was made using a hand-held
-    Hasselblad camera. The Gemini-4 spaceflight was a four-day, 62-revolution mission
-    with astronauts James A. McDivitt, command pilot, and Edward H. White II, pilot,
-    as crew members.
+  description: S65-33249 (3-7 June 1965) --- The coast line of Florida and the Cape Kennedy area can be seen in
+    this image taken from the Gemini-4 spacecraft during one of its passes over the United States. The photograph
+    was made using a hand-held Hasselblad camera. The Gemini-4 spaceflight was a four-day, 62-revolution mission
+    with astronauts James A. McDivitt, command pilot, and Edward H. White II, pilot, as crew members.
   date_original: between 3 June 1965 and 7 June 1965 date QS:P,+1965-06-00T00:00:00Z/10,P1319,+1965-06-03T00:00:00Z/11,P1326,+1965-06-07T00:00:00Z/11
   source_ref: File:Florida from Gemini 4 spacecraft.jpg
   file_or_record: File:Florida from Gemini 4 spacecraft.jpg
@@ -73,11 +71,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: c3fa25e2ee5f30de4fb8867198da815f797ffbd8d25ad1b9dc3d2492da8d25b9
 image_processing: long-edge-1600-q82
-note: |-
-  一帧 1965 年 6 月的航天影像：从双子座 4 号飞船上望出去的佛罗里达海岸线与肯尼迪角，拍摄时间是任务飞越美国上空期间，编号 S65-33249，NASA 作品，公有领域。飞船以手动哈苏相机取景，记录署名 NASA。
+note: '一帧 1965 年 6 月的航天影像：从双子座 4 号飞船上望出去的佛罗里达海岸线与肯尼迪角，拍摄时间是任务飞越美国上空期间，编号 S65-33249，NASA 作品，公有领域。飞船以手动哈苏相机取景，记录署名
+  NASA。
+
   双子座 4 号是一次四天、绕地 62 圈的飞行，指令长麦克迪维特与驾驶员怀特担任乘组；怀特后来成了美国首位进行舱外活动的宇航员。这帧影像拍的是飞船经过本土上空的窗口——从轨道上回望发射场，家园第一次显出「海岸线」的形状：陆地与海洋在镜头里只剩一条线。
+
   看这帧影像先找那条线：海岸线在照片里比地图上更抽象——地图是线，照片里是光。航天摄影改变的正是对「地面」的感知方式。
-  补充：画面中佛罗里达海岸线与发射场可见，陆海之间界线分明；帧编号 S65-33249，出自 NASA 档案影像。
+
+  补充：画面中佛罗里达海岸线与发射场可见，陆海之间界线分明；帧编号 S65-33249，出自 NASA 档案影像。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Florida from Gemini 4 spacecraft](https://photo20c.chenhua.net/photos/1960s/auto-f75a4d9f-c3fa25e2.jpg)

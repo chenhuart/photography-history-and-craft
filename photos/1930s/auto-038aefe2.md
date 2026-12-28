@@ -37,14 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-09T11:41:31'
   raw_license: Public domain
   credit: 'Gopal Singh Chandan (1898–1969), as per: [3]'
-  description: 'Gurdwara Bazar at Nairobi, Kenya, 1939 | Sikh temple known nowadays
-    as Gurdwara Bazar [alt. spelt as ''Gurdwara Bazaar''] at Nairobi, Kenya, Africa,
-    1939. The temple is named as ''Sikh Temple Bazar'' on the signboard in this photograph.
-    Further details (from [1] : One of Kenya''s oldest Sikh Gurdwaras - Gurdwara Bazar,
-    founded in 1918 - and built by Sardar Gurdit Singh Nayer - and as photographed
-    in 1939 by Gopal Singh Chandan (1898-1969), before the wood and corrugated iron
-    sheet structure was replaced with a more durable stone building. The name of the
-    Gurdwara is inscribed in Gurmukhi, Urdu and '
+  description: 'Gurdwara Bazar at Nairobi, Kenya, 1939 | Sikh temple known nowadays as Gurdwara Bazar [alt. spelt
+    as ''Gurdwara Bazaar''] at Nairobi, Kenya, Africa, 1939. The temple is named as ''Sikh Temple Bazar'' on the
+    signboard in this photograph. Further details (from [1] : One of Kenya''s oldest Sikh Gurdwaras - Gurdwara Bazar,
+    founded in 1918 - and built by Sardar Gurdit Singh Nayer - and as photographed in 1939 by Gopal Singh Chandan
+    (1898-1969), before the wood and corrugated iron sheet structure was replaced with a more durable stone building.
+    The name of the Gurdwara is inscribed in Gurmukhi, Urdu and '
   date_original: '1939'
   source_ref: File:Gurdwara Bazar at Nairobi, Kenya, 1939.jpg
   file_or_record: File:Gurdwara Bazar at Nairobi, Kenya, 1939.jpg
@@ -75,14 +73,19 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 7b6927a1cbaba5b2e088386301fdf352f550220872d368e648536a5f0fd910d6
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1939 年的纪实照片：肯尼亚内罗毕的锡克教庙宇（Gurdwara Bazar）。源站著录：这是如今所称的 Gurdwara Bazar 锡克庙，1939 年照片中招牌写作「Sikh Temple Bazar」；该庙为肯尼亚最古老的锡克庙宇之一，1918 年由 Sardar Gurdit Singh Nayer 建立。记录未详署名，经维基共享资源开放，公有领域。
-  
+note: '一张 1939 年的纪实照片：肯尼亚内罗毕的锡克教庙宇（Gurdwara Bazar）。源站著录：这是如今所称的 Gurdwara Bazar 锡克庙，1939 年照片中招牌写作「Sikh Temple Bazar」；该庙为肯尼亚最古老的锡克庙宇之一，1918
+  年由 Sardar Gurdit Singh Nayer 建立。记录未详署名，经维基共享资源开放，公有领域。
+
+
   画面以庙宇建筑为主体：招牌与建筑构成场景，招牌上的名称著录补全了身份线索；照片同时是建筑记录与社群史档案，1918 年的建庙史由源站著录给出。
-  
+
+
   1939 年内罗毕的锡克社群已立足二十余年，庙宇是离散社群的核心设施；这类照片出自南亚离散研究文献（《论全球锡克教：早期阶段》），图像因此被学术系统收编，成为社群在非洲存在的证据。
-  
-  看这张照片先找招牌上的名称——「Sikh Temple Bazar」的拼写是断代与断地的线索；一张庙宇照片，记录的是一个社群把信仰空间搬到大洋彼岸的历程。
+
+
+  看这张照片先找招牌上的名称——「Sikh Temple Bazar」的拼写是断代与断地的线索；一张庙宇照片，记录的是一个社群把信仰空间搬到大洋彼岸的历程。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Gurdwara Bazar at Nairobi, Kenya, 1939](https://photo20c.chenhua.net/photos/1930s/auto-038aefe2-7b6927a1.jpg)

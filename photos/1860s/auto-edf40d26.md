@@ -37,13 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-09T11:30:54'
   raw_license: Public domain
   credit: Eugenio Courret
-  description: 'Gaucho1868b | "Gaucho of the Argentine Republic" 1 photographic print:
-    albumen. Restored version. Cropped, artifacts and scratches removed. Some reconstruction
-    of damaged areas, particularly in subject''s attire. Histogram adjusted, colors
-    balanced, and partial desaturation. | This image is available from the United
-    States Library of Congress ''s Prints and Photographs division under the digital
-    ID ppmsca.19409 . This tag does not indicate the copyright status of the attached
-    work. A normal copyright tag is still required. See Commons:Licensing . | 1868'
+  description: 'Gaucho1868b | "Gaucho of the Argentine Republic" 1 photographic print: albumen. Restored version.
+    Cropped, artifacts and scratches removed. Some reconstruction of damaged areas, particularly in subject''s attire.
+    Histogram adjusted, colors balanced, and partial desaturation. | This image is available from the United States
+    Library of Congress ''s Prints and Photographs division under the digital ID ppmsca.19409 . This tag does not
+    indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing
+    . | 1868'
   date_original: '1868'
   source_ref: File:Gaucho1868b.jpg
   file_or_record: File:Gaucho1868b.jpg
@@ -75,11 +74,15 @@ image_repo: 19century
 image_original_sha256: 6524a35c59d280256cc5608c235e9b162b1dfd950df4a6ca500ad5e0dff6ec2b
 image_processing: long-edge-1600-q82
 topic_note: 人工按题名/画面复核校正
-note: |-
-  一张 1868 年的蛋白照片：《阿根廷的潘帕斯人》（Gaucho of the Argentine Republic）。记录署名欧 henio 库雷（Eugenio Courret），藏美国国会图书馆摄影版画部，经维基共享资源开放，公有领域；本件为修复版：经裁剪、去除损斑划痕、部分修补人物服饰，并调整直方图与色彩。
+note: '一张 1868 年的蛋白照片：《阿根廷的潘帕斯人》（Gaucho of the Argentine Republic）。记录署名欧 henio 库雷（Eugenio Courret），藏美国国会图书馆摄影版画部，经维基共享资源开放，公有领域；本件为修复版：经裁剪、去除损斑划痕、部分修补人物服饰，并调整直方图与色彩。
+
   库雷兄弟是 19 世纪后期利马与巴黎的秘鲁法裔摄影世家，其影像覆盖南美多国；这张「潘帕斯人」以蛋白印相制作，蛋白是 1850–80 年代的主流印相工艺，影像偏暖、细部柔和。源站著录的修复说明确认：今天的清晰度部分来自数字修补。
+
   看这张照片先注意服饰与佩饰的修复痕迹：修复版越干净，越要记住原始底片上的损伤同样是流传史——高乔人形象在 1868 年被拍摄，本身就是民族身份建构的前夜。
-  补充：画面为阿根廷潘帕斯人蛋白照片，修复版影像；观看时先找人物姿态，再看服饰与背景。
+
+  补充：画面为阿根廷潘帕斯人蛋白照片，修复版影像；观看时先找人物姿态，再看服饰与背景。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Gaucho1868b](https://photo19c.chenhua.net/photos/1860s/auto-edf40d26-6524a35c.jpg)

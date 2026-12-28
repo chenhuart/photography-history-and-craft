@@ -4,8 +4,7 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: Near Urakami Cathedral in Naka-machi, Nagasaki city - 10 August 1945 - Yamahata
-  Yōsuke
+title: Near Urakami Cathedral in Naka-machi, Nagasaki city - 10 August 1945 - Yamahata Yōsuke
 year: 1945
 date_label: '1945'
 era: 20世纪
@@ -38,19 +37,15 @@ license_snapshot:
   fetched_at: '2026-11-09T10:20:12'
   raw_license: Public domain
   credit: Yamahata Yōsuke
-  description: Near Urakami Cathedral in Naka-machi, Nagasaki city - 10 August 1945
-    - Yamahata Yōsuke | 長崎市中町・浦上天主堂付近にて | 『日本の写真家 23 山端庸介』岩波書店、1998年7月28日、 ISBN 4-00-008363-5
-    | 1945-08-10
+  description: Near Urakami Cathedral in Naka-machi, Nagasaki city - 10 August 1945 - Yamahata Yōsuke | 長崎市中町・浦上天主堂付近にて
+    | 『日本の写真家 23 山端庸介』岩波書店、1998年7月28日、 ISBN 4-00-008363-5 | 1945-08-10
   date_original: '1945'
-  source_ref: File:Near Urakami Cathedral in Naka-machi, Nagasaki city - 10 August
-    1945 - Yamahata Yōsuke.png
-  file_or_record: File:Near Urakami Cathedral in Naka-machi, Nagasaki city - 10 August
-    1945 - Yamahata Yōsuke.png
+  source_ref: File:Near Urakami Cathedral in Naka-machi, Nagasaki city - 10 August 1945 - Yamahata Yōsuke.png
+  file_or_record: File:Near Urakami Cathedral in Naka-machi, Nagasaki city - 10 August 1945 - Yamahata Yōsuke.png
 evidence:
   claim: 1945 《Near Urakami Cathedral in Naka-machi, 》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Near Urakami Cathedral in Naka-machi, Nagasaki city - 10 August
-    1945 - Yamahata Yōsuke.png
+  catalog_id: File:Near Urakami Cathedral in Naka-machi, Nagasaki city - 10 August 1945 - Yamahata Yōsuke.png
   reference_url: https://commons.wikimedia.org/wiki/File:Near_Urakami_Cathedral_in_Naka-machi,_Nagasaki_city_-_10_August_1945_-_Yamahata_Y%C5%8Dsuke.png
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -76,12 +71,16 @@ image_original_sha256: 1550957403d4d4ad928289b62d6ab8577da422a8306cc691feb759a81
 image_processing: long-edge-1600-q82
 title_original: 'Near Urakami Cathedral in Naka-machi, '
 title_note: 按源站描述补全题名
-note: |-
-  一张 1945 年 8 月 10 日的长崎纪实照片：长崎市中町、浦上天主堂（Urakami Cathedral）一带的街景，灾后的街区在镜头里延展。记录署名山端庸介（Yamahata Yōsuke），源站著录引自岩波书店《日本の写真家 23 山端庸介》（1998 年 7 月 28 日，ISBN 4-00-008363-5），影像经维基共享资源开放，公有领域。
-  
+note: '一张 1945 年 8 月 10 日的长崎纪实照片：长崎市中町、浦上天主堂（Urakami Cathedral）一带的街景，灾后的街区在镜头里延展。记录署名山端庸介（Yamahata Yōsuke），源站著录引自岩波书店《日本の写真家
+  23 山端庸介》（1998 年 7 月 28 日，ISBN 4-00-008363-5），影像经维基共享资源开放，公有领域。
+
+
   浦上天主堂是长崎的地标，也是日本最古老的哥特式教堂之一，周边是天主教社区的核心；8 月 9 日原子弹爆炸后，教堂区域受灾极重。山端庸介在轰炸次日走进市区记录，这帧照片正出自那一批——废墟里的教堂框架，是长崎影像中最常被引用的场景之一：一座信仰建筑在爆炸后的状态，本身就是这场灾难的证词。
-  
-  看这张照片先找教堂的残骸：塔楼与墙体剩下什么、周边屋舍的损毁程度——哥特式的骨架立在废墟里，是这张照片最刺眼的部分。
+
+
+  看这张照片先找教堂的残骸：塔楼与墙体剩下什么、周边屋舍的损毁程度——哥特式的骨架立在废墟里，是这张照片最刺眼的部分。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Near Urakami Cathedral in Naka-machi, Nagasaki city - 10 August 1945 - Yamahata Yōsuke](https://photo20c.chenhua.net/photos/1940s/auto-1f294f6c-15509574.png)

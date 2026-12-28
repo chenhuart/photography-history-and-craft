@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "A little spinner in a Georgia Cotton Mill. - NARA - 523157"
-title_original: "A little spinner in a Georgia Cotton M"
+title: A little spinner in a Georgia Cotton Mill. - NARA - 523157
+title_original: A little spinner in a Georgia Cotton M
 title_note: 按源站题名补全
 year: 1909
 date_label: '1909'
@@ -39,8 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T12:04:07'
   raw_license: Public domain
   credit: Lewis Hine
-  description: A little spinner in a Georgia Cotton Mill. | U.S. National Archives
-    and Records Administration | January 1909 date QS:P571,+1909-01-00T00:00:00Z/10
+  description: A little spinner in a Georgia Cotton Mill. | U.S. National Archives and Records Administration |
+    January 1909 date QS:P571,+1909-01-00T00:00:00Z/10
   date_original: '1909'
   source_ref: File:A little spinner in a Georgia Cotton Mill. - NARA - 523157.jpg
   file_or_record: File:A little spinner in a Georgia Cotton Mill. - NARA - 523157.jpg
@@ -71,14 +71,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 1e3a6080d786c1025adb1a7f15a7f60da29eb2b1de6214397ba769c9294613e4
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1909 年 1 月的纪实照片：佐治亚州一家棉纺厂里的小纺纱工（little spinner）。记录署名刘易斯·海因（Lewis Hine），来源维基共享资源，公有领域，藏于美国国家档案馆（编号 523157）。
-  
+note: '一张 1909 年 1 月的纪实照片：佐治亚州一家棉纺厂里的小纺纱工（little spinner）。记录署名刘易斯·海因（Lewis Hine），来源维基共享资源，公有领域，藏于美国国家档案馆（编号 523157）。
+
+
   海因是儿童劳工运动的影像证人：1908 至 1912 年间，他为全国童劳工委员会走访南方棉纺厂，用相机记录在机器间劳动的儿童。这张照片摄于 1909 年 1 月，标题里的「little」正是海因镜头下的核心事实：孩子的手在纱厂机器上工作，身体与机器的比例本身就是控诉。看这张照片先找孩子的站位与手上的活：纺纱工序要求持续的专注——画面里那种专注与机器的节奏一起构成童工的真实。
-  
+
+
   1909 年是进步时代的高潮年份：罗斯福总统于该年召开州长会议讨论童工问题，海因的照片与记录是这场运动最重要的证据。这张照片公有领域开放。
-  
-  看这张照片先量孩子与机器的比例——童工问题的全部论点都在这个比例里；再找纱锭与线轴：纺纱厂的声音与灰尘被照片留成了静止的证据。
+
+
+  看这张照片先量孩子与机器的比例——童工问题的全部论点都在这个比例里；再找纱锭与线轴：纺纱厂的声音与灰尘被照片留成了静止的证据。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![A little spinner in a Georgia Cotton M](https://photo20c.chenhua.net/photos/1900s/auto-dd3553cd-1e3a6080.jpg)

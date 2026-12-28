@@ -37,9 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T11:41:34'
   raw_license: Public domain
   credit: Unknown photographer
-  description: 'Sikh children in Nairobi, Kenya, 1929 | Sikh children in Nairobi,
-    Kenya, Africa, 1929 | Work titled ''On to Global Sikhism: The Early Phase (1900-1950)''
-    by Gurinder Singh Mann & Amarjit Singh Chandan, available at: [1] | 1929'
+  description: 'Sikh children in Nairobi, Kenya, 1929 | Sikh children in Nairobi, Kenya, Africa, 1929 | Work titled
+    ''On to Global Sikhism: The Early Phase (1900-1950)'' by Gurinder Singh Mann & Amarjit Singh Chandan, available
+    at: [1] | 1929'
   date_original: '1929'
   source_ref: File:Sikh children in Nairobi, Kenya, 1929.jpg
   file_or_record: File:Sikh children in Nairobi, Kenya, 1929.jpg
@@ -70,14 +70,19 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 23bf12f7e1dd9a8bb155092fe8bfdb20226e14d245a3ae9199ebb35f85083150
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1929 年的纪实照片：肯尼亚内罗毕的锡克教儿童。影像出自 Gurinder Singh Mann 与 Amarjit Singh Chandan 的研究《论全球锡克教：早期阶段（1900–1950）》，记录未署名作者，1929 年，经维基共享资源开放，公有领域。
-  
+note: '一张 1929 年的纪实照片：肯尼亚内罗毕的锡克教儿童。影像出自 Gurinder Singh Mann 与 Amarjit Singh Chandan 的研究《论全球锡克教：早期阶段（1900–1950）》，记录未署名作者，1929
+  年，经维基共享资源开放，公有领域。
+
+
   画面是儿童的群像或合影：孩子们的面容与服饰构成主体；照片从研究著作中数字化流出，说明它已被学术系统收编，成为社群史的图像证据。
-  
+
+
   世纪二十年代末，旁遮普移民已在东非铁路沿线与城镇立足，内罗毕的锡克社群逐步建起庙宇与市集；这类照片是南亚离散史（diaspora）影像档案的组成部分，记录移民社群在非洲的早期存在——照片里的孩子，是社群的第二代。
-  
-  看这张照片先看儿童的服饰细节——头巾与衣料如何在东非气候里保留原乡形制，那是移民身份最可见的部分；研究著作的引用，让无名照片有了学术生命。
+
+
+  看这张照片先看儿童的服饰细节——头巾与衣料如何在东非气候里保留原乡形制，那是移民身份最可见的部分；研究著作的引用，让无名照片有了学术生命。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Sikh children in Nairobi, Kenya, 1929](https://photo20c.chenhua.net/photos/1920s/auto-d352ba92-23bf12f7.jpg)

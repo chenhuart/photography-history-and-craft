@@ -36,39 +36,30 @@ classification: 按 eiffel 事件主题归入
 license_snapshot:
   fetched_at: '2026-11-16T20:05:39'
   raw_license: Public domain
-  credit: 'The Getty Center, Object 61770 This image was taken from the Getty Research
-    Institute ''s Open Content Program , which states the following regarding their
-    assessment that no known copyright restrictions exist: Open content images are
-    digital surrogates of works of art that are in the Getty''s collections and in
-    the public domain, for which we hold all rights, or for which we are not aware
-    of any rights restrictions. While the Getty Research Institute cannot make an
-    absolute statement on the copyright status of a given image, "Open content images
-    can be used for any purpose without first seeking permission from the Getty."
-    More information can be found at http://www.getty.edu/about/opencontent.html .
-    No known copyright restrictions No restrictions http://www.getty.edu/about/opencontent.html
+  credit: 'The Getty Center, Object 61770 This image was taken from the Getty Research Institute ''s Open Content
+    Program , which states the following regarding their assessment that no known copyright restrictions exist:
+    Open content images are digital surrogates of works of art that are in the Getty''s collections and in the public
+    domain, for which we hold all rights, or for which we are not aware of any rights restrictions. While the Getty
+    Research Institute cannot make an absolute statement on the copyright status of a given image, "Open content
+    images can be used for any purpose without first seeking permission from the Getty." More information can be
+    found at http://www.getty.edu/about/opencontent.html . No known copyright restrictions No restrictions http://www.getty.edu/about/opencontent.html
     false'
-  description: The Centennial Exposition of 1889 was organized by the French government
-    to commemorate the French Revolution. Bridge engineer Gustave Eiffel's 984-foot
-    (300-meter) tower of open-lattice wrought iron was selected in a competition to
-    erect a memorial at the exposition. Twice as high as the dome of St. Peter's in
-    Rome or the Great Pyramid of Giza, nothing like it had ever been built before.
-    This view was made about four months short of the tower's completion. Louis-Émile
-    Durandelle photographed the tower from a low vantage point to emphasize its monumentality.
-    The massive building barely visible in the far distance is dwarfed under the tower's
-    arches. Incidentally, the tower's innovative glass-cage elevators, engineered
-    to ascend on a curve, were designed by the Otis Elevator Company of New York,
-    the same company that designed the Getty Center's diagonally ascending tram.
+  description: The Centennial Exposition of 1889 was organized by the French government to commemorate the French
+    Revolution. Bridge engineer Gustave Eiffel's 984-foot (300-meter) tower of open-lattice wrought iron was selected
+    in a competition to erect a memorial at the exposition. Twice as high as the dome of St. Peter's in Rome or
+    the Great Pyramid of Giza, nothing like it had ever been built before. This view was made about four months
+    short of the tower's completion. Louis-Émile Durandelle photographed the tower from a low vantage point to emphasize
+    its monumentality. The massive building barely visible in the far distance is dwarfed under the tower's arches.
+    Incidentally, the tower's innovative glass-cage elevators, engineered to ascend on a curve, were designed by
+    the Otis Elevator Company of New York, the same company that designed the Getty Center's diagonally ascending
+    tram.
   date_original: 23 November 1888 date QS:P571,+1888-11-23T00:00:00Z/11
-  source_ref: File:Louis-Emile Durandelle, The Eiffel Tower - State of the Construction,
-    1888.jpg
-  file_or_record: File:Louis-Emile Durandelle, The Eiffel Tower - State of the Construction,
-    1888.jpg
+  source_ref: File:Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888.jpg
+  file_or_record: File:Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888.jpg
 evidence:
-  claim: 1888 《Louis-Emile Durandelle, The Eiffel Tower - State of the Construction,
-    1888》，维基共享资源文件页著录
+  claim: 1888 《Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888》，维基共享资源文件页著录
   basis: Wikimedia Commons 文件页著录（题名、日期、许可逐项核对）
-  catalog_id: File:Louis-Emile Durandelle, The Eiffel Tower - State of the Construction,
-    1888.jpg
+  catalog_id: File:Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Louis-Emile_Durandelle%2C_The_Eiffel_Tower_-_State_of_the_Construction%2C_1888.jpg
   checked_at: '2026-11-16'
   status: 已核对源站著录
@@ -92,14 +83,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 9c67de360bab67bc5de849d7846bf1f2972ca0722b6152c48ef753fa309bc784
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1888 年的摄影影像：埃菲尔铁塔施工中的状态，记录者路易-埃米尔·迪朗代勒（Louis-Emile Durandelle），巴黎；来源维基共享资源，公有领域。
-  
+note: '一张 1888 年的摄影影像：埃菲尔铁塔施工中的状态，记录者路易-埃米尔·迪朗代勒（Louis-Emile Durandelle），巴黎；来源维基共享资源，公有领域。
+
+
   源站著录交代了背景：1889 年万国博览会由法国政府筹办以纪念大革命百年，居斯塔夫·埃菲尔的镂空格构锻铁塔（约 300 米高）在竞赛中中选，作为博览会纪念建筑；迪朗代勒受公司委托为工地拍摄系列照片，这张即其中之一——铁塔比罗马圣彼得大教堂穹顶或吉萨大金字塔还高一倍，此前没有先例。
-  
+
+
   照片里的塔尚未成形，更像一个巨大的工地。
-  
-  看这张照片先找钢架的格构与脚手架，再对照完工后的形象——施工照片的价值，正在于它记录了「不可能」如何一层层变成「可能」。施工照片的价值，正在于它记录了「不可能」如何一层层变成「可能」。
+
+
+  看这张照片先找钢架的格构与脚手架，再对照完工后的形象——施工照片的价值，正在于它记录了「不可能」如何一层层变成「可能」。施工照片的价值，正在于它记录了「不可能」如何一层层变成「可能」。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888](https://photo19c.chenhua.net/photos/1880s/auto-bdf8d9f7-9c67de36.jpg)

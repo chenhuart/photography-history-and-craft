@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Glenn Curtiss with his biplane at Dominguez Field 1912 CHS-11691"
-title_original: "Glenn Curtiss with his biplane at Domi"
+title: Glenn Curtiss with his biplane at Dominguez Field 1912 CHS-11691
+title_original: Glenn Curtiss with his biplane at Domi
 title_note: 按源站题名补全
 year: 1912
 date_label: '1912'
@@ -39,13 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-09T11:44:28'
   raw_license: Public domain
   credit: Unknown
-  description: Glenn Curtiss with his biplane at Dominguez Field 1912 CHS-11691 |
-    Photograph of aviation pioneer Glenn Curtiss at the wheel of an airplane at Dominguez
-    Field, ca.1912. Curtiss is seated at center and has both hands on a metal control
-    wheel at right. He is wearing a pinstriped suit and tie with a dark hat and has
-    a thick dark mustache. The canvas-covered wings of the airplane are visible at
-    the top and bottom of the image, and the small engine is mounted behind Curtiss's
-    head at left. | https://digitallibrary.usc.edu/CS.aspx?VP3=CMS3&VF=Home | 1912
+  description: Glenn Curtiss with his biplane at Dominguez Field 1912 CHS-11691 | Photograph of aviation pioneer
+    Glenn Curtiss at the wheel of an airplane at Dominguez Field, ca.1912. Curtiss is seated at center and has both
+    hands on a metal control wheel at right. He is wearing a pinstriped suit and tie with a dark hat and has a thick
+    dark mustache. The canvas-covered wings of the airplane are visible at the top and bottom of the image, and
+    the small engine is mounted behind Curtiss's head at left. | https://digitallibrary.usc.edu/CS.aspx?VP3=CMS3&VF=Home
+    | 1912
   date_original: '1912'
   source_ref: File:Glenn Curtiss with his biplane at Dominguez Field 1912 CHS-11691.jpg
   file_or_record: File:Glenn Curtiss with his biplane at Dominguez Field 1912 CHS-11691.jpg
@@ -76,8 +75,10 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 34dc7a1ff9d6d1bca1aefa3b6dafbad97c65ba93db1476a5a300f145cb404de7
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1912 年拍摄的纪实照片：航空先驱格伦·柯蒂斯坐在多米格斯飞行场的一架飞机驾驶位上，双手握着右侧的金属操纵轮，身穿细条纹西装、系领带、戴深色帽子，留着浓密的深色髭。作者不详，来源为南加州历史学会收藏，经维基共享资源开放，公有领域。蒙布机翼在画面上方可见。柯蒂斯是美国航空史上的关键人物：他从摩托车发动机起家，把马力引入早期飞机，其公司后来成为美国航空工业的重要力量；1912 年前后他与莱特兄弟的专利纠纷也正在进行。这类照片属于当时人物与机械并置的档案摄影，多为银盐印相。看这张照片先找人物与机器的位置关系——人与操纵轮的姿态暗示着驾驶的操作方式；再看柯蒂斯的服装，那是把飞行员当作「绅士运动员」来呈现的时代眼光。
+note: 一张约 1912 年拍摄的纪实照片：航空先驱格伦·柯蒂斯坐在多米格斯飞行场的一架飞机驾驶位上，双手握着右侧的金属操纵轮，身穿细条纹西装、系领带、戴深色帽子，留着浓密的深色髭。作者不详，来源为南加州历史学会收藏，经维基共享资源开放，公有领域。蒙布机翼在画面上方可见。柯蒂斯是美国航空史上的关键人物：他从摩托车发动机起家，把马力引入早期飞机，其公司后来成为美国航空工业的重要力量；1912
+  年前后他与莱特兄弟的专利纠纷也正在进行。这类照片属于当时人物与机械并置的档案摄影，多为银盐印相。看这张照片先找人物与机器的位置关系——人与操纵轮的姿态暗示着驾驶的操作方式；再看柯蒂斯的服装，那是把飞行员当作「绅士运动员」来呈现的时代眼光。
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Glenn Curtiss with his biplane at Domi](https://photo20c.chenhua.net/photos/1910s/auto-35fed51e-34dc7a1f.jpg)

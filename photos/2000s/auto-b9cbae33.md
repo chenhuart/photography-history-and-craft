@@ -37,12 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-16T19:58:09'
   raw_license: Public domain
   credit: https://images.nasa.gov/details/0006655
-  description: This image of the International Space Station (ISS) was taken when
-    Space Shuttle Atlantis (STS-106 mission) approached the ISS for docking. At the
-    top is the Russian Progress supply ship that is linked with the Russian built
-    Service Module or Zvezda. The Zvezda is cornected with the Russian built Functional
-    Cargo Block (FGB) or Zarya. The U.S. built Node 1 or Unity module is seen at the
-    bottom.
+  description: This image of the International Space Station (ISS) was taken when Space Shuttle Atlantis (STS-106
+    mission) approached the ISS for docking. At the top is the Russian Progress supply ship that is linked with
+    the Russian built Service Module or Zvezda. The Zvezda is cornected with the Russian built Functional Cargo
+    Block (FGB) or Zarya. The U.S. built Node 1 or Unity module is seen at the bottom.
   date_original: '2000-09-01'
   source_ref: File:Unity-Zarya-Zvezda STS-106 (2).jpg
   file_or_record: File:Unity-Zarya-Zvezda STS-106 (2).jpg
@@ -73,11 +71,16 @@ image_century: 21century
 image_repo: 21century
 image_original_sha256: 75c130ed659dff258a03211d152adb59992f7ad0e75a4e76c5f51883fe815416
 image_processing: long-edge-1600-q82
-note: |-
-  一帧 2000 年 9 月的航天影像：STS-106 任务中「亚特兰蒂斯号」接近国际空间站时拍摄的空间站全景，源站著录写明：顶部是与俄罗斯服务舱「星辰号」对接的进步号货运飞船，星辰号连接俄罗斯功能货舱「曙光号」，底部是美国节点一号「统一号」，记录署名 NASA，公有领域。
+note: '一帧 2000 年 9 月的航天影像：STS-106 任务中「亚特兰蒂斯号」接近国际空间站时拍摄的空间站全景，源站著录写明：顶部是与俄罗斯服务舱「星辰号」对接的进步号货运飞船，星辰号连接俄罗斯功能货舱「曙光号」，底部是美国节点一号「统一号」，记录署名
+  NASA，公有领域。
+
   这帧影像拍的是空间站「初长成」的样子：四个舱段已经各就各位，货运飞船靠在上面送补给。2000 年 9 月，第一批长期考察乘组刚进驻不久，空间站还处在「装配与测试并行」的阶段。从亚特兰蒂斯号的角度看，空间站是一串金属珠——每颗珠子上都写着一个国家的名字。
+
   四个舱段在 2000 年已全部入轨对接，但后续还有多个舱段陆续发射——这帧影像记录的是空间站的「青少年期」：骨架已成，血肉未丰。
-  看这帧影像先找四个舱段的名字：曙光、星辰、统一、进步——一张照片里挤着四个国家的航天史。
+
+  看这帧影像先找四个舱段的名字：曙光、星辰、统一、进步——一张照片里挤着四个国家的航天史。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Unity-Zarya-Zvezda STS-106 (2)](https://photo21c.chenhua.net/photos/2000s/auto-b9cbae33-75c130ed.jpg)

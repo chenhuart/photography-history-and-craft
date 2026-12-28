@@ -36,11 +36,11 @@ classification: provenance v1.0 补齐 rights
 license_snapshot:
   fetched_at: '2026-11-08T20:01:14'
   raw_license: pd
-  credit: This tag does not indicate the copyright status of the attached work. A
-    normal copyright tag is still required. See Commons:Licensing .
-  description: A LCVP (Landing Craft, Vehicle, Personnel) from the U.S. Coast Guard
-    -manned USS Samuel Chase disembarks troops of Company A, 16th Infantry , 1st Infantry
-    Division (the Big Red One) wading onto the Fox Green section of Omaha Beach (Calvados
+  credit: This tag does not indicate the copyright status of the attached work. A normal copyright tag is still
+    required. See Commons:Licensing .
+  description: A LCVP (Landing Craft, Vehicle, Personnel) from the U.S. Coast Guard -manned USS Samuel Chase disembarks
+    troops of Company A, 16th Infantry , 1st Infantry Division (the Big Red One) wading onto the Fox Green section
+    of Omaha Beach (Calvados
   date_original: Taken on 6 June 1944
   source_ref: null
   file_or_record: File:Into the Jaws of Death 23-0455M edit.jpg
@@ -71,12 +71,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 0b0265f52646a3c97211200e47500cc3dbab0ecfbc9172fddce07ba04387caf9
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1944 年 6 月 6 日的诺曼底官方档案照片：D 日凌晨，美国海岸警卫队操作的 USS Samuel Chase 上放下 LCVP（人员与车辆登陆艇），把陆军第一师第 16 团 A 连的士兵送上奥马哈海滩的 Fox Green 段，士兵们涉水冲向滩头。档案编号 23-0455M，官方标题即「走进死亡之口」（Into the Jaws of Death）。记录署名「Chief」（海岸警卫队首席摄影师），影像经维基共享资源开放，公有领域。
-  
+note: '一张 1944 年 6 月 6 日的诺曼底官方档案照片：D 日凌晨，美国海岸警卫队操作的 USS Samuel Chase 上放下 LCVP（人员与车辆登陆艇），把陆军第一师第 16 团 A 连的士兵送上奥马哈海滩的
+  Fox Green 段，士兵们涉水冲向滩头。档案编号 23-0455M，官方标题即「走进死亡之口」（Into the Jaws of Death）。记录署名「Chief」（海岸警卫队首席摄影师），影像经维基共享资源开放，公有领域。
+
+
   奥马哈海滩是 D 日最惨烈的一处：陡峭地形与德军火力让登陆艇在浪涌中付出重大伤亡，许多士兵尚未到滩即倒下。这张照片由美国海岸警卫队随军拍摄，编号与标题都进入官方战史档案——大事件最终只剩一个编号、一群背对镜头的背影，和一句连官方都没忍住写下的比喻。
-  
-  看这张照片先找涉水的人：士兵弯腰没水、登陆艇在浪中的位置——「死亡之口」的题眼，就写在他们的姿态里。
+
+
+  看这张照片先找涉水的人：士兵弯腰没水、登陆艇在浪中的位置——「死亡之口」的题眼，就写在他们的姿态里。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![「走进死亡之口」](https://photo20c.chenhua.net/photos/1940s/commons-1944-dday-0b0265f5.jpg)

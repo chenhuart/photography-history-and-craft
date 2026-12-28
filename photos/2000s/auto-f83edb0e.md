@@ -36,16 +36,14 @@ classification: heuristic（按检索词与题名推断，可校正）；reclass
 license_snapshot:
   fetched_at: '2026-11-09T11:28:35'
   raw_license: Public domain
-  credit: 'NASA’s Terra satellite for the MODIS imageries, combined by Meow . Credit:
-    NASA Goddard Space Flight Center Image by Ret'
-  description: Blue Marble 2002 | This spectacular “blue marble” image is the most
-    detailed true-color image of the entire Earth to date. Using a collection of satellite-based
-    observations, scientists and visualizers stitched together months of observations
-    of the land surface, oceans, sea ice, and clouds into a seamless, true-color mosaic
-    of every square kilometer (.386 square mile) of our planet. These images are freely
-    available to educators, scientists, museums, and the public. Much of the information
-    contained in this image came from a single remote-sensing device-NASA’s Moderate
-    Resolution Imaging Spec
+  credit: 'NASA’s Terra satellite for the MODIS imageries, combined by Meow . Credit: NASA Goddard Space Flight
+    Center Image by Ret'
+  description: Blue Marble 2002 | This spectacular “blue marble” image is the most detailed true-color image of
+    the entire Earth to date. Using a collection of satellite-based observations, scientists and visualizers stitched
+    together months of observations of the land surface, oceans, sea ice, and clouds into a seamless, true-color
+    mosaic of every square kilometer (.386 square mile) of our planet. These images are freely available to educators,
+    scientists, museums, and the public. Much of the information contained in this image came from a single remote-sensing
+    device-NASA’s Moderate Resolution Imaging Spec
   date_original: '2002'
   source_ref: File:Blue Marble 2002.png
   file_or_record: File:Blue Marble 2002.png
@@ -76,11 +74,16 @@ image_century: 21century
 image_repo: 21century
 image_original_sha256: 967e766a8be1622cdb75e2203474f9e337e1abef65f815f88ae57214be5aabe2
 image_processing: long-edge-1600-q82
-note: |-
-  一帧 2002 年的影像：「蓝色弹珠」2002 版，源站著录写明这是当时最详细的地球真彩色影像：科学家与可视化人员用 Terra 卫星 MODIS 等卫星观测数据，把数月的陆地、海洋、海冰与云观测拼接成每平方公里无缝的真彩色拼图，记录署名 NASA 戈达德空间飞行中心，公有领域。
+note: '一帧 2002 年的影像：「蓝色弹珠」2002 版，源站著录写明这是当时最详细的地球真彩色影像：科学家与可视化人员用 Terra 卫星 MODIS 等卫星观测数据，把数月的陆地、海洋、海冰与云观测拼接成每平方公里无缝的真彩色拼图，记录署名
+  NASA 戈达德空间飞行中心，公有领域。
+
   「数月观测拼成一天」是这帧影像的核心：它不是拍摄，是重建——用一整年的数据挑出「最好的一天」，再缝合成无缝的全球图。每平方公里一个像素的分辨率，让地球第一次以「等距、等时、无缝」的方式被看全。这帧影像因此成为气候传播的基石图像。
+
   蓝色弹珠 2002 版的每平方公里无缝拼图，是此前所有地球观测数据的「最佳集合」——它不是某一天的快照，而是数月数据的精华汇编。
-  看这帧影像先找云与陆地的接缝：无缝不是没有缝，是缝被算法藏起来了——合成图的美，建立在「被隐藏的工作量」上。
+
+  看这帧影像先找云与陆地的接缝：无缝不是没有缝，是缝被算法藏起来了——合成图的美，建立在「被隐藏的工作量」上。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Blue Marble 2002](https://photo21c.chenhua.net/photos/2000s/auto-f83edb0e-967e766a.png)

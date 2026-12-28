@@ -39,12 +39,12 @@ license_snapshot:
   credit: Own work
   description: Foto realizada por Iván Villagrana en el Arriero Docs Studio
   date_original: '2019-08-23'
-  source_ref: 'File:Felipe Moran (Arriero Moran).jpg'
-  file_or_record: 'File:Felipe Moran (Arriero Moran).jpg'
+  source_ref: File:Felipe Moran (Arriero Moran).jpg
+  file_or_record: File:Felipe Moran (Arriero Moran).jpg
 evidence:
   claim: 2019 骡夫莫兰
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:Felipe Moran (Arriero Moran).jpg'
+  catalog_id: File:Felipe Moran (Arriero Moran).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Felipe_Moran_(Arriero_Moran).jpg
   checked_at: '2026-12-11'
   status: 已核对源站著录
@@ -60,10 +60,12 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Felipe_Moran_%28Arriero_Moran%29.jpg/1920px-Felipe_Moran_%28Arriero_Moran%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/40/Felipe_Moran_%28Arriero_Moran%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2019 年 8 月 23 日由 Arriero Moran 拍摄的哥伦比亚骡夫费利佩·莫兰照片：记录来源维基共享资源，授权 CC BY-SA 4.0。画面呈现哥伦比亚的骡夫费利佩·莫兰：一张纪实肖像背后是一条赶骡路——纪实序列里的人，各有来处；「Arriero」就是西班牙语「赶骡人」：莫兰的日常工作是赶骡队运输货物，肖像里的绳索、骡具与衣着都是职业的证据，一个人的职业史写在他的装备上。纪实序列练习：一张纪实肖像背后是一条赶骡路，一场婚礼有仪式、人群与细节各一个层次；纪实不是单张，是序列——人物各有来处，场景各有节奏；单张照片是「点」，序列才是「线」。
-  
-  纪实序列先看人物来处：骡夫背后是赶骡路，婚礼背后是仪式流程——单张照片是点，序列才是线；再看莫兰的神态——职业尊严在眼神里。纪实肖像的「来处」也存在于照片之外：莫兰的赶骡路、他的工具与他的日常，构成了这张肖像的完整语境。
+note: '一张 2019 年 8 月 23 日由 Arriero Moran 拍摄的哥伦比亚骡夫费利佩·莫兰照片：记录来源维基共享资源，授权 CC BY-SA 4.0。画面呈现哥伦比亚的骡夫费利佩·莫兰：一张纪实肖像背后是一条赶骡路——纪实序列里的人，各有来处；「Arriero」就是西班牙语「赶骡人」：莫兰的日常工作是赶骡队运输货物，肖像里的绳索、骡具与衣着都是职业的证据，一个人的职业史写在他的装备上。纪实序列练习：一张纪实肖像背后是一条赶骡路，一场婚礼有仪式、人群与细节各一个层次；纪实不是单张，是序列——人物各有来处，场景各有节奏；单张照片是「点」，序列才是「线」。
+
+
+  纪实序列先看人物来处：骡夫背后是赶骡路，婚礼背后是仪式流程——单张照片是点，序列才是线；再看莫兰的神态——职业尊严在眼神里。纪实肖像的「来处」也存在于照片之外：莫兰的赶骡路、他的工具与他的日常，构成了这张肖像的完整语境。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

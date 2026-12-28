@@ -37,13 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-08T22:15:51'
   raw_license: Public domain
   credit: NASA / Harrison H. Schmitt
-  description: NASA Apollo 17 Lunar Roving Vehicle | Apollo 17 mission, 12 December
-    1972. Astronaut Eugene A. Cernan , commander, makes a short checkout of the Lunar
-    Roving Vehicle (LRV) during the early part of the first Apollo 17 Extravehicular
-    Activity (EVA-1) at the Taurus-Littrow landing site. This view of the "stripped
-    down" LRV is prior to loading up. Equipment later loaded onto the LRV included
-    the ground-controlled television assembly, the lunar communications relay unit,
-    hi-gain antenna, low-gain antenna, aft tool pallet, lunar tools and scientific
+  description: NASA Apollo 17 Lunar Roving Vehicle | Apollo 17 mission, 12 December 1972. Astronaut Eugene A. Cernan
+    , commander, makes a short checkout of the Lunar Roving Vehicle (LRV) during the early part of the first Apollo
+    17 Extravehicular Activity (EVA-1) at the Taurus-Littrow landing site. This view of the "stripped down" LRV
+    is prior to loading up. Equipment later loaded onto the LRV included the ground-controlled television assembly,
+    the lunar communications relay unit, hi-gain antenna, low-gain antenna, aft tool pallet, lunar tools and scientific
     gear. This photograph was taken by scientist-astro
   date_original: '1972'
   source_ref: File:NASA Apollo 17 Lunar Roving Vehicle.jpg
@@ -75,11 +73,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 450ad0f33fc064eb6f3a68215bb4d4f935c5bbe6c99f6a5c1eee6c99501bc92f
 image_processing: long-edge-1600-q82
-note: |-
-  一帧 1972 年的航天影像：阿波罗 17 号任务中，指令长尤金·塞尔南在第一次舱外活动（EVA-1）开始时对月球车做简短检查，地点是陶勒斯-利特罗着陆点，源站著录记为 1972 年 12 月。记录署名 NASA，来源维基共享资源，公有领域。
+note: '一帧 1972 年的航天影像：阿波罗 17 号任务中，指令长尤金·塞尔南在第一次舱外活动（EVA-1）开始时对月球车做简短检查，地点是陶勒斯-利特罗着陆点，源站著录记为 1972 年 12 月。记录署名 NASA，来源维基共享资源，公有领域。
+
   月球车（LRV）是阿波罗计划最后的「加购」设备：阿波罗 15 号起带上月球，让宇航员的活动半径从步行几公里扩展到几十公里。照片里的月球车处于「裸装」状态——还没装上地面通信设备等附件，检查发生在装载之前。这是人类最后一次在月球上开车。
+
   看这帧影像先找车身上的网眼座椅与金属车轮：没有橡胶，没有空气，轮子必须是金属织网——环境决定材料，材料决定形状。
-  补充：塞尔南站于车侧，车身网眼座椅与金属车轮细节清晰，月面灰土无反射阴影；帧出自 NASA 档案。
+
+  补充：塞尔南站于车侧，车身网眼座椅与金属车轮细节清晰，月面灰土无反射阴影；帧出自 NASA 档案。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![NASA Apollo 17 Lunar Roving Vehicle](https://photo20c.chenhua.net/photos/1970s/auto-085ae81b-450ad0f3.jpg)

@@ -37,11 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-16T19:57:48'
   raw_license: No restrictions
   credit: https://www.flickr.com/photos/44494372@N05/30845845066/
-  description: 'View of the FGB/Zarya module during the approach of the STS-88 orbiter
-    Endeavour. The STS-88 crew had the Unity module in the Shuttle''s payload bay.
-    The crew brought the two modules together - the first on-orbit assembly step in
-    creating the International Space Station. Image Number: sts088-305-028 Date: December
-    6, 1998'
+  description: 'View of the FGB/Zarya module during the approach of the STS-88 orbiter Endeavour. The STS-88 crew
+    had the Unity module in the Shuttle''s payload bay. The crew brought the two modules together - the first on-orbit
+    assembly step in creating the International Space Station. Image Number: sts088-305-028 Date: December 6, 1998'
   date_original: '1998-12-06'
   source_ref: File:Zarya Module - International Space Station.jpg
   file_or_record: File:Zarya Module - International Space Station.jpg
@@ -72,11 +70,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 1b5e51d1a770a247e61f5f400ee920dc1bc302f3640c5853d553e786f677aab3
 image_processing: long-edge-1600-q82
-note: |-
-  一帧 1998 年 12 月 6 日的航天影像：「曙光号」功能货舱（FGB/Zarya）的画面，由接近国际空间站的 STS-88 轨道器拍摄。源站著录写明：STS-88 乘组携带「统一号」舱段，把两个舱段连接到一起——这是建造国际空间站的第一步在轨组装。影像编号 sts088-305-028，记录署名 NASA，无版权限制。
+note: '一帧 1998 年 12 月 6 日的航天影像：「曙光号」功能货舱（FGB/Zarya）的画面，由接近国际空间站的 STS-88 轨道器拍摄。源站著录写明：STS-88 乘组携带「统一号」舱段，把两个舱段连接到一起——这是建造国际空间站的第一步在轨组装。影像编号
+  sts088-305-028，记录署名 NASA，无版权限制。
+
   曙光号比统一号早两周入轨，由俄罗斯质子号火箭发射；统一号由奋进号带来。两者在轨道上的第一次「合体」，把两条独立发展的航天路线拧成了一个结构——国际空间站从图纸变成物体，就是这一扣。
+
   看这帧影像先找舱体表面的俄罗斯标识与对接口：两个舱段的名字不同，对接后的编号才叫「空间站」。
-  补充：画面中舱体表面俄罗斯标识醒目，对接口朝向前方，舱体金属外壳反光；帧编号 sts088-305-028，出自 NASA 影像档案，摄于交会期间。
+
+  补充：画面中舱体表面俄罗斯标识醒目，对接口朝向前方，舱体金属外壳反光；帧编号 sts088-305-028，出自 NASA 影像档案，摄于交会期间。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Zarya Module - International Space Station](https://photo20c.chenhua.net/photos/1990s/auto-30bebf40-1b5e51d1.jpg)

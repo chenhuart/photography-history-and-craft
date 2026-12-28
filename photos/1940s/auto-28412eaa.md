@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-1"
-title_original: "Photo-TokyoAirRaids-1945-8-2-Hachiōji-"
+title: Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-1
+title_original: Photo-TokyoAirRaids-1945-8-2-Hachiōji-
 title_note: 按源站题名补全
 year: 1945
 date_label: '1945'
@@ -39,9 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T10:20:07'
   raw_license: Public domain
   credit: Ishikawa Kōyō
-  description: Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-1 | Burnt-out ruins seen
-    from a tower in Hachiōji, Tokyo | 早乙女勝元監修『決定版 東京空襲写真集 アメリカ軍の無差別爆撃による被害記録』、2015年、勉誠出版、
-    ISBN 978-4585270195 、p.427. | 1945-08-04
+  description: Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-1 | Burnt-out ruins seen from a tower in Hachiōji, Tokyo
+    | 早乙女勝元監修『決定版 東京空襲写真集 アメリカ軍の無差別爆撃による被害記録』、2015年、勉誠出版、 ISBN 978-4585270195 、p.427. | 1945-08-04
   date_original: '1945'
   source_ref: File:Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-1.png
   file_or_record: File:Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-1.png
@@ -72,12 +71,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 53667caff58f295d6c1685cd911a3318a697dbaa127ee9740c33ff27fa5bfca9
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1945 年 8 月 4 日的东京空袭纪实照片：从八王子（Hachiōji）的一座塔楼俯瞰，烧毁的废墟铺展在下。记录署名石川耕业（Ishikawa Kōyō），源站著录引早乙女胜元监修《決定版 東京空襲写真集：アメリカ軍の無差別爆撃による被害記録》（勉誠出版，2015 年，ISBN 978-4585270195，第 427 页），影像经维基共享资源开放，公有领域。
-  
+note: '一张 1945 年 8 月 4 日的东京空袭纪实照片：从八王子（Hachiōji）的一座塔楼俯瞰，烧毁的废墟铺展在下。记录署名石川耕业（Ishikawa Kōyō），源站著录引早乙女胜元监修《決定版 東京空襲写真集：アメリカ軍の無差別爆撃による被害記録》（勉誠出版，2015
+  年，ISBN 978-4585270195，第 427 页），影像经维基共享资源开放，公有领域。
+
+
   1945 年 3 月 10 日的东京大空袭以燃烧弹造成大面积烧毁区，数十万人无家可归；八王子位于东京西郊，同样被波及。这类「废墟远景」是空袭记录的标准视角：登高俯拍，把成片的烧毁区收进一帧——照片集以此证明无差别轰炸的范围。登塔取景的拍摄者，是灾难的记录员而非亲历市民，镜头与火场之间隔着一座塔的高度。
-  
-  看这张照片先看烧毁区的边界：黑与灰的连片程度、还完好的屋顶在哪里——一座城市的损毁范围，要这样从高处才看得全。
+
+
+  看这张照片先看烧毁区的边界：黑与灰的连片程度、还完好的屋顶在哪里——一座城市的损毁范围，要这样从高处才看得全。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Photo-TokyoAirRaids-1945-8-2-Hachiōji-](https://photo20c.chenhua.net/photos/1940s/auto-28412eaa-53667caf.png)

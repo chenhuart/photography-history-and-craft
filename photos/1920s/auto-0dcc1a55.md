@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Crowds gathering outside New York Stock Exchange"
-title_original: "Crowds gathering outside New York Stoc"
+title: Crowds gathering outside New York Stock Exchange
+title_original: Crowds gathering outside New York Stoc
 title_note: 按源站题名补全
 year: 1929
 date_label: '1929'
@@ -39,9 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T09:56:22'
   raw_license: Public domain
   credit: Associated Press
-  description: Crowds gathering outside New York Stock Exchange | Crowds panic in
-    the Wall Street district of Manhattan due to the heavy trading on the stock market
-    in New York City on Oct. 24, 1929. | https://www.pennlive.com/business/2019/10/stock-market-crash-of-1929-left-people-hysterical-with-fear.html
+  description: Crowds gathering outside New York Stock Exchange | Crowds panic in the Wall Street district of Manhattan
+    due to the heavy trading on the stock market in New York City on Oct. 24, 1929. | https://www.pennlive.com/business/2019/10/stock-market-crash-of-1929-left-people-hysterical-with-fear.html
     | Taken on 24 October 1929
   date_original: '1929'
   source_ref: File:Crowds gathering outside New York Stock Exchange.jpg
@@ -73,12 +72,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: b1b9f57ae5a895528884f6581f9f2a01ae410f2c96b473e582008e14f8e05e40
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1929 年 10 月 24 日的新闻照片：纽约华尔街证券区聚集的人群。记录署名美联社（Associated Press），经维基共享资源开放，公有领域；源站著录：1929 年 10 月 24 日（黑色星期四）因市场交易量激增，华尔街区出现恐慌人群。
-  
+note: '一张 1929 年 10 月 24 日的新闻照片：纽约华尔街证券区聚集的人群。记录署名美联社（Associated Press），经维基共享资源开放，公有领域；源站著录：1929 年 10 月 24 日（黑色星期四）因市场交易量激增，华尔街区出现恐慌人群。
+
+
   1929 年 10 月 24 日是华尔街股灾的前奏日：大量投资者抛售，交易拥挤到交易所大厅难以处理；这张照片由美联社记录，捕捉的是股市崩溃前夜的集体焦虑——几天后（10 月 29 日）市场彻底崩盘，大萧条随之开始。爵士时代的终点，被一张人群照片标记。
-  
-  来源为维基共享资源，公有领域。看这张照片先注意人群的密度与朝向：聚集在交易所外的人群，身体语言里全是等待与不安——照片拍的是恐慌的边缘时刻，真正的崩溃还在后面，这种『将崩未崩』的张力是它的历史价值；注意衣着与天气，那是秋天的华尔街。
+
+
+  来源为维基共享资源，公有领域。看这张照片先注意人群的密度与朝向：聚集在交易所外的人群，身体语言里全是等待与不安——照片拍的是恐慌的边缘时刻，真正的崩溃还在后面，这种『将崩未崩』的张力是它的历史价值；注意衣着与天气，那是秋天的华尔街。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Crowds gathering outside New York Stoc](https://photo20c.chenhua.net/photos/1920s/auto-0dcc1a55-b1b9f57a.jpg)

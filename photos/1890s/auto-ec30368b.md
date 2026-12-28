@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T11:31:58'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Seattle Daily Times newspaper office, ca. 1896 | Seattle Daily Times
-    newspaper office, ca. 1886 | Seattle Photographs | circa 1896 date QS:P571,+1896-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Seattle Daily Times newspaper office, ca. 1896 | Seattle Daily Times newspaper office, ca. 1886 |
+    Seattle Photographs | circa 1896 date QS:P571,+1896-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1896'
   source_ref: File:Seattle Daily Times newspaper office, ca 1896 (SEATTLE 3113).jpg
   file_or_record: File:Seattle Daily Times newspaper office, ca 1896 (SEATTLE 3113).jpg
@@ -71,12 +71,15 @@ image_original_sha256: 6fe341aec3907d13a0b064099db02f1201aeb8c956293815c57b15325
 image_processing: long-edge-1600-q82
 title_original: 'Seattle Daily Times newspaper office, '
 title_note: 按源站描述补全题名
-note: |-
-  一张约 1896 年的纪实照片：「Seattle Daily Times newspaper office」——西雅图《每日时报》报馆。记录不详，出自西雅图照片档案（编号 SEATTLE 3113），经维基共享资源开放，公有领域。
-  
+note: '一张约 1896 年的纪实照片：「Seattle Daily Times newspaper office」——西雅图《每日时报》报馆。记录不详，出自西雅图照片档案（编号 SEATTLE 3113），经维基共享资源开放，公有领域。
+
+
   《每日时报》是西雅图最有影响的报纸之一；世纪末的美国西部城市正经历快速扩张，报纸既是城市的商业机构，也是公共生活的中枢——新闻、广告、市政争论都在报馆里成形。这类报馆照片属于城市记录影像：办公空间、排字房与营业柜台，构成一座城市发声的现场。十九世纪末的报馆照片多为干版底片印相，画面清晰、层次平实，适合档案保存；照片里的桌椅、柜台与铅字设备，就是新闻业的实体。
-  
-  看这张照片先找营业柜台、办公桌椅与铅字排字设备的痕迹——一座城市的舆论机器，在照片里是有具体房间和设备的。
+
+
+  看这张照片先找营业柜台、办公桌椅与铅字排字设备的痕迹——一座城市的舆论机器，在照片里是有具体房间和设备的。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Seattle Daily Times newspaper office, ca. 1896](https://photo19c.chenhua.net/photos/1890s/auto-ec30368b-6fe341ae.jpg)

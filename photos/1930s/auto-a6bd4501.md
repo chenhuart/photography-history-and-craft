@@ -37,9 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T10:07:26'
   raw_license: Public domain
   credit: Gus Pasquerella
-  description: Hindenburg burning | The Zeppelin LZ 129 Hindenburg catching fire on
-    May 6 , 1937 at Lakehurst Naval Air Station in New Jersey . | http://www.lakehurst.navy.mil/nlweb/images/1213d.gif
-    | 1937-05-06
+  description: Hindenburg burning | The Zeppelin LZ 129 Hindenburg catching fire on May 6 , 1937 at Lakehurst Naval
+    Air Station in New Jersey . | http://www.lakehurst.navy.mil/nlweb/images/1213d.gif | 1937-05-06
   date_original: '1937'
   source_ref: File:Hindenburg burning.jpg
   file_or_record: File:Hindenburg burning.jpg
@@ -70,14 +69,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: ae0ff0f5e55d29a2c8d5ff98f95eded0b1f9d7dfd0e190442fdddbaf57e8e172
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1937 年 5 月 6 日的新闻照片：兴登堡号燃烧。摄影出自 Gus Pasquarella；源站著录：兴登堡号飞艇（LZ 129）于 1937 年 5 月 6 日在新泽西州莱克赫斯特海军航空站起火。影像出自美国海军网站档案流通。经维基共享资源开放，公有领域。
-  
+note: '一张 1937 年 5 月 6 日的新闻照片：兴登堡号燃烧。摄影出自 Gus Pasquarella；源站著录：兴登堡号飞艇（LZ 129）于 1937 年 5 月 6 日在新泽西州莱克赫斯特海军航空站起火。影像出自美国海军网站档案流通。经维基共享资源开放，公有领域。
+
+
   画面以燃烧的飞艇为主体：火焰、艇身结构与场地环境构成场景；Gus Pasquarella 的兴登堡照片以现场视角著称，这张记录的是起火阶段的艇身状态。
-  
+
+
   兴登堡号灾难发生于 1937 年 5 月 6 日；美国海军莱克赫斯特基地的档案收藏说明军方对灾难记录的参与；Pasquarella 的系列照片是兴登堡影像档案的核心组成，与同批其他版本互为参照。
-  
-  Pasquarella 的兴登堡照片以现场视角著称，这张记录的是起火阶段的艇身状态；美国海军莱克赫斯特基地的档案收藏说明军方对灾难记录的参与，系列照片互为版本参照。看这张照片先找火焰与艇身的关系——起火阶段的结构状态；一张照片里的火，是飞艇时代终点的视觉证词。
+
+
+  Pasquarella 的兴登堡照片以现场视角著称，这张记录的是起火阶段的艇身状态；美国海军莱克赫斯特基地的档案收藏说明军方对灾难记录的参与，系列照片互为版本参照。看这张照片先找火焰与艇身的关系——起火阶段的结构状态；一张照片里的火，是飞艇时代终点的视觉证词。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Hindenburg burning](https://photo20c.chenhua.net/photos/1930s/auto-a6bd4501-ae0ff0f5.jpg)

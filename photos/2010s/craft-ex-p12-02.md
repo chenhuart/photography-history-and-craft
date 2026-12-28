@@ -7,7 +7,7 @@ review_status: clean
 title: Still life - various objects on table.jpg
 title_zh: 桌面静物
 year: 2015
-date_label: '2015-03-08 10:34'
+date_label: 2015-03-08 10:34
 era: 21世纪
 kind: 当代
 theme: 技艺
@@ -37,13 +37,13 @@ license_snapshot:
   raw_license: CC BY 2.0
   credit: Still life
   description: Still life
-  date_original: '2015-03-08 10:34'
-  source_ref: 'File:Still life - various objects on table.jpg'
-  file_or_record: 'File:Still life - various objects on table.jpg'
+  date_original: 2015-03-08 10:34
+  source_ref: File:Still life - various objects on table.jpg
+  file_or_record: File:Still life - various objects on table.jpg
 evidence:
   claim: 2015 桌面静物
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:Still life - various objects on table.jpg'
+  catalog_id: File:Still life - various objects on table.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Still_life_-_various_objects_on_table.jpg
   checked_at: '2026-12-11'
   status: 已核对源站著录
@@ -59,12 +59,17 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Still_life_-_various_objects_on_table.jpg/1920px-Still_life_-_various_objects_on_table.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/b/b7/Still_life_-_various_objects_on_table.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2015 年 3 月 8 日拍摄的桌面静物照片：各种物件摆在桌上，来自温哥华的 Ruth Hartnup 摄，CC BY 2.0 授权。
+note: '一张 2015 年 3 月 8 日拍摄的桌面静物照片：各种物件摆在桌上，来自温哥华的 Ruth Hartnup 摄，CC BY 2.0 授权。
+
   原注把这张照片读成布光练习：桌面上的杂物静物——一件主件、几件配角、一块板，是单灯布光的最低成本配置。静物摄影的最小布光就是单灯侧上、反光板补暗；水晶碗的透明与反光、桌面杂物的主次关系，都是布光要回答的问题——主件最亮、陪衬次之、留白透气，三档亮度排好，画面才有秩序。
+
   静物是练习布光的理想题材：物件不会动、可以反复摆位，每一次调整都能立刻在取景器里看到结果。
+
   静物是练习布光的理想题材：物件不会动、可以反复摆位，每一次调整都能立刻在取景器里看到结果——主件最亮、陪衬次之、留白透气。
-  看这张静物先分主次：找出最亮的那一件，再看它的亮度是否明显高于陪衬——三档亮度排布就是这类照片的骨架。
+
+  看这张静物先分主次：找出最亮的那一件，再看它的亮度是否明显高于陪衬——三档亮度排布就是这类照片的骨架。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

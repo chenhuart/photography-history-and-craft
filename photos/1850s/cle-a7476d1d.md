@@ -64,12 +64,17 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 2f22749df2f08d5836fe49601df3d0fb5ee9e04b6842b6e2380782a6d1a211cc
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1852 年前的照片：题名「那不勒斯的国王宫殿」（The King’s Palace, Naples），画面主体是那不勒斯的王室建筑。记录署名 George Wilson Bridges 牧师（Reverend George Wilson Bridges，1788–1863），英国圣公会牧师，现藏克利夫兰艺术博物馆，编号 1997.13，CC0 开放。
-  
-  牧师摄影师是早期旅行摄影的重要角色：布里有根西岛圣公会的背景，一生游历地中海，以旅行记录与摄影留存见闻。1850 年代的那不勒斯属两西西里王国，波旁王朝统治下的南方意大利正经历城市改造与考古发掘，王宫、港口与废墟构成游客货架。摄影术 1839 年公布后，王室建筑成为「值得被看见的国家」证明。此类影像多为火棉胶或达盖尔工艺的早期形态，佚名者众。
-  
-  看这张照片先找宫殿立面与港口天际线的比例：王室建筑的尺度感如何被镜头确认——照片替游客完成了「到过」的仪式。
+note: '一张 1852 年前的照片：题名「那不勒斯的国王宫殿」（The King’s Palace, Naples），画面主体是那不勒斯的王室建筑。记录署名 George Wilson Bridges 牧师（Reverend
+  George Wilson Bridges，1788–1863），英国圣公会牧师，现藏克利夫兰艺术博物馆，编号 1997.13，CC0 开放。
+
+
+  牧师摄影师是早期旅行摄影的重要角色：布里有根西岛圣公会的背景，一生游历地中海，以旅行记录与摄影留存见闻。1850 年代的那不勒斯属两西西里王国，波旁王朝统治下的南方意大利正经历城市改造与考古发掘，王宫、港口与废墟构成游客货架。摄影术
+  1839 年公布后，王室建筑成为「值得被看见的国家」证明。此类影像多为火棉胶或达盖尔工艺的早期形态，佚名者众。
+
+
+  看这张照片先找宫殿立面与港口天际线的比例：王室建筑的尺度感如何被镜头确认——照片替游客完成了「到过」的仪式。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![The King's Palace, Naples](https://photo19c.chenhua.net/photos/1850s/cle-a7476d1d-2f22749d.jpg)

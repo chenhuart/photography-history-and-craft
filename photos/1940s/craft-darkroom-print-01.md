@@ -25,7 +25,7 @@ page_url: https://commons.wikimedia.org/wiki/File:Ida_Wyman_in_the_ACME_Darkroom
 page_url_basis: 文件页著录
 license: Public domain
 license_raw: null
-license_url: 
+license_url: null
 tier: L1
 rights_status: CC 授权
 commercial_ok: true
@@ -36,14 +36,15 @@ license_snapshot:
   fetched_at: '2026-12-11T21:40:14'
   raw_license: Public domain
   credit: eBay item 267452398247 – View/save archived versions on archive.org and megalodon.jp
-  description: Ida Wyman bought her first camera to take pictures at the New York World's Fair. Later she became a member of the photographic staff of her high school paper. Coming to work as a "squeegee" girl at AC
+  description: Ida Wyman bought her first camera to take pictures at the New York World's Fair. Later she became
+    a member of the photographic staff of her high school paper. Coming to work as a "squeegee" girl at AC
   date_original: '1943-06-25'
-  source_ref: 'File:Ida Wyman in the ACME Darkroom (1943 ACME press photo).jpg'
-  file_or_record: 'File:Ida Wyman in the ACME Darkroom (1943 ACME press photo).jpg'
+  source_ref: File:Ida Wyman in the ACME Darkroom (1943 ACME press photo).jpg
+  file_or_record: File:Ida Wyman in the ACME Darkroom (1943 ACME press photo).jpg
 evidence:
   claim: 1943 艾达·怀曼在暗房
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:Ida Wyman in the ACME Darkroom (1943 ACME press photo).jpg'
+  catalog_id: File:Ida Wyman in the ACME Darkroom (1943 ACME press photo).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Ida_Wyman_in_the_ACME_Darkroom_(1943_ACME_press_photo).jpg
   checked_at: '2026-12-11'
   status: 已核对源站著录
@@ -59,10 +60,12 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/0/05/Ida_Wyman_in_the_ACME_Darkroom_%281943_ACME_press_photo%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/05/Ida_Wyman_in_the_ACME_Darkroom_%281943_ACME_press_photo%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 1943 年 6 月 25 日由 ACME 新闻图片社拍摄的艾达·怀曼在暗房工作的照片：记录来源维基共享资源，公有领域。画面呈现怀曼在暗房里操作——她后来成为《时尚》（Vogue）的传奇摄影师，早年从世界博览会买来第一台相机，从助理做到摄影团队的一员；暗房是那个年代照片的出生地：每一张报纸与杂志照片都经显影、停显、定影、水洗的流程，温度与时间决定影调。暗房是摄影的另一半：显影、停显、定影、水洗，每一步的温度与时间决定影调；从报纸照片到个人暗房，暗房既是技术也是仪式——照片在药水里慢慢浮现的过程，是数字时代稀缺的「等待」。
-  
-  这张照片先看暗房的设备：放大机、显影盘与安全灯——暗房的标准配置；再看怀曼的手与药水盘——照片在她手里慢慢浮现的瞬间。
+note: '一张 1943 年 6 月 25 日由 ACME 新闻图片社拍摄的艾达·怀曼在暗房工作的照片：记录来源维基共享资源，公有领域。画面呈现怀曼在暗房里操作——她后来成为《时尚》（Vogue）的传奇摄影师，早年从世界博览会买来第一台相机，从助理做到摄影团队的一员；暗房是那个年代照片的出生地：每一张报纸与杂志照片都经显影、停显、定影、水洗的流程，温度与时间决定影调。暗房是摄影的另一半：显影、停显、定影、水洗，每一步的温度与时间决定影调；从报纸照片到个人暗房，暗房既是技术也是仪式——照片在药水里慢慢浮现的过程，是数字时代稀缺的「等待」。
+
+
+  这张照片先看暗房的设备：放大机、显影盘与安全灯——暗房的标准配置；再看怀曼的手与药水盘——照片在她手里慢慢浮现的瞬间。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

@@ -37,8 +37,7 @@ license_snapshot:
   fetched_at: '2026-11-09T11:36:08'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Aikatalo-1960 | Photograph of the early construction phase of Aikatalo
-    building in Helsinki. | http://hs11.snstatic.fi/webkuva/taysi/1920/1441593229522
+  description: Aikatalo-1960 | Photograph of the early construction phase of Aikatalo building in Helsinki. | http://hs11.snstatic.fi/webkuva/taysi/1920/1441593229522
     | 1960-01
   date_original: '1960'
   source_ref: File:Aikatalo-1960.jpg
@@ -70,12 +69,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 6ff80fc47bb9cd9f2367c9fbd59e6aadcc829e05c30b17b04e27fbcd4ac03fbc
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1960 年 1 月的纪实照片：赫尔辛基 Aikatalo 建筑的早期施工阶段——照片记录的是工期中的状态。记录作者不详（源站未著录），影像出自赫尔辛基市档案（HS 11），经维基共享资源开放，公有领域。
-  
+note: '一张 1960 年 1 月的纪实照片：赫尔辛基 Aikatalo 建筑的早期施工阶段——照片记录的是工期中的状态。记录作者不详（源站未著录），影像出自赫尔辛基市档案（HS 11），经维基共享资源开放，公有领域。
+
+
   1960 年的赫尔辛基处于战后重建与城市扩张期，新建筑以现代主义风格为主；Aikatalo 的施工照片属于建筑档案——脚手架、结构与周边环境的记录，是研究赫尔辛基城市建筑史的第一手材料，照片存于市档案。这类照片由市政档案保存，记录的是城市生长的过程。
-  
-  看这张照片先看施工状态：脚手架的层数、结构的进度——一座 1960 年的在建建筑，就是城市生长史的切片；施工照片与竣工照并看，才能读出工期；照片存于赫尔辛基市档案，编号 HS 11，市档案保存了施工各阶段，照片可与竣工图对照，工期与工艺都在其中。
+
+
+  看这张照片先看施工状态：脚手架的层数、结构的进度——一座 1960 年的在建建筑，就是城市生长史的切片；施工照片与竣工照并看，才能读出工期；照片存于赫尔辛基市档案，编号 HS 11，市档案保存了施工各阶段，照片可与竣工图对照，工期与工艺都在其中。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Aikatalo-1960](https://photo20c.chenhua.net/photos/1960s/auto-4d48c2d0-6ff80fc4.jpg)

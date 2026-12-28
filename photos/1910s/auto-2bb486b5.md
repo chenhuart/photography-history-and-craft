@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "StateLibQld 2 240950 Hubmobile Red Cross ambulance with driver, ca. 1918"
-title_original: "StateLibQld 2 240950 Hubmobile Red Cro"
+title: StateLibQld 2 240950 Hubmobile Red Cross ambulance with driver, ca. 1918
+title_original: StateLibQld 2 240950 Hubmobile Red Cro
 title_note: 按源站题名补全
 year: 1918
 date_label: '1918'
@@ -39,19 +39,15 @@ license_snapshot:
   fetched_at: '2026-11-08T21:58:52'
   raw_license: Public domain
   credit: Item is held by John Oxley Library, State Library of Queensland.
-  description: StateLibQld 2 240950 Hubmobile Red Cross ambulance with driver, ca.
-    1918 | Hubmobile Red Cross ambulance with driver, ca. 1918. | Item is held by
-    John Oxley Library, State Library of Queensland. | 1918
+  description: StateLibQld 2 240950 Hubmobile Red Cross ambulance with driver, ca. 1918 | Hubmobile Red Cross ambulance
+    with driver, ca. 1918. | Item is held by John Oxley Library, State Library of Queensland. | 1918
   date_original: '1918'
-  source_ref: File:StateLibQld 2 240950 Hubmobile Red Cross ambulance with driver,
-    ca. 1918.jpg
-  file_or_record: File:StateLibQld 2 240950 Hubmobile Red Cross ambulance with driver,
-    ca. 1918.jpg
+  source_ref: File:StateLibQld 2 240950 Hubmobile Red Cross ambulance with driver, ca. 1918.jpg
+  file_or_record: File:StateLibQld 2 240950 Hubmobile Red Cross ambulance with driver, ca. 1918.jpg
 evidence:
   claim: 1918 《StateLibQld 2 240950 Hubmobile Red Cro》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:StateLibQld 2 240950 Hubmobile Red Cross ambulance with driver,
-    ca. 1918.jpg
+  catalog_id: File:StateLibQld 2 240950 Hubmobile Red Cross ambulance with driver, ca. 1918.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:StateLibQld_2_240950_Hubmobile_Red_Cross_ambulance_with_driver,_ca._1918.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -75,8 +71,9 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 89a8bd7b9559b11871805e9a651716af671213ce67f09fb769e1312e0f3c3f2c
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1918 年的纪实照片：一辆哈伯福特牌红十字会救护车与司机。藏于昆士兰州立图书馆约翰·奥克斯利图书馆，编号 StateLibQld 2 240950，来源为维基共享资源，公有领域。第一次世界大战期间，红十字会救护车系统把汽车引入伤员后送：车辆被改装成可载员的救护平台，司机与志愿者构成运输网络；这张照片记录的正是这种救护车辆与司机的组合，属于当时车辆档案与救护系统记录的交叉影像。昆士兰州立图书馆的这批照片属于地方收藏数字化的部分，多为银盐印相。看这张照片先找车辆的品牌标识与车身涂装——红十字标志的位置与大小是当时救护车辆的识别方式；再看司机的坐姿与车辆的状态，那是这种救护工具的日常使用形态。
+note: 一张约 1918 年的纪实照片：一辆哈伯福特牌红十字会救护车与司机。藏于昆士兰州立图书馆约翰·奥克斯利图书馆，编号 StateLibQld 2 240950，来源为维基共享资源，公有领域。第一次世界大战期间，红十字会救护车系统把汽车引入伤员后送：车辆被改装成可载员的救护平台，司机与志愿者构成运输网络；这张照片记录的正是这种救护车辆与司机的组合，属于当时车辆档案与救护系统记录的交叉影像。昆士兰州立图书馆的这批照片属于地方收藏数字化的部分，多为银盐印相。看这张照片先找车辆的品牌标识与车身涂装——红十字标志的位置与大小是当时救护车辆的识别方式；再看司机的坐姿与车辆的状态，那是这种救护工具的日常使用形态。
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![StateLibQld 2 240950 Hubmobile Red Cro](https://photo20c.chenhua.net/photos/1910s/auto-2bb486b5-89a8bd7b.jpg)

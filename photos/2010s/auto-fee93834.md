@@ -37,11 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-08T21:59:59'
   raw_license: Public domain
   credit: NASA/MSFC/David Higginbotham/Emmett Given
-  description: 'James Webb Space Telescope Mirror37 | Caption: During cryogenic testing,
-    the mirrors will be subjected to temperatures dipping to 24 Kelvins, permitting
-    engineers to measure in extreme detail how the shape of each mirror changes as
-    it cools. More information: Click here | http://www.jwst.nasa.gov/images_mirror45.html
-    | 2010-07-13'
+  description: 'James Webb Space Telescope Mirror37 | Caption: During cryogenic testing, the mirrors will be subjected
+    to temperatures dipping to 24 Kelvins, permitting engineers to measure in extreme detail how the shape of each
+    mirror changes as it cools. More information: Click here | http://www.jwst.nasa.gov/images_mirror45.html | 2010-07-13'
   date_original: '2010'
   source_ref: File:James Webb Space Telescope Mirror37.jpg
   file_or_record: File:James Webb Space Telescope Mirror37.jpg
@@ -72,11 +70,16 @@ image_century: 21century
 image_repo: 21century
 image_original_sha256: e5052cd0e50a53db86c15932a33bc09011bb3c396a49f891499bcc0065a16dad
 image_processing: long-edge-1600-q82
-note: |-
-  一帧 2010 年 7 月的影像：詹姆斯·韦布空间望远镜第 37 号镜坯在低温测试中的画面，源站著录写明镜面将经历低至 24 开尔文的温度，以测量镜面形状随冷却的变化，记录署名 NASA/MSFC/David Higginbotham/Emmett Given，公有领域。
+note: '一帧 2010 年 7 月的影像：詹姆斯·韦布空间望远镜第 37 号镜坯在低温测试中的画面，源站著录写明镜面将经历低至 24 开尔文的温度，以测量镜面形状随冷却的变化，记录署名 NASA/MSFC/David
+  Higginbotham/Emmett Given，公有领域。
+
   韦布望远镜的主镜由 18 块镀金铍镜坯拼成，每块都要在「太空级低温」下验证形变——24 开尔文约等于 -249 摄氏度，是月球夜面的温度量级。镜面在低温下的形状变化必须被精确测量，否则入轨后焦点会漂。这帧影像拍的是测试现场：一块镜子在极冷中被「考试」。
+
   第 37 号镜坯的低温测试是在戈达德航天中心的环境室内完成的，测试团队用激光干涉仪测量镜面在 24 开尔文下的面形变化，确保入轨后焦点不漂移。
-  看这帧影像先找镜面的镀金反光：金色不是装饰，是镀层——红外望远镜的镜面必须反射红外，金是教科书答案。
+
+  看这帧影像先找镜面的镀金反光：金色不是装饰，是镀层——红外望远镜的镜面必须反射红外，金是教科书答案。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![James Webb Space Telescope Mirror37](https://photo21c.chenhua.net/photos/2010s/auto-fee93834-e5052cd0.jpg)

@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "San Francisco earthquake and fire of 1906 - Genthe - LOC"
-title_original: "San Francisco earthquake and fire of 1"
+title: San Francisco earthquake and fire of 1906 - Genthe - LOC
+title_original: San Francisco earthquake and fire of 1
 title_note: 按源站题名补全
 year: 1906
 date_label: '1906'
@@ -39,14 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-09T10:07:17'
   raw_license: Public domain
   credit: Arnold Genthe
-  description: 'San Francisco earthquake and fire of 1906 - Genthe - LOC | * Title:
-    San Francisco earthquake and fire of 1906 Creator(s): Genthe, Arnold, 1869-1942,
-    photographer Date Created/Published: between 1906 and 1942; from a photograph
-    taken 1906 Apr. Medium: 1 slide : lantern ; 4 x 5 in. or smaller. Part of: Genthe,
-    Arnold, 1869-1942. Arnold Genthe Collection (Library of Congress). Negatives and
-    transparencies Reproduction Number: LC-USZ62-128020 (b&w film copy neg.) Rights
-    Advisory: No known restrictions on publication. Call Number: LC-G4085- 0201 <P&P>
-    [P&P] Repository: Library of Congress Prints an'
+  description: 'San Francisco earthquake and fire of 1906 - Genthe - LOC | * Title: San Francisco earthquake and
+    fire of 1906 Creator(s): Genthe, Arnold, 1869-1942, photographer Date Created/Published: between 1906 and 1942;
+    from a photograph taken 1906 Apr. Medium: 1 slide : lantern ; 4 x 5 in. or smaller. Part of: Genthe, Arnold,
+    1869-1942. Arnold Genthe Collection (Library of Congress). Negatives and transparencies Reproduction Number:
+    LC-USZ62-128020 (b&w film copy neg.) Rights Advisory: No known restrictions on publication. Call Number: LC-G4085-
+    0201 <P&P> [P&P] Repository: Library of Congress Prints an'
   date_original: '1906'
   source_ref: File:San Francisco earthquake and fire of 1906 - Genthe - LOC.png
   file_or_record: File:San Francisco earthquake and fire of 1906 - Genthe - LOC.png
@@ -77,10 +75,14 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 0eeb2f7918f615b05c1c8b86ca4fe45f335790e52a39cdd07ee6b85b3a169895
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1906 年的幻灯照片（幻灯片，4 × 5 英寸或更小）：Arnold Genthe 拍摄的旧金山地震与大火。记录出自美国国会图书馆 Genthe 收藏，编号 LCCN2006682131 相关系列，公有领域；照片拍摄于 1906 年 4 月，幻灯片制作于 1906 至 1942 年间。
-  
-  源站著录交代了形制与来源：1 slide : lantern，即幻灯玻璃干版，出自 Arnold Genthe（1869–1942）收藏。Genthe 是旧金山地震最著名的记录者之一，他的照片在火灾期间拍摄，后制成幻灯片发行。幻灯影像是当时的新闻媒介：影像经幻灯机投射，配解说词，向观众「放映」远方的灾难。看这张幻灯片先注意画面的构图，再想幻灯的观看场景——世纪之交的「新闻影像」是这样进入公众视野的。Genthe 在地震期间携带相机上街拍摄，其玻璃底片与幻灯片后来经图书馆整理入藏。幻灯片的形制说明这些影像曾用于 lecture 与教学，是灾难影像公共化的重要一环。
+note: '一张 1906 年的幻灯照片（幻灯片，4 × 5 英寸或更小）：Arnold Genthe 拍摄的旧金山地震与大火。记录出自美国国会图书馆 Genthe 收藏，编号 LCCN2006682131 相关系列，公有领域；照片拍摄于
+  1906 年 4 月，幻灯片制作于 1906 至 1942 年间。
+
+
+  源站著录交代了形制与来源：1 slide : lantern，即幻灯玻璃干版，出自 Arnold Genthe（1869–1942）收藏。Genthe 是旧金山地震最著名的记录者之一，他的照片在火灾期间拍摄，后制成幻灯片发行。幻灯影像是当时的新闻媒介：影像经幻灯机投射，配解说词，向观众「放映」远方的灾难。看这张幻灯片先注意画面的构图，再想幻灯的观看场景——世纪之交的「新闻影像」是这样进入公众视野的。Genthe
+  在地震期间携带相机上街拍摄，其玻璃底片与幻灯片后来经图书馆整理入藏。幻灯片的形制说明这些影像曾用于 lecture 与教学，是灾难影像公共化的重要一环。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![San Francisco earthquake and fire of 1](https://photo20c.chenhua.net/photos/1900s/auto-c2d5c180-0eeb2f79.png)

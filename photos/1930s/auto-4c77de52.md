@@ -37,20 +37,16 @@ license_snapshot:
   fetched_at: '2026-11-09T09:25:53'
   raw_license: Public domain
   credit: Unknown photographer
-  description: Steam train loaded with sugar cane at a station in Queensland, ca.
-    1930 (nla.obj-162139726-1) | Steam train loaded with sugar cane at a station in
-    Queensland, ca. 1930 (nla.obj-162139726-1) | https://nla.gov.au/nla.obj-162139726/view
+  description: Steam train loaded with sugar cane at a station in Queensland, ca. 1930 (nla.obj-162139726-1) | Steam
+    train loaded with sugar cane at a station in Queensland, ca. 1930 (nla.obj-162139726-1) | https://nla.gov.au/nla.obj-162139726/view
     https://catalogue.nla.gov.au/Record/6296446 | circa 1930 date QS:P,+1930-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1930'
-  source_ref: File:Steam train loaded with sugar cane at a station in Queensland,
-    ca. 1930 (nla.obj-162139726-1).jpg
-  file_or_record: File:Steam train loaded with sugar cane at a station in Queensland,
-    ca. 1930 (nla.obj-162139726-1).jpg
+  source_ref: File:Steam train loaded with sugar cane at a station in Queensland, ca. 1930 (nla.obj-162139726-1).jpg
+  file_or_record: File:Steam train loaded with sugar cane at a station in Queensland, ca. 1930 (nla.obj-162139726-1).jpg
 evidence:
   claim: 1930 《Steam train loaded with sugar cane at 》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Steam train loaded with sugar cane at a station in Queensland,
-    ca. 1930 (nla.obj-162139726-1).jpg
+  catalog_id: File:Steam train loaded with sugar cane at a station in Queensland, ca. 1930 (nla.obj-162139726-1).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Steam_train_loaded_with_sugar_cane_at_a_station_in_Queensland,_ca._1930_(nla.obj-162139726-1).jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -76,14 +72,18 @@ image_original_sha256: 0511115fc5d00d226046e6674ee25cd958cb47b4eed76516f84860b4a
 image_processing: long-edge-1600-q82
 title_original: 'Steam train loaded with sugar cane at '
 title_note: 按源站描述补全题名
-note: |-
-  一张约 1930 年的昆士兰纪实照片：装满甘蔗的蒸汽火车在车站。影像出自澳大利亚国家图书馆藏（编号 nla.obj-162139726-1，目录号 6296446）。记录未详署名，约 1930 年，经维基共享资源开放，公有领域。
-  
+note: '一张约 1930 年的昆士兰纪实照片：装满甘蔗的蒸汽火车在车站。影像出自澳大利亚国家图书馆藏（编号 nla.obj-162139726-1，目录号 6296446）。记录未详署名，约 1930 年，经维基共享资源开放，公有领域。
+
+
   画面以蒸汽机车与甘蔗货车构成主体：满载甘蔗的车皮、车站设施与可能的装卸场景；甘蔗运输是昆士兰制糖业的季节性大事，火车因此是农业经济的血管。
-  
+
+
   约 1930 年昆士兰的甘蔗种植与制糖业依赖铁路季节性运输，收割季的蔗运火车是地方新闻的常规题材；国家图书馆的收藏使这张照片成为经济史档案——蔗运火车记录的是农业与交通的耦合。
-  
-  看这张照片先找甘蔗堆装的形态与车皮类型——季节性运输的物证；一张照片里的蔗山，是昆士兰糖业经济的可视化。
+
+
+  看这张照片先找甘蔗堆装的形态与车皮类型——季节性运输的物证；一张照片里的蔗山，是昆士兰糖业经济的可视化。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Steam train loaded with sugar cane at a station in Queensland, ca. 1930 (nla.obj-162139726-1)](https://photo20c.chenhua.net/photos/1930s/auto-4c77de52-0511115f.jpg)

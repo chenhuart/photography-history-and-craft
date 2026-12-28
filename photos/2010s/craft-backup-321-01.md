@@ -25,7 +25,7 @@ page_url: https://commons.wikimedia.org/wiki/File:USB-Hard-Drive.jpg
 page_url_basis: 文件页著录
 license: Public domain
 license_raw: null
-license_url: 
+license_url: null
 tier: L1
 rights_status: CC 授权
 commercial_ok: true
@@ -36,14 +36,15 @@ license_snapshot:
   fetched_at: '2026-12-11T13:53:22'
   raw_license: Public domain
   credit: Own work
-  description: A USB hard drive. This is made by Western Digital and uses a mini B USB connection for both power and data transfer.
+  description: A USB hard drive. This is made by Western Digital and uses a mini B USB connection for both power
+    and data transfer.
   date_original: '2010-10-29'
-  source_ref: 'File:USB-Hard-Drive.jpg'
-  file_or_record: 'File:USB-Hard-Drive.jpg'
+  source_ref: File:USB-Hard-Drive.jpg
+  file_or_record: File:USB-Hard-Drive.jpg
 evidence:
   claim: 2010 外接机械硬盘
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:USB-Hard-Drive.jpg'
+  catalog_id: File:USB-Hard-Drive.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:USB-Hard-Drive.jpg
   checked_at: '2026-12-11'
   status: 已核对源站著录
@@ -59,10 +60,13 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/USB-Hard-Drive.jpg/1920px-USB-Hard-Drive.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/f1/USB-Hard-Drive.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2010 年 10 月 29 日由 Evan-Amos 拍摄的外接 USB 机械硬盘照片：记录来自英文维基百科，来源维基共享资源，公有领域。画面呈现一只外接 USB 机械硬盘——3-2-1 备份原则里的本地副本：容量大价钱低，但要防摔防潮，不能当永久保险；机械硬盘的便宜大碗让它成为本地副本的主力，但它怕摔、怕潮、怕长期不通电——机械结构的老化与震动都是风险，「放在抽屉里」不等于「安全」。3-2-1 备份原则：三份副本、两种介质、一份异地；机械硬盘便宜大碗但怕摔怕潮，NAS 多盘互备可远程访问，云端解决异地；任何单一介质都不是保险——副本的意义在于让任何一场事故都只损失一份。
-  
-  这只硬盘先想它的位置：本地副本的第一层，不是保险箱；再看接口——USB 是它的速度与依赖。机械硬盘的「怕摔」不是夸张：读写中的磁头与盘片距离只有纳米级，一次跌落就是物理划伤——副本要放在「安全区」。
+note: '一张 2010 年 10 月 29 日由 Evan-Amos 拍摄的外接 USB 机械硬盘照片：记录来自英文维基百科，来源维基共享资源，公有领域。画面呈现一只外接 USB 机械硬盘——3-2-1 备份原则里的本地副本：容量大价钱低，但要防摔防潮，不能当永久保险；机械硬盘的便宜大碗让它成为本地副本的主力，但它怕摔、怕潮、怕长期不通电——机械结构的老化与震动都是风险，「放在抽屉里」不等于「安全」。3-2-1
+  备份原则：三份副本、两种介质、一份异地；机械硬盘便宜大碗但怕摔怕潮，NAS 多盘互备可远程访问，云端解决异地；任何单一介质都不是保险——副本的意义在于让任何一场事故都只损失一份。
+
+
+  这只硬盘先想它的位置：本地副本的第一层，不是保险箱；再看接口——USB 是它的速度与依赖。机械硬盘的「怕摔」不是夸张：读写中的磁头与盘片距离只有纳米级，一次跌落就是物理划伤——副本要放在「安全区」。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

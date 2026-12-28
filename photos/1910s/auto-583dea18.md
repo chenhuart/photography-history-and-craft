@@ -37,24 +37,20 @@ license_snapshot:
   fetched_at: '2026-11-09T10:06:44'
   raw_license: Public domain
   credit: Pierce, C.C. (Charles C.), 1861-1946
-  description: View of orange groves near a homestead in Pasadena from Sierra Madre
-    Villa, ca.1890-1910 (CHS-97) | View of orange groves near a homestead in Pasadena
-    from Sierra Madre Villa, ca.1890-1910 Photograph of a view of orange groves in
-    Pasadena from Sierra Madre Villa, ca.1890-1910. A thin road on the left is lined
-    with short, dark bushes on the left and light trees on the right as it winds around
-    the groves at center. The orange groves are in rows which spot the grass below
-    them with shade. A tall, lightly-colored house stands in the back of the groves
-    at center while a much larger structure stands
+  description: View of orange groves near a homestead in Pasadena from Sierra Madre Villa, ca.1890-1910 (CHS-97)
+    | View of orange groves near a homestead in Pasadena from Sierra Madre Villa, ca.1890-1910 Photograph of a view
+    of orange groves in Pasadena from Sierra Madre Villa, ca.1890-1910. A thin road on the left is lined with short,
+    dark bushes on the left and light trees on the right as it winds around the groves at center. The orange groves
+    are in rows which spot the grass below them with shade. A tall, lightly-colored house stands in the back of
+    the groves at center while a much larger structure stands
   date_original: '1910'
-  source_ref: File:View of orange groves near a homestead in Pasadena from Sierra
-    Madre Villa, ca.1890-1910 (CHS-97).jpg
-  file_or_record: File:View of orange groves near a homestead in Pasadena from Sierra
-    Madre Villa, ca.1890-1910 (CHS-97).jpg
+  source_ref: File:View of orange groves near a homestead in Pasadena from Sierra Madre Villa, ca.1890-1910 (CHS-97).jpg
+  file_or_record: File:View of orange groves near a homestead in Pasadena from Sierra Madre Villa, ca.1890-1910
+    (CHS-97).jpg
 evidence:
   claim: 1910 《View of orange groves near a homestead》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:View of orange groves near a homestead in Pasadena from Sierra
-    Madre Villa, ca.1890-1910 (CHS-97).jpg
+  catalog_id: File:View of orange groves near a homestead in Pasadena from Sierra Madre Villa, ca.1890-1910 (CHS-97).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:View_of_orange_groves_near_a_homestead_in_Pasadena_from_Sierra_Madre_Villa,_ca.1890-1910_(CHS-97).jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -78,8 +74,9 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: bb551b5d8847177ab212cdd1b75b46c3511964aea2a045a48309000a693975c1
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1890 至 1910 年间拍摄的纪实照片：从西马德雷别墅远眺帕萨迪纳的橙园与农舍景观。作者为 C.C. 皮尔斯，来源为南加州历史学会收藏，经维基共享资源开放，公有领域。源站著录记载：画面左侧一条窄路蜿蜒，路的左侧是低矮的深色灌木、右侧是浅色的树木。帕萨迪纳在十九世纪末至二十世纪初因加州铁路开发与柑橘种植业而迅速繁荣，橙园是南加州农业的代表性景观，吸引东海岸居民前来置业与度假。这类风景照片多为银盐印相，属于风光摄影与地产宣传交叉的常见题材。看这张照片先找道路的蜿蜒走向与两侧植被的差异，再看远景中的地平线与建筑轮廓——那是橙园时代的帕萨迪纳景观，也是南加州「阳光乐园」形象被影像建构的方式之一。
+note: 一张约 1890 至 1910 年间拍摄的纪实照片：从西马德雷别墅远眺帕萨迪纳的橙园与农舍景观。作者为 C.C. 皮尔斯，来源为南加州历史学会收藏，经维基共享资源开放，公有领域。源站著录记载：画面左侧一条窄路蜿蜒，路的左侧是低矮的深色灌木、右侧是浅色的树木。帕萨迪纳在十九世纪末至二十世纪初因加州铁路开发与柑橘种植业而迅速繁荣，橙园是南加州农业的代表性景观，吸引东海岸居民前来置业与度假。这类风景照片多为银盐印相，属于风光摄影与地产宣传交叉的常见题材。看这张照片先找道路的蜿蜒走向与两侧植被的差异，再看远景中的地平线与建筑轮廓——那是橙园时代的帕萨迪纳景观，也是南加州「阳光乐园」形象被影像建构的方式之一。
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![View of orange groves near a homestead](https://photo20c.chenhua.net/photos/1910s/auto-583dea18-bb551b5d.jpg)

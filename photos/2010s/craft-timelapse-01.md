@@ -7,7 +7,7 @@ review_status: clean
 title: Star trails (starstax).jpg
 title_zh: 星轨堆栈（starstax）
 year: 2014
-date_label: '25 September 2014, 09:40:00 (upload date)'
+date_label: 25 September 2014, 09:40:00 (upload date)
 era: 21世纪
 kind: 当代
 theme: 技艺
@@ -38,13 +38,13 @@ license_snapshot:
   raw_license: CC BY 4.0
   credit: This media was produced by the European Southern Observatory (ESO), under the identifier starstax Th
   description: This long time exposure shows the star trails on the night sky.
-  date_original: '25 September 2014, 09:40:00 (upload date)'
-  source_ref: 'File:Star trails (starstax).jpg'
-  file_or_record: 'File:Star trails (starstax).jpg'
+  date_original: 25 September 2014, 09:40:00 (upload date)
+  source_ref: File:Star trails (starstax).jpg
+  file_or_record: File:Star trails (starstax).jpg
 evidence:
   claim: 2014 星轨堆栈（starstax）
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:Star trails (starstax).jpg'
+  catalog_id: File:Star trails (starstax).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Star_trails_(starstax).jpg
   checked_at: '2026-12-11'
   status: 已核对源站著录
@@ -60,11 +60,16 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Star_trails_%28starstax%29.jpg/1920px-Star_trails_%28starstax%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/7d/Star_trails_%28starstax%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2014 年 9 月 25 日上传的星轨堆栈照片（starstax），A. Duro／ESO 摄，CC BY 4.0 授权；源站题名即「星轨（starstax）」。
-  原注的读法是「时间成了快门」：把多张夜空叠加成星轨图，延时摄影的极端形态——延时的核心是间隔一致与序列完整，断一帧就是一道闪。星轨堆栈与单张长曝星轨不同：它用几十上百张连续夜空帧叠加，每一帧只记一小段弧线，时间本身成了快门；叠加之后，星星的运行轨迹完整显现；ESO 的这张星轨堆栈正是这类多帧合成的代表作——把整晚的旋转压进一张图。
+note: '一张 2014 年 9 月 25 日上传的星轨堆栈照片（starstax），A. Duro／ESO 摄，CC BY 4.0 授权；源站题名即「星轨（starstax）」。
+
+  原注的读法是「时间成了快门」：把多张夜空叠加成星轨图，延时摄影的极端形态——延时的核心是间隔一致与序列完整，断一帧就是一道闪。星轨堆栈与单张长曝星轨不同：它用几十上百张连续夜空帧叠加，每一帧只记一小段弧线，时间本身成了快门；叠加之后，星星的运行轨迹完整显现；ESO
+  的这张星轨堆栈正是这类多帧合成的代表作——把整晚的旋转压进一张图。
+
   看这张星轨先查序列完整：弧线是否连续无断口——断一帧就是一道闪，间隔一致与序列完整，是延时的两条铁律。
-  星轨弧线连续展开，圆心处的星点最为密集——多帧叠加的成果被直接记录，时间成快门的极端形态在这张画面里可见。
+
+  星轨弧线连续展开，圆心处的星点最为密集——多帧叠加的成果被直接记录，时间成快门的极端形态在这张画面里可见。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

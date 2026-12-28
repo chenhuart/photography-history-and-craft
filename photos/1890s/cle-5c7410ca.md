@@ -38,8 +38,7 @@ license_snapshot:
   raw_license: CC0
   asserted_by: 克利夫兰艺术博物馆
 evidence:
-  claim: c. 1890–1910，India. Ceylon. Colombo. Street Scene, after photo by Dr. Kurt
-    Boeck。
+  claim: c. 1890–1910，India. Ceylon. Colombo. Street Scene, after photo by Dr. Kurt Boeck。
   basis: 馆方开放数据著录（CC0）
   catalog_id: '2019.188'
   reference_url: https://www.clevelandart.org/art/2019.188
@@ -65,12 +64,16 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: a5d4838633702917b8c4d87d0677289aad596d9f6038b82464b5dcfccc38aab0
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1890 至 1910 年的照片：「India. Ceylon. Colombo. Street Scene」——锡兰（今斯里兰卡）科伦坡的街景，依库尔特·博克博士（Dr. Kurt Boeck）的原照制作。记录出自苏黎世 Photoglob 公司，藏克利夫兰艺术博物馆，编号 2019.188，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
-  
+note: '一张约 1890 至 1910 年的照片：「India. Ceylon. Colombo. Street Scene」——锡兰（今斯里兰卡）科伦坡的街景，依库尔特·博克博士（Dr. Kurt Boeck）的原照制作。记录出自苏黎世
+  Photoglob 公司，藏克利夫兰艺术博物馆，编号 2019.188，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
+
+
   Photoglob 的这批「依原照制作」照片，说明原底片出自他人之手——博克博士应是旅居南亚的摄影者，Photoglob 负责把底片转成光刻彩色画片批量发行。科伦坡是印度洋上的港口城市，世纪末的街景里混杂着殖民建筑、本地市井与多元人群，是「港口世界」的典型样本；街道影像也是殖民城市档案的常见品类。
-  
-  看这张照片先找街道的层次：店铺、行人、车辆与临街立面的关系——街景照的价值，在于把一座港口的日常秩序留在照片里；这张图就是科伦坡的一份街头档案。
+
+
+  看这张照片先找街道的层次：店铺、行人、车辆与临街立面的关系——街景照的价值，在于把一座港口的日常秩序留在照片里；这张图就是科伦坡的一份街头档案。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![India. Ceylon. Colombo. Street Scene, after photo by Dr. Kurt Boeck](https://photo19c.chenhua.net/photos/1890s/cle-5c7410ca-a5d48386.jpg)

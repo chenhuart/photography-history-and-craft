@@ -37,9 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T09:25:15'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Gilera assembly line - ca. 1960s | The assembly line of Gilera Giubileo
-    at the Arcore factory, Italy, ca. 1960s. | gilera.com | between 1959 and 1970
-    date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1959-00-00T00:00:00Z/9,P1326,+1970-00-00T00:00:00Z/9
+  description: Gilera assembly line - ca. 1960s | The assembly line of Gilera Giubileo at the Arcore factory, Italy,
+    ca. 1960s. | gilera.com | between 1959 and 1970 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1959-00-00T00:00:00Z/9,P1326,+1970-00-00T00:00:00Z/9
   date_original: '1959'
   source_ref: File:Gilera assembly line - ca. 1960s.jpg
   file_or_record: File:Gilera assembly line - ca. 1960s.jpg
@@ -70,12 +69,17 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 1efd8881f337a6b7582452f7f5534678b15e6ecf1f328f3e86ad7f4d826304bc
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1960 年代的纪实照片：意大利阿科尔（Arcore）的 Gilera 工厂，Gilera Giubileo 摩托车的装配线。记录作者不详（源站未著录），影像经 gilera.com 提供，经维基共享资源开放，公有领域。源站著录的年代区间为 1959 至 1970 年之间。
-  
-  1950 至 60 年代是意大利「经济奇迹」期，摩托车是战后欧洲代步工具革命的主角之一：Gilera 是意大利历史悠久的摩托车品牌，Giubileo 是其经典车型，阿科尔工厂的装配线记录的是战后意大利工业的流水线生产——传送带、工位与成排的车架，是那个年代制造业的图景；Giubileo 的名字取自纪念（giubileo），一款车的命名也是品牌史。
-  
-  看这张照片先看装配线：传送带上的车架、工位上的工人——一条流水线，就是战后意大利工业奇迹的剖面，人与车架的节奏一致，1960 年代的意大利制造就是这样流动起来的，装配线即经济奇迹。
+note: '一张约 1960 年代的纪实照片：意大利阿科尔（Arcore）的 Gilera 工厂，Gilera Giubileo 摩托车的装配线。记录作者不详（源站未著录），影像经 gilera.com 提供，经维基共享资源开放，公有领域。源站著录的年代区间为
+  1959 至 1970 年之间。
+
+
+  1950 至 60 年代是意大利「经济奇迹」期，摩托车是战后欧洲代步工具革命的主角之一：Gilera 是意大利历史悠久的摩托车品牌，Giubileo 是其经典车型，阿科尔工厂的装配线记录的是战后意大利工业的流水线生产——传送带、工位与成排的车架，是那个年代制造业的图景；Giubileo
+  的名字取自纪念（giubileo），一款车的命名也是品牌史。
+
+
+  看这张照片先看装配线：传送带上的车架、工位上的工人——一条流水线，就是战后意大利工业奇迹的剖面，人与车架的节奏一致，1960 年代的意大利制造就是这样流动起来的，装配线即经济奇迹。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Gilera assembly line - ca. 1960s](https://photo20c.chenhua.net/photos/1950s/auto-3c08aea0-1efd8881.jpg)

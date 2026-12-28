@@ -32,20 +32,18 @@ commercial_ok: true
 usage_code: U1
 fetched_at: '2026-11-08T22:13:08'
 upstream: commons
-classification: heuristic，postprocess 已按航天题材校正；region 由 regionfix v1.0 按整词词库校正；provenance
-  v1.0 补齐 rights；reclass v1.0 重判
+classification: heuristic，postprocess 已按航天题材校正；region 由 regionfix v1.0 按整词词库校正；provenance v1.0 补齐 rights；reclass
+  v1.0 重判
 license_snapshot:
   fetched_at: '2026-11-08T22:13:08'
   raw_license: Public domain
   credit: NASA astronaut
-  description: 'Suez Canal, Port Said - ISS 2 | Port Said and the entrance to the
-    Suez Canal . Photographed from the International Space Station. Ship Traffic on
-    the Suez Canal, Egypt This astronaut photograph captures a northbound convoy of
-    cargo ships entering the Mediterranean Sea from the Suez Canal in Egypt (leftmost
-    canal branch at image center). The Suez Canal connects Port Said on the Mediterranean
-    Sea with the port of Suez on the Red Sea, and provides an essentially direct route
-    for transport of goods between Europe and Asia. The Canal is 163 kilometers (approximately
-    100 miles) long, and 300 meters '
+  description: 'Suez Canal, Port Said - ISS 2 | Port Said and the entrance to the Suez Canal . Photographed from
+    the International Space Station. Ship Traffic on the Suez Canal, Egypt This astronaut photograph captures a
+    northbound convoy of cargo ships entering the Mediterranean Sea from the Suez Canal in Egypt (leftmost canal
+    branch at image center). The Suez Canal connects Port Said on the Mediterranean Sea with the port of Suez on
+    the Red Sea, and provides an essentially direct route for transport of goods between Europe and Asia. The Canal
+    is 163 kilometers (approximately 100 miles) long, and 300 meters '
   date_original: '2006'
   source_ref: File:Suez Canal, Port Said - ISS 2.jpg
   file_or_record: File:Suez Canal, Port Said - ISS 2.jpg
@@ -76,11 +74,15 @@ image_century: 21century
 image_repo: 21century
 image_original_sha256: 29b8fec048046430817c052817c35be26352bf8ebb90ed120cae861175aeecab
 image_processing: long-edge-1600-q82
-note: |-
-  一帧 2006 年的航天影像：从国际空间站拍摄的苏伊士运河与塞得港，与同任务另一帧同题，源站著录写明货船船队北行进入地中海，记录署名 NASA 宇航员，公有领域。
+note: '一帧 2006 年的航天影像：从国际空间站拍摄的苏伊士运河与塞得港，与同任务另一帧同题，源站著录写明货船船队北行进入地中海，记录署名 NASA 宇航员，公有领域。
+
   同一航线被反复拍摄，是空间站摄影的工作方式：地球观测有既定目标，同一目标在不同轨道上被多次记录，用于比较变化——船队的位置、云量、航道拥堵程度，都是变量。这帧影像与另一帧同题并存，说明观测不是「拍一张」，而是「持续看」。全球贸易的流量，就是这样被一帧帧地计数。
+
   苏伊士运河是全球贸易的咽喉要道，从轨道上观察船队密度可以间接反映全球航运的景气程度——这种「太空经济学」的观测视角，是空间站地球观测的附加价值。
-  看这帧影像先找船队的间距：船与船的距离，是运河繁忙程度的刻度。
+
+  看这帧影像先找船队的间距：船与船的距离，是运河繁忙程度的刻度。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Suez Canal, Port Said - ISS 2](https://photo21c.chenhua.net/photos/2000s/auto-c4fc0293-29b8fec0.jpg)

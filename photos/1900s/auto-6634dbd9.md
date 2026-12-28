@@ -37,12 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-09T11:34:56'
   raw_license: Public domain
   credit: File URL IIIF manifest Catalog record
-  description: '1900 Home Interior (approximately 1900) - DPLA - b411798b65120bea2d13e211ace78d43
-    | A view of the interior of a home as it appeared around the turn of the century.
-    The dining room in the back of the house has a large table and buffet. The living
-    room is furnished upholstered chairs, rocking chairs and small tables. Terms associated
-    with the photograph are: dwellings | living rooms | dining rooms | File URL IIIF
-    manifest Catalog record | 1900'
+  description: '1900 Home Interior (approximately 1900) - DPLA - b411798b65120bea2d13e211ace78d43 | A view of the
+    interior of a home as it appeared around the turn of the century. The dining room in the back of the house has
+    a large table and buffet. The living room is furnished upholstered chairs, rocking chairs and small tables.
+    Terms associated with the photograph are: dwellings | living rooms | dining rooms | File URL IIIF manifest Catalog
+    record | 1900'
   date_original: '1900'
   source_ref: File:1900 Home Interior (approximately 1900) - DPLA - b411798b65120bea2d13e211ace78d43.jpg
   file_or_record: File:1900 Home Interior (approximately 1900) - DPLA - b411798b65120bea2d13e211ace78d43.jpg
@@ -75,12 +74,15 @@ image_original_sha256: 66d499931befa8d4da03f295d319a5a3bc7a2b2faf7f3509c6e3a2f58
 image_processing: long-edge-1600-q82
 title_original: 1900 Home Interior (approximately 1900
 title_note: 按源站描述补全题名
-note: |-
-  一张约 1900 年的黑白纪实照片：世纪之交一处住宅的室内景，经数字公共图书馆（DPLA）开放，公有领域。源站著录写道：房屋后部的餐厅有一张大餐桌与餐具柜（buffet）；起居室陈设着软垫椅、摇椅与小桌；主题词为住宅、起居室、餐厅。
-  
+note: '一张约 1900 年的黑白纪实照片：世纪之交一处住宅的室内景，经数字公共图书馆（DPLA）开放，公有领域。源站著录写道：房屋后部的餐厅有一张大餐桌与餐具柜（buffet）；起居室陈设着软垫椅、摇椅与小桌；主题词为住宅、起居室、餐厅。
+
+
   世纪之交的美国中产住宅内部，功能分区已经明确：餐厅与起居室分离，餐具柜与摇椅是标准陈设；室内摄影在 1900 年前后成为房产中介、家具商与家庭记录的常见类型——房间被当作商品展示，也被当作生活方式的证据。这张照片的价值在类型：它是一间标准住宅的「样本间」——家具与摆置都是那个年代体面生活的模板，摇椅的位置就是休闲的定义。照片经维基共享资源开放，公有领域。
-  
-  看这张照片先找餐具柜与摇椅：世纪之交美国家居的体面，就摆在这两件家具的位置上。
+
+
+  看这张照片先找餐具柜与摇椅：世纪之交美国家居的体面，就摆在这两件家具的位置上。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![1900 Home Interior (approximately 1900) - DPLA - b411798b65120bea2d13e211ace78d43](https://photo20c.chenhua.net/photos/1900s/auto-6634dbd9-66d49993.jpg)

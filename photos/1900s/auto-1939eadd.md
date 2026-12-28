@@ -37,11 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T11:31:36'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Boat Train at Fall River Wharf station, circa 1900 | The northbound
-    Boat Train at Fall River Wharf station in the early morning, about to leave for
-    Boston | Fifty photographic views of the steamers of the Fall River Line; their
-    terminals and their route through East River, Long Island Sound, and Narragansett
-    Bay. From recent photographs , published 1900 | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Boat Train at Fall River Wharf station, circa 1900 | The northbound Boat Train at Fall River Wharf
+    station in the early morning, about to leave for Boston | Fifty photographic views of the steamers of the Fall
+    River Line; their terminals and their route through East River, Long Island Sound, and Narragansett Bay. From
+    recent photographs , published 1900 | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1900'
   source_ref: File:Boat Train at Fall River Wharf station, circa 1900.jpg
   file_or_record: File:Boat Train at Fall River Wharf station, circa 1900.jpg
@@ -72,12 +71,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 940c69b9001742496793f6210b2fb18bc9eabac9989331ac9c05107d927b56ea
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1900 年的纪实照片：清晨的福尔里弗码头车站（Fall River Wharf station），北行的「船火车」（Boat Train）即将出发驶往波士顿。记录未著录拍摄者，经维基共享资源开放，公有领域。
-  
+note: '一张约 1900 年的纪实照片：清晨的福尔里弗码头车站（Fall River Wharf station），北行的「船火车」（Boat Train）即将出发驶往波士顿。记录未著录拍摄者，经维基共享资源开放，公有领域。
+
+
   源站著录交代了它的出处：这张照片收入一套约五十幅的福尔里弗线（Fall River Line）汽船专辑，配文出版于 1900 年，整套影像记录该航线在东河、长岛海峡与内格巴内特湾的航程与终点站。「船火车」是铁路与夜航渡轮的衔接设计：火车整列推到码头、车厢直接搭上渡船，旅客与行李不必下车即可完成跨水转移——纽约与波士顿之间夜发朝至的航线，靠的就是这种铁水联运。照片拍下的正是衔接的瞬间：列车在码头待渡，清晨的光线里城市还没醒来。
-  
-  看这张照片先找铁轨延伸进码头的细节，再看车站站房与汽船的位置关系——一种已经消失的通勤方式，凝固在这一帧里。
+
+
+  看这张照片先找铁轨延伸进码头的细节，再看车站站房与汽船的位置关系——一种已经消失的通勤方式，凝固在这一帧里。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Boat Train at Fall River Wharf station](https://photo20c.chenhua.net/photos/1900s/auto-1939eadd-940c69b9.jpg)

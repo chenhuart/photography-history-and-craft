@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "The Upper Himmalayahs. View Near China Mountains. Deoders in the Foreground"
-title_original: "The Upper Himmalayahs. View Near China Mountains. Deoders in the Foreg"
+title: The Upper Himmalayahs. View Near China Mountains. Deoders in the Foreground
+title_original: The Upper Himmalayahs. View Near China Mountains. Deoders in the Foreg
 title_note: 按源站题名补全
 year: 1863
 date_label: 1863–70
@@ -40,8 +40,7 @@ license_snapshot:
   raw_license: CC0
   asserted_by: 克利夫兰艺术博物馆
 evidence:
-  claim: 1863–70，The Upper Himmalayahs. View Near China Mountains. Deoders in the
-    Foreg。
+  claim: 1863–70，The Upper Himmalayahs. View Near China Mountains. Deoders in the Foreg。
   basis: 馆方开放数据著录（CC0）
   catalog_id: 2024.5.21
   reference_url: https://www.clevelandart.org/art/2024.5.21
@@ -67,11 +66,16 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: ab677e80f010aada17ed58f3f602cd02288ac1207d9a6770539e3445fb454e06
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1863–70 年间的照片：《上喜马拉雅：中国山（China Mountains）附近景观，前景为冷杉》。记录署名塞缪尔·博恩（Samuel Bourne，1834–1912），藏克利夫兰艺术博物馆（编号 2024.5.21），CC0 开放。源站未附著录描述，画面以题名为准。馆藏地域字段标「中国」，当为题名「China Mountains」自动归类所致，图像实际为喜马拉雅山景——此处以画面语境为准。
+note: '一张 1863–70 年间的照片：《上喜马拉雅：中国山（China Mountains）附近景观，前景为冷杉》。记录署名塞缪尔·博恩（Samuel Bourne，1834–1912），藏克利夫兰艺术博物馆（编号
+  2024.5.21），CC0 开放。源站未附著录描述，画面以题名为准。馆藏地域字段标「中国」，当为题名「China Mountains」自动归类所致，图像实际为喜马拉雅山景——此处以画面语境为准。
+
   博恩的喜马拉雅行摄在 1863–70 年间覆盖旁遮普与喜马拉雅山麓，「前景冷杉」（Deodar，喜马拉雅雪松）是他山景的常用近景元素：树为框、山为底，制造纵深。这批照片是喜马拉雅摄影的早期档案，影像先于地图细节进入公众视野。
+
   看这张照片先找前景树与远山的比例：雪松的挺拔与山势的雄浑互相成就——博恩的山景构图说明，1860 年代的「发现」既靠脚力也靠取景框。
-  补充：画面为中国山附近景观，前景冷杉与山景构成主体；观看时先找冷杉的位置，再看山势的走向。
+
+  补充：画面为中国山附近景观，前景冷杉与山景构成主体；观看时先找冷杉的位置，再看山势的走向。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![The Upper Himmalayahs. View Near China Mountains. Deoders in the Foreg](https://photo19c.chenhua.net/photos/1860s/cle-46ccd36c-ab677e80.jpg)

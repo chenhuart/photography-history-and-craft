@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Top of the Wall from Anting Gate, Pekin, taken possession by English and French Troops, October 21"
-title_original: "Top of the Wall from Anting Gate, Pekin, taken possession by English a"
+title: Top of the Wall from Anting Gate, Pekin, taken possession by English and French Troops, October 21
+title_original: Top of the Wall from Anting Gate, Pekin, taken possession by English a
 title_note: 按源站题名补全
 year: 1860
 date_label: '1860'
@@ -40,8 +40,7 @@ license_snapshot:
   raw_license: CC0
   asserted_by: 克利夫兰艺术博物馆
 evidence:
-  claim: 1860，Top of the Wall from Anting Gate, Pekin, taken possession by English
-    a。
+  claim: 1860，Top of the Wall from Anting Gate, Pekin, taken possession by English a。
   basis: 馆方开放数据著录（CC0）
   catalog_id: '2026.59'
   reference_url: https://www.clevelandart.org/art/2026.59
@@ -67,12 +66,16 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 1447f387a9d5440c55f6879543a177b43e34387f24e00345512445d6b98adbfc
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1860 年的纪实照片：北京安定门城墙顶部，英法军队于 10 月 21 日占领后的场景。记录署名意大利出生的英国摄影家 Felice A. Beato（1832–1909），现藏克利夫兰艺术博物馆（编号 2026.59），以 CC0 开放。
-  
+note: '一张 1860 年的纪实照片：北京安定门城墙顶部，英法军队于 10 月 21 日占领后的场景。记录署名意大利出生的英国摄影家 Felice A. Beato（1832–1909），现藏克利夫兰艺术博物馆（编号
+  2026.59），以 CC0 开放。
+
+
   Beato 是第二次鸦片战争期间最重要的战地摄影家：他随英法联军拍摄了从大沽到北京的全过程，是现存最早的战争纪实影像之一。1860 年 10 月，联军占领北京，安定门是城北要冲，1860 年 10 月联军由此进入北京——这张照片记录的是城墙与驻军的现场，题名中的日期即拍摄日期。这类照片的价值在于「目击」：摄影术让战争第一次可以被如此直接地保存；照片里的沉默，比文字更具体。
-  
-  看这张照片先找城墙的构造：砖石、垛口与门的形制；再看墙头的人与旗帜——占领的记录，往往藏在这些细节里。
+
+
+  看这张照片先找城墙的构造：砖石、垛口与门的形制；再看墙头的人与旗帜——占领的记录，往往藏在这些细节里。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Top of the Wall from Anting Gate, Pekin, taken possession by English a](https://photo19c.chenhua.net/photos/1860s/cle-fb1963e9-1447f387.jpg)

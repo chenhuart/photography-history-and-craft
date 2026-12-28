@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: Iss071e490546 (July 31, 2024) --- The Aurora Australis silhouettes the Soyuz
-  MS-25 crew ship in this photograph from the International Space
+title: Iss071e490546 (July 31, 2024) --- The Aurora Australis silhouettes the Soyuz MS-25 crew ship in this photograph
+  from the International Space
 year: 2024
 date_label: '2024'
 era: 21世纪
@@ -38,27 +38,25 @@ license_snapshot:
   fetched_at: '2026-11-09T09:36:12'
   raw_license: Public domain
   credit: NASA Johnson Space Center
-  description: Iss071e490546 (July 31, 2024) --- The Aurora Australis silhouettes
-    the Soyuz MS-25 crew ship in this photograph from the International Space Station
-    as it soared 272 miles above the Indian Ocean halfway between Austral | iss071e490546
-    (July 31, 2024) --- The Aurora Australis silhouettes the Soyuz MS-25 crew ship
-    in this photograph from the International Space Station as it soared 272 miles
-    above the Indian Ocean halfway between Australia and Antarctica. | This image
-    or video was catalogued by Lyndon B. Johnson Space Center of the United States
-    National Aeronautics and Space Administration (NAS
+  description: Iss071e490546 (July 31, 2024) --- The Aurora Australis silhouettes the Soyuz MS-25 crew ship in this
+    photograph from the International Space Station as it soared 272 miles above the Indian Ocean halfway between
+    Austral | iss071e490546 (July 31, 2024) --- The Aurora Australis silhouettes the Soyuz MS-25 crew ship in this
+    photograph from the International Space Station as it soared 272 miles above the Indian Ocean halfway between
+    Australia and Antarctica. | This image or video was catalogued by Lyndon B. Johnson Space Center of the United
+    States National Aeronautics and Space Administration (NAS
   date_original: '2024'
-  source_ref: File:Iss071e490546 (July 31, 2024) --- The Aurora Australis silhouettes
-    the Soyuz MS-25 crew ship in this photograph from the International Space Station
-    as it soared 272 miles above the Indian Ocean halfway between Austral.jpg
-  file_or_record: File:Iss071e490546 (July 31, 2024) --- The Aurora Australis silhouettes
-    the Soyuz MS-25 crew ship in this photograph from the International Space Station
-    as it soared 272 miles above the Indian Ocean halfway between Austral.jpg
+  source_ref: File:Iss071e490546 (July 31, 2024) --- The Aurora Australis silhouettes the Soyuz MS-25 crew ship
+    in this photograph from the International Space Station as it soared 272 miles above the Indian Ocean halfway
+    between Austral.jpg
+  file_or_record: File:Iss071e490546 (July 31, 2024) --- The Aurora Australis silhouettes the Soyuz MS-25 crew ship
+    in this photograph from the International Space Station as it soared 272 miles above the Indian Ocean halfway
+    between Austral.jpg
 evidence:
   claim: 2024 《Iss071e490546 (July 31, 2024) --- The 》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Iss071e490546 (July 31, 2024) --- The Aurora Australis silhouettes
-    the Soyuz MS-25 crew ship in this photograph from the International Space Station
-    as it soared 272 miles above the Indian Ocean halfway between Austral.jpg
+  catalog_id: File:Iss071e490546 (July 31, 2024) --- The Aurora Australis silhouettes the Soyuz MS-25 crew ship
+    in this photograph from the International Space Station as it soared 272 miles above the Indian Ocean halfway
+    between Austral.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Iss071e490546_(July_31,_2024)_---_The_Aurora_Australis_silhouettes_the_Soyuz_MS-25_crew_ship_in_this_photograph_from_the_International_Space_Station_as_it_soared_272_miles_above_the_Indian_Ocean_halfway_between_Austral.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -84,11 +82,15 @@ image_original_sha256: 84915b0d672d2381a3d3ce7af5e1b04bc515fa57f015ca1b815f6c0d4
 image_processing: long-edge-1600-q82
 title_original: 'Iss071e490546 (July 31, 2024) --- The '
 title_note: 按源站描述补全题名
-note: |-
-  一帧 2024 年 7 月的航天影像：国际空间站上的南半球极光把联盟 MS-25 号载人飞船衬成剪影，空间站飞越印度洋上空 437 公里处，编号 iss071e490546，记录署名 NASA 约翰逊航天中心，公有领域。与同任务的加拿大臂剪影版同属一次观测。
+note: '一帧 2024 年 7 月的航天影像：国际空间站上的南半球极光把联盟 MS-25 号载人飞船衬成剪影，空间站飞越印度洋上空 437 公里处，编号 iss071e490546，记录署名 NASA 约翰逊航天中心，公有领域。与同任务的加拿大臂剪影版同属一次观测。
+
   联盟 MS-25 是执行空间站轮换任务的载人飞船，这帧影像拍的是它停靠在空间站时的剪影——极光在背景，飞船在前景，人类往返天地的「交通工具」第一次以剪影形式进入极光。空间站摄影的「剪影传统」由此延续：机械臂、飞船、太阳翼，都是被拍过的剪影主角。
+
   空间站飞越印度洋上空的南半球极光观测，与北半球的极光观测形成互补——同一时间、不同半球，两种极光形态被同一套观测体系记录。
-  看这帧影像先找飞船的返回舱与轨道舱轮廓：三个舱室的剪影，是「联盟」六十年不变的形状。
+
+  看这帧影像先找飞船的返回舱与轨道舱轮廓：三个舱室的剪影，是「联盟」六十年不变的形状。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Iss071e490546 (July 31, 2024) --- The Aurora Australis silhouettes the Soyuz MS-25 crew ship in this photograph from the International Space](https://photo21c.chenhua.net/photos/2020s/auto-e55c2b70-84915b0d.jpg)

@@ -39,12 +39,12 @@ license_snapshot:
   credit: Own work
   description: The west front of Bristol Cathedral
   date_original: 2011-04-26
-  source_ref: 'File:West front of Bristol Cathedral tilted up view.jpg'
-  file_or_record: 'File:West front of Bristol Cathedral tilted up view.jpg'
+  source_ref: File:West front of Bristol Cathedral tilted up view.jpg
+  file_or_record: File:West front of Bristol Cathedral tilted up view.jpg
 evidence:
   claim: 2011 布里斯托大教堂西立面 shift
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:West front of Bristol Cathedral tilted up view.jpg'
+  catalog_id: File:West front of Bristol Cathedral tilted up view.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:West_front_of_Bristol_Cathedral_tilted_up_view.jpg
   checked_at: '2026-12-10'
   status: 已核对源站著录
@@ -60,11 +60,16 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/West_front_of_Bristol_Cathedral_tilted_up_view.jpg/1920px-West_front_of_Bristol_Cathedral_tilted_up_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/3/37/West_front_of_Bristol_Cathedral_tilted_up_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2011 年 4 月 26 日拍摄的英国建筑照片：布里斯托大教堂西立面，用 upward shift 拍摄——NotFromUtrecht 摄，CC BY-SA 3.0 授权；源站题名即「布里斯托大教堂西立面，上仰视角」。
-  原注的读法是「拍竖立面而垂直线不收敛」：大教堂西立面是高耸的竖立面，普通机位仰拍必然让竖线收敛；用移轴的 upward shift 拍，相机保持水平、镜片上移，垂直线在画面里依然平行。这正是移轴镜头在建筑摄影里的标准用途：shift 控制透视、tilt 控制焦平面——建筑摄影用 upward shift 把垂直线拉直，微距用 tilt 做沙姆定律景深。
+note: '一张 2011 年 4 月 26 日拍摄的英国建筑照片：布里斯托大教堂西立面，用 upward shift 拍摄——NotFromUtrecht 摄，CC BY-SA 3.0 授权；源站题名即「布里斯托大教堂西立面，上仰视角」。
+
+  原注的读法是「拍竖立面而垂直线不收敛」：大教堂西立面是高耸的竖立面，普通机位仰拍必然让竖线收敛；用移轴的 upward shift 拍，相机保持水平、镜片上移，垂直线在画面里依然平行。这正是移轴镜头在建筑摄影里的标准用途：shift
+  控制透视、tilt 控制焦平面——建筑摄影用 upward shift 把垂直线拉直，微距用 tilt 做沙姆定律景深。
+
   看这张立面先查竖线：哥特式立面的垂直线是否彼此平行——平行，就是 shift 在工作；收敛，就是普通镜头的必然。
-  哥特式立面的竖向线条在画面里彼此平行——upward shift 的工作成果被直接记录，建筑摄影的标准用途有了实物样本。
+
+  哥特式立面的竖向线条在画面里彼此平行——upward shift 的工作成果被直接记录，建筑摄影的标准用途有了实物样本。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

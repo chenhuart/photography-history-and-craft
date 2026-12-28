@@ -37,13 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-08T21:26:38'
   raw_license: Public domain
   credit: Navy Medicine
-  description: Treating an Influenza patient at Navl Hospital New Orleans, 1918 |
-    U.S. Naval Hospital, New Orleans, LA. Treating an influenza patient, 1918. [World
-    War I] | https://www.flickr.com/photos/navymedicine/52475365504/ | 1918
+  description: Treating an Influenza patient at Navl Hospital New Orleans, 1918 | U.S. Naval Hospital, New Orleans,
+    LA. Treating an influenza patient, 1918. [World War I] | https://www.flickr.com/photos/navymedicine/52475365504/
+    | 1918
   date_original: '1918'
   source_ref: File:Treating an Influenza patient at Navl Hospital New Orleans, 1918.jpg
-  file_or_record: File:Treating an Influenza patient at Navl Hospital New Orleans,
-    1918.jpg
+  file_or_record: File:Treating an Influenza patient at Navl Hospital New Orleans, 1918.jpg
 evidence:
   claim: 1918 年新奥尔良海军医院治疗流感患者，Commons 文件页著录
   basis: Wikimedia Commons 文件页著录（题名含地点、年份与场景）
@@ -71,8 +70,9 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: a298c76a3ca81a54a145ac94717e42275c85c62daaab881cfe78cb02dc22fa6d
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1918 年拍摄的纪实照片：新奥尔良海军医院的一间流感病房，一名患者正在接受治疗。作者为美国海军医务部门，来源为维基共享资源，公有领域。1918 年春，第一次世界大战仍在进行，流感大流行在美国军事营地与港口城市同时暴发，新奥尔良作为海军重镇成为重灾区之一；这张照片由海军医务系统拍摄，记录的是病房中的一次日常照护。那场大流行后来被写成几百万人的数字，可镜头里只剩一张床、一个俯身照顾患者的人，和一块不知是谁挂起的布帘。这类照片多为银盐印相或玻璃干版拍摄，画面朴素、没有布置，是当时医院记录的常见形态。维基共享资源上的这张照片属于公有领域，可以自由下载与再利用。看这张照片先观察画面中床与人物的位置关系，再找布帘、墙面等环境细节——那是当时医院的标准配置，也是历史最沉的部分藏身的地方。
+note: 一张 1918 年拍摄的纪实照片：新奥尔良海军医院的一间流感病房，一名患者正在接受治疗。作者为美国海军医务部门，来源为维基共享资源，公有领域。1918 年春，第一次世界大战仍在进行，流感大流行在美国军事营地与港口城市同时暴发，新奥尔良作为海军重镇成为重灾区之一；这张照片由海军医务系统拍摄，记录的是病房中的一次日常照护。那场大流行后来被写成几百万人的数字，可镜头里只剩一张床、一个俯身照顾患者的人，和一块不知是谁挂起的布帘。这类照片多为银盐印相或玻璃干版拍摄，画面朴素、没有布置，是当时医院记录的常见形态。维基共享资源上的这张照片属于公有领域，可以自由下载与再利用。看这张照片先观察画面中床与人物的位置关系，再找布帘、墙面等环境细节——那是当时医院的标准配置，也是历史最沉的部分藏身的地方。
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![1918 年，一间流感病房](https://photo20c.chenhua.net/photos/1910s/1918-influenza-ward-a298c76a.jpg)

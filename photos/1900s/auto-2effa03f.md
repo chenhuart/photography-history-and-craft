@@ -32,17 +32,15 @@ commercial_ok: true
 usage_code: U1
 fetched_at: '2026-11-08T22:11:54'
 upstream: commons
-classification: heuristic（按检索词与题名推断，可校正）；region 由 regionfix v1.0 按整词词库校正；provenance
-  v1.0 补齐 rights
+classification: heuristic（按检索词与题名推断，可校正）；region 由 regionfix v1.0 按整词词库校正；provenance v1.0 补齐 rights
 license_snapshot:
   fetched_at: '2026-11-08T22:11:54'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Victoria Terminus, Bombay (c. 1900) | Hand captioned "Bombay G.I.P
-    Ry Station" This is one of a selection of lantern slides dating I estimate to
-    c. 1900. The set appears to be a personal collection, with items connected to
-    Northern Ireland, missionary work, the YMCA, and India | Bombay GIP Railway Station
-    (Chatrapati Shivaji Terminus, Mumbai), c. 1900 | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Victoria Terminus, Bombay (c. 1900) | Hand captioned "Bombay G.I.P Ry Station" This is one of a selection
+    of lantern slides dating I estimate to c. 1900. The set appears to be a personal collection, with items connected
+    to Northern Ireland, missionary work, the YMCA, and India | Bombay GIP Railway Station (Chatrapati Shivaji Terminus,
+    Mumbai), c. 1900 | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1900'
   source_ref: File:Victoria Terminus, Bombay (c. 1900).jpg
   file_or_record: File:Victoria Terminus, Bombay (c. 1900).jpg
@@ -73,12 +71,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: da2fb0e46cafe7e361ada21e376c7d56412a66ddb3b59e6a946c5b32b6a2901b
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1900 年的幻灯片影像：印度孟买的维多利亚终点站（Victoria Terminus，即今贾特拉帕蒂·希瓦吉终点站，Chatrapati Shivaji Terminus）。记录未著录拍摄者，源站注明这是个人收藏的幻灯片组照之一，同组还有北爱尔兰、传教工作与基督教青年会（YMCA）相关的条目；手写在幻灯片上的题注是「Bombay G.I.P Ry Station」（孟买孟买—品得—希瓦吉铁路车站）。经维基共享资源开放，公有领域。
-  
+note: '一张约 1900 年的幻灯片影像：印度孟买的维多利亚终点站（Victoria Terminus，即今贾特拉帕蒂·希瓦吉终点站，Chatrapati Shivaji Terminus）。记录未著录拍摄者，源站注明这是个人收藏的幻灯片组照之一，同组还有北爱尔兰、传教工作与基督教青年会（YMCA）相关的条目；手写在幻灯片上的题注是「Bombay
+  G.I.P Ry Station」（孟买孟买—品得—希瓦吉铁路车站）。经维基共享资源开放，公有领域。
+
+
   这座车站 1888 年落成，是维多利亚哥特式与印度本土装饰混合的杰作，如今是世界文化遗产。幻灯片（lantern slide）是世纪之交家庭与社团观图的媒介：用幻灯机把图像投上墙，配口述讲解——旅行归来者的「环游世界」就是这样完成的。这张幻灯片因此不只是车站影像，也是一段私人收藏史：某个收藏者把孟买车站与宗教、青年会记忆收在同一盒片子里。
-  
-  看这张照片先读车站立面的尖拱与穹顶——哥特骨架上开着印度的花纹；再想幻灯片的年代：1900 年前后的客厅里，孟买是这样被看见的。
+
+
+  看这张照片先读车站立面的尖拱与穹顶——哥特骨架上开着印度的花纹；再想幻灯片的年代：1900 年前后的客厅里，孟买是这样被看见的。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Victoria Terminus, Bombay (c. 1900)](https://photo20c.chenhua.net/photos/1900s/auto-2effa03f-da2fb0e4.jpg)

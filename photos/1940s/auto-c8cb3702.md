@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Stanley Kubrick - Steelworker with molten steel cph.3d02358"
-title_original: "Stanley Kubrick - Steelworker with mol"
+title: Stanley Kubrick - Steelworker with molten steel cph.3d02358
+title_original: Stanley Kubrick - Steelworker with mol
 title_note: 按源站题名补全
 year: 1949
 date_label: '1949'
@@ -39,12 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T09:25:03'
   raw_license: Public domain
   credit: Stanley Kubrick
-  description: Stanley Kubrick - Steelworker with molten steel cph.3d02358 | Steel
-    worker in mill as molten steel spills from vat, in Chicago, Illinois | This image
-    is available from the United States Library of Congress 's Prints and Photographs
-    division under the digital ID cph.3d02358 . This tag does not indicate the copyright
-    status of the attached work. A normal copyright tag is still required. See Commons:Licensing
-    . | 1949
+  description: Stanley Kubrick - Steelworker with molten steel cph.3d02358 | Steel worker in mill as molten steel
+    spills from vat, in Chicago, Illinois | This image is available from the United States Library of Congress 's
+    Prints and Photographs division under the digital ID cph.3d02358 . This tag does not indicate the copyright
+    status of the attached work. A normal copyright tag is still required. See Commons:Licensing . | 1949
   date_original: '1949'
   source_ref: File:Stanley Kubrick - Steelworker with molten steel cph.3d02358.jpg
   file_or_record: File:Stanley Kubrick - Steelworker with molten steel cph.3d02358.jpg
@@ -75,12 +73,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 10330c1a04ddc38a382657d66cb5f387c70fd57f44b735205afd1e775d2dae94
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1949 年的纪实照片：芝加哥钢厂里，钢水从炼钢炉倾泻而出，工人在旁作业。记录署名斯坦利·库布里克（Stanley Kubrick），影像由美国国会图书馆版画与摄影部藏（数字编号 cph.3d02358），经维基共享资源开放，公有领域。
-  
+note: '一张 1949 年的纪实照片：芝加哥钢厂里，钢水从炼钢炉倾泻而出，工人在旁作业。记录署名斯坦利·库布里克（Stanley Kubrick），影像由美国国会图书馆版画与摄影部藏（数字编号 cph.3d02358），经维基共享资源开放，公有领域。
+
+
   1949 年的库布里克是《LOOK》杂志的年轻摄影记者，这张钢水照与相邻编号的作品属同一组芝加哥工业拍摄：钢水从炉中流出，是钢铁厂最壮观也最危险的瞬间，高温照亮整个厂房。库布里克的工业摄影系列记录了战后美国工业的力量与劳动强度——钢水的亮度就是时代的光。
-  
-  看这张照片先看钢水的流向与工人位置：炉口倾泻的钢流到哪里、人在多近处操作——工业的力量与人的位置，同在一帧——钢水的白光照亮了厂房，也照亮了劳动的日常——火与汗同框——钢水的白光就是战后的工业照明。
+
+
+  看这张照片先看钢水的流向与工人位置：炉口倾泻的钢流到哪里、人在多近处操作——工业的力量与人的位置，同在一帧——钢水的白光照亮了厂房，也照亮了劳动的日常——火与汗同框——钢水的白光就是战后的工业照明。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Stanley Kubrick - Steelworker with mol](https://photo20c.chenhua.net/photos/1940s/auto-c8cb3702-10330c1a.jpg)

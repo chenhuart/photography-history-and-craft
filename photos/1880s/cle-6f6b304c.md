@@ -38,8 +38,7 @@ license_snapshot:
   raw_license: CC0
   asserted_by: 克利夫兰艺术博物馆
 evidence:
-  claim: c. 1880s，Femmes musulmanes Syriennes à Beyrouth, Costume de Ville (Man on
-    a Don。
+  claim: c. 1880s，Femmes musulmanes Syriennes à Beyrouth, Costume de Ville (Man on a Don。
   basis: 馆方开放数据著录（CC0）
   catalog_id: 2021.208.a
   reference_url: https://www.clevelandart.org/art/2021.208.a
@@ -65,13 +64,15 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 799ffa3be0901d2024c07ff64dadc21a55a907e0d3cfb2a697e07672a5c7b756
 image_processing: long-edge-1600-q82
-title_original: Femmes musulmanes Syriennes à Beyrouth, Costume de Ville (Man on a
-  Don…
+title_original: Femmes musulmanes Syriennes à Beyrouth, Costume de Ville (Man on a Don…
 title_note: 按 Cleveland 对象页补全
-note: |-
-  一张约 1880 年代的照片「Femmes musulmanes Syriennes à Beyrouth, Costume de Ville (Man on a Donkey)」：贝鲁特（Beyrouth）的叙利亚穆斯林女性，着城市服装，画面另有骑驴的男子。记录署名 Félix Bonfils（1831–1885），法国摄影家，与家族在贝鲁特经营摄影工作室，大量出版「东方风土」影像；现藏克利夫兰艺术博物馆（编号 2021.208.a），CC0 开放。
-  
-  19 世纪后期的贝鲁特是法国在东地中海的文化枢纽，Bonfils 工作室的「服饰」系列按族群与职业编排，面向欧洲市场发行——这些影像是当时「东方学」的图像载体：城市服饰与骑驴并置，正是西方观众想象中的黎凡特日常，被摄者往往按脚本摆姿。看这张照片先看服饰的层次：外袍、头巾与织物的细节，以及骑驴者作为画面配角的安排——一张照片里的「东方」是被编排过的；服饰系列的价值恰在于它记录了当时人如何观看与想象东方。
+note: '一张约 1880 年代的照片「Femmes musulmanes Syriennes à Beyrouth, Costume de Ville (Man on a Donkey)」：贝鲁特（Beyrouth）的叙利亚穆斯林女性，着城市服装，画面另有骑驴的男子。记录署名
+  Félix Bonfils（1831–1885），法国摄影家，与家族在贝鲁特经营摄影工作室，大量出版「东方风土」影像；现藏克利夫兰艺术博物馆（编号 2021.208.a），CC0 开放。
+
+
+  19 世纪后期的贝鲁特是法国在东地中海的文化枢纽，Bonfils 工作室的「服饰」系列按族群与职业编排，面向欧洲市场发行——这些影像是当时「东方学」的图像载体：城市服饰与骑驴并置，正是西方观众想象中的黎凡特日常，被摄者往往按脚本摆姿。看这张照片先看服饰的层次：外袍、头巾与织物的细节，以及骑驴者作为画面配角的安排——一张照片里的「东方」是被编排过的；服饰系列的价值恰在于它记录了当时人如何观看与想象东方。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Femmes musulmanes Syriennes à Beyrouth, Costume de Ville (Man on a Donkey)](https://photo19c.chenhua.net/photos/1880s/cle-6f6b304c-799ffa3b.jpg)

@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna Agra-Taj-Mahal seen from river Gumna"
-title_original: "Gezicht op de Taj Mahal in Agra, gezie"
+title: Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna Agra-Taj-Mahal seen from river Gumna
+title_original: Gezicht op de Taj Mahal in Agra, gezie
 title_note: 按源站题名补全
 year: 1850
 date_label: '1850'
@@ -39,24 +39,22 @@ license_snapshot:
   fetched_at: '2026-11-09T10:00:30'
   raw_license: CC0
   credit: Rijksmuseum
-  description: 'Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna Agra-Taj-Mahal
-    seen from river Gumna (titel op object), RP-F-F02431 | Identificatie Titel(s):
-    Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna. Agra-Taj-Mahal seen from
-    river Gumna (titel op object) Objecttype: foto Objectnummer: RP-F-F02431 Vervaardiging
-    Vervaardiger: fotograaf: anoniem Plaats vervaardiging: onbekend Datering: 1850
-    - 1900 Fysieke kenmerken: albuminedruk Materiaal: papier karton Techniek: albuminedruk
-    Afmetingen: foto: h 221 mm × b 284 mm, blad: h 237 mm × b 318 mm Onderwerp Wat:
-    palace Waar: Taj Mahal Verwerving e'
+  description: 'Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna Agra-Taj-Mahal seen from river Gumna (titel
+    op object), RP-F-F02431 | Identificatie Titel(s): Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna. Agra-Taj-Mahal
+    seen from river Gumna (titel op object) Objecttype: foto Objectnummer: RP-F-F02431 Vervaardiging Vervaardiger:
+    fotograaf: anoniem Plaats vervaardiging: onbekend Datering: 1850 - 1900 Fysieke kenmerken: albuminedruk Materiaal:
+    papier karton Techniek: albuminedruk Afmetingen: foto: h 221 mm × b 284 mm, blad: h 237 mm × b 318 mm Onderwerp
+    Wat: palace Waar: Taj Mahal Verwerving e'
   date_original: '1850'
-  source_ref: File:Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna Agra-Taj-Mahal
-    seen from river Gumna (titel op object), RP-F-F02431.jpg
-  file_or_record: File:Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna Agra-Taj-Mahal
-    seen from river Gumna (titel op object), RP-F-F02431.jpg
+  source_ref: File:Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna Agra-Taj-Mahal seen from river Gumna
+    (titel op object), RP-F-F02431.jpg
+  file_or_record: File:Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna Agra-Taj-Mahal seen from river Gumna
+    (titel op object), RP-F-F02431.jpg
 evidence:
   claim: 1850 《Gezicht op de Taj Mahal in Agra, gezie》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna Agra-Taj-Mahal
-    seen from river Gumna (titel op object), RP-F-F02431.jpg
+  catalog_id: File:Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna Agra-Taj-Mahal seen from river Gumna
+    (titel op object), RP-F-F02431.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Gezicht_op_de_Taj_Mahal_in_Agra,_gezien_vanaf_de_Yamuna_Agra-Taj-Mahal_seen_from_river_Gumna_(titel_op_object),_RP-F-F02431.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -80,12 +78,16 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 64cb587e9a0890cc642d25f43fce1d2de284329c12663cc24e2ea8dcbb332738
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名「Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna」——自亚穆纳河方向眺望的泰姬陵。作者不详，拍摄地点未著录，荷兰国家博物馆藏（编号 RP-F-F02431），经维基共享资源开放，CC0；载体为蛋白印相，纸与卡纸装裱。
-  
+note: '一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名「Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna」——自亚穆纳河方向眺望的泰姬陵。作者不详，拍摄地点未著录，荷兰国家博物馆藏（编号
+  RP-F-F02431），经维基共享资源开放，CC0；载体为蛋白印相，纸与卡纸装裱。
+
+
   从河面看泰姬陵是经典角度之一：白色大理石在河的对岸展开，倒影与天际线构成「水做的框架」。19 世纪中后期，这张照片是游客与旅行摄影师的常见取景点；荷兰国家博物馆的这批印度影像属于英属印度时期档案，作者佚名——每张都是一次「到此一游」的正式记录。
-  
-  看这张照片先找水面与建筑的边界：河面把泰姬陵切开又缝合，倒影让陵墓显得比实际更宽——一张好照片的角度选择，往往比拍摄技术更决定它后来的命运；从河里看泰姬陵，是它成为「世界景观」的第一步。
+
+
+  看这张照片先找水面与建筑的边界：河面把泰姬陵切开又缝合，倒影让陵墓显得比实际更宽——一张好照片的角度选择，往往比拍摄技术更决定它后来的命运；从河里看泰姬陵，是它成为「世界景观」的第一步。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Gezicht op de Taj Mahal in Agra, gezie](https://photo19c.chenhua.net/photos/1850s/auto-bc962c78-64cb587e.jpg)

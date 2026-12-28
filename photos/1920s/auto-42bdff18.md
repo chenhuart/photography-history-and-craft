@@ -37,22 +37,20 @@ license_snapshot:
   fetched_at: '2026-11-09T07:28:31'
   raw_license: Public domain
   credit: Agence de presse Meurisse. Agence photographique (commanditaire)
-  description: 'Le Bourget : expérience de parachute : Mme Carmen Soler et le capitaine
-    Orrlees, inventeur du parachute : [photographie de presse] / Agence Meurisse |
-    Référence bibliographique : Meurisse, 86420 Appartient à l’ensemble documentaire
-    : Pho20Meu Image de presse Couverture : 27 janvier 1921 Langue : français Éditeur
-    : diff. par l''Agence Meurisse (Paris) | Bibliothèque nationale de France | 1921
-    date QS:P571,+1921-00-00T00:00:00Z/9'
+  description: 'Le Bourget : expérience de parachute : Mme Carmen Soler et le capitaine Orrlees, inventeur du parachute
+    : [photographie de presse] / Agence Meurisse | Référence bibliographique : Meurisse, 86420 Appartient à l’ensemble
+    documentaire : Pho20Meu Image de presse Couverture : 27 janvier 1921 Langue : français Éditeur : diff. par l''Agence
+    Meurisse (Paris) | Bibliothèque nationale de France | 1921 date QS:P571,+1921-00-00T00:00:00Z/9'
   date_original: '1921'
-  source_ref: File:Le Bourget - expérience de parachute - Mme Carmen Soler et le capitaine
-    Orrlees, inventeur du parachute - btv1b9038118n.jpg
-  file_or_record: File:Le Bourget - expérience de parachute - Mme Carmen Soler et
-    le capitaine Orrlees, inventeur du parachute - btv1b9038118n.jpg
+  source_ref: File:Le Bourget - expérience de parachute - Mme Carmen Soler et le capitaine Orrlees, inventeur du
+    parachute - btv1b9038118n.jpg
+  file_or_record: File:Le Bourget - expérience de parachute - Mme Carmen Soler et le capitaine Orrlees, inventeur
+    du parachute - btv1b9038118n.jpg
 evidence:
   claim: 1921 《Le Bourget - expérience de parachute -》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Le Bourget - expérience de parachute - Mme Carmen Soler et le capitaine
-    Orrlees, inventeur du parachute - btv1b9038118n.jpg
+  catalog_id: File:Le Bourget - expérience de parachute - Mme Carmen Soler et le capitaine Orrlees, inventeur du
+    parachute - btv1b9038118n.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Le_Bourget_-_exp%C3%A9rience_de_parachute_-_Mme_Carmen_Soler_et_le_capitaine_Orrlees,_inventeur_du_parachute_-_btv1b9038118n.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -76,12 +74,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: bef19a880aae2169083b2d84a3a6bfb4a32a0c5536885514e02373cbd5011f7d
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1921 年 1 月 27 日的新闻照片：法国布尔歇（Le Bourget）的降落伞试验——Carmen Soler 女士与降落伞发明者 Orlée 上尉。记录署名 Meurisse 新闻社，藏法国国家图书馆（编号 Meurisse, 86420），公有领域。
-  
+note: '一张 1921 年 1 月 27 日的新闻照片：法国布尔歇（Le Bourget）的降落伞试验——Carmen Soler 女士与降落伞发明者 Orlée 上尉。记录署名 Meurisse 新闻社，藏法国国家图书馆（编号
+  Meurisse, 86420），公有领域。
+
+
   1920 年代，降落伞从军事装备转向民用与表演用途；布尔歇是法国航空活动中心，这张照片记录了 Soler 女士与发明者的试验场景——女性在早期航空史中常以表演者与试验参与者身份出现，这张照片正是其中的一个案例：航空的早期历史，也是性别突破的历史。
-  
-  来源为法国国家图书馆 Meurisse 影像档案，公有领域。看这张照片先注意试验装备与人物姿态：降落伞的折叠状态与两人的位置关系，说明这是试验前后的准备场景——照片记录的是一次技术验证，也是一次公开表演；注意地面设备与人群，那是试验的公共性。
+
+
+  来源为法国国家图书馆 Meurisse 影像档案，公有领域。看这张照片先注意试验装备与人物姿态：降落伞的折叠状态与两人的位置关系，说明这是试验前后的准备场景——照片记录的是一次技术验证，也是一次公开表演；注意地面设备与人群，那是试验的公共性。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Le Bourget - expérience de parachute -](https://photo20c.chenhua.net/photos/1920s/auto-42bdff18-bef19a88.jpg)

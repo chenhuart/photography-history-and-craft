@@ -37,21 +37,17 @@ license_snapshot:
   fetched_at: '2026-11-09T09:58:37'
   raw_license: Public domain
   credit: NASA / JPL - Caltech / Malin Space Science Systems .
-  description: 'Photograph of Mars by NASA''s Curiosity rover using Mastcam Left -
-    20120809-06 | A photograph of the surface of Mars by NASA rover Curiosity using
-    Mastcam: Left (MAST_LEFT) on Mars solar day 3 (Sol 3; 2012-08-09 05:56:37 UTC).
-    | http://mars.jpl.nasa.gov/msl/multimedia/raw/?rawid=0003ML0000128000I1_DXXX&s=3
-    . | 2012-08-09 05:56:37'
+  description: 'Photograph of Mars by NASA''s Curiosity rover using Mastcam Left - 20120809-06 | A photograph of
+    the surface of Mars by NASA rover Curiosity using Mastcam: Left (MAST_LEFT) on Mars solar day 3 (Sol 3; 2012-08-09
+    05:56:37 UTC). | http://mars.jpl.nasa.gov/msl/multimedia/raw/?rawid=0003ML0000128000I1_DXXX&s=3 . | 2012-08-09
+    05:56:37'
   date_original: '2012'
-  source_ref: File:Photograph of Mars by NASA's Curiosity rover using Mastcam Left
-    - 20120809-06.jpg
-  file_or_record: File:Photograph of Mars by NASA's Curiosity rover using Mastcam
-    Left - 20120809-06.jpg
+  source_ref: File:Photograph of Mars by NASA's Curiosity rover using Mastcam Left - 20120809-06.jpg
+  file_or_record: File:Photograph of Mars by NASA's Curiosity rover using Mastcam Left - 20120809-06.jpg
 evidence:
   claim: 2012 《Photograph of Mars by NASA's Curiosity》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Photograph of Mars by NASA's Curiosity rover using Mastcam Left
-    - 20120809-06.jpg
+  catalog_id: File:Photograph of Mars by NASA's Curiosity rover using Mastcam Left - 20120809-06.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Photograph_of_Mars_by_NASA%27s_Curiosity_rover_using_Mastcam_Left_-_20120809-06.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -75,12 +71,15 @@ image_century: 21century
 image_repo: 21century
 image_original_sha256: f715b31436888c7baf2b8189106e2ddad8d42bd5da1f918424e815a727b933b0
 image_processing: long-edge-1600-q82
-note: |-
-  一帧 2012 年 8 月的火星影像：好奇号火星车以桅杆相机（左）拍摄的火星表面，源站著录记为火星太阳日 3（2012 年 8 月 9 日世界时 5 时 56 分 37 秒），记录署名 NASA/JPL-加州理工/马尔文空间科学系统，公有领域。
-  
+note: '一帧 2012 年 8 月的火星影像：好奇号火星车以桅杆相机（左）拍摄的火星表面，源站著录记为火星太阳日 3（2012 年 8 月 9 日世界时 5 时 56 分 37 秒），记录署名 NASA/JPL-加州理工/马尔文空间科学系统，公有领域。
+
+
   着陆后第三天，火星车已经在「习惯」一个新世界：每天定时开机、环拍、回传数据，把地球时间换算成 Sol（火星太阳日）。这批 Sol 3 影像是换算的第一批成果——从此「一天」不再是 24 小时，而是 24 小时 40 分钟；时间的重新定义，从相机开始：相机拍下的不只是画面，还有「现在」的定义。
-  
-  看这帧影像先找影子的长度：火星的日照角度与地球不同——影子也是行星的参数；影子长短里，藏着一天的长度。影子长短里藏着一天的长度，重新定义时间从相机开始。相机拍下的不只是画面还有现在的定义，Sol 因此诞生。
+
+
+  看这帧影像先找影子的长度：火星的日照角度与地球不同——影子也是行星的参数；影子长短里，藏着一天的长度。影子长短里藏着一天的长度，重新定义时间从相机开始。相机拍下的不只是画面还有现在的定义，Sol 因此诞生。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Photograph of Mars by NASA's Curiosity](https://photo21c.chenhua.net/photos/2010s/auto-72fe0e22-f715b314.jpg)

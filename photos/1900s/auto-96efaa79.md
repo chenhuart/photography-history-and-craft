@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Cleveland City Hall, 1900-Interior, CP00517 - DPLA - e2eea20d2b75114b5251054ec2e06271"
-title_original: "Cleveland City Hall, 1900-Interior, CP"
+title: Cleveland City Hall, 1900-Interior, CP00517 - DPLA - e2eea20d2b75114b5251054ec2e06271
+title_original: Cleveland City Hall, 1900-Interior, CP
 title_note: 按源站题名补全
 year: 1900
 date_label: '1900'
@@ -39,12 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T11:34:51'
   raw_license: Public domain
   credit: File URL IIIF manifest Catalog record
-  description: Cleveland City Hall, 1900-Interior, CP00517 - DPLA - e2eea20d2b75114b5251054ec2e06271
-    | A meeting in the Council chambers. The main floor and the balcony are filled
-    with men in suits looking toward the speaker at the podium. Thick binders sit
-    on the desks of the council members. This was the interior of the Case Building
-    at East 3rd Street and Superior Avenue. | File URL IIIF manifest Catalog record
-    | 1900
+  description: Cleveland City Hall, 1900-Interior, CP00517 - DPLA - e2eea20d2b75114b5251054ec2e06271 | A meeting
+    in the Council chambers. The main floor and the balcony are filled with men in suits looking toward the speaker
+    at the podium. Thick binders sit on the desks of the council members. This was the interior of the Case Building
+    at East 3rd Street and Superior Avenue. | File URL IIIF manifest Catalog record | 1900
   date_original: '1900'
   source_ref: File:Cleveland City Hall, 1900-Interior, CP00517 - DPLA - e2eea20d2b75114b5251054ec2e06271.jpg
   file_or_record: File:Cleveland City Hall, 1900-Interior, CP00517 - DPLA - e2eea20d2b75114b5251054ec2e06271.jpg
@@ -75,14 +73,20 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: dae6c402b7fcf900b2244f70837c97fab891bf3ae9f50711312005bc62f1448f
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1900 年的纪实照片： Cleveland 市政厅内景——市议会会议进行时，出自数字公共图书馆（DPLA）联合目录，编号 CP00517，经维基共享资源开放，公有领域。源站著录描述：主层与楼座坐满穿西装的男士，面向讲台上的发言者；议员的桌上放着厚册子；此时市政厅设在 East 3rd Street 与 Superior Avenue 的 Case Building 内。
-  
-  这张照片记录的是世纪之交美国城市市政的日常场景：议会会议、西装革履的男性议员、讲台与厚册（会议记录与议程），构成民主制度的视觉档案。源站著录特别注明「此时市政厅设在 Case Building」——说明照片拍摄于市政厅迁入新址之前，Case Building 是 Cleveland 市政的临时或早期办公地，这为照片提供了精确的建筑史坐标。
-  
+note: '一张约 1900 年的纪实照片： Cleveland 市政厅内景——市议会会议进行时，出自数字公共图书馆（DPLA）联合目录，编号 CP00517，经维基共享资源开放，公有领域。源站著录描述：主层与楼座坐满穿西装的男士，面向讲台上的发言者；议员的桌上放着厚册子；此时市政厅设在
+  East 3rd Street 与 Superior Avenue 的 Case Building 内。
+
+
+  这张照片记录的是世纪之交美国城市市政的日常场景：议会会议、西装革履的男性议员、讲台与厚册（会议记录与议程），构成民主制度的视觉档案。源站著录特别注明「此时市政厅设在 Case Building」——说明照片拍摄于市政厅迁入新址之前，Case
+  Building 是 Cleveland 市政的临时或早期办公地，这为照片提供了精确的建筑史坐标。
+
+
   DPLA 的收藏来自各地图书馆与档案馆的数字化。公有领域意味着可自由研究。
-  
-  看这张照片先找讲台、楼座与议员桌册子的空间关系，再想「临时市政厅」这个细节——一座城市的权力空间，也有自己的搬家史。
+
+
+  看这张照片先找讲台、楼座与议员桌册子的空间关系，再想「临时市政厅」这个细节——一座城市的权力空间，也有自己的搬家史。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Cleveland City Hall, 1900-Interior, CP](https://photo20c.chenhua.net/photos/1900s/auto-96efaa79-dae6c402.jpg)

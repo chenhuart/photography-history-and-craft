@@ -37,16 +37,13 @@ license_snapshot:
   fetched_at: '2026-11-16T19:16:37'
   raw_license: Public domain
   credit: NASA Image and Video Library
-  description: Through the large window panes of Firing Room 1, KSC launch team members
-    reap the rewards of their work with a glimpse of the space shuttle Discovery soaring
-    into the sky. Discovery was launched for the tenth time at 8:34 a.m. EDT on April
-    24 beginning the five-day STS-31 mission to deploy the Hubble Space Telescope.
-    A ray of morning sunlight highlights the red and white stripes of Old Glory hanging
-    high in the Firing Room. Launch team members overcame a last minute challenge
-    in the STS-31 countdown when software detected a main propulsion system valve
-    was out of position. The situation was quickly corrected and verified by the team
-    from consoles in the Firing Room and the countdown was returned in a matter of
-    minutes.
+  description: Through the large window panes of Firing Room 1, KSC launch team members reap the rewards of their
+    work with a glimpse of the space shuttle Discovery soaring into the sky. Discovery was launched for the tenth
+    time at 8:34 a.m. EDT on April 24 beginning the five-day STS-31 mission to deploy the Hubble Space Telescope.
+    A ray of morning sunlight highlights the red and white stripes of Old Glory hanging high in the Firing Room.
+    Launch team members overcame a last minute challenge in the STS-31 countdown when software detected a main propulsion
+    system valve was out of position. The situation was quickly corrected and verified by the team from consoles
+    in the Firing Room and the countdown was returned in a matter of minutes.
   date_original: Taken on 24 April 1990
   source_ref: File:Windows of Firing Room 1 at KSC during STS-31 launch.jpg
   file_or_record: File:Windows of Firing Room 1 at KSC during STS-31 launch.jpg
@@ -77,11 +74,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: ea025a891435c0343214bfb8abb20d022e6c3d876e456635704910cc541cf42c
 image_processing: long-edge-1600-q82
-note: |-
-  一帧 1990 年 4 月 24 日的航天影像：肯尼迪航天中心 1 号发射控制室的大窗口前，发射团队成员望着「发现号」升空，STS-31 任务，记录署名 NASA，公有领域。源站著录写明：1990 年 4 月 24 日上午 8 时 34 分发现号第十次发射，开启五天的哈勃部署任务；一道晨光突出了悬挂的星条旗红白条纹。
+note: '一帧 1990 年 4 月 24 日的航天影像：肯尼迪航天中心 1 号发射控制室的大窗口前，发射团队成员望着「发现号」升空，STS-31 任务，记录署名 NASA，公有领域。源站著录写明：1990 年 4 月
+  24 日上午 8 时 34 分发现号第十次发射，开启五天的哈勃部署任务；一道晨光突出了悬挂的星条旗红白条纹。
+
   发射控制室是「发射的人」所在的位置：工程师不在发射台，而是在几公里外的控制室里隔窗观看。这帧影像的构图很有意思——窗口框住火箭，晨光框住国旗，人的存在以「背影与侧影」出现。发射从来不是一个人的仪式，是控制室里几十个人的成果外化。
+
   看这帧影像先找窗与旗：室内的人看室外的事，窗外的事由室内的人决定——这层「看与被看」就是任务控制的意义。
-  补充：画面中控制室大窗口框住发射场景，晨光突出悬挂的星条旗条纹；帧出自 NASA 档案。
+
+  补充：画面中控制室大窗口框住发射场景，晨光突出悬挂的星条旗条纹；帧出自 NASA 档案。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Windows of Firing Room 1 at KSC during STS-31 launch](https://photo20c.chenhua.net/photos/1990s/auto-b4b1030a-ea025a89.jpg)

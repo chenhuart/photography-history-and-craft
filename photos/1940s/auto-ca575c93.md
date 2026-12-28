@@ -37,8 +37,7 @@ license_snapshot:
   fetched_at: '2026-11-09T09:59:48'
   raw_license: Public domain
   credit: Unknown author Unknown author or not provided
-  description: Indian cowboys working cattle | U.S. National Archives and Records
-    Administration | 1941 date QS:P571,+1941-00-00T00:00:00Z/9
+  description: Indian cowboys working cattle | U.S. National Archives and Records Administration | 1941 date QS:P571,+1941-00-00T00:00:00Z/9
   date_original: '1941'
   source_ref: File:Indian cowboys working cattle - NARA - 285306.jpg
   file_or_record: File:Indian cowboys working cattle - NARA - 285306.jpg
@@ -69,12 +68,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 3f817e6d49a604a671422ca934ad526b9223d0b7d3b0c8962fd997577b43a68f
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1941 年的纪实照片：美国的「印第安牛仔」（Indian cowboys）放牧牛群。记录作者不详（源站未著录），影像属美国国家档案馆（NARA）藏品，经维基共享资源开放，公有领域。
-  
-  1941 年的美国正处战时动员前夜，西部牧区的牛仔传统仍在延续；「印第安牛仔」的称谓指向美洲原住民背景的牧场工人——在纳瓦霍等保留地与西部 ranch，原住民长期承担牧牛与马术工作，牛仔文化本就是多族群共同塑造的。这批照片出自 NARA 的纪实摄影档案，记录的是美国西部的牧业日常，牛仔传统与原住民劳动交织——战时档案里不只有战场，也有牧场。
-  
-  看这张照片先看放牧场面：骑手、牛群与开阔地——一组 1941 年的牛仔影像，记录的是西部生活方式的延续——马背上的日常，也是战时大后方的一页——1941 年的美国，西部的牧歌还没被战争打断。
+note: '一张 1941 年的纪实照片：美国的「印第安牛仔」（Indian cowboys）放牧牛群。记录作者不详（源站未著录），影像属美国国家档案馆（NARA）藏品，经维基共享资源开放，公有领域。
+
+
+  1941 年的美国正处战时动员前夜，西部牧区的牛仔传统仍在延续；「印第安牛仔」的称谓指向美洲原住民背景的牧场工人——在纳瓦霍等保留地与西部 ranch，原住民长期承担牧牛与马术工作，牛仔文化本就是多族群共同塑造的。这批照片出自
+  NARA 的纪实摄影档案，记录的是美国西部的牧业日常，牛仔传统与原住民劳动交织——战时档案里不只有战场，也有牧场。
+
+
+  看这张照片先看放牧场面：骑手、牛群与开阔地——一组 1941 年的牛仔影像，记录的是西部生活方式的延续——马背上的日常，也是战时大后方的一页——1941 年的美国，西部的牧歌还没被战争打断。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Indian cowboys working cattle - NARA -](https://photo20c.chenhua.net/photos/1940s/auto-ca575c93-3f817e6d.jpg)

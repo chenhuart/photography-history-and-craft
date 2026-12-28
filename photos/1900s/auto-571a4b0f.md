@@ -37,11 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-08T21:57:35'
   raw_license: Public domain
   credit: Walter Curran Mendenhall
-  description: 'San Francisco City Hall 1906-04-20 | San Francisco City Hall ruins
-    on April 20, 1906 — after the April 18 1906 San Francisco Earthquake , California.
-    | U.S. Geological Survey Photographic Library , Mendenhall, W.C. 707 , digital
-    file mwc00707 . Modifications: perspective correction, denoising, sharpening.
-    | Taken on 20 April 1906'
+  description: 'San Francisco City Hall 1906-04-20 | San Francisco City Hall ruins on April 20, 1906 — after the
+    April 18 1906 San Francisco Earthquake , California. | U.S. Geological Survey Photographic Library , Mendenhall,
+    W.C. 707 , digital file mwc00707 . Modifications: perspective correction, denoising, sharpening. | Taken on
+    20 April 1906'
   date_original: '1906'
   source_ref: File:San Francisco City Hall 1906-04-20.jpg
   file_or_record: File:San Francisco City Hall 1906-04-20.jpg
@@ -73,12 +72,16 @@ image_repo: 20century
 image_original_sha256: 1735374c3715b40de705dd133d5ef2aed1aff2ce52422d60d3f7b0f49c84a8bb
 image_processing: long-edge-1600-q82
 topic_note: 人工按题名/画面复核校正
-note: |-
-  一张 1906 年 4 月 20 日的黑白纪实照片：旧金山旧市政厅（San Francisco City Hall）废墟，记录署名 Walter Curran Mendenhall，出自美国地质调查局（USGS）摄影图书馆，编号 Mendenhall, W.C. 707（数字文件 mwc00707），公有领域。源站著录写明：照片摄于 4 月 20 日，即 4 月 18 日旧金山大地震之后；数字文件经过透视校正、降噪与锐化处理。
-  
+note: '一张 1906 年 4 月 20 日的黑白纪实照片：旧金山旧市政厅（San Francisco City Hall）废墟，记录署名 Walter Curran Mendenhall，出自美国地质调查局（USGS）摄影图书馆，编号
+  Mendenhall, W.C. 707（数字文件 mwc00707），公有领域。源站著录写明：照片摄于 4 月 20 日，即 4 月 18 日旧金山大地震之后；数字文件经过透视校正、降噪与锐化处理。
+
+
   1906 年 4 月 18 日的旧金山大地震是美国历史上最严重的自然灾害之一，震后大火焚毁了城市大部分区域；旧市政厅是震中附近少数未及倒塌的地标，其废墟成为灾难记录中最常被引用的图像之一。Mendenhall 是美国地质调查局的摄影师与地震学者，他的底片既是灾害档案，也是地震地质研究的证据。照片经维基共享资源开放，公有领域。
-  
-  看这张照片先找残墙与瓦砾的层次：一场地震加一场大火之后，城市的记忆就压在这几层断壁之间。
+
+
+  看这张照片先找残墙与瓦砾的层次：一场地震加一场大火之后，城市的记忆就压在这几层断壁之间。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![San Francisco City Hall 1906-04-20](https://photo20c.chenhua.net/photos/1900s/auto-571a4b0f-1735374c.jpg)

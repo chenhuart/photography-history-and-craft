@@ -37,10 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T12:05:43'
   raw_license: Public domain
   credit: NASA
-  description: Apollo 11 Crew | The Apollo 11 lunar landing mission crew, pictured
-    from left to right, Neil A. Armstrong, commander; Michael Collins, command module
-    pilot; and Edwin E. Aldrin Jr., lunar module pilot. | NASA Human Space Flight
-    Gallery ( image link ) | 14 April 1969
+  description: Apollo 11 Crew | The Apollo 11 lunar landing mission crew, pictured from left to right, Neil A. Armstrong,
+    commander; Michael Collins, command module pilot; and Edwin E. Aldrin Jr., lunar module pilot. | NASA Human
+    Space Flight Gallery ( image link ) | 14 April 1969
   date_original: '1969'
   source_ref: File:Apollo 11 Crew.jpg
   file_or_record: File:Apollo 11 Crew.jpg
@@ -71,12 +70,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 3eed8f82e006f2accb05cefb0e3f300bbafcff4b516373ae0f94a9defc9e9f65
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1969 年 4 月 14 日的航天影像：阿波罗 11 号登月任务乘组——从左至右为指令长尼尔·A·阿姆斯特朗、指令舱驾驶员迈克尔·柯林斯、登月舱驾驶员埃德温·E·奥尔德林。记录署名 NASA，影像出自 NASA 载人航天画廊（Human Space Flight Gallery），经维基共享资源开放，公有领域。
-  
+note: '一张 1969 年 4 月 14 日的航天影像：阿波罗 11 号登月任务乘组——从左至右为指令长尼尔·A·阿姆斯特朗、指令舱驾驶员迈克尔·柯林斯、登月舱驾驶员埃德温·E·奥尔德林。记录署名 NASA，影像出自
+  NASA 载人航天画廊（Human Space Flight Gallery），经维基共享资源开放，公有领域。
+
+
   阿波罗 11 号的三名乘员分工明确：阿姆斯特朗与奥尔德林执行登月，柯林斯独守指令舱绕月；这张乘组肖像拍摄于任务前，是载人航天史的「出发照」；阿姆斯特朗与奥尔德林完成了登月，柯林斯独自在指令舱绕月，三人后来都进入名人堂。
-  
-  看这张影像先看三人的排布：制服、姓名牌与站位——一张出发前的乘组照，就是登月任务的人力构成表；三人分工在一句从左至右的著录里说得清清楚楚，肖像即任务结构，三人一帧就是任务的全部配置。
+
+
+  看这张影像先看三人的排布：制服、姓名牌与站位——一张出发前的乘组照，就是登月任务的人力构成表；三人分工在一句从左至右的著录里说得清清楚楚，肖像即任务结构，三人一帧就是任务的全部配置。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Apollo 11 Crew](https://photo20c.chenhua.net/photos/1960s/auto-a631cf2e-3eed8f82.jpg)

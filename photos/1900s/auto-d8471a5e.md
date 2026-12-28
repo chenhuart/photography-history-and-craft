@@ -36,12 +36,10 @@ classification: heuristic（按检索词与题名推断，可校正）；provena
 license_snapshot:
   fetched_at: '2026-11-09T07:24:06'
   raw_license: Public domain
-  credit: Melbourne and Metropolitan Board of Works (republished by East Melbourne
-    Historical Society)
-  description: East Melbourne 1900 | Melbourne and Metropolitan Board of Works' detailed
-    plan of East Melbourne published in 1900, covering Jolimont Street, Swan Street,
-    Jolimont Road and the Scotch College Cricket Ground | https://emhs.org.au/catalogue/slvbw0509
-    | 1900
+  credit: Melbourne and Metropolitan Board of Works (republished by East Melbourne Historical Society)
+  description: East Melbourne 1900 | Melbourne and Metropolitan Board of Works' detailed plan of East Melbourne
+    published in 1900, covering Jolimont Street, Swan Street, Jolimont Road and the Scotch College Cricket Ground
+    | https://emhs.org.au/catalogue/slvbw0509 | 1900
   date_original: '1900'
   source_ref: File:East Melbourne 1900.jpg
   file_or_record: File:East Melbourne 1900.jpg
@@ -73,14 +71,20 @@ image_repo: 20century
 image_original_sha256: 0b6f877635dfd416abab120ad79a30f8e40f7603ebbe6c364f98079c95f68a14
 image_processing: long-edge-1600-q82
 image_suppressed: true
-note: |-
-  一帧约 1900 年的照片：墨尔本与都市工程局（Melbourne and Metropolitan Board of Works）1900 年出版的东墨尔本（East Melbourne）详图，覆盖 Jolimont Street、Swan Street、Jolimont Road 与 Scotch College 板球场一带，后由东墨尔本历史学会重刊。记录署名墨尔本与都市工程局，来源维基共享资源，公有领域。
-  
-  严格地说这是一幅地图而非摄影：它以制图的方式记录街区的街道、地块与机构分布。世纪之交的东墨尔本正在从郊区转变为城市街区，工程局的详图正是城市扩张的测绘证据——街道划线、地块编号、公共设施定位。看这幅图先找 Scotch College 板球场：运动场是殖民时期城市的重要公共空间；再看街道网：Jolimont 一带的路网格局至今仍在。
-  
+note: '一帧约 1900 年的照片：墨尔本与都市工程局（Melbourne and Metropolitan Board of Works）1900 年出版的东墨尔本（East Melbourne）详图，覆盖 Jolimont
+  Street、Swan Street、Jolimont Road 与 Scotch College 板球场一带，后由东墨尔本历史学会重刊。记录署名墨尔本与都市工程局，来源维基共享资源，公有领域。
+
+
+  严格地说这是一幅地图而非摄影：它以制图的方式记录街区的街道、地块与机构分布。世纪之交的东墨尔本正在从郊区转变为城市街区，工程局的详图正是城市扩张的测绘证据——街道划线、地块编号、公共设施定位。看这幅图先找 Scotch
+  College 板球场：运动场是殖民时期城市的重要公共空间；再看街道网：Jolimont 一带的路网格局至今仍在。
+
+
   1900 年的墨尔本经历过世纪末的繁荣与 1890 年代大萧条，城市建设的节奏起伏；这张详图保存了当时东墨尔本的空间秩序。经历史学会重刊后以数字形式流传，公有领域开放。
-  
-  看这幅图先找板球场与周边街道：运动场是 1900 年社区生活的锚点；再看地块划分的密度——那是城市从乡村向街区过渡的证据。
+
+
+  看这幅图先找板球场与周边街道：运动场是 1900 年社区生活的锚点；再看地块划分的密度——那是城市从乡村向街区过渡的证据。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![East Melbourne 1900](https://photo20c.chenhua.net/photos/1900s/auto-d8471a5e-0b6f8776.jpg)

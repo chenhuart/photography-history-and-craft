@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-08T22:17:08'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Zushi Tamiyoshi | 図師民嘉（明治十二年明治天皇御下命「人物写真帖」） | 宮内庁三の丸尚蔵館 編『明治十二年明治天皇御下命「人物写真帖」上』宮内庁、2015年
-    | circa 1880 date QS:P,+1880-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Zushi Tamiyoshi | 図師民嘉（明治十二年明治天皇御下命「人物写真帖」） | 宮内庁三の丸尚蔵館 編『明治十二年明治天皇御下命「人物写真帖」上』宮内庁、2015年 | circa
+    1880 date QS:P,+1880-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1880'
   source_ref: File:Zushi Tamiyoshi.jpg
   file_or_record: File:Zushi Tamiyoshi.jpg
@@ -69,14 +69,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 40eb8bb0cb6d33d756163b1aac05cd57e1d3931a89d0f0e6803088f975769051
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1880 年的摄影影像：人物肖像，题名 Zushi Tamiyoshi（図師民嘉），作者不详，东亚；来源维基共享资源，公有领域。
-  
+note: '一张约 1880 年的摄影影像：人物肖像，题名 Zushi Tamiyoshi（図師民嘉），作者不详，东亚；来源维基共享资源，公有领域。
+
+
   源站著录交代了出处：这张照片收入宫内厅三の丸尚藏馆编《明治十二年明治天皇御下命「人物写真帖」上》（2015 年刊）——即明治十二年（1879）奉天皇之命编纂的人物写真集，照片作为该帖的组成部分流通。写真帖是明治前期宫廷与文化界人物影像的系统汇编，每帖收录若干人物肖像，兼具档案与出版性质。
-  
+
+
   1880 年前后，日本肖像摄影已由照相馆工艺支撑，人物照进入官方汇编属于新现象——摄影开始承担「存像」的传统功能。
-  
-  看这张照片先看人物的服饰与姿态——写真帖的肖像讲究端正清晰，衣饰与神情是身份与气质的全部线索。写真帖的肖像讲究正面与清晰，与商业照相馆的影棚传统一脉相承。
+
+
+  看这张照片先看人物的服饰与姿态——写真帖的肖像讲究端正清晰，衣饰与神情是身份与气质的全部线索。写真帖的肖像讲究正面与清晰，与商业照相馆的影棚传统一脉相承。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Zushi Tamiyoshi](https://photo19c.chenhua.net/photos/1880s/auto-2d611cbd-40eb8bb0.jpg)

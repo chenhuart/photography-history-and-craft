@@ -7,7 +7,7 @@ review_status: clean
 title: Frame styles at Alacrity Frame (34945184885).jpg
 title_zh: 画框工坊的框样墙
 year: 2017
-date_label: '2017-05-28 09:57'
+date_label: 2017-05-28 09:57
 era: 21世纪
 kind: 当代
 theme: 技艺
@@ -36,14 +36,15 @@ license_snapshot:
   fetched_at: '2026-12-11T21:40:14'
   raw_license: CC BY-SA 2.0
   credit: Frame styles at Alacrity Frame
-  description: Alacrity Frame Workshop on Lark Street in Albany, New York has many styles, colors, and shapes of frames for your pictures and photos.
-  date_original: '2017-05-28 09:57'
-  source_ref: 'File:Frame styles at Alacrity Frame (34945184885).jpg'
-  file_or_record: 'File:Frame styles at Alacrity Frame (34945184885).jpg'
+  description: Alacrity Frame Workshop on Lark Street in Albany, New York has many styles, colors, and shapes of
+    frames for your pictures and photos.
+  date_original: 2017-05-28 09:57
+  source_ref: File:Frame styles at Alacrity Frame (34945184885).jpg
+  file_or_record: File:Frame styles at Alacrity Frame (34945184885).jpg
 evidence:
   claim: 2017 画框工坊的框样墙
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:Frame styles at Alacrity Frame (34945184885).jpg'
+  catalog_id: File:Frame styles at Alacrity Frame (34945184885).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Frame_styles_at_Alacrity_Frame_(34945184885).jpg
   checked_at: '2026-12-11'
   status: 已核对源站著录
@@ -59,12 +60,17 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/e/e6/Frame_styles_at_Alacrity_Frame_%2834945184885%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/e6/Frame_styles_at_Alacrity_Frame_%2834945184885%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2017 年 5 月 28 日拍摄于美国纽约州特洛伊的画框工坊照片，Henry Bellagnome 摄，CC BY-SA 2.0 授权；源站题名即「Alacrity Frame 的框样」，原注称奥尔巴尼的画框工坊。
+note: '一张 2017 年 5 月 28 日拍摄于美国纽约州特洛伊的画框工坊照片，Henry Bellagnome 摄，CC BY-SA 2.0 授权；源站题名即「Alacrity Frame 的框样」，原注称奥尔巴尼的画框工坊。
+
   原注把它读成装裱的陈列逻辑：各种样式、颜色与形状的框样摆满工作台——选框像选纸，先看清所有选项再定。画框是作品的最后一层包装：卡纸窗口压住画边，纸面与作品之间留呼吸的空间；不同材质与颜色的框条对应不同作品气质。装裱不是附属品，是作品与观众之间的第一层对话。
+
   框样墙的存在意义，就是把「选框」从凭感觉变成有选项。
+
   框样墙的存在意义，就是把「选框」从凭感觉变成有选项——不同材质与颜色的框条对应不同作品气质；装裱不是附属品，是作品与观众之间的第一层对话。
-  看这面墙先按材质与颜色分区：木质、金属、亮色、哑光各占一片——再看每根框条的断面形状，同一张作品换个框就是换种气质。
+
+  看这面墙先按材质与颜色分区：木质、金属、亮色、哑光各占一片——再看每根框条的断面形状，同一张作品换个框就是换种气质。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

@@ -38,12 +38,12 @@ license_snapshot:
   credit: Own work
   description: Bumble bee feeding on allium flower
   date_original: '2025-09-10 09:14:00'
-  source_ref: 'File:Bumble Bee at the Bloom.jpg'
-  file_or_record: 'File:Bumble Bee at the Bloom.jpg'
+  source_ref: File:Bumble Bee at the Bloom.jpg
+  file_or_record: File:Bumble Bee at the Bloom.jpg
 evidence:
   claim: 2025 花上的熊蜂
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:Bumble Bee at the Bloom.jpg'
+  catalog_id: File:Bumble Bee at the Bloom.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Bumble_Bee_at_the_Bloom.jpg
   checked_at: '2026-12-11'
   status: 已核对源站著录
@@ -59,11 +59,15 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/8/8e/Bumble_Bee_at_the_Bloom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/8e/Bumble_Bee_at_the_Bloom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2025 年 9 月 10 日上午拍摄的生态照片：熊蜂停在一朵花上，Kmarshall512 摄，CC BY 4.0 授权；源站题名即「花上的熊蜂」。
+note: '一张 2025 年 9 月 10 日上午拍摄的生态照片：熊蜂停在一朵花上，Kmarshall512 摄，CC BY 4.0 授权；源站题名即「花上的熊蜂」。
+
   原注的读法是「浅景深的标准样本」：熊蜂停花、背景化开——大光圈浅景深让主体锐利、焦平面之外全部溶解；柔焦是选择不是失败，同一支镜头收小光圈，虚化的花会全部站直。熊蜂停花正是浅景深的标准样本：主体在焦平面上，背景成色块；大光圈浅景深让主体锐利、焦平面之外全部溶解。
+
   熊蜂停花正是浅景深的标准样本：主体在焦平面上，背景成色块；大光圈浅景深让主体锐利、焦平面之外全部溶解——柔焦是选择不是失败。
-  看这张照片先找焦平面：熊蜂的复眼在焦平面上根根分明，花蕊之外全部融化——这条清晰与模糊的分界线，就是光圈写下的。
+
+  看这张照片先找焦平面：熊蜂的复眼在焦平面上根根分明，花蕊之外全部融化——这条清晰与模糊的分界线，就是光圈写下的。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

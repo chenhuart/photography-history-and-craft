@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Watermelon market. Jerusalem. approximately 1900 to 1920. matpc.05613"
-title_original: "Watermelon market. Jerusalem. approxim"
+title: Watermelon market. Jerusalem. approximately 1900 to 1920. matpc.05613
+title_original: Watermelon market. Jerusalem. approxim
 title_note: 按源站题名补全
 year: 1900
 date_label: '1900'
@@ -39,12 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T09:39:03'
   raw_license: Public domain
   credit: American Colony (Jerusalem). Photo Dept., photographer
-  description: Watermelon market. Jerusalem. approximately 1900 to 1920. matpc.05613
-    | Costumes, characters, etc. Watermelon market | This image is available from
-    the United States Library of Congress 's Prints and Photographs division under
-    the digital ID matpc.05613 . This tag does not indicate the copyright status of
-    the attached work. A normal copyright tag is still required. See Commons:Licensing
-    . | circa from 1900 until 1920 date QS:P,+1950-00-00T00:00:00Z/7,P580,+1900-00-00T00:00:00Z/9,P582,+1920-00-00T00:00:00Z/9
+  description: Watermelon market. Jerusalem. approximately 1900 to 1920. matpc.05613 | Costumes, characters, etc.
+    Watermelon market | This image is available from the United States Library of Congress 's Prints and Photographs
+    division under the digital ID matpc.05613 . This tag does not indicate the copyright status of the attached
+    work. A normal copyright tag is still required. See Commons:Licensing . | circa from 1900 until 1920 date QS:P,+1950-00-00T00:00:00Z/7,P580,+1900-00-00T00:00:00Z/9,P582,+1920-00-00T00:00:00Z/9
   date_original: '1900'
   source_ref: File:Watermelon market. Jerusalem. approximately 1900 to 1920. matpc.05613.jpg
   file_or_record: File:Watermelon market. Jerusalem. approximately 1900 to 1920. matpc.05613.jpg
@@ -75,10 +73,14 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: f6a7f2fcfcc6d81d2e1de3b82288ee1ec6cc73d96a4ed2dcf7c8cb73d027db3b
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1900 至 1920 年间的纪实照片：耶路撒冷的西瓜市场。记录出自 American Colony（耶路撒冷）摄影部，美国国会图书馆藏，编号 matpc.05613，公有领域。
-  
-  源站著录把它归入「服饰、人物等」类别，题名「西瓜市场」。American Colony 是 19 世纪末在耶路撒冷建立的宗教社团，其摄影部从 1890 年代起大量拍摄耶路撒冷街景，是圣地影像最重要的收藏之一。市场是城市生活最鲜活的切片：西瓜摊、行人、交易。看这张照片先找摊位与人物的分布，再注意服饰细节——世纪之交耶路撒冷的多元人群（阿拉伯、犹太、欧洲）在同一市场里交汇。American Colony 摄影部由社团成员经营，其照片在 20 世纪初大量出售给游客与出版机构，是耶路撒冷城市形象商业化的开端之一。这批照片的价值在于记录了圣地城市的市井日常。西瓜市场在耶路撒冷的夏季影像里反复出现，因为它是城市季节性的标志。American Colony 的照片后来被大量用于出版物与明信片，圣地影像的商业流通史与这批照片几乎同步。
+note: '一张约 1900 至 1920 年间的纪实照片：耶路撒冷的西瓜市场。记录出自 American Colony（耶路撒冷）摄影部，美国国会图书馆藏，编号 matpc.05613，公有领域。
+
+
+  源站著录把它归入「服饰、人物等」类别，题名「西瓜市场」。American Colony 是 19 世纪末在耶路撒冷建立的宗教社团，其摄影部从 1890 年代起大量拍摄耶路撒冷街景，是圣地影像最重要的收藏之一。市场是城市生活最鲜活的切片：西瓜摊、行人、交易。看这张照片先找摊位与人物的分布，再注意服饰细节——世纪之交耶路撒冷的多元人群（阿拉伯、犹太、欧洲）在同一市场里交汇。American
+  Colony 摄影部由社团成员经营，其照片在 20 世纪初大量出售给游客与出版机构，是耶路撒冷城市形象商业化的开端之一。这批照片的价值在于记录了圣地城市的市井日常。西瓜市场在耶路撒冷的夏季影像里反复出现，因为它是城市季节性的标志。American
+  Colony 的照片后来被大量用于出版物与明信片，圣地影像的商业流通史与这批照片几乎同步。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Watermelon market. Jerusalem. approxim](https://photo20c.chenhua.net/photos/1900s/auto-afd8f04d-f6a7f2fc.jpg)

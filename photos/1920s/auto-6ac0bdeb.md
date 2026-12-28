@@ -37,10 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T10:03:29'
   raw_license: Public domain
   credit: O. E. Meinzer
-  description: SanAntonioCubaCasaTecho1920 | Rural thatched houses, Cuba, c. 1920.
-    "Typical homes in San Antonio. Orienta Provence, Cuba." (sic, Oriente Province)
-    | U.S. Department of the Interior U.S. Geological Survey photo via [1] | circa
-    1920 date QS:P,+1920-00-00T00:00:00Z/9,P1480,Q5727902
+  description: SanAntonioCubaCasaTecho1920 | Rural thatched houses, Cuba, c. 1920. "Typical homes in San Antonio.
+    Orienta Provence, Cuba." (sic, Oriente Province) | U.S. Department of the Interior U.S. Geological Survey photo
+    via [1] | circa 1920 date QS:P,+1920-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1920'
   source_ref: File:SanAntonioCubaCasaTecho1920.jpg
   file_or_record: File:SanAntonioCubaCasaTecho1920.jpg
@@ -71,12 +70,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 6075661398fa738edd3aca9bff5c2c109ba59d83f50fb5257d9e61ca84a0a11f
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1920 年的纪实照片：古巴圣安东尼奥（Oriente 省）的茅草农舍。记录署名 O. E. Meinzer，出自美国地质调查局（U.S. Geological Survey）照片收藏，经维基共享资源开放，公有领域；源站著录：『圣安东尼奥的典型住宅，Oriente 省，古巴』。
-  
+note: '一张约 1920 年的纪实照片：古巴圣安东尼奥（Oriente 省）的茅草农舍。记录署名 O. E. Meinzer，出自美国地质调查局（U.S. Geological Survey）照片收藏，经维基共享资源开放，公有领域；源站著录：『圣安东尼奥的典型住宅，Oriente
+  省，古巴』。
+
+
   美国地质调查局在 20 世纪初对拉美地区进行了地质与资源调查，随队拍摄了大量地方风物照片；这批照片以科学考察的名义记录了古巴东部的乡村建筑与生活方式。茅草屋顶民居是加勒比地区殖民时期以来的典型建筑形态——科学考察的镜头，意外保存了建筑传统的样貌。
-  
-  来源为维基共享资源，公有领域。看这张照片先注意屋顶的茅草层次与建筑结构：这种屋顶工艺适应热带气候，照片的记录目的虽是档案性的，却也意外保存了一种正在消失的建筑传统；注意房屋与植被的关系，那是乡村生活的生态语境。
+
+
+  来源为维基共享资源，公有领域。看这张照片先注意屋顶的茅草层次与建筑结构：这种屋顶工艺适应热带气候，照片的记录目的虽是档案性的，却也意外保存了一种正在消失的建筑传统；注意房屋与植被的关系，那是乡村生活的生态语境。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![SanAntonioCubaCasaTecho1920](https://photo20c.chenhua.net/photos/1920s/auto-6ac0bdeb-60756613.jpg)

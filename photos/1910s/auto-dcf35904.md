@@ -4,8 +4,10 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Airplanes - Historical - Wright Brothers' 1903 Aeroplane (\"Kitty Hawk\") in first flight, December 17, 1903 at Kitty Hawk, N.C. Orville Wright at controls. Wilbur Wright standing at right. (First flight was 12 sec(...) - NARA - 17338962"
-title_original: "Airplanes - Historical - Wright Brothe"
+title: Airplanes - Historical - Wright Brothers' 1903 Aeroplane ("Kitty Hawk") in first flight, December 17, 1903
+  at Kitty Hawk, N.C. Orville Wright at controls. Wilbur Wright standing at right. (First flight was 12 sec(...)
+  - NARA - 17338962
+title_original: Airplanes - Historical - Wright Brothe
 title_note: 按源站题名补全
 year: 1917
 date_label: '1917'
@@ -39,27 +41,23 @@ license_snapshot:
   fetched_at: '2026-11-09T10:01:42'
   raw_license: Public domain
   credit: Unknown author Unknown author or not provided
-  description: Airplanes - Historical - Wright Brothers' 1903 Aeroplane ("Kitty Hawk")
-    in first flight, December 17, 1903 at Kitty Hawk, N.C. Orville Wright at controls.
-    Wilbur Wright standing at right. (First flight was 12 seconds). Copy of photo
-    given by Orville Wright | U.S. National Archives and Records Administration |
-    1917 – 1918
+  description: Airplanes - Historical - Wright Brothers' 1903 Aeroplane ("Kitty Hawk") in first flight, December
+    17, 1903 at Kitty Hawk, N.C. Orville Wright at controls. Wilbur Wright standing at right. (First flight was
+    12 seconds). Copy of photo given by Orville Wright | U.S. National Archives and Records Administration | 1917
+    – 1918
   date_original: '1917'
-  source_ref: File:Airplanes - Historical - Wright Brothers' 1903 Aeroplane ("Kitty
-    Hawk") in first flight, December 17, 1903 at Kitty Hawk, N.C. Orville Wright at
-    controls. Wilbur Wright standing at right. (First flight was 12 sec(...) - NARA
-    - 17338962.jpg
-  file_or_record: File:Airplanes - Historical - Wright Brothers' 1903 Aeroplane ("Kitty
-    Hawk") in first flight, December 17, 1903 at Kitty Hawk, N.C. Orville Wright at
-    controls. Wilbur Wright standing at right. (First flight was 12 sec(...) - NARA
-    - 17338962.jpg
+  source_ref: File:Airplanes - Historical - Wright Brothers' 1903 Aeroplane ("Kitty Hawk") in first flight, December
+    17, 1903 at Kitty Hawk, N.C. Orville Wright at controls. Wilbur Wright standing at right. (First flight was
+    12 sec(...) - NARA - 17338962.jpg
+  file_or_record: File:Airplanes - Historical - Wright Brothers' 1903 Aeroplane ("Kitty Hawk") in first flight,
+    December 17, 1903 at Kitty Hawk, N.C. Orville Wright at controls. Wilbur Wright standing at right. (First flight
+    was 12 sec(...) - NARA - 17338962.jpg
 evidence:
   claim: 1917 《Airplanes - Historical - Wright Brothe》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Airplanes - Historical - Wright Brothers' 1903 Aeroplane ("Kitty
-    Hawk") in first flight, December 17, 1903 at Kitty Hawk, N.C. Orville Wright at
-    controls. Wilbur Wright standing at right. (First flight was 12 sec(...) - NARA
-    - 17338962.jpg
+  catalog_id: File:Airplanes - Historical - Wright Brothers' 1903 Aeroplane ("Kitty Hawk") in first flight, December
+    17, 1903 at Kitty Hawk, N.C. Orville Wright at controls. Wilbur Wright standing at right. (First flight was
+    12 sec(...) - NARA - 17338962.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Airplanes_-_Historical_-_Wright_Brothers%27_1903_Aeroplane_(%22Kitty_Hawk%22)_in_first_flight,_December_17,_1903_at_Kitty_Hawk,_N.C._Orville_Wright_at_controls._Wilbur_Wright_standing_at_right._(First_flight_was_12_sec(...)_-_NARA_-_17338962.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -83,12 +81,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 35bccfe6c52866433b86f29ee908f527707f881da5a2539cdc38ad0fd33fdcf1
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1917 至 1918 年的档案照片：莱特兄弟 1903 年的『基蒂霍克』飞机在首次飞行中的复制影像——Orville Wright 操纵、Wilbur Wright 立于右侧（首飞 12 秒）。记录未署作者，藏美国国家档案馆（编号 NARA 17338962），公有领域；源站著录：照片由 Orville Wright 本人赠予。
-  
+note: '一张约 1917 至 1918 年的档案照片：莱特兄弟 1903 年的『基蒂霍克』飞机在首次飞行中的复制影像——Orville Wright 操纵、Wilbur Wright 立于右侧（首飞 12 秒）。记录未署作者，藏美国国家档案馆（编号
+  NARA 17338962），公有领域；源站著录：照片由 Orville Wright 本人赠予。
+
+
   1917 至 1918 年正值一战空战时期，美国国家档案馆系统收集航空历史资料；这张 1903 年首飞的复制影像（据称由 Orville Wright 提供）正是航空史档案化的产物——十四年前的木布飞机，已被当作历史文献保存。首飞从事件变成了历史，照片从记录变成了证物。
-  
-  来源为美国国家档案馆藏品，公有领域。看这张照片先注意构图的复制特征：画面中的飞机姿态与著名历史影像一致，说明这是翻拍而非原始底片——一张翻拍照的流传，本身就是『历史影像成为历史文物』的过程；注意照片的清晰度损失，那是复制的代价。
+
+
+  来源为美国国家档案馆藏品，公有领域。看这张照片先注意构图的复制特征：画面中的飞机姿态与著名历史影像一致，说明这是翻拍而非原始底片——一张翻拍照的流传，本身就是『历史影像成为历史文物』的过程；注意照片的清晰度损失，那是复制的代价。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Airplanes - Historical - Wright Brothe](https://photo20c.chenhua.net/photos/1910s/auto-dcf35904-35bccfe6.jpg)

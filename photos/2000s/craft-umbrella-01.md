@@ -35,15 +35,16 @@ classification: heuristic（按检索词与题名推断，可校正）
 license_snapshot:
   fetched_at: '2026-12-10T20:35:41'
   raw_license: CC BY 2.0
-  credit: 'https://www.flickr.com/photos/aunto/2950803646/'
-  description: 'Photographic studio setup. This particular set-up: Main through a dark umbrella 45 degrees from subject. Fill, using a soft box, almost straight on. Hairlight (softbox) lighting the back of the scree…'
+  credit: https://www.flickr.com/photos/aunto/2950803646/
+  description: 'Photographic studio setup. This particular set-up: Main through a dark umbrella 45 degrees from
+    subject. Fill, using a soft box, almost straight on. Hairlight (softbox) lighting the back of the scree…'
   date_original: 2008-10-15
-  source_ref: 'File:Photographic studio setup.jpg'
-  file_or_record: 'File:Photographic studio setup.jpg'
+  source_ref: File:Photographic studio setup.jpg
+  file_or_record: File:Photographic studio setup.jpg
 evidence:
   claim: 2008 伞灯影室设置
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:Photographic studio setup.jpg'
+  catalog_id: File:Photographic studio setup.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Photographic_studio_setup.jpg
   checked_at: '2026-12-10'
   status: 已核对源站著录
@@ -59,10 +60,13 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/c/cd/Photographic_studio_setup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/cd/Photographic_studio_setup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2008 年 10 月 15 日由 Aunt Owwee 拍摄的影室布光设置照片：记录来源维基共享资源，授权 CC BY 2.0。画面呈现影室布光设置实拍：主光经深色伞以 45° 打向被摄体，辅光用柔光箱，另加轮廓光——伞作为控光修饰器的典型示例；深色伞（伞面为黑色或深色反光布）比柔光箱便宜、比裸灯柔和，是外拍影室的性价比之选，伞的便携性让它成为外景布光的第一选择。伞灯的角度决定光质：45° 主光定调、柔光箱辅光补暗、轮廓光分离——伞比柔光箱便宜，效果接近，外拍首选；布光的性价比就藏在「用便宜的附件做够用的光」里。
-  
-  伞灯先算角度：45° 是经典的主光入射角，光从侧上方向下打；再看灯与伞的相对位置——跳伞（伞面反射）与直打（伞面透射）的光质完全不同。伞灯的角度与距离决定光斑大小：离被摄体越近光越散，越远光越聚——布光的几何学就是距离与角度的算术。
+note: '一张 2008 年 10 月 15 日由 Aunt Owwee 拍摄的影室布光设置照片：记录来源维基共享资源，授权 CC BY 2.0。画面呈现影室布光设置实拍：主光经深色伞以 45° 打向被摄体，辅光用柔光箱，另加轮廓光——伞作为控光修饰器的典型示例；深色伞（伞面为黑色或深色反光布）比柔光箱便宜、比裸灯柔和，是外拍影室的性价比之选，伞的便携性让它成为外景布光的第一选择。伞灯的角度决定光质：45°
+  主光定调、柔光箱辅光补暗、轮廓光分离——伞比柔光箱便宜，效果接近，外拍首选；布光的性价比就藏在「用便宜的附件做够用的光」里。
+
+
+  伞灯先算角度：45° 是经典的主光入射角，光从侧上方向下打；再看灯与伞的相对位置——跳伞（伞面反射）与直打（伞面透射）的光质完全不同。伞灯的角度与距离决定光斑大小：离被摄体越近光越散，越远光越聚——布光的几何学就是距离与角度的算术。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

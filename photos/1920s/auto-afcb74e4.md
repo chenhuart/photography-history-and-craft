@@ -4,8 +4,9 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin silver print, from the National Portrait Gallery - NPG-NPG 95 88Steinmetz-000001"
-title_original: "Charles Proteus Steinmetz by an uniden"
+title: Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin silver print, from the National Portrait
+  Gallery - NPG-NPG 95 88Steinmetz-000001
+title_original: Charles Proteus Steinmetz by an uniden
 title_note: 按源站题名补全
 year: 1920
 date_label: '1920'
@@ -39,22 +40,20 @@ license_snapshot:
   fetched_at: '2026-11-08T22:10:21'
   raw_license: CC0
   credit: unidentified artist
-  description: Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin
-    silver print, from the National Portrait Gallery - NPG-NPG 95 88Steinmetz-000001
-    | Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin silver
-    print, from the National Portrait Gallery which has explicitly released this digital
-    image under the CC0 license. ( https://npg.si.edu/object/npg_NPG.95.88 ) | National
-    Portrait Gallery | circa 1920 date QS:P,+1920-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin silver print, from the National
+    Portrait Gallery - NPG-NPG 95 88Steinmetz-000001 | Charles Proteus Steinmetz by an unidentified artist, c. 1920,
+    gelatin silver print, from the National Portrait Gallery which has explicitly released this digital image under
+    the CC0 license. ( https://npg.si.edu/object/npg_NPG.95.88 ) | National Portrait Gallery | circa 1920 date QS:P,+1920-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1920'
-  source_ref: File:Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin
-    silver print, from the National Portrait Gallery - NPG-NPG 95 88Steinmetz-000001.jpg
-  file_or_record: File:Charles Proteus Steinmetz by an unidentified artist, c. 1920,
-    gelatin silver print, from the National Portrait Gallery - NPG-NPG 95 88Steinmetz-000001.jpg
+  source_ref: File:Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin silver print, from the
+    National Portrait Gallery - NPG-NPG 95 88Steinmetz-000001.jpg
+  file_or_record: File:Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin silver print, from
+    the National Portrait Gallery - NPG-NPG 95 88Steinmetz-000001.jpg
 evidence:
   claim: 1920 《Charles Proteus Steinmetz by an uniden》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin
-    silver print, from the National Portrait Gallery - NPG-NPG 95 88Steinmetz-000001.jpg
+  catalog_id: File:Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin silver print, from the
+    National Portrait Gallery - NPG-NPG 95 88Steinmetz-000001.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Charles_Proteus_Steinmetz_by_an_unidentified_artist,_c._1920,_gelatin_silver_print,_from_the_National_Portrait_Gallery_-_NPG-NPG_95_88Steinmetz-000001.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -78,14 +77,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: bdb4e8d503d5a7e7a63c027477a10ebac8ebb0910cb88055c03db1a4378ba589
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1920 年的银盐肖像照片：电气工程师 Charles Proteus Steinmetz，作者不详。影像藏于美国国家肖像画廊（编号 NPG-NPG 95 88），该馆以 CC0 释出此数字影像，经维基共享资源开放。
-  
+note: '一张约 1920 年的银盐肖像照片：电气工程师 Charles Proteus Steinmetz，作者不详。影像藏于美国国家肖像画廊（编号 NPG-NPG 95 88），该馆以 CC0 释出此数字影像，经维基共享资源开放。
+
+
   画面是标准的学者式肖像：人物正面或微侧、着正装、姿态沉静；银盐照片的影调平实，背景不抢戏，注意力全部落在被摄者脸上——这是科技名人肖像的通用版式。
-  
+
+
   Steinmetz 是通用电气公司的传奇工程师，以交流电理论计算闻名，其形象频繁出现于当时的报刊与专利文献；这张画廊藏肖像即科技名人影像档案的一部分，肖像的功能是确立公共形象，而非记录私人瞬间。
-  
-  看这张照片先看人物的姿态与面部——眼镜、西装与沉静的表情，是「科学家」这一公共形象的定型样本；照片不解释成就，但它定义了成就应有的样子。
+
+
+  看这张照片先看人物的姿态与面部——眼镜、西装与沉静的表情，是「科学家」这一公共形象的定型样本；照片不解释成就，但它定义了成就应有的样子。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Charles Proteus Steinmetz by an uniden](https://photo20c.chenhua.net/photos/1920s/auto-afcb74e4-bdb4e8d5.jpg)

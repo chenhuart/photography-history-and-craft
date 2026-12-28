@@ -36,11 +36,9 @@ classification: 按双子座 4 号任务归入
 license_snapshot:
   fetched_at: '2026-11-16T19:46:09'
   raw_license: Public domain
-  credit: http://www.jsc.nasa.gov/history/special_events/GeminiIV_gallery/pages/s65-29650.htm
-    https://spaceflight.nasa.gov/gallery/images/gemini/gemini4/html/s65-29650.html
-  description: Fisheye view of astronauts James A. McDivitt and Edward H. White II
-    inside the Gemini-4 spacecraft during simulated exercises at pad 19, Cape Kennedy,
-    Florida.
+  credit: http://www.jsc.nasa.gov/history/special_events/GeminiIV_gallery/pages/s65-29650.htm https://spaceflight.nasa.gov/gallery/images/gemini/gemini4/html/s65-29650.html
+  description: Fisheye view of astronauts James A. McDivitt and Edward H. White II inside the Gemini-4 spacecraft
+    during simulated exercises at pad 19, Cape Kennedy, Florida.
   date_original: Taken on 3 June 1965
   source_ref: File:Gemini 4 McDivitt and White fisheye view.jpg
   file_or_record: File:Gemini 4 McDivitt and White fisheye view.jpg
@@ -71,12 +69,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 5273ed7c379fe171ae3621b8e6a0abb7cf8f66f50831b668b9eaa2b356b9e273
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1965 年 6 月 3 日的航天影像：鱼眼镜头下的双子星 4 号座舱——宇航员詹姆斯·A·麦克迪维特与爱德华·H·怀特 II 在飞船内，进行 19 号发射台（卡纳维拉尔角，佛罗里达州）的模拟演练。记录署名 NASA，影像经维基共享资源开放，公有领域。
-  
+note: '一张 1965 年 6 月 3 日的航天影像：鱼眼镜头下的双子星 4 号座舱——宇航员詹姆斯·A·麦克迪维特与爱德华·H·怀特 II 在飞船内，进行 19 号发射台（卡纳维拉尔角，佛罗里达州）的模拟演练。记录署名
+  NASA，影像经维基共享资源开放，公有领域。
+
+
   鱼眼镜头（fisheye）是记录座舱全景的常用工具：畸变的画面把整个舱内空间收进一帧，宇航员、仪表与舱壁的关系一目了然。双子星 4 号发射前的模拟演练照片，属于任务档案的技术记录；鱼眼镜头常用于记录座舱全景，便于检查设备布局。
-  
-  看这张影像先看鱼眼畸变：座舱的环形空间、两人的位置——一颗鱼眼镜头，装下了双子星飞船的全部内部；畸变让舱壁变成了包围两人的圆，鱼眼是座舱全景的常用工具，一帧装下双子星的全部内部，模拟演练因此可复核。
+
+
+  看这张影像先看鱼眼畸变：座舱的环形空间、两人的位置——一颗鱼眼镜头，装下了双子星飞船的全部内部；畸变让舱壁变成了包围两人的圆，鱼眼是座舱全景的常用工具，一帧装下双子星的全部内部，模拟演练因此可复核。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Gemini 4 McDivitt and White fisheye view](https://photo20c.chenhua.net/photos/1960s/auto-f0fa40f4-5273ed7c.jpg)

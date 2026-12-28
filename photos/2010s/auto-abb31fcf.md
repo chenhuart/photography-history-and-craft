@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Curiosity Self-Portrait at 'Big Sky' Drilling Site"
-title_original: "Curiosity Self-Portrait at 'Big Sky' D"
+title: Curiosity Self-Portrait at 'Big Sky' Drilling Site
+title_original: Curiosity Self-Portrait at 'Big Sky' D
 title_note: 按源站题名补全
 year: 2015
 date_label: '2015'
@@ -39,14 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-08T22:16:26'
   raw_license: Public domain
   credit: NASA
-  description: Curiosity Self-Portrait at 'Big Sky' Drilling Site | This self-portrait
-    of NASA's Curiosity Mars rover shows the vehicle at the "Big Sky" site, where
-    its drill collected the mission's fifth taste of Mount Sharp. The scene combines
-    dozens of images taken during the 1,126th Martian day, or sol, of Curiosity's
-    work during Mars (Oct. 6, 2015, PDT), by the Mars Hand Lens Imager (MAHLI) camera
-    at the end of the rover's robotic arm. The rock drilled at this site is sandstone
-    in the Stimson geological unit inside Gale Crater. The view is centered toward
-    the west-northwest. It does not include the rove
+  description: Curiosity Self-Portrait at 'Big Sky' Drilling Site | This self-portrait of NASA's Curiosity Mars
+    rover shows the vehicle at the "Big Sky" site, where its drill collected the mission's fifth taste of Mount
+    Sharp. The scene combines dozens of images taken during the 1,126th Martian day, or sol, of Curiosity's work
+    during Mars (Oct. 6, 2015, PDT), by the Mars Hand Lens Imager (MAHLI) camera at the end of the rover's robotic
+    arm. The rock drilled at this site is sandstone in the Stimson geological unit inside Gale Crater. The view
+    is centered toward the west-northwest. It does not include the rove
   date_original: '2015'
   source_ref: File:Curiosity Self-Portrait at 'Big Sky' Drilling Site.jpg
   file_or_record: File:Curiosity Self-Portrait at 'Big Sky' Drilling Site.jpg
@@ -77,11 +75,16 @@ image_century: 21century
 image_repo: 21century
 image_original_sha256: c90e61e6016e04028cd6cd4df1ae75bd4f8db2eb29ece6583ea9634c6a6a2792
 image_processing: long-edge-1600-q82
-note: |-
-  一帧 2015 年 10 月的影像：好奇号火星车在「Big Sky」钻探点的自拍，源站著录写明这是火星太阳日 1126（2015 年 10 月 6 日，太平洋夏令时间）由机械臂末端的火星手持透镜成像仪（MAHLI）拍摄的数十帧合成，任务是钻探夏普山的「第五口」样品，记录署名 NASA，公有领域。
+note: '一帧 2015 年 10 月的影像：好奇号火星车在「Big Sky」钻探点的自拍，源站著录写明这是火星太阳日 1126（2015 年 10 月 6 日，太平洋夏令时间）由机械臂末端的火星手持透镜成像仪（MAHLI）拍摄的数十帧合成，任务是钻探夏普山的「第五口」样品，记录署名
+  NASA，公有领域。
+
   「Big Sky」是夏普山上的一个钻探点：好奇号在此钻孔取样，分析盖尔撞击坑岩层的成分变化。自拍每完成一次钻探就拍一次——它是任务的「工作日志」照片：车在哪里、钻了什么、状态如何，一张自拍全交代。火星车的自拍照因此不是摆拍，是工程记录。
+
   Big Sky 钻探点是夏普山上较高海拔的采样点之一，好奇号在此钻取的岩芯帮助 scientists 确认盖尔撞击坑岩层中水分含量的变化趋势。
-  看这帧自拍先找钻探痕迹：地面上的孔与旁边松散的尾料——一台机器在另一颗行星上留下的「施工现场」。
+
+  看这帧自拍先找钻探痕迹：地面上的孔与旁边松散的尾料——一台机器在另一颗行星上留下的「施工现场」。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Curiosity Self-Portrait at 'Big Sky' D](https://photo21c.chenhua.net/photos/2010s/auto-abb31fcf-c90e61e6.jpg)

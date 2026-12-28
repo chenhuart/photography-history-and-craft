@@ -37,10 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T12:08:10'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: 'Fijian warrior | A Fijian warrior. | Seddon, Richard John (1900) The
-    Right Hon. R. J. Seddon''s (the Premier of New Zealand) Visit to Tonga, Fiji,
-    Savage Island and the Cook Islands , Wellington, NZ: John Mackay, Government Printer,
-    p. 165 | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902'
+  description: 'Fijian warrior | A Fijian warrior. | Seddon, Richard John (1900) The Right Hon. R. J. Seddon''s
+    (the Premier of New Zealand) Visit to Tonga, Fiji, Savage Island and the Cook Islands , Wellington, NZ: John
+    Mackay, Government Printer, p. 165 | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902'
   date_original: '1900'
   source_ref: File:Fijian warrior.jpg
   file_or_record: File:Fijian warrior.jpg
@@ -71,12 +70,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 7de0cf6df994e65de02ecdef02b5f000c3e54d2a4f6a9afc6f5aa73eb0179243
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1900 年的黑白纪实照片：斐济武士（Fijian warrior），作者不详，出自 1900 年出版的《Richard John Seddon 爵士（新西兰总理）访问汤加、斐济、萨瓦伊岛与库克群岛》（惠灵顿：John Mackay，政府印刷局），第 165 页，公有领域。
-  
+note: '一张约 1900 年的黑白纪实照片：斐济武士（Fijian warrior），作者不详，出自 1900 年出版的《Richard John Seddon 爵士（新西兰总理）访问汤加、斐济、萨瓦伊岛与库克群岛》（惠灵顿：John
+  Mackay，政府印刷局），第 165 页，公有领域。
+
+
   这张照片属于一次官方访问的影像记录：1900 年，新西兰总理塞登（R. J. Seddon）访问斐济等地，随行记录包括官方影像与地方场景；政府印刷局出版访问记，本身就是殖民行政的文书传统。斐济武士的形象在世纪之交的西方视野里常被浪漫化为「南太平洋的原住民战士」，但这张照片出自官方出版的访问记——记录的是斐济社会在殖民接触后的武士阶层与仪式残余，观看它时应警惕镜头背后的分类学。照片经维基共享资源开放，公有领域。
-  
-  看这张照片先找装束与持物：一位武士的装备是他身份的全部声明——在殖民时代，这种记录本身就是一种分类行为。
+
+
+  看这张照片先找装束与持物：一位武士的装备是他身份的全部声明——在殖民时代，这种记录本身就是一种分类行为。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Fijian warrior](https://photo20c.chenhua.net/photos/1900s/auto-61890dde-7de0cf6d.jpg)

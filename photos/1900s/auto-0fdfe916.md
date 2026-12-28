@@ -4,8 +4,7 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: Photograph of the Robert Peary Sledge Party Posing with Flags at the North
-  Pole
+title: Photograph of the Robert Peary Sledge Party Posing with Flags at the North Pole
 year: 1909
 date_label: '1909'
 era: 20世纪
@@ -33,28 +32,23 @@ commercial_ok: true
 usage_code: U1
 fetched_at: '2026-11-08T22:20:06'
 upstream: commons
-classification: heuristic（按检索词与题名推断，可校正）；region 由 regionfix v1.0 按整词词库校正；provenance
-  v1.0 补齐 rights
+classification: heuristic（按检索词与题名推断，可校正）；region 由 regionfix v1.0 按整词词库校正；provenance v1.0 补齐 rights
 license_snapshot:
   fetched_at: '2026-11-08T22:20:06'
   raw_license: Public domain
   credit: Unknown author Unknown author or not provided
-  description: 'Photograph of the Robert Peary Sledge Party Posing with Flags at the
-    North Pole | Scope and content: Original caption: Ooqueh, holding the Navy League
-    flag; Ootah, holding the D.K.E. fraternity flag; Matthew Henson, holding the polar
-    flag; Egingwah, holding the D.A.R. peace flag; and Seeglo, holding the Red Cross
-    flag. | U.S. National Archives and Records Administration | 7 April 1909 date
-    QS:P571,+1909-04-07T00:00:00Z/11'
+  description: 'Photograph of the Robert Peary Sledge Party Posing with Flags at the North Pole | Scope and content:
+    Original caption: Ooqueh, holding the Navy League flag; Ootah, holding the D.K.E. fraternity flag; Matthew Henson,
+    holding the polar flag; Egingwah, holding the D.A.R. peace flag; and Seeglo, holding the Red Cross flag. | U.S.
+    National Archives and Records Administration | 7 April 1909 date QS:P571,+1909-04-07T00:00:00Z/11'
   date_original: '1909'
-  source_ref: File:Photograph of the Robert Peary Sledge Party Posing with Flags at
-    the North Pole - NARA - 542472.jpg
-  file_or_record: File:Photograph of the Robert Peary Sledge Party Posing with Flags
-    at the North Pole - NARA - 542472.jpg
+  source_ref: File:Photograph of the Robert Peary Sledge Party Posing with Flags at the North Pole - NARA - 542472.jpg
+  file_or_record: File:Photograph of the Robert Peary Sledge Party Posing with Flags at the North Pole - NARA -
+    542472.jpg
 evidence:
   claim: 1909 《Photograph of the Robert Peary Sledge 》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Photograph of the Robert Peary Sledge Party Posing with Flags at
-    the North Pole - NARA - 542472.jpg
+  catalog_id: File:Photograph of the Robert Peary Sledge Party Posing with Flags at the North Pole - NARA - 542472.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Photograph_of_the_Robert_Peary_Sledge_Party_Posing_with_Flags_at_the_North_Pole_-_NARA_-_542472.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -80,12 +74,16 @@ image_original_sha256: 44f8c770afac196bad14d1026dc6d40b7106d2e4a32612e8778993e29
 image_processing: long-edge-1600-q82
 title_original: 'Photograph of the Robert Peary Sledge '
 title_note: 按源站描述补全题名
-note: |-
-  一张 1909 年 4 月 7 日的纪实照片：「Robert Peary Sledge Party Posing with Flags at the North Pole」——罗伯特·皮里探险队雪橇小队在北极举旗合影。记录出自美国国家档案馆，编号 542472，经维基共享资源开放，公有领域。源站著录写明原题注：Ooqueh 持海军同盟旗、Ootah 持 D.K.E. 兄弟会旗、马修·亨森持极地旗、Egingwah 持 D.A.R. 和平旗、Seeglo 持红十字旗。
-  
+note: '一张 1909 年 4 月 7 日的纪实照片：「Robert Peary Sledge Party Posing with Flags at the North Pole」——罗伯特·皮里探险队雪橇小队在北极举旗合影。记录出自美国国家档案馆，编号
+  542472，经维基共享资源开放，公有领域。源站著录写明原题注：Ooqueh 持海军同盟旗、Ootah 持 D.K.E. 兄弟会旗、马修·亨森持极地旗、Egingwah 持 D.A.R. 和平旗、Seeglo 持红十字旗。
+
+
   皮里远征是北极点之争的核心事件；照片的原始题注列出了五面旗帜与持旗人——包括亨森在内的五位队员在冰面上举旗合影，是探险摄影的经典构图。需要说明：皮里是否真正抵达北极点至今存在争议，这张照片是争议的一部分证据，而非结论；图像的价值在于记录「那一刻发生了什么」。
-  
-  看这张照片先注意五面旗的位置与持旗人：冰面、旗、人与雪橇装备——一张合影里，一场远征的最高调时刻被定格；照片是证词，但不是裁决。
+
+
+  看这张照片先注意五面旗的位置与持旗人：冰面、旗、人与雪橇装备——一张合影里，一场远征的最高调时刻被定格；照片是证词，但不是裁决。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Photograph of the Robert Peary Sledge Party Posing with Flags at the North Pole](https://photo20c.chenhua.net/photos/1900s/auto-0fdfe916-44f8c770.jpg)

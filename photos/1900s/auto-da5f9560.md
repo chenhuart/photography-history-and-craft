@@ -32,19 +32,16 @@ commercial_ok: true
 usage_code: U1
 fetched_at: '2026-11-08T22:18:56'
 upstream: commons
-classification: heuristic（按检索词与题名推断，可校正）；region 由 regionfix v1.0 按整词词库校正；provenance
-  v1.0 补齐 rights
+classification: heuristic（按检索词与题名推断，可校正）；region 由 regionfix v1.0 按整词词库校正；provenance v1.0 补齐 rights
 license_snapshot:
   fetched_at: '2026-11-08T22:18:56'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Armenian Patriarch of Jerusalem 1900 | Armenian Patriarch of Jerusalem
-    Harootiun Vehabedian, seated, facing front, wearing hooded vestment, adorned with
-    crosses and other medals on his chest, holding a strand of beads. | This image
-    is available from the United States Library of Congress 's Prints and Photographs
-    division under the digital ID ppmsca.13193 . This tag does not indicate the copyright
-    status of the attached work. A normal copyright tag is still required. See Commons:Licensing
-    . | between 1900 and 1910 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1900-00-00T00:00:00Z/9,P1326,+1910-00-00
+  description: Armenian Patriarch of Jerusalem 1900 | Armenian Patriarch of Jerusalem Harootiun Vehabedian, seated,
+    facing front, wearing hooded vestment, adorned with crosses and other medals on his chest, holding a strand
+    of beads. | This image is available from the United States Library of Congress 's Prints and Photographs division
+    under the digital ID ppmsca.13193 . This tag does not indicate the copyright status of the attached work. A
+    normal copyright tag is still required. See Commons:Licensing . | between 1900 and 1910 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1900-00-00T00:00:00Z/9,P1326,+1910-00-00
   date_original: '1900'
   source_ref: File:Armenian Patriarch of Jerusalem 1900.jpg
   file_or_record: File:Armenian Patriarch of Jerusalem 1900.jpg
@@ -75,12 +72,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: af503d7cd27465f8f0fc9123c4529da53b259c5c80ced38e2351a7cbb4c1a08a
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1900 年的纪实照片：耶路撒冷亚美尼亚牧首（Armenian Patriarch of Jerusalem）。记录作者不详，来源维基共享资源，公有领域，藏于美国国会图书馆（编号 ppmsca.13193）。源站著录完整记录了画面：牧首 Harootiun Vehabedian 端坐正面，身着带兜帽的祭衣，胸前饰有十字架与其他勋章，手中持一串念珠。
-  
+note: '一张 1900 年的纪实照片：耶路撒冷亚美尼亚牧首（Armenian Patriarch of Jerusalem）。记录作者不详，来源维基共享资源，公有领域，藏于美国国会图书馆（编号 ppmsca.13193）。源站著录完整记录了画面：牧首
+  Harootiun Vehabedian 端坐正面，身着带兜帽的祭衣，胸前饰有十字架与其他勋章，手中持一串念珠。
+
+
   亚美尼亚使徒教会是基督教最古老的传承之一，耶路撒冷牧首是其驻圣地的领袖。1900 年的近东，亚美尼亚社群在奥斯曼帝国境内经历着改革与动荡并存的年代；一张正面端坐的牧首肖像，既是教会权威的记录，也是这个少数族群在圣地存在感的影像。看这张照片先看祭衣的细节：兜帽、十字架与勋章——每一处装饰都是职分的符号；再看念珠：祈祷是牧首日常的一部分。
-  
-  国会图书馆的编号与数字扫描让这张照片进入公共档案；公有领域意味着可自由使用。看这张照片先找胸前的十字与勋章：它们的数量与样式标记着牧首的职分；再看视线与姿态——正面端坐是肖像的庄重语法。
+
+
+  国会图书馆的编号与数字扫描让这张照片进入公共档案；公有领域意味着可自由使用。看这张照片先找胸前的十字与勋章：它们的数量与样式标记着牧首的职分；再看视线与姿态——正面端坐是肖像的庄重语法。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Armenian Patriarch of Jerusalem 1900](https://photo20c.chenhua.net/photos/1900s/auto-da5f9560-af503d7c.jpg)

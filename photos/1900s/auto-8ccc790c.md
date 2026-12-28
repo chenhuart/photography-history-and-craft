@@ -37,14 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-08T22:24:27'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: 'Pear tree orchard, ca.1900 (CHS-986) | Pear tree orchard, ca.1900
-    Photograph of Anderson''s pear orchard, Toluca (Lankershim), San Fernando Valley
-    (rural Los Angeles), ca.1900. View is down the space between two long rows of
-    trees. A man is standing at right(?). A silhouette of mountains is visible in
-    the distance. Call number : CHS-986 Filename : CHS-986 Coverage date : circa 1900
-    Part of collection : California Historical Society Collection, 1860-1960 Format
-    : glass plate negatives Type : images Geographic subject (city or populated place)
-    : Toluca; Lankershim; North Hollywood Repository name'
+  description: 'Pear tree orchard, ca.1900 (CHS-986) | Pear tree orchard, ca.1900 Photograph of Anderson''s pear
+    orchard, Toluca (Lankershim), San Fernando Valley (rural Los Angeles), ca.1900. View is down the space between
+    two long rows of trees. A man is standing at right(?). A silhouette of mountains is visible in the distance.
+    Call number : CHS-986 Filename : CHS-986 Coverage date : circa 1900 Part of collection : California Historical
+    Society Collection, 1860-1960 Format : glass plate negatives Type : images Geographic subject (city or populated
+    place) : Toluca; Lankershim; North Hollywood Repository name'
   date_original: '1900'
   source_ref: File:Pear tree orchard, ca.1900 (CHS-986).jpg
   file_or_record: File:Pear tree orchard, ca.1900 (CHS-986).jpg
@@ -75,14 +73,19 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: fb91b28b0a65d220e5c48a08394cfcd88048b8a12495f38cb31da9af6e86c81f
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1900 年的纪实照片：加利福尼亚州圣费尔南多谷托卢卡（Toluca，今 North Hollywood 一带）的安德森梨园（Anderson 的梨园（Anderson pear orchard）），编号 CHS-986，作者不详，图像经维基共享资源开放，公有领域。源站著录描述：视角沿两行长树之间的空地向下延伸，右侧站着一名男子（?），远处可见山脉的剪影。
-  
+note: '一张约 1900 年的纪实照片：加利福尼亚州圣费尔南多谷托卢卡（Toluca，今 North Hollywood 一带）的安德森梨园（Anderson 的梨园（Anderson pear orchard）），编号
+  CHS-986，作者不详，图像经维基共享资源开放，公有领域。源站著录描述：视角沿两行长树之间的空地向下延伸，右侧站着一名男子（?），远处可见山脉的剪影。
+
+
   梨是南加州果园经济的重要作物，圣费尔南多谷在十九世纪末至二十世纪初以果园著称。这张照片的构图值得注意：拍摄者站在两行树之间的通道中，树行向远方汇聚，人物立于右侧提供尺度——这是果园记录照片的经典视角：既展示规模，也以人的存在标定树的体量。远处山脉的剪影则为画面提供了地理纵深。
-  
+
+
   CHS 编号系列出自南加州历史档案系统，与同系列的橄榄园、柠檬园照片共同构成加州果园史的图像档案。公有领域意味着可自由研究。
-  
-  看这张照片先找树行的透视汇聚点，再看右侧那个人——果园的尺度感，就靠人与树的比例来建立。
+
+
+  看这张照片先找树行的透视汇聚点，再看右侧那个人——果园的尺度感，就靠人与树的比例来建立。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Pear tree orchard, ca.1900 (CHS-986)](https://photo20c.chenhua.net/photos/1900s/auto-8ccc790c-fb91b28b.jpg)

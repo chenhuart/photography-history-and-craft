@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "StateLibQld 2 201815 Three children playing with their toys in the backyard, 1890-1900"
-title_original: "StateLibQld 2 201815 Three children pl"
+title: StateLibQld 2 201815 Three children playing with their toys in the backyard, 1890-1900
+title_original: StateLibQld 2 201815 Three children pl
 title_note: 按源站题名补全
 year: 1890
 date_label: '1890'
@@ -39,24 +39,19 @@ license_snapshot:
   fetched_at: '2026-11-09T10:24:23'
   raw_license: Public domain
   credit: Muller, E
-  description: 'StateLibQld 2 201815 Three children playing with their toys in the
-    backyard, 1890-1900 | Three children playing with their toys in the backyard,
-    1890-1900 Group portrait of three children playing in their backyard. The boy
-    on the right is sitting on his tricycle while another child takes his younger
-    sibling for a ride on a rickshaw. Toys on the ground in front of the children
-    include a rockinghorse chair, a small wheelbarrow, and a cart. The children are
-    positioned around a small ornamental fountain with ferns behind it. The original
-    photograph is an albumen print, in cabinet format, with the '
+  description: 'StateLibQld 2 201815 Three children playing with their toys in the backyard, 1890-1900 | Three children
+    playing with their toys in the backyard, 1890-1900 Group portrait of three children playing in their backyard.
+    The boy on the right is sitting on his tricycle while another child takes his younger sibling for a ride on
+    a rickshaw. Toys on the ground in front of the children include a rockinghorse chair, a small wheelbarrow, and
+    a cart. The children are positioned around a small ornamental fountain with ferns behind it. The original photograph
+    is an albumen print, in cabinet format, with the '
   date_original: '1890'
-  source_ref: File:StateLibQld 2 201815 Three children playing with their toys in
-    the backyard, 1890-1900.jpg
-  file_or_record: File:StateLibQld 2 201815 Three children playing with their toys
-    in the backyard, 1890-1900.jpg
+  source_ref: File:StateLibQld 2 201815 Three children playing with their toys in the backyard, 1890-1900.jpg
+  file_or_record: File:StateLibQld 2 201815 Three children playing with their toys in the backyard, 1890-1900.jpg
 evidence:
   claim: 1890 《StateLibQld 2 201815 Three children pl》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:StateLibQld 2 201815 Three children playing with their toys in
-    the backyard, 1890-1900.jpg
+  catalog_id: File:StateLibQld 2 201815 Three children playing with their toys in the backyard, 1890-1900.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:StateLibQld_2_201815_Three_children_playing_with_their_toys_in_the_backyard,_1890-1900.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -80,12 +75,15 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: e58ac13b7600563209bc75ec9db720de2ec1676a1eb5aabd9500ccc9a391d7f4
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1890 至 1900 年的照片：三个孩子在后院玩玩具。记录署名 M. 穆勒（Muller, E），藏昆士兰州立图书馆约翰·奥克斯利图书馆，编号 StateLibQld 2 201815，经维基共享资源开放，公有领域。源站著录描述：右侧男孩坐在三轮车上，另一个孩子拉着坐在黄包车（人力车）里的更小的弟弟；地上的玩具包括摇马等。
-  
+note: '一张约 1890 至 1900 年的照片：三个孩子在后院玩玩具。记录署名 M. 穆勒（Muller, E），藏昆士兰州立图书馆约翰·奥克斯利图书馆，编号 StateLibQld 2 201815，经维基共享资源开放，公有领域。源站著录描述：右侧男孩坐在三轮车上，另一个孩子拉着坐在黄包车（人力车）里的更小的弟弟；地上的玩具包括摇马等。
+
+
   19 世纪末的儿童摄影正在从「纪念肖像」转向「生活快照」：三轮车（tricycle）是维多利亚时代中后期的新式儿童玩具，黄包车则因日本与中国的输入而在西方城市出现——玩具的全球化就写在孩子的游戏里。后院场景说明这是家庭自己拍的（或影室布置的「家庭后院」），穆勒的署名提示它出自某家摄影室；无论哪种，这帧照片都是儿童摄影史的标本：从正襟危坐到玩耍被抓拍，摄影观念的转移就在这几件玩具之间。
-  
-  看这张照片先找玩具的形制：三轮车的木轮与黄包车的拉杆，都是 1890 年代工业设计的儿童版；再看孩子的姿势差异——坐者、拉者、旁观者，游戏的分工一目了然；最后看后院的植被与围栏，那是殖民地家庭的户外空间。
+
+
+  看这张照片先找玩具的形制：三轮车的木轮与黄包车的拉杆，都是 1890 年代工业设计的儿童版；再看孩子的姿势差异——坐者、拉者、旁观者，游戏的分工一目了然；最后看后院的植被与围栏，那是殖民地家庭的户外空间。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![StateLibQld 2 201815 Three children pl](https://photo19c.chenhua.net/photos/1890s/auto-66dbad66-e58ac13b.jpg)

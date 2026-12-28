@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Fire damage after San Francisco earthquake 1906"
-title_original: "Fire damage after San Francisco earthq"
+title: Fire damage after San Francisco earthquake 1906
+title_original: Fire damage after San Francisco earthq
 title_note: 按源站题名补全
 year: 1906
 date_label: '1906'
@@ -39,9 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T10:02:46'
   raw_license: Public domain
   credit: George R. Lawrence
-  description: Fire damage after San Francisco earthquake 1906 | Fire in San Francisco
-    following the great earthquake of 1906. View if from Gold Gate Park, Marin County,
-    California. (USGS) | USGS via The Atlantic https://www.theatlantic.com/photo/2016/04/photos-of-the-1906-san-francisco-earthquake/477750/
+  description: Fire damage after San Francisco earthquake 1906 | Fire in San Francisco following the great earthquake
+    of 1906. View if from Gold Gate Park, Marin County, California. (USGS) | USGS via The Atlantic https://www.theatlantic.com/photo/2016/04/photos-of-the-1906-san-francisco-earthquake/477750/
     | 1906
   date_original: '1906'
   source_ref: File:Fire damage after San Francisco earthquake 1906.jpg
@@ -73,14 +72,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 1f6b41bb53767f8b8f2396e07c4988b07afbd5411a81e956e685477d0e896e3f
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1906 年的纪实照片：旧金山大地震后的火灾景象。记录署名 George R. Lawrence，来源维基共享资源，公有领域；源站著录注明：1906 年大地震后的旧金山大火，从加州马林县（Marin County）一侧的金门公园方向望去，影像经美国地质调查局（USGS）保存。
-  
+note: '一张 1906 年的纪实照片：旧金山大地震后的火灾景象。记录署名 George R. Lawrence，来源维基共享资源，公有领域；源站著录注明：1906 年大地震后的旧金山大火，从加州马林县（Marin County）一侧的金门公园方向望去，影像经美国地质调查局（USGS）保存。
+
+
   1906 年 4 月 18 日清晨，旧金山遭遇矩震级约 7.9 的地震，随后城市大火燃烧了三天三夜，约五万人无家可归；照片记录的是灾后从对岸眺望的视角：金门公园方向看过去，城市的火光照亮天际。看这张照片先找烟雾与火光的分布：远景里的烟柱就是大火的城市地图；再看天际线的完整性——哪些建筑还立着，哪些已成废墟。
-  
+
+
   Lawrence 的照片经 USGS 档案流传，后由《大西洋月刊》等出版物引用；这张照片是理解 1906 年灾难规模的关键影像之一：地震与火灾的复合破坏，让「城市消失」成为字面意义的事实。公有领域开放。
-  
-  看这张照片先找火光的方位：从马林县看旧金山，烟柱的位置对应城市不同街区的燃烧状态；再看金门大桥的缺席——它 1937 年才建成，1906 年的金门海峡只有渡轮。
+
+
+  看这张照片先找火光的方位：从马林县看旧金山，烟柱的位置对应城市不同街区的燃烧状态；再看金门大桥的缺席——它 1937 年才建成，1906 年的金门海峡只有渡轮。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Fire damage after San Francisco earthq](https://photo20c.chenhua.net/photos/1900s/auto-e1ea068a-1f6b41bb.jpg)

@@ -37,15 +37,13 @@ license_snapshot:
   fetched_at: '2026-11-09T09:37:23'
   raw_license: Public domain
   credit: Boyer, Dwight
-  description: 'Miami and Erie Canal boat, Ohio (approximately 1900) - DPLA - f952cf2b98d21d51862c62a921c6024b
-    | A circa 1900 view of a man standing near the stern of a canal boat as it is
-    pulled underneath a railroad bridge on the Miami and Erie Canal. Terms associated
-    with the photograph are: Canal-boats | Railroad bridges | Miami and Erie Canal
-    (Ohio) | File URL IIIF manifest Catalog record | 1900'
+  description: 'Miami and Erie Canal boat, Ohio (approximately 1900) - DPLA - f952cf2b98d21d51862c62a921c6024b |
+    A circa 1900 view of a man standing near the stern of a canal boat as it is pulled underneath a railroad bridge
+    on the Miami and Erie Canal. Terms associated with the photograph are: Canal-boats | Railroad bridges | Miami
+    and Erie Canal (Ohio) | File URL IIIF manifest Catalog record | 1900'
   date_original: '1900'
   source_ref: File:Miami and Erie Canal boat, Ohio (approximately 1900) - DPLA - f952cf2b98d21d51862c62a921c6024b.jpg
-  file_or_record: File:Miami and Erie Canal boat, Ohio (approximately 1900) - DPLA
-    - f952cf2b98d21d51862c62a921c6024b.jpg
+  file_or_record: File:Miami and Erie Canal boat, Ohio (approximately 1900) - DPLA - f952cf2b98d21d51862c62a921c6024b.jpg
 evidence:
   claim: 1900 《Miami and Erie Canal boat, Ohio (appro》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
@@ -75,14 +73,18 @@ image_original_sha256: 2b42532c9d3a19ed85801716caefd8d35c047d18880532ba7dbb0fa91
 image_processing: long-edge-1600-q82
 title_original: Miami and Erie Canal boat, Ohio (appro
 title_note: 按源站描述补全题名
-note: |-
-  一张约 1900 年的纪实照片：俄亥俄州迈阿密-伊利运河（Miami and Erie Canal）上，一名男子站在运河船尾，船正被拖过一座铁路桥下。记录署名 Dwight Boyer，来源维基共享资源，公有领域，藏于数字公共图书馆联盟（DPLA）；源站著录注明主题词：运河船、铁路桥、迈阿密-伊利运河（俄亥俄州）。
-  
+note: '一张约 1900 年的纪实照片：俄亥俄州迈阿密-伊利运河（Miami and Erie Canal）上，一名男子站在运河船尾，船正被拖过一座铁路桥下。记录署名 Dwight Boyer，来源维基共享资源，公有领域，藏于数字公共图书馆联盟（DPLA）；源站著录注明主题词：运河船、铁路桥、迈阿密-伊利运河（俄亥俄州）。
+
+
   迈阿密-伊利运河是 19 世纪俄亥俄州重要的运输动脉：连接托莱多与辛辛那提，运输煤炭、木材与农产品；运河船（canal boat）由骡马沿 towpath 牵引，穿过运河沿线密布的桥梁——铁路桥与运河的交叉正是世纪之交交通竞争的写照：铁路正在取代运河。看这张照片先找船与桥的关系：船桅低矮才能过桥，桥拱与船的尺寸对照；再看船尾的男子——牵引或操舵的位置。
-  
+
+
   1900 年的迈阿密-伊利运河已近衰落期：1911 年后逐渐废弃；这张照片记录了运河时代与铁路时代交叠的瞬间。公有领域开放。
-  
-  看这张照片先找桥拱与船的空隙：船过桥的空间就是运河时代的尺度；再看船尾的人——牵引与操舵的分工。
+
+
+  看这张照片先找桥拱与船的空隙：船过桥的空间就是运河时代的尺度；再看船尾的人——牵引与操舵的分工。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Miami and Erie Canal boat, Ohio (approximately 1900) - DPLA - f952cf2b98d21d51862c62a921c6024b](https://photo20c.chenhua.net/photos/1900s/auto-fea1aa3d-2b42532c.jpg)

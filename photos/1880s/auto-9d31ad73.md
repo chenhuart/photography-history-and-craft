@@ -32,20 +32,18 @@ commercial_ok: true
 usage_code: U1
 fetched_at: '2026-11-08T21:47:55'
 upstream: commons
-classification: heuristic，region 已按 quality-revert 规则校正；region 由 regionfix v1.0 按整词词库校正；provenance
-  v1.0 补齐 rights；reclass v1.0 重判
+classification: heuristic，region 已按 quality-revert 规则校正；region 由 regionfix v1.0 按整词词库校正；provenance v1.0 补齐 rights；reclass
+  v1.0 重判
 license_snapshot:
   fetched_at: '2026-11-08T21:47:55'
   raw_license: Public domain
   credit: Willoughby Wallace Hooper
-  description: Baker's shop, Mandalay Chinatown | Photograph of a baker’s shop in
-    the Chinese quarter of Mandalay in Burma (Myanmar), taken by Willoughby Wallace
-    Hooper in 1886. The war culminated in the annexation of Upper Burma by the British
-    on 1 January 1886. Chinese communities had existed for many centuries in rural
-    Burma and were largely formed by migrants travelling overland from China into
-    Burma along the north-eastern trade routes. The urban Chinese population originated
-    during the colonial era when Chinese from the coastal provinces of China came
-    by sea to work as merchants, among other profession
+  description: Baker's shop, Mandalay Chinatown | Photograph of a baker’s shop in the Chinese quarter of Mandalay
+    in Burma (Myanmar), taken by Willoughby Wallace Hooper in 1886. The war culminated in the annexation of Upper
+    Burma by the British on 1 January 1886. Chinese communities had existed for many centuries in rural Burma and
+    were largely formed by migrants travelling overland from China into Burma along the north-eastern trade routes.
+    The urban Chinese population originated during the colonial era when Chinese from the coastal provinces of China
+    came by sea to work as merchants, among other profession
   date_original: '1886'
   source_ref: File:Baker's shop, Mandalay Chinatown.jpg
   file_or_record: File:Baker's shop, Mandalay Chinatown.jpg
@@ -76,16 +74,21 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: d6b1c7febcb00ab8b037a7ba7548a41e0e6aebcea6ba72868515e0b0f5e6d007
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1886 年的摄影影像：曼德勒华人区的面包店（Bakers shop），摄于缅甸曼德勒，记录者威洛比·华莱士·胡珀（Willoughby Wallace Hooper）；来源维基共享资源，公有领域。
-  
+note: '一张 1886 年的摄影影像：曼德勒华人区的面包店（Bakers shop），摄于缅甸曼德勒，记录者威洛比·华莱士·胡珀（Willoughby Wallace Hooper）；来源维基共享资源，公有领域。
+
+
   源站著录交代了背景：照片拍于 1886 年，缅甸曼德勒的华人（Chinese quarter）街区内；同年的战争以英国于 1886 年 1 月 1 日吞并上缅甸告终。缅甸的华人社区由来已久，多经陆路自中国云南迁入，在城镇经营餐饮、杂货与手工业——这张面包店照片记录的正是华人社区在曼德勒的商业形态之一。
-  
+
+
   胡珀是英属缅甸的官员兼摄影者，其缅甸系列影像后来成为研究殖民时代缅甸社会的重要材料。
-  
+
+
   1886 年正是缅甸被吞并之年，这张照片因此兼具社区记录与时代转折的语境。
-  
-  看这张照片先找店面的招牌与陈列，再看店主与顾客的活动——华人社区的日常，就藏在这样的店铺照片里。
+
+
+  看这张照片先找店面的招牌与陈列，再看店主与顾客的活动——华人社区的日常，就藏在这样的店铺照片里。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Baker's shop, Mandalay Chinatown](https://photo19c.chenhua.net/photos/1880s/auto-9d31ad73-d6b1c7fe.jpg)

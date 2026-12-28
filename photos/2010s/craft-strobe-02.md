@@ -38,12 +38,12 @@ license_snapshot:
   credit: Own work
   description: Photo studio equipment - flash and reflectors
   date_original: 2019-04-16
-  source_ref: 'File:Photo studio equipment - flash and reflectors.jpg'
-  file_or_record: 'File:Photo studio equipment - flash and reflectors.jpg'
+  source_ref: File:Photo studio equipment - flash and reflectors.jpg
+  file_or_record: File:Photo studio equipment - flash and reflectors.jpg
 evidence:
   claim: 2019 影室闪光灯与反光罩
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:Photo studio equipment - flash and reflectors.jpg'
+  catalog_id: File:Photo studio equipment - flash and reflectors.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Photo_studio_equipment_-_flash_and_reflectors.jpg
   checked_at: '2026-12-10'
   status: 已核对源站著录
@@ -59,11 +59,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Photo_studio_equipment_-_flash_and_reflectors.jpg/1920px-Photo_studio_equipment_-_flash_and_reflectors.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/40/Photo_studio_equipment_-_flash_and_reflectors.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2019 年 4 月 16 日拍摄的影室器材照片：闪光灯头与金属反光罩，Dmitry Makeev 摄，CC BY-SA 4.0 授权；源站题名即「影室器材——闪光与反光罩」。
+note: '一张 2019 年 4 月 16 日拍摄的影室器材照片：闪光灯头与金属反光罩，Dmitry Makeev 摄，CC BY-SA 4.0 授权；源站题名即「影室器材——闪光与反光罩」。
+
   原注的读法是「最基础的打法」：影室里的闪光灯头与金属反光罩——裸灯加标准罩是影室闪光最基础的形态，光线硬、方向性强。影室闪光（strobe）瞬间放电凝固运动；造型灯让你提前看到光效——闪光的色温稳定、亮度可控，是影室的标准光源。反光罩把光聚拢成方向性强的硬光，与柔光箱的软光正好是光谱的两端。
+
   看这组器材先对比两种光效：反光罩的硬光边缘分明，柔光箱的软光阴影渐变——同一只灯头，换附件就是换一种光。
-  灯头与金属反光罩并列陈列，附件的体积与方向关系可见——两种附件的同框，正是硬光与软光对照讨论的实物起点。
+
+  灯头与金属反光罩并列陈列，附件的体积与方向关系可见——两种附件的同框，正是硬光与软光对照讨论的实物起点。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

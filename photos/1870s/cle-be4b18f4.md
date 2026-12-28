@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "The Amir Yakub Khan, General Daod Shah, Habeebula Moustafi, Major Cavagnari, Mr. Jenkyns"
-title_original: "The Amir Yakub Khan, General Daod Shah, Habeebula Moustafi, Major Cava"
+title: The Amir Yakub Khan, General Daod Shah, Habeebula Moustafi, Major Cavagnari, Mr. Jenkyns
+title_original: The Amir Yakub Khan, General Daod Shah, Habeebula Moustafi, Major Cava
 title_note: 按源站题名补全
 year: 1878
 date_label: 1878–80
@@ -40,8 +40,7 @@ license_snapshot:
   raw_license: CC0
   asserted_by: 克利夫兰艺术博物馆
 evidence:
-  claim: 1878–80，The Amir Yakub Khan, General Daod Shah, Habeebula Moustafi, Major
-    Cava。
+  claim: 1878–80，The Amir Yakub Khan, General Daod Shah, Habeebula Moustafi, Major Cava。
   basis: 馆方开放数据著录（CC0）
   catalog_id: 2024.6.b
   reference_url: https://www.clevelandart.org/art/2024.6.b
@@ -67,16 +66,23 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: a292d8288b2bdd620aa7448434a0d2e00e77544787f8675229ac14f31a9dd931
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1878 至 1880 年的蛋白印相照片，题名很长——《The Amir Yakub Khan, General Daod Shah, Habeebula Moustafi, Major Cavagnari, Mr. Jenkyns》，记录的五位人物皆与阿富汗战争末期的英国-阿富汗交涉相关；作者为 John Burke，现藏克利夫兰艺术博物馆（馆藏编号 2024.6.b），CC0 1.0 开放。
-  
-  源站未提供画面著录，但题名本身信息量大：Yakub Khan 即阿富汗埃米尔雅库布汗，Cavagnari 是英国驻喀布尔使团的负责人——1879 年 Cavagnari 使团在喀布尔遇害，成为第二次英阿战争的尾声事件。Burke 作为随军摄影师，这批人物合影记录的正是战争前后的外交与军事场面。
-  
+note: '一张 1878 至 1880 年的蛋白印相照片，题名很长——《The Amir Yakub Khan, General Daod Shah, Habeebula Moustafi, Major Cavagnari,
+  Mr. Jenkyns》，记录的五位人物皆与阿富汗战争末期的英国-阿富汗交涉相关；作者为 John Burke，现藏克利夫兰艺术博物馆（馆藏编号 2024.6.b），CC0 1.0 开放。
+
+
+  源站未提供画面著录，但题名本身信息量大：Yakub Khan 即阿富汗埃米尔雅库布汗，Cavagnari 是英国驻喀布尔使团的负责人——1879 年 Cavagnari 使团在喀布尔遇害，成为第二次英阿战争的尾声事件。Burke
+  作为随军摄影师，这批人物合影记录的正是战争前后的外交与军事场面。
+
+
   蛋白印相是当时随军记录与档案照片的主流工艺。
-  
+
+
   这张照片的价值在于：人物题名与历史事件可以对得上号，是照片与史事互相印证的一例。
-  
-  看这张照片先逐个数画中人，再对照题名的顺序——合影里谁站中间、谁居侧位，本身就是一种外交姿态的呈现。
+
+
+  看这张照片先逐个数画中人，再对照题名的顺序——合影里谁站中间、谁居侧位，本身就是一种外交姿态的呈现。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![The Amir Yakub Khan, General Daod Shah, Habeebula Moustafi, Major Cava](https://photo19c.chenhua.net/photos/1870s/cle-be4b18f4-a292d828.jpg)

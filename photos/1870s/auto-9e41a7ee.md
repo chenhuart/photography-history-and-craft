@@ -4,8 +4,7 @@ collection: photos
 content_type: photograph
 type_evidence: 按源站分类与题名判定
 review_status: clean
-title: Brooklyn Bridge tower in construction, from Robert N. Dennis collection of
-  stereoscopic views
+title: Brooklyn Bridge tower in construction, from Robert N. Dennis collection of stereoscopic views
 year: 1878
 date_label: 约 1870s
 era: 19世纪
@@ -37,21 +36,17 @@ classification: 按 1883 年布鲁克林大桥通车主题归入
 license_snapshot:
   fetched_at: '2026-11-16T19:19:27'
   raw_license: Public domain
-  credit: 'This image is available from the New York Public Library ''s Digital Library
-    under the digital ID G91F173_002F: digitalgallery.nypl.org → digitalcollections.nypl.org'
+  credit: 'This image is available from the New York Public Library ''s Digital Library under the digital ID G91F173_002F:
+    digitalgallery.nypl.org → digitalcollections.nypl.org'
   description: ''
-  date_original: 'Coverage: [1867?-1910?]. Source Imprint: [1867?-1910?]. Digital
-    item published 4-12-2006; updated 2-22-2010.'
-  source_ref: File:Brooklyn Bridge tower in construction, from Robert N. Dennis collection
-    of stereoscopic views.jpg
-  file_or_record: File:Brooklyn Bridge tower in construction, from Robert N. Dennis
-    collection of stereoscopic views.jpg
+  date_original: 'Coverage: [1867?-1910?]. Source Imprint: [1867?-1910?]. Digital item published 4-12-2006; updated
+    2-22-2010.'
+  source_ref: File:Brooklyn Bridge tower in construction, from Robert N. Dennis collection of stereoscopic views.jpg
+  file_or_record: File:Brooklyn Bridge tower in construction, from Robert N. Dennis collection of stereoscopic views.jpg
 evidence:
-  claim: 约 1870s 《Brooklyn Bridge tower in construction, from Robert N. Dennis collection
-    of stereoscopic views》，维基共享资源文件页著录
+  claim: 约 1870s 《Brooklyn Bridge tower in construction, from Robert N. Dennis collection of stereoscopic views》，维基共享资源文件页著录
   basis: Wikimedia Commons 文件页著录（题名、日期、许可逐项核对）
-  catalog_id: File:Brooklyn Bridge tower in construction, from Robert N. Dennis collection
-    of stereoscopic views.jpg
+  catalog_id: File:Brooklyn Bridge tower in construction, from Robert N. Dennis collection of stereoscopic views.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_tower_in_construction%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg
   checked_at: '2026-11-16'
   status: 已核对源站著录
@@ -75,12 +70,16 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 9e13d885f7efcdd4a97f3df516e1bfc4337f9bdf7fcef94bdd91c69757fb0c22
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1870 年代末的立体照片：布鲁克林大桥施工中桥塔的影像，出自 Robert N. Dennis 立体视图收藏。作者佚名，经维基共享资源开放，公有领域。
-  
-  1870 年代正是布鲁克林大桥的建造期：桥塔在东河两岸先后立起，钢丝缆索横跨水面，工程本身即是最重要的「新闻」：大桥是当时世界上最长的悬索桥，施工过程本身就是持续的新闻事件。Dennis 收藏是 19 世纪美国最大的立体视图出版档案——立体照片卡经立体镜观看，把桥塔的深度与高度带进普通家庭的客厅。这张照片的价值在「过程」：桥塔施工中，钢索与脚手架都在画面里，是读一座桥「如何长出来」的材料，也是读 1870 年代纽约的入口。
-  
-  看这张照片先找桥塔的结构：石砌塔身与钢索的接口；再看立体卡的双影像——左右两帧的偏移，正是桥塔深度的来源。
+note: '一张约 1870 年代末的立体照片：布鲁克林大桥施工中桥塔的影像，出自 Robert N. Dennis 立体视图收藏。作者佚名，经维基共享资源开放，公有领域。
+
+
+  1870 年代正是布鲁克林大桥的建造期：桥塔在东河两岸先后立起，钢丝缆索横跨水面，工程本身即是最重要的「新闻」：大桥是当时世界上最长的悬索桥，施工过程本身就是持续的新闻事件。Dennis 收藏是 19 世纪美国最大的立体视图出版档案——立体照片卡经立体镜观看，把桥塔的深度与高度带进普通家庭的客厅。这张照片的价值在「过程」：桥塔施工中，钢索与脚手架都在画面里，是读一座桥「如何长出来」的材料，也是读
+  1870 年代纽约的入口。
+
+
+  看这张照片先找桥塔的结构：石砌塔身与钢索的接口；再看立体卡的双影像——左右两帧的偏移，正是桥塔深度的来源。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Brooklyn Bridge tower in construction, from Robert N. Dennis collection of stereoscopic views](https://photo19c.chenhua.net/photos/1870s/auto-9e41a7ee-9e13d885.jpg)

@@ -37,14 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-08T21:59:44'
   raw_license: Public domain
   credit: NASA Hubble Space Telescope
-  description: Hubble Space Telescope Deployment from Shuttle Discovery (27512135784)
-    | The Hubble Space Telescope, still in the grasp of Discovery's Remote Manipulator
-    System (RMS), is backdropped over Earth, which is 332 nautical miles below. In
-    this scene, Hubble has deployed one of its solar array panels but is yet to have
-    extended the second. The photo was captured with a 35-mm camera aimed through
-    an overhead window on aft the flight deck on April 25, 1990. | Hubble Space Telescope
-    Deployment from Shuttle Discovery NASA Image and Video Library | Taken on 25 April
-    1990
+  description: Hubble Space Telescope Deployment from Shuttle Discovery (27512135784) | The Hubble Space Telescope,
+    still in the grasp of Discovery's Remote Manipulator System (RMS), is backdropped over Earth, which is 332 nautical
+    miles below. In this scene, Hubble has deployed one of its solar array panels but is yet to have extended the
+    second. The photo was captured with a 35-mm camera aimed through an overhead window on aft the flight deck on
+    April 25, 1990. | Hubble Space Telescope Deployment from Shuttle Discovery NASA Image and Video Library | Taken
+    on 25 April 1990
   date_original: '1990'
   source_ref: File:Hubble Space Telescope Deployment from Shuttle Discovery (27512135784).jpg
   file_or_record: File:Hubble Space Telescope Deployment from Shuttle Discovery (27512135784).jpg
@@ -77,11 +75,15 @@ image_original_sha256: 7b5b5302c8f7737b70f077478b7eae68b9b110db401e13caddc3e6d94
 image_processing: long-edge-1600-q82
 title_original: Hubble Space Telescope Deployment from
 title_note: 按源站描述补全题名
-note: |-
-  一帧 1990 年的航天影像：哈勃空间望远镜仍被「发现号」机械臂抓持，背景是下方 332 海里处的地球，源站著录写明此时望远镜已展开一块太阳翼、第二块尚未展开，影像以 35 毫米相机透过舷窗拍摄，记录署名 NASA，公有领域。
+note: '一帧 1990 年的航天影像：哈勃空间望远镜仍被「发现号」机械臂抓持，背景是下方 332 海里处的地球，源站著录写明此时望远镜已展开一块太阳翼、第二块尚未展开，影像以 35 毫米相机透过舷窗拍摄，记录署名 NASA，公有领域。
+
   这帧影像的构图是「三重结构」：机械臂、望远镜、地球。机械臂是人的延伸，望远镜是机器，地球是背景也是目的地——一台为观测宇宙而生的设备，被另一台机器举在自己服务的星球上方。332 海里的距离在影像里被压缩成一个背景，尺度感正是航天摄影的特产。
+
   看这帧影像先找已展开与未展开的太阳翼：一开一合之间，望远镜的「生命状态」被拍得清清楚楚。
-  补充：画面中机械臂抓持望远镜，背景为下方地球，一块太阳翼已展开；帧出自 NASA 档案影像。
+
+  补充：画面中机械臂抓持望远镜，背景为下方地球，一块太阳翼已展开；帧出自 NASA 档案影像。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Hubble Space Telescope Deployment from Shuttle Discovery (27512135784)](https://photo20c.chenhua.net/photos/1990s/auto-dba461fe-7b5b5302.jpg)

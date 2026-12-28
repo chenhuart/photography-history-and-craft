@@ -36,17 +36,14 @@ classification: 按阿波罗-联盟测试计划归入
 license_snapshot:
   fetched_at: '2026-11-16T19:56:28'
   raw_license: Public domain
-  credit: 'This image or video was catalogued by Lyndon B. Johnson Space Center of
-    the United States National Aeronautics and Space Administration (NASA) under Photo
-    ID: S74-25259 .'
-  description: S74-25259 (June 1974) --- Four crewmen of the joint U.S.-USSR Apollo-Soyuz
-    Test Project mission are photographed beside a Soyuz spacecraft trainer during
-    ASTP crew training activity at the Cosmonaut Training Center (Star City) near
-    Moscow. They are, left to right, astronaut Donald K. Slayton, docking module pilot
-    of the American ASTP prime crew; cosmonaut Valeriy N. Kubasov, engineer of the
-    Soviet ASTP first (prime) crew; cosmonaut Aleksey A. Leonov, commander of the
-    Soviet ASTP first (prime) crew; and astronaut Thomas P. Stafford, commander of
-    the American ASTP prime crew.
+  credit: 'This image or video was catalogued by Lyndon B. Johnson Space Center of the United States National Aeronautics
+    and Space Administration (NASA) under Photo ID: S74-25259 .'
+  description: S74-25259 (June 1974) --- Four crewmen of the joint U.S.-USSR Apollo-Soyuz Test Project mission are
+    photographed beside a Soyuz spacecraft trainer during ASTP crew training activity at the Cosmonaut Training
+    Center (Star City) near Moscow. They are, left to right, astronaut Donald K. Slayton, docking module pilot of
+    the American ASTP prime crew; cosmonaut Valeriy N. Kubasov, engineer of the Soviet ASTP first (prime) crew;
+    cosmonaut Aleksey A. Leonov, commander of the Soviet ASTP first (prime) crew; and astronaut Thomas P. Stafford,
+    commander of the American ASTP prime crew.
   date_original: Taken in June 1974
   source_ref: File:TRAINING - APOLLO-SOYUZ TEST PROJECT (ASTP) (MOSCOW) (S74-25259).jpg
   file_or_record: File:TRAINING - APOLLO-SOYUZ TEST PROJECT (ASTP) (MOSCOW) (S74-25259).jpg
@@ -77,11 +74,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 2f2dca510bc9227543a4e7dac587fc12f46f7b16c9188b26f9a8720bfc4a4401
 image_processing: long-edge-1600-q82
-note: |-
-  一帧 1974 年 6 月的航天影像：阿波罗-联盟测试计划（ASTP）的四名乘组人员站在联盟号飞船教练器旁，摄于莫斯科附近的加加林宇航员训练中心（明星城），编号 S74-25259，NASA 作品，公有领域。源站著录列出人物：美国对接舱飞行员唐纳德·斯莱顿与苏联乘组工程师瓦列里·库巴索夫等。
+note: '一帧 1974 年 6 月的航天影像：阿波罗-联盟测试计划（ASTP）的四名乘组人员站在联盟号飞船教练器旁，摄于莫斯科附近的加加林宇航员训练中心（明星城），编号 S74-25259，NASA 作品，公有领域。源站著录列出人物：美国对接舱飞行员唐纳德·斯莱顿与苏联乘组工程师瓦列里·库巴索夫等。
+
   ASTP 是美苏首次联合太空任务，1975 年 7 月实现对接；联合训练从 1974 年就在苏联境内进行——宇航员合练、语言磨合、互检设备，冷战里最不像冷战的一段工作日常被相机记了下来。教练器与真飞船外观几乎一致，训练用的就是「真的复制品」。
+
   看这帧影像先找四人站的位置关系：两套航天服、两种徽章站在同一架教练器旁——合影本身就是外交。
-  补充：四人站成两排，教练器座舱盖敞开，室内照明均匀；帧出自 NASA 档案编号 S74-25259。
+
+  补充：四人站成两排，教练器座舱盖敞开，室内照明均匀；帧出自 NASA 档案编号 S74-25259。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![TRAINING - APOLLO-SOYUZ TEST PROJECT (ASTP) (MOSCOW) (S74-25259)](https://photo20c.chenhua.net/photos/1970s/auto-05caa297-2f2dca51.jpg)

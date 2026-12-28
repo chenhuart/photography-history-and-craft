@@ -35,15 +35,15 @@ classification: heuristic（按检索词与题名推断，可校正）
 license_snapshot:
   fetched_at: '2026-12-10T21:55:10'
   raw_license: CC BY-SA 4.0
-  credit: 'https://produktfoto-service.de'
+  credit: https://produktfoto-service.de
   description: Professional product photography in a photo studio
   date_original: 26.Februar 2026
-  source_ref: 'File:Professionelle Produktfotografie im Fotostudio.jpg'
-  file_or_record: 'File:Professionelle Produktfotografie im Fotostudio.jpg'
+  source_ref: File:Professionelle Produktfotografie im Fotostudio.jpg
+  file_or_record: File:Professionelle Produktfotografie im Fotostudio.jpg
 evidence:
   claim: 2026 影室产品布光
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:Professionelle Produktfotografie im Fotostudio.jpg'
+  catalog_id: File:Professionelle Produktfotografie im Fotostudio.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Professionelle_Produktfotografie_im_Fotostudio.jpg
   checked_at: '2026-12-10'
   status: 已核对源站著录
@@ -59,11 +59,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Professionelle_Produktfotografie_im_Fotostudio.jpg/1920px-Professionelle_Produktfotografie_im_Fotostudio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/cb/Professionelle_Produktfotografie_im_Fotostudio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2026 年 2 月 26 日拍摄的影室照片：影室里的产品摄影现场，Klaus Ohlenschläger 摄，CC BY-SA 4.0 授权；源站题名即「影室里的专业产品摄影」。
+note: '一张 2026 年 2 月 26 日拍摄的影室照片：影室里的产品摄影现场，Klaus Ohlenschläger 摄，CC BY-SA 4.0 授权；源站题名即「影室里的专业产品摄影」。
+
   原注的读法是「光域与输出配合」：柔光箱与反光板围出的光域，闪光输出与光圈配合决定产品表面的明暗分布。闪光曝光不靠估计靠测量：入射式闪光测光表读的是被摄体接收到的闪光量，与距离和附件无关；外场训练与影室布光的核心都是同一件事——让光量可控、可复现。产品摄影里，「光域」就是柔光箱与反光板共同围出的可控空间。
+
   产品摄影里，「光域」就是柔光箱与反光板共同围出的可控空间——输出与光圈的配合，决定产品表面的明暗分布；闪光曝光不靠估计靠测量。
-  看这个影室先找光域的边界：柔光箱与反光板各在哪一侧、产品落在光域的哪个位置——输出与光圈的配合，决定产品表面的明暗分布。
+
+  看这个影室先找光域的边界：柔光箱与反光板各在哪一侧、产品落在光域的哪个位置——输出与光圈的配合，决定产品表面的明暗分布。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

@@ -38,12 +38,12 @@ license_snapshot:
   credit: Own work
   description: X-Rite ColorChecker Passport Photo 2
   date_original: '2024-11-08 17:08:25'
-  source_ref: 'File:2024 X-Rite ColorChecker Passport Photo 2 (1).jpg'
-  file_or_record: 'File:2024 X-Rite ColorChecker Passport Photo 2 (1).jpg'
+  source_ref: File:2024 X-Rite ColorChecker Passport Photo 2 (1).jpg
+  file_or_record: File:2024 X-Rite ColorChecker Passport Photo 2 (1).jpg
 evidence:
   claim: 2024 ColorChecker Passport 2 色卡
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:2024 X-Rite ColorChecker Passport Photo 2 (1).jpg'
+  catalog_id: File:2024 X-Rite ColorChecker Passport Photo 2 (1).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:2024_X-Rite_ColorChecker_Passport_Photo_2_(1).jpg
   checked_at: '2026-12-10'
   status: 已核对源站著录
@@ -59,11 +59,16 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/2024_X-Rite_ColorChecker_Passport_Photo_2_%281%29.jpg/1920px-2024_X-Rite_ColorChecker_Passport_Photo_2_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/b/b9/2024_X-Rite_ColorChecker_Passport_Photo_2_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2024 年 11 月 8 日傍晚拍摄的色卡照片：2024 款 X-Rite ColorChecker Passport Photo 2，Jacek Halicki 摄，CC BY-SA 4.0 授权；源站题名即「2024 X-Rite ColorChecker Passport Photo 2」。
+note: '一张 2024 年 11 月 8 日傍晚拍摄的色卡照片：2024 款 X-Rite ColorChecker Passport Photo 2，Jacek Halicki 摄，CC BY-SA 4.0 授权；源站题名即「2024
+  X-Rite ColorChecker Passport Photo 2」。
+
   原注的读法是「色彩还原的物理基准」：24 个标准色块加灰阶，校色与白平衡修正的物理基准。ColorChecker 色卡是色彩还原的物理基准：二十四块标准色块覆盖常见肤色与材质，拍一张、在软件里取样，白平衡与色彩曲线就有了锚点。没有基准的「准确」只是感觉，有了基准的偏差才能被量化修正。
+
   Passport 2 的便携折页设计让摄影师可以把它带进每一个现场，在自然光或人造光下各拍一张参考，后期就能精确还原现场色彩。
-  看这张色卡先找灰阶：从白到黑的中性过渡是基准中的基准——标准色块定肤色，灰阶定中性，两者合起来才是完整的校准参照；Passport 2 的便携折页设计，正是为了让摄影师把它带进每一个现场。
+
+  看这张色卡先找灰阶：从白到黑的中性过渡是基准中的基准——标准色块定肤色，灰阶定中性，两者合起来才是完整的校准参照；Passport 2 的便携折页设计，正是为了让摄影师把它带进每一个现场。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

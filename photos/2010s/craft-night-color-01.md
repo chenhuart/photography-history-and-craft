@@ -39,12 +39,12 @@ license_snapshot:
   credit: Own work
   description: Colorful neon street signs in Kabukichō , Shinjuku , Tokyo , Japan.
   date_original: '2019-06-06 19:44:10'
-  source_ref: 'File:Colorful neon street signs in Kabukichō, Shinjuku, Tokyo.jpg'
-  file_or_record: 'File:Colorful neon street signs in Kabukichō, Shinjuku, Tokyo.jpg'
+  source_ref: File:Colorful neon street signs in Kabukichō, Shinjuku, Tokyo.jpg
+  file_or_record: File:Colorful neon street signs in Kabukichō, Shinjuku, Tokyo.jpg
 evidence:
   claim: 2019 新宿歌舞伎町霓虹
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:Colorful neon street signs in Kabukichō, Shinjuku, Tokyo.jpg'
+  catalog_id: File:Colorful neon street signs in Kabukichō, Shinjuku, Tokyo.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Colorful_neon_street_signs_in_Kabukich%C5%8D,_Shinjuku,_Tokyo.jpg
   checked_at: '2026-12-10'
   status: 已核对源站著录
@@ -60,12 +60,17 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Colorful_neon_street_signs_in_Kabukich%C5%8D%2C_Shinjuku%2C_Tokyo.jpg/1920px-Colorful_neon_street_signs_in_Kabukich%C5%8D%2C_Shinjuku%2C_Tokyo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/d/dc/Colorful_neon_street_signs_in_Kabukich%C5%8D%2C_Shinjuku%2C_Tokyo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2019 年 6 月 6 日夜晚拍摄的东京新宿歌舞伎町街景照片，Basile Morin 摄，CC BY-SA 4.0 授权；源站题名即「新宿歌舞伎町 colorful 霓虹街牌」。
+note: '一张 2019 年 6 月 6 日夜晚拍摄的东京新宿歌舞伎町街景照片，Basile Morin 摄，CC BY-SA 4.0 授权；源站题名即「新宿歌舞伎町 colorful 霓虹街牌」。
+
   原注的读法是「夜间色彩管理」：霓虹的品红、钠灯的橙黄、LED 的冷白混在一条街上——白平衡怎么设都「不对」。夜间的色彩管理不是还原，是选择保留哪种光源的情绪；夜间人工光源色温复杂，白平衡在这里不是技术修正，而是风格取舍。
+
   歌舞伎町是东京霓虹最密集的区域，这条街的色温混杂程度本身就是教材。
+
   看这张街景先分区找光源：霓虹招牌的品红、路灯的橙黄、灯箱的冷白各占一片——再想白平衡保住了哪一种情绪，放弃了哪一种。
-  街牌层层叠叠挂满立面，品红、橙黄与冷白的光带在画面里分区出现——歌舞伎町的色温混杂被直接拍进画面，教材级的光源分布一目了然。
+
+  街牌层层叠叠挂满立面，品红、橙黄与冷白的光带在画面里分区出现——歌舞伎町的色温混杂被直接拍进画面，教材级的光源分布一目了然。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

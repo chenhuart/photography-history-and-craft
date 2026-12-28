@@ -38,12 +38,12 @@ license_snapshot:
   credit: Own work
   description: SD card reader
   date_original: '2022-01-07 21:26:30'
-  source_ref: 'File:SD card reader.jpg'
-  file_or_record: 'File:SD card reader.jpg'
+  source_ref: File:SD card reader.jpg
+  file_or_record: File:SD card reader.jpg
 evidence:
   claim: 2022 SD 卡读卡器
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:SD card reader.jpg'
+  catalog_id: File:SD card reader.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:SD_card_reader.jpg
   checked_at: '2026-12-11'
   status: 已核对源站著录
@@ -59,11 +59,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/SD_card_reader.jpg/1920px-SD_card_reader.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/4d/SD_card_reader.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2022 年 1 月 7 日晚间拍摄的照片：SD 卡读卡器，Dineshkumar Nallaveerappan 摄，CC BY-SA 4.0 授权；源站题名即「SD 卡读卡器」。
+note: '一张 2022 年 1 月 7 日晚间拍摄的照片：SD 卡读卡器，Dineshkumar Nallaveerappan 摄，CC BY-SA 4.0 授权；源站题名即「SD 卡读卡器」。
+
   原注的读法是「导入环节的中转站」：速度决定效率——RAW 文件大，读卡器与接口带宽是瓶颈常客。RAW 工作流的第一课是导入：存储卡、读卡器、电脑接口，每一环的带宽都决定效率；备份完成前，卡里的帧不能删。读卡器虽小，却是导入链路上最容易被忽视的一环。
+
   看导入先查带宽：读卡器、接口、硬盘，每一环都决定 RAW 入库速度——备份完成前，卡里的帧一帧都不能删，这是导入环节的铁律；读卡器是这条链上最容易被忽视的一环——它的带宽直接决定 RAW 入库速度，慢一环，整条流程都被拖住。
-  读卡器的接口与机身形态在画面里清晰可辨——导入链上最容易被忽视的一环，它的实物形态被直接记录在案。
+
+  读卡器的接口与机身形态在画面里清晰可辨——导入链上最容易被忽视的一环，它的实物形态被直接记录在案。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

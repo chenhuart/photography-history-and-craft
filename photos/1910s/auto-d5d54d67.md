@@ -36,21 +36,17 @@ classification: heuristic（按检索词与题名推断，可校正）
 license_snapshot:
   fetched_at: '2026-11-09T11:31:08'
   raw_license: Public domain
-  credit: Edward Ratcliffe Garth Russell Evans; Huxley, Leonard; Ponting, Herbert
-    George; Scott, Robert Falcon
-  description: To the South Pole. Captain Scott's own story told from his journals
-    (Page 254) BHL48505442 | To the South Pole. Captain Scott's own story told from
-    his journals / | https://www.biodiversitylibrary.org/pageimage/48505442 | 1913
+  credit: Edward Ratcliffe Garth Russell Evans; Huxley, Leonard; Ponting, Herbert George; Scott, Robert Falcon
+  description: To the South Pole. Captain Scott's own story told from his journals (Page 254) BHL48505442 | To the
+    South Pole. Captain Scott's own story told from his journals / | https://www.biodiversitylibrary.org/pageimage/48505442
+    | 1913
   date_original: '1913'
-  source_ref: File:To the South Pole. Captain Scott's own story told from his journals
-    (Page 254) BHL48505442.jpg
-  file_or_record: File:To the South Pole. Captain Scott's own story told from his
-    journals (Page 254) BHL48505442.jpg
+  source_ref: File:To the South Pole. Captain Scott's own story told from his journals (Page 254) BHL48505442.jpg
+  file_or_record: File:To the South Pole. Captain Scott's own story told from his journals (Page 254) BHL48505442.jpg
 evidence:
   claim: 1913 《To the South Pole. Captain Scott's own》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:To the South Pole. Captain Scott's own story told from his journals
-    (Page 254) BHL48505442.jpg
+  catalog_id: File:To the South Pole. Captain Scott's own story told from his journals (Page 254) BHL48505442.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:To_the_South_Pole._Captain_Scott%27s_own_story_told_from_his_journals_(Page_254)_BHL48505442.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -74,12 +70,17 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: e7a5f5c0db7ed762a91e3aae0fde2c1386fe3498e878e90f03e31de210bc2ea8
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1913 年的照片：刊于《To the South Pole》书中的第 254 页插图。记录关联 Edward Evans（Scott 探险队队员）、整理者 Leonard Huxley、摄影师 Herbert Ponting 与 Robert Falcon Scott 船长，藏 Biodiversity Heritage Library 扫描（编号 BHL48505442），公有领域。
-  
+note: '一张约 1913 年的照片：刊于《To the South Pole》书中的第 254 页插图。记录关联 Edward Evans（Scott 探险队队员）、整理者 Leonard Huxley、摄影师 Herbert
+  Ponting 与 Robert Falcon Scott 船长，藏 Biodiversity Heritage Library 扫描（编号 BHL48505442），公有领域。
+
+
   这本书以 Scott 船长的日记为底本，由 Huxley 整理，讲述 1910–1913 年南极点探险；Ponting 的随队影像构成书中插图主体。探险队抵达南极点后返航途中全员遇难，这批随书出版的影像成为公众认识这次探险的官方视觉文本——书页上的每一帧都经过编辑选择，图像在此承担叙事与纪念的双重功能：它们是探险的见证，也是讣告的插图。
-  
-  来源为 Biodiversity Heritage Library 图书页扫描，公有领域。看这张照片先注意书页版式：插图与正文文字的排布关系说明图像在书中承担叙事功能——它不是独立作品，而是被文字引导着被观看的；对照第 254 页的文字，图像在为日记作证，图文互文是这本书的核心结构。
+
+
+  来源为 Biodiversity Heritage Library 图书页扫描，公有领域。看这张照片先注意书页版式：插图与正文文字的排布关系说明图像在书中承担叙事功能——它不是独立作品，而是被文字引导着被观看的；对照第
+  254 页的文字，图像在为日记作证，图文互文是这本书的核心结构。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![To the South Pole. Captain Scott's own](https://photo20c.chenhua.net/photos/1910s/auto-d5d54d67-e7a5f5c0.jpg)

@@ -37,22 +37,17 @@ license_snapshot:
   fetched_at: '2026-11-09T09:37:25'
   raw_license: Public domain
   credit: File URL IIIF manifest Catalog record
-  description: 'Miami and Erie Canal, Defiance, Ohio (approximately 1900) - DPLA -
-    0deb840b88941ed4f532bc0170b2b6a3 | A canal boat goes through lock 13 on the Miami
-    and Erie Canal at Defiance, Ohio in this colorized photo. Terms associated with
-    the photograph are: locks (hydraulic engineering) | canal boats | Miami and Erie
-    Canal (Defiance, Ohio) | Defiance (Ohio) | File URL IIIF manifest Catalog record
-    | 1900'
+  description: 'Miami and Erie Canal, Defiance, Ohio (approximately 1900) - DPLA - 0deb840b88941ed4f532bc0170b2b6a3
+    | A canal boat goes through lock 13 on the Miami and Erie Canal at Defiance, Ohio in this colorized photo. Terms
+    associated with the photograph are: locks (hydraulic engineering) | canal boats | Miami and Erie Canal (Defiance,
+    Ohio) | Defiance (Ohio) | File URL IIIF manifest Catalog record | 1900'
   date_original: '1900'
-  source_ref: File:Miami and Erie Canal, Defiance, Ohio (approximately 1900) - DPLA
-    - 0deb840b88941ed4f532bc0170b2b6a3.jpg
-  file_or_record: File:Miami and Erie Canal, Defiance, Ohio (approximately 1900) -
-    DPLA - 0deb840b88941ed4f532bc0170b2b6a3.jpg
+  source_ref: File:Miami and Erie Canal, Defiance, Ohio (approximately 1900) - DPLA - 0deb840b88941ed4f532bc0170b2b6a3.jpg
+  file_or_record: File:Miami and Erie Canal, Defiance, Ohio (approximately 1900) - DPLA - 0deb840b88941ed4f532bc0170b2b6a3.jpg
 evidence:
   claim: 1900 《Miami and Erie Canal, Defiance, Ohio (》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Miami and Erie Canal, Defiance, Ohio (approximately 1900) - DPLA
-    - 0deb840b88941ed4f532bc0170b2b6a3.jpg
+  catalog_id: File:Miami and Erie Canal, Defiance, Ohio (approximately 1900) - DPLA - 0deb840b88941ed4f532bc0170b2b6a3.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Miami_and_Erie_Canal,_Defiance,_Ohio_(approximately_1900)_-_DPLA_-_0deb840b88941ed4f532bc0170b2b6a3.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -78,12 +73,15 @@ image_original_sha256: 7ba5949f22243b8e4b748bee05df5dbaa0196a129b39dd46ca0f8f36f
 image_processing: long-edge-1600-q82
 title_original: Miami and Erie Canal, Defiance, Ohio (
 title_note: 按源站描述补全题名
-note: |-
-  一张约 1900 年的上色纪实照片：俄亥俄州代顿（Defiance）的迈阿密—伊利运河（Miami and Erie Canal），一艘 canal boat 正通过 13 号船闸，经数字公共图书馆（DPLA）开放，公有领域。源站著录给出的关键词是：船闸、运河船、迈阿密—伊利运河（代顿）。
-  
+note: '一张约 1900 年的上色纪实照片：俄亥俄州代顿（Defiance）的迈阿密—伊利运河（Miami and Erie Canal），一艘 canal boat 正通过 13 号船闸，经数字公共图书馆（DPLA）开放，公有领域。源站著录给出的关键词是：船闸、运河船、迈阿密—伊利运河（代顿）。
+
+
   迈阿密—伊利运河是俄亥俄州早期最重要的运输动脉，连接俄亥俄河与伊利湖，船闸是它克服地形高差的工程语言；世纪之交运河客运货运渐让位于铁路，但运河仍是工业城镇的供水与排污通道。这张照片的上色（colorized）说明它经过了后期手工着色处理——这是那个年代照片进入家庭相册与商业展示的常见做法。照片经维基共享资源开放，公有领域。
-  
-  看这张照片先找船闸的闸门与水位差：运河船过闸，靠的是水的重力——这是前铁路时代工程最直观的一课。
+
+
+  看这张照片先找船闸的闸门与水位差：运河船过闸，靠的是水的重力——这是前铁路时代工程最直观的一课。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Miami and Erie Canal, Defiance, Ohio (approximately 1900) - DPLA - 0deb840b88941ed4f532bc0170b2b6a3](https://photo20c.chenhua.net/photos/1900s/auto-4fe8c7c7-7ba5949f.jpg)

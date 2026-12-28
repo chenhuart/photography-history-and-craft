@@ -4,8 +4,10 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "American Red Cross - Ambulances - American Red Cross Ambulances on the way to the Italian Front. Here are seen some of the hundreds of Red Cross ambulances that were in Italy 1918, helping to bring back the wound(...) - NARA - 20803448"
-title_original: "American Red Cross - Ambulances - Amer"
+title: American Red Cross - Ambulances - American Red Cross Ambulances on the way to the Italian Front. Here are
+  seen some of the hundreds of Red Cross ambulances that were in Italy 1918, helping to bring back the wound(...)
+  - NARA - 20803448
+title_original: American Red Cross - Ambulances - Amer
 title_note: 按源站题名补全
 year: 1918
 date_label: '1918'
@@ -39,28 +41,24 @@ license_snapshot:
   fetched_at: '2026-11-09T10:07:47'
   raw_license: Public domain
   credit: Unknown author Unknown author or not provided
-  description: 'American Red Cross - Ambulances - American Red Cross Ambulances on
-    the way to the Italian Front. Here are seen some of the hundreds of Red Cross
-    ambulances that were in Italy 1918, helping to bring back the wounded from the
-    battlefield. This photo ws taken in Milan just as the ambulances started for the
-    battlefront | Scope and content: Photographer: Kadell & Herbert | U.S. National
-    Archives and Records Administration | Taken in 1918 (1917 – 1918)'
+  description: 'American Red Cross - Ambulances - American Red Cross Ambulances on the way to the Italian Front.
+    Here are seen some of the hundreds of Red Cross ambulances that were in Italy 1918, helping to bring back the
+    wounded from the battlefield. This photo ws taken in Milan just as the ambulances started for the battlefront
+    | Scope and content: Photographer: Kadell & Herbert | U.S. National Archives and Records Administration | Taken
+    in 1918 (1917 – 1918)'
   date_original: '1918'
-  source_ref: File:American Red Cross - Ambulances - American Red Cross Ambulances
-    on the way to the Italian Front. Here are seen some of the hundreds of Red Cross
-    ambulances that were in Italy 1918, helping to bring back the wound(...) - NARA
-    - 20803448.jpg
-  file_or_record: File:American Red Cross - Ambulances - American Red Cross Ambulances
-    on the way to the Italian Front. Here are seen some of the hundreds of Red Cross
-    ambulances that were in Italy 1918, helping to bring back the wound(...) - NARA
-    - 20803448.jpg
+  source_ref: File:American Red Cross - Ambulances - American Red Cross Ambulances on the way to the Italian Front.
+    Here are seen some of the hundreds of Red Cross ambulances that were in Italy 1918, helping to bring back the
+    wound(...) - NARA - 20803448.jpg
+  file_or_record: File:American Red Cross - Ambulances - American Red Cross Ambulances on the way to the Italian
+    Front. Here are seen some of the hundreds of Red Cross ambulances that were in Italy 1918, helping to bring
+    back the wound(...) - NARA - 20803448.jpg
 evidence:
   claim: 1918 《American Red Cross - Ambulances - Amer》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:American Red Cross - Ambulances - American Red Cross Ambulances
-    on the way to the Italian Front. Here are seen some of the hundreds of Red Cross
-    ambulances that were in Italy 1918, helping to bring back the wound(...) - NARA
-    - 20803448.jpg
+  catalog_id: File:American Red Cross - Ambulances - American Red Cross Ambulances on the way to the Italian Front.
+    Here are seen some of the hundreds of Red Cross ambulances that were in Italy 1918, helping to bring back the
+    wound(...) - NARA - 20803448.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:American_Red_Cross_-_Ambulances_-_American_Red_Cross_Ambulances_on_the_way_to_the_Italian_Front._Here_are_seen_some_of_the_hundreds_of_Red_Cross_ambulances_that_were_in_Italy_1918,_helping_to_bring_back_the_wound(...)_-_NARA_-_20803448.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -85,8 +83,10 @@ image_repo: 20century
 image_original_sha256: d3873e8b2d1f5cd9736575c1a6a8684461066950d2252d853e9848242c4b8e45
 image_processing: long-edge-1600-q82
 topic_note: 人工按题名/画面复核校正
-note: |-
-  一张 1918 年拍摄的纪实照片：美国红十字会救护车队前往意大利前线，画面记录的是数百辆红十字救护车队中的一批——1918 年它们在意大利协助把伤员从战场运回；照片拍摄于米兰，车队即将出发前往前线。作者为卡德尔与赫伯特，现藏美国国家档案馆，编号 20803448，经维基共享资源开放，公有领域。1918 年意大利前线是协约国与奥匈帝国对峙的主战场之一，红十字救护系统在米兰设立车队基地，把伤员从野战医院逐级后送。这类照片多为银盐印相，属于随军摄影与救护系统档案的交叉影像。看这张照片先找车队中救护车的数量与排列方式，再看车辆的品牌与红十字标识——那是救护系统的标准配置，也是这场战争中最庞大的民用后勤网络之一。
+note: 一张 1918 年拍摄的纪实照片：美国红十字会救护车队前往意大利前线，画面记录的是数百辆红十字救护车队中的一批——1918 年它们在意大利协助把伤员从战场运回；照片拍摄于米兰，车队即将出发前往前线。作者为卡德尔与赫伯特，现藏美国国家档案馆，编号
+  20803448，经维基共享资源开放，公有领域。1918 年意大利前线是协约国与奥匈帝国对峙的主战场之一，红十字救护系统在米兰设立车队基地，把伤员从野战医院逐级后送。这类照片多为银盐印相，属于随军摄影与救护系统档案的交叉影像。看这张照片先找车队中救护车的数量与排列方式，再看车辆的品牌与红十字标识——那是救护系统的标准配置，也是这场战争中最庞大的民用后勤网络之一。
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![American Red Cross - Ambulances - Amer](https://photo20c.chenhua.net/photos/1910s/auto-6789e3ba-d3873e8b.jpg)

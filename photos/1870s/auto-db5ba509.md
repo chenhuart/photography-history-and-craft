@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Schepen en roeiboten in de haven van Singapore Harbour, S.pore"
-title_original: "Schepen en roeiboten in de haven van S"
+title: Schepen en roeiboten in de haven van Singapore Harbour, S.pore
+title_original: Schepen en roeiboten in de haven van S
 title_note: 按源站题名补全
 year: 1870
 date_label: '1870'
@@ -39,24 +39,19 @@ license_snapshot:
   fetched_at: '2026-11-09T07:21:30'
   raw_license: CC0
   credit: Rijksmuseum
-  description: 'Schepen en roeiboten in de haven van Singapore Harbour, S.pore (titel
-    op object), RP-F-F01197-AE | Identificatie Titel(s): Schepen en roeiboten in de
-    haven van Singapore. Harbour, S.pore (titel op object) Objecttype: foto Objectnummer:
-    RP-F-F01197-AE Opschriften / Merken: blindstempel, recto: ‘G.R. Lambert Singapore’negatiefnummer,
-    recto: ‘6’ Omschrijving: Onderdeel van Album met 50 foto''s van een reis door
-    Zuidoost-Azië. Vervaardiging Vervaardiger: fotograaf: G.R. Lambert & Co. Plaats
-    vervaardiging: Singapore Datering: ca. 1870 - ca. 1900 Fysieke kenmerken: albuminedruk
-    Materiaal: papier foto'
+  description: 'Schepen en roeiboten in de haven van Singapore Harbour, S.pore (titel op object), RP-F-F01197-AE
+    | Identificatie Titel(s): Schepen en roeiboten in de haven van Singapore. Harbour, S.pore (titel op object)
+    Objecttype: foto Objectnummer: RP-F-F01197-AE Opschriften / Merken: blindstempel, recto: ‘G.R. Lambert Singapore’negatiefnummer,
+    recto: ‘6’ Omschrijving: Onderdeel van Album met 50 foto''s van een reis door Zuidoost-Azië. Vervaardiging Vervaardiger:
+    fotograaf: G.R. Lambert & Co. Plaats vervaardiging: Singapore Datering: ca. 1870 - ca. 1900 Fysieke kenmerken:
+    albuminedruk Materiaal: papier foto'
   date_original: '1870'
-  source_ref: File:Schepen en roeiboten in de haven van Singapore Harbour, S.pore
-    (titel op object), RP-F-F01197-AE.jpg
-  file_or_record: File:Schepen en roeiboten in de haven van Singapore Harbour, S.pore
-    (titel op object), RP-F-F01197-AE.jpg
+  source_ref: File:Schepen en roeiboten in de haven van Singapore Harbour, S.pore (titel op object), RP-F-F01197-AE.jpg
+  file_or_record: File:Schepen en roeiboten in de haven van Singapore Harbour, S.pore (titel op object), RP-F-F01197-AE.jpg
 evidence:
   claim: 1870 《Schepen en roeiboten in de haven van S》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Schepen en roeiboten in de haven van Singapore Harbour, S.pore
-    (titel op object), RP-F-F01197-AE.jpg
+  catalog_id: File:Schepen en roeiboten in de haven van Singapore Harbour, S.pore (titel op object), RP-F-F01197-AE.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Schepen_en_roeiboten_in_de_haven_van_Singapore_Harbour,_S.pore_(titel_op_object),_RP-F-F01197-AE.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -81,12 +76,16 @@ image_repo: 19century
 image_original_sha256: 33a966383183f19d0f6f576375509b2c2b6f6f299c77941f8fd2ce258ad7ae5e
 image_processing: long-edge-1600-q82
 topic_note: 人工按题名/画面复核校正
-note: |-
-  一张 1870 年的东南亚纪实照片：新加坡港（Singapore Harbour）的船只与舢板。记录出自荷兰国家博物馆（编号 RP-F-F01197-AE），属「东南亚旅行 50 帧」相册，压印标记为 G.R. Lambert 新加坡，照片背面有负片编号「6」，以 CC0 开放。
-  
+note: '一张 1870 年的东南亚纪实照片：新加坡港（Singapore Harbour）的船只与舢板。记录出自荷兰国家博物馆（编号 RP-F-F01197-AE），属「东南亚旅行 50 帧」相册，压印标记为 G.R.
+  Lambert 新加坡，照片背面有负片编号「6」，以 CC0 开放。
+
+
   源站著录写明：照片正面有 G.R. Lambert 新加坡压印与负片编号，属一册 50 帧的东南亚旅行相册；画面为新加坡港的船与舢板。1870 年代的新加坡是海峡殖民地核心港：蒸汽船与本地舢板同港，货物、旅客与补给在此交汇，港口照片因此是读贸易史的入口。这类照片既是记录，也是商品——旅行相册里的港口图，是那个年代「环游世界」的常见一站；照片因此既是地理记录，也是旅行文化的样本。
-  
-  看这张照片先找船的种类：西式帆船、蒸汽船与舢板的并存；再看码头与水面——港口照片的价值，正在于保存多种交通方式同框的瞬间。
+
+
+  看这张照片先找船的种类：西式帆船、蒸汽船与舢板的并存；再看码头与水面——港口照片的价值，正在于保存多种交通方式同框的瞬间。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Schepen en roeiboten in de haven van S](https://photo19c.chenhua.net/photos/1870s/auto-db5ba509-33a96638.jpg)

@@ -37,13 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-08T21:58:29'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Aerial view Loos-Hulluch trench system July 1917 | An aerial reconnaissance
-    photograph of the opposing trenches and no-man's land between Loos-en-Gohelle
-    and Hulluch in Artois , France, taken at 7.15 pm, 22 July 1917. German trenches
-    are at the right and bottom, British trenches are at the top left. The vertical
-    line to the left of centre indicates the course of a pre-war road or track. |
-    This photograph Q 45786 comes from the collections of the Imperial War Museums
-    (collection no. 1900-03) | 1917-07-22
+  description: Aerial view Loos-Hulluch trench system July 1917 | An aerial reconnaissance photograph of the opposing
+    trenches and no-man's land between Loos-en-Gohelle and Hulluch in Artois , France, taken at 7.15 pm, 22 July
+    1917. German trenches are at the right and bottom, British trenches are at the top left. The vertical line to
+    the left of centre indicates the course of a pre-war road or track. | This photograph Q 45786 comes from the
+    collections of the Imperial War Museums (collection no. 1900-03) | 1917-07-22
   date_original: '1917'
   source_ref: File:Aerial view Loos-Hulluch trench system July 1917.jpg
   file_or_record: File:Aerial view Loos-Hulluch trench system July 1917.jpg
@@ -74,8 +72,10 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 1fb0e94f89b7a1bcff777267df59ad57a926ef6a3642d51096b286a727251e43
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1917 年 7 月 22 日 19 时 15 分拍摄的空中侦察照片：法国阿图瓦地区卢瓦昂戈埃尔与伊留之间的战壕体系。作者不详，来源为维基共享资源，公有领域。源站著录记载：画面右侧与底部是德军战壕，左上方是英军战壕，中央偏左的垂直线表示一条战前道路或小径的走向。这类空中侦察照片是一战军事摄影的重要门类：飞机把战壕体系的平面布局拍成影像，供参谋部分析敌军工事与地形，照片的价值在于精确而非美感。1917 年 7 月的阿图瓦地区正是战事频繁的地带，这张照片记录的正是战线两侧的对峙形态。看这张照片先找战壕的线条走向与相互关系——两条战线之间是无人区；再看那条垂直线所标示的战前道路，那是战争把和平年代的地貌重新编码的方式。
+note: 一张 1917 年 7 月 22 日 19 时 15 分拍摄的空中侦察照片：法国阿图瓦地区卢瓦昂戈埃尔与伊留之间的战壕体系。作者不详，来源为维基共享资源，公有领域。源站著录记载：画面右侧与底部是德军战壕，左上方是英军战壕，中央偏左的垂直线表示一条战前道路或小径的走向。这类空中侦察照片是一战军事摄影的重要门类：飞机把战壕体系的平面布局拍成影像，供参谋部分析敌军工事与地形，照片的价值在于精确而非美感。1917
+  年 7 月的阿图瓦地区正是战事频繁的地带，这张照片记录的正是战线两侧的对峙形态。看这张照片先找战壕的线条走向与相互关系——两条战线之间是无人区；再看那条垂直线所标示的战前道路，那是战争把和平年代的地貌重新编码的方式。
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Aerial view Loos-Hulluch trench system](https://photo20c.chenhua.net/photos/1910s/auto-4bd19dbc-1fb0e94f.jpg)

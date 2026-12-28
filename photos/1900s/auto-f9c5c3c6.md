@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Chinatown after San Francisco Earthquake 1906"
-title_original: "Chinatown after San Francisco Earthqua"
+title: Chinatown after San Francisco Earthquake 1906
+title_original: Chinatown after San Francisco Earthqua
 title_note: 按源站题名补全
 year: 1906
 date_label: '1906'
@@ -39,11 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T10:07:21'
   raw_license: Public domain
   credit: Edith Irvine
-  description: Chinatown after San Francisco Earthquake 1906 | There are bed frames
-    and some columns of bricks standing on the left and right of the photograph amidst
-    debris and rubble from crumbled homes. There is a large, destroyed building on
-    the right. | Courtesy Edith Irvine Collection , L. Tom Perry Special Collections,
-    Harold B. Lee Library, Brigham Young University, Provo, UT, 84602 | 1906
+  description: Chinatown after San Francisco Earthquake 1906 | There are bed frames and some columns of bricks standing
+    on the left and right of the photograph amidst debris and rubble from crumbled homes. There is a large, destroyed
+    building on the right. | Courtesy Edith Irvine Collection , L. Tom Perry Special Collections, Harold B. Lee
+    Library, Brigham Young University, Provo, UT, 84602 | 1906
   date_original: '1906'
   source_ref: File:Chinatown after San Francisco Earthquake 1906.jpg
   file_or_record: File:Chinatown after San Francisco Earthquake 1906.jpg
@@ -74,14 +73,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: b47aa103bb6abd3014ac49ed6b3f708570a1770ffc51ae7b1f0b59177aee5966
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1906 年的纪实照片：旧金山大地震后的唐人街。记录署名 Edith Irvine，来源维基共享资源，公有领域；源站著录完整记录了画面：画面左右两侧立着床架与几段砖柱，四周是倒塌房屋的废墟与瓦砾，右侧有一座被毁的大建筑。
-  
+note: '一张 1906 年的纪实照片：旧金山大地震后的唐人街。记录署名 Edith Irvine，来源维基共享资源，公有领域；源站著录完整记录了画面：画面左右两侧立着床架与几段砖柱，四周是倒塌房屋的废墟与瓦砾，右侧有一座被毁的大建筑。
+
+
   Edith Irvine 是早期女性摄影实践者，这张照片是她记录的 1906 年旧金山灾难影像之一：地震与大火的复合破坏把唐人街夷为平地，画面里只剩砖柱、床架与瓦砾——居住痕迹的碎片。看这张照片先找残存的结构：孤立的砖柱与床架是建筑消失后的残骸；再看废墟的分布——倒塌的方向与程度。
-  
+
+
   1906 年 4 月 18 日的地震与三天大火摧毁了包括唐人街在内的旧金山市中心；唐人街作为华人社区在灾后经历了重建与争议。Irvine 的照片经杨百翰大学 L. Tom Perry 特别收藏保存，公有领域开放。
-  
-  看这张照片先找砖柱与床架：居住空间的残骸就是灾难的证词；再看废墟的层次——瓦砾的厚度暗示建筑的高度。
+
+
+  看这张照片先找砖柱与床架：居住空间的残骸就是灾难的证词；再看废墟的层次——瓦砾的厚度暗示建筑的高度。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Chinatown after San Francisco Earthqua](https://photo20c.chenhua.net/photos/1900s/auto-f9c5c3c6-b47aa103.jpg)

@@ -36,14 +36,15 @@ license_snapshot:
   fetched_at: '2026-12-10T21:55:10'
   raw_license: CC BY 2.0
   credit: Own work
-  description: A person is focused on their modern camera, adjusting settings while seated in a cozy indoor setting. Soft lighting and comfortable surroundings create a warm atmosphere for photography.
+  description: A person is focused on their modern camera, adjusting settings while seated in a cozy indoor setting.
+    Soft lighting and comfortable surroundings create a warm atmosphere for photography.
   date_original: '2023-04-22 13:31:01'
-  source_ref: 'File:Person holds a modern camera while preparing to capture moments in a cozy indoor setting.jpg'
-  file_or_record: 'File:Person holds a modern camera while preparing to capture moments in a cozy indoor setting.jpg'
+  source_ref: File:Person holds a modern camera while preparing to capture moments in a cozy indoor setting.jpg
+  file_or_record: File:Person holds a modern camera while preparing to capture moments in a cozy indoor setting.jpg
 evidence:
   claim: 2023 拍摄前检查相机
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:Person holds a modern camera while preparing to capture moments in a cozy indoor setting.jpg'
+  catalog_id: File:Person holds a modern camera while preparing to capture moments in a cozy indoor setting.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Person_holds_a_modern_camera_while_preparing_to_capture_moments_in_a_cozy_indoor_setting.jpg
   checked_at: '2026-12-10'
   status: 已核对源站著录
@@ -59,11 +60,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Person_holds_a_modern_camera_while_preparing_to_capture_moments_in_a_cozy_indoor_setting.jpg/1920px-Person_holds_a_modern_camera_while_preparing_to_capture_moments_in_a_cozy_indoor_setting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/8b/Person_holds_a_modern_camera_while_preparing_to_capture_moments_in_a_cozy_indoor_setting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2023 年 4 月 22 日下午拍摄的照片：举起相机准备拍摄前的检查姿态，Shixart1985 摄，CC BY 2.0 授权；源站题名即「在舒适室内准备捕捉瞬间的人拿着现代相机」。
+note: '一张 2023 年 4 月 22 日下午拍摄的照片：举起相机准备拍摄前的检查姿态，Shixart1985 摄，CC BY 2.0 授权；源站题名即「在舒适室内准备捕捉瞬间的人拿着现代相机」。
+
   原注的读法是「按下快门前的逐项过」：取景、对焦点与曝光参数在按下快门前逐项过一遍，能挡住大多数低级失误。拍摄前检查相机是最被低估的习惯：电量、存储卡、日期、白平衡、模式转盘——每项一秒钟，省下的是整趟白拍；常见错误不是技术难度高，而是根本没检查。
+
   举起相机准备拍摄的姿态，就是「检查」的身体语言——取景、对焦、曝光参数在按下快门前逐项过一遍，能挡住大多数低级失误。
-  看这张照片先找握持的姿态：相机举到眼前、手指在快门上——按下快门前的那一秒检查，就是这张照片记录的全部内容。
+
+  看这张照片先找握持的姿态：相机举到眼前、手指在快门上——按下快门前的那一秒检查，就是这张照片记录的全部内容。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

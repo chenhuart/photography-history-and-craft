@@ -37,12 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-09T11:31:30'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Drag Ball in Webster Hall--1920s | Webster Hall, located in Greenwich
-    Village, hosted several Drag Balls during the 1920s. The events were wildly successful
-    and it was one of the few times when transvestites were allowed to openly dress
-    in drag. The events continued until the Great Depression. Webster Hall is currently
-    a dance club and concert venue but caters to a mostly heterosexual clientèle.
-    | http://gvh.aphdigital.org/items/show/947 | 1920s date QS:P,+1920-00-00T00:00:00Z/8
+  description: Drag Ball in Webster Hall--1920s | Webster Hall, located in Greenwich Village, hosted several Drag
+    Balls during the 1920s. The events were wildly successful and it was one of the few times when transvestites
+    were allowed to openly dress in drag. The events continued until the Great Depression. Webster Hall is currently
+    a dance club and concert venue but caters to a mostly heterosexual clientèle. | http://gvh.aphdigital.org/items/show/947
+    | 1920s date QS:P,+1920-00-00T00:00:00Z/8
   date_original: '1920'
   source_ref: File:Drag Ball in Webster Hall--1920s.jpg
   file_or_record: File:Drag Ball in Webster Hall--1920s.jpg
@@ -73,12 +72,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: a60dbd9ea9a91b5329e58ae8cb557912a52d5c3ee3fc318aa06ff67193d099e0
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1920 年代的照片：纽约格林威治村 Webster Hall 的 Drag Ball 舞会场景。记录未署作者，经维基共享资源开放，公有领域；源站著录：Webster Hall 在 1920 年代多次举办 Drag Ball，活动大获成功，是当时少数允许变装者公开着装的场合，此类活动持续到经济大萧条为止。
-  
+note: '一张约 1920 年代的照片：纽约格林威治村 Webster Hall 的 Drag Ball 舞会场景。记录未署作者，经维基共享资源开放，公有领域；源站著录：Webster Hall 在 1920 年代多次举办
+  Drag Ball，活动大获成功，是当时少数允许变装者公开着装的场合，此类活动持续到经济大萧条为止。
+
+
   爵士时代的纽约，地下与半地下文化在格林威治村繁荣；Drag Ball 是其中最具标志性的事件之一——变装舞会既是娱乐也是当时社会边缘群体少数的公开空间。Webster Hall 作为舞厅与音乐场所，记录了这一城市亚文化的黄金年代。
-  
-  来源为维基共享资源，公有领域。看这张照片先注意舞池中的服饰与灯光：1920 年代的变装舞会照片里，夸张的服饰与昏暗的舞厅灯光构成一种『非常规的正常』——照片记录的不是奇景，而是一群人在特定场合做自己的日常。
+
+
+  来源为维基共享资源，公有领域。看这张照片先注意舞池中的服饰与灯光：1920 年代的变装舞会照片里，夸张的服饰与昏暗的舞厅灯光构成一种『非常规的正常』——照片记录的不是奇景，而是一群人在特定场合做自己的日常。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Drag Ball in Webster Hall--1920s](https://photo20c.chenhua.net/photos/1920s/auto-016d6fdc-a60dbd9e.jpg)

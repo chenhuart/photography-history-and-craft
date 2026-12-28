@@ -32,15 +32,14 @@ commercial_ok: true
 usage_code: U1
 fetched_at: '2026-11-08T22:17:25'
 upstream: commons
-classification: heuristic（按检索词与题名推断，可校正）；region 由 regionfix v1.0 按整词词库校正；provenance
-  v1.0 补齐 rights
+classification: heuristic（按检索词与题名推断，可校正）；region 由 regionfix v1.0 按整词词库校正；provenance v1.0 补齐 rights
 license_snapshot:
   fetched_at: '2026-11-08T22:17:25'
   raw_license: Public domain
   credit: U.S. Government
-  description: Manila La Loma Cemetery 1900 | La Loma Cemetery in Manila in 1900 (now
-    Caloocan City). It was used as a fort by the Filipinos, and was later shelled
-    by Dewey during the Philippine-American War. | Philippine Digital Archive | 1900
+  description: Manila La Loma Cemetery 1900 | La Loma Cemetery in Manila in 1900 (now Caloocan City). It was used
+    as a fort by the Filipinos, and was later shelled by Dewey during the Philippine-American War. | Philippine
+    Digital Archive | 1900
   date_original: '1900'
   source_ref: File:Manila La Loma Cemetery 1900.jpg
   file_or_record: File:Manila La Loma Cemetery 1900.jpg
@@ -72,14 +71,19 @@ image_repo: 20century
 image_original_sha256: c7ceb11b7ccc8462c061475aed87ce3d0e4e211cbe9ac7628d8d1d3c3cd6b8ab
 image_processing: long-edge-1600-q82
 topic_note: 人工按题名/画面复核校正
-note: |-
-  一张 1900 年的纪实照片：马尼拉 La Loma 墓园，出自菲律宾数字档案（Philippine Digital Archive），美国政府（U.S. Government）收藏，经维基共享资源开放，公有领域。源站著录说明：La Loma 墓园位于今卡洛奥坎市（Caloocan City），曾被菲律宾人用作要塞，后在美菲战争期间被杜威（Dewey）下令炮击。
-  
+note: '一张 1900 年的纪实照片：马尼拉 La Loma 墓园，出自菲律宾数字档案（Philippine Digital Archive），美国政府（U.S. Government）收藏，经维基共享资源开放，公有领域。源站著录说明：La
+  Loma 墓园位于今卡洛奥坎市（Caloocan City），曾被菲律宾人用作要塞，后在美菲战争期间被杜威（Dewey）下令炮击。
+
+
   La Loma 墓园是马尼拉北部的历史墓地，1896 年菲律宾革命初期与 1899 年美菲战争期间，菲方曾以墓园一带为防御据点；美国海军上将杜威指挥的部队随后对这一带进行炮击。这张照片拍摄于 1900 年，即战争期间或稍后，墓园作为被炮击过的地标进入影像记录——墓地、要塞与战争的三重身份在同一片土地上叠加。
-  
+
+
   这类由政府机构收藏的影像多出自随军记录或行政档案。公有领域意味着可自由研究，观看时应注意其作为战胜方档案的视角属性。
-  
-  看这张照片先找墓园的建筑与植被，再想源站那句「曾被用作要塞」——一片安葬之地如何变成战场，又如何在照片里恢复为静地。
+
+
+  看这张照片先找墓园的建筑与植被，再想源站那句「曾被用作要塞」——一片安葬之地如何变成战场，又如何在照片里恢复为静地。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Manila La Loma Cemetery 1900](https://photo20c.chenhua.net/photos/1900s/auto-8c080ab0-c7ceb11b.jpg)

@@ -37,11 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T10:08:36'
   raw_license: Public domain
   credit: Horace Nicholls
-  description: The Shipbuilding Industry in Britain, 1914-1918 Q20115 | The Shipbuilding
-    Industry in Britain, 1914-1918 Workers removing bilge blocks in preparation for
-    the launch of a Standard ship at a shipyard in Sunderland. | http://media.iwm.org.uk/iwm/mediaLib//278/media-278049/large.jpg
-    This photograph Q 20115 comes from the collections of the Imperial War Museums
-    . | between 1914 and 1918 date QS:P571,+1914-00-00T00:00:00Z/8,P1319,+1914-00-00T00:00:00Z/9,P1326,+1918-00-00T00:00:00Z/9
+  description: The Shipbuilding Industry in Britain, 1914-1918 Q20115 | The Shipbuilding Industry in Britain, 1914-1918
+    Workers removing bilge blocks in preparation for the launch of a Standard ship at a shipyard in Sunderland.
+    | http://media.iwm.org.uk/iwm/mediaLib//278/media-278049/large.jpg This photograph Q 20115 comes from the collections
+    of the Imperial War Museums . | between 1914 and 1918 date QS:P571,+1914-00-00T00:00:00Z/8,P1319,+1914-00-00T00:00:00Z/9,P1326,+1918-00-00T00:00:00Z/9
   date_original: '1914'
   source_ref: File:The Shipbuilding Industry in Britain, 1914-1918 Q20115.jpg
   file_or_record: File:The Shipbuilding Industry in Britain, 1914-1918 Q20115.jpg
@@ -75,12 +74,16 @@ image_processing: long-edge-1600-q82
 title_original: 'The Shipbuilding Industry in Britain, '
 title_note: 按源站描述补全题名
 topic_note: 人工按题名/画面复核校正
-note: |-
-  一张 1914 至 1918 年间的纪实照片：英国桑德兰船厂，工人拆除船台支撑墩，为一艘标准型货船的下水做准备。记录署名战时官方摄影师 Horace Nicholls，藏帝国战争博物馆，公有领域。
-  
-  第一次世界大战期间，英国商船与军舰的损失巨大，桑德兰等东北沿海船厂被纳入『标准船计划』，以流水线方式批量建造同型货船——画面中的『标准船』即为此类按图纸快速量产的船型，牺牲个性化换取下水速度。Horace Nicholls 等官方摄影师受政府委托，系统记录造船、军需与民防场景，这批照片是英国战时工业动员能力的一部图像编年史。
-  
-  来源为帝国战争博物馆藏 Horace Nicholls 战时摄影档案（编号 Q 20115），公有领域。看这张照片先找船台坡道上的船体与下方的支撑墩：拆墩与下水只差一步，工人围着船底的忙碌，就是一场战争把民用工业整体改造成军火工业的直接显影。
+note: '一张 1914 至 1918 年间的纪实照片：英国桑德兰船厂，工人拆除船台支撑墩，为一艘标准型货船的下水做准备。记录署名战时官方摄影师 Horace Nicholls，藏帝国战争博物馆，公有领域。
+
+
+  第一次世界大战期间，英国商船与军舰的损失巨大，桑德兰等东北沿海船厂被纳入『标准船计划』，以流水线方式批量建造同型货船——画面中的『标准船』即为此类按图纸快速量产的船型，牺牲个性化换取下水速度。Horace Nicholls
+  等官方摄影师受政府委托，系统记录造船、军需与民防场景，这批照片是英国战时工业动员能力的一部图像编年史。
+
+
+  来源为帝国战争博物馆藏 Horace Nicholls 战时摄影档案（编号 Q 20115），公有领域。看这张照片先找船台坡道上的船体与下方的支撑墩：拆墩与下水只差一步，工人围着船底的忙碌，就是一场战争把民用工业整体改造成军火工业的直接显影。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![The Shipbuilding Industry in Britain, 1914-1918 Q20115](https://photo20c.chenhua.net/photos/1910s/auto-770ff3fb-08190920.jpg)

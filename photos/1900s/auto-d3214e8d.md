@@ -4,8 +4,8 @@ collection: photos
 content_type: postcard
 type_evidence: 源站描述/题名：明信片或照相印刷
 review_status: clean
-title: "Bad-Kreuznach-Stadthaus-Postamt-postcard-1900"
-title_original: "Bad-Kreuznach-Stadthaus-Postamt-postca"
+title: Bad-Kreuznach-Stadthaus-Postamt-postcard-1900
+title_original: Bad-Kreuznach-Stadthaus-Postamt-postca
 title_note: 按源站题名补全
 year: 1900
 date_label: '1900'
@@ -39,9 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T12:10:30'
   raw_license: Public domain
   credit: McLeod
-  description: Bad-Kreuznach-Stadthaus-Postamt-postcard-1900 | Bad Kreuznach town
-    administration building and main post. Picture postcard, 1900. | Wolfgang Mohr
-    Postcard Collection | 1900
+  description: Bad-Kreuznach-Stadthaus-Postamt-postcard-1900 | Bad Kreuznach town administration building and main
+    post. Picture postcard, 1900. | Wolfgang Mohr Postcard Collection | 1900
   date_original: '1900'
   source_ref: File:Bad-Kreuznach-Stadthaus-Postamt-postcard-1900.jpg
   file_or_record: File:Bad-Kreuznach-Stadthaus-Postamt-postcard-1900.jpg
@@ -72,14 +71,19 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: c83548504858d5c1173d6a71ec46c8e1ce0bf58cc28a30db360225b7cc7327ec
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1900 年的明信片：德国巴特克罗伊茨纳赫（Bad Kreuznach）的市政厅与邮政局。记录署名 McLeod，来源维基共享资源，公有领域，属 Wolfgang Mohr 明信片合集；源站著录只有一句地点说明，画面以建筑主体为主。
-  
-  明信片是世纪之交最普及的图像媒介：印好的城市风景与建筑加手写几行字，从小镇寄往大城市——一张卡就是一张即时影像。巴特克罗伊茨纳赫是莱茵兰的温泉小镇，市政厅与邮政局同框，正是小镇公共空间的典型呈现：行政与通信设施占据镇中心的显要位置。看这张明信片先找建筑立面：市政厅的塔楼、钟面与邮政标识——1900 年的德国小镇把权力与通信刻在门面上。
-  
+note: '一张 1900 年的明信片：德国巴特克罗伊茨纳赫（Bad Kreuznach）的市政厅与邮政局。记录署名 McLeod，来源维基共享资源，公有领域，属 Wolfgang Mohr 明信片合集；源站著录只有一句地点说明，画面以建筑主体为主。
+
+
+  明信片是世纪之交最普及的图像媒介：印好的城市风景与建筑加手写几行字，从小镇寄往大城市——一张卡就是一张即时影像。巴特克罗伊茨纳赫是莱茵兰的温泉小镇，市政厅与邮政局同框，正是小镇公共空间的典型呈现：行政与通信设施占据镇中心的显要位置。看这张明信片先找建筑立面：市政厅的塔楼、钟面与邮政标识——1900
+  年的德国小镇把权力与通信刻在门面上。
+
+
   明信片在 1900 年前后进入全盛期，欧洲小镇与风景的影像被批量印制发行；这张卡经 Wolfgang Mohr 明信片合集留存，公有领域开放。
-  
-  看这张明信片先看票面与画面：建筑占了多大版面、手写区域留了多少——一张卡的排版就是它的用途说明；再对照市政厅与邮政局的位置关系：行政与通信在小镇生活中的分量。
+
+
+  看这张明信片先看票面与画面：建筑占了多大版面、手写区域留了多少——一张卡的排版就是它的用途说明；再对照市政厅与邮政局的位置关系：行政与通信在小镇生活中的分量。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Bad-Kreuznach-Stadthaus-Postamt-postca](https://photo20c.chenhua.net/photos/1900s/auto-d3214e8d-c8354850.jpg)

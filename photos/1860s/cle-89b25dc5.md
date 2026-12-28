@@ -4,8 +4,9 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Agra. View of the Taj in Front of Nootkan (The Light of the World), Wife of the Emperor Akbar, View from the River"
-title_original: "Agra. View of the Taj in Front of Nootkan (The Light of the World), Wi"
+title: Agra. View of the Taj in Front of Nootkan (The Light of the World), Wife of the Emperor Akbar, View from
+  the River
+title_original: Agra. View of the Taj in Front of Nootkan (The Light of the World), Wi
 title_note: 按源站题名补全
 year: 1863
 date_label: 1863–70
@@ -40,8 +41,7 @@ license_snapshot:
   raw_license: CC0
   asserted_by: 克利夫兰艺术博物馆
 evidence:
-  claim: 1863–70，Agra. View of the Taj in Front of Nootkan (The Light of the World),
-    Wi。
+  claim: 1863–70，Agra. View of the Taj in Front of Nootkan (The Light of the World), Wi。
   basis: 馆方开放数据著录（CC0）
   catalog_id: 2024.5.37
   reference_url: https://www.clevelandart.org/art/2024.5.37
@@ -67,14 +67,20 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 5c607e4f0683f2b8959f9eee0304c8b6ad6c3db9048e8530a319820edfd8d70c
 image_processing: long-edge-1600-q82
-note: |-
-  一帧摄于 1863 至 1870 年间的阿格拉照片：《阿格拉。从河面望泰姬陵与 Nootkan》（View of the Taj in Front of Nootkan (The Light of the World), Wife of the Emperor Akbar, View from the River）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.37，以 CC0 开放。
-  
+note: '一帧摄于 1863 至 1870 年间的阿格拉照片：《阿格拉。从河面望泰姬陵与 Nootkan》（View of the Taj in Front of Nootkan (The Light of the World),
+  Wife of the Emperor Akbar, View from the River）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.37，以
+  CC0 开放。
+
+
   源站未另附画面著录；从题名可知画面是从河面方向拍摄的泰姬陵，题名提到阿克巴皇帝的妻子 Nootkan（号「世界之光」）——这是 19 世纪旅行文献对陵墓的传说式命名。就年代推断，这张多为蛋白印相。河面视角意味着摄影师从亚穆纳河对岸或河上取景，是泰姬陵影像的经典机位。
-  
+
+
   1860 年代泰姬陵的照片大量流通，不同机位的组合让它的全貌被完整记录；题名里的传说名提示当时的图文常有文学化附会。CC0 意味着这张照片可自由下载与再利用。
-  
-  看这张照片先找陵墓与水面的关系：河面视角带来的倒影或距离感；再读题名——「世界之光」的传说名与照片的实景之间，正是 19 世纪观看印度的两种方式。
+
+
+  看这张照片先找陵墓与水面的关系：河面视角带来的倒影或距离感；再读题名——「世界之光」的传说名与照片的实景之间，正是 19 世纪观看印度的两种方式。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Agra. View of the Taj in Front of Nootkan (The Light of the World), Wi](https://photo19c.chenhua.net/photos/1860s/cle-89b25dc5-5c607e4f.jpg)

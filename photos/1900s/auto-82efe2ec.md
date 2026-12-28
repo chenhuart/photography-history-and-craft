@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Mission Santa Barbara bell tower viewed from the cemetery, 1901 (CHS-1890)"
-title_original: "Mission Santa Barbara bell tower viewe"
+title: Mission Santa Barbara bell tower viewed from the cemetery, 1901 (CHS-1890)
+title_original: Mission Santa Barbara bell tower viewe
 title_note: 按源站题名补全
 year: 1901
 date_label: '1901'
@@ -34,30 +34,24 @@ commercial_ok: true
 usage_code: U1
 fetched_at: '2026-11-08T21:47:45'
 upstream: commons
-classification: heuristic，region 已按 quality-revert 规则校正；medium 经目验覆写；provenance v1.0
-  补齐 rights；reclass v1.0 重判
+classification: heuristic，region 已按 quality-revert 规则校正；medium 经目验覆写；provenance v1.0 补齐 rights；reclass v1.0 重判
 license_snapshot:
   fetched_at: '2026-11-08T21:47:45'
   raw_license: Public domain
   credit: Blunt
-  description: 'Mission Santa Barbara bell tower viewed from the cemetery, 1901 (CHS-1890)
-    | Mission Santa Barbara bell tower viewed from the cemetery, 1901 Photograph of
-    the Mission Santa Barbara bell tower as viewed from the cemetery, 1901. The bells
-    themselves are not visible. A banana tree grows among other trees and shrubs at
-    center left. The wall of the church and the tile roof on top are visible at right.
-    A simple cross is visible above the lining of the tile roof. To the far left,
-    a large stone structure is visible near the banana tree. Call number : CHS-1890
-    Photographer : Blunt Filename : CHS-1890 C'
+  description: 'Mission Santa Barbara bell tower viewed from the cemetery, 1901 (CHS-1890) | Mission Santa Barbara
+    bell tower viewed from the cemetery, 1901 Photograph of the Mission Santa Barbara bell tower as viewed from
+    the cemetery, 1901. The bells themselves are not visible. A banana tree grows among other trees and shrubs at
+    center left. The wall of the church and the tile roof on top are visible at right. A simple cross is visible
+    above the lining of the tile roof. To the far left, a large stone structure is visible near the banana tree.
+    Call number : CHS-1890 Photographer : Blunt Filename : CHS-1890 C'
   date_original: '1901'
-  source_ref: File:Mission Santa Barbara bell tower viewed from the cemetery, 1901
-    (CHS-1890).jpg
-  file_or_record: File:Mission Santa Barbara bell tower viewed from the cemetery,
-    1901 (CHS-1890).jpg
+  source_ref: File:Mission Santa Barbara bell tower viewed from the cemetery, 1901 (CHS-1890).jpg
+  file_or_record: File:Mission Santa Barbara bell tower viewed from the cemetery, 1901 (CHS-1890).jpg
 evidence:
   claim: 1901 《Mission Santa Barbara bell tower viewe》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Mission Santa Barbara bell tower viewed from the cemetery, 1901
-    (CHS-1890).jpg
+  catalog_id: File:Mission Santa Barbara bell tower viewed from the cemetery, 1901 (CHS-1890).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Mission_Santa_Barbara_bell_tower_viewed_from_the_cemetery,_1901_(CHS-1890).jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -81,14 +75,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 86b4656c7edf745ddc198d78c2b983cd81ffdbe005e65f7f22b85e2712e6eadc
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1901 年的纪实照片：从墓地望去的圣巴巴拉传教站（Mission Santa Barbara）钟楼，编号 CHS-1890，作者 Blunt，图像经维基共享资源开放，公有领域。源站著录描述：钟楼从墓地方向观看，钟体本身不可见；画面中央偏左有一棵香蕉树与其他乔木灌木，右侧可见教堂墙体与屋顶的筒瓦。
-  
+note: '一张 1901 年的纪实照片：从墓地望去的圣巴巴拉传教站（Mission Santa Barbara）钟楼，编号 CHS-1890，作者 Blunt，图像经维基共享资源开放，公有领域。源站著录描述：钟楼从墓地方向观看，钟体本身不可见；画面中央偏左有一棵香蕉树与其他乔木灌木，右侧可见教堂墙体与屋顶的筒瓦。
+
+
   圣巴巴拉传教站是加州二十一处传教站之一，建于 1786 年，有「加州传教站之后」之称，其双塔立面是西班牙殖民时期建筑的代表。这张照片的视角耐人寻味：拍摄者站在墓地里，钟楼、香蕉树与教堂墙瓦同框——传教站、墓地与果园植被三者共存，正是加州传教站遗产在世纪之交的状态：宗教建筑仍在，周边已是世俗生活的景观。
-  
+
+
   筒瓦屋顶与香蕉树的并置提示了当地地中海式气候与农业史。公有领域意味着可自由利用。
-  
-  看这张照片先找钟楼与墙瓦的层次，再看那棵香蕉树——传教站的钟楼下，长出了另一种加州。
+
+
+  看这张照片先找钟楼与墙瓦的层次，再看那棵香蕉树——传教站的钟楼下，长出了另一种加州。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Mission Santa Barbara bell tower viewe](https://photo20c.chenhua.net/photos/1900s/auto-82efe2ec-86b4656c.jpg)

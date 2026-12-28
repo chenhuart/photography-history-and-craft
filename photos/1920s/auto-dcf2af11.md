@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Venny Soldan-Brofeldt - Children Playing with a Ball; Playing Children"
-title_original: "Venny Soldan-Brofeldt - Children Playi"
+title: Venny Soldan-Brofeldt - Children Playing with a Ball; Playing Children
+title_original: Venny Soldan-Brofeldt - Children Playi
 title_note: 按源站题名补全
 year: 1920
 date_label: '1920'
@@ -43,8 +43,7 @@ license_snapshot:
     / Matias Uusikylä (might require login) | 1920 date QS:P571,+1920-00-00T00:00:00Z/9
   date_original: '1920'
   source_ref: File:Venny Soldan-Brofeldt - Children Playing with a Ball; Playing Children.jpg
-  file_or_record: File:Venny Soldan-Brofeldt - Children Playing with a Ball; Playing
-    Children.jpg
+  file_or_record: File:Venny Soldan-Brofeldt - Children Playing with a Ball; Playing Children.jpg
 evidence:
   claim: 1920 《Venny Soldan-Brofeldt - Children Playi》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
@@ -72,14 +71,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 10a1399e38783cbe463d57b08111138a52bd53941efb967adbd63dcf43d93c2c
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1920 年的影像：《玩球的孩子们》，与芬兰艺术家 Venny Soldan-Brofeldt 相关联。Soldan-Brofeldt（1862–1925）是芬兰画家，以家庭与儿童题材见长；此影像经芬兰艺术数据库著录，记录未详署名，经维基共享资源开放，公有领域。
-  
+note: '一张约 1920 年的影像：《玩球的孩子们》，与芬兰艺术家 Venny Soldan-Brofeldt 相关联。Soldan-Brofeldt（1862–1925）是芬兰画家，以家庭与儿童题材见长；此影像经芬兰艺术数据库著录，记录未详署名，经维基共享资源开放，公有领域。
+
+
   画面以儿童与球为主体：孩子们的游戏动态构成场景；影像与画家的关联由数据库著录确立，具体是画作复制还是照片记录，须看画面质地——这正是档案影像阅读的常问题。
-  
+
+
   世纪二十十年代北欧的家庭题材艺术把儿童游戏当作核心场景；Soldan-Brofeldt 出身艺术世家，其作品多次进入拍卖与出版，是芬兰民族浪漫主义之后的代表，儿童与家庭是她反复描绘的主题。
-  
-  看这张影像先看孩子的球与姿态——若为画作复制，笔触与色彩会告诉你它是画还是照片；这是阅读档案影像的第一步，也是档案混杂性的提醒。
+
+
+  看这张影像先看孩子的球与姿态——若为画作复制，笔触与色彩会告诉你它是画还是照片；这是阅读档案影像的第一步，也是档案混杂性的提醒。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Venny Soldan-Brofeldt - Children Playi](https://photo20c.chenhua.net/photos/1920s/auto-dcf2af11-10a1399e.jpg)

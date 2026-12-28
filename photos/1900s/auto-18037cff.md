@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "La Rue des nations, Exposition Universelle 1900 (cropped). Pavillon royal de l'Espagne"
-title_original: "La Rue des nations, Exposition Univers"
+title: La Rue des nations, Exposition Universelle 1900 (cropped). Pavillon royal de l'Espagne
+title_original: La Rue des nations, Exposition Univers
 title_note: 按源站题名补全
 year: 1900
 date_label: '1900'
@@ -38,26 +38,20 @@ classification: heuristic（按检索词与题名推断，可校正）；provena
 license_snapshot:
   fetched_at: '2026-11-09T07:34:46'
   raw_license: Public domain
-  credit: This image is available from the Brown University Library under the digital
-    ID 1303846758468752 .
-  description: 'La Rue des nations | Foreign pavilions at the 1900 Paris World Fair.
-    The "Rue des nations" (Foreign Nations street) was located on the left bank of
-    the Seine river, between the Eiffel Tower and the Esplanade des Invalides. It
-    housed most of the foreign pavilions at the Fair (some were also located in the
-    Trocadéro gardens, on the other side of the river, and in front of the Eiffel
-    Tower). The buildings on that image are (from left to right): the British pavilion,
-    the Belgian pavilion, the Norvegian pavilion, the German pavilion, and the Spanish
-    pavilion. | This image is available from the Brow'
+  credit: This image is available from the Brown University Library under the digital ID 1303846758468752 .
+  description: 'La Rue des nations | Foreign pavilions at the 1900 Paris World Fair. The "Rue des nations" (Foreign
+    Nations street) was located on the left bank of the Seine river, between the Eiffel Tower and the Esplanade
+    des Invalides. It housed most of the foreign pavilions at the Fair (some were also located in the Trocadéro
+    gardens, on the other side of the river, and in front of the Eiffel Tower). The buildings on that image are
+    (from left to right): the British pavilion, the Belgian pavilion, the Norvegian pavilion, the German pavilion,
+    and the Spanish pavilion. | This image is available from the Brow'
   date_original: '1900'
-  source_ref: File:La Rue des nations, Exposition Universelle 1900 (cropped). Pavillon
-    royal de l'Espagne.jpg
-  file_or_record: File:La Rue des nations, Exposition Universelle 1900 (cropped).
-    Pavillon royal de l'Espagne.jpg
+  source_ref: File:La Rue des nations, Exposition Universelle 1900 (cropped). Pavillon royal de l'Espagne.jpg
+  file_or_record: File:La Rue des nations, Exposition Universelle 1900 (cropped). Pavillon royal de l'Espagne.jpg
 evidence:
   claim: 1900 《La Rue des nations, Exposition Univers》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:La Rue des nations, Exposition Universelle 1900 (cropped). Pavillon
-    royal de l'Espagne.jpg
+  catalog_id: File:La Rue des nations, Exposition Universelle 1900 (cropped). Pavillon royal de l'Espagne.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:La_Rue_des_nations,_Exposition_Universelle_1900_(cropped)._Pavillon_royal_de_l%27Espagne.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -81,12 +75,17 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: c2c343b2562dc305cd5bf69fdf040b4e17364b743fa3dd3dff458c4e08939046
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1900 年的纪实照片：「La Rue des nations, Exposition Universelle 1900」——1900 年巴黎世界博览会的「民族街」，画面为西班牙王宫（Pavillon royal de l’Espagne）。记录出自布朗大学图书馆（数字 ID 1303846758468752），经维基共享资源开放，公有领域。源站著录写明：民族街位于塞纳河左岸、埃菲尔铁塔与荣军院广场之间，容纳了博览会的大多数外国馆，部分位于 Trocadéro 花园。
-  
+note: '一张约 1900 年的纪实照片：「La Rue des nations, Exposition Universelle 1900」——1900 年巴黎世界博览会的「民族街」，画面为西班牙王宫（Pavillon
+  royal de l’Espagne）。记录出自布朗大学图书馆（数字 ID 1303846758468752），经维基共享资源开放，公有领域。源站著录写明：民族街位于塞纳河左岸、埃菲尔铁塔与荣军院广场之间，容纳了博览会的大多数外国馆，部分位于
+  Trocadéro 花园。
+
+
   1900 年巴黎世博会是世纪之交最大的国际展会：民族街把外国馆排成一条「国际建筑展」——各国以馆体展示国家形象，西班牙王宫是其中一座。这类照片属于世博会档案：建筑、街道与人流，构成一场世界博览的空间史。
-  
-  看这张照片先注意西班牙王宫的立面与街道的透视：各国馆并置的排场——「民族街」的名字，就是它的策展逻辑；一张照片里，一条街的宽度装下了半个世界。
+
+
+  看这张照片先注意西班牙王宫的立面与街道的透视：各国馆并置的排场——「民族街」的名字，就是它的策展逻辑；一张照片里，一条街的宽度装下了半个世界。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![La Rue des nations, Exposition Univers](https://photo20c.chenhua.net/photos/1900s/auto-18037cff-c2c343b2.jpg)

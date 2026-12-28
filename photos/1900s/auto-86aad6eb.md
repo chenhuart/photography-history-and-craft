@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Rio de Janeiro city - Commercial Distric."
-title_original: "Rio de Janeiro city - Commercial Distr"
+title: Rio de Janeiro city - Commercial Distric.
+title_original: Rio de Janeiro city - Commercial Distr
 title_note: 按源站题名补全
 year: 1900
 date_label: '1900'
@@ -39,11 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T07:23:30'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: 'Rio de Janeiro city - Commercial Distric. LOC 2012593123 | Oriented
-    with north toward the bottom right. Imperfect: Mounted on cloth backing, handwritten
-    information and title on verso obscured by cloth backing. Includes indexed reference
-    table to buildings. Available also through the Library of Congress Web site as
-    a raster image. | https://www.loc.gov/item/2012593123/ | 1900'
+  description: 'Rio de Janeiro city - Commercial Distric. LOC 2012593123 | Oriented with north toward the bottom
+    right. Imperfect: Mounted on cloth backing, handwritten information and title on verso obscured by cloth backing.
+    Includes indexed reference table to buildings. Available also through the Library of Congress Web site as a
+    raster image. | https://www.loc.gov/item/2012593123/ | 1900'
   date_original: '1900'
   source_ref: File:Rio de Janeiro city - Commercial Distric. LOC 2012593123.jpg
   file_or_record: File:Rio de Janeiro city - Commercial Distric. LOC 2012593123.jpg
@@ -74,14 +73,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 6e22334b406f5a30cd103965f1cea88084448f90b125d29fa0539f1d87dcda24
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1900 年的里约热内卢商业区地图（Rio de Janeiro city - Commercial District），出自美国国会图书馆藏，编号 2012593123，作者不详，经维基共享资源开放。源站著录说明：指北方向朝右下方；裱于布面，背面手写信息与标题被布面遮蔽；附有建筑物索引对照表；国会图书馆同时提供栅格图像。
-  
+note: '一张 1900 年的里约热内卢商业区地图（Rio de Janeiro city - Commercial District），出自美国国会图书馆藏，编号 2012593123，作者不详，经维基共享资源开放。源站著录说明：指北方向朝右下方；裱于布面，背面手写信息与标题被布面遮蔽；附有建筑物索引对照表；国会图书馆同时提供栅格图像。
+
+
   这是一张聚焦城市商业区的专题地图：与全景城市图不同，商业区地图的密度更高，且附有「索引建筑物」的对照表——即图上每栋建筑都有编号可查，这是商业地图的典型特征，服务于地产、商户定位与城市规划。1900 年的里约是巴西首都，商业区集中在港口与市中心地带，这张地图记录的正是城市经济活动的空间骨架。
-  
+
+
   作者不详但形制与年代清晰，布面裱褙说明它曾用于展示或长期查阅。公有领域意味着可自由研究。
-  
-  看这张图先找索引表与图上编号的对应关系，再对照相邻的城市全图——同一座城，一张看轮廓，一张看生意。
+
+
+  看这张图先找索引表与图上编号的对应关系，再对照相邻的城市全图——同一座城，一张看轮廓，一张看生意。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Rio de Janeiro city - Commercial Distr](https://photo20c.chenhua.net/photos/1900s/auto-86aad6eb-6e22334b.jpg)

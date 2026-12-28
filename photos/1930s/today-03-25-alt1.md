@@ -32,12 +32,19 @@ evidence:
   file_page: https://commons.wikimedia.org/wiki/File:TriangleTradeParade.jpg
 audit:
   checked: '2026-11-16'
-note: |-
-  这是1934年3月25日「纽约三角内衣工厂火灾」主题的相关影像，但画面并非火灾：从文件名推断，它拍的是三角贸易游行（Triangle Trade Parade）的场景；记录署名Library of Congress（美国国会图书馆），来源维基共享资源，公有领域。
-  
+note: '这是1934年3月25日「纽约三角内衣工厂火灾」主题的相关影像，但画面并非火灾：从文件名推断，它拍的是三角贸易游行（Triangle Trade Parade）的场景；记录署名Library of Congress（美国国会图书馆），来源维基共享资源，公有领域。
+
+
   诚实说明关系：这张照片与1911年三角火灾没有直接关联——文件名只标注了「Triangle」字样，内容可能是与三角公司相关的贸易游行或商业活动；记录把它归入火灾主题，属于主题的「同期背景影像」或检索关联，观看时不必强行建立因果。
-  
-  看照片先找场景与人群：纽约商业活动的街景——把它放在火灾主题下，恰好补充了那个年代纽约的劳工与商业背景；1911年的火灾正是发生在这样的商业环境里——三角火灾发生在纽约 garment 区的商业繁荣中，工厂楼里的制衣工人在火灾时还以为是普通火警；贸易游行的影像与火灾的影像并置，恰好是那个年代的两面。
+
+
+  看照片先找场景与人群：纽约商业活动的街景——把它放在火灾主题下，恰好补充了那个年代纽约的劳工与商业背景；1911年的火灾正是发生在这样的商业环境里——三角火灾发生在纽约 garment 区的商业繁荣中，工厂楼里的制衣工人在火灾时还以为是普通火警；贸易游行的影像与火灾的影像并置，恰好是那个年代的两面。'
+record_class: photograph
+record_class_confidence: high
+record_class_basis: Stage0B round24 ai keyword heuristic (not human verified)
+event_group_topic: 纽约三角内衣工厂火灾
+event_group_size: 6
+event_audit_review_status: ai_heuristic
 ---
 
 与「纽约三角内衣工厂火灾」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

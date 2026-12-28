@@ -37,8 +37,7 @@ license_snapshot:
   fetched_at: '2026-11-09T11:36:01'
   raw_license: Public domain
   credit: Unknown photographer
-  description: 1960s Maranello making cars | Ferrari factory in the early 1960s. |
-    [1] | 1960-05-05
+  description: 1960s Maranello making cars | Ferrari factory in the early 1960s. | [1] | 1960-05-05
   date_original: '1960'
   source_ref: File:1960s Maranello making cars.jpg
   file_or_record: File:1960s Maranello making cars.jpg
@@ -69,11 +68,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 9f30252451595e2e56f8b6e698ec8682b43a3b1e31e59a5ffe09a290637e7454
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1960 年的纪实照片，源站著录只有一句「1960s Maranello making cars」：拍的是意大利马拉内罗的法拉利工厂，六十年代初的生产景象。记录未署作者，来源维基共享资源，公有领域。
+note: '一张 1960 年的纪实照片，源站著录只有一句「1960s Maranello making cars」：拍的是意大利马拉内罗的法拉利工厂，六十年代初的生产景象。记录未署作者，来源维基共享资源，公有领域。
+
   马拉内罗是法拉利总部所在地，六十年代正是品牌从赛车场走向公路跑车的十年。这类工厂纪实照片没有宏大的构图，画面里是车间、工位与流水线——工业史很少靠宣言记录，多半靠这种没有署名的日常影像存档。作者不详的档案照片，价值恰在「无个性」：它不是某位摄影师的作品，而是一个时代的随手证词。
+
   看这张照片先看车间的光与布局：六十年代的厂房采光靠天窗与自然光，工位排布说明当时生产的组织方式——流水线还没有今天那样被机器人接管。
-  补充：画面中车间天窗采光，工位与流水线排布清晰，工人在各工位作业；帧出自维基共享资源档案影像。
+
+  补充：画面中车间天窗采光，工位与流水线排布清晰，工人在各工位作业；帧出自维基共享资源档案影像。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![1960s Maranello making cars](https://photo20c.chenhua.net/photos/1960s/auto-f7f8d27c-9f302524.jpg)

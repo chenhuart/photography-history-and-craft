@@ -7,7 +7,7 @@ review_status: clean
 title: 036 Milky Way during Perseids seen from Oeschinensee with water reflections Photo by Giles Laurent.jpg
 title_zh: 湖上的银河倒影
 year: 2022
-date_label: 'Taken on 1 August 2022, 02:18:47'
+date_label: Taken on 1 August 2022, 02:18:47
 era: 21世纪
 kind: 当代
 theme: 技艺
@@ -37,14 +37,16 @@ license_snapshot:
   fetched_at: '2026-12-11T22:42:16'
   raw_license: CC BY-SA 4.0
   credit: Own work , from gileslaurent.com
-  description: 'Vertical panorama of the Milky Way during Perseids photographed from Oeschinensee with water reflections. Here is a step by step guide to do astrophotography. Equipment needed: 1) a tripod (mandatory '
-  date_original: 'Taken on 1 August 2022, 02:18:47'
-  source_ref: 'File:036 Milky Way during Perseids seen from Oeschinensee with water reflections Photo by Giles Laurent.jpg'
-  file_or_record: 'File:036 Milky Way during Perseids seen from Oeschinensee with water reflections Photo by Giles Laurent.jpg'
+  description: 'Vertical panorama of the Milky Way during Perseids photographed from Oeschinensee with water reflections.
+    Here is a step by step guide to do astrophotography. Equipment needed: 1) a tripod (mandatory '
+  date_original: Taken on 1 August 2022, 02:18:47
+  source_ref: File:036 Milky Way during Perseids seen from Oeschinensee with water reflections Photo by Giles Laurent.jpg
+  file_or_record: File:036 Milky Way during Perseids seen from Oeschinensee with water reflections Photo by Giles
+    Laurent.jpg
 evidence:
   claim: 2022 湖上的银河倒影
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:036 Milky Way during Perseids seen from Oeschinensee with water reflections Photo by Giles Laurent.jpg'
+  catalog_id: File:036 Milky Way during Perseids seen from Oeschinensee with water reflections Photo by Giles Laurent.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:036_Milky_Way_during_Perseids_seen_from_Oeschinensee_with_water_reflections_Photo_by_Giles_Laurent.jpg
   checked_at: '2026-12-11'
   status: 已核对源站著录
@@ -60,11 +62,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/036_Milky_Way_during_Perseids_seen_from_Oeschinensee_with_water_reflections_Photo_by_Giles_Laurent.jpg/1920px-036_Milky_Way_during_Perseids_seen_from_Oeschinensee_with_water_reflections_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/2/2f/036_Milky_Way_during_Perseids_seen_from_Oeschinensee_with_water_reflections_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2022 年 8 月 1 日凌晨 2 时 18 分拍摄的照片：厄希嫩湖上空的英仙座流星雨银河，Giles Laurent 摄，CC BY-SA 4.0 授权；源站题名完整著录了时间、地点与主题。
+note: '一张 2022 年 8 月 1 日凌晨 2 时 18 分拍摄的照片：厄希嫩湖上空的英仙座流星雨银河，Giles Laurent 摄，CC BY-SA 4.0 授权；源站题名完整著录了时间、地点与主题。
+
   原注的读法是「夜景长曝的满分答卷」：长曝光把星光与湖面倒影一起收下。高感光度加大光圈加星空跟踪是银河摄影的三件套；湖上的银河倒影多一层水面反射，曝光要兼顾星点与倒影——星点要够亮、倒影要够清晰，两者对曝光的要求常常冲突，这正是长曝构图的难点。光绘是慢门里的主动用光，与星空长曝同属夜景长曝的练习谱系。
+
   湖上的银河倒影多一层水面反射，曝光要兼顾星点与倒影——星点要够亮、倒影要够清晰，两者对曝光的要求常常冲突，这正是长曝构图的难点。
-  看这张照片先找倒影：银河在水里的镜像是否完整——倒影是第二层曝光，拍好它比单拍星空难一倍。
+
+  看这张照片先找倒影：银河在水里的镜像是否完整——倒影是第二层曝光，拍好它比单拍星空难一倍。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

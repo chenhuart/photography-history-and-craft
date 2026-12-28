@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "The Shuttle Enterprise - GPN-2000-001363"
-title_original: "The Shuttle Enterprise - GPN-2000-0013"
+title: The Shuttle Enterprise - GPN-2000-001363
+title_original: The Shuttle Enterprise - GPN-2000-0013
 title_note: 按源站题名补全
 year: 1976
 date_label: '1976'
@@ -39,13 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-09T10:07:57'
   raw_license: Public domain
   credit: NASA
-  description: 'The Shuttle Enterprise - GPN-2000-001363 | The Shuttle Enterprise
-    rolls out of the Palmdale manufacturing facilities with Star Trek television cast
-    members. From left to right they are: Dr. James C. Fletcher (NASA Administrator),
-    DeForest Kelley (Dr. "Bones" McCoy), George Takei (Mr. Sulu), James Doohan (Chief
-    Engineer Montgomery "Scotty" Scott), Nichelle Nichols (Lt. Uhura), Leonard Nimoy
-    (the indefatigable Mr. Spock), Gene Roddenberry (The Great Bird of the Galaxy),
-    Democratic Congressman Don Fuqua, and Walter Koenig (Ensign Pavel Chekov). | http://dayton.hq.nasa.gov/IMAGES/LARGE/GPN-2000-00'
+  description: 'The Shuttle Enterprise - GPN-2000-001363 | The Shuttle Enterprise rolls out of the Palmdale manufacturing
+    facilities with Star Trek television cast members. From left to right they are: Dr. James C. Fletcher (NASA
+    Administrator), DeForest Kelley (Dr. "Bones" McCoy), George Takei (Mr. Sulu), James Doohan (Chief Engineer Montgomery
+    "Scotty" Scott), Nichelle Nichols (Lt. Uhura), Leonard Nimoy (the indefatigable Mr. Spock), Gene Roddenberry
+    (The Great Bird of the Galaxy), Democratic Congressman Don Fuqua, and Walter Koenig (Ensign Pavel Chekov). |
+    http://dayton.hq.nasa.gov/IMAGES/LARGE/GPN-2000-00'
   date_original: '1976'
   source_ref: File:The Shuttle Enterprise - GPN-2000-001363.jpg
   file_or_record: File:The Shuttle Enterprise - GPN-2000-001363.jpg
@@ -76,11 +75,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: eda8d736b1da84e256bed00e987432c9b5b058f59223346d0d2d995a45e8b54c
 image_processing: long-edge-1600-q82
-note: |-
-  一帧 1976 年的影像：航天飞机原型机「企业号」驶出帕姆代尔制造厂，与《星际迷航》剧组演员同框，编号 GPN-2000-001363，NASA 作品，公有领域。源站著录列出在场者：NASA 局长弗莱彻，《星际迷航》演员德福雷斯特·凯利（「老骨头」麦科伊）、武井乔治（苏鲁）、詹姆斯·杜汉（斯科特）、尼切尔·尼科尔斯（乌胡拉）与伦纳德·尼莫伊等。
+note: '一帧 1976 年的影像：航天飞机原型机「企业号」驶出帕姆代尔制造厂，与《星际迷航》剧组演员同框，编号 GPN-2000-001363，NASA 作品，公有领域。源站著录列出在场者：NASA 局长弗莱彻，《星际迷航》演员德福雷斯特·凯利（「老骨头」麦科伊）、武井乔治（苏鲁）、詹姆斯·杜汉（斯科特）、尼切尔·尼科尔斯（乌胡拉）与伦纳德·尼莫伊等。
+
   企业号的名字来自剧集：NASA 在 1976 年前后把原型机的命名交给公众投票，《星际迷航》的「企业号」胜出，剧组随即出席出厂仪式。这是航天机构与流行文化的一次著名合流——一台从不飞行的测试机，先成了科幻的道具，再成了航天的象征。
+
   看这帧影像先找演员与真机的比例：虚构的飞船与真实的原型机站在一起，谁更「未来」？
-  补充：画面中原型机与剧组演员并立，机身比例特异，背景为制造厂；帧编号 GPN-2000-001363，出自 NASA 档案影像。
+
+  补充：画面中原型机与剧组演员并立，机身比例特异，背景为制造厂；帧编号 GPN-2000-001363，出自 NASA 档案影像。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![The Shuttle Enterprise - GPN-2000-0013](https://photo20c.chenhua.net/photos/1970s/auto-ee07251d-eda8d736.jpg)

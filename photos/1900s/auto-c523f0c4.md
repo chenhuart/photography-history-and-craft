@@ -37,12 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T07:22:23'
   raw_license: Public domain
   credit: The government of the British colony of Ceylon.
-  description: '10 cents - British Ceylon - Silver (1900) Coin.empire 01 | A silver
-    coin issued for circulation in the British colony of Ceylon. | COIN / CEYLON /
-    10 CENTS 1900 SILVER QUEEN VICTORIA BEAUTIFUL COIN #WT30141. - coin.empire (12674).
-    - 99.7% positive feedback. - Approx. $17.43 + $10.73 Shipping. - GBP 12.99. -
-    Est. Delivery Thu, Mar 3 - Fri, Mar 11. , www.eBay.com ( Source image 1 / Source
-    image 2 ). | 1900'
+  description: '10 cents - British Ceylon - Silver (1900) Coin.empire 01 | A silver coin issued for circulation
+    in the British colony of Ceylon. | COIN / CEYLON / 10 CENTS 1900 SILVER QUEEN VICTORIA BEAUTIFUL COIN #WT30141.
+    - coin.empire (12674). - 99.7% positive feedback. - Approx. $17.43 + $10.73 Shipping. - GBP 12.99. - Est. Delivery
+    Thu, Mar 3 - Fri, Mar 11. , www.eBay.com ( Source image 1 / Source image 2 ). | 1900'
   date_original: '1900'
   source_ref: File:10 cents - British Ceylon - Silver (1900) Coin.empire 01.jpg
   file_or_record: File:10 cents - British Ceylon - Silver (1900) Coin.empire 01.jpg
@@ -75,10 +73,13 @@ image_original_sha256: 2d789639a5080938cd848908c9585080608a4c285dc0459ed368b3a58
 image_processing: long-edge-1600-q82
 title_original: 10 cents - British Ceylon - Silver (19
 title_note: 按源站描述补全题名
-note: |-
-  一张 1900 年的银币影像：英属锡兰（今斯里兰卡）发行的 10 分银币。记录署名英属锡兰殖民地政府，经维基共享资源开放，公有领域；图片出自网络钱币收藏页面（coin.empire），原物为在售钱币的展示图。
-  
-  源站著录交代了实物信息：1900 年、银质、维多利亚女王头像，10 CENTS。锡兰在 1900 年是英国殖民地，银币上的女王头像与殖民地铭文是帝国货币体系的典型形制。钱币影像是微型的历史档案：头像、面值、年份，一枚银币浓缩了殖民地的政治归属。看这张图先注意币面的头像与铭文布局，再想维多利亚女王统治晚期（1901 年去世）的时间节点——这枚币是帝国晚期的货币见证。维多利亚女王头像银币在整个英帝国流通，是帝国货币统一性的象征。1900 年恰是女王统治的最后一年，这枚币因此有了王朝末年的纪念意义。钱币摄影也是收藏文化的产物。
+note: '一张 1900 年的银币影像：英属锡兰（今斯里兰卡）发行的 10 分银币。记录署名英属锡兰殖民地政府，经维基共享资源开放，公有领域；图片出自网络钱币收藏页面（coin.empire），原物为在售钱币的展示图。
+
+
+  源站著录交代了实物信息：1900 年、银质、维多利亚女王头像，10 CENTS。锡兰在 1900 年是英国殖民地，银币上的女王头像与殖民地铭文是帝国货币体系的典型形制。钱币影像是微型的历史档案：头像、面值、年份，一枚银币浓缩了殖民地的政治归属。看这张图先注意币面的头像与铭文布局，再想维多利亚女王统治晚期（1901
+  年去世）的时间节点——这枚币是帝国晚期的货币见证。维多利亚女王头像银币在整个英帝国流通，是帝国货币统一性的象征。1900 年恰是女王统治的最后一年，这枚币因此有了王朝末年的纪念意义。钱币摄影也是收藏文化的产物。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![10 cents - British Ceylon - Silver (1900) Coin.empire 01](https://photo20c.chenhua.net/photos/1900s/auto-c523f0c4-2d789639.jpg)

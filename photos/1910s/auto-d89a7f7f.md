@@ -37,23 +37,19 @@ license_snapshot:
   fetched_at: '2026-11-09T11:44:53'
   raw_license: Public domain
   credit: Agence Rol. Agence photographique (commanditaire)
-  description: 'Equipe anglaise, [football] association, [A. F.A], 1er janvier 1910
-    [à Colombes] : [photographie de presse] / [Agence Rol] | Sujet : Joueurs de football
-    -- Grande-Bretagne Colombes (Hauts-de-Seine, France) -- Stade Yves du Manoir Football
-    -- Equipes -- Grande-Bretagne -- Londres Photographie de presse -- 1900-1945 Référence
-    bibliographique : Rol, 7918 Appartient à l’ensemble documentaire : Pho20Rol Appartient
-    à l’ensemble documentaire : MnS000 Couverture : 01 janvier 1910 Langue : français
-    | Bibliothèque nationale de France | 1910 date QS:P571,+1910-00-00T00:00:00Z/9'
+  description: 'Equipe anglaise, [football] association, [A. F.A], 1er janvier 1910 [à Colombes] : [photographie
+    de presse] / [Agence Rol] | Sujet : Joueurs de football -- Grande-Bretagne Colombes (Hauts-de-Seine, France)
+    -- Stade Yves du Manoir Football -- Equipes -- Grande-Bretagne -- Londres Photographie de presse -- 1900-1945
+    Référence bibliographique : Rol, 7918 Appartient à l’ensemble documentaire : Pho20Rol Appartient à l’ensemble
+    documentaire : MnS000 Couverture : 01 janvier 1910 Langue : français | Bibliothèque nationale de France | 1910
+    date QS:P571,+1910-00-00T00:00:00Z/9'
   date_original: '1910'
-  source_ref: File:Equipe anglaise (football) association (A. F.A), 1er janvier 1910
-    (à Colombes) - btv1b6913243h.jpg
-  file_or_record: File:Equipe anglaise (football) association (A. F.A), 1er janvier
-    1910 (à Colombes) - btv1b6913243h.jpg
+  source_ref: File:Equipe anglaise (football) association (A. F.A), 1er janvier 1910 (à Colombes) - btv1b6913243h.jpg
+  file_or_record: File:Equipe anglaise (football) association (A. F.A), 1er janvier 1910 (à Colombes) - btv1b6913243h.jpg
 evidence:
   claim: 1910 《Equipe anglaise (football) association》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Equipe anglaise (football) association (A. F.A), 1er janvier 1910
-    (à Colombes) - btv1b6913243h.jpg
+  catalog_id: File:Equipe anglaise (football) association (A. F.A), 1er janvier 1910 (à Colombes) - btv1b6913243h.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Equipe_anglaise_(football)_association_(A._F.A),_1er_janvier_1910_(%C3%A0_Colombes)_-_btv1b6913243h.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -77,12 +73,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 32b83819046ddc95d71550c99ed653f5ef8d6ab9cbe58dfd2831c1d50609b99f
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1910 年 1 月 1 日的体育新闻照片：英格兰足球队在法国 Colombes 的训练或比赛场景。记录署名 Agence Rol 新闻摄影社，藏法国国家图书馆（编号 Rol, 7918），公有领域；源站著录：球员属英国球队，地点在 Colombes 的 Stade Yves du Manoir。
-  
+note: '一张 1910 年 1 月 1 日的体育新闻照片：英格兰足球队在法国 Colombes 的训练或比赛场景。记录署名 Agence Rol 新闻摄影社，藏法国国家图书馆（编号 Rol, 7918），公有领域；源站著录：球员属英国球队，地点在
+  Colombes 的 Stade Yves du Manoir。
+
+
   世纪之交，英国球队开始跨境访问赛，法国俱乐部与国家队也逐步组织化；这支英格兰队伍在 Colombes 的留影，是足球国际化早期的图像证据——比赛跨越英吉利海峡，也从民间游戏变成了有组织的国际交流，新年度的第一场合影为球队留下了年度记忆。
-  
-  来源为法国国家图书馆 Rol 影像档案，公有领域。看这张照片先注意球衣与队列：队员的排列方式说明这是一张集体合影而非比赛瞬间——合影的功能是记录『队伍』，照片里的队形就是团队的视觉定义；注意场地条件与服装的季节感，那是冬季训练的场景。
+
+
+  来源为法国国家图书馆 Rol 影像档案，公有领域。看这张照片先注意球衣与队列：队员的排列方式说明这是一张集体合影而非比赛瞬间——合影的功能是记录『队伍』，照片里的队形就是团队的视觉定义；注意场地条件与服装的季节感，那是冬季训练的场景。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Equipe anglaise (football) association](https://photo20c.chenhua.net/photos/1910s/auto-d89a7f7f-32b83819.jpg)

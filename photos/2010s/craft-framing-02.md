@@ -36,14 +36,15 @@ license_snapshot:
   fetched_at: '2026-12-11T21:40:14'
   raw_license: CC BY-SA 4.0
   credit: Own work
-  description: Большая янтарная рама с флорентийской мозаикой "Вкус". ООО "Царскосельская янтарная мастерская", СПб, 2008. Повторение утраченной мозаики из Янтарной комнаты.
+  description: Большая янтарная рама с флорентийской мозаикой "Вкус". ООО "Царскосельская янтарная мастерская",
+    СПб, 2008. Повторение утраченной мозаики из Янтарной комнаты.
   date_original: '2012-06-20 12:13:29'
-  source_ref: 'File:Amber frame with florentine mosaic Taste (modern reconstruction) 01.JPG'
-  file_or_record: 'File:Amber frame with florentine mosaic Taste (modern reconstruction) 01.JPG'
+  source_ref: File:Amber frame with florentine mosaic Taste (modern reconstruction) 01.JPG
+  file_or_record: File:Amber frame with florentine mosaic Taste (modern reconstruction) 01.JPG
 evidence:
   claim: 2012 琥珀嵌花画框
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:Amber frame with florentine mosaic Taste (modern reconstruction) 01.JPG'
+  catalog_id: File:Amber frame with florentine mosaic Taste (modern reconstruction) 01.JPG
   reference_url: https://commons.wikimedia.org/wiki/File:Amber_frame_with_florentine_mosaic_Taste_(modern_reconstruction)_01.JPG
   checked_at: '2026-12-11'
   status: 已核对源站著录
@@ -59,11 +60,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Amber_frame_with_florentine_mosaic_Taste_%28modern_reconstruction%29_01.JPG/1920px-Amber_frame_with_florentine_mosaic_Taste_%28modern_reconstruction%29_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/5e/Amber_frame_with_florentine_mosaic_Taste_%28modern_reconstruction%29_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2012 年 6 月 20 日拍摄的画框照片：大尺寸的琥珀嵌花画框，Shakko 摄，CC BY-SA 4.0 授权；源站题名著录为佛罗伦萨马赛克「Taste」的现代复原件。
+note: '一张 2012 年 6 月 20 日拍摄的画框照片：大尺寸的琥珀嵌花画框，Shakko 摄，CC BY-SA 4.0 授权；源站题名著录为佛罗伦萨马赛克「Taste」的现代复原件。
+
   原注的读法是「框与作品的关系」：佛罗伦萨马赛克工艺的现代复原件——框可以是作品的一部分，也可以只是背景。佛罗伦萨马赛克（commesso fiorentino）是用彩色石片拼出图案的古老工艺，以宝石般的石片镶嵌见长；这只琥珀色的大框以石片嵌花装饰，本身就是工艺的展示。装裱的通例是卡纸窗口压住画边、留呼吸空间，框样墙对应不同作品气质——而这一框，框即是作品。
+
   佛罗伦萨马赛克是用彩色石片拼出图案的古老工艺，以宝石般的石片镶嵌见长——这只琥珀色的大框以石片嵌花装饰，本身就是工艺的展示。
-  看这只框先分清两层：石片嵌花的图案是一层，框与画的关系是另一层——先认工艺，再想框该不该抢戏。
+
+  看这只框先分清两层：石片嵌花的图案是一层，框与画的关系是另一层——先认工艺，再想框该不该抢戏。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

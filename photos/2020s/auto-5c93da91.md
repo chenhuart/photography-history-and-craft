@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Sohag, Egypt, on the River Nile's fertile plain, pictured from the International Space Station (iss073e0134645)"
-title_original: "Sohag, Egypt, on the River Nile's fert"
+title: Sohag, Egypt, on the River Nile's fertile plain, pictured from the International Space Station (iss073e0134645)
+title_original: Sohag, Egypt, on the River Nile's fert
 title_note: 按源站题名补全
 year: 2025
 date_label: '2025'
@@ -39,24 +39,22 @@ license_snapshot:
   fetched_at: '2026-11-09T11:30:21'
   raw_license: Public domain
   credit: NASA Johnson Space Center
-  description: Sohag, Egypt, on the River Nile's fertile plain, pictured from the
-    International Space Station (iss073e0134645) | iss073e0134645 (May 22, 2025) ---
-    Sohag, Egypt (top center), on the River Nile's fertile plain with a population
-    of about 270,000, is pictured at approximately 12:17 a.m. local time from the
-    International Space Station as it orbited 259 miles above. Just to the south of
-    Sohag, is the city of Sohag Al Gadida City, or New Sohag, established in 2000.
-    | This image or video was catalogued by Lyndon B. Johnson Space Center of the
-    United States National Aeronautics and Space Administratio
+  description: Sohag, Egypt, on the River Nile's fertile plain, pictured from the International Space Station (iss073e0134645)
+    | iss073e0134645 (May 22, 2025) --- Sohag, Egypt (top center), on the River Nile's fertile plain with a population
+    of about 270,000, is pictured at approximately 12:17 a.m. local time from the International Space Station as
+    it orbited 259 miles above. Just to the south of Sohag, is the city of Sohag Al Gadida City, or New Sohag, established
+    in 2000. | This image or video was catalogued by Lyndon B. Johnson Space Center of the United States National
+    Aeronautics and Space Administratio
   date_original: '2025'
-  source_ref: File:Sohag, Egypt, on the River Nile's fertile plain, pictured from
-    the International Space Station (iss073e0134645).jpg
-  file_or_record: File:Sohag, Egypt, on the River Nile's fertile plain, pictured from
-    the International Space Station (iss073e0134645).jpg
+  source_ref: File:Sohag, Egypt, on the River Nile's fertile plain, pictured from the International Space Station
+    (iss073e0134645).jpg
+  file_or_record: File:Sohag, Egypt, on the River Nile's fertile plain, pictured from the International Space Station
+    (iss073e0134645).jpg
 evidence:
   claim: 2025 《Sohag, Egypt, on the River Nile's fert》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Sohag, Egypt, on the River Nile's fertile plain, pictured from
-    the International Space Station (iss073e0134645).jpg
+  catalog_id: File:Sohag, Egypt, on the River Nile's fertile plain, pictured from the International Space Station
+    (iss073e0134645).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Sohag,_Egypt,_on_the_River_Nile%27s_fertile_plain,_pictured_from_the_International_Space_Station_(iss073e0134645).jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -80,11 +78,16 @@ image_century: 21century
 image_repo: 21century
 image_original_sha256: ea543ae2dd86110b37c0502d8d4c0ddc62009ee5d812d1d0602df8d7b05f9724
 image_processing: long-edge-1600-q82
-note: |-
-  一帧 2025 年 5 月的航天影像：从国际空间站拍摄的埃及索哈杰市，源站著录写明拍摄于当地凌晨 12 时 17 分左右，空间站以约 417 公里高度过顶，城市人口约 27 万，位于尼罗河肥沃平原上，编号 iss073e0134645，记录署名 NASA 约翰逊航天中心，公有领域。
+note: '一帧 2025 年 5 月的航天影像：从国际空间站拍摄的埃及索哈杰市，源站著录写明拍摄于当地凌晨 12 时 17 分左右，空间站以约 417 公里高度过顶，城市人口约 27 万，位于尼罗河肥沃平原上，编号 iss073e0134645，记录署名
+  NASA 约翰逊航天中心，公有领域。
+
   凌晨拍摄一座城市，是宇航员摄影的「暗面视角」：没有阳光，城市只剩灯光的轮廓。索哈杰在尼罗河平原上——一条河define了一座城，灯光的分布就是河网的形状。空间站摄影在这里成了城市地理的记录：人类聚落与水源的关系，从轨道上看最清楚。
+
   看这帧影像先找灯光与河的走向：灯沿河亮——地图的「水」与照片的「光」，说的是同一件事。
-  补充：画面为从空间站拍摄的索哈杰市，凌晨的城市灯光与尼罗河构成主体；观看时先找城市灯光，再看河流的走向。
+
+  补充：画面为从空间站拍摄的索哈杰市，凌晨的城市灯光与尼罗河构成主体；观看时先找城市灯光，再看河流的走向。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Sohag, Egypt, on the River Nile's fert](https://photo21c.chenhua.net/photos/2020s/auto-5c93da91-ea543ae2.jpg)

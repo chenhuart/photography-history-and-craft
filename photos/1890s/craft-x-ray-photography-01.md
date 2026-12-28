@@ -37,14 +37,15 @@ license_snapshot:
   fetched_at: '2026-12-10T20:35:41'
   raw_license: Public domain
   credit: 'Source 1: [1] Source 2: [2]'
-  description: 'Hand mit Ringen ( Hand with Rings ): a print of one of the first X-rays by Wilhelm Röntgen (1845–1923) of the left hand of his wife Anna Bertha Ludwig. It was presented to Professor Ludwig Zehnder of…'
+  description: 'Hand mit Ringen ( Hand with Rings ): a print of one of the first X-rays by Wilhelm Röntgen (1845–1923)
+    of the left hand of his wife Anna Bertha Ludwig. It was presented to Professor Ludwig Zehnder of…'
   date_original: 1895-12-22
-  source_ref: 'File:First medical X-ray by Wilhelm Röntgen of his wife Anna Bertha Ludwig''s hand - 18951222.jpg'
-  file_or_record: 'File:First medical X-ray by Wilhelm Röntgen of his wife Anna Bertha Ludwig''s hand - 18951222.jpg'
+  source_ref: File:First medical X-ray by Wilhelm Röntgen of his wife Anna Bertha Ludwig's hand - 18951222.jpg
+  file_or_record: File:First medical X-ray by Wilhelm Röntgen of his wife Anna Bertha Ludwig's hand - 18951222.jpg
 evidence:
   claim: 1895 伦琴夫人的手：史上首张医学 X 光
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:First medical X-ray by Wilhelm Röntgen of his wife Anna Bertha Ludwig''s hand - 18951222.jpg'
+  catalog_id: File:First medical X-ray by Wilhelm Röntgen of his wife Anna Bertha Ludwig's hand - 18951222.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg
   checked_at: '2026-12-10'
   status: 已核对源站著录
@@ -60,10 +61,14 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg/1920px-First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/79/First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张历史上第一张医学 X 光照片：1895 年 12 月 22 日，威廉·伦琴拍摄其妻子安娜·贝莎·路德维希的手：记录来源维基共享资源，公有领域。画面中手掌骨骼清晰可见，指上的戒指也一览无余——伦琴在实验室里发现 X 射线后，第一时间用它拍下了妻子的手：软组织半透明、骨骼致密而白亮，戒指的金属环在骨头上形成实心圆环。这帧图是医学影像的起点：X 光穿透软组织显示骨骼与异物，从此「看见身体内部」成为常规；伦琴因此获得 1901 年首届诺贝尔物理学奖，并把 X 光命名为「伦琴射线」以示发现权属于公共。
-  
-  这帧图先看戒指：金属的高吸收在骨影上投下清晰圆环——这是 X 光成像原理最直观的证明；再看指骨的分节——第一张医学照片就是解剖学的入门图。这张照片发表后不久，伦琴就公开了全部实验细节与底片，没有申请专利——X 光的命名「伦琴射线」从此属于全人类。
+note: '一张历史上第一张医学 X 光照片：1895 年 12 月 22 日，威廉·伦琴拍摄其妻子安娜·贝莎·路德维希的手：记录来源维基共享资源，公有领域。画面中手掌骨骼清晰可见，指上的戒指也一览无余——伦琴在实验室里发现
+  X 射线后，第一时间用它拍下了妻子的手：软组织半透明、骨骼致密而白亮，戒指的金属环在骨头上形成实心圆环。这帧图是医学影像的起点：X 光穿透软组织显示骨骼与异物，从此「看见身体内部」成为常规；伦琴因此获得 1901 年首届诺贝尔物理学奖，并把
+  X 光命名为「伦琴射线」以示发现权属于公共。
+
+
+  这帧图先看戒指：金属的高吸收在骨影上投下清晰圆环——这是 X 光成像原理最直观的证明；再看指骨的分节——第一张医学照片就是解剖学的入门图。这张照片发表后不久，伦琴就公开了全部实验细节与底片，没有申请专利——X 光的命名「伦琴射线」从此属于全人类。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![伦琴夫人的手：史上首张医学 X 光](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg/1920px-First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

@@ -37,9 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T11:30:23'
   raw_license: Public domain
   credit: NASA
-  description: ISS on 9 December 2000 | International Space Station an 9 December
-    2000 after installation of the P6 Truss by STS-97 | http://spaceflight.nasa.gov/gallery/images/shuttle/sts-97/html/s97e5120.html
-    | Taken on 9 December 2000
+  description: ISS on 9 December 2000 | International Space Station an 9 December 2000 after installation of the
+    P6 Truss by STS-97 | http://spaceflight.nasa.gov/gallery/images/shuttle/sts-97/html/s97e5120.html | Taken on
+    9 December 2000
   date_original: '2000'
   source_ref: File:ISS on 9 December 2000.jpg
   file_or_record: File:ISS on 9 December 2000.jpg
@@ -70,12 +70,15 @@ image_century: 21century
 image_repo: 21century
 image_original_sha256: d8aabb5ad9f4205d6a4026aba78f0ca1066fba79861d1e923450f1e93ae6aa98
 image_processing: long-edge-1600-q82
-note: |-
-  一帧 2000 年 12 月的航天影像：STS-97 任务安装 P6 桁架后的国际空间站，记录署名 NASA，公有领域。源站著录写明拍摄日为 2000 年 12 月 9 日。
-  
+note: '一帧 2000 年 12 月的航天影像：STS-97 任务安装 P6 桁架后的国际空间站，记录署名 NASA，公有领域。源站著录写明拍摄日为 2000 年 12 月 9 日。
+
+
   P6 桁架是国际空间站电力系统的核心部件：装上它，太阳翼的发电能力大幅扩展——桁架不是装饰，是「骨架加血管」。2000 年 12 月正是空间站装配的密集期：曙光号与统一号在 11 月刚完成对接，各国舱段相继上天。这帧影像拍的是「长大的过程」：桁架一节节接上，空间站从「两个舱」长成「一个结构」；成长的速度，就是装配的速度。
-  
-  看这帧影像先找桁架与太阳翼的连接：空间站的「骨架」比舱体更能说明它是什么——一个在太空里搭起来的工地；工地没有围墙，只有轨道。工地没有围墙只有轨道，骨架一节节长成了家。骨架一节节长成了家，桁架是空间站最先长出的 bones。
+
+
+  看这帧影像先找桁架与太阳翼的连接：空间站的「骨架」比舱体更能说明它是什么——一个在太空里搭起来的工地；工地没有围墙，只有轨道。工地没有围墙只有轨道，骨架一节节长成了家。骨架一节节长成了家，桁架是空间站最先长出的 bones。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![ISS on 9 December 2000](https://photo21c.chenhua.net/photos/2000s/auto-221fe4a6-d8aabb5a.jpg)

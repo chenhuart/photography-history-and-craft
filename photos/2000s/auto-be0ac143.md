@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Atlantis seen over the Mediterranean Sea, near the Algerian coast"
-title_original: "Atlantis seen over the Mediterranean S"
+title: Atlantis seen over the Mediterranean Sea, near the Algerian coast
+title_original: Atlantis seen over the Mediterranean S
 title_note: 按源站题名补全
 year: 2009
 date_label: '2009'
@@ -39,17 +39,14 @@ license_snapshot:
   fetched_at: '2026-11-09T10:07:57'
   raw_license: Public domain
   credit: NASA
-  description: Atlantis seen over the Mediterranean Sea, near the Algerian coast |
-    Seen over the Mediterranean Sea , near the Algerian coast ( Skikda city), the
-    space shuttle Atlantis is featured in this image photographed by the Expedition
-    21 crew on the International Space Station soon after the shuttle and station
-    began their post-undocking separation. Undocking of the two spacecraft occurred
-    at 3:53 a.m. (CST) on Nov. 25, 2009. | http://spaceflight.nasa.gov/gallery/images/station/crew-21/html/iss021e032920.html
+  description: Atlantis seen over the Mediterranean Sea, near the Algerian coast | Seen over the Mediterranean Sea
+    , near the Algerian coast ( Skikda city), the space shuttle Atlantis is featured in this image photographed
+    by the Expedition 21 crew on the International Space Station soon after the shuttle and station began their
+    post-undocking separation. Undocking of the two spacecraft occurred at 3:53 a.m. (CST) on Nov. 25, 2009. | http://spaceflight.nasa.gov/gallery/images/station/crew-21/html/iss021e032920.html
     NASA Image of the Day | Taken on 25 November 2009
   date_original: '2009'
   source_ref: File:Atlantis seen over the Mediterranean Sea, near the Algerian coast.jpeg
-  file_or_record: File:Atlantis seen over the Mediterranean Sea, near the Algerian
-    coast.jpeg
+  file_or_record: File:Atlantis seen over the Mediterranean Sea, near the Algerian coast.jpeg
 evidence:
   claim: 2009 《Atlantis seen over the Mediterranean S》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
@@ -77,11 +74,16 @@ image_century: 21century
 image_repo: 21century
 image_original_sha256: 508c925de7e633d6853bc9706a6f0a1a304ea423104e56455cb7b213c76fe2bb
 image_processing: long-edge-1600-q82
-note: |-
-  一帧 2009 年的航天影像：在第 21 期长期考察乘组从国际空间站拍摄的影像中，「亚特兰蒂斯号」航天飞机出现在阿尔及利亚海岸（斯基克达市）附近的地中海上空，源站著录写明两器分离发生在中部时间凌晨 3 时 53 分，记录署名 NASA，公有领域。
+note: '一帧 2009 年的航天影像：在第 21 期长期考察乘组从国际空间站拍摄的影像中，「亚特兰蒂斯号」航天飞机出现在阿尔及利亚海岸（斯基克达市）附近的地中海上空，源站著录写明两器分离发生在中部时间凌晨 3 时 53
+  分，记录署名 NASA，公有领域。
+
   分离时刻的互相拍照是航天飞行的老传统：飞船离开空间站，空间站上的乘组回拍；飞船上的乘组拍空间站。这帧影像拍的是「分手」的最初几分钟：航天飞机越来越小，空间站越来越远。地中海在背景里是深蓝色——分离发生在白天轨道上，云与海成了唯一的布景。
+
   航天飞机与国际空间站的分离通常发生在任务末段，此后飞船启动轨道降低程序准备再入——这帧影像拍下的几分钟，是两次飞行之间最短的「共处」时光。
-  看这帧影像先找飞船与空间站的距离差：一帧照片里同时缩小两个物体——告别是被拍下来的。
+
+  看这帧影像先找飞船与空间站的距离差：一帧照片里同时缩小两个物体——告别是被拍下来的。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Atlantis seen over the Mediterranean S](https://photo21c.chenhua.net/photos/2000s/auto-be0ac143-508c925d.jpg)

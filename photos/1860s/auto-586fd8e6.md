@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Admiralty Chart No 2082 Africa south coast Table Bay to Cape Agulhas, Published 1867"
-title_original: "Admiralty Chart No 2082 Africa south c"
+title: Admiralty Chart No 2082 Africa south coast Table Bay to Cape Agulhas, Published 1867
+title_original: Admiralty Chart No 2082 Africa south c
 title_note: 按源站题名补全
 year: 1867
 date_label: '1867'
@@ -39,24 +39,19 @@ license_snapshot:
   fetched_at: '2026-11-09T10:11:48'
   raw_license: Public domain
   credit: United Kingdom Hydrographic Office
-  description: Admiralty Chart No 2082 Africa south coast Table Bay to Cape Agulhas,
-    Published 1867 | Nautical chart of the south coast of Africa from Table Bay to
-    Cape Agulhas including Cape Town and the Cape of Good Hope. Compiled from the
-    surveys of Lieut. Joseph Dayman 1853, Francis Skead Master 1860, and Navigating
-    Lieutenant W.E. Archdeacon 1869. Cape of Good Hope to to Kommetje B. by Comr.
-    H.E. Purey-Cust and the officers of H.M. Surveying Ship Rambler 1900. Not current
-    - not to be used for navigation! | https://collections.lib.uwm.edu/digital/collection/agdm/id/9046/rec/156
+  description: Admiralty Chart No 2082 Africa south coast Table Bay to Cape Agulhas, Published 1867 | Nautical chart
+    of the south coast of Africa from Table Bay to Cape Agulhas including Cape Town and the Cape of Good Hope. Compiled
+    from the surveys of Lieut. Joseph Dayman 1853, Francis Skead Master 1860, and Navigating Lieutenant W.E. Archdeacon
+    1869. Cape of Good Hope to to Kommetje B. by Comr. H.E. Purey-Cust and the officers of H.M. Surveying Ship Rambler
+    1900. Not current - not to be used for navigation! | https://collections.lib.uwm.edu/digital/collection/agdm/id/9046/rec/156
     | 1867-04-24
   date_original: '1867'
-  source_ref: File:Admiralty Chart No 2082 Africa south coast Table Bay to Cape Agulhas,
-    Published 1867.jpg
-  file_or_record: File:Admiralty Chart No 2082 Africa south coast Table Bay to Cape
-    Agulhas, Published 1867.jpg
+  source_ref: File:Admiralty Chart No 2082 Africa south coast Table Bay to Cape Agulhas, Published 1867.jpg
+  file_or_record: File:Admiralty Chart No 2082 Africa south coast Table Bay to Cape Agulhas, Published 1867.jpg
 evidence:
   claim: 1867 《Admiralty Chart No 2082 Africa south c》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Admiralty Chart No 2082 Africa south coast Table Bay to Cape Agulhas,
-    Published 1867.jpg
+  catalog_id: File:Admiralty Chart No 2082 Africa south coast Table Bay to Cape Agulhas, Published 1867.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_2082_Africa_south_coast_Table_Bay_to_Cape_Agulhas,_Published_1867.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -80,11 +75,16 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: a54ca8b5fe20470170b418ff5bb8689159f42a737486ae650e13123e6073df3f
 image_processing: long-edge-1600-q82
-note: |-
-  一帧 1867 年出版的非洲南岸海图影像：从桌湾（今开普敦）到厄加勒斯角的海图，即好望角一带海域。记录署名英国水道测量局（United Kingdom Hydrographic Office），经维基共享资源开放，公有领域。
-  画面主体是一幅印刷海图而非实景：源站著录说明它覆盖桌湾至厄加勒斯角，包括开普敦与好望角，由 1853 年德伊曼、1860 年斯凯德与 1869 年阿克迪肯等人的测量资料汇编而成——一张图叠着三代测量员的水深记号。1867 年正值帆船航运依赖好望角航线的年代，英国水道测量局以海图形式把测量的南岸公诸于世。
+note: '一帧 1867 年出版的非洲南岸海图影像：从桌湾（今开普敦）到厄加勒斯角的海图，即好望角一带海域。记录署名英国水道测量局（United Kingdom Hydrographic Office），经维基共享资源开放，公有领域。
+
+  画面主体是一幅印刷海图而非实景：源站著录说明它覆盖桌湾至厄加勒斯角，包括开普敦与好望角，由 1853 年德伊曼、1860 年斯凯德与 1869 年阿克迪肯等人的测量资料汇编而成——一张图叠着三代测量员的水深记号。1867
+  年正值帆船航运依赖好望角航线的年代，英国水道测量局以海图形式把测量的南岸公诸于世。
+
   看这张图先找开普敦与厄加勒斯角两个端点，再沿海岸读等深线与锚地符号：海图是纸上的航行地图，每一处标注都来自某位测量员的实测。
-  补充：画面为桌湾到厄加勒斯角的海图，海岸线与水深标注构成主体；观看时先找海岸线走向，再看等深线的分布。
+
+  补充：画面为桌湾到厄加勒斯角的海图，海岸线与水深标注构成主体；观看时先找海岸线走向，再看等深线的分布。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Admiralty Chart No 2082 Africa south c](https://photo19c.chenhua.net/photos/1860s/auto-586fd8e6-a54ca8b5.jpg)

@@ -37,9 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T12:21:58'
   raw_license: Public domain
   credit: Unknown photographer
-  description: Delhi Durbar, 1911 | The image shows the durbar at Delhi of King George
-    V and Queen Mary of Britain. | Scanned print obtained by the uploader via a seller
-    on ebay.com. | 1911-12-12
+  description: Delhi Durbar, 1911 | The image shows the durbar at Delhi of King George V and Queen Mary of Britain.
+    | Scanned print obtained by the uploader via a seller on ebay.com. | 1911-12-12
   date_original: '1911'
   source_ref: File:Delhi Durbar, 1911.jpg
   file_or_record: File:Delhi Durbar, 1911.jpg
@@ -70,12 +69,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 20ca867783a08c934f61439f6f9780d7444099c41c0afc5a8b1594069d42b02c
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1911 年的纪实照片：英王乔治五世与玛丽王后在德里举行的帝王典礼（Delhi Durbar）。记录未署作者，源自维基共享资源，公有领域。源站著录注明这是一张经跳蚤市场卖家购得的印刷品扫描，画面日期为 1911 年 12 月 12 日。
-  
+note: '一张 1911 年的纪实照片：英王乔治五世与玛丽王后在德里举行的帝王典礼（Delhi Durbar）。记录未署作者，源自维基共享资源，公有领域。源站著录注明这是一张经跳蚤市场卖家购得的印刷品扫描，画面日期为 1911
+  年 12 月 12 日。
+
+
   1911 年 12 月，乔治五世为宣示对印度的统治在德里举行加冕典礼，数百位王公从印度各地驰援赴会，这场典礼是英帝国在其最大殖民地上最隆重的一次展演。照片所记录的正是典礼期间的乔治五世与玛丽王后——一张经由 ebay 卖家流入、再被扫描公开的印刷品，本身也带着影像流传的层层痕迹。
-  
-  来源为维基共享资源，公有领域，可自由使用与复制。看这张照片先找仪式的排场：华盖、礼服与队列的规整度——帝王典礼照片的价值就在这些精心安排的细节里，它拍的不是人，是权力的布景。
+
+
+  来源为维基共享资源，公有领域，可自由使用与复制。看这张照片先找仪式的排场：华盖、礼服与队列的规整度——帝王典礼照片的价值就在这些精心安排的细节里，它拍的不是人，是权力的布景。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Delhi Durbar, 1911](https://photo20c.chenhua.net/photos/1910s/auto-6cbf4748-20ca8677.jpg)

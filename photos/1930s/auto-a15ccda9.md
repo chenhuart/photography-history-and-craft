@@ -37,9 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T10:07:31'
   raw_license: Public domain
   credit: Wide World Photos
-  description: Hindenburg wreckage 1937 | Aerial photo of the wreckage of the Hindenburg
-    taken on May 7, 1937, the morning after the crash. | eBay front back | Taken on
-    7 May 1937
+  description: Hindenburg wreckage 1937 | Aerial photo of the wreckage of the Hindenburg taken on May 7, 1937, the
+    morning after the crash. | eBay front back | Taken on 7 May 1937
   date_original: '1937'
   source_ref: File:Hindenburg wreckage 1937.jpg
   file_or_record: File:Hindenburg wreckage 1937.jpg
@@ -70,14 +69,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: e45b05fa1e75d7978825d0c8f82569ee28b2df7b3ce7efd41afa9e9c068182da
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1937 年 5 月 7 日的新闻照片：兴登堡号残骸的航拍。摄影出自 Wide World Photos；源站著录：这是坠毁次日上午拍摄的兴登堡号残骸航拍照片。影像经维基共享资源开放，公有领域。
-  
+note: '一张 1937 年 5 月 7 日的新闻照片：兴登堡号残骸的航拍。摄影出自 Wide World Photos；源站著录：这是坠毁次日上午拍摄的兴登堡号残骸航拍照片。影像经维基共享资源开放，公有领域。
+
+
   画面以残骸的航拍视角为主体：地面碎片、可能的救援设施与场地构成场景；航拍视角使残骸的分布一目了然——次日的航拍是灾难调查与报道的延续，空中视角提供了地面照片没有的全局信息。
-  
+
+
   1937 年 5 月 6 日兴登堡号焚毁后，残骸记录持续到次日；Wide World Photos 的图片社体系使航拍进入全球报刊；这张照片是灾难影像序列的收尾章节——从燃烧到残骸，从现场到调查。
-  
-  1937 年 5 月 6 日焚毁后，残骸记录持续到次日；航拍提供地面照片没有的全局信息，Wide World Photos 的图片社体系使这张照片进入全球报刊，是灾难影像序列的收尾章节。看这张照片先找残骸的分布——航拍视角下的灾难现场全貌；一张照片里的残骸，是飞艇时代的终点站。
+
+
+  1937 年 5 月 6 日焚毁后，残骸记录持续到次日；航拍提供地面照片没有的全局信息，Wide World Photos 的图片社体系使这张照片进入全球报刊，是灾难影像序列的收尾章节。看这张照片先找残骸的分布——航拍视角下的灾难现场全貌；一张照片里的残骸，是飞艇时代的终点站。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Hindenburg wreckage 1937](https://photo20c.chenhua.net/photos/1930s/auto-a15ccda9-e45b05fa.jpg)

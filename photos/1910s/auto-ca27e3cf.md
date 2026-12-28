@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T12:09:07'
   raw_license: Public domain
   credit: Friedrich Brandseph
-  description: Ferdinand Graf von Zeppelin, 1913 | Ferdinand Graf von Zeppelin zum
-    75. Geburtstag, 1913 | ebay | 1913
+  description: Ferdinand Graf von Zeppelin, 1913 | Ferdinand Graf von Zeppelin zum 75. Geburtstag, 1913 | ebay |
+    1913
   date_original: '1913'
   source_ref: File:Ferdinand Graf von Zeppelin, 1913.jpg
   file_or_record: File:Ferdinand Graf von Zeppelin, 1913.jpg
@@ -69,12 +69,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 46894f8d97fba93aaecd711eee902d8a34d7c41d19540f94e2b3245e640256d1
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1913 年的照片：齐柏林伯爵七十五岁寿辰影像。记录署名 Friedrich Brandseph（魏玛与柏林的影棚摄影师），经维基共享资源开放，公有领域；源站著录题名即『齐柏林伯爵七十岁生日，1913』。
-  
+note: '一张 1913 年的照片：齐柏林伯爵七十五岁寿辰影像。记录署名 Friedrich Brandseph（魏玛与柏林的影棚摄影师），经维基共享资源开放，公有领域；源站著录题名即『齐柏林伯爵七十岁生日，1913』。
+
+
   齐柏林伯爵生于 1838 年，1913 年的 75 岁寿辰正值其飞艇事业巅峰后的争议期——德国皇室与政要均参与祝寿，这类影像多由官方或半官方摄影师记录。Brandseph 长期为德国上层社会与皇室拍摄，这张寿辰照片属于其名人肖像序列：一位发明家的生日，被拍成了国家事件。
-  
-  来源为维基共享资源，公有领域。看这张照片先注意寿辰场合的布置与人物姿态：正式肖像的构图、桌面的陈设与徽章的佩戴，都是祝寿仪式的视觉注脚——一张生日照，拍下的是一位发明家在公共记忆中的位置；注意鲜花与礼物的摆放，那是庆典的道具语言。
+
+
+  来源为维基共享资源，公有领域。看这张照片先注意寿辰场合的布置与人物姿态：正式肖像的构图、桌面的陈设与徽章的佩戴，都是祝寿仪式的视觉注脚——一张生日照，拍下的是一位发明家在公共记忆中的位置；注意鲜花与礼物的摆放，那是庆典的道具语言。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Ferdinand Graf von Zeppelin, 1913](https://photo20c.chenhua.net/photos/1910s/auto-ca27e3cf-46894f8d.jpg)

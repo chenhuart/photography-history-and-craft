@@ -37,14 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-08T22:12:26'
   raw_license: Public domain
   credit: Item is held by John Oxley Library, State Library of Queensland.
-  description: StateLibQld 1 112832 Interior view of a classroom, 1910-1920 | Interior
-    view of a classroom, 1910-1920. View of students being weighed and measured in
-    a classroom, 1910-1920. A woman measures the height of one boy who stands against
-    the ruler next to the door. Another woman weighs a boy who stands on some scales
-    in front of the blackboard. The teacher? stands next to the windows on the right.
-    A clock can be seen against the wall on the left. An eye testing chart hangs from
-    the door. Students with chalk boards sit at their desks. | Item is held by John
-    Oxley Library, State Library of Queensland
+  description: StateLibQld 1 112832 Interior view of a classroom, 1910-1920 | Interior view of a classroom, 1910-1920.
+    View of students being weighed and measured in a classroom, 1910-1920. A woman measures the height of one boy
+    who stands against the ruler next to the door. Another woman weighs a boy who stands on some scales in front
+    of the blackboard. The teacher? stands next to the windows on the right. A clock can be seen against the wall
+    on the left. An eye testing chart hangs from the door. Students with chalk boards sit at their desks. | Item
+    is held by John Oxley Library, State Library of Queensland
   date_original: '1910'
   source_ref: File:StateLibQld 1 112832 Interior view of a classroom, 1910-1920.jpg
   file_or_record: File:StateLibQld 1 112832 Interior view of a classroom, 1910-1920.jpg
@@ -77,8 +75,9 @@ image_original_sha256: 8b572ecfddad8601ecd7bf16d4c2557bff20814922587d8bec55401c5
 image_processing: long-edge-1600-q82
 title_original: 'StateLibQld 1 112832 Interior view of '
 title_note: 按源站描述补全题名
-note: |-
-  一张约 1910 至 1920 年间拍摄的纪实照片：教室的内部，记录学生在教室内接受身高与体重测量的场景。藏于昆士兰州立图书馆约翰·奥克斯利图书馆，编号 StateLibQld 1 112832，来源为维基共享资源，公有领域。源站著录记载：一名妇女在为一名男孩测量身高，男孩站在门边的标尺旁；另一名妇女在给一名站在秤上的男孩称体重；教师站在右侧窗边；画面中还有一名儿童。这类照片属于学校卫生检查的记录——二十世纪初公共卫生运动推进，学校成为体检与记录的场所，身高体重测量是标准项目。这类照片多为银盐印相，画面记录性强、没有布置。看这张照片先找测量工具的布局——标尺与秤的位置暗示着检查的流程；再看教师与学生的位置关系，那是学校卫生检查的日常场景，也是那个年代教育记录的一部分。
+note: 一张约 1910 至 1920 年间拍摄的纪实照片：教室的内部，记录学生在教室内接受身高与体重测量的场景。藏于昆士兰州立图书馆约翰·奥克斯利图书馆，编号 StateLibQld 1 112832，来源为维基共享资源，公有领域。源站著录记载：一名妇女在为一名男孩测量身高，男孩站在门边的标尺旁；另一名妇女在给一名站在秤上的男孩称体重；教师站在右侧窗边；画面中还有一名儿童。这类照片属于学校卫生检查的记录——二十世纪初公共卫生运动推进，学校成为体检与记录的场所，身高体重测量是标准项目。这类照片多为银盐印相，画面记录性强、没有布置。看这张照片先找测量工具的布局——标尺与秤的位置暗示着检查的流程；再看教师与学生的位置关系，那是学校卫生检查的日常场景，也是那个年代教育记录的一部分。
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![StateLibQld 1 112832 Interior view of a classroom, 1910-1920](https://photo20c.chenhua.net/photos/1910s/auto-3d396e8f-8b572ecf.jpg)

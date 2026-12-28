@@ -64,12 +64,16 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: e3166dce81f148121637ff4bae5e295fd00cc6f4b8daece35652b6b04c2900ca
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1897 年的照片：「Young Woman Holding Roses」——手持玫瑰的年轻女子。记录署名詹姆斯·亚瑟（James Arthur），藏克利夫兰艺术博物馆，编号 2022.15，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
-  
+note: '一张 1897 年的照片：「Young Woman Holding Roses」——手持玫瑰的年轻女子。记录署名詹姆斯·亚瑟（James Arthur），藏克利夫兰艺术博物馆，编号 2022.15，CC0 1.0
+  开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
+
+
   亚瑟是加拿大裔美国摄影师，十九世纪末在纽约经营照相馆，以画意风格的肖像与社会名流照著称，作品多见于收藏机构。世纪末的「持花肖像」是人像摄影的常见样式：花是道具也是修辞，柔化人物的姿态、丰富画面的层次。这类照片多为蛋白印相或重铬酸盐工艺的影调复制，画面呈温润的银褐色调，是世纪末沙龙摄影的标准样貌。
-  
-  看这张照片先注意花的姿态与人物视线的方向：持花的手放低、花头朝外，是画意肖像的规约姿势——道具的位置，决定了人物被如何观看；这张照片的看点就在道具与人的配合上。
+
+
+  看这张照片先注意花的姿态与人物视线的方向：持花的手放低、花头朝外，是画意肖像的规约姿势——道具的位置，决定了人物被如何观看；这张照片的看点就在道具与人的配合上。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Young Woman Holding Roses](https://photo19c.chenhua.net/photos/1890s/cle-81fa1e7b-e3166dce.jpg)

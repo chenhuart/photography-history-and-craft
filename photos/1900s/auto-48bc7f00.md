@@ -37,18 +37,15 @@ license_snapshot:
   fetched_at: '2026-11-09T10:23:38'
   raw_license: Public domain
   credit: Book edited and compiled by Alfred D. Bowen. Photo is uncredited.
-  description: Inside hull of ship under construction in Moran shipyard - 1900 | "Moran
-    Bros. Co.—How a ship looks on the inside while in the first stages of construction"
-    from brochure Seattle and the Orient (1900); see Robert Moran (shipbuilder) ;
-    the shipyard was on the Seattle waterfront. | p. 54 of Seattle and the Orient
-    (more properly, Seattle …and the… Orient ), a 1900 "souvenir" pamphlet edited
-    and compiled by Alfred D. Bowen and published by The Times Printing Company (that
-    is, the Seattle Times ). Scanned at 300 dpi; images cleaned up using Picture Publisher's
-    "remove pattern" feature. | 1900
+  description: Inside hull of ship under construction in Moran shipyard - 1900 | "Moran Bros. Co.—How a ship looks
+    on the inside while in the first stages of construction" from brochure Seattle and the Orient (1900); see Robert
+    Moran (shipbuilder) ; the shipyard was on the Seattle waterfront. | p. 54 of Seattle and the Orient (more properly,
+    Seattle …and the… Orient ), a 1900 "souvenir" pamphlet edited and compiled by Alfred D. Bowen and published
+    by The Times Printing Company (that is, the Seattle Times ). Scanned at 300 dpi; images cleaned up using Picture
+    Publisher's "remove pattern" feature. | 1900
   date_original: '1900'
   source_ref: File:Inside hull of ship under construction in Moran shipyard - 1900.jpg
-  file_or_record: File:Inside hull of ship under construction in Moran shipyard -
-    1900.jpg
+  file_or_record: File:Inside hull of ship under construction in Moran shipyard - 1900.jpg
 evidence:
   claim: 1900 《Inside hull of ship under construction》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
@@ -76,12 +73,17 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: b656f4411c6bf79a5371ac793b3aa4eebdd2306f8cd1163bcc6d3d071f481263
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1900 年的黑白纪实照片：莫兰造船厂（Moran shipyard）内正在建造的船体内部，作者不详，出自 1900 年纪念册《西雅图与东方》（Seattle and the Orient）。记录按 Alfred D. Bowen 编辑的版本著录，照片未署名，公有领域。
-  
-  源站著录交代得很具体：图题为「Moran Bros. Co.——船只在最初建造阶段内部的样子」，刊于该册第 54 页；莫兰造船厂位于西雅图海滨，是世纪之交普吉特海湾重要的造船企业之一，以木帆船与后来的钢壳船制造著称。这本纪念册本身是宣传品——借 1900 年出版向外界展示西雅图的工商景观，造船业与报纸、港口并列为城市实力的证据；船厂影像的公开本身就是一种面向投资者的广告。照片经维基共享资源开放，公有领域。
-  
-  看这张照片先找船肋与龙骨：建造中的船壳是一副骨架，骨架的节奏就是造船工艺的语言。
+note: '一张 1900 年的黑白纪实照片：莫兰造船厂（Moran shipyard）内正在建造的船体内部，作者不详，出自 1900 年纪念册《西雅图与东方》（Seattle and the Orient）。记录按 Alfred
+  D. Bowen 编辑的版本著录，照片未署名，公有领域。
+
+
+  源站著录交代得很具体：图题为「Moran Bros. Co.——船只在最初建造阶段内部的样子」，刊于该册第 54 页；莫兰造船厂位于西雅图海滨，是世纪之交普吉特海湾重要的造船企业之一，以木帆船与后来的钢壳船制造著称。这本纪念册本身是宣传品——借
+  1900 年出版向外界展示西雅图的工商景观，造船业与报纸、港口并列为城市实力的证据；船厂影像的公开本身就是一种面向投资者的广告。照片经维基共享资源开放，公有领域。
+
+
+  看这张照片先找船肋与龙骨：建造中的船壳是一副骨架，骨架的节奏就是造船工艺的语言。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Inside hull of ship under construction](https://photo20c.chenhua.net/photos/1900s/auto-48bc7f00-b656f441.jpg)

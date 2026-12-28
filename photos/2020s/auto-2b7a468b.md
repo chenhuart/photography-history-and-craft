@@ -37,14 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-08T22:16:41'
   raw_license: Public domain
   credit: NASA, ESA, CSA, and STScI
-  description: Webb's First Deep Field | SMACS 0723-73 (1RXS J072319.7-732735, SMACS
-    J0723.3-7327) NASA’s James Webb Space Telescope has produced the deepest and sharpest
-    infrared image of the distant universe to date. Known as Webb’s First Deep Field,
-    this image of galaxy cluster SMACS 0723 is overflowing with detail. Thousands
-    of galaxies – including the faintest objects ever observed in the infrared – have
-    appeared in Webb’s view for the first time. This slice of the vast universe is
-    approximately the size of a grain of sand held at arm’s length by someone on the
-    ground. This deep field, taken by Webb’s N
+  description: Webb's First Deep Field | SMACS 0723-73 (1RXS J072319.7-732735, SMACS J0723.3-7327) NASA’s James
+    Webb Space Telescope has produced the deepest and sharpest infrared image of the distant universe to date. Known
+    as Webb’s First Deep Field, this image of galaxy cluster SMACS 0723 is overflowing with detail. Thousands of
+    galaxies – including the faintest objects ever observed in the infrared – have appeared in Webb’s view for the
+    first time. This slice of the vast universe is approximately the size of a grain of sand held at arm’s length
+    by someone on the ground. This deep field, taken by Webb’s N
   date_original: '2022'
   source_ref: File:Webb's First Deep Field.jpg
   file_or_record: File:Webb's First Deep Field.jpg
@@ -75,11 +73,16 @@ image_century: 21century
 image_repo: 21century
 image_original_sha256: 99ef2ae6e917799028089d7a6336f6826375d94c8785faa86c698d569efce425
 image_processing: long-edge-1600-q82
-note: |-
-  一帧 2022 年的影像：韦布空间望远镜的首个深场——SMACS 0723-73 星系团，源站著录写明这是迄今最深、最清晰的远宇宙红外影像，画面里星系数量以千计，包含红外波段观测到的最暗天体，记录署名 NASA、ESA、CSA 与 STScI，公有领域。
+note: '一帧 2022 年的影像：韦布空间望远镜的首个深场——SMACS 0723-73 星系团，源站著录写明这是迄今最深、最清晰的远宇宙红外影像，画面里星系数量以千计，包含红外波段观测到的最暗天体，记录署名 NASA、ESA、CSA
+  与 STScI，公有领域。
+
   深场是韦布的「自我介绍」：把望远镜对准一小块天区，长时间曝光，让宇宙的早期历史显形。SMACS 0723 星系团的引力透镜效应把更远处的星系拉成弧——深场因此不只是「深」，还是「被放大镜加倍的深」。与哈勃 1995 年的深场相比，韦布的红外视野让宇宙又向前走了一段。
+
   看这帧影像先找扭曲的弧光：那是引力透镜——星系团的质量在替望远镜「调焦」。
-  补充：画面中星系数量以千计，最暗天体可见；观看时先找星系团的中心，再看周围星系的分布与拉伸形态——深场影像的每一格都是时间的切片。
+
+  补充：画面中星系数量以千计，最暗天体可见；观看时先找星系团的中心，再看周围星系的分布与拉伸形态——深场影像的每一格都是时间的切片。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Webb's First Deep Field](https://photo21c.chenhua.net/photos/2020s/auto-2b7a468b-99ef2ae6.jpg)

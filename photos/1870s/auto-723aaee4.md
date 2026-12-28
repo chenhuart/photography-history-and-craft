@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T09:35:10'
   raw_license: Public domain
   credit: Charles Roscoe Savage
-  description: Railroad1860 | Train running on Dale Creek Iron Viaduct, Wyoming. |
-    Unknown source Unknown source | between 1876 and 1885 date QS:P,+1850-00-00T00:00:00Z/7,P1319,+1876-00-00T00:00:00Z/9,P1326,+1885-00-00T00:00:00Z/9
+  description: Railroad1860 | Train running on Dale Creek Iron Viaduct, Wyoming. | Unknown source Unknown source
+    | between 1876 and 1885 date QS:P,+1850-00-00T00:00:00Z/7,P1319,+1876-00-00T00:00:00Z/9,P1326,+1885-00-00T00:00:00Z/9
   date_original: '1876'
   source_ref: File:Railroad1860.png
   file_or_record: File:Railroad1860.png
@@ -69,12 +69,16 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 9bd4eedaed19933af852e3be52b191da9715037608fea1e17b3c3761ea513539
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1876 至 1885 年间的北美纪实照片：行驶在怀俄明州戴尔溪铁高架桥（Dale Creek Iron Viaduct）上的火车。记录署名美国摄影家 Charles Roscoe Savage，经维基共享资源开放，公有领域。
-  
-  源站著录写明：画面为火车行驶在戴尔溪铁高架桥上，来源未详，年代约 1876 至 1885 年。戴尔溪高架桥是联合太平洋铁路的工程遗迹：铸铁高架桥横跨峡谷，是横贯铁路时代工程技术的展示，也是铁路摄影里最常见的「工程奇观」题材。Savage 是犹他与西部摄影的代表人物，铁路照片是他作品的常见题材——1870 年代的铁路影像既是工程记录，也是「国家扩张」的图像宣传：火车把大陆连成一体，照片把火车拍成证据。
-  
-  看这张照片先找高架桥的结构：铸铁桁架与桥墩的高度；再看火车的位置——画面里的火车既是主角也是尺度，桥的高度靠它来证明。
+note: '一张 1876 至 1885 年间的北美纪实照片：行驶在怀俄明州戴尔溪铁高架桥（Dale Creek Iron Viaduct）上的火车。记录署名美国摄影家 Charles Roscoe Savage，经维基共享资源开放，公有领域。
+
+
+  源站著录写明：画面为火车行驶在戴尔溪铁高架桥上，来源未详，年代约 1876 至 1885 年。戴尔溪高架桥是联合太平洋铁路的工程遗迹：铸铁高架桥横跨峡谷，是横贯铁路时代工程技术的展示，也是铁路摄影里最常见的「工程奇观」题材。Savage
+  是犹他与西部摄影的代表人物，铁路照片是他作品的常见题材——1870 年代的铁路影像既是工程记录，也是「国家扩张」的图像宣传：火车把大陆连成一体，照片把火车拍成证据。
+
+
+  看这张照片先找高架桥的结构：铸铁桁架与桥墩的高度；再看火车的位置——画面里的火车既是主角也是尺度，桥的高度靠它来证明。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Railroad1860](https://photo19c.chenhua.net/photos/1870s/auto-723aaee4-9bd4eeda.png)

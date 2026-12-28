@@ -37,14 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-09T10:25:31'
   raw_license: Public domain
   credit: Dorothy Wilding
-  description: 'Kennedy family portrait photograph (KFC-008-019-p0001) | Portrait
-    photograph of the Kennedy family taken at 14 Prince’s Gate, the United States
-    Embassy residence, in London, England, during Joseph P. Kennedy, Sr.’s tenure
-    as U.S ambassador to Great Britain. Standing (left to right): Kathleen Kennedy;
-    Joseph P. Kennedy, Jr.; Jean Kennedy; Eunice Kennedy; Ambassador Kennedy; Rosemary
-    Kennedy; and John F. Kennedy. Seated (left to right): Patricia Kennedy (in armchair);
-    Edward M. Kennedy (on floor); Robert F. Kennedy (on arm of chair); and Rose Fitzgerald
-    Kennedy (in armchair). An unidentified pai'
+  description: 'Kennedy family portrait photograph (KFC-008-019-p0001) | Portrait photograph of the Kennedy family
+    taken at 14 Prince’s Gate, the United States Embassy residence, in London, England, during Joseph P. Kennedy,
+    Sr.’s tenure as U.S ambassador to Great Britain. Standing (left to right): Kathleen Kennedy; Joseph P. Kennedy,
+    Jr.; Jean Kennedy; Eunice Kennedy; Ambassador Kennedy; Rosemary Kennedy; and John F. Kennedy. Seated (left to
+    right): Patricia Kennedy (in armchair); Edward M. Kennedy (on floor); Robert F. Kennedy (on arm of chair); and
+    Rose Fitzgerald Kennedy (in armchair). An unidentified pai'
   date_original: '1938'
   source_ref: File:Kennedy family portrait photograph (KFC-008-019-p0001).jpg
   file_or_record: File:Kennedy family portrait photograph (KFC-008-019-p0001).jpg
@@ -77,14 +75,20 @@ image_original_sha256: 71fb2745942ccf57976e9185f6760dcdc74dfd8f7c6032ff6af894dcf
 image_processing: long-edge-1600-q82
 title_original: Kennedy family portrait photograph (KF
 title_note: 按源站描述补全题名
-note: |-
-  一张 1938 年的伦敦家庭肖像照片：肯尼迪家族合影。摄影出自 Dorothy Wilding；影像出自肯尼迪家族图书馆（KFC-008-019-p0001）。源站著录：这张家庭肖像在伦敦王子门 14 号（美国大使官邸）拍摄，时值 Joseph P. Kennedy, Sr. 出任美国驻英大使期间；站立者自左至右为 Kathleen Kennedy、Joseph P. Kennedy, Jr.、Jean Kennedy、Eunice Kennedy、大使 Kennedy、Rosemary Kennedy 与 John Kennedy 等。经维基共享资源开放，公有领域。
-  
+note: '一张 1938 年的伦敦家庭肖像照片：肯尼迪家族合影。摄影出自 Dorothy Wilding；影像出自肯尼迪家族图书馆（KFC-008-019-p0001）。源站著录：这张家庭肖像在伦敦王子门 14 号（美国大使官邸）拍摄，时值
+  Joseph P. Kennedy, Sr. 出任美国驻英大使期间；站立者自左至右为 Kathleen Kennedy、Joseph P. Kennedy, Jr.、Jean Kennedy、Eunice Kennedy、大使
+  Kennedy、Rosemary Kennedy 与 John Kennedy 等。经维基共享资源开放，公有领域。
+
+
   画面以家庭群像为主体：成员排位、正式着装与官邸环境构成场景；著录的排位名单把照片变成家族档案的精确记录——每个成员的位置与生平均可考。
-  
+
+
   1938 年 Joseph P. Kennedy 任美国驻英大使，这张家庭合影是大使官邸的正式记录；Dorothy Wilding 是英国著名肖像摄影师（后为王室御用摄影家）；这张照片因此是政治家族史与摄影史的双重档案，肯尼迪王朝的起点影像之一。
-  
-  看这张照片先数成员与排位——家族群像的秩序；一张照片里的肯尼迪一家，是二十世纪政治家族的第一张标准像，摄影家的名字与家族的名字同样响亮。
+
+
+  看这张照片先数成员与排位——家族群像的秩序；一张照片里的肯尼迪一家，是二十世纪政治家族的第一张标准像，摄影家的名字与家族的名字同样响亮。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Kennedy family portrait photograph (KFC-008-019-p0001)](https://photo20c.chenhua.net/photos/1930s/auto-f3fa1dd6-71fb2745.jpg)

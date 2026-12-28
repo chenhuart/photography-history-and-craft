@@ -37,11 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T12:03:21'
   raw_license: Public domain
   credit: Cecil Beaton
-  description: THE LONDON BLITZ, 1940 HU112280 | THE LONDON BLITZ, 1940 1940s Cecil
-    Beaton print of Westminster Abbey and Carlo Marochetti's bronze statue of Richard
-    the Lionheart from the Palace of Westminster, London, 1940. | http://media.iwm.org.uk/ciim5/521/849/large_000000.jpg
-    This photograph HU 112280 comes from the collections of the Imperial War Museums
-    . | between 1939 and 1945 date QS:P571,+1950-00-00T00:00:00Z/7,P1319,+1939-00-00T00:00:00Z/9,P1326,+1945-00-00T00:00:00Z/9
+  description: THE LONDON BLITZ, 1940 HU112280 | THE LONDON BLITZ, 1940 1940s Cecil Beaton print of Westminster
+    Abbey and Carlo Marochetti's bronze statue of Richard the Lionheart from the Palace of Westminster, London,
+    1940. | http://media.iwm.org.uk/ciim5/521/849/large_000000.jpg This photograph HU 112280 comes from the collections
+    of the Imperial War Museums . | between 1939 and 1945 date QS:P571,+1950-00-00T00:00:00Z/7,P1319,+1939-00-00T00:00:00Z/9,P1326,+1945-00-00T00:00:00Z/9
   date_original: '1939'
   source_ref: File:THE LONDON BLITZ, 1940 HU112280.jpg
   file_or_record: File:THE LONDON BLITZ, 1940 HU112280.jpg
@@ -73,14 +72,19 @@ image_repo: 20century
 image_original_sha256: 388d08b1573e5d5d5fa19b51ba8136ab859873b8a7cda38228608ee269b64df6
 image_processing: long-edge-1600-q82
 topic_note: 人工按题名/画面复核校正
-note: |-
-  一张 1940 年的伦敦纪实照片：伦敦大轰炸（The London Blitz）中的威斯敏斯特教堂与理查一世铜像。摄影出自 Cecil Beaton；影像出自帝国战争博物馆收藏（编号 HU 112280）。记录约 1939–1945 年间，经维基共享资源开放，公有领域。
-  
+note: '一张 1940 年的伦敦纪实照片：伦敦大轰炸（The London Blitz）中的威斯敏斯特教堂与理查一世铜像。摄影出自 Cecil Beaton；影像出自帝国战争博物馆收藏（编号 HU 112280）。记录约
+  1939–1945 年间，经维基共享资源开放，公有领域。
+
+
   画面以教堂与雕像构成主体：威斯敏斯特教堂的立面、理查一世铜像与可能的战时环境；Beaton 的这张照片以地标在轰炸中的状态记录战争——宗教象征与王权象征同框，战时宣传的意象强烈。
-  
+
+
   1940 年伦敦大轰炸是二战不列颠空战的一部分；Cecil Beaton 在战时担任官方记录摄影师，他的伦敦轰炸照片兼具档案与宣传功能——地标在战火中的形象，是战时英国精神的视觉构建。
-  
-  看这张照片先找教堂与雕像的构图——战时地标的象征摄影；一张照片里的废墟与地标，是战争宣传的视觉语法。
+
+
+  看这张照片先找教堂与雕像的构图——战时地标的象征摄影；一张照片里的废墟与地标，是战争宣传的视觉语法。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![THE LONDON BLITZ, 1940 HU112280](https://photo20c.chenhua.net/photos/1930s/auto-67f9ec22-388d08b1.jpg)

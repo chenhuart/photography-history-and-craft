@@ -38,8 +38,7 @@ license_snapshot:
   raw_license: Public domain
   credit: NASA
   description: 'Yogi Rock2 | Mars Pathfinder Rover: Sojourner | https://www-robotics.jpl.nasa.gov/projects/projectImage.cfm?Project=4&Image=66
-    / https://www-robotics.jpl.nasa.gov/roboticImages/img811-66-browse.jpg | Taken
-    in July 1997'
+    / https://www-robotics.jpl.nasa.gov/roboticImages/img811-66-browse.jpg | Taken in July 1997'
   date_original: '1997'
   source_ref: File:Yogi Rock2.jpg
   file_or_record: File:Yogi Rock2.jpg
@@ -70,11 +69,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 389155f2534546d0a2c7160cdff5ebbf741c71d795315d4b69adf3b6b9746f31
 image_processing: long-edge-1600-q82
-note: |-
-  一帧 1997 年的航天影像：火星探路者任务中的旅居者号漫游车与「瑜伽石」（Yogi rock）的合影，源站著录记为 JPL 机器人项目的档案影像，拍摄于 1997 年 7 月，记录署名 NASA，公有领域。
+note: '一帧 1997 年的航天影像：火星探路者任务中的旅居者号漫游车与「瑜伽石」（Yogi rock）的合影，源站著录记为 JPL 机器人项目的档案影像，拍摄于 1997 年 7 月，记录署名 NASA，公有领域。
+
   旅居者号在火星上的工作方式是「开过去、停下来、看」：机械臂伸出仪器接触岩石，拍照分析成分。这帧影像的名字来自一块被漫游车拜访的岩石——「瑜伽石」是团队给它的昵称，人类第一辆火星车的第一批岩石目标之一。给石头起名字，是深空任务里罕见的温柔：严肃的科学，靠拟人化的昵称降低距离感。
+
   看这帧影像先找石头与车轮的相对位置：一次「拜访」的构图——车在石旁，像地质学家蹲在标本边。
-  补充：画面中漫游车停在岩石旁，六轮与机械臂可见，地面散布碎石；帧出自 JPL 档案影像。
+
+  补充：画面中漫游车停在岩石旁，六轮与机械臂可见，地面散布碎石；帧出自 JPL 档案影像。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Yogi Rock2](https://photo20c.chenhua.net/photos/1990s/auto-957fb12f-389155f2.jpg)

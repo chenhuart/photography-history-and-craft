@@ -37,14 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-09T11:32:03'
   raw_license: Public domain
   credit: Book edited and compiled by Alfred D. Bowen. The photos are uncredited.
-  description: 'Seattle Daily Times office - 1900 | "The Seattle Daily Times—Business
-    Office," from brochure Seattle and the Orient (1900). This is part of a long section
-    on The Seattle Daily Times , publisher of the brochure/booklet. The newspaper
-    is now known simply as the Seattle Times . In 1900, the Times offices were in
-    the Boston Block on the southeast corner of Second Avenue and Columbia Street.
-    Visible signs over the teller booths in the image say: "City subscriptions / and
-    / classifed advertisements" "Out of town subsctiptions / and / [not entirely legible,
-    might be ''book coupons'', if anyone can make'
+  description: 'Seattle Daily Times office - 1900 | "The Seattle Daily Times—Business Office," from brochure Seattle
+    and the Orient (1900). This is part of a long section on The Seattle Daily Times , publisher of the brochure/booklet.
+    The newspaper is now known simply as the Seattle Times . In 1900, the Times offices were in the Boston Block
+    on the southeast corner of Second Avenue and Columbia Street. Visible signs over the teller booths in the image
+    say: "City subscriptions / and / classifed advertisements" "Out of town subsctiptions / and / [not entirely
+    legible, might be ''book coupons'', if anyone can make'
   date_original: '1900'
   source_ref: File:Seattle Daily Times office - 1900.jpg
   file_or_record: File:Seattle Daily Times office - 1900.jpg
@@ -75,12 +73,17 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 8049df3d7bb3f035510a40fbe8e4f70f636c8acee5353f3ba133639bbb2de31a
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1900 年的黑白纪实照片：《西雅图每日时报》（The Seattle Daily Times）营业部，作者不详，出自 1900 年纪念册《西雅图与东方》（Seattle and the Orient）。记录按 Alfred D. Bowen 编辑的版本著录，照片未署名，公有领域。
-  
-  源站著录交代：这张照片刊于该册关于《每日时报》的长篇章节——报纸本身正是这本纪念册的出版方；1900 年时报社位于西雅图第二大道与哥伦比亚街东南角的 Boston Block。时报即今《西雅图时报》（Seattle Times）的前身。世纪之交正是美国日报业扩张的年代，报纸既是新闻业也是商业体：营业部兼具编辑、广告与发行功能。这本纪念册是 1900 年西雅图工商界的自我展示，报社与造船厂、港口并列为城市实力的证据。照片经维基共享资源开放，公有领域。
-  
-  看这张照片先找招牌与橱窗：一家报纸的门面，就是它在城市商业街上的位置。
+note: '一张 1900 年的黑白纪实照片：《西雅图每日时报》（The Seattle Daily Times）营业部，作者不详，出自 1900 年纪念册《西雅图与东方》（Seattle and the Orient）。记录按
+  Alfred D. Bowen 编辑的版本著录，照片未署名，公有领域。
+
+
+  源站著录交代：这张照片刊于该册关于《每日时报》的长篇章节——报纸本身正是这本纪念册的出版方；1900 年时报社位于西雅图第二大道与哥伦比亚街东南角的 Boston Block。时报即今《西雅图时报》（Seattle Times）的前身。世纪之交正是美国日报业扩张的年代，报纸既是新闻业也是商业体：营业部兼具编辑、广告与发行功能。这本纪念册是
+  1900 年西雅图工商界的自我展示，报社与造船厂、港口并列为城市实力的证据。照片经维基共享资源开放，公有领域。
+
+
+  看这张照片先找招牌与橱窗：一家报纸的门面，就是它在城市商业街上的位置。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Seattle Daily Times office - 1900](https://photo20c.chenhua.net/photos/1900s/auto-4ac6743b-8049df3d.jpg)

@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Crowds gathering outside New York Stock Exchange"
-title_original: "Crowds gathering outside New York Stoc"
+title: Crowds gathering outside New York Stock Exchange
+title_original: Crowds gathering outside New York Stoc
 title_note: 按源站题名补全
 year: 1929
 date_label: '1929'
@@ -39,8 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-08T21:57:57'
   raw_license: Public domain
   credit: Associated Press
-  description: Crowds gathering outside New York Stock Exchange (4) | Crowd gathering
-    on Wall Street in New York after the Wall Street crash late October 1929. | https://www.pennlive.com/business/2019/10/stock-market-crash-of-1929-left-people-hysterical-with-fear.html
+  description: Crowds gathering outside New York Stock Exchange (4) | Crowd gathering on Wall Street in New York
+    after the Wall Street crash late October 1929. | https://www.pennlive.com/business/2019/10/stock-market-crash-of-1929-left-people-hysterical-with-fear.html
     | Taken in October 1929
   date_original: '1929'
   source_ref: File:Crowds gathering outside New York Stock Exchange (4).jpg
@@ -72,14 +72,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 98885673b85895712302209f33a9660c5d7cfe6093e015779dc681525a448fc1
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1929 年 10 月的新闻照片：纽约华尔街，人群在纽约证券交易所外聚集。美联社记录：股灾后的华尔街街头，人群持续聚集。影像经维基共享资源开放，公有领域。
-  
+note: '一张 1929 年 10 月的新闻照片：纽约华尔街，人群在纽约证券交易所外聚集。美联社记录：股灾后的华尔街街头，人群持续聚集。影像经维基共享资源开放，公有领域。
+
+
   画面以人群与交易所立面构成主体：街道上的围观者密度高，建筑的纪念性体量构成背景；同批系列照（编号 2 与 4）记录了不同时刻的同一地点，这张是其中延续态的记录。
-  
+
+
   1929 年 10 月下旬的暴跌把「股灾」写进日常语言；美联社系列照片记录了交易所门口持续数日的围观——人群既是当事人也是观众，摄影记者的在场使市场情绪第一次被大规模视觉化。
-  
-  看这张照片先看人群与交易所立面的距离——围观者站得越近，市场离生活就越近；这张照片记录的是那个秋天恐慌的延续态：暴跌之后，人群为何还不散。
+
+
+  看这张照片先看人群与交易所立面的距离——围观者站得越近，市场离生活就越近；这张照片记录的是那个秋天恐慌的延续态：暴跌之后，人群为何还不散。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Crowds gathering outside New York Stoc](https://photo20c.chenhua.net/photos/1920s/auto-da5cdf85-98885673.jpg)

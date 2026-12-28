@@ -37,11 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T10:07:52'
   raw_license: Public domain
   credit: Bill Ingalls
-  description: Brightly lit STS-135 on launch pad 39a | The Space Shuttle Atlantis
-    is seen shortly after the rotating service structure (RSS) was rolled back at
-    launch pad 39a, Thursday, July 7, 2011 at the NASA Kennedy Space Center in Cape
-    Canaveral, Fla. | https://www.flickr.com/photos/nasahqphoto/5914101671/in/photostream/
-    | Taken on 7 July 2011
+  description: Brightly lit STS-135 on launch pad 39a | The Space Shuttle Atlantis is seen shortly after the rotating
+    service structure (RSS) was rolled back at launch pad 39a, Thursday, July 7, 2011 at the NASA Kennedy Space
+    Center in Cape Canaveral, Fla. | https://www.flickr.com/photos/nasahqphoto/5914101671/in/photostream/ | Taken
+    on 7 July 2011
   date_original: '2011'
   source_ref: File:Brightly lit STS-135 on launch pad 39a.jpg
   file_or_record: File:Brightly lit STS-135 on launch pad 39a.jpg
@@ -72,12 +71,16 @@ image_century: 21century
 image_repo: 21century
 image_original_sha256: 96379871eef593d40d206398d1fb99ab34de88190dae0624f5b66f258e0b636d
 image_processing: long-edge-1600-q82
-note: |-
-  一帧 2011 年 7 月的航天影像：灯光照亮的 STS-135 任务「亚特兰蒂斯号」在 39A 发射台上，源站著录写明旋转服务结构（RSS）于 2011 年 7 月 7 日周四被推回，记录署名 Bill Ingalls，NASA 作品，公有领域。
-  
+note: '一帧 2011 年 7 月的航天影像：灯光照亮的 STS-135 任务「亚特兰蒂斯号」在 39A 发射台上，源站著录写明旋转服务结构（RSS）于 2011 年 7 月 7 日周四被推回，记录署名 Bill Ingalls，NASA
+  作品，公有领域。
+
+
   STS-135 是航天飞机计划的最后一次飞行：亚特兰蒂斯号的任务不是部署什么，而是「把机会留给下一架」——如果空间站出问题，它可以是救援船。服务结构推回是发射前的最后一道仪式：机器让开，飞船独自站在夜里；「独自」不是修辞，是状态——从这一刻起，飞船不再依赖地面设备，一切靠自己的系统。这帧影像拍的就是那个瞬间：灯还亮着，结构已退。
-  
-  看这帧影像先找被推回的服务结构：退场的是设备，留下的是「最后一次」的重量；最后一次的重量，靠照片来称。最后一次的重量靠照片来称，这帧影像就是秤。
+
+
+  看这帧影像先找被推回的服务结构：退场的是设备，留下的是「最后一次」的重量；最后一次的重量，靠照片来称。最后一次的重量靠照片来称，这帧影像就是秤。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Brightly lit STS-135 on launch pad 39a](https://photo21c.chenhua.net/photos/2010s/auto-acfa8d97-96379871.jpg)

@@ -38,12 +38,12 @@ license_snapshot:
   credit: Own work
   description: Digital studio flash. Mount softbox.
   date_original: '2013-03-26 17:22:53'
-  source_ref: 'File:Digital studio flash, Mount softbox.jpg'
-  file_or_record: 'File:Digital studio flash, Mount softbox.jpg'
+  source_ref: File:Digital studio flash, Mount softbox.jpg
+  file_or_record: File:Digital studio flash, Mount softbox.jpg
 evidence:
   claim: 2013 机顶闪外接柔光箱
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:Digital studio flash, Mount softbox.jpg'
+  catalog_id: File:Digital studio flash, Mount softbox.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Digital_studio_flash,_Mount_softbox.jpg
   checked_at: '2026-12-10'
   status: 已核对源站著录
@@ -59,12 +59,17 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Digital_studio_flash%2C_Mount_softbox.jpg/1920px-Digital_studio_flash%2C_Mount_softbox.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/e6/Digital_studio_flash%2C_Mount_softbox.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2013 年 3 月 26 日拍摄的器材照片：相机热靴上的外接闪光灯装着小型柔光箱，Dmitry Makeev 摄，CC BY-SA 4.0 授权；源站题名即「数码影室闪光、装柔光箱」。
+note: '一张 2013 年 3 月 26 日拍摄的器材照片：相机热靴上的外接闪光灯装着小型柔光箱，Dmitry Makeev 摄，CC BY-SA 4.0 授权；源站题名即「数码影室闪光、装柔光箱」。
+
   原注的读法是「柔光箱最常见的便携接法」：热靴闪光灯加小型柔光箱，展示柔光箱如何从小影室走到外拍现场。柔光箱把闪光的硬光变成大面积柔光：光源面积越大，阴影越软；圆形出光面在眼中形成圆形眼神光，方形出光面形成方形眼神光。
+
   热靴闪光是闪光系统的最小单元，加上柔光箱就是最轻量的影室。
+
   看这张器材照先找出光面与热靴的连接：小型柔光箱如何卡住机顶闪——便携接法的关键，是让柔光箱跟着闪光走。
-  小型柔光箱卡在热靴闪光灯上，连接方式与箱体体积一目了然——便携接法的关键细节被直接记录，最轻量影室的形态可见。
+
+  小型柔光箱卡在热靴闪光灯上，连接方式与箱体体积一目了然——便携接法的关键细节被直接记录，最轻量影室的形态可见。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

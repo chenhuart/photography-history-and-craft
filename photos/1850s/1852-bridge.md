@@ -40,13 +40,11 @@ license_snapshot:
   description: null
   date_original: null
   source_ref: null
-  file_or_record: The Bridge of Palalda (near Amelieles-Bains), 1851–52, salted paper
-    print
+  file_or_record: The Bridge of Palalda (near Amelieles-Bains), 1851–52, salted paper print
 evidence:
   claim: 1851–52 年盐纸印相、蜡纸负片，帕拉尔达桥
   basis: Cleveland Museum of Art 开放馆藏记录
-  catalog_id: The Bridge of Palalda (near Amelieles-Bains), 1851–52, salted paper
-    print
+  catalog_id: The Bridge of Palalda (near Amelieles-Bains), 1851–52, salted paper print
   reference_url: https://www.clevelandart.org/art/1987.130
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -70,12 +68,15 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: e036e7f7716d9660ded575d12aac50e1aae3d5e0b114b4c20ca898e13376d003
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1851–52 年的盐纸照片，源站题名「帕拉尔达的桥」：一座并不出名的桥被镜头留了下来，作者不详，现藏克利夫兰艺术博物馆，CC0 开放。
-  
+note: '一张 1851–52 年的盐纸照片，源站题名「帕拉尔达的桥」：一座并不出名的桥被镜头留了下来，作者不详，现藏克利夫兰艺术博物馆，CC0 开放。
+
+
   盐纸印相与蜡纸负片是 1850 年代早期的常见组合：摄影师要在现场把纸涂敏、曝光、显影，一趟旅行下来只换得几张底片，所以每一次按快门都得先问一句值不值得——这张桥的照片给出了答案。当时能这样郑重拍下的，多是「今天随手可见、百年后已成档案」的东西：一座桥、一段街角、一条过河的路。照片的调子是棕褐的，纸基上颗粒清晰，这正是盐纸的签名。
-  
-  看这张照片先找桥的结构与两岸的地形：一座不出名的桥被拍下来，本身就是 19 世纪摄影的一个态度——凡是入镜的，都值得被留下来；这张照片因此是「无名之物」的档案，而不是名物的复制。
+
+
+  看这张照片先找桥的结构与两岸的地形：一座不出名的桥被拍下来，本身就是 19 世纪摄影的一个态度——凡是入镜的，都值得被留下来；这张照片因此是「无名之物」的档案，而不是名物的复制。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![帕拉尔达的桥](https://photo19c.chenhua.net/photos/1850s/1852-bridge-e036e7f7.jpg)

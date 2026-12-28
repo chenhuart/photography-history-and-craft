@@ -37,9 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-16T19:58:00'
   raw_license: Public domain
   credit: http://spaceflight.nasa.gov/gallery/images/shuttle/sts-88/html/s88e5049.html
-  description: Just a few feet away from the camera lens onboard Endeavour, the Russian-built
-    Zarya control module and the U.S.-built Unity connecting module are mated in the
-    shuttle's cargo bay
+  description: Just a few feet away from the camera lens onboard Endeavour, the Russian-built Zarya control module
+    and the U.S.-built Unity connecting module are mated in the shuttle's cargo bay
   date_original: '1998-12-07'
   source_ref: File:Zarya and Unity mated in Endeavour cargo bay.jpg
   file_or_record: File:Zarya and Unity mated in Endeavour cargo bay.jpg
@@ -70,11 +69,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: e4d9c54fa4a83a1ac1c90f8b0c313e00d0ff341318a39f7acb7e002b6f51afe1
 image_processing: long-edge-1600-q82
-note: |-
-  一帧 1998 年 12 月的航天影像：俄罗斯制造的曙光号控制舱与美国制造的统一号连接舱在「奋进号」货舱内对接完成，距相机镜头仅数英尺，STS-88 任务，记录署名 NASA，公有领域。
+note: '一帧 1998 年 12 月的航天影像：俄罗斯制造的曙光号控制舱与美国制造的统一号连接舱在「奋进号」货舱内对接完成，距相机镜头仅数英尺，STS-88 任务，记录署名 NASA，公有领域。
+
   两个舱段在轨道器的货舱里合龙，是国际空间站的第一次「现场婚礼」：舱体相距不到几米，对接环刚刚咬合。这帧影像的近距离是刻意的——任务需要记录对接的每一处细节，相机被安排在离金属最近的位置。两个国家的工程传统，在这几英尺里完成了第一次物理连接。
+
   看这帧影像先找对接缝：两条不同的制造工艺，在同一条缝上对齐——缝的整齐，就是合作的整齐。
-  补充：画面中两舱对接环咬合处近景，舱体表面工艺差异可见，背景为货舱内壁；帧出自 NASA 档案影像，摄于货舱内。
+
+  补充：画面中两舱对接环咬合处近景，舱体表面工艺差异可见，背景为货舱内壁；帧出自 NASA 档案影像，摄于货舱内。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Zarya and Unity mated in Endeavour cargo bay](https://photo20c.chenhua.net/photos/1990s/auto-edefab1b-e4d9c54f.jpg)

@@ -37,8 +37,7 @@ license_snapshot:
   fetched_at: '2026-11-08T22:20:27'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Julijske alpe 1900 | julijske alpe. | http://www.esbirky.cz/predmet/10918597
-    | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Julijske alpe 1900 | julijske alpe. | http://www.esbirky.cz/predmet/10918597 | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1900'
   source_ref: File:Julijske alpe 1900.jpg
   file_or_record: File:Julijske alpe 1900.jpg
@@ -69,14 +68,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: a4358df92afb8612c25fad129904f6f9a8f49bac525e53137a25a8eb509c7839
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1900 年的纪实照片：朱利安阿尔卑斯山脉（Julijske Alpe）山景。记录作者不详，来源维基共享资源，公有领域；源站著录只有一句「julijske alpe」（朱利安阿尔卑斯），并附一处捷克收藏机构的链接。
-  
+note: '一张约 1900 年的纪实照片：朱利安阿尔卑斯山脉（Julijske Alpe）山景。记录作者不详，来源维基共享资源，公有领域；源站著录只有一句「julijske alpe」（朱利安阿尔卑斯），并附一处捷克收藏机构的链接。
+
+
   朱利安阿尔卑斯位于斯洛文尼亚西部与意大利东北部之间，是阿尔卑斯山脉东段支脉；1900 年前后，这一带的山地景观正被旅行者、登山者与地方摄影者陆续记录。这张照片属于世纪之交的山地影像传统：山峰、草坡与天空构成画面主体，没有人物与建筑——风景本身就是主角。看这张照片先找天际线与山脊的走向：层叠的山脊是识别朱利安阿尔卑斯的视觉特征；再看光线与云影——山地天气决定照片的层次。
-  
+
+
   源站著录信息极少，画面内容以「约 1900 年的阿尔卑斯山景」为准，不虚构地点细节；这张照片经收藏机构数字化，公有领域开放。
-  
-  看这张照片先找山脊线的层叠：近山与远山之间的空气透视就是风景的深度；再看有没有人——若无，则风景纯粹是风景。
+
+
+  看这张照片先找山脊线的层叠：近山与远山之间的空气透视就是风景的深度；再看有没有人——若无，则风景纯粹是风景。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Julijske alpe 1900](https://photo20c.chenhua.net/photos/1900s/auto-daf4bac5-a4358df9.jpg)

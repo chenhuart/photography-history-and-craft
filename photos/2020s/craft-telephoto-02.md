@@ -38,12 +38,12 @@ license_snapshot:
   credit: Own work
   description: Photographic lens Carl Zeiss Jena Triotar 4/135 T with original caps.
   date_original: '2022-09-11 14:15:45'
-  source_ref: 'File:Carl Zeiss Jena Triotar 135 mm fr 02.jpg'
-  file_or_record: 'File:Carl Zeiss Jena Triotar 135 mm fr 02.jpg'
+  source_ref: File:Carl Zeiss Jena Triotar 135 mm fr 02.jpg
+  file_or_record: File:Carl Zeiss Jena Triotar 135 mm fr 02.jpg
 evidence:
   claim: 2022 蔡司 Triotar 135mm 镜头
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:Carl Zeiss Jena Triotar 135 mm fr 02.jpg'
+  catalog_id: File:Carl Zeiss Jena Triotar 135 mm fr 02.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Carl_Zeiss_Jena_Triotar_135_mm_fr_02.jpg
   checked_at: '2026-12-10'
   status: 已核对源站著录
@@ -59,11 +59,18 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Carl_Zeiss_Jena_Triotar_135_mm_fr_02.jpg/1920px-Carl_Zeiss_Jena_Triotar_135_mm_fr_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/57/Carl_Zeiss_Jena_Triotar_135_mm_fr_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2022 年 9 月 11 日下午拍摄的镜头照片：卡尔·蔡司·延那 Triotar 135mm 中远摄镜头，Alexey V. Kurochkin 摄，CC BY-SA 4.0 授权；源站题名即「Carl Zeiss Jena Triotar 135 mm」。
-  原注的读法是「东德经典设计」：三层结构校正至大光圈。长焦镜头压缩空间、夸张背景：同一距离，长焦把远处拉近、把前后景压扁；135mm、200mm 的人像长焦与体育长焦，核心都是「隔离」——把主体从杂乱背景里拎出来。Triotar 是蔡司·延那的经典三层设计，东德时期大量生产。
-  看这支镜头先认结构：Triotar 的三层设计与 135mm 焦距——长焦把空间压扁、把主体隔离，这是它的副作用也是魅力；东德时期的蔡司·延那光学工业，把 Triotar 的三层设计做成了量产经典——今天二手市场上的这支 135mm，正是那段工业史的流通物。
-  镜身的铭文与结构细节在画面里清晰可辨——东德时期光学工业的量产经典，其形态被直接记录，二手流通物的身世一目了然。
+note: '一张 2022 年 9 月 11 日下午拍摄的镜头照片：卡尔·蔡司·延那 Triotar 135mm 中远摄镜头，Alexey V. Kurochkin 摄，CC BY-SA 4.0 授权；源站题名即「Carl
+  Zeiss Jena Triotar 135 mm」。
+
+  原注的读法是「东德经典设计」：三层结构校正至大光圈。长焦镜头压缩空间、夸张背景：同一距离，长焦把远处拉近、把前后景压扁；135mm、200mm 的人像长焦与体育长焦，核心都是「隔离」——把主体从杂乱背景里拎出来。Triotar
+  是蔡司·延那的经典三层设计，东德时期大量生产。
+
+  看这支镜头先认结构：Triotar 的三层设计与 135mm 焦距——长焦把空间压扁、把主体隔离，这是它的副作用也是魅力；东德时期的蔡司·延那光学工业，把 Triotar 的三层设计做成了量产经典——今天二手市场上的这支
+  135mm，正是那段工业史的流通物。
+
+  镜身的铭文与结构细节在画面里清晰可辨——东德时期光学工业的量产经典，其形态被直接记录，二手流通物的身世一目了然。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

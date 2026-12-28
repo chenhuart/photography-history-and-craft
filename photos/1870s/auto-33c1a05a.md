@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Garnier-Pages, Louis-Antoine, Reutlinger, BNF Gallica"
-title_original: "Garnier-Pages, Louis-Antoine, Reutling"
+title: Garnier-Pages, Louis-Antoine, Reutlinger, BNF Gallica
+title_original: Garnier-Pages, Louis-Antoine, Reutling
 title_note: 按源站题名补全
 year: 1870
 date_label: '1870'
@@ -39,10 +39,9 @@ license_snapshot:
   fetched_at: '2026-11-09T10:03:03'
   raw_license: Public domain
   credit: Charles Reutlinger
-  description: Garnier-Pages, Louis-Antoine, Reutlinger, BNF Gallica | Louis-Antoine
-    Garnier-Pagès (1803 - 1878), french politician, member of the Provisional Government
-    of 1848 as well as Mayor of Paris, and then a member of the Government of National
-    Defense (1870-1871) | Bibliothèque nationale de France | circa 1870 date QS:P,+1870-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Garnier-Pages, Louis-Antoine, Reutlinger, BNF Gallica | Louis-Antoine Garnier-Pagès (1803 - 1878),
+    french politician, member of the Provisional Government of 1848 as well as Mayor of Paris, and then a member
+    of the Government of National Defense (1870-1871) | Bibliothèque nationale de France | circa 1870 date QS:P,+1870-00-00T00:00:00Z/9,P1480,Q5727902
     . 2017-01-20 for upload
   date_original: '1870'
   source_ref: File:Garnier-Pages, Louis-Antoine, Reutlinger, BNF Gallica.jpg
@@ -74,12 +73,17 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 3ef6ce4b9b67d158bf3a29a92133cd3f819ea55e4dee48243ecf68cc803052c1
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1870 年的肖像照片：法国政治家 Louis-Antoine Garnier-Pagès（1803–1878）。记录署名 Charles Reutlinger 工作室，现藏法国国家图书馆（Gallica），经维基共享资源开放，公有领域。
-  
-  源站著录写明：Garnier-Pagès 是 1848 年临时政府成员、巴黎市长，后为国防政府成员（1870–1871）；照片约摄于 1870 年，由 Reutlinger 工作室拍摄，属法国国家图书馆影像库。1870 年正值法兰西第二帝国崩溃、法兰西第三共和国建立之际——这张肖像拍下的是一位老人的政治生涯顶点：临时政府、巴黎市长、国防政府，三段身份连成 1848 至 1871 年的法国政治史；这张照片拍下的正是他政治生涯的最后几年。Reutlinger 的肖像语法是那个年代的标准：正面、沉稳、布光均匀。
-  
-  看这张照片先看面部与姿态：1870 年的 Garnier-Pagès 已年近七旬，照片记录的是政治老人的面容；再看服装与背景——肖像的每个元素都是身份的声明。
+note: '一张约 1870 年的肖像照片：法国政治家 Louis-Antoine Garnier-Pagès（1803–1878）。记录署名 Charles Reutlinger 工作室，现藏法国国家图书馆（Gallica），经维基共享资源开放，公有领域。
+
+
+  源站著录写明：Garnier-Pagès 是 1848 年临时政府成员、巴黎市长，后为国防政府成员（1870–1871）；照片约摄于 1870 年，由 Reutlinger 工作室拍摄，属法国国家图书馆影像库。1870
+  年正值法兰西第二帝国崩溃、法兰西第三共和国建立之际——这张肖像拍下的是一位老人的政治生涯顶点：临时政府、巴黎市长、国防政府，三段身份连成 1848 至 1871 年的法国政治史；这张照片拍下的正是他政治生涯的最后几年。Reutlinger
+  的肖像语法是那个年代的标准：正面、沉稳、布光均匀。
+
+
+  看这张照片先看面部与姿态：1870 年的 Garnier-Pagès 已年近七旬，照片记录的是政治老人的面容；再看服装与背景——肖像的每个元素都是身份的声明。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Garnier-Pages, Louis-Antoine, Reutling](https://photo19c.chenhua.net/photos/1870s/auto-33c1a05a-3ef6ce4b.jpg)

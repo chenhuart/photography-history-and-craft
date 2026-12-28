@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "RMS Titanic passenger liner in Southampton"
-title_original: "RMS Titanic passenger liner in Southam"
+title: RMS Titanic passenger liner in Southampton
+title_original: RMS Titanic passenger liner in Southam
 title_note: 按源站题名补全
 year: 1912
 date_label: '1912'
@@ -39,8 +39,7 @@ license_snapshot:
   fetched_at: '2026-11-09T09:34:06'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: RMS Titanic passenger liner in Southampton | RMS Titanic passenger
-    liner in Southampton. | https://cosi.org/titanic-landing/img/SlidingImage_2.png
+  description: RMS Titanic passenger liner in Southampton | RMS Titanic passenger liner in Southampton. | https://cosi.org/titanic-landing/img/SlidingImage_2.png
     https://www.facebook.com/photo/?fbid=833063308702533&set=a.420393393302862 | 1912
   date_original: '1912'
   source_ref: File:RMS Titanic passenger liner in Southampton.jpg
@@ -72,12 +71,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: d414cdb8fe82c2f9ce67c357b735eb581676fb6af2a0e91e81a8f639da0e57bb
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1912 年的纪实照片：南安普敦港的泰坦尼克号邮轮。记录未署作者，经维基共享资源开放，公有领域；源站著录与 Titanic Landing 项目的幻灯片影像相关。
-  
+note: '一张 1912 年的纪实照片：南安普敦港的泰坦尼克号邮轮。记录未署作者，经维基共享资源开放，公有领域；源站著录与 Titanic Landing 项目的幻灯片影像相关。
+
+
   泰坦尼克号 1912 年 4 月 10 日自南安普敦启航，四天后沉没；这艘白星航运公司的邮轮是当时世界上最庞大的船舶之一。这批港口照片记录了船只停靠与出航的日常状态——在灾难成为历史符号之前，它首先是一艘在码头正常工作的船；日常与非日常之间，只隔了四天。
-  
-  来源为维基共享资源，公有领域。看这张照片先注意船体与码头的关系：缆绳、吊臂与岸上人群的尺度对比，说明这张照片的记录重点是『船在港口中』而非出发仪式——这种平常视角在沉船后显得格外沉重：它拍下的正是灾难前最后的日常。
+
+
+  来源为维基共享资源，公有领域。看这张照片先注意船体与码头的关系：缆绳、吊臂与岸上人群的尺度对比，说明这张照片的记录重点是『船在港口中』而非出发仪式——这种平常视角在沉船后显得格外沉重：它拍下的正是灾难前最后的日常。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![RMS Titanic passenger liner in Southam](https://photo20c.chenhua.net/photos/1910s/auto-d473db87-d414cdb8.jpg)

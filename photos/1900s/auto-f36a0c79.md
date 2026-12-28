@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Indian troops at Temple of Heaven Peking 1900"
-title_original: "Indian troops at Temple of Heaven Peki"
+title: Indian troops at Temple of Heaven Peking 1900
+title_original: Indian troops at Temple of Heaven Peki
 title_note: 按源站题名补全
 year: 1900
 date_label: '1900'
@@ -39,13 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-08T22:24:10'
   raw_license: Public domain
   credit: From an album of 104 photographs compiled by Sir G Richardson, 1897-1901
-  description: Indian troops at Temple of Heaven Peking 1900 | Photograph, 3rd China
-    War (Boxer Rebellion), 1900. The 16th Bengal Lancers joined the Allied Forces
-    in China tasked with relieving the International Legation in Peking, at that time
-    besieged by nationalist revolutionaries, the 'Boxers United in Righteousness'.
-    The 16th Lancers were the first to reach the American Legation and as a token
-    of esteem were presented with the flag which had flown over the building during
-    the siege. | https://collection.nam.ac.uk/detail.php?acc=1957-05-28-2-42 | 1900
+  description: Indian troops at Temple of Heaven Peking 1900 | Photograph, 3rd China War (Boxer Rebellion), 1900.
+    The 16th Bengal Lancers joined the Allied Forces in China tasked with relieving the International Legation in
+    Peking, at that time besieged by nationalist revolutionaries, the 'Boxers United in Righteousness'. The 16th
+    Lancers were the first to reach the American Legation and as a token of esteem were presented with the flag
+    which had flown over the building during the siege. | https://collection.nam.ac.uk/detail.php?acc=1957-05-28-2-42
+    | 1900
   date_original: '1900'
   source_ref: File:Indian troops at Temple of Heaven Peking 1900.jpg
   file_or_record: File:Indian troops at Temple of Heaven Peking 1900.jpg
@@ -76,14 +75,19 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 566a0c3d5130b06c283f8336cc75e7199535e40f971a87d00a5b547f683ab352
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1900 年的纪实照片：北京天坛的印度军队。记录作者不详，来源维基共享资源，公有领域；源站著录注明：出自 G. Richardson 爵士 1897 至 1901 年间汇编的一册 104 张照片相册；第三次中国战争（义和团运动）期间，孟加拉枪骑兵团（16th Bengal Lancers）作为联军一部前往北京，解围被围困的各国公使馆，该团率先抵达美国公使馆，并以赠礼表达敬意。
-  
+note: '一张 1900 年的纪实照片：北京天坛的印度军队。记录作者不详，来源维基共享资源，公有领域；源站著录注明：出自 G. Richardson 爵士 1897 至 1901 年间汇编的一册 104 张照片相册；第三次中国战争（义和团运动）期间，孟加拉枪骑兵团（16th
+  Bengal Lancers）作为联军一部前往北京，解围被围困的各国公使馆，该团率先抵达美国公使馆，并以赠礼表达敬意。
+
+
   1900 年的北京正值义和团运动与八国联军之役：天坛作为皇家祭天建筑群，被联军用作营地与驻 địa；这张照片记录的印度士兵在天坛的场景，是这场战争的影像见证之一。看这张照片先找天坛的建筑：祈年殿或圜丘的轮廓在照片中的位置；再看士兵的队列与装备——殖民军队的形态。
-  
+
+
   Richardson 爵士的相册是记录这场战争的第一手影像；这张照片经维基共享资源流传，公有领域开放。
-  
-  看这张照片先找天坛的标志性建筑：蓝色琉璃瓦与白色栏杆的画面辨识度高；再看士兵与建筑的比例——皇家祭坛与外国军队同框的历史时刻。
+
+
+  看这张照片先找天坛的标志性建筑：蓝色琉璃瓦与白色栏杆的画面辨识度高；再看士兵与建筑的比例——皇家祭坛与外国军队同框的历史时刻。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Indian troops at Temple of Heaven Peki](https://photo20c.chenhua.net/photos/1900s/auto-f36a0c79-566a0c3d.jpg)

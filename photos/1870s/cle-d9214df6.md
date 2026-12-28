@@ -64,16 +64,21 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 10814fc53fcabeb2e5e07aa80d440158f867d9bedd2009d5eff014157e129a3d
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1878 至 1880 年的蛋白印相照片，题名《Kuta Kushta》，记录署名 John Burke；来源为克利夫兰艺术博物馆（馆藏编号 2024.6.s），CC0 1.0 开放。
-  
+note: '一张 1878 至 1880 年的蛋白印相照片，题名《Kuta Kushta》，记录署名 John Burke；来源为克利夫兰艺术博物馆（馆藏编号 2024.6.s），CC0 1.0 开放。
+
+
   源站未提供画面著录，可确认的信息来自题名与摄影师背景：Burke 是常驻印度的爱尔兰摄影师，这批照片属于他在第二次英阿战争（1878–1880）期间随英军拍摄的西北边境记录；题名《Kuta Kushta》为地名音译——库塔（Kuta）与库什塔（Kushta）在阿富汉地名传统中分别指堡垒与村落，这张照片记录的正是边境地带的一处堡垒与聚落。
-  
+
+
   蛋白印相是当时随军记录的主流工艺，便于成册与存档；Burke 这一组照片后来成为该馆 2024 年入藏阿富汗影像的主体之一。
-  
+
+
   这类影像的价值在于：战争之外的日常地理也被一并记录。
-  
-  看这张照片先找堡垒的轮廓与村舍的分布，再看地形——边境堡垒往往扼守要道，照片把「地利」看得见的呈现出来。
+
+
+  看这张照片先找堡垒的轮廓与村舍的分布，再看地形——边境堡垒往往扼守要道，照片把「地利」看得见的呈现出来。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Kuta Kushta](https://photo19c.chenhua.net/photos/1870s/cle-d9214df6-10814fc5.jpg)

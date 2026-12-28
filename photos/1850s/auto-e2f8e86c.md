@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Gezicht op de Taj Mahal in Agra Agra-Taj-Mahal front view"
-title_original: "Gezicht op de Taj Mahal in Agra Agra-T"
+title: Gezicht op de Taj Mahal in Agra Agra-Taj-Mahal front view
+title_original: Gezicht op de Taj Mahal in Agra Agra-T
 title_note: 按源站题名补全
 year: 1850
 date_label: '1850'
@@ -39,24 +39,19 @@ license_snapshot:
   fetched_at: '2026-11-09T10:00:24'
   raw_license: CC0
   credit: Rijksmuseum
-  description: 'Gezicht op de Taj Mahal in Agra Agra-Taj-Mahal front view (titel op
-    object), RP-F-F02432 | Identificatie Titel(s): Gezicht op de Taj Mahal in Agra.
-    Agra-Taj-Mahal front view (titel op object) Objecttype: foto Objectnummer: RP-F-F02432
-    Vervaardiging Vervaardiger: fotograaf: anoniem Plaats vervaardiging: onbekend
-    Datering: 1850 - 1900 Fysieke kenmerken: albuminedruk Materiaal: papier karton
-    Techniek: albuminedruk Afmetingen: foto: h 221 mm × b 284 mm, blad: h 237 mm ×
-    b 318 mm Onderwerp Wat: palace Waar: Taj Mahal Verwerving en rechten Verwerving:
+  description: 'Gezicht op de Taj Mahal in Agra Agra-Taj-Mahal front view (titel op object), RP-F-F02432 | Identificatie
+    Titel(s): Gezicht op de Taj Mahal in Agra. Agra-Taj-Mahal front view (titel op object) Objecttype: foto Objectnummer:
+    RP-F-F02432 Vervaardiging Vervaardiger: fotograaf: anoniem Plaats vervaardiging: onbekend Datering: 1850 - 1900
+    Fysieke kenmerken: albuminedruk Materiaal: papier karton Techniek: albuminedruk Afmetingen: foto: h 221 mm ×
+    b 284 mm, blad: h 237 mm × b 318 mm Onderwerp Wat: palace Waar: Taj Mahal Verwerving en rechten Verwerving:
     overdracht van beheer 1994 Copyright: Publiek do'
   date_original: '1850'
-  source_ref: File:Gezicht op de Taj Mahal in Agra Agra-Taj-Mahal front view (titel
-    op object), RP-F-F02432.jpg
-  file_or_record: File:Gezicht op de Taj Mahal in Agra Agra-Taj-Mahal front view (titel
-    op object), RP-F-F02432.jpg
+  source_ref: File:Gezicht op de Taj Mahal in Agra Agra-Taj-Mahal front view (titel op object), RP-F-F02432.jpg
+  file_or_record: File:Gezicht op de Taj Mahal in Agra Agra-Taj-Mahal front view (titel op object), RP-F-F02432.jpg
 evidence:
   claim: 1850 《Gezicht op de Taj Mahal in Agra Agra-T》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Gezicht op de Taj Mahal in Agra Agra-Taj-Mahal front view (titel
-    op object), RP-F-F02432.jpg
+  catalog_id: File:Gezicht op de Taj Mahal in Agra Agra-Taj-Mahal front view (titel op object), RP-F-F02432.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Gezicht_op_de_Taj_Mahal_in_Agra_Agra-Taj-Mahal_front_view_(titel_op_object),_RP-F-F02432.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -80,12 +75,16 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 9317440d0d4d08e7732fdb521b8483c1ef000522a8241b47ef77c43a2070d257
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名「Gezicht op de Taj Mahal in Agra」——泰姬陵正面景观。作者不详，拍摄地点未著录，荷兰国家博物馆藏（编号 RP-F-F02432），经维基共享资源开放，CC0；载体为蛋白印相，纸与卡纸装裱。
-  
-  正面照是泰姬陵影像里最标准的一张：白色大理石、中央穹顶、四座尖塔、对称的花园与水道——19 世纪中后期，这是游客必拍的角度，也是欧洲印刷品上「泰姬陵」的默认形象。荷兰国家博物馆的这批照片属于英属印度时期档案，作者佚名；它们的价值在于证明：这个形象在 1850–1900 年间已经定型。
-  
-  看这张照片先找建筑与花园的中轴线：对称是这张照片的全部语言——泰姬陵被拍成「完美对称」的图腾，而这种拍法本身，就是它被纳入全球图像史的方式；19 世纪的每张正面照，都在为这个图腾添一块砖。
+note: '一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名「Gezicht op de Taj Mahal in Agra」——泰姬陵正面景观。作者不详，拍摄地点未著录，荷兰国家博物馆藏（编号 RP-F-F02432），经维基共享资源开放，CC0；载体为蛋白印相，纸与卡纸装裱。
+
+
+  正面照是泰姬陵影像里最标准的一张：白色大理石、中央穹顶、四座尖塔、对称的花园与水道——19 世纪中后期，这是游客必拍的角度，也是欧洲印刷品上「泰姬陵」的默认形象。荷兰国家博物馆的这批照片属于英属印度时期档案，作者佚名；它们的价值在于证明：这个形象在
+  1850–1900 年间已经定型。
+
+
+  看这张照片先找建筑与花园的中轴线：对称是这张照片的全部语言——泰姬陵被拍成「完美对称」的图腾，而这种拍法本身，就是它被纳入全球图像史的方式；19 世纪的每张正面照，都在为这个图腾添一块砖。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Gezicht op de Taj Mahal in Agra Agra-T](https://photo19c.chenhua.net/photos/1850s/auto-e2f8e86c-9317440d.jpg)

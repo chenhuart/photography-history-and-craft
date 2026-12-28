@@ -37,10 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T12:33:28'
   raw_license: CC0
   credit: Rudolf Eickemeyer, Jr.
-  description: '[Ships Dockside in a Harbor] | Photograph; Photographs | This file
-    was donated to Wikimedia Commons as part of a project by the Metropolitan Museum
-    of Art . See the Image and Data Resources Open Access Policy | circa 1900 date
-    QS:P571,+1900-00-00T00:00:00Z/9,P1480,Q5727902'
+  description: '[Ships Dockside in a Harbor] | Photograph; Photographs | This file was donated to Wikimedia Commons
+    as part of a project by the Metropolitan Museum of Art . See the Image and Data Resources Open Access Policy
+    | circa 1900 date QS:P571,+1900-00-00T00:00:00Z/9,P1480,Q5727902'
   date_original: '1900'
   source_ref: File:-Ships Dockside in a Harbor- MET DP114600.jpg
   file_or_record: File:-Ships Dockside in a Harbor- MET DP114600.jpg
@@ -71,12 +70,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: cc1c4ee7c69fefc7a9e6287d0672f9a96603e98c67e81430c991ad8a8d773178
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1900 年的黑白纪实照片：港口边停靠的船只，记录署名小鲁道夫·艾克迈耶（Rudolf Eickemeyer, Jr，1863–1933），现藏大都会艺术博物馆（编号 DP114600），以 CC0 开放。源站著录标明由大都会艺术博物馆依其开放政策捐赠。
-  
-  艾克迈耶是美国摄影分离派（Photo-Secession）圈子的重要人物，与斯蒂格利茨（Alfred Stieglitz）同代——世纪之交的美国画意摄影（Pictorialism）主张摄影是艺术，构图、影调与主题经营同绘画看齐，照片常以柔焦与丰富的灰阶取代清晰度。港口与船只是画意摄影常见的题材：工业景观被处理成线条与光影的结构，桅杆与缆绳成为抽象的骨架。这张照片经大都会艺术博物馆开放，CC0 意味着可自由使用。
-  
-  看这张照片先找影调的层次：画意摄影不追求清晰度，追求的是空气感——船与桅杆在雾气里的明度递进，就是它的语言。
+note: '一张约 1900 年的黑白纪实照片：港口边停靠的船只，记录署名小鲁道夫·艾克迈耶（Rudolf Eickemeyer, Jr，1863–1933），现藏大都会艺术博物馆（编号 DP114600），以 CC0 开放。源站著录标明由大都会艺术博物馆依其开放政策捐赠。
+
+
+  艾克迈耶是美国摄影分离派（Photo-Secession）圈子的重要人物，与斯蒂格利茨（Alfred Stieglitz）同代——世纪之交的美国画意摄影（Pictorialism）主张摄影是艺术，构图、影调与主题经营同绘画看齐，照片常以柔焦与丰富的灰阶取代清晰度。港口与船只是画意摄影常见的题材：工业景观被处理成线条与光影的结构，桅杆与缆绳成为抽象的骨架。这张照片经大都会艺术博物馆开放，CC0
+  意味着可自由使用。
+
+
+  看这张照片先找影调的层次：画意摄影不追求清晰度，追求的是空气感——船与桅杆在雾气里的明度递进，就是它的语言。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![-Ships Dockside in a Harbor- MET DP114](https://photo20c.chenhua.net/photos/1900s/auto-514faacd-cc1c4ee7.jpg)

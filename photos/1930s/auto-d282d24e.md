@@ -37,18 +37,15 @@ license_snapshot:
   fetched_at: '2026-11-09T10:03:55'
   raw_license: Public domain
   credit: 'Contributor(s): The Queenslander'
-  description: 'StateLibQld 1 42043 Frank Forde pilots a train into Brisbane, 1930
-    | Frank Forde pilots a train into Brisbane, 1930. Francis Michael Forde was the
-    Acting Minister for Markets and Transport when he piloted this train into Brisbane.
-    Frank Forde was Prime Minister for only eight days, July 6 to 13 1945, after the
-    death of John Curtin. With unswerving loyalty to his party and its leadership,
-    Forde was a federal parliamentarian for 24 years. For 14 years he was deputy leader
-    of the federal parliamentary Labor Party, and for nine of those years was deputy
-    Leader of the Opposition.Forde was Minister '
+  description: 'StateLibQld 1 42043 Frank Forde pilots a train into Brisbane, 1930 | Frank Forde pilots a train
+    into Brisbane, 1930. Francis Michael Forde was the Acting Minister for Markets and Transport when he piloted
+    this train into Brisbane. Frank Forde was Prime Minister for only eight days, July 6 to 13 1945, after the death
+    of John Curtin. With unswerving loyalty to his party and its leadership, Forde was a federal parliamentarian
+    for 24 years. For 14 years he was deputy leader of the federal parliamentary Labor Party, and for nine of those
+    years was deputy Leader of the Opposition.Forde was Minister '
   date_original: '1930'
   source_ref: File:StateLibQld 1 42043 Frank Forde pilots a train into Brisbane, 1930.jpg
-  file_or_record: File:StateLibQld 1 42043 Frank Forde pilots a train into Brisbane,
-    1930.jpg
+  file_or_record: File:StateLibQld 1 42043 Frank Forde pilots a train into Brisbane, 1930.jpg
 evidence:
   claim: 1930 《StateLibQld 1 42043 Frank Forde pilots》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
@@ -76,14 +73,19 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 9a3070f28b160a29270fc0909764e344d6a181d8d0dabf59b189544d905ad1e7
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1930 年的澳大利亚纪实照片：Frank Forde 驾驶火车驶入布里斯班。影像出自昆士兰州立图书馆（编号 StateLibQld 1 42043），贡献者为 The Queenslander 报；源站著录：Francis Michael Forde 时任代理市场与交通部长，驾驶这列火车驶入布里斯班；Forde 后于 1945 年 7 月 6–13 日担任澳大利亚总理仅八天。经维基共享资源开放，公有领域。
-  
+note: '一张 1930 年的澳大利亚纪实照片：Frank Forde 驾驶火车驶入布里斯班。影像出自昆士兰州立图书馆（编号 StateLibQld 1 42043），贡献者为 The Queenslander 报；源站著录：Francis
+  Michael Forde 时任代理市场与交通部长，驾驶这列火车驶入布里斯班；Forde 后于 1945 年 7 月 6–13 日担任澳大利亚总理仅八天。经维基共享资源开放，公有领域。
+
+
   画面以火车与人物构成主体：Forde 驾驶火车驶入布里斯班的场景；照片的政治新闻性质明确——部长试驾是展示交通建设的公关活动，照片因此是政治传播史的档案。
-  
+
+
   1930 年昆士兰的铁路建设是政治议题；Forde 后来在 1945 年担任短命总理（八天）；这张照片因此成为他政治生涯的早期影像，报纸（The Queenslander）的贡献者身份说明其新闻流通路径。
-  
-  看这张照片先找火车与驾驶位的人物——政治人物的媒体形象管理；一张照片里的试驾，是政客的表演，也是交通史的记录。
+
+
+  看这张照片先找火车与驾驶位的人物——政治人物的媒体形象管理；一张照片里的试驾，是政客的表演，也是交通史的记录。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![StateLibQld 1 42043 Frank Forde pilots](https://photo20c.chenhua.net/photos/1930s/auto-d282d24e-9a3070f2.jpg)

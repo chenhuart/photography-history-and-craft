@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Boten aan de kade van een water in Bangkok"
-title_original: "Boten aan de kade van een water in Ban"
+title: Boten aan de kade van een water in Bangkok
+title_original: Boten aan de kade van een water in Ban
 title_note: 按源站题名补全
 year: 1870
 date_label: '1870'
@@ -39,14 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-09T07:21:43'
   raw_license: CC0
   credit: Rijksmuseum
-  description: 'Boten aan de kade van een water in Bangkok, RP-F-F01197-Q | Identificatie
-    Titel(s): Boten aan de kade van een water in Bangkok Objecttype: foto Objectnummer:
-    RP-F-F01197-Q Opschriften / Merken: blindstempel, recto: ‘G.R. Lambert & Co Singapore’
-    Omschrijving: Onderdeel van Album met 50 foto''s van een reis door Zuidoost-Azië.
-    Vervaardiging Vervaardiger: fotograaf: G.R. Lambert & Co. Plaats vervaardiging:
-    Bangkok Datering: ca. 1870 - ca. 1900 Fysieke kenmerken: albuminedruk Materiaal:
-    papier fotopapier Techniek: albuminedruk Afmetingen: h 207 mm × b 274 mm Onderwerp
-    Wat: river bank Waar: Bangkok '
+  description: 'Boten aan de kade van een water in Bangkok, RP-F-F01197-Q | Identificatie Titel(s): Boten aan de
+    kade van een water in Bangkok Objecttype: foto Objectnummer: RP-F-F01197-Q Opschriften / Merken: blindstempel,
+    recto: ‘G.R. Lambert & Co Singapore’ Omschrijving: Onderdeel van Album met 50 foto''s van een reis door Zuidoost-Azië.
+    Vervaardiging Vervaardiger: fotograaf: G.R. Lambert & Co. Plaats vervaardiging: Bangkok Datering: ca. 1870 -
+    ca. 1900 Fysieke kenmerken: albuminedruk Materiaal: papier fotopapier Techniek: albuminedruk Afmetingen: h 207
+    mm × b 274 mm Onderwerp Wat: river bank Waar: Bangkok '
   date_original: '1870'
   source_ref: File:Boten aan de kade van een water in Bangkok, RP-F-F01197-Q.jpg
   file_or_record: File:Boten aan de kade van een water in Bangkok, RP-F-F01197-Q.jpg
@@ -77,12 +75,16 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 55f2f3e34ce6ec548a35990d96f54591d446e0e99079280e3847893cbb8861ae
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1870 年的东南亚纪实照片：曼谷一处水岸边停靠的船只。记录出自荷兰国家博物馆（编号 RP-F-F01197-Q），属「东南亚旅行 50 帧」相册，压印标记为 G.R. Lambert & Co 新加坡，以 CC0 开放。
-  
+note: '一张 1870 年的东南亚纪实照片：曼谷一处水岸边停靠的船只。记录出自荷兰国家博物馆（编号 RP-F-F01197-Q），属「东南亚旅行 50 帧」相册，压印标记为 G.R. Lambert & Co 新加坡，以
+  CC0 开放。
+
+
   源站著录写明：照片正面有 G.R. Lambert & Co 新加坡压印，属一册 50 帧的东南亚旅行相册；画面为曼谷水边的船。1870 年代的曼谷是河道之城：湄南河及其支流是城市的动脉，船是主要交通工具，岸边的码头、货栈与船屋构成水都的日常——河道即街道，船即车辆，城市的节奏跟着水走。这类照片多由旅行摄影师拍摄并收入相册，是海峡殖民地与暹罗贸易往来的图像见证：每一册相册里的曼谷，都从这条河开始。
-  
-  看这张照片先找船的类型与数量：长尾船、货船还是渡船；再看岸线——船与岸的关系，是读水都生活的第一把钥匙。
+
+
+  看这张照片先找船的类型与数量：长尾船、货船还是渡船；再看岸线——船与岸的关系，是读水都生活的第一把钥匙。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Boten aan de kade van een water in Ban](https://photo19c.chenhua.net/photos/1870s/auto-c87e451f-55f2f3e3.jpg)

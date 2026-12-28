@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Exposition universelle de 1900. La fête de l'horticulture, PH24636"
-title_original: "Exposition universelle de 1900. La fêt"
+title: Exposition universelle de 1900. La fête de l'horticulture, PH24636
+title_original: Exposition universelle de 1900. La fêt
 title_note: 按源站题名补全
 year: 1900
 date_label: '1900'
@@ -39,18 +39,15 @@ license_snapshot:
   fetched_at: '2026-11-09T11:46:13'
   raw_license: CC0
   credit: Société Industrielle de Photographie ou S.I.P., agence de photographe
-  description: 'Exposition universelle de 1900. La fête de l''horticulture, PH24636
-    | Auteur(s): Société Industrielle de Photographie ou S.I.P., agence de photographe
-    Autre titre: 96. EXPON 1900. LA FETE DE L''HORTICULTURE (Titre inscrit (lettre))
-    Date de production: En 1900 Type(s) d''objet(s): Photographie, Arts graphiques
-    Dénomination(s): Vue stéréoscopique Matériaux et techniques: Tirage au gélatino-bromure
-    d’argent Dimensions - Oeuvre: Hauteur : 7 cm Largeur : 7.1 cm Dimensions - Montage
-    d''origine: Hauteur : 8.9 cm Largeur : 17.7 cm Description: Série de vues stéréoscopiques
-    sur l''exposition universelle de '
+  description: 'Exposition universelle de 1900. La fête de l''horticulture, PH24636 | Auteur(s): Société Industrielle
+    de Photographie ou S.I.P., agence de photographe Autre titre: 96. EXPON 1900. LA FETE DE L''HORTICULTURE (Titre
+    inscrit (lettre)) Date de production: En 1900 Type(s) d''objet(s): Photographie, Arts graphiques Dénomination(s):
+    Vue stéréoscopique Matériaux et techniques: Tirage au gélatino-bromure d’argent Dimensions - Oeuvre: Hauteur
+    : 7 cm Largeur : 7.1 cm Dimensions - Montage d''origine: Hauteur : 8.9 cm Largeur : 17.7 cm Description: Série
+    de vues stéréoscopiques sur l''exposition universelle de '
   date_original: '1900'
   source_ref: File:Exposition universelle de 1900. La fête de l'horticulture, PH24636.jpg
-  file_or_record: File:Exposition universelle de 1900. La fête de l'horticulture,
-    PH24636.jpg
+  file_or_record: File:Exposition universelle de 1900. La fête de l'horticulture, PH24636.jpg
 evidence:
   claim: 1900 《Exposition universelle de 1900. La fêt》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
@@ -78,14 +75,20 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: efed1b42c8fea524e67e8120c30553f59f62f81ad404c442a904ee3246d3c59b
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1900 年的立体照片：巴黎万国博览会期间的园艺节场景。记录署名工业摄影社（Société Industrielle de Photographie，简称 S.I.P.），来源维基共享资源，CC0 开放；源站著录注明这是立体视图（vue stéréoscopique），银盐（gélatino-bromure）工艺印相，图上手写编号为「96. EXPON 1900」。
-  
-  这是 S.I.P. 园艺节系列的第 96 号立体视图——同一场景编号连拍、成组发行，是世纪之交博览会摄影的商业形态：摄影机构在博览会现场拍摄成百上千个场景，编号成组，经立体镜与照片册进入普通家庭。园艺节是 1900 年巴黎万国博览会的重要环节，展示园林艺术与花卉栽培。看这张照片先找编号 96：它证明这张照片属于成组的系列；再看双影结构——立体照片的左右双影经立体镜融合出深度。
-  
+note: '一张 1900 年的立体照片：巴黎万国博览会期间的园艺节场景。记录署名工业摄影社（Société Industrielle de Photographie，简称 S.I.P.），来源维基共享资源，CC0 开放；源站著录注明这是立体视图（vue
+  stéréoscopique），银盐（gélatino-bromure）工艺印相，图上手写编号为「96. EXPON 1900」。
+
+
+  这是 S.I.P. 园艺节系列的第 96 号立体视图——同一场景编号连拍、成组发行，是世纪之交博览会摄影的商业形态：摄影机构在博览会现场拍摄成百上千个场景，编号成组，经立体镜与照片册进入普通家庭。园艺节是 1900 年巴黎万国博览会的重要环节，展示园林艺术与花卉栽培。看这张照片先找编号
+  96：它证明这张照片属于成组的系列；再看双影结构——立体照片的左右双影经立体镜融合出深度。
+
+
   S.I.P. 的这批立体照片经博物馆与档案馆保存，以 CC0 开放，可自由使用。
-  
-  看这张照片先对准双影：两幅略异的画面就是立体感的来源；再看园艺节的布置——花坛、植物与参观者，博览会园艺的展示逻辑就在画面里。
+
+
+  看这张照片先对准双影：两幅略异的画面就是立体感的来源；再看园艺节的布置——花坛、植物与参观者，博览会园艺的展示逻辑就在画面里。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Exposition universelle de 1900. La fêt](https://photo20c.chenhua.net/photos/1900s/auto-db7142b7-efed1b42.jpg)

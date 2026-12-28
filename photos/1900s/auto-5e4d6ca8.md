@@ -37,10 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T09:34:35'
   raw_license: Public domain
   credit: Broadhurst, William Henry, 1855-1927
-  description: 'SLNSW 796827 Post and Telegraph Office Rylstone | Post and Telegraph
-    Office, Rylstone | http://www.acmssearch.sl.nsw.gov.au/search/itemDetailPaged.cgi?itemID=796827
-    (item) http://www.acmssearch.sl.nsw.gov.au/search/itemDetailPaged.cgi?itemID=74081
-    (album) http://www.acmssearch.sl.nsw.gov.au/search/itemDetailPaged.cgi?itemID=71625
+  description: 'SLNSW 796827 Post and Telegraph Office Rylstone | Post and Telegraph Office, Rylstone | http://www.acmssearch.sl.nsw.gov.au/search/itemDetailPaged.cgi?itemID=796827
+    (item) http://www.acmssearch.sl.nsw.gov.au/search/itemDetailPaged.cgi?itemID=74081 (album) http://www.acmssearch.sl.nsw.gov.au/search/itemDetailPaged.cgi?itemID=71625
     (collection) | ca. 1900-1927; Sydney & Ashfield : Broadhurst Post Card Publishers'
   date_original: '1900'
   source_ref: File:SLNSW 796827 Post and Telegraph Office Rylstone.jpg
@@ -72,12 +70,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 6a9d14e1ec3b191fba5c70a8a5e0babba7d6f30c503cc2a2157767a299f9293b
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1900 至 1927 年的明信片：澳大利亚新南威尔士州赖尔斯通（Rylstone）的邮政电报局（Post and Telegraph Office），编号 SLNSW 796827，记录署名 Broadhurst, William Henry（1855–1927，悉尼 Broadhurst 明信片出版公司），现藏新南威尔士州立图书馆，公有领域。源站著录给出该馆的 item、album 与 collection 三个检索链接。
-  
+note: '一张约 1900 至 1927 年的明信片：澳大利亚新南威尔士州赖尔斯通（Rylstone）的邮政电报局（Post and Telegraph Office），编号 SLNSW 796827，记录署名 Broadhurst,
+  William Henry（1855–1927，悉尼 Broadhurst 明信片出版公司），现藏新南威尔士州立图书馆，公有领域。源站著录给出该馆的 item、album 与 collection 三个检索链接。
+
+
   赖尔斯通是新南威尔士中部的小镇，邮政电报局是世纪之交乡村小镇最重要的公共机构——信件、电报与电话在同一家机构办理，是小镇与外部世界连接的唯一接口。Broadhurst 明信片公司是悉尼较早的本地风景明信片出版商之一，其相册记录了新南威尔士乡镇的街景与公共建筑，属于地方影像档案的先驱。照片经维基共享资源开放，公有领域。
-  
-  看这张明信片先找局房的门面与旗杆：一座小镇的邮政电报局，就是它与外部世界连接的全部接口。
+
+
+  看这张明信片先找局房的门面与旗杆：一座小镇的邮政电报局，就是它与外部世界连接的全部接口。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![SLNSW 796827 Post and Telegraph Office](https://photo20c.chenhua.net/photos/1900s/auto-5e4d6ca8-6a9d14e1.jpg)

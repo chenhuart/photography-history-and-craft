@@ -37,11 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T11:28:34'
   raw_license: Public domain
   credit: NASA images by Reto Stöckli, based on data from NASA and NOAA
-  description: 'Blue Marble Eastern Hemisphere | Composite rendering of the Eastern
-    Hemisphere of Earth, based on data from the Terra and Aqua satellites'' MODIS
-    instruments, the Defense Meteorological Satellite Program , Space Shuttle Endeavour
-    , and the Radarsat Antarctic Mapping Project , combined by scientists and artists.
-    | Earth Observatory: Twin Blue Marbles | 2007-10-02'
+  description: 'Blue Marble Eastern Hemisphere | Composite rendering of the Eastern Hemisphere of Earth, based on
+    data from the Terra and Aqua satellites'' MODIS instruments, the Defense Meteorological Satellite Program ,
+    Space Shuttle Endeavour , and the Radarsat Antarctic Mapping Project , combined by scientists and artists. |
+    Earth Observatory: Twin Blue Marbles | 2007-10-02'
   date_original: '2007'
   source_ref: File:Blue Marble Eastern Hemisphere.jpg
   file_or_record: File:Blue Marble Eastern Hemisphere.jpg
@@ -72,11 +71,16 @@ image_century: 21century
 image_repo: 21century
 image_original_sha256: 592ccc18e7cba33b14120648bd5f2cd07a814f664807fed5893f43ddb03735ac
 image_processing: long-edge-1600-q82
-note: |-
-  一帧 2007 年的影像：「蓝色弹珠」东半球版，源站著录写明由 Terra 与 Aqua 卫星的 MODIS 仪器、国防气象卫星计划、奋进号航天飞机与 Radarsat 南极测绘项目等数据合成，由科学家与可视化人员合作完成，日期 2007 年 10 月 2 日，记录署名 Reto Stöckli/NASA，公有领域。
+note: '一帧 2007 年的影像：「蓝色弹珠」东半球版，源站著录写明由 Terra 与 Aqua 卫星的 MODIS 仪器、国防气象卫星计划、奋进号航天飞机与 Radarsat 南极测绘项目等数据合成，由科学家与可视化人员合作完成，日期
+  2007 年 10 月 2 日，记录署名 Reto Stöckli/NASA，公有领域。
+
   东西两半球合成图是「孪生蓝色弹珠」计划的一部分：把全球卫星数据分两半呈现，各 180 度经度。与 2007 年的西半球版相同，这帧也是「一天的合成」而非单次拍摄——数据越多，地球越「完整」，完整到不需要任何一台相机在场。
+
   蓝色弹珠系列图像的价值在于它把「全球」这个概念从地图投影中解放出来——没有变形的球面视图，是地球作为一颗行星最直观的形象。
-  看这帧影像先找印度洋与澳洲的边界：海洋在合成图里是「均质」的，陆地才是有纹理的——数据图像的第一印象。
+
+  看这帧影像先找印度洋与澳洲的边界：海洋在合成图里是「均质」的，陆地才是有纹理的——数据图像的第一印象。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Blue Marble Eastern Hemisphere](https://photo21c.chenhua.net/photos/2000s/auto-6bea2f0e-592ccc18.jpg)

@@ -4,8 +4,9 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "The Upper Himmalayahs. View on the New Road between India and China. Mt. Pangi with the Snowy Peaks of China in the Distance"
-title_original: "The Upper Himmalayahs. View on the New Road between India and China. M"
+title: The Upper Himmalayahs. View on the New Road between India and China. Mt. Pangi with the Snowy Peaks of China
+  in the Distance
+title_original: The Upper Himmalayahs. View on the New Road between India and China. M
 title_note: 按源站题名补全
 year: 1863
 date_label: 1863 or 1866
@@ -40,8 +41,7 @@ license_snapshot:
   raw_license: CC0
   asserted_by: 克利夫兰艺术博物馆
 evidence:
-  claim: 1863 or 1866，The Upper Himmalayahs. View on the New Road between India and
-    China. M。
+  claim: 1863 or 1866，The Upper Himmalayahs. View on the New Road between India and China. M。
   basis: 馆方开放数据著录（CC0）
   catalog_id: 2024.5.19
   reference_url: https://www.clevelandart.org/art/2024.5.19
@@ -67,14 +67,19 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 9f113b5ad1086cef501d56f023db88804a23614360d18762cd7fbf79be922eca
 image_processing: long-edge-1600-q82
-note: |-
-  一帧摄于 1863 或 1866 年的喜马拉雅照片：《上喜马拉雅。新道上的景观，介于印度与中国之间。班吉山与远处的雪山峰》。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.19，以 CC0 开放。
-  
+note: '一帧摄于 1863 或 1866 年的喜马拉雅照片：《上喜马拉雅。新道上的景观，介于印度与中国之间。班吉山与远处的雪山峰》。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号
+  2024.5.19，以 CC0 开放。
+
+
   源站未另附画面著录；从题名可知画面是山口的远景：道路穿行于山岭之间，远处是标着「中国」的雪山峰——1860 年代的地图知识里，喜马拉雅北坡即通向西藏。就年代推断，这张多为蛋白印相。题名带地理考据色彩，是伯恩影集说明文字的常见风格。
-  
+
+
   1860 年代英属印度正关注喜马拉雅山口的战略与贸易通道，「新道」暗示这条路的开辟；照片兼具探险记录与地缘政治的想象。CC0 意味着这张照片可自由下载与再利用。
-  
-  看这张照片先找道路的走向：它如何在山岭之间穿行；再看远山的雪线位置——「远处的中国雪山」在照片里的样子，是 19 世纪地理想象的实物证据。
+
+
+  看这张照片先找道路的走向：它如何在山岭之间穿行；再看远山的雪线位置——「远处的中国雪山」在照片里的样子，是 19 世纪地理想象的实物证据。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![The Upper Himmalayahs. View on the New Road between India and China. M](https://photo19c.chenhua.net/photos/1860s/cle-8a1e2b00-9f113b5a.jpg)

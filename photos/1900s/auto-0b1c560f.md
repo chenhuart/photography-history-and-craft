@@ -37,10 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T10:07:18'
   raw_license: Public domain
   credit: Arnold Genthe
-  description: After the Earthquake, San Francisco | Photograph; Photographs | This
-    file was donated to Wikimedia Commons as part of a project by the Metropolitan
-    Museum of Art . See the Image and Data Resources Open Access Policy | 1906 date
-    QS:P571,+1906-00-00T00:00:00Z/9
+  description: After the Earthquake, San Francisco | Photograph; Photographs | This file was donated to Wikimedia
+    Commons as part of a project by the Metropolitan Museum of Art . See the Image and Data Resources Open Access
+    Policy | 1906 date QS:P571,+1906-00-00T00:00:00Z/9
   date_original: '1906'
   source_ref: File:After the Earthquake, San Francisco MET DT1636.jpg
   file_or_record: File:After the Earthquake, San Francisco MET DT1636.jpg
@@ -71,12 +70,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: b2ae1ee01df85fb18453ea42765b6473b96b25d567ee78ee78f8975894a6f3a0
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1906 年的纪实照片：「After the Earthquake, San Francisco」——地震后的旧金山。记录署名阿诺德·根特（Arnold Genthe），经维基共享资源开放，公有领域；照片随大都会艺术博物馆的数字开放项目释出。
-  
+note: '一张 1906 年的纪实照片：「After the Earthquake, San Francisco」——地震后的旧金山。记录署名阿诺德·根特（Arnold Genthe），经维基共享资源开放，公有领域；照片随大都会艺术博物馆的数字开放项目释出。
+
+
   根特是旧金山的摄影师，以记录唐人街与城市生活著称；1906 年 4 月 18 日的地震与随后大火摧毁了这座城市，他在灾后持续拍摄，留下旧金山重建前最后的日子。这类影像属于灾难纪实：废墟、临时营地与撤离的人群，构成一座城市断裂时刻的图像档案——照片既是新闻，也是证词。
-  
-  看这张照片先注意废墟的层次：倒下的墙、烟熏的梁与幸存的结构——灾难照片的看点在「对比」：什么塌了，什么还站着；一张照片里，一座城市的两个时刻并存。 灾难照片的看点在「对比」：什么塌了，什么还站着；一张照片里，一座城市的两个时刻并存——废墟与记忆同框。
+
+
+  看这张照片先注意废墟的层次：倒下的墙、烟熏的梁与幸存的结构——灾难照片的看点在「对比」：什么塌了，什么还站着；一张照片里，一座城市的两个时刻并存。 灾难照片的看点在「对比」：什么塌了，什么还站着；一张照片里，一座城市的两个时刻并存——废墟与记忆同框。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![After the Earthquake, San Francisco ME](https://photo20c.chenhua.net/photos/1900s/auto-0b1c560f-b2ae1ee0.jpg)

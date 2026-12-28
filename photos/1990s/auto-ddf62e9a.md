@@ -37,8 +37,7 @@ license_snapshot:
   fetched_at: '2026-11-16T19:57:57'
   raw_license: Public domain
   credit: http://spaceflight.nasa.gov/gallery/images/shuttle/sts-88/html/s88e5031.html
-  description: Early stages of RMS lifting of Unity to be mated to the docking system
-    in the foreground.
+  description: Early stages of RMS lifting of Unity to be mated to the docking system in the foreground.
   date_original: '1998-12-05'
   source_ref: File:Unity lifted by RMS.jpg
   file_or_record: File:Unity lifted by RMS.jpg
@@ -69,12 +68,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 8c306ac6dcf0f6fd144479e1edb3c96488479c065486a560ba8f332f12790e1c
 image_processing: long-edge-1600-q82
-note: |-
-  一帧 1998 年 12 月的航天影像：机械臂抓起「统一号」的早期阶段，源站著录写明统一号正被吊向前景中的对接系统，STS-88 任务，记录署名 NASA，公有领域。
-  
+note: '一帧 1998 年 12 月的航天影像：机械臂抓起「统一号」的早期阶段，源站著录写明统一号正被吊向前景中的对接系统，STS-88 任务，记录署名 NASA，公有领域。
+
+
   把几吨重的舱段从货舱里吊出来、转到对接位置，是机械臂最重的活儿之一。这帧影像拍的是「起吊」的最初几秒：舱体离舱、姿态微调，每一步都由后飞行甲板的宇航员与地面控制联合把关；操作者的手在地球上，被操作的物体在轨道上，中间隔着一条无线电波。国际空间站的组装史，就是由无数次这样的「起吊」堆出来的。
-  
-  看这帧影像先找机械臂与舱体的连接点：一个抓持销，承担整段历史的重量——历史的重量，物理上就是一个连接件。历史的重量物理上就是一个连接件，这帧影像拍了它的特写。
+
+
+  看这帧影像先找机械臂与舱体的连接点：一个抓持销，承担整段历史的重量——历史的重量，物理上就是一个连接件。历史的重量物理上就是一个连接件，这帧影像拍了它的特写。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Unity lifted by RMS](https://photo20c.chenhua.net/photos/1990s/auto-ddf62e9a-8c306ac6.jpg)

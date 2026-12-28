@@ -64,6 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 3f8624b7823899422157965abd5b823ddb7d93e705b14bf9e483240c072cca5a
 image_processing: long-edge-1600-q82
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Dead Child On a Sofa](https://photo19c.chenhua.net/photos/1850s/cle-fbf32acd-3f8624b7.jpg)

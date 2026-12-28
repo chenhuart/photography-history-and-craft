@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Hine, Lewis, Adolescent Girl, a Spinner, in a Carolina Cotton Mill, 1908"
-title_original: "Hine, Lewis, Adolescent Girl, a Spinne"
+title: Hine, Lewis, Adolescent Girl, a Spinner, in a Carolina Cotton Mill, 1908
+title_original: Hine, Lewis, Adolescent Girl, a Spinne
 title_note: 按源站题名补全
 year: 1908
 date_label: '1908'
@@ -39,21 +39,17 @@ license_snapshot:
   fetched_at: '2026-11-08T22:00:29'
   raw_license: Public domain
   credit: Lewis W. Hine , American, 1874–1940
-  description: 'Hine, Lewis, Adolescent Girl, a Spinner, in a Carolina Cotton Mill,
-    1908 | Lewis W. Hine, American, 1874–1940 Adolescent Girl, a Spinner, in a Carolina
-    Cotton Mill, 1908 Gelatin silver print image: 19.2 x 24.2 cm. (7 9/16 x 9 1/2
-    in.) sheet: 20.3 x 25.3 cm. (8 x 9 15/16 in.) Anonymous gift x1973-29 | Princeton
-    University Art Museum | 1908'
+  description: 'Hine, Lewis, Adolescent Girl, a Spinner, in a Carolina Cotton Mill, 1908 | Lewis W. Hine, American,
+    1874–1940 Adolescent Girl, a Spinner, in a Carolina Cotton Mill, 1908 Gelatin silver print image: 19.2 x 24.2
+    cm. (7 9/16 x 9 1/2 in.) sheet: 20.3 x 25.3 cm. (8 x 9 15/16 in.) Anonymous gift x1973-29 | Princeton University
+    Art Museum | 1908'
   date_original: '1908'
-  source_ref: File:Hine, Lewis, Adolescent Girl, a Spinner, in a Carolina Cotton Mill,
-    1908.jpg
-  file_or_record: File:Hine, Lewis, Adolescent Girl, a Spinner, in a Carolina Cotton
-    Mill, 1908.jpg
+  source_ref: File:Hine, Lewis, Adolescent Girl, a Spinner, in a Carolina Cotton Mill, 1908.jpg
+  file_or_record: File:Hine, Lewis, Adolescent Girl, a Spinner, in a Carolina Cotton Mill, 1908.jpg
 evidence:
   claim: 1908 《Hine, Lewis, Adolescent Girl, a Spinne》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Hine, Lewis, Adolescent Girl, a Spinner, in a Carolina Cotton Mill,
-    1908.jpg
+  catalog_id: File:Hine, Lewis, Adolescent Girl, a Spinner, in a Carolina Cotton Mill, 1908.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Hine,_Lewis,_Adolescent_Girl,_a_Spinner,_in_a_Carolina_Cotton_Mill,_1908.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -77,12 +73,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 16a84efd088545328e6ca110017e62b169fc12e9560bcf2e476907575748e77a
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1908 年的黑白纪实照片：卡罗来纳一家棉纺厂里的少女细纱工（spinner），记录署名 Lewis W. Hine（刘易斯·威克思·海因，美国，1874–1940），明胶银盐印相，画面 19.2×24.2 厘米、纸页 20.3×25.3 厘米，匿名捐赠入藏普林斯顿大学艺术博物馆（x1973-29），公有领域。
-  
+note: '一张 1908 年的黑白纪实照片：卡罗来纳一家棉纺厂里的少女细纱工（spinner），记录署名 Lewis W. Hine（刘易斯·威克思·海因，美国，1874–1940），明胶银盐印相，画面 19.2×24.2
+  厘米、纸页 20.3×25.3 厘米，匿名捐赠入藏普林斯顿大学艺术博物馆（x1973-29），公有领域。
+
+
   海因在 1908 年为美国全国童工委员会深入南方纺织厂，这批影像的核心议题是童工：少女细纱工是棉纺厂里最常见的童工岗位——她们在纺纱机间看管纱锭、接断头，工作时长与劳动强度远超当时对「儿童工作」的常识；纺织厂的工资制度让整个家庭进厂，童工只是其中一环。普林斯顿的这张印相属于海因原底片的博物馆收藏版本，印相尺寸与纸页信息即其档案身份。照片经维基共享资源开放，公有领域。
-  
-  看这张照片先找细纱机与少女的相对位置：童工不是背景，他们是这台机器的零件——海因的全部影像都在说这一句话。
+
+
+  看这张照片先找细纱机与少女的相对位置：童工不是背景，他们是这台机器的零件——海因的全部影像都在说这一句话。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Hine, Lewis, Adolescent Girl, a Spinne](https://photo20c.chenhua.net/photos/1900s/auto-6d48cac4-16a84efd.jpg)

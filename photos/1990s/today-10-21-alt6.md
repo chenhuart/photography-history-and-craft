@@ -32,12 +32,21 @@ evidence:
   file_page: https://commons.wikimedia.org/wiki/File:Albert_Gleizes,_1915,_Brooklyn_Bridge,_oil_and_gouache_on_canvas,_102_x_102_cm,_Solomon_R._Guggenheim_Museum,_New_York.jpg
 audit:
   checked: '2026-11-16'
-note: |-
-  这是 1994 年 10 月 21 日「所羅門·古根漢美術館」主题的相关历史影像。图像本身并非美术馆建筑或馆内场景，而是一张绘画影像：从文件名推断，它是阿尔贝·格莱兹 1915 年的《布鲁克林大桥》（Brooklyn Bridge），油画与水粉于画布，102×102 厘米——藏于纽约所罗门·古根汉美术馆。记录署名 Albert Gleizes，来源维基共享资源，公有领域。
-  
-  格莱兹是立体主义画家，1915 年的《布鲁克林大桥》以几何块面分解大桥结构——把纽约地标画成立方主义的构成，正是「美国题材 × 欧洲先锋」的结合；这幅画本身就是古根汉美术馆的藏品。图像与主题的关系在「馆」与「藏」：主题锚记录 1994-10-21 当日事件，图像是馆内一件代表藏品的影像记录——立体主义眼中的美国地标。
-  
-  看这幅画先找桥塔的几何分解：格莱兹用块面把钢铁大桥画成抽象结构——1915 年的纽约与巴黎，在同一个立方体里相遇。
+note: '这是 1994 年 10 月 21 日「所羅門·古根漢美術館」主题的相关历史影像。图像本身并非美术馆建筑或馆内场景，而是一张绘画影像：从文件名推断，它是阿尔贝·格莱兹 1915 年的《布鲁克林大桥》（Brooklyn
+  Bridge），油画与水粉于画布，102×102 厘米——藏于纽约所罗门·古根汉美术馆。记录署名 Albert Gleizes，来源维基共享资源，公有领域。
+
+
+  格莱兹是立体主义画家，1915 年的《布鲁克林大桥》以几何块面分解大桥结构——把纽约地标画成立方主义的构成，正是「美国题材 × 欧洲先锋」的结合；这幅画本身就是古根汉美术馆的藏品。图像与主题的关系在「馆」与「藏」：主题锚记录
+  1994-10-21 当日事件，图像是馆内一件代表藏品的影像记录——立体主义眼中的美国地标。
+
+
+  看这幅画先找桥塔的几何分解：格莱兹用块面把钢铁大桥画成抽象结构——1915 年的纽约与巴黎，在同一个立方体里相遇。'
+record_class: artwork_reproduction
+record_class_confidence: high
+record_class_basis: Stage0B round24 ai keyword heuristic (not human verified)
+event_group_topic: 所羅門·古根漢美術館
+event_group_size: 6
+event_audit_review_status: ai_heuristic
 ---
 
 与「所羅門·古根漢美術館」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

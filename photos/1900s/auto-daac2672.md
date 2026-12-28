@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Maison Braun & Cie, Church of the Madeleine, ca. 1900"
-title_original: "Maison Braun & Cie, Church of the Made"
+title: Maison Braun & Cie, Church of the Madeleine, ca. 1900
+title_original: Maison Braun & Cie, Church of the Made
 title_note: 按源站题名补全
 year: 1900
 date_label: '1900'
@@ -39,11 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T12:27:46'
   raw_license: Public domain
   credit: Maison Ad Braun & Cie
-  description: 'Church of the Madeleine, Paris, France | Looking towards neo classical
-    style church with pillared portico supporting a pediment with biblical scene of
-    Mary Magdalene and Christ in the tympanum. Letters beneath carving: D.O.M. SVB.
-    INVOC.S.M. MAGDALENAE. | This image is available from the Our Collections of the
-    State Library of Victoria under the Accession Number: | circa 1900 date QS:P571,+1900-00-00T00:00:00Z/9,P1480,Q5727902'
+  description: 'Church of the Madeleine, Paris, France | Looking towards neo classical style church with pillared
+    portico supporting a pediment with biblical scene of Mary Magdalene and Christ in the tympanum. Letters beneath
+    carving: D.O.M. SVB. INVOC.S.M. MAGDALENAE. | This image is available from the Our Collections of the State
+    Library of Victoria under the Accession Number: | circa 1900 date QS:P571,+1900-00-00T00:00:00Z/9,P1480,Q5727902'
   date_original: '1900'
   source_ref: File:Maison Braun & Cie, Church of the Madeleine, ca. 1900.jpg
   file_or_record: File:Maison Braun & Cie, Church of the Madeleine, ca. 1900.jpg
@@ -74,14 +73,19 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 4fe629dd0057fa36a0b52b08ed03b5f348fd8fc01d353ab67d643d9291b3c7a0
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1900 年的纪实照片：巴黎马德莱娜教堂（Church of the Madeleine）。记录署名 Maison Ad Braun & Cie——法国布朗父子公司，当时的著名出版摄影机构，来源维基共享资源，公有领域；源站著录完整记录了画面：新古典主义风格的教堂立面，柱廊支撑着山花，山花雕刻（tympanum）表现抹大拉的马利亚与基督的圣经场景，雕刻下方刻有铭文 D.O.M. SVB. INVOC. S.M. MAGDALENAE。
-  
+note: '一张约 1900 年的纪实照片：巴黎马德莱娜教堂（Church of the Madeleine）。记录署名 Maison Ad Braun & Cie——法国布朗父子公司，当时的著名出版摄影机构，来源维基共享资源，公有领域；源站著录完整记录了画面：新古典主义风格的教堂立面，柱廊支撑着山花，山花雕刻（tympanum）表现抹大拉的马利亚与基督的圣经场景，雕刻下方刻有铭文
+  D.O.M. SVB. INVOC. S.M. MAGDALENAE。
+
+
   布朗公司是世纪之交法国出版级照片与明信片的代表机构，以精细的摄影制版闻名；这张教堂照片属于其面向公众发行的图像产品。马德莱娜教堂是巴黎最著名的大型新古典主义教堂之一，其立面仿希腊神庙：柱廊、山花与三角楣雕刻构成完整的建筑叙事。看这张照片先找山花雕刻：抹大拉的马利亚与基督的场景就是教堂的献堂主题；再读铭文——拉丁文缩写标记着教堂的奉献对象。
-  
+
+
   布朗公司的影像经维基共享资源以公有领域开放，可自由下载与再利用。
-  
-  看这张照片先数柱子：新古典主义立面的秩序感来自柱廊的节奏；再看山花上的雕刻群——那是石头上的圣经故事；最后找铭文行：D.O.M. 是「奉神」的缩写。
+
+
+  看这张照片先数柱子：新古典主义立面的秩序感来自柱廊的节奏；再看山花上的雕刻群——那是石头上的圣经故事；最后找铭文行：D.O.M. 是「奉神」的缩写。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Maison Braun & Cie, Church of the Made](https://photo20c.chenhua.net/photos/1900s/auto-daac2672-4fe629dd.jpg)

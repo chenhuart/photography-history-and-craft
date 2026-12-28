@@ -37,10 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T09:35:06'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: First Transcontinental Rail | The train pictured is the 'Jupiter',
-    which carried Leland Stanford, one of the "big four" owners of the Central Pacific,
-    and other railway officials to the Golden Spike Ceremony. Indians, who watch from
-    atop the hill, overlook the train. | Here | circa 1869 date QS:P,+1869-00-00T00:00:00Z/9,P1480,Q5727902
+  description: First Transcontinental Rail | The train pictured is the 'Jupiter', which carried Leland Stanford,
+    one of the "big four" owners of the Central Pacific, and other railway officials to the Golden Spike Ceremony.
+    Indians, who watch from atop the hill, overlook the train. | Here | circa 1869 date QS:P,+1869-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1869'
   source_ref: File:First Transcontinental Rail.jpg
   file_or_record: File:First Transcontinental Rail.jpg
@@ -71,11 +70,15 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 34e60b28e4093ed03e9b121d9963ecbbc94e5670fc0afdfe03164d9ef6a44e6a
 image_processing: long-edge-1600-q82
-note: |-
-  一帧约 1869 年的纪实影像：《第一条横贯大陆铁路》。记录作者不详，经维基共享资源开放，公有领域。源站著录写明画面内容：图中列车为「朱庇特号」（Jupiter），载着中央太平洋铁路「四巨头」之一的利兰·斯坦福及其他铁路要员前往金钉典礼；山丘上有印第安人俯瞰列车。
+note: '一帧约 1869 年的纪实影像：《第一条横贯大陆铁路》。记录作者不详，经维基共享资源开放，公有领域。源站著录写明画面内容：图中列车为「朱庇特号」（Jupiter），载着中央太平洋铁路「四巨头」之一的利兰·斯坦福及其他铁路要员前往金钉典礼；山丘上有印第安人俯瞰列车。
+
   1869 年 5 月 10 日，联合太平洋与中央太平洋两公司在犹他州 promontory 会师，第一条横贯大陆铁路完工——「朱庇特号」正是中央太平洋一方的机车。这张照片因此把典礼的主角与旁观者同时框入：乘车者是工程的业主，山丘上的原住居民则是被工程改变处境的人群。
+
   看这张照片先找两列火车与会师点的位置，再注意到山坡上的观望者：一条铁路的「完成」镜头，从来同时是庆祝与见证。
-  补充：画面为朱庇特号列车载要员前往金钉典礼；观看时先找列车的位置，再看山丘上的人群。
+
+  补充：画面为朱庇特号列车载要员前往金钉典礼；观看时先找列车的位置，再看山丘上的人群。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![First Transcontinental Rail](https://photo19c.chenhua.net/photos/1860s/auto-d1c6b22e-34e60b28.jpg)

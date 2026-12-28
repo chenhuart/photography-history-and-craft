@@ -36,22 +36,17 @@ classification: 按双子座 4 号任务归入
 license_snapshot:
   fetched_at: '2026-11-16T19:46:00'
   raw_license: Public domain
-  credit: 'This image or video was catalogued by Lyndon B. Johnson Space Center of
-    the United States National Aeronautics and Space Administration (NASA) under Photo
-    ID: S65-29600 .'
-  description: S65-29600 (3 June 1965) --- View of the Gemini-Titan 4 spacecraft on
-    Pad 19 on day of launch with erector being removed.
+  credit: 'This image or video was catalogued by Lyndon B. Johnson Space Center of the United States National Aeronautics
+    and Space Administration (NASA) under Photo ID: S65-29600 .'
+  description: S65-29600 (3 June 1965) --- View of the Gemini-Titan 4 spacecraft on Pad 19 on day of launch with
+    erector being removed.
   date_original: Taken on 3 June 1965
-  source_ref: File:GEMINI LAUNCH VEHICLE (GLV) - GEMINI-TITAN (GT)-4 (ON PAD) - CAPE
-    (S65-29600).jpg
-  file_or_record: File:GEMINI LAUNCH VEHICLE (GLV) - GEMINI-TITAN (GT)-4 (ON PAD)
-    - CAPE (S65-29600).jpg
+  source_ref: File:GEMINI LAUNCH VEHICLE (GLV) - GEMINI-TITAN (GT)-4 (ON PAD) - CAPE (S65-29600).jpg
+  file_or_record: File:GEMINI LAUNCH VEHICLE (GLV) - GEMINI-TITAN (GT)-4 (ON PAD) - CAPE (S65-29600).jpg
 evidence:
-  claim: 1965-06-03 《GEMINI LAUNCH VEHICLE (GLV) - GEMINI-TITAN (GT)-4 (ON PAD) -
-    CAPE (S65-29600)》，维基共享资源文件页著录
+  claim: 1965-06-03 《GEMINI LAUNCH VEHICLE (GLV) - GEMINI-TITAN (GT)-4 (ON PAD) - CAPE (S65-29600)》，维基共享资源文件页著录
   basis: Wikimedia Commons 文件页著录（题名、日期、许可逐项核对）
-  catalog_id: File:GEMINI LAUNCH VEHICLE (GLV) - GEMINI-TITAN (GT)-4 (ON PAD) - CAPE
-    (S65-29600).jpg
+  catalog_id: File:GEMINI LAUNCH VEHICLE (GLV) - GEMINI-TITAN (GT)-4 (ON PAD) - CAPE (S65-29600).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:GEMINI_LAUNCH_VEHICLE_%28GLV%29_-_GEMINI-TITAN_%28GT%29-4_%28ON_PAD%29_-_CAPE_%28S65-29600%29.jpg
   checked_at: '2026-11-16'
   status: 已核对源站著录
@@ -75,12 +70,17 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: f8779c5c021951ca495df7b12afe7b3c9c8a2d2dd8502d6952f354368fd020d5
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1965 年 6 月 3 日的航天档案影像：卡纳维拉尔角 19 号发射台，双子星-泰坦 4 号（Gemini-Titan 4）飞船立在发射台上，竖立架（erector）正在拆除，准备发射。影像编号 S65-29600，记录署名 NASA，经维基共享资源开放，公有领域。
-  
+note: '一张 1965 年 6 月 3 日的航天档案影像：卡纳维拉尔角 19 号发射台，双子星-泰坦 4 号（Gemini-Titan 4）飞船立在发射台上，竖立架（erector）正在拆除，准备发射。影像编号 S65-29600，记录署名
+  NASA，经维基共享资源开放，公有领域。
+
+
   双子星 4 号是 NASA 双子星计划的第四次载人任务，1965 年 6 月 3 日上午 10 时 16 分发射，指令长麦克迪维特与驾驶员怀特执行四天轨道飞行，其间怀特完成美国首次太空行走。这张照片拍于发射前数小时：飞船在台上、竖立架拆除，是发射窗口的标准工序记录。
-  
-  看这张影像先找飞船与发射台：GT-4 舱体的位置、竖立架的状态——发射前最后一道工序，就拍在这一帧里；拆除竖立架意味着发射窗口进入倒计时，这是发射前最后一张标准存档，S65 系列编号说明它出自约翰逊航天中心的编目，S65 编号即任务年份加序列。
+
+
+  看这张影像先找飞船与发射台：GT-4 舱体的位置、竖立架的状态——发射前最后一道工序，就拍在这一帧里；拆除竖立架意味着发射窗口进入倒计时，这是发射前最后一张标准存档，S65 系列编号说明它出自约翰逊航天中心的编目，S65
+  编号即任务年份加序列。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![GEMINI LAUNCH VEHICLE (GLV) - GEMINI-TITAN (GT)-4 (ON PAD) - CAPE (S65-29600)](https://photo20c.chenhua.net/photos/1960s/auto-0e4e648c-f8779c5c.jpg)

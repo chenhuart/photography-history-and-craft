@@ -64,12 +64,16 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: fd5f6a816c36458b6f581547479d6b063f6a019714844c99164c1d093862d065
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1853 年的照片，题名「自画像（负片）」（Self-Portrait, negative）：摄影师自己的影像，且以负片形态存藏。记录署名路易-雷米·罗贝尔（Louis-Rémy Robert，1811–1882），法国摄影师，现藏克利夫兰艺术博物馆，编号 1998.195，CC0 开放；源站未附著录。
-  
+note: '一张约 1853 年的照片，题名「自画像（负片）」（Self-Portrait, negative）：摄影师自己的影像，且以负片形态存藏。记录署名路易-雷米·罗贝尔（Louis-Rémy Robert，1811–1882），法国摄影师，现藏克利夫兰艺术博物馆，编号
+  1998.195，CC0 开放；源站未附著录。
+
+
   1850 年代，摄影在法国仍被当作绘画的附庸与科学的新玩具，罗贝尔一类摄影师多为画家出身或与之往来。「自画像」在摄影术问世前是绘画的专属题材，摄影师把镜头对准自己，等于承认这门手艺配得上画家的自我审视；而负片存藏则提示这更像工作室的样片——负片用于校光与存档，正片才给客人。湿版时代一张负片即母版，印相可源源不绝。
-  
-  看这张负片先做一件事：把明暗在脑中翻转回来。负片的黑白是倒的，读它需要一点技术史的知识，这正是它作为文献的价值。
+
+
+  看这张负片先做一件事：把明暗在脑中翻转回来。负片的黑白是倒的，读它需要一点技术史的知识，这正是它作为文献的价值。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Self-Portrait (negative)](https://photo19c.chenhua.net/photos/1850s/cle-6bf78a4c-fd5f6a81.jpg)

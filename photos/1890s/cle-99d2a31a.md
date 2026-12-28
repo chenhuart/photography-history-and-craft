@@ -64,12 +64,16 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: a8b9c494ac73d11a9fb65bd06f1cb26db2b31368aaa95617595d4bfcdc928a96
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1897 年的照片：「Julia Hall McCune」——朱莉娅·霍尔·麦卡恩。记录署名克拉伦斯·H. 怀特（Clarence H. White），藏克利夫兰艺术博物馆，编号 1980.135，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
-  
+note: '一张约 1897 年的照片：「Julia Hall McCune」——朱莉娅·霍尔·麦卡恩。记录署名克拉伦斯·H. 怀特（Clarence H. White），藏克利夫兰艺术博物馆，编号 1980.135，CC0
+  1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
+
+
   怀特是美国画意摄影的代表人物，其肖像作品多取室内柔光与克制的姿态，人物照片常以题名标出被摄者姓名，这批「人名肖像」正属于他的工作室传统。题名中的 Julia Hall McCune 应是被摄者姓名；怀特的肖像常见于亲友与赞助人圈子，照片既是人像，也是世纪末中上阶层社交网络的一张节点——肖像在当时是社交的通货。
-  
-  看这张照片先注意人物的姿态与背景的处理：怀特的肖像是「室内光+简背景」的配方，人物靠光而不是靠布景被立起来——这张照片的看点，就是光如何把一位普通女士拍成画面中心。
+
+
+  看这张照片先注意人物的姿态与背景的处理：怀特的肖像是「室内光+简背景」的配方，人物靠光而不是靠布景被立起来——这张照片的看点，就是光如何把一位普通女士拍成画面中心。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Julia Hall McCune](https://photo19c.chenhua.net/photos/1890s/cle-99d2a31a-a8b9c494.jpg)

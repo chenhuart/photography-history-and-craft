@@ -37,22 +37,17 @@ license_snapshot:
   fetched_at: '2026-11-09T09:27:16'
   raw_license: Public domain
   credit: Item is held by John Oxley Library, State Library of Queensland.
-  description: StateLibQld 2 125327 Group of children sitting on the grass reading
-    books, 1900-1910 | Group of children sitting on the grass reading books, 1900-1910
-    Portrait of a group of children sitting on the grass reading some books, 1900-1910.
-    Two girls hold books. A boy and a girl look over the shoulder of one of them at
-    a large, illustrated book. | Item is held by John Oxley Library, State Library
-    of Queensland. | between 1900 and 1910 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1900-00-00T00:00:00Z/9,P1326,+1910-00-00T00:00:00Z/9
+  description: StateLibQld 2 125327 Group of children sitting on the grass reading books, 1900-1910 | Group of children
+    sitting on the grass reading books, 1900-1910 Portrait of a group of children sitting on the grass reading some
+    books, 1900-1910. Two girls hold books. A boy and a girl look over the shoulder of one of them at a large, illustrated
+    book. | Item is held by John Oxley Library, State Library of Queensland. | between 1900 and 1910 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1900-00-00T00:00:00Z/9,P1326,+1910-00-00T00:00:00Z/9
   date_original: '1900'
-  source_ref: File:StateLibQld 2 125327 Group of children sitting on the grass reading
-    books, 1900-1910.jpg
-  file_or_record: File:StateLibQld 2 125327 Group of children sitting on the grass
-    reading books, 1900-1910.jpg
+  source_ref: File:StateLibQld 2 125327 Group of children sitting on the grass reading books, 1900-1910.jpg
+  file_or_record: File:StateLibQld 2 125327 Group of children sitting on the grass reading books, 1900-1910.jpg
 evidence:
   claim: 1900 《StateLibQld 2 125327 Group of children》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:StateLibQld 2 125327 Group of children sitting on the grass reading
-    books, 1900-1910.jpg
+  catalog_id: File:StateLibQld 2 125327 Group of children sitting on the grass reading books, 1900-1910.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:StateLibQld_2_125327_Group_of_children_sitting_on_the_grass_reading_books,_1900-1910.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -76,12 +71,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 9a83a4bf84940fd19de33fff20b07c734de16e7b469cf437fcd8a30c82a4a550
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1900 至 1910 年的黑白纪实照片：一群孩子坐在草地上读书，现藏昆士兰州立图书馆约翰·奥克斯利图书馆（John Oxley Library），编号 StateLibQld 2 125327，公有领域。源站著录写道：两名女孩手持书本，一个男孩与一个女孩正从她们肩头探头看一本大开本的图画书。
-  
+note: '一张约 1900 至 1910 年的黑白纪实照片：一群孩子坐在草地上读书，现藏昆士兰州立图书馆约翰·奥克斯利图书馆（John Oxley Library），编号 StateLibQld 2 125327，公有领域。源站著录写道：两名女孩手持书本，一个男孩与一个女孩正从她们肩头探头看一本大开本的图画书。
+
+
   儿童与书是世纪之交摄影里最常见的「进步」意象：公共教育扩张、识字率上升，孩子读书的画面既是记录也是观念的展示。这张照片的场景安排并不随意——草地、围坐、共享一本书，构图本身就是一堂关于阅读的静物画。照片由昆士兰州立图书馆经维基共享资源开放，公有领域。
-  
-  看这张照片先找那本被两人共读的大开本图文书：世纪之交的公共图书馆与学校，正是靠这样的画面把自己讲给公众听的。
+
+
+  看这张照片先找那本被两人共读的大开本图文书：世纪之交的公共图书馆与学校，正是靠这样的画面把自己讲给公众听的。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![StateLibQld 2 125327 Group of children](https://photo20c.chenhua.net/photos/1900s/auto-4de6ee25-9a83a4bf.jpg)

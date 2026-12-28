@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Emergency hospital during Influenza epidemic, Camp Funston, Kansas - NCP 1603"
-title_original: "Emergency hospital during Influenza ep"
+title: Emergency hospital during Influenza epidemic, Camp Funston, Kansas - NCP 1603
+title_original: Emergency hospital during Influenza ep
 title_note: 按源站题名补全
 year: 1918
 date_label: '1918'
@@ -39,24 +39,19 @@ license_snapshot:
   fetched_at: '2026-11-08T21:57:52'
   raw_license: Public domain
   credit: Otis Historical Archives, National Museum of Health and Medicine
-  description: 'Emergency hospital during Influenza epidemic, Camp Funston, Kansas
-    - NCP 1603 | Emergency hospital during influenza epidemic, Camp Funston, Kansas.
-    Emergency hospital during influenza epidemic (NCP 1603), National Museum of Health
-    and Medicine. Description: Beds with patients in an emergency hospital in Camp
-    Funston, Kansas, in the midst of the influenza epidemic. The flu struck while
-    America was at war, and was transported across the Atlantic on troop ships. Date:
-    circa 1918 Photo ID: NCP 1603 Source Collection: OHA 250: New Contributed Photographs
-    Collection, Otis Historical Archives, Nation'
+  description: 'Emergency hospital during Influenza epidemic, Camp Funston, Kansas - NCP 1603 | Emergency hospital
+    during influenza epidemic, Camp Funston, Kansas. Emergency hospital during influenza epidemic (NCP 1603), National
+    Museum of Health and Medicine. Description: Beds with patients in an emergency hospital in Camp Funston, Kansas,
+    in the midst of the influenza epidemic. The flu struck while America was at war, and was transported across
+    the Atlantic on troop ships. Date: circa 1918 Photo ID: NCP 1603 Source Collection: OHA 250: New Contributed
+    Photographs Collection, Otis Historical Archives, Nation'
   date_original: '1918'
-  source_ref: File:Emergency hospital during Influenza epidemic, Camp Funston, Kansas
-    - NCP 1603.jpg
-  file_or_record: File:Emergency hospital during Influenza epidemic, Camp Funston,
-    Kansas - NCP 1603.jpg
+  source_ref: File:Emergency hospital during Influenza epidemic, Camp Funston, Kansas - NCP 1603.jpg
+  file_or_record: File:Emergency hospital during Influenza epidemic, Camp Funston, Kansas - NCP 1603.jpg
 evidence:
   claim: 1918 《Emergency hospital during Influenza ep》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Emergency hospital during Influenza epidemic, Camp Funston, Kansas
-    - NCP 1603.jpg
+  catalog_id: File:Emergency hospital during Influenza epidemic, Camp Funston, Kansas - NCP 1603.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Emergency_hospital_during_Influenza_epidemic,_Camp_Funston,_Kansas_-_NCP_1603.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -80,8 +75,10 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 5813ea219b3644f653aaa993f5ebea9ead01666ee372f674a0cf867ee9789764
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1918 年拍摄的纪实照片：堪萨斯州方斯顿营在流感流行期间的应急医院，编号 NCP 1603，现藏国家医学与外科博物馆奥蒂斯历史档案，经维基共享资源开放，公有领域。源站著录记载：流感在美国参战期间袭击了军营，画面中的病床与患者位于应急医院内。1918 年春，流感大流行在美国军事营地暴发，方斯顿营是早期疫情中心之一；美军营地的人员密集让病毒迅速扩散，应急医院就是在短时间内搭建的大规模救治场所。这类照片多为银盐印相，画面朴素、没有布置，是当时医院记录的常见形态。看这张照片先找病床的排列密度与间距，再看帐篷或简易建筑的结构——那是应急医院的空间形态，也是那场大流行中美军医疗系统压力的直接证据。
+note: 一张 1918 年拍摄的纪实照片：堪萨斯州方斯顿营在流感流行期间的应急医院，编号 NCP 1603，现藏国家医学与外科博物馆奥蒂斯历史档案，经维基共享资源开放，公有领域。源站著录记载：流感在美国参战期间袭击了军营，画面中的病床与患者位于应急医院内。1918
+  年春，流感大流行在美国军事营地暴发，方斯顿营是早期疫情中心之一；美军营地的人员密集让病毒迅速扩散，应急医院就是在短时间内搭建的大规模救治场所。这类照片多为银盐印相，画面朴素、没有布置，是当时医院记录的常见形态。看这张照片先找病床的排列密度与间距，再看帐篷或简易建筑的结构——那是应急医院的空间形态，也是那场大流行中美军医疗系统压力的直接证据。
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Emergency hospital during Influenza ep](https://photo20c.chenhua.net/photos/1910s/auto-5ebfc849-5813ea21.jpg)

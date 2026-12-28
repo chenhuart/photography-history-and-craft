@@ -37,10 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T09:30:09'
   raw_license: Public domain
   credit: National Photo Company Collection
-  description: 'Mexico. Street market, Mexico City LCCN2016826961 | Title: Mexico.
-    Street market, Mexico City Abstract/medium: 1 negative : glass ; 5 x 7 in. or
-    smaller | Library of Congress Catalog: https://lccn.loc.gov/2016826961 Image download:
-    https://cdn.loc.gov/service/pnp/npcc/20100/20109v.jpg Original url: https://www.loc.gov/pictures/item/2016826961/
+  description: 'Mexico. Street market, Mexico City LCCN2016826961 | Title: Mexico. Street market, Mexico City Abstract/medium:
+    1 negative : glass ; 5 x 7 in. or smaller | Library of Congress Catalog: https://lccn.loc.gov/2016826961 Image
+    download: https://cdn.loc.gov/service/pnp/npcc/20100/20109v.jpg Original url: https://www.loc.gov/pictures/item/2016826961/
     | between 1909 and 1920 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1909-00-00T00:00:00Z/9,P1326,+1920-00-00T00:00:00Z/9'
   date_original: '1909'
   source_ref: File:Mexico. Street market, Mexico City LCCN2016826961.jpg
@@ -72,14 +71,19 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: fe87baff5047652e58de526ef90c51375276baaefd9d773066c08ca51d9f0892
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1909 至 1920 年间的玻璃底片：墨西哥城街头市场（Street market, Mexico City）。记录署名 National Photo Company Collection，来源维基共享资源，公有领域，藏于美国国会图书馆（编号 LCCN2016826961）；源站著录注明这是一张玻璃底片，尺寸不超过 5×7 英寸。
-  
+note: '一张 1909 至 1920 年间的玻璃底片：墨西哥城街头市场（Street market, Mexico City）。记录署名 National Photo Company Collection，来源维基共享资源，公有领域，藏于美国国会图书馆（编号
+  LCCN2016826961）；源站著录注明这是一张玻璃底片，尺寸不超过 5×7 英寸。
+
+
   国家摄影公司（National Photo Company）是华盛顿特区的老牌摄影机构，世纪之交至 1920 年代大量拍摄美国与拉美的纪实场景；这张照片属于其墨西哥影像集，记录了墨西哥城街头市场的日常。街头市场（mercado）是墨西哥城市生活的核心：蔬菜、水果、日用品与小吃沿街铺开，摊贩与顾客构成最密集的城市场景。看这张照片先找摊位与货物的密度：市场的规模就在画面里；再看人物——摊贩、顾客与过路人，街头经济的参与者。
-  
+
+
   1909 至 1920 年正值墨西哥革命（1910–1920）期间；这张照片记录了革命年代首都的市场日常。玻璃底片经国会图书馆编目，公有领域开放。
-  
-  看这张照片先找市场摊位：货物与遮阳棚的排布；再看人群——街头市场的活力就是画面的重心。
+
+
+  看这张照片先找市场摊位：货物与遮阳棚的排布；再看人群——街头市场的活力就是画面的重心。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Mexico. Street market, Mexico City LCC](https://photo20c.chenhua.net/photos/1900s/auto-f4dd03d0-fe87baff.jpg)

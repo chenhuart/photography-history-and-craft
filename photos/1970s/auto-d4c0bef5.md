@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Apollo 17 Blue Marble original orientation (AS17-148-22727)"
-title_original: "Apollo 17 Blue Marble original orienta"
+title: Apollo 17 Blue Marble original orientation (AS17-148-22727)
+title_original: Apollo 17 Blue Marble original orienta
 title_note: 按源站题名补全
 year: 1972
 date_label: '1972'
@@ -39,13 +39,11 @@ license_snapshot:
   fetched_at: '2026-11-09T11:28:38'
   raw_license: Public domain
   credit: NASA
-  description: 'Apollo 17 Blue Marble original orientation (AS17-148-22727) | NASA
-    original caption: View of the Earth as seen by the Apollo 17 crew on December
-    7, 1972, traveling toward the moon. This translunar coast photograph extends from
-    the Mediterranean Sea area to the Antarctica south polar ice cap. This is the
-    first time the Apollo trajectory made it possible to photograph the south polar
-    ice cap. Note the heavy cloud cover in the Southern Hemisphere. Almost the entire
-    coastline of Africa is clearly visible. The Arabian Peninsula can be seen at the
+  description: 'Apollo 17 Blue Marble original orientation (AS17-148-22727) | NASA original caption: View of the
+    Earth as seen by the Apollo 17 crew on December 7, 1972, traveling toward the moon. This translunar coast photograph
+    extends from the Mediterranean Sea area to the Antarctica south polar ice cap. This is the first time the Apollo
+    trajectory made it possible to photograph the south polar ice cap. Note the heavy cloud cover in the Southern
+    Hemisphere. Almost the entire coastline of Africa is clearly visible. The Arabian Peninsula can be seen at the
     northeastern edge of Africa. The large island off th'
   date_original: '1972'
   source_ref: File:Apollo 17 Blue Marble original orientation (AS17-148-22727).jpg
@@ -77,11 +75,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: cb56ebaf00341e3c1fa6b17ea6a63d35d3fbf75051a98f8e6d37c0443e4d5745
 image_processing: long-edge-1600-q82
-note: |-
-  一帧 1972 年 12 月的航天影像：阿波罗 17 号「蓝色弹珠」的原始朝向版本，编号 AS17-148-22727。NASA 原始说明写明：这是飞船驶向月球途中的地球影像，画面自地中海区域延至南极极冠——这是阿波罗航迹第一次让南极极冠进入镜头。记录署名 NASA，公有领域。
+note: '一帧 1972 年 12 月的航天影像：阿波罗 17 号「蓝色弹珠」的原始朝向版本，编号 AS17-148-22727。NASA 原始说明写明：这是飞船驶向月球途中的地球影像，画面自地中海区域延至南极极冠——这是阿波罗航迹第一次让南极极冠进入镜头。记录署名
+  NASA，公有领域。
+
   常见的「蓝色弹珠」是经过旋转、以南极朝下呈现的版本；这帧保留原始朝向，南极在上。两种方向没有对错，但提醒我们：照片的「上下」是选择，不是事实——太空里的地球没有地平线意义上的上下，怎么摆，取决于拍照的人想让你怎么看。
+
   看这帧影像先习惯方向：把南极转到下面再看一次，画面没变，认知变了——这正是这帧原始版的意义。
-  补充：画面中南极白色极冠在上，地中海区域可见，为原始朝向版本；帧编号 AS17-148-22727，出自 NASA 档案。
+
+  补充：画面中南极白色极冠在上，地中海区域可见，为原始朝向版本；帧编号 AS17-148-22727，出自 NASA 档案。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Apollo 17 Blue Marble original orienta](https://photo20c.chenhua.net/photos/1970s/auto-d4c0bef5-cb56ebaf.jpg)

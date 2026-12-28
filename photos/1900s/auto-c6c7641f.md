@@ -37,22 +37,21 @@ license_snapshot:
   fetched_at: '2026-11-09T11:30:43'
   raw_license: Public domain
   credit: Matson Collection
-  description: 'Egyptian views; The pyramids of Gizeh. Photographer (Lewis Larsson)
-    near top of Great Pyramid LOC matpc.01497 | Title: Egyptian views; The pyramids
-    of Gizeh. Photographer [Lewis Larsson] near top of Great Pyramid Abstract/medium:
-    G. Eric and Edith Matson Photograph Collection Physical description: 1 negative
-    : | Library of Congress Catalog: https://www.loc.gov/pictures/collection/matpc/item/mpc2004001589/PP
-    Original url: http://hdl.loc.gov/loc.pnp/matpc.01497 | 1900'
+  description: 'Egyptian views; The pyramids of Gizeh. Photographer (Lewis Larsson) near top of Great Pyramid LOC
+    matpc.01497 | Title: Egyptian views; The pyramids of Gizeh. Photographer [Lewis Larsson] near top of Great Pyramid
+    Abstract/medium: G. Eric and Edith Matson Photograph Collection Physical description: 1 negative : | Library
+    of Congress Catalog: https://www.loc.gov/pictures/collection/matpc/item/mpc2004001589/PP Original url: http://hdl.loc.gov/loc.pnp/matpc.01497
+    | 1900'
   date_original: '1900'
-  source_ref: File:Egyptian views; The pyramids of Gizeh. Photographer (Lewis Larsson)
-    near top of Great Pyramid LOC matpc.01497.jpg
-  file_or_record: File:Egyptian views; The pyramids of Gizeh. Photographer (Lewis
-    Larsson) near top of Great Pyramid LOC matpc.01497.jpg
+  source_ref: File:Egyptian views; The pyramids of Gizeh. Photographer (Lewis Larsson) near top of Great Pyramid
+    LOC matpc.01497.jpg
+  file_or_record: File:Egyptian views; The pyramids of Gizeh. Photographer (Lewis Larsson) near top of Great Pyramid
+    LOC matpc.01497.jpg
 evidence:
   claim: 1900 《Egyptian views; The pyramids of Gizeh.》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Egyptian views; The pyramids of Gizeh. Photographer (Lewis Larsson)
-    near top of Great Pyramid LOC matpc.01497.jpg
+  catalog_id: File:Egyptian views; The pyramids of Gizeh. Photographer (Lewis Larsson) near top of Great Pyramid
+    LOC matpc.01497.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Egyptian_views;_The_pyramids_of_Gizeh._Photographer_(Lewis_Larsson)_near_top_of_Great_Pyramid_LOC_matpc.01497.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -76,10 +75,13 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: c9a9efb7c8b1f5773e6defa928fe69d272d64754da55e28633da3702123c17e9
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1900 年的纪实照片：摄影师 [Lewis Larsson] 在大金字塔顶部附近。记录出自 Matson 摄影集（G. Eric and Edith Matson Photograph Collection），美国国会图书馆藏，编号 matpc.01497，公有领域。
-  
-  源站著录交代了画面：摄影师（源站著录为 Lewis Larsson）位于大金字塔顶端附近。这类「拍摄者入镜」的照片自带元叙事：不仅记录金字塔，还记录「拍摄金字塔」这件事本身。世纪之交的吉萨旅游里，登顶金字塔是冒险项目的顶点，摄影师的现身说法是最有说服力的广告。看这张照片先注意摄影师在金字塔上的位置，再想他与游客金字塔攀登叙事的互证关系。让摄影师本人入镜是当时通行的宣传手法：游客看到拍摄者站在顶端，攀登的可行性就有了证明。这类照片因此也是金字塔旅游史的档案——景观是被这样一步步「拍」成大众景点的。拍摄者入镜的照片在旅游史里是一种自我证明：摄影师站在顶端，等于告诉观者这里可以到达。这类照片与游客攀登的影像互为印证，共同把金字塔变成了大众景点。
+note: '一张 1900 年的纪实照片：摄影师 [Lewis Larsson] 在大金字塔顶部附近。记录出自 Matson 摄影集（G. Eric and Edith Matson Photograph Collection），美国国会图书馆藏，编号
+  matpc.01497，公有领域。
+
+
+  源站著录交代了画面：摄影师（源站著录为 Lewis Larsson）位于大金字塔顶端附近。这类「拍摄者入镜」的照片自带元叙事：不仅记录金字塔，还记录「拍摄金字塔」这件事本身。世纪之交的吉萨旅游里，登顶金字塔是冒险项目的顶点，摄影师的现身说法是最有说服力的广告。看这张照片先注意摄影师在金字塔上的位置，再想他与游客金字塔攀登叙事的互证关系。让摄影师本人入镜是当时通行的宣传手法：游客看到拍摄者站在顶端，攀登的可行性就有了证明。这类照片因此也是金字塔旅游史的档案——景观是被这样一步步「拍」成大众景点的。拍摄者入镜的照片在旅游史里是一种自我证明：摄影师站在顶端，等于告诉观者这里可以到达。这类照片与游客攀登的影像互为印证，共同把金字塔变成了大众景点。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Egyptian views; The pyramids of Gizeh.](https://photo20c.chenhua.net/photos/1900s/auto-c6c7641f-c9a9efb7.jpg)

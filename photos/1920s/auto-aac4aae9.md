@@ -37,21 +37,17 @@ license_snapshot:
   fetched_at: '2026-11-09T10:13:32'
   raw_license: Public domain
   credit: Matson Collection
-  description: 'Zionist colonies on Sharon. Ben Shemen, Kindergarten. Children at
-    play LOC matpc.15197 | Title: Zionist colonies on Sharon. Ben Shemen, Kindergarten.
-    Children at play Abstract/medium: G. Eric and Edith Matson Photograph Collection
-    Physical description: 1 negative : | Library of Congress Catalog: https://www.loc.gov/pictures/collection/matpc/item/mpc2010000696/PP
+  description: 'Zionist colonies on Sharon. Ben Shemen, Kindergarten. Children at play LOC matpc.15197 | Title:
+    Zionist colonies on Sharon. Ben Shemen, Kindergarten. Children at play Abstract/medium: G. Eric and Edith Matson
+    Photograph Collection Physical description: 1 negative : | Library of Congress Catalog: https://www.loc.gov/pictures/collection/matpc/item/mpc2010000696/PP
     Original url: https://hdl.loc.gov/loc.pnp/matpc.15197 | 1920'
   date_original: '1920'
-  source_ref: File:Zionist colonies on Sharon. Ben Shemen, Kindergarten. Children
-    at play LOC matpc.15197.jpg
-  file_or_record: File:Zionist colonies on Sharon. Ben Shemen, Kindergarten. Children
-    at play LOC matpc.15197.jpg
+  source_ref: File:Zionist colonies on Sharon. Ben Shemen, Kindergarten. Children at play LOC matpc.15197.jpg
+  file_or_record: File:Zionist colonies on Sharon. Ben Shemen, Kindergarten. Children at play LOC matpc.15197.jpg
 evidence:
   claim: 1920 《Zionist colonies on Sharon. Ben Shemen》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Zionist colonies on Sharon. Ben Shemen, Kindergarten. Children
-    at play LOC matpc.15197.jpg
+  catalog_id: File:Zionist colonies on Sharon. Ben Shemen, Kindergarten. Children at play LOC matpc.15197.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Zionist_colonies_on_Sharon._Ben_Shemen,_Kindergarten._Children_at_play_LOC_matpc.15197.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -75,14 +71,19 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 23f4a5996165ed47af329e425289e24413a8a0997859fc565015359e694f5c8e
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1920 年的纪实照片：沙龙平原（Sharon）犹太复国主义农业移民点 Ben Shemen 的幼儿园，儿童在其中玩耍。摄影出自 G. Eric 与 Edith Matson 夫妇的马特森摄影收藏（美国国会图书馆，编号 matpc.15197，底片规格为玻璃干版），经维基共享资源开放，公有领域。
-  
+note: '一张约 1920 年的纪实照片：沙龙平原（Sharon）犹太复国主义农业移民点 Ben Shemen 的幼儿园，儿童在其中玩耍。摄影出自 G. Eric 与 Edith Matson 夫妇的马特森摄影收藏（美国国会图书馆，编号
+  matpc.15197，底片规格为玻璃干版），经维基共享资源开放，公有领域。
+
+
   画面记录幼儿园的儿童游戏场景：孩子们在设施中玩耍，场地与设施构成背景；照片出版于美国国会图书馆的馆藏目录，是二十年代中东系统影像档案的组成部分。
-  
+
+
   马特森收藏是二十年代中东影像的重要档案，系统记录犹太社区在巴勒斯坦的建设场景；Ben Shemen 是早期农业移民社区，其幼儿园是移民社会再生产的组成部分——移民叙事的大词，最后都落在具体的院落与童年上。
-  
-  看这张照片先看孩子们的游戏与场地：游戏的日常性与移民事业的历史性在同一画面里叠加，照片的朴素，恰是档案的价值所在。
+
+
+  看这张照片先看孩子们的游戏与场地：游戏的日常性与移民事业的历史性在同一画面里叠加，照片的朴素，恰是档案的价值所在。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Zionist colonies on Sharon. Ben Shemen](https://photo20c.chenhua.net/photos/1920s/auto-aac4aae9-23f4a599.jpg)

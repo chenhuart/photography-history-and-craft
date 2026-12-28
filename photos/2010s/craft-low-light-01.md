@@ -26,7 +26,7 @@ page_url: https://commons.wikimedia.org/wiki/File:International_Space_Station_st
 page_url_basis: 文件页著录
 license: Public domain
 license_raw: null
-license_url: 
+license_url: null
 tier: L1
 rights_status: CC 授权
 commercial_ok: true
@@ -37,14 +37,15 @@ license_snapshot:
   fetched_at: '2026-12-10T21:55:10'
   raw_license: Public domain
   credit: NASA JSC Flickr account
-  description: Star trail composite image created by International Space Station Expedition 30 crew member Don Pettit using images ISS030E171842 through ISS030E171889. Expedition 30 and Expedition 31 Flight Engineer
+  description: Star trail composite image created by International Space Station Expedition 30 crew member Don Pettit
+    using images ISS030E171842 through ISS030E171889. Expedition 30 and Expedition 31 Flight Engineer
   date_original: '2012-04-05'
-  source_ref: 'File:International Space Station star trails - JSC2012E039800.jpg'
-  file_or_record: 'File:International Space Station star trails - JSC2012E039800.jpg'
+  source_ref: File:International Space Station star trails - JSC2012E039800.jpg
+  file_or_record: File:International Space Station star trails - JSC2012E039800.jpg
 evidence:
   claim: 2012 国际空间站星轨
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:International Space Station star trails - JSC2012E039800.jpg'
+  catalog_id: File:International Space Station star trails - JSC2012E039800.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:International_Space_Station_star_trails_-_JSC2012E039800.jpg
   checked_at: '2026-12-10'
   status: 已核对源站著录
@@ -60,12 +61,17 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/International_Space_Station_star_trails_-_JSC2012E039800.jpg/1920px-International_Space_Station_star_trails_-_JSC2012E039800.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/f2/International_Space_Station_star_trails_-_JSC2012E039800.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2012 年 4 月 5 日从国际空间站拍摄的星轨照片，NASA 唐·佩蒂特（Don Pettit）摄，公有领域；源站编号 JSC2012E039800 为 NASA 影像档案号。
+note: '一张 2012 年 4 月 5 日从国际空间站拍摄的星轨照片，NASA 唐·佩蒂特（Don Pettit）摄，公有领域；源站编号 JSC2012E039800 为 NASA 影像档案号。
+
   原注的定位是「暗光拍摄的极限案例」：从空间站拍摄的星轨——长时间曝光把恒星移动拉成弧线。暗光拍摄的三件套是三脚架、长时间曝光、低感光度；星轨是它的极端形态，长时曝光把星星的运行轨迹画成圆弧。空间站上的拍摄更特殊：连地球的光都盖不住星轨的暗部，还要与轨道环境的震动对抗。
+
   这张照片把「长时间曝光」从地面搬到了近地轨道。
+
   看这张星轨先找圆心：所有弧线绕着天极转——圆心的位置决定曝光时长与跟踪方式，星轨是地球自转的签名。
-  画面里星轨呈同心弧线展开，空间站结构一角入镜——轨道视角的星轨连地球反光的干扰都压得住，是暗光拍摄极限案例的最直接样本。
+
+  画面里星轨呈同心弧线展开，空间站结构一角入镜——轨道视角的星轨连地球反光的干扰都压得住，是暗光拍摄极限案例的最直接样本。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

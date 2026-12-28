@@ -37,9 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T11:30:56'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Retrato de Agustin Lizarraga | Portrait of Peruvian explorer and farmer
-    Agustín Lizárraga, official discoverer of Machu Picchu | El País | circa 1900
-    date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Retrato de Agustin Lizarraga | Portrait of Peruvian explorer and farmer Agustín Lizárraga, official
+    discoverer of Machu Picchu | El País | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1900'
   source_ref: File:Retrato de Agustin Lizarraga.jpg
   file_or_record: File:Retrato de Agustin Lizarraga.jpg
@@ -71,10 +70,13 @@ image_repo: 20century
 image_original_sha256: abd68892ac5ef92d2240d1d471b17c7d907fcb661332bb089c314b6dbb696b7d
 image_processing: long-edge-1600-q82
 topic_note: 人工按题名/画面复核校正
-note: |-
-  一张约 1900 年的纪实照片：秘鲁探险家、农夫 Agustín Lizárraga 的肖像。记录署名作者不详，经西班牙《国家报》（El País）刊出，维基共享资源开放，公有领域。
-  
-  源站著录交代了人物身份：Lizárraga 是秘鲁探险家与农夫，被称为马丘比丘的「官方发现者」——1911 年 Hiram Bingham 在 Lizárraga 带领当地居民前往之前已获知遗址所在。这张照片记录的是他的成年阶段形象。看这张照片先注意人物的姿态与服饰——1900 年代安第斯地区知识分子的肖像形制；再想他与马丘比丘的关系，那是秘鲁考古史里常被忽略的一环。Lizárraga 作为当地农夫向导，在 1911 年把 Bingham 一行带上山顶，却在秘鲁叙事里长期被边缘化。这张肖像让他的形象先于考古叙事留存下来，是秘鲁学界重新讲述发现史时常用的一张脸。安第斯地区的农夫肖像在世纪之交多由旅行摄影师拍摄，用于出版物与收藏。这张照片的刊出渠道是西班牙报纸，说明人物形象已经跨过大西洋进入伊比利亚媒体的视野。
+note: '一张约 1900 年的纪实照片：秘鲁探险家、农夫 Agustín Lizárraga 的肖像。记录署名作者不详，经西班牙《国家报》（El País）刊出，维基共享资源开放，公有领域。
+
+
+  源站著录交代了人物身份：Lizárraga 是秘鲁探险家与农夫，被称为马丘比丘的「官方发现者」——1911 年 Hiram Bingham 在 Lizárraga 带领当地居民前往之前已获知遗址所在。这张照片记录的是他的成年阶段形象。看这张照片先注意人物的姿态与服饰——1900
+  年代安第斯地区知识分子的肖像形制；再想他与马丘比丘的关系，那是秘鲁考古史里常被忽略的一环。Lizárraga 作为当地农夫向导，在 1911 年把 Bingham 一行带上山顶，却在秘鲁叙事里长期被边缘化。这张肖像让他的形象先于考古叙事留存下来，是秘鲁学界重新讲述发现史时常用的一张脸。安第斯地区的农夫肖像在世纪之交多由旅行摄影师拍摄，用于出版物与收藏。这张照片的刊出渠道是西班牙报纸，说明人物形象已经跨过大西洋进入伊比利亚媒体的视野。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Retrato de Agustin Lizarraga](https://photo20c.chenhua.net/photos/1900s/auto-b22c9ba0-abd68892.jpg)

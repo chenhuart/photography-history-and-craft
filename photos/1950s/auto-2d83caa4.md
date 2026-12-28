@@ -37,19 +37,15 @@ license_snapshot:
   fetched_at: '2026-11-09T11:45:11'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Jean Martinon Conducts in NHK Symphony Orchestra, Tokyo Oct. 13 1953
-    IMG 20190606 0018 | Jean Martinon Conducts in NHK Symphony Orchestra, Tokyo .
-    taken in Oct. 13 1953 | NHK交響楽団（編）『NHK交響楽団五十年史』1977年、口絵写真頁 | 1953-10-13
+  description: Jean Martinon Conducts in NHK Symphony Orchestra, Tokyo Oct. 13 1953 IMG 20190606 0018 | Jean Martinon
+    Conducts in NHK Symphony Orchestra, Tokyo . taken in Oct. 13 1953 | NHK交響楽団（編）『NHK交響楽団五十年史』1977年、口絵写真頁 | 1953-10-13
   date_original: '1953'
-  source_ref: File:Jean Martinon Conducts in NHK Symphony Orchestra, Tokyo Oct. 13
-    1953 IMG 20190606 0018.jpg
-  file_or_record: File:Jean Martinon Conducts in NHK Symphony Orchestra, Tokyo Oct.
-    13 1953 IMG 20190606 0018.jpg
+  source_ref: File:Jean Martinon Conducts in NHK Symphony Orchestra, Tokyo Oct. 13 1953 IMG 20190606 0018.jpg
+  file_or_record: File:Jean Martinon Conducts in NHK Symphony Orchestra, Tokyo Oct. 13 1953 IMG 20190606 0018.jpg
 evidence:
   claim: 1953 《Jean Martinon Conducts in NHK Symphony》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Jean Martinon Conducts in NHK Symphony Orchestra, Tokyo Oct. 13
-    1953 IMG 20190606 0018.jpg
+  catalog_id: File:Jean Martinon Conducts in NHK Symphony Orchestra, Tokyo Oct. 13 1953 IMG 20190606 0018.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Jean_Martinon_Conducts_in_NHK_Symphony_Orchestra,_Tokyo_Oct._13_1953_IMG_20190606_0018.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -73,12 +69,17 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 1a51f9bcd9aab1c4af56e0d2983ee9d7a78371e8dc51293a5dd98b45de35c7b2
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1953 年 10 月 13 日的东京纪实照片：法国指挥家让·马蒂农（Jean Martinon）指挥 NHK 交响乐团在东京演出。记录作者不详（源站未著录），影像出自 NHK 交响乐团编《NHK 交响乐团五十年史》（1977 年）的口绘写真页，经维基共享资源开放，公有领域。
-  
-  1953 年的东京正处于战后重建期，古典音乐演出是文化重建的重要组成：NHK 交响乐团（1926 年创立）是日本最早的交响乐团之一，马蒂农是当时国际知名的法国指挥家，他的来访演出属于战后日欧文化往来的早期记录——1953 年的东京，音乐厅里坐着刚走出重建年代的城市。这张照片由乐团史收录，属于机构档案的一部分。
-  
-  看这张照片先看舞台：指挥的姿态、乐团席位的排布——一场 1953 年的音乐会，就是战后东京文化生活的切片，指挥台上的背影就是焦点，1953 年的东京第一次这样近距离接触欧洲指挥。
+note: '一张 1953 年 10 月 13 日的东京纪实照片：法国指挥家让·马蒂农（Jean Martinon）指挥 NHK 交响乐团在东京演出。记录作者不详（源站未著录），影像出自 NHK 交响乐团编《NHK 交响乐团五十年史》（1977
+  年）的口绘写真页，经维基共享资源开放，公有领域。
+
+
+  1953 年的东京正处于战后重建期，古典音乐演出是文化重建的重要组成：NHK 交响乐团（1926 年创立）是日本最早的交响乐团之一，马蒂农是当时国际知名的法国指挥家，他的来访演出属于战后日欧文化往来的早期记录——1953
+  年的东京，音乐厅里坐着刚走出重建年代的城市。这张照片由乐团史收录，属于机构档案的一部分。
+
+
+  看这张照片先看舞台：指挥的姿态、乐团席位的排布——一场 1953 年的音乐会，就是战后东京文化生活的切片，指挥台上的背影就是焦点，1953 年的东京第一次这样近距离接触欧洲指挥。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Jean Martinon Conducts in NHK Symphony](https://photo20c.chenhua.net/photos/1950s/auto-2d83caa4-1a51f9bc.jpg)

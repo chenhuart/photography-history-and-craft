@@ -37,9 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-16T19:46:06'
   raw_license: Public domain
   credit: http://spaceflight.nasa.gov/gallery/images/gemini/gemini4/hires/s65-30548.jpg
-  description: 'S65-30548 (3-7 June 1965) --- Astronaut Edward H. White II , Gemini
-    IV pilot, is photographed onboard the Gemini-Titan 4 spacecraft during the four-day
-    Earth-orbital mission. Photo credit: NASA'
+  description: 'S65-30548 (3-7 June 1965) --- Astronaut Edward H. White II , Gemini IV pilot, is photographed onboard
+    the Gemini-Titan 4 spacecraft during the four-day Earth-orbital mission. Photo credit: NASA'
   date_original: between 3 June 1965 and 7 June 1965 date QS:P,+1965-06-00T00:00:00Z/10,P1319,+1965-06-03T00:00:00Z/11,P1326,+1965-06-07T00:00:00Z/11
   source_ref: File:Gemini 4 White aboard spacecraft.jpg
   file_or_record: File:Gemini 4 White aboard spacecraft.jpg
@@ -70,12 +69,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 9662fda805b3248c9515896cef89b8b01b67e47f0259e625f6f12d01ca18d380
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1965 年 6 月 3 日至 7 日的航天档案影像：双子星 4 号（Gemini IV）宇航员爱德华·H·怀特二世（Edward H. White II）在双子星-泰坦 4 号飞船舱内，四天地球轨道任务期间由同船指令长拍摄。影像编号 S65-30548，记录署名 NASA，经维基共享资源开放，公有领域。
-  
+note: '一张 1965 年 6 月 3 日至 7 日的航天档案影像：双子星 4 号（Gemini IV）宇航员爱德华·H·怀特二世（Edward H. White II）在双子星-泰坦 4 号飞船舱内，四天地球轨道任务期间由同船指令长拍摄。影像编号
+  S65-30548，记录署名 NASA，经维基共享资源开放，公有领域。
+
+
   双子星 4 号是美国首次四天轨道飞行，绕地 62 圈、总计 97 小时 56 分；怀特在任务中完成美国首次舱外活动（太空行走）。这张舱内肖像记录了宇航员在轨道上的状态：白色舱内服、狭窄的座舱——双子星飞船的座舱只能容纳两人并坐，任务期间的生活空间就是这么大。
-  
-  看这张影像先看舱内空间：宇航员在座舱中的位置、仪表与窗的排布——四天轨道飞行的一天，就在这个两平方米的座舱里；舱外就是真空，舱内是全部的生活；怀特的座舱位置与指令长相邻，四天任务里两人始终同舱。
+
+
+  看这张影像先看舱内空间：宇航员在座舱中的位置、仪表与窗的排布——四天轨道飞行的一天，就在这个两平方米的座舱里；舱外就是真空，舱内是全部的生活；怀特的座舱位置与指令长相邻，四天任务里两人始终同舱。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Gemini 4 White aboard spacecraft](https://photo20c.chenhua.net/photos/1960s/auto-0e94ec40-9662fda8.jpg)

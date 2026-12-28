@@ -37,14 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-08T21:59:07'
   raw_license: Public domain
   credit: Neil Armstrong
-  description: 'Aldrin Apollo 11 original | Short description : Astronaut Buzz Aldrin
-    on the moon Full description : Astronaut Buzz Aldrin , lunar module pilot , stands
-    on the surface of the moon near the leg of the lunar module, Eagle , during the
-    Apollo 11 moonwalk . Astronaut Neil Armstrong , mission commander , took this
-    photograph with a 70mm lunar surface camera. While Armstrong and Aldrin descended
-    in the lunar module to explore the Sea of Tranquility , astronaut Michael Collins
-    , command module pilot , remained in lunar orbit with the Command and Service
-    Module , Columbia . The picture features additi'
+  description: 'Aldrin Apollo 11 original | Short description : Astronaut Buzz Aldrin on the moon Full description
+    : Astronaut Buzz Aldrin , lunar module pilot , stands on the surface of the moon near the leg of the lunar module,
+    Eagle , during the Apollo 11 moonwalk . Astronaut Neil Armstrong , mission commander , took this photograph
+    with a 70mm lunar surface camera. While Armstrong and Aldrin descended in the lunar module to explore the Sea
+    of Tranquility , astronaut Michael Collins , command module pilot , remained in lunar orbit with the Command
+    and Service Module , Columbia . The picture features additi'
   date_original: '1969'
   source_ref: File:Aldrin Apollo 11 original.jpg
   file_or_record: File:Aldrin Apollo 11 original.jpg
@@ -75,12 +73,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 7ea66a1e0632c564bd1beb4733abe5ef26d70de0561d5fd000b8f7bb92e6bd38
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1969 年的航天影像：阿波罗 11 号登月舱「鹰」旁，宇航员巴兹·奥尔德林站在月面上——登月舱舱腿近旁，月壤一片灰白。记录署名尼尔·阿姆斯特朗（Neil Armstrong）：任务指令长用 70 毫米月球表面相机拍下这张照片，画面里是登月舱副驾驶员奥尔德林。影像经维基共享资源开放，公有领域。
-  
+note: '一张 1969 年的航天影像：阿波罗 11 号登月舱「鹰」旁，宇航员巴兹·奥尔德林站在月面上——登月舱舱腿近旁，月壤一片灰白。记录署名尼尔·阿姆斯特朗（Neil Armstrong）：任务指令长用 70 毫米月球表面相机拍下这张照片，画面里是登月舱副驾驶员奥尔德林。影像经维基共享资源开放，公有领域。
+
+
   1969 年 7 月 20 日，阿姆斯特朗与奥尔德林乘「鹰」着陆静海基地；阿姆斯特朗先踏上月面，随后奥尔德林下舱，两人在月面活动约两个半小时，采集样品并拍照。这张照片由指令长拍摄，是登月舱旁最经典的影像之一：舱腿、月面与宇航员的白色舱外服同框。
-  
-  看这张照片先找登月舱与人的比例：舱腿的高度、宇航员的位置——第一次登月的现场，就站在这张舱腿旁边——舱外服的白色与月壤的灰，是登月影像的标准色。
+
+
+  看这张照片先找登月舱与人的比例：舱腿的高度、宇航员的位置——第一次登月的现场，就站在这张舱腿旁边——舱外服的白色与月壤的灰，是登月影像的标准色。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Aldrin Apollo 11 original](https://photo20c.chenhua.net/photos/1960s/auto-6fb5ef3d-7ea66a1e.jpg)

@@ -32,14 +32,13 @@ commercial_ok: true
 usage_code: U1
 fetched_at: '2026-11-08T21:57:44'
 upstream: commons
-classification: heuristic（按检索词与题名推断，可校正）；region 由 regionfix v1.0 按整词词库校正；provenance
-  v1.0 补齐 rights
+classification: heuristic（按检索词与题名推断，可校正）；region 由 regionfix v1.0 按整词词库校正；provenance v1.0 补齐 rights
 license_snapshot:
   fetched_at: '2026-11-08T21:57:44'
   raw_license: Public domain
   credit: Anonymous Unknown author
-  description: Titanic coming out Southampton | Titanic leaving Southampton harbour
-    | https://www.flickr.com/photos/190842235@N02/50678670723/ | 1912-04-10
+  description: Titanic coming out Southampton | Titanic leaving Southampton harbour | https://www.flickr.com/photos/190842235@N02/50678670723/
+    | 1912-04-10
   date_original: '1912'
   source_ref: File:Titanic coming out Southampton.jpg
   file_or_record: File:Titanic coming out Southampton.jpg
@@ -70,8 +69,9 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 0c7187a03af155c02f7ee6ecfb67c9df3eff53eb72e9708a5052a70ba89c65da
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1912 年 4 月 10 日拍摄的纪实照片：「泰坦尼克号」驶离南安普敦港，记录这艘邮轮离开港口的时刻。作者不详，来源为维基共享资源，公有领域。这张照片与同批次的码头照片拍摄于同一天——五天后这艘船在首航中撞上冰山沉没，因此这批影像成为她离开英国前最后的记录之一。泰坦尼克系列照片因为灾难发生，在一战后被大量翻印传播，今天能在维基共享资源上自由使用。这类码头照片多为岸上拍摄者、送行人群或邻近船只记录，画面里常有缆绳、跳板与聚集的人群，属于当时新闻摄影的常见形态。看这张照片先找船首的方向与码头的位置关系——离开港口的角度暗示着航线；再看烟囱冒烟的方向，那往往也暗示着船的行动状态。
+note: 一张 1912 年 4 月 10 日拍摄的纪实照片：「泰坦尼克号」驶离南安普敦港，记录这艘邮轮离开港口的时刻。作者不详，来源为维基共享资源，公有领域。这张照片与同批次的码头照片拍摄于同一天——五天后这艘船在首航中撞上冰山沉没，因此这批影像成为她离开英国前最后的记录之一。泰坦尼克系列照片因为灾难发生，在一战后被大量翻印传播，今天能在维基共享资源上自由使用。这类码头照片多为岸上拍摄者、送行人群或邻近船只记录，画面里常有缆绳、跳板与聚集的人群，属于当时新闻摄影的常见形态。看这张照片先找船首的方向与码头的位置关系——离开港口的角度暗示着航线；再看烟囱冒烟的方向，那往往也暗示着船的行动状态。
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Titanic coming out Southampton](https://photo20c.chenhua.net/photos/1910s/auto-0d54bff2-0c7187a0.jpg)

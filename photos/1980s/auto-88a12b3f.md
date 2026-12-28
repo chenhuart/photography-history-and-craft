@@ -37,11 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-16T19:45:08'
   raw_license: Public domain
   credit: Great Images in NASA Description
-  description: On January 28, 1986, the Space Shuttle Challenger and her seven-member
-    crew were lost when a ruptured O-ring in the right Solid Rocket Booster caused
-    an explosion soon after launch. Search teams later retrieved pieces from the Atlantic
-    Ocean. The recovered airlock, which joined the payload bay to the crew module,
-    rests in storage with other debris from the Shuttle's final mission.
+  description: On January 28, 1986, the Space Shuttle Challenger and her seven-member crew were lost when a ruptured
+    O-ring in the right Solid Rocket Booster caused an explosion soon after launch. Search teams later retrieved
+    pieces from the Atlantic Ocean. The recovered airlock, which joined the payload bay to the crew module, rests
+    in storage with other debris from the Shuttle's final mission.
   date_original: after 28 January 1986 date QS:P,+1986-01-28T00:00:00Z/7,P1319,+1986-01-28T00:00:00Z/11
   source_ref: File:STS-51-L Debris (Airlock) - GPN-2004-00015.jpg
   file_or_record: File:STS-51-L Debris (Airlock) - GPN-2004-00015.jpg
@@ -72,11 +71,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 448ebe7fe94a0144253b8a2af1fcc492f5a70406dc4f05896dbcad1ee9013877
 image_processing: long-edge-1600-q82
-note: |-
-  一帧航天影像：挑战者号残骸中的气闸舱段，编号 GPN-2004-00015。源站著录写明：1986 年 1 月 28 日挑战者与七名乘组因右侧固体火箭助推器 O 型环失效而失事，搜救队 later 从大西洋打捞残骸；这个连接载荷舱与乘组舱的气闸舱段，与其他残骸一起被存放，供后续调查。
+note: '一帧航天影像：挑战者号残骸中的气闸舱段，编号 GPN-2004-00015。源站著录写明：1986 年 1 月 28 日挑战者与七名乘组因右侧固体火箭助推器 O 型环失效而失事，搜救队 later 从大西洋打捞残骸；这个连接载荷舱与乘组舱的气闸舱段，与其他残骸一起被存放，供后续调查。
+
   打捞与存放是事故调查的物理基础：残骸的每一块碎片都要被定位、编号、比对，重建解体序列。气闸舱是乘组进出载荷舱的通道，它的保存状态直接关系乘组舱体解体方式的判断——档案里这帧影像拍的不是灾难本身，而是灾难之后的「证物管理」。
+
   看这帧影像先找舱段的编号与变形：残骸不是遗物，是数据。
-  补充：画面中舱段变形与编号标记清晰，周边散落其他残骸；帧编号 GPN-2004-00015，出自 NASA 档案影像。
+
+  补充：画面中舱段变形与编号标记清晰，周边散落其他残骸；帧编号 GPN-2004-00015，出自 NASA 档案影像。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![STS-51-L Debris (Airlock) - GPN-2004-00015](https://photo20c.chenhua.net/photos/1980s/auto-88a12b3f-448ebe7f.jpg)

@@ -26,7 +26,7 @@ page_url: https://commons.wikimedia.org/wiki/File:Victor_Hugo_by_%C3%89tienne_Ca
 page_url_basis: 文件页著录
 license: Public domain
 license_raw: null
-license_url: 
+license_url: null
 tier: L1
 rights_status: CC 授权
 commercial_ok: true
@@ -37,14 +37,15 @@ license_snapshot:
   fetched_at: '2026-12-10T21:55:10'
   raw_license: Public domain
   credit: Bibliothèque nationale de France
-  description: Portrait photograph of Victor Hugo published in the widely distributed serial publication entitled Galerie contemporaine, littéraire, artistique . Issued in parts from 1876 to 1884 by the firm of Goup
+  description: Portrait photograph of Victor Hugo published in the widely distributed serial publication entitled
+    Galerie contemporaine, littéraire, artistique . Issued in parts from 1876 to 1884 by the firm of Goup
   date_original: 1876
-  source_ref: 'File:Victor Hugo by Étienne Carjat 1876 - full.jpg'
-  file_or_record: 'File:Victor Hugo by Étienne Carjat 1876 - full.jpg'
+  source_ref: File:Victor Hugo by Étienne Carjat 1876 - full.jpg
+  file_or_record: File:Victor Hugo by Étienne Carjat 1876 - full.jpg
 evidence:
   claim: 1876 雨果肖像（1876）
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:Victor Hugo by Étienne Carjat 1876 - full.jpg'
+  catalog_id: File:Victor Hugo by Étienne Carjat 1876 - full.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg
   checked_at: '2026-12-10'
   status: 已核对源站著录
@@ -60,10 +61,12 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg/1920px-Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/e6/Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张法国摄影师艾蒂安·卡尔雅 1876 年为维克多·雨果拍摄的肖像照片：记录来源维基共享资源，公有领域。画面中雨果以标志性的长发与须髯入镜——晚年雨果的形象早已凝固成国民记忆，卡尔雅这次拍摄是巴黎文坛的一次标准「造像」。照片呈现银盐照片的棕调气质，说明「单色调」本身就是调色选择而非物理必然：银盐影像可以在定影前后经金、铬、硒等药液处理，把银影转成棕、蓝、黑等色调，影调与耐久性同时改变。分离调色则更进一步：暗部与亮部用不同色调——暗部偏冷、亮部偏暖，或反过来。棕调是银盐照片的经典气质：卡尔雅为雨果拍的肖像与卡弗肖像的棕调修复版，都在说同一件事——色调是情绪，不是装饰。
-  
-  这张肖像先看色调：棕调如何让雨果的白发与背景融成一体；再看边缘——影调的柔和过渡是调色的另一重功劳。
+note: '一张法国摄影师艾蒂安·卡尔雅 1876 年为维克多·雨果拍摄的肖像照片：记录来源维基共享资源，公有领域。画面中雨果以标志性的长发与须髯入镜——晚年雨果的形象早已凝固成国民记忆，卡尔雅这次拍摄是巴黎文坛的一次标准「造像」。照片呈现银盐照片的棕调气质，说明「单色调」本身就是调色选择而非物理必然：银盐影像可以在定影前后经金、铬、硒等药液处理，把银影转成棕、蓝、黑等色调，影调与耐久性同时改变。分离调色则更进一步：暗部与亮部用不同色调——暗部偏冷、亮部偏暖，或反过来。棕调是银盐照片的经典气质：卡尔雅为雨果拍的肖像与卡弗肖像的棕调修复版，都在说同一件事——色调是情绪，不是装饰。
+
+
+  这张肖像先看色调：棕调如何让雨果的白发与背景融成一体；再看边缘——影调的柔和过渡是调色的另一重功劳。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

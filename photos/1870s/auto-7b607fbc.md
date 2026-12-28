@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-08T22:12:22'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Constitucion train station 1900 | The Constitución train station platforms.
-    | Archivo General de la Nación | 1870
+  description: Constitucion train station 1900 | The Constitución train station platforms. | Archivo General de
+    la Nación | 1870
   date_original: '1870'
   source_ref: File:Constitucion train station 1900.jpg
   file_or_record: File:Constitucion train station 1900.jpg
@@ -69,12 +69,16 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 6db6817771395f66db5148b56a97ec92ae1a3093c96dedfb4aa11b7a9ca708a4
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1870 年的影像：宪法站（Constitución）火车站的站台。作者不详（源站未著录），影像出自阿根廷国家总档案馆（Archivo General de la Nación），经维基共享资源开放，公有领域。
-  
-  源站著录写明：画面为宪法站站台，年代 1870 年。宪法站是拉丁美洲最早的铁路之一——1860 年代布宜诺斯艾利斯省修筑的铁路通向南部的宪法镇，是阿根廷铁路化的起点之一，把南部的农产品与港口连在一起；火车站台照片因此既是交通记录，也是现代化叙事的图像：铁轨、站台与候车的人，构成 1870 年代拉美的「现代」图景——铁路是那个时代最快的现代性，也是国家整合的工具；站台照片的价值，正在于保存这种整合的现场。
-  
-  看这张照片先找站台的构造：雨棚、座椅与轨道的排列；再看有没有火车进站——站台照片的价值，正在于保存「等待出发」的那个瞬间。
+note: '一张 1870 年的影像：宪法站（Constitución）火车站的站台。作者不详（源站未著录），影像出自阿根廷国家总档案馆（Archivo General de la Nación），经维基共享资源开放，公有领域。
+
+
+  源站著录写明：画面为宪法站站台，年代 1870 年。宪法站是拉丁美洲最早的铁路之一——1860 年代布宜诺斯艾利斯省修筑的铁路通向南部的宪法镇，是阿根廷铁路化的起点之一，把南部的农产品与港口连在一起；火车站台照片因此既是交通记录，也是现代化叙事的图像：铁轨、站台与候车的人，构成
+  1870 年代拉美的「现代」图景——铁路是那个时代最快的现代性，也是国家整合的工具；站台照片的价值，正在于保存这种整合的现场。
+
+
+  看这张照片先找站台的构造：雨棚、座椅与轨道的排列；再看有没有火车进站——站台照片的价值，正在于保存「等待出发」的那个瞬间。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Constitucion train station 1900](https://photo19c.chenhua.net/photos/1870s/auto-7b607fbc-6db68177.jpg)

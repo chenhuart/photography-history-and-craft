@@ -4,8 +4,8 @@ collection: photos
 content_type: postcard
 type_evidence: 源站描述/题名：明信片或照相印刷
 review_status: clean
-title: "1965 - W T Grant - Parkway Shopping Center - Allentown PA"
-title_original: "1965 - W T Grant - Parkway Shopping Ce"
+title: 1965 - W T Grant - Parkway Shopping Center - Allentown PA
+title_original: 1965 - W T Grant - Parkway Shopping Ce
 title_note: 按源站题名补全
 year: 1965
 date_label: '1965'
@@ -39,8 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T09:24:27'
   raw_license: Public domain
   credit: unknown postcard printer
-  description: 1965 - W T Grant - Parkway Shopping Center - Allentown PA | W T Grant
-    - Parkway Shopping Center | unknown postcard printer | 1965
+  description: 1965 - W T Grant - Parkway Shopping Center - Allentown PA | W T Grant - Parkway Shopping Center |
+    unknown postcard printer | 1965
   date_original: '1965'
   source_ref: File:1965 - W T Grant - Parkway Shopping Center - Allentown PA.jpg
   file_or_record: File:1965 - W T Grant - Parkway Shopping Center - Allentown PA.jpg
@@ -71,12 +71,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 7d31413196d0047d774ed207e60e6ee5e2258b6323f37ee42db6ca89f4234065
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1965 年的明信片：宾夕法尼亚州阿伦敦（Allentown）帕克威购物中心的 W T Grant 百货店。记录作者不详（源站未著录），明信片印刷厂不详（unknown postcard printer），影像经维基共享资源开放，公有领域。
-  
+note: '一张 1965 年的明信片：宾夕法尼亚州阿伦敦（Allentown）帕克威购物中心的 W T Grant 百货店。记录作者不详（源站未著录），明信片印刷厂不详（unknown postcard printer），影像经维基共享资源开放，公有领域。
+
+
   1960 年代的美国，购物中心（shopping center）与连锁百货是郊区商业的标志：W T Grant 是美国南部的连锁五美分与百货店，入驻购物中心代表战后美国郊区消费的形态；明信片把商店外观印成纪念品，属于地方商业景观的记录，印刷厂不详。
-  
-  看这张明信片先看店面：招牌、入口与停车场的布局——一家 1965 年的购物中心百货店，就是美国郊区商业史的图卡；汽车时代把商店从街市搬到了停车场旁，购物中心即郊区生活的中心，1965 年的明信片记录了这个转变，汽车与商店互相塑造，停车场的规模决定商店的规模，郊区商业的几何学如此。
+
+
+  看这张明信片先看店面：招牌、入口与停车场的布局——一家 1965 年的购物中心百货店，就是美国郊区商业史的图卡；汽车时代把商店从街市搬到了停车场旁，购物中心即郊区生活的中心，1965 年的明信片记录了这个转变，汽车与商店互相塑造，停车场的规模决定商店的规模，郊区商业的几何学如此。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![1965 - W T Grant - Parkway Shopping Ce](https://photo20c.chenhua.net/photos/1960s/auto-bb20fcc5-7d314131.jpg)

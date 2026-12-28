@@ -37,11 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T09:36:51'
   raw_license: Public domain
   credit: Bain News Service, publisher
-  description: 'Delbruck, Dernburg, Zeppelin, Colemann LCCN2014697788 | Title: Delbruck,
-    Dernburg, Zeppelin, Colemann Abstract/medium: 1 negative : glass ; 5 x 7 in. or
-    smaller. | Library of Congress Catalog: https://lccn.loc.gov/2014697788 Image
-    download: https://cdn.loc.gov/service/pnp/ggbain/17500/17526v.jpg Original url:
-    https://www.loc.gov/pictures/item/2014697788/ | 1910'
+  description: 'Delbruck, Dernburg, Zeppelin, Colemann LCCN2014697788 | Title: Delbruck, Dernburg, Zeppelin, Colemann
+    Abstract/medium: 1 negative : glass ; 5 x 7 in. or smaller. | Library of Congress Catalog: https://lccn.loc.gov/2014697788
+    Image download: https://cdn.loc.gov/service/pnp/ggbain/17500/17526v.jpg Original url: https://www.loc.gov/pictures/item/2014697788/
+    | 1910'
   date_original: '1910'
   source_ref: File:Delbruck, Dernburg, Zeppelin, Colemann LCCN2014697788.jpg
   file_or_record: File:Delbruck, Dernburg, Zeppelin, Colemann LCCN2014697788.jpg
@@ -72,12 +71,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 4bbf68d80fdd6dff746b2ad261f7e82cd3284fedf3da0e80990dda30c6582e75
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1910 年的新闻照片：Delbruck、Dernburg、Zeppelin 与 Colemann 四人合影。记录署名 Bain News Service，藏美国国会图书馆，玻璃底片 5×7 英寸，公有领域。
-  
+note: '一张约 1910 年的新闻照片：Delbruck、Dernburg、Zeppelin 与 Colemann 四人合影。记录署名 Bain News Service，藏美国国会图书馆，玻璃底片 5×7 英寸，公有领域。
+
+
   四人组合指向 1910 年前后德国与航空、殖民事务相关的公共人物网络——齐柏林的名字出现在合影题名中，说明照片与飞艇事业或相关外交场合有关；贝因图片社为美国报纸供应国际人物照片，这类合影是国际新闻的图像注脚：读者认识新闻人物，靠的就是这类脸孔照片。
-  
-  来源为美国国会图书馆贝因新闻社收藏，公有领域。看这张照片先注意四人的站位与服饰：正式的合影排布说明这是有组织的场合拍摄，而非偶遇留影——合影的功能是宣告关系，照片里每个人的位置都在说他们各自的重量；留意背景的布置，那是场合性质的提示。
+
+
+  来源为美国国会图书馆贝因新闻社收藏，公有领域。看这张照片先注意四人的站位与服饰：正式的合影排布说明这是有组织的场合拍摄，而非偶遇留影——合影的功能是宣告关系，照片里每个人的位置都在说他们各自的重量；留意背景的布置，那是场合性质的提示。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Delbruck, Dernburg, Zeppelin, Colemann](https://photo20c.chenhua.net/photos/1910s/auto-ceca49eb-4bbf68d8.jpg)

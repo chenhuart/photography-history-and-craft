@@ -32,8 +32,7 @@ commercial_ok: true
 usage_code: U1
 fetched_at: '2026-11-08T21:48:52'
 upstream: commons
-classification: heuristic（按检索词与题名推断，可校正）；region 由 regionfix v1.0 按整词词库校正；provenance
-  v1.0 补齐 rights
+classification: heuristic（按检索词与题名推断，可校正）；region 由 regionfix v1.0 按整词词库校正；provenance v1.0 补齐 rights
 license_snapshot:
   fetched_at: '2026-11-08T21:48:52'
   raw_license: Public domain
@@ -70,14 +69,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 287c001f506bfb5cb436b04dc32686dc0b51ed5acfcc7bc5dc6ba0b48b1ff861
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1900 年的纪实照片：印度加尔各答（Calcutta）的马车电车。记录作者不详，来源维基共享资源，公有领域；源站著录只标注了画面主题与一处回顾加尔各答电车历史的网页链接。
-  
+note: '一张约 1900 年的纪实照片：印度加尔各答（Calcutta）的马车电车。记录作者不详，来源维基共享资源，公有领域；源站著录只标注了画面主题与一处回顾加尔各答电车历史的网页链接。
+
+
   马车电车是电气化之前城市公共交通的形态：车厢由马力沿轨道牵引，沿固定路线运行，是 19 世纪中后期各大城市交通的起步方式。加尔各答作为英属印度的重要港口与行政中心，在世纪之交已有这类有轨交通；这张照片记录的是它被电气电车取代之前的阶段——源站引用的网页正是讲电车遗产的告别史。看这张照片先看车厢与马匹的组合：动力在画面前端，轨道在脚下延伸——城市交通的第一代形态。
-  
+
+
   1900 年前后的加尔各答是南亚最大的城市之一，电车、马车与街道人群构成殖民时期港口城市的日常图景。这张照片公有领域开放，可自由使用。
-  
-  看这张照片先找马与车厢的连接处——那是整张图的技术核心；再数轨道两侧的行人：城市交通的诞生总是先改变街道，再改变城市。
+
+
+  看这张照片先找马与车厢的连接处——那是整张图的技术核心；再数轨道两侧的行人：城市交通的诞生总是先改变街道，再改变城市。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Horse tram calcutta](https://photo20c.chenhua.net/photos/1900s/auto-d327d0da-287c001f.jpg)

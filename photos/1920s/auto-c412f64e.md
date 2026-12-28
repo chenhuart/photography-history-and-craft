@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Damascus and environs. Damascus. The main boulevard LOC matpc.00228"
-title_original: "Damascus and environs. Damascus. The m"
+title: Damascus and environs. Damascus. The main boulevard LOC matpc.00228
+title_original: Damascus and environs. Damascus. The m
 title_note: 按源站题名补全
 year: 1920
 date_label: '1920'
@@ -39,10 +39,9 @@ license_snapshot:
   fetched_at: '2026-11-09T12:23:22'
   raw_license: Public domain
   credit: Matson Collection
-  description: 'Damascus and environs. Damascus. The main boulevard LOC matpc.00228
-    | Title: Damascus and environs. Damascus. The main boulevard Abstract/medium:
-    G. Eric and Edith Matson Photograph Collection Physical description: 1 negative
-    : | Library of Congress Catalog: https://www.loc.gov/pictures/collection/matpc/item/mpc2004000392/PP
+  description: 'Damascus and environs. Damascus. The main boulevard LOC matpc.00228 | Title: Damascus and environs.
+    Damascus. The main boulevard Abstract/medium: G. Eric and Edith Matson Photograph Collection Physical description:
+    1 negative : | Library of Congress Catalog: https://www.loc.gov/pictures/collection/matpc/item/mpc2004000392/PP
     Original url: http://hdl.loc.gov/loc.pnp/matpc.00228 | 1920'
   date_original: '1920'
   source_ref: File:Damascus and environs. Damascus. The main boulevard LOC matpc.00228.jpg
@@ -74,14 +73,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 2a859ec845cf8ca20884fbfb4a737c624df4b441d59edd91fa73570b2d35c360
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1920 年的纪实照片：大马士革主干道（The main boulevard）。出自 G. Eric 与 Edith Matson 的马特森摄影收藏（美国国会图书馆，编号 matpc.00228，底片规格为玻璃干版），经维基共享资源开放，公有领域。
-  
+note: '一张约 1920 年的纪实照片：大马士革主干道（The main boulevard）。出自 G. Eric 与 Edith Matson 的马特森摄影收藏（美国国会图书馆，编号 matpc.00228，底片规格为玻璃干版），经维基共享资源开放，公有领域。
+
+
   画面是街道景观：宽阔的主干道、沿街立面与行道树构成主体；马特森收藏以系统街景著称，这张照片是其中关于大马士革的少数记录之一，方位与题材都有明确的档案标签。
-  
+
+
   马特森夫妇在二十年代系统拍摄中东与地中海世界，这批照片是当时城市影像的重要档案；1920 年正值法国对叙利亚托管初期，大马士革的街道改造与日常生活并存，镜头记录下一座古城的现代切面。
-  
-  看这张照片先看沿街立面与行道树——一条主干道的宽度与绿化，记录着托管初期城市的改造力度；照片里的街道，是城市权力最可读的界面。
+
+
+  看这张照片先看沿街立面与行道树——一条主干道的宽度与绿化，记录着托管初期城市的改造力度；照片里的街道，是城市权力最可读的界面。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Damascus and environs. Damascus. The m](https://photo20c.chenhua.net/photos/1920s/auto-c412f64e-2a859ec8.jpg)

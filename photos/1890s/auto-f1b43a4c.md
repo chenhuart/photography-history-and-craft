@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Impressions of London (1890), by Anders Zorn"
-title_original: "Impressions of London (1890), by Ander"
+title: Impressions of London (1890), by Anders Zorn
+title_original: Impressions of London (1890), by Ander
 title_note: 按源站题名补全
 year: 1890
 date_label: '1890'
@@ -39,10 +39,9 @@ license_snapshot:
   fetched_at: '2026-11-08T22:11:29'
   raw_license: Public domain
   credit: Anders Zorn
-  description: 'French: Impressions de Londres Impressions of London title QS:P1476,fr:"Impressions
-    de Londres" label QS:Lfr,"Impressions de Londres" label QS:Len,"Impressions of
-    London" | Impressions of London (1890), by Anders Zorn | www.ttela.se | 1890 date
-    QS:P571,+1890-00-00T00:00:00Z/9'
+  description: 'French: Impressions de Londres Impressions of London title QS:P1476,fr:"Impressions de Londres"
+    label QS:Lfr,"Impressions de Londres" label QS:Len,"Impressions of London" | Impressions of London (1890), by
+    Anders Zorn | www.ttela.se | 1890 date QS:P571,+1890-00-00T00:00:00Z/9'
   date_original: '1890'
   source_ref: File:Impressions of London (1890), by Anders Zorn.jpg
   file_or_record: File:Impressions of London (1890), by Anders Zorn.jpg
@@ -73,12 +72,16 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 3b14e10a0d1cb80d688116df0e722e3db049e503931bc31d5c40c3cb76419df7
 image_processing: long-edge-1600-q82
-note: |-
-  一组约 1890 年的影像：「Impressions of London」——伦敦印象，记录署名为瑞典画家、版画家安德斯·佐恩（Anders Zorn），经维基共享资源开放，公有领域。源站著录同时给出法文题名「Impressions de Londres」。
-  
+note: '一组约 1890 年的影像：「Impressions of London」——伦敦印象，记录署名为瑞典画家、版画家安德斯·佐恩（Anders Zorn），经维基共享资源开放，公有领域。源站著录同时给出法文题名「Impressions
+  de Londres」。
+
+
   需要说明：记录将其归入纪实照片类，但佐恩的身份是画家与铜版画家，这批题名「伦敦印象」的作品更可能出自他的铜版画或相关印刷品，而非摄影底片——世纪末「印象」一词也常用于组画：一套作品以若干幅画面对同一座城市做印象式的记录。伦敦在世纪末是欧洲最大的城市之一，泰晤士河、码头、街头与雾都是版画题材的常客。
-  
-  看这组图像先分清「画」与「摄」：刀线与墨色是版画的笔触，摄影的灰阶不是——同一座伦敦，两种媒介各留了一份印象，照片与版画在世纪末本是并行的记录方式。 ——对佐恩而言，伦敦不是风景明信片，而是光与水的素材库；版画里的码头与河面，带着画家对工业城市的第一印象。
+
+
+  看这组图像先分清「画」与「摄」：刀线与墨色是版画的笔触，摄影的灰阶不是——同一座伦敦，两种媒介各留了一份印象，照片与版画在世纪末本是并行的记录方式。 ——对佐恩而言，伦敦不是风景明信片，而是光与水的素材库；版画里的码头与河面，带着画家对工业城市的第一印象。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Impressions of London (1890), by Ander](https://photo19c.chenhua.net/photos/1890s/auto-f1b43a4c-3b14e10a.jpg)

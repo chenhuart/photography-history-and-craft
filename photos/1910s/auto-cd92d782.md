@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Eerste Wereldoorlog Luchtoorlog Een Franse zeppelin, Frans luchtschip wordt door een Duits, SFA022802327"
-title_original: "Eerste Wereldoorlog Luchtoorlog Een Fr"
+title: Eerste Wereldoorlog Luchtoorlog Een Franse zeppelin, Frans luchtschip wordt door een Duits, SFA022802327
+title_original: Eerste Wereldoorlog Luchtoorlog Een Fr
 title_note: 按源站题名补全
 year: 1915
 date_label: '1915'
@@ -39,20 +39,17 @@ license_snapshot:
   fetched_at: '2026-11-09T12:09:05'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Eerste Wereldoorlog Luchtoorlog Een Franse zeppelin, Frans luchtschip
-    wordt door een Duits, SFA022802327 | First World War, aerial war. A French zeppelin/airship
-    under attack from a German plane. 1915. | https://beeldbank.spaarnestadphoto.com/search.pp?flush=1&multikeyword=SFA022802327&searchtype=0#ctr-thumbnails
+  description: Eerste Wereldoorlog Luchtoorlog Een Franse zeppelin, Frans luchtschip wordt door een Duits, SFA022802327
+    | First World War, aerial war. A French zeppelin/airship under attack from a German plane. 1915. | https://beeldbank.spaarnestadphoto.com/search.pp?flush=1&multikeyword=SFA022802327&searchtype=0#ctr-thumbnails
     | 1915
   date_original: '1915'
-  source_ref: File:Eerste Wereldoorlog Luchtoorlog Een Franse zeppelin, Frans luchtschip
-    wordt door een Duits, SFA022802327.jpg
-  file_or_record: File:Eerste Wereldoorlog Luchtoorlog Een Franse zeppelin, Frans
-    luchtschip wordt door een Duits, SFA022802327.jpg
+  source_ref: File:Eerste Wereldoorlog Luchtoorlog Een Franse zeppelin, Frans luchtschip wordt door een Duits, SFA022802327.jpg
+  file_or_record: File:Eerste Wereldoorlog Luchtoorlog Een Franse zeppelin, Frans luchtschip wordt door een Duits,
+    SFA022802327.jpg
 evidence:
   claim: 1915 《Eerste Wereldoorlog Luchtoorlog Een Fr》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Eerste Wereldoorlog Luchtoorlog Een Franse zeppelin, Frans luchtschip
-    wordt door een Duits, SFA022802327.jpg
+  catalog_id: File:Eerste Wereldoorlog Luchtoorlog Een Franse zeppelin, Frans luchtschip wordt door een Duits, SFA022802327.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Eerste_Wereldoorlog_Luchtoorlog_Een_Franse_zeppelin,_Frans_luchtschip_wordt_door_een_Duits,_SFA022802327.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -77,12 +74,15 @@ image_repo: 20century
 image_original_sha256: a7d03b225a35744f1031c50727ec8a2dfff2c5f4fed1cb5e26524daa8d8113f1
 image_processing: long-edge-1600-q82
 topic_note: 人工按题名/画面复核校正
-note: |-
-  一张约 1915 年的照片：第一次世界大战空战——一艘法国齐柏林飞艇遭德国飞机攻击。记录未署作者，出自荷兰 Spaarnestad 图片社收藏（编号 SFA022802327），经维基共享资源开放，公有领域。
-  
+note: '一张约 1915 年的照片：第一次世界大战空战——一艘法国齐柏林飞艇遭德国飞机攻击。记录未署作者，出自荷兰 Spaarnestad 图片社收藏（编号 SFA022802327），经维基共享资源开放，公有领域。
+
+
   1915 年，飞艇与飞机同属交战双方的空中力量：飞艇用于侦察与轰炸，战斗机开始承担拦截任务；这张照片记录了法国飞艇被德国飞机攻击的瞬间，是早期空战影像的稀有类型——空中追逐在 1915 年还只是传说，照片让它有了图像证据。源站著录以荷兰语标注为『空战』主题。
-  
-  来源为荷兰 Spaarnestad 图片收藏，公有领域。看这张照片先注意两机的高度差与姿态：飞机在飞艇附近的机动位置，说明拍摄发生在交战中或战后很近的距离——这类影像的诞生本身就需要运气，因为拍摄者也可能在攻击之下；画面里的烟迹或弹着点是判断交战状态的线索。
+
+
+  来源为荷兰 Spaarnestad 图片收藏，公有领域。看这张照片先注意两机的高度差与姿态：飞机在飞艇附近的机动位置，说明拍摄发生在交战中或战后很近的距离——这类影像的诞生本身就需要运气，因为拍摄者也可能在攻击之下；画面里的烟迹或弹着点是判断交战状态的线索。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Eerste Wereldoorlog Luchtoorlog Een Fr](https://photo20c.chenhua.net/photos/1910s/auto-cd92d782-a7d03b22.jpg)

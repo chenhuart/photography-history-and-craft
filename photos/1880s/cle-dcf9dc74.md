@@ -4,8 +4,9 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser, Neemuch (recto, left); Indian Lady 250 BC (verso, right)"
-title_original: "Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser, Ne"
+title: Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser, Neemuch (recto, left); Indian Lady 250
+  BC (verso, right)
+title_original: Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser, Ne
 title_note: 按源站题名补全
 year: 1882
 date_label: c. 1882–87
@@ -40,8 +41,7 @@ license_snapshot:
   raw_license: CC0
   asserted_by: 克利夫兰艺术博物馆
 evidence:
-  claim: c. 1882–87，Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser,
-    Ne。
+  claim: c. 1882–87，Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser, Ne。
   basis: 馆方开放数据著录（CC0）
   catalog_id: 2023.121.4
   reference_url: https://www.clevelandart.org/art/2023.121.4
@@ -67,12 +67,17 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: da66ed89f0d842b492c870cc51a05c62ab1c0e79135c509480cf869beee28c3f
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1882 至 87 年拍于南亚的照片，出自 albumen（蛋白印相）册页，一张相纸分左右两幅：右侧是纳穆奇（Neemuch）的教堂内景，左侧是纳穆奇福尔瓦瑟医生（Dr. Falwasser）之墓。记录署名拉贾·丁·达亚尔（Raja Deen Dayal，1844–1905），现藏克利夫兰艺术博物馆，编号 2023.121.4，以 CC0 开放；源站未附著录，画面内容以题名为据。
-  
-  达亚尔是 19 世纪后半叶英属印度最多产的本土摄影师，海得拉巴宫廷出身，作品以蛋白印相册页成系列流布各地博物馆。此类册页常一纸多幅，以手写或印刷题名逐一标注，既是摄影也是殖民地的「图像档案」。印度中部的纳穆奇在 19 世纪属中央印度厅（Central Provinces）辖境，教堂与墓葬多为欧洲侨民遗存——画面记录的正是一处侨民社群的信仰与纪念空间。
-  
-  看这张照片先看分幅线：同一张纸上的两个场景各自题名、各自构图，说明它从册页中裁出；再看教堂内景的光源来自何处——那是判断拍摄时间与技术条件的线索。
+note: '一张约 1882 至 87 年拍于南亚的照片，出自 albumen（蛋白印相）册页，一张相纸分左右两幅：右侧是纳穆奇（Neemuch）的教堂内景，左侧是纳穆奇福尔瓦瑟医生（Dr. Falwasser）之墓。记录署名拉贾·丁·达亚尔（Raja
+  Deen Dayal，1844–1905），现藏克利夫兰艺术博物馆，编号 2023.121.4，以 CC0 开放；源站未附著录，画面内容以题名为据。
+
+
+  达亚尔是 19 世纪后半叶英属印度最多产的本土摄影师，海得拉巴宫廷出身，作品以蛋白印相册页成系列流布各地博物馆。此类册页常一纸多幅，以手写或印刷题名逐一标注，既是摄影也是殖民地的「图像档案」。印度中部的纳穆奇在 19 世纪属中央印度厅（Central
+  Provinces）辖境，教堂与墓葬多为欧洲侨民遗存——画面记录的正是一处侨民社群的信仰与纪念空间。
+
+
+  看这张照片先看分幅线：同一张纸上的两个场景各自题名、各自构图，说明它从册页中裁出；再看教堂内景的光源来自何处——那是判断拍摄时间与技术条件的线索。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser, Ne](https://photo19c.chenhua.net/photos/1880s/cle-dcf9dc74-da66ed89.jpg)

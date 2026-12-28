@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "StateLibQld 1 54740 Family portrait, 1900-1910"
-title_original: "StateLibQld 1 54740 Family portrait, 1"
+title: StateLibQld 1 54740 Family portrait, 1900-1910
+title_original: StateLibQld 1 54740 Family portrait, 1
 title_note: 按源站题名补全
 year: 1900
 date_label: '1900'
@@ -39,10 +39,9 @@ license_snapshot:
   fetched_at: '2026-11-09T09:59:34'
   raw_license: Public domain
   credit: Item is held by John Oxley Library, State Library of Queensland.
-  description: StateLibQld 1 54740 Family portrait, 1900-1910 | Family portrait, 1900-1910
-    A husband and wife photographed with their three young children, ca. 1900-1910.
-    All three children are wearing berets. | Item is held by John Oxley Library, State
-    Library of Queensland. | between 1900 and 1910 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1900-00-00T00:00:00Z/9,P1326,+1910-00-00T00:00:00Z/9
+  description: StateLibQld 1 54740 Family portrait, 1900-1910 | Family portrait, 1900-1910 A husband and wife photographed
+    with their three young children, ca. 1900-1910. All three children are wearing berets. | Item is held by John
+    Oxley Library, State Library of Queensland. | between 1900 and 1910 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1900-00-00T00:00:00Z/9,P1326,+1910-00-00T00:00:00Z/9
   date_original: '1900'
   source_ref: File:StateLibQld 1 54740 Family portrait, 1900-1910.jpg
   file_or_record: File:StateLibQld 1 54740 Family portrait, 1900-1910.jpg
@@ -73,14 +72,19 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 676661252dd9d945962b4df97a4fb71a447481086d0c664e513d6104a7792ef6
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1900 至 1910 年代的家庭肖像：一对夫妇与三个幼年的孩子合影，三个孩子都戴着贝雷帽，出自澳大利亚昆士兰州立图书馆（State Library of Queensland）John Oxley Library 收藏，编号 StateLibQld 1 54740，经维基共享资源开放，公有领域。源站著录只给出人物关系与服饰特征，拍摄地点与作者不详。
-  
+note: '一张约 1900 至 1910 年代的家庭肖像：一对夫妇与三个幼年的孩子合影，三个孩子都戴着贝雷帽，出自澳大利亚昆士兰州立图书馆（State Library of Queensland）John Oxley Library
+  收藏，编号 StateLibQld 1 54740，经维基共享资源开放，公有领域。源站著录只给出人物关系与服饰特征，拍摄地点与作者不详。
+
+
   家庭肖像是摄影史上最普遍的题材，世纪之交的普通家庭合影已经普及：夫妇居中、孩子排开的构图是当时的标准形式。三个孩子都戴贝雷帽这一细节出自源站著录，提示了服装的统一性——可能是外出场合的正式装扮，也可能是家庭刻意的整齐安排。昆士兰州立图书馆的收藏使其成为澳大利亚家庭影像史的重要材料，这类照片多来自家庭相册的捐赠或出版记录。
-  
+
+
   公有领域意味着可自由复制与引用。
-  
-  看这张照片先找夫妇与三个孩子的排位，再看三顶同样的贝雷帽——家庭肖像的细节里，藏着照片之外的家庭故事。
+
+
+  看这张照片先找夫妇与三个孩子的排位，再看三顶同样的贝雷帽——家庭肖像的细节里，藏着照片之外的家庭故事。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![StateLibQld 1 54740 Family portrait, 1](https://photo20c.chenhua.net/photos/1900s/auto-8f1ee03d-67666125.jpg)

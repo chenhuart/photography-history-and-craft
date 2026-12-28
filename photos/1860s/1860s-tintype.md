@@ -40,13 +40,11 @@ license_snapshot:
   description: null
   date_original: null
   source_ref: NMAAHC-2008_9_34
-  file_or_record: Tintype of Andy Wilson, a "contraband" servant during the Civil
-    War, 1860s
+  file_or_record: Tintype of Andy Wilson, a "contraband" servant during the Civil War, 1860s
 evidence:
   claim: 1860 年代锡版照，馆藏记 Andy Wilson 为内战时期被称 contraband 的仆役
   basis: Smithsonian Open Access 馆藏记录
-  catalog_id: Tintype of Andy Wilson, a "contraband" servant during the Civil War,
-    1860s
+  catalog_id: Tintype of Andy Wilson, a "contraband" servant during the Civil War, 1860s
   reference_url: https://www.si.edu/openaccess
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -70,12 +68,15 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 1b17a689a127fa1acd94b264aea935077e9b6a68ef9aa25fc651ad5e7e93e2ca
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1860 年代的美国锡版照（tintype）：画面主体是一位名为安迪·威尔逊的黑人男子。记录未署作者，现藏史密森尼非裔美国人历史文化国家博物馆，以 CC0 开放；源站未附著录。馆藏记录称他是内战时期被叫作「contraband」（违禁品）的仆役。
-  
+note: '一张 1860 年代的美国锡版照（tintype）：画面主体是一位名为安迪·威尔逊的黑人男子。记录未署作者，现藏史密森尼非裔美国人历史文化国家博物馆，以 CC0 开放；源站未附著录。馆藏记录称他是内战时期被叫作「contraband」（违禁品）的仆役。
+
+
   锡版照 1853 年获专利，以廉价铁板替代玻璃底片，是内战时期普通人负担得起的肖像：曝光短、可复制、不怕摔，士兵与 freedmen（获释黑人）大量拍摄。「contraband」是内战初期的特殊身份——1861 年联邦军接管逃入战线奴隶，称之为「违禁品」，他们由此获得自由身份。名字留下来了，人生只剩这一小块铁皮；这张像片是「大历史里被顺手写下的一个人」。
-  
-  看这张照片先找衣饰与姿态：一张锡版照里的普通人，如何借一块铁皮在档案里留下姓名——这是摄影民主化最朴素的一帧。
+
+
+  看这张照片先找衣饰与姿态：一张锡版照里的普通人，如何借一块铁皮在档案里留下姓名——这是摄影民主化最朴素的一帧。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![安迪·威尔逊的锡版照](https://photo19c.chenhua.net/photos/1860s/1860s-tintype-1b17a689.jpg)

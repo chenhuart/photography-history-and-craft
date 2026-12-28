@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Robert Louis Stevenson daguerreotype portrait as a child"
-title_original: "Robert Louis Stevenson daguerreotype p"
+title: Robert Louis Stevenson daguerreotype portrait as a child
+title_original: Robert Louis Stevenson daguerreotype p
 title_note: 按源站题名补全
 year: 1850
 date_label: '1850'
@@ -39,10 +39,9 @@ license_snapshot:
   fetched_at: '2026-11-09T09:33:32'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Robert Louis Stevenson daguerreotype portrait as a child | Daguerreotype
-    portrait of Scottish novelist and poet Robert Louis Stevenson as a child. Unknown
-    photographer. Courtesy of the Beinecke Rare Book & Manuscript Library, Yale University.
-    [1] | Beinecke Rare Book & Manuscript Library, Yale University [2] | undated (post-1850)
+  description: Robert Louis Stevenson daguerreotype portrait as a child | Daguerreotype portrait of Scottish novelist
+    and poet Robert Louis Stevenson as a child. Unknown photographer. Courtesy of the Beinecke Rare Book & Manuscript
+    Library, Yale University. [1] | Beinecke Rare Book & Manuscript Library, Yale University [2] | undated (post-1850)
   date_original: '1850'
   source_ref: File:Robert Louis Stevenson daguerreotype portrait as a child.jpg
   file_or_record: File:Robert Louis Stevenson daguerreotype portrait as a child.jpg
@@ -73,12 +72,15 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 84868a2270516ace0d3557798c86b491b5e9546779078e3ecd9d900d03d50250
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1850 年的银版肖像，源站题名「Robert Louis Stevenson daguerreotype portrait as a child」：苏格兰小说家、诗人罗伯特·路易斯·史蒂文森（1850–1894）的童年肖像。作者不详，现藏耶鲁大学贝内克珍稀书与手稿图书馆，经维基共享资源开放，公有领域。
-  
+note: '一张约 1850 年的银版肖像，源站题名「Robert Louis Stevenson daguerreotype portrait as a child」：苏格兰小说家、诗人罗伯特·路易斯·史蒂文森（1850–1894）的童年肖像。作者不详，现藏耶鲁大学贝内克珍稀书与手稿图书馆，经维基共享资源开放，公有领域。
+
+
   史蒂文森生于爱丁堡，日后以《金银岛》《化身博士》等作品闻名；这张银版拍于他出生同年——摄影术诞生十一年后，一个尚未出生的作家已在镜头前留下了最早的影像。银版是一块铜版上的孤品正像，曝光数十秒，童年肖像的「静止感」正是工艺要求的产物。贝内克图书馆收藏大量文人手稿与早期影像，这张银版是其中与文学史直接相连的一帧。
-  
-  看这张照片先对比童年与后来的著名肖像：同一张脸在不同年代的样子——这张约 1850 年的银版里，未来的作家还是个婴儿，而镜头已经替他记下了第一份「出生证明」的影像版。
+
+
+  看这张照片先对比童年与后来的著名肖像：同一张脸在不同年代的样子——这张约 1850 年的银版里，未来的作家还是个婴儿，而镜头已经替他记下了第一份「出生证明」的影像版。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Robert Louis Stevenson daguerreotype p](https://photo19c.chenhua.net/photos/1850s/auto-6d0ec663-84868a22.jpg)

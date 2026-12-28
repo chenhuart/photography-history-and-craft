@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "James Webb Space Telescope Alignment Image (NHQ202202070003)"
-title_original: "James Webb Space Telescope Alignment I"
+title: James Webb Space Telescope Alignment Image (NHQ202202070003)
+title_original: James Webb Space Telescope Alignment I
 title_note: 按源站题名补全
 year: 2022
 date_label: '2022'
@@ -39,14 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-09T11:28:47'
   raw_license: Public domain
   credit: Bill Ingalls
-  description: James Webb Space Telescope Alignment Image (NHQ202202070003) | NASA
-    Deputy Administrator Pam Melroy, left, NASA Associate Administrator Bob Cabana,
-    and NASA Administrator Bill Nelson are shown an early mirror alignment image from
-    the James Webb Space Telescope, by NASA Webb Optical Telescope Element Manager
-    Lee Feinberg, as NASA Program Director for the James Webb Space Telescope Program
-    Greg Robinson, right, looks on, Monday, Feb., 7, 2022, at the Mary W. Jackson
-    NASA Headquarters building in Washington. This engineering visual, which features
-    18 unfocused dots of light, demonstrates that the
+  description: James Webb Space Telescope Alignment Image (NHQ202202070003) | NASA Deputy Administrator Pam Melroy,
+    left, NASA Associate Administrator Bob Cabana, and NASA Administrator Bill Nelson are shown an early mirror
+    alignment image from the James Webb Space Telescope, by NASA Webb Optical Telescope Element Manager Lee Feinberg,
+    as NASA Program Director for the James Webb Space Telescope Program Greg Robinson, right, looks on, Monday,
+    Feb., 7, 2022, at the Mary W. Jackson NASA Headquarters building in Washington. This engineering visual, which
+    features 18 unfocused dots of light, demonstrates that the
   date_original: '2022'
   source_ref: File:James Webb Space Telescope Alignment Image (NHQ202202070003).jpg
   file_or_record: File:James Webb Space Telescope Alignment Image (NHQ202202070003).jpg
@@ -77,11 +75,16 @@ image_century: 21century
 image_repo: 21century
 image_original_sha256: fa72115b47164036e1a1d1b45d2eb889d6f87410bd6566953f5d3aa7fd97c1a4
 image_processing: long-edge-1600-q82
-note: |-
-  一帧 2022 年 2 月的影像：NASA 副局长帕姆·梅尔罗伊、代理局长鲍勃·卡巴纳与局长比尔·尼尔森观看韦布空间望远镜早期镜面校准影像，由韦布光学望远镜元素经理 Lee Feinberg 展示，日期 2022 年 2 月，记录署名 Bill Ingalls，NASA 作品，公有领域。
+note: '一帧 2022 年 2 月的影像：NASA 副局长帕姆·梅尔罗伊、代理局长鲍勃·卡巴纳与局长比尔·尼尔森观看韦布空间望远镜早期镜面校准影像，由韦布光学望远镜元素经理 Lee Feinberg 展示，日期 2022
+  年 2 月，记录署名 Bill Ingalls，NASA 作品，公有领域。
+
   「看早期校准影像」是部署链里的验收时刻：镜面校准决定望远镜的成像质量，早期影像的清晰度就是系统的「成绩单」。这帧影像拍的是「领导看报告」的经典构图——但报告不是纸，是一面镜子在 150 万公里外拍下的星点。行政层级与科学现场，在这帧影像里重叠。
+
   看这帧影像先找屏幕上的星点：校准影像的星点是不是「尖」的，决定望远镜值不值它的花费。
-  补充：画面为 NASA 官员观看早期镜面校准影像的场景；观看时先找屏幕位置，再看官员的位置。
+
+  补充：画面为 NASA 官员观看早期镜面校准影像的场景；观看时先找屏幕位置，再看官员的位置。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![James Webb Space Telescope Alignment I](https://photo21c.chenhua.net/photos/2020s/auto-54a0b09e-fa72115b.jpg)

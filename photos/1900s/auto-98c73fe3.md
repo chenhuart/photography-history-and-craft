@@ -4,8 +4,8 @@ collection: photos
 content_type: postcard
 type_evidence: 源站描述/题名：明信片或照相印刷
 review_status: clean
-title: "Aboriginal Australian women and children, Maloga, N.S.W"
-title_original: "Aboriginal Australian women and childr"
+title: Aboriginal Australian women and children, Maloga, N.S.W
+title_original: Aboriginal Australian women and childr
 title_note: 按源站题名补全
 year: 1900
 date_label: '1900'
@@ -39,12 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T07:24:33'
   raw_license: Public domain
   credit: 'Photographer unknown. Printed on verso: W.T.P.'
-  description: Aboriginal Australian women and children, Maloga, N.S.W | Postcard
-    showing a group of women in bush setting, two standing beside bark shelter, two
-    more seated at entrance of shelter, three of them holding babies. All the women
-    are wearing European dress, woman on left also wrapped in animal fur. The image
-    is captioned "Lubras Camp, Maloga". "Lubra" is an offensive 19th-century term,
-    used in Australia for Aboriginal women. | http://handle.slv.vic.gov.au/10381/149895
+  description: Aboriginal Australian women and children, Maloga, N.S.W | Postcard showing a group of women in bush
+    setting, two standing beside bark shelter, two more seated at entrance of shelter, three of them holding babies.
+    All the women are wearing European dress, woman on left also wrapped in animal fur. The image is captioned "Lubras
+    Camp, Maloga". "Lubra" is an offensive 19th-century term, used in Australia for Aboriginal women. | http://handle.slv.vic.gov.au/10381/149895
     | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1900'
   source_ref: File:Aboriginal Australian women and children, Maloga, N.S.W.jpg
@@ -76,12 +74,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: ed9af2ebdc80e48ac822ad14a07c7034f3c59b0b4e6bb6a3d05988da76f4a2ca
 image_processing: long-edge-1600-q82
-note: |-
-  一张明信片：澳大利亚新南威尔士州 Maloga 的澳大利亚原住民妇女与儿童，作者不详，经维基共享资源开放，公有领域。源站著录描述：画面为一群妇女在灌木环境中，两人站在树皮棚屋旁，另有两人坐在棚屋入口，其中三人抱着婴儿；所有妇女都穿着欧洲服饰，左侧妇女还裹着动物毛皮；图注为「Lubras Camp, Maloga」。源站特别注明：「Lubra」是十九世纪澳大利亚使用的冒犯性词汇。
-  
+note: '一张明信片：澳大利亚新南威尔士州 Maloga 的澳大利亚原住民妇女与儿童，作者不详，经维基共享资源开放，公有领域。源站著录描述：画面为一群妇女在灌木环境中，两人站在树皮棚屋旁，另有两人坐在棚屋入口，其中三人抱着婴儿；所有妇女都穿着欧洲服饰，左侧妇女还裹着动物毛皮；图注为「Lubras
+  Camp, Maloga」。源站特别注明：「Lubra」是十九世纪澳大利亚使用的冒犯性词汇。
+
+
   Maloga 是新南威尔士州默里河（Murray River）畔的原住民传教站与居留地，1870 年代至 1900 年代是原住民社区的历史家园之一。这张明信片的观看需要双重意识：一方面它记录了原住民妇女与儿童的日常生活场景，另一方面图注中的词汇本身即是殖民语言暴力的残留——源站著录明确标示这一点，是数字档案整理中的负责任做法。明信片载体说明这类影像曾作为「风情」图像流通。
-  
-  公有领域意味着可自由引用，观看时应保留著录的警示。看这张照片先看服饰与棚屋的细节，再读图注的措辞变化——一张明信片上的语言，比图像更能说明时代。
+
+
+  公有领域意味着可自由引用，观看时应保留著录的警示。看这张照片先看服饰与棚屋的细节，再读图注的措辞变化——一张明信片上的语言，比图像更能说明时代。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Aboriginal Australian women and childr](https://photo20c.chenhua.net/photos/1900s/auto-98c73fe3-ed9af2eb.jpg)

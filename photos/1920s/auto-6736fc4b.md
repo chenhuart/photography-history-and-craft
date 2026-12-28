@@ -37,13 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-09T11:45:32'
   raw_license: Public domain
   credit: 'FOTO:Fortepan — ID 16755 : Adományozó/Donor: Unknown.'
-  description: 'Tableau, beach, bathing suit, jesting, fun, summer Fortepan 16755
-    | Tags: tableau, beach, bathing suit, jesting, fun, summer | http://www.fortepan.hu/_photo/download/fortepan_25247.jpg
-    | 1920'
+  description: 'Tableau, beach, bathing suit, jesting, fun, summer Fortepan 16755 | Tags: tableau, beach, bathing
+    suit, jesting, fun, summer | http://www.fortepan.hu/_photo/download/fortepan_25247.jpg | 1920'
   date_original: '1920'
   source_ref: File:Tableau, beach, bathing suit, jesting, fun, summer Fortepan 16755.jpg
-  file_or_record: File:Tableau, beach, bathing suit, jesting, fun, summer Fortepan
-    16755.jpg
+  file_or_record: File:Tableau, beach, bathing suit, jesting, fun, summer Fortepan 16755.jpg
 evidence:
   claim: 1920 《Tableau, beach, bathing suit, jesting,》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
@@ -73,12 +71,15 @@ image_original_sha256: 3aabf32136bbe05bda6fbd4e6c7c2e6d7597bcc17281ea1d092e745bf
 image_processing: long-edge-1600-q82
 title_original: Tableau, beach, bathing suit, jesting,
 title_note: 按源站描述补全题名
-note: |-
-  一张约 1920 年的照片：夏日海滩，穿泳装的男女嬉闹场景。记录未署作者，出自匈牙利 Fotopán 图像档案（编号 16755），经维基共享资源开放，公有领域；源站标签为：场景、海滩、泳装、戏耍、欢乐、夏天。
-  
+note: '一张约 1920 年的照片：夏日海滩，穿泳装的男女嬉闹场景。记录未署作者，出自匈牙利 Fotopán 图像档案（编号 16755），经维基共享资源开放，公有领域；源站标签为：场景、海滩、泳装、戏耍、欢乐、夏天。
+
+
   与同编号 16754 的照片为同一场合的系列记录：1920 年代的海滩照片记录了战后欧洲年轻人的休闲方式——泳装、嬉闹与阳光，构成爵士时代生活方式的地方切片。Fotopán 档案的价值正在于保存这类日常生活的瞬间：历史不只有大事，还有夏日的海滩。
-  
-  来源为维基共享资源，公有领域。看这张照片先注意人物互动与泳装形制：男女泳装的差异与嬉闹的姿态，说明这是休闲而非运动场合——照片拍下的是一代人在战后的松弛感；注意背景的地貌与植被，那是海滩的地方特征。
+
+
+  来源为维基共享资源，公有领域。看这张照片先注意人物互动与泳装形制：男女泳装的差异与嬉闹的姿态，说明这是休闲而非运动场合——照片拍下的是一代人在战后的松弛感；注意背景的地貌与植被，那是海滩的地方特征。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Tableau, beach, bathing suit, jesting, fun, summer Fortepan 16755](https://photo20c.chenhua.net/photos/1920s/auto-6736fc4b-3aabf321.jpg)

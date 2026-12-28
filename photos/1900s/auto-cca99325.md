@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Part of a Fringe of Junks or River Boats at Wan Hsien"
-title_original: "Part of a Fringe of Junks or River Boa"
+title: Part of a Fringe of Junks or River Boats at Wan Hsien
+title_original: Part of a Fringe of Junks or River Boa
 title_note: 按源站题名补全
 year: 1900
 date_label: '1900'
@@ -39,9 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T11:28:03'
   raw_license: Public domain
   credit: Isabella Lucy Bird
-  description: 'Part of a Fringe of Junks or River Boats at Wan Hsien | See Wikisource
-    link below. | Chinese Picture: notes on photographs made in China | before 1900
-    date QS:P,+1900-00-00T00:00:00Z/7,P1326,+1900-00-00T00:00:00Z/9'
+  description: 'Part of a Fringe of Junks or River Boats at Wan Hsien | See Wikisource link below. | Chinese Picture:
+    notes on photographs made in China | before 1900 date QS:P,+1900-00-00T00:00:00Z/7,P1326,+1900-00-00T00:00:00Z/9'
   date_original: '1900'
   source_ref: File:Part of a Fringe of Junks or River Boats at Wan Hsien.jpg
   file_or_record: File:Part of a Fringe of Junks or River Boats at Wan Hsien.jpg
@@ -72,10 +71,14 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: bb2d022b4606a0c3a15e7d92cd37c78fa2d8c04c8a4e6472ebc8f9f5a63b91b1
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1900 年前的纪实照片：万县（Wan Hsien，今重庆万州）江边的一排帆船或河船。记录署名 Isabella Lucy Bird（伊莎贝拉·伯德），出自其著作《Chinese Picture: notes on photographs made in China》相关影像，经维基共享资源开放，公有领域。
-  
-  源站著录交代了来源：伯德是 19 世纪末最著名的英国女性旅行家与摄影师之一，她的中国影像集是早期西方中国记录的重要收藏。万县位于长江上游，是四川东部的重要港口，江面上帆墙林立是长江航运的常态。看这张照片先注意帆船的排布与江岸的关系，再想伯德的旅行记录方式——她的照片多配有实地笔记，影像与文字互为注脚。伯德在 1890 年代沿长江溯流而上，其照片与游记共同构成了西方读者认识中国内地的窗口。万县的帆船与码头是长江上游航运的常态，这类影像也是研究长江港口史的早期材料。
+note: '一张 1900 年前的纪实照片：万县（Wan Hsien，今重庆万州）江边的一排帆船或河船。记录署名 Isabella Lucy Bird（伊莎贝拉·伯德），出自其著作《Chinese Picture: notes
+  on photographs made in China》相关影像，经维基共享资源开放，公有领域。
+
+
+  源站著录交代了来源：伯德是 19 世纪末最著名的英国女性旅行家与摄影师之一，她的中国影像集是早期西方中国记录的重要收藏。万县位于长江上游，是四川东部的重要港口，江面上帆墙林立是长江航运的常态。看这张照片先注意帆船的排布与江岸的关系，再想伯德的旅行记录方式——她的照片多配有实地笔记，影像与文字互为注脚。伯德在
+  1890 年代沿长江溯流而上，其照片与游记共同构成了西方读者认识中国内地的窗口。万县的帆船与码头是长江上游航运的常态，这类影像也是研究长江港口史的早期材料。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Part of a Fringe of Junks or River Boa](https://photo20c.chenhua.net/photos/1900s/auto-cca99325-bb2d022b.jpg)

@@ -37,24 +37,19 @@ license_snapshot:
   fetched_at: '2026-11-08T22:23:11'
   raw_license: Public domain
   credit: George Wharton James , 1858—1923
-  description: 'Flat boat moored in Needles Canyon, on the Colorado River, 1900-1950
-    (CHS-3443) | Flat boat moored in Needles Canyon, on the Colorado River, 1900-1950
-    Photograph of a small flat boat moored in Needles Canyon, on the Colorado River
-    below Needles, California , 1900-1950. The boat, loaded with camping gear, is
-    tied up at one of the few sandy shores spilling out between the tall rocky outcroppings
-    of the canyon wall. A camera on a tripod sits near the boat on the sand. Call
-    number : CHS-3443 Photographer : James, George Wharton Filename : CHS-3443 Coverage
-    date : 1900/1950 Part of collection : Cal'
+  description: 'Flat boat moored in Needles Canyon, on the Colorado River, 1900-1950 (CHS-3443) | Flat boat moored
+    in Needles Canyon, on the Colorado River, 1900-1950 Photograph of a small flat boat moored in Needles Canyon,
+    on the Colorado River below Needles, California , 1900-1950. The boat, loaded with camping gear, is tied up
+    at one of the few sandy shores spilling out between the tall rocky outcroppings of the canyon wall. A camera
+    on a tripod sits near the boat on the sand. Call number : CHS-3443 Photographer : James, George Wharton Filename
+    : CHS-3443 Coverage date : 1900/1950 Part of collection : Cal'
   date_original: '1900'
-  source_ref: File:Flat boat moored in Needles Canyon, on the Colorado River, 1900-1950
-    (CHS-3443).jpg
-  file_or_record: File:Flat boat moored in Needles Canyon, on the Colorado River,
-    1900-1950 (CHS-3443).jpg
+  source_ref: File:Flat boat moored in Needles Canyon, on the Colorado River, 1900-1950 (CHS-3443).jpg
+  file_or_record: File:Flat boat moored in Needles Canyon, on the Colorado River, 1900-1950 (CHS-3443).jpg
 evidence:
   claim: 1900 《Flat boat moored in Needles Canyon, on》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Flat boat moored in Needles Canyon, on the Colorado River, 1900-1950
-    (CHS-3443).jpg
+  catalog_id: File:Flat boat moored in Needles Canyon, on the Colorado River, 1900-1950 (CHS-3443).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Flat_boat_moored_in_Needles_Canyon,_on_the_Colorado_River,_1900-1950_(CHS-3443).jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -78,10 +73,13 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 71f0e8abd1e609d2c9eff80a00d8bb484c2146f5b1c6ff2dd9580ff4634a3533
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1900 至 1950 年间的纪实照片：停泊在科罗拉多河 Needles 峡谷的平底船。记录署名 George Wharton James（1858–1923），来源维基共享资源，公有领域，编号 CHS-3443。
-  
-  源站著录交代了画面：一艘装满露营装备的小平底船停在加利福尼亚州 Needles 镇下游的科罗拉多河边，泊在岩石露头之间为数不多的沙滩上。James 是西南地区的作家、摄影家与博物学家，他的著作与影像记录了科罗拉多河走廊的早期旅游史。看这张照片先注意船与峡谷岩壁的关系，再找露营装备的细节——平底船与沙滩是这条河上最早的旅游基础设施。James 的身份多重：作家、摄影家、博物学家与旅行讲师，他的影像多配合其著作出版。平底船与沙滩的组合记录了科罗拉多河走廊早期旅游的基础设施——一条河的旅游史就是这样起步的。平底船是科罗拉多河早期旅游的基础设施：吃水浅、载重大，适合在激流与浅滩间航行。这张照片里的露营装备说明船既是交通也是生活空间——一条河的旅游史就是这样起步的。
+note: '一张 1900 至 1950 年间的纪实照片：停泊在科罗拉多河 Needles 峡谷的平底船。记录署名 George Wharton James（1858–1923），来源维基共享资源，公有领域，编号 CHS-3443。
+
+
+  源站著录交代了画面：一艘装满露营装备的小平底船停在加利福尼亚州 Needles 镇下游的科罗拉多河边，泊在岩石露头之间为数不多的沙滩上。James 是西南地区的作家、摄影家与博物学家，他的著作与影像记录了科罗拉多河走廊的早期旅游史。看这张照片先注意船与峡谷岩壁的关系，再找露营装备的细节——平底船与沙滩是这条河上最早的旅游基础设施。James
+  的身份多重：作家、摄影家、博物学家与旅行讲师，他的影像多配合其著作出版。平底船与沙滩的组合记录了科罗拉多河走廊早期旅游的基础设施——一条河的旅游史就是这样起步的。平底船是科罗拉多河早期旅游的基础设施：吃水浅、载重大，适合在激流与浅滩间航行。这张照片里的露营装备说明船既是交通也是生活空间——一条河的旅游史就是这样起步的。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Flat boat moored in Needles Canyon, on](https://photo20c.chenhua.net/photos/1900s/auto-cf17fb46-71f0e8ab.jpg)

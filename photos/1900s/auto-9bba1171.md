@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T12:07:06'
   raw_license: Public domain
   credit: Unknown photographer
-  description: Petropavlovsky Lighthouse 1900 | Петропавловский маяк. Фото начала
-    XX века | https://lot1959.livejournal.com/700777.html?es=1 | 1900s date QS:P,+1900-00-00T00:00:00Z/8
+  description: Petropavlovsky Lighthouse 1900 | Петропавловский маяк. Фото начала XX века | https://lot1959.livejournal.com/700777.html?es=1
+    | 1900s date QS:P,+1900-00-00T00:00:00Z/8
   date_original: '1900'
   source_ref: File:Petropavlovsky Lighthouse 1900.jpg
   file_or_record: File:Petropavlovsky Lighthouse 1900.jpg
@@ -69,14 +69,19 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: fe4ba80f0d2025d526a4fecce7e26e7377e232fefca4f4b0d6ef6cd45d252cf8
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1900 年的纪实照片：彼得保罗灯塔（Петропавловский маяк / Petropavlovsky Lighthouse），源站俄文著录注明为「二十世纪初照片」（Фото начала XX века），作者不详，图像经维基共享资源开放，公有领域。源站著录给出了出处链接（lot1959.livejournal.com），属网络档案整理后进入共享资源平台的影像。
-  
+note: '一张约 1900 年的纪实照片：彼得保罗灯塔（Петропавловский маяк / Petropavlovsky Lighthouse），源站俄文著录注明为「二十世纪初照片」（Фото начала XX
+  века），作者不详，图像经维基共享资源开放，公有领域。源站著录给出了出处链接（lot1959.livejournal.com），属网络档案整理后进入共享资源平台的影像。
+
+
   彼得保罗灯塔之名指向圣彼得保罗——俄语世界常见的灯塔命名，通常与彼得保罗要塞、教堂或港口守护圣徒相关；这张照片记录的是灯塔建筑本身。灯塔是海岸航行的基础设施，其影像在世纪之交多由港口机构、航海记录或地方档案保存。俄文著录与网络来源说明这张照片的流传路径：从个人博客整理到共享资源平台，属数字时代的档案再流通。
-  
+
+
   年代著录为 1900 年代（1900s decade），画面细节以原图为准。公有领域意味着可自由研究。
-  
-  看这张照片先找灯塔的塔身结构与周边环境，再想灯塔的命名传统——一座灯塔的名字，往往就是一个社区的信仰史。
+
+
+  看这张照片先找灯塔的塔身结构与周边环境，再想灯塔的命名传统——一座灯塔的名字，往往就是一个社区的信仰史。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Petropavlovsky Lighthouse 1900](https://photo20c.chenhua.net/photos/1900s/auto-9bba1171-fe4ba80f.jpg)

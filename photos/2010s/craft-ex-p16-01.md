@@ -36,14 +36,14 @@ license_snapshot:
   fetched_at: '2026-12-11T22:42:16'
   raw_license: CC BY-SA 3.0
   credit: Own work
-  description: 'Example of a black & white contact sheet print.'
+  description: Example of a black & white contact sheet print.
   date_original: '2010-06-20'
-  source_ref: 'File:Example of contact sheet print.jpg'
-  file_or_record: 'File:Example of contact sheet print.jpg'
+  source_ref: File:Example of contact sheet print.jpg
+  file_or_record: File:Example of contact sheet print.jpg
 evidence:
   claim: 2010 接触样张示例
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:Example of contact sheet print.jpg'
+  catalog_id: File:Example of contact sheet print.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Example_of_contact_sheet_print.jpg
   checked_at: '2026-12-11'
   status: 已核对源站著录
@@ -59,12 +59,17 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Example_of_contact_sheet_print.jpg/1920px-Example_of_contact_sheet_print.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/3/3c/Example_of_contact_sheet_print.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2010 年 6 月 20 日的接触样张（contact sheet）示例照片，Ggia 摄，CC BY-SA 3.0 授权；源站题名即「接触样张印放的示例」。
+note: '一张 2010 年 6 月 20 日的接触样张（contact sheet）示例照片，Ggia 摄，CC BY-SA 3.0 授权；源站题名即「接触样张印放的示例」。
+
   原注说它是「选片的桌面形态」：整卷缩略排成网格，候选与废弃一目了然。接触样张是胶片时代的传统工序——把底片贴近相纸曝光，整卷缩略一次印出，摄影师在纸上做第一轮筛选。原注还提到布什总统样张的例子：机构档案的接触印相，编号与排序就是编目纪律。
+
   数字化时代选片虽然搬进了屏幕，但缩略图网格的形态与三秒扫视的功夫并没有变。
+
   数字化时代选片虽然搬进了屏幕，但缩略图网格的形态与三秒扫视的功夫并没有变——整版网格一眼扫过，先被抓住的那帧就是候选。
-  看这张样张先练三秒扫视：整版网格一眼扫过，先被抓住的那帧就是候选——选片练的就是这种直觉速度。
+
+  看这张样张先练三秒扫视：整版网格一眼扫过，先被抓住的那帧就是候选——选片练的就是这种直觉速度。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

@@ -7,7 +7,7 @@ review_status: clean
 title: A Brown Study LACMA AC1992.197.58.jpg
 title_zh: 褐色的研究（1895）
 year: 1895
-date_label: '1895 date QS:P571,+1895-00-00T00:00:00Z/9'
+date_label: 1895 date QS:P571,+1895-00-00T00:00:00Z/9
 era: 19世纪
 kind: 历史影像
 theme: 历史
@@ -37,14 +37,15 @@ license_snapshot:
   fetched_at: '2026-12-10T20:35:41'
   raw_license: Public domain
   credit: 'Image: http://collections.lacma.org/sites/default/files/remote_images/piction/ma-31841723-O3.jpg Ga…'
-  description: 'United States, 1895 Photographs Gelatin-silver print, toned Unframed: 4 3/8 x 3 7/16 in. (11.11 x 8.73 cm) The Audrey and Sydney Irmas Collection (AC1992.197.58) Photography'
-  date_original: '1895 date QS:P571,+1895-00-00T00:00:00Z/9'
-  source_ref: 'File:A Brown Study LACMA AC1992.197.58.jpg'
-  file_or_record: 'File:A Brown Study LACMA AC1992.197.58.jpg'
+  description: 'United States, 1895 Photographs Gelatin-silver print, toned Unframed: 4 3/8 x 3 7/16 in. (11.11
+    x 8.73 cm) The Audrey and Sydney Irmas Collection (AC1992.197.58) Photography'
+  date_original: 1895 date QS:P571,+1895-00-00T00:00:00Z/9
+  source_ref: File:A Brown Study LACMA AC1992.197.58.jpg
+  file_or_record: File:A Brown Study LACMA AC1992.197.58.jpg
 evidence:
   claim: 1895 褐色的研究（1895）
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:A Brown Study LACMA AC1992.197.58.jpg'
+  catalog_id: File:A Brown Study LACMA AC1992.197.58.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:A_Brown_Study_LACMA_AC1992.197.58.jpg
   checked_at: '2026-12-10'
   status: 已核对源站著录
@@ -60,10 +61,13 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/7/76/A_Brown_Study_LACMA_AC1992.197.58.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/76/A_Brown_Study_LACMA_AC1992.197.58.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 1895 年的画意派风格摄影作品《A Brown Study》的照片：记录署名 Dallet Fuguet（1868–1933），洛杉矶郡艺术博物馆藏（编号 AC1992.197.58），来源维基共享资源，公有领域。画面呈褐色调性、柔焦处理与手工印相痕迹——画意派（Photo-Secession）追求绘画般的氛围，柔焦、棕调、划痕与手工修饰都是刻意的美学：摄影要像画，就得动手「加工」。它与纯粹摄影的主张恰成对照：直拍（straight photography）要求不 manipulation、不合成，尊重相机的记录能力——一方要柔焦与手工印相，一方要锐利与直接，这场争论定义了现代摄影的两条腿。但这幅作品的褐色调性恰好说明：直拍不等于客观，色调与构图仍然是选择——哪怕镜头如实记录，纸面与调色早已参与决定「看见什么」。
-  
-  这张照片先看焦点：柔焦在哪里开始——画意派用模糊换氛围；再看棕调——同一张底片换个色调就是另一种情绪。
+note: '一张 1895 年的画意派风格摄影作品《A Brown Study》的照片：记录署名 Dallet Fuguet（1868–1933），洛杉矶郡艺术博物馆藏（编号 AC1992.197.58），来源维基共享资源，公有领域。画面呈褐色调性、柔焦处理与手工印相痕迹——画意派（Photo-Secession）追求绘画般的氛围，柔焦、棕调、划痕与手工修饰都是刻意的美学：摄影要像画，就得动手「加工」。它与纯粹摄影的主张恰成对照：直拍（straight
+  photography）要求不 manipulation、不合成，尊重相机的记录能力——一方要柔焦与手工印相，一方要锐利与直接，这场争论定义了现代摄影的两条腿。但这幅作品的褐色调性恰好说明：直拍不等于客观，色调与构图仍然是选择——哪怕镜头如实记录，纸面与调色早已参与决定「看见什么」。
+
+
+  这张照片先看焦点：柔焦在哪里开始——画意派用模糊换氛围；再看棕调——同一张底片换个色调就是另一种情绪。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

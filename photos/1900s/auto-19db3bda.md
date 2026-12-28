@@ -4,8 +4,9 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Viña del señor Germán Colm, Mendoza, Argentina, escena de cosecha (Germán Colm's vineyard, Mendoza, Argentina, harvest scene)"
-title_original: "Viña del señor Germán Colm, Mendoza, A"
+title: Viña del señor Germán Colm, Mendoza, Argentina, escena de cosecha (Germán Colm's vineyard, Mendoza, Argentina,
+  harvest scene)
+title_original: Viña del señor Germán Colm, Mendoza, A
 title_note: 按源站题名补全
 year: 1900
 date_label: '1900'
@@ -39,21 +40,20 @@ license_snapshot:
   fetched_at: '2026-11-09T07:32:40'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Viña del señor Germán Colm, Mendoza, Argentina, escena de cosecha (Germán
-    Colm's vineyard, Mendoza, Argentina, harvest scene) | Viña del señor Germán Colm,
-    Mendoza, Argentina, escena de cosecha (Germán Colm's vineyard, Mendoza, Argentina,
-    harvest scene) | https://proyectobialet.com/fotografias/la-fotografia-en-el-informe-de-bialet-masse/
+  description: Viña del señor Germán Colm, Mendoza, Argentina, escena de cosecha (Germán Colm's vineyard, Mendoza,
+    Argentina, harvest scene) | Viña del señor Germán Colm, Mendoza, Argentina, escena de cosecha (Germán Colm's
+    vineyard, Mendoza, Argentina, harvest scene) | https://proyectobialet.com/fotografias/la-fotografia-en-el-informe-de-bialet-masse/
     | between circa 1900 and circa 1960 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1900-00-00T00:00:00Z/9,P1326,+1960-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1900'
-  source_ref: File:Viña del señor Germán Colm, Mendoza, Argentina, escena de cosecha
-    (Germán Colm's vineyard, Mendoza, Argentina, harvest scene).jpg
-  file_or_record: File:Viña del señor Germán Colm, Mendoza, Argentina, escena de cosecha
-    (Germán Colm's vineyard, Mendoza, Argentina, harvest scene).jpg
+  source_ref: File:Viña del señor Germán Colm, Mendoza, Argentina, escena de cosecha (Germán Colm's vineyard, Mendoza,
+    Argentina, harvest scene).jpg
+  file_or_record: File:Viña del señor Germán Colm, Mendoza, Argentina, escena de cosecha (Germán Colm's vineyard,
+    Mendoza, Argentina, harvest scene).jpg
 evidence:
   claim: 1900 《Viña del señor Germán Colm, Mendoza, A》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Viña del señor Germán Colm, Mendoza, Argentina, escena de cosecha
-    (Germán Colm's vineyard, Mendoza, Argentina, harvest scene).jpg
+  catalog_id: File:Viña del señor Germán Colm, Mendoza, Argentina, escena de cosecha (Germán Colm's vineyard, Mendoza,
+    Argentina, harvest scene).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Vi%C3%B1a_del_se%C3%B1or_Germ%C3%A1n_Colm,_Mendoza,_Argentina,_escena_de_cosecha_(Germ%C3%A1n_Colm%27s_vineyard,_Mendoza,_Argentina,_harvest_scene).jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -77,12 +77,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 16e6564c720ab1f636bd25bc436b0ba4be33a8fdaccbeee356c2dc4c2fa932c9
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1900 年的纪实照片：阿根廷门多萨（Mendoza）热尔曼·科尔姆先生（Germán Colm）葡萄园的采收场景（escena de cosecha）。记录未著录拍摄者，经维基共享资源开放，公有领域。
-  
-  源站著录把照片与一份文献档案相连：它见于 biallet-masse 项目的影像集——《比阿莱–马塞报告》（le rapport de Bialet-Masse）中的摄影材料；该报告的年代跨度约 1900 至 1960 年。门多萨位于安第斯山麓，是阿根廷葡萄酒产业的核心地带，世纪之交正值葡萄种植与酿酒业的扩张期，欧洲移民与技术带来的改良让门多萨的酒走向全国。科尔姆的葡萄园以采收场景入镜，说明照片的功能偏向产业记录：果园的行列、采收的劳动，都是这门生意的可视证据。
-  
-  看这张照片先找葡萄藤的行距与地形——山麓果园如何排列；再看采收者的姿态与器具：十九世纪末的葡萄采收仍以人力为主，画面里的每一串果实都是劳动的堆积。
+note: '一张约 1900 年的纪实照片：阿根廷门多萨（Mendoza）热尔曼·科尔姆先生（Germán Colm）葡萄园的采收场景（escena de cosecha）。记录未著录拍摄者，经维基共享资源开放，公有领域。
+
+
+  源站著录把照片与一份文献档案相连：它见于 biallet-masse 项目的影像集——《比阿莱–马塞报告》（le rapport de Bialet-Masse）中的摄影材料；该报告的年代跨度约 1900 至 1960
+  年。门多萨位于安第斯山麓，是阿根廷葡萄酒产业的核心地带，世纪之交正值葡萄种植与酿酒业的扩张期，欧洲移民与技术带来的改良让门多萨的酒走向全国。科尔姆的葡萄园以采收场景入镜，说明照片的功能偏向产业记录：果园的行列、采收的劳动，都是这门生意的可视证据。
+
+
+  看这张照片先找葡萄藤的行距与地形——山麓果园如何排列；再看采收者的姿态与器具：十九世纪末的葡萄采收仍以人力为主，画面里的每一串果实都是劳动的堆积。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Viña del señor Germán Colm, Mendoza, A](https://photo20c.chenhua.net/photos/1900s/auto-19db3bda-16e6564c.jpg)

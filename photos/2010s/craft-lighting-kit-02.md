@@ -25,7 +25,7 @@ page_url: https://commons.wikimedia.org/wiki/File:Studio_Lighting_Equipment_WMDE
 page_url_basis: 文件页著录
 license: CC0
 license_raw: null
-license_url: 
+license_url: null
 tier: L1
 rights_status: CC 授权
 commercial_ok: true
@@ -38,12 +38,12 @@ license_snapshot:
   credit: Own work
   description: Aufbau von Blitzanlage und Zubehör.
   date_original: '2012-05-12'
-  source_ref: 'File:Studio Lighting Equipment WMDE IMG 3227 edit.jpg'
-  file_or_record: 'File:Studio Lighting Equipment WMDE IMG 3227 edit.jpg'
+  source_ref: File:Studio Lighting Equipment WMDE IMG 3227 edit.jpg
+  file_or_record: File:Studio Lighting Equipment WMDE IMG 3227 edit.jpg
 evidence:
   claim: 2012 影室灯光设备（WMDE）
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:Studio Lighting Equipment WMDE IMG 3227 edit.jpg'
+  catalog_id: File:Studio Lighting Equipment WMDE IMG 3227 edit.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Studio_Lighting_Equipment_WMDE_IMG_3227_edit.jpg
   checked_at: '2026-12-11'
   status: 已核对源站著录
@@ -59,12 +59,17 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Studio_Lighting_Equipment_WMDE_IMG_3227_edit.jpg/1920px-Studio_Lighting_Equipment_WMDE_IMG_3227_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/3/33/Studio_Lighting_Equipment_WMDE_IMG_3227_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2012 年 5 月 12 日拍摄的影室灯光设备照片，Christoph Braun 摄，CC0 授权；源站题名含「WMDE」（西德意志展览公司展会的场馆缩写）——这是展会上拍摄的器材实拍。
+note: '一张 2012 年 5 月 12 日拍摄的影室灯光设备照片，Christoph Braun 摄，CC0 授权；源站题名含「WMDE」（西德意志展览公司展会的场馆缩写）——这是展会上拍摄的器材实拍。
+
   原注的读法是「器材纪律」：灯架、引闪与附件各就各位，器材的完整性决定布光的自由度。影室灯光的设备清单并不复杂——灯架、引闪、柔光箱、反光罩各就各位，但器材的完好与归位是布光效率的前提：灯架不锁紧、引闪不配对，再好的光位也摆不出来。
+
   展会上的设备陈列，恰恰是检验一套灯光「齐不齐」的最直接场景。
+
   看这张设备照先查完好的归位：灯架锁紧、引闪配对、附件齐全——布光效率藏在器材纪律里。
-  灯架与附件在画面里成排陈列，场馆空间把它们的高矮与疏密直接呈现出来——展会场景让「齐不齐」成为一眼可见的检验。
+
+  灯架与附件在画面里成排陈列，场馆空间把它们的高矮与疏密直接呈现出来——展会场景让「齐不齐」成为一眼可见的检验。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

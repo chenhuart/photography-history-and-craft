@@ -4,8 +4,9 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "The James Webb Space Telescope First Image Release Broadcast July 12, 2022 (SVS14180 - Webb First Image Broadcast Media Briefing Pt 5)"
-title_original: "The James Webb Space Telescope First I"
+title: The James Webb Space Telescope First Image Release Broadcast July 12, 2022 (SVS14180 - Webb First Image Broadcast
+  Media Briefing Pt 5)
+title_original: The James Webb Space Telescope First I
 title_note: 按源站题名补全
 year: 2022
 date_label: '2022'
@@ -38,22 +39,21 @@ classification: heuristic（按检索词与题名推断，可校正）
 license_snapshot:
   fetched_at: '2026-11-09T12:05:55'
   raw_license: Public domain
-  credit: NASA's Scientific Visualization Studio - KBR Wyle Services, LLC/Michael
-    McClare, KBR Wyle Services, LLC/Michael Starobin
-  description: The James Webb Space Telescope First Image Release Broadcast July 12,
-    2022 (SVS14180 - Webb First Image Broadcast Media Briefing Pt 5) | Part 5 of the
-    Webb First Image Broadcast media briefing. | The James Webb Space Telescope First
-    Image Release Broadcast July 12, 2022 | 25 July 2022 (upload date)
+  credit: NASA's Scientific Visualization Studio - KBR Wyle Services, LLC/Michael McClare, KBR Wyle Services, LLC/Michael
+    Starobin
+  description: The James Webb Space Telescope First Image Release Broadcast July 12, 2022 (SVS14180 - Webb First
+    Image Broadcast Media Briefing Pt 5) | Part 5 of the Webb First Image Broadcast media briefing. | The James
+    Webb Space Telescope First Image Release Broadcast July 12, 2022 | 25 July 2022 (upload date)
   date_original: '2022'
-  source_ref: File:The James Webb Space Telescope First Image Release Broadcast July
-    12, 2022 (SVS14180 - Webb First Image Broadcast Media Briefing Pt 5).png
-  file_or_record: File:The James Webb Space Telescope First Image Release Broadcast
-    July 12, 2022 (SVS14180 - Webb First Image Broadcast Media Briefing Pt 5).png
+  source_ref: File:The James Webb Space Telescope First Image Release Broadcast July 12, 2022 (SVS14180 - Webb First
+    Image Broadcast Media Briefing Pt 5).png
+  file_or_record: File:The James Webb Space Telescope First Image Release Broadcast July 12, 2022 (SVS14180 - Webb
+    First Image Broadcast Media Briefing Pt 5).png
 evidence:
   claim: 2022 《The James Webb Space Telescope First I》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:The James Webb Space Telescope First Image Release Broadcast July
-    12, 2022 (SVS14180 - Webb First Image Broadcast Media Briefing Pt 5).png
+  catalog_id: File:The James Webb Space Telescope First Image Release Broadcast July 12, 2022 (SVS14180 - Webb First
+    Image Broadcast Media Briefing Pt 5).png
   reference_url: https://commons.wikimedia.org/wiki/File:The_James_Webb_Space_Telescope_First_Image_Release_Broadcast_July_12,_2022_(SVS14180_-_Webb_First_Image_Broadcast_Media_Briefing_Pt_5).png
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -77,11 +77,16 @@ image_century: 21century
 image_repo: 21century
 image_original_sha256: 27e15c84278b89bf65f3e9c34b31afa66d921dd65332130c3a245abb7ebcf981
 image_processing: long-edge-1600-q82
-note: |-
-  一帧 2022 年 7 月的影像：韦布空间望远镜首批影像发布广播的媒体简报第五部分，源站著录写明 2022 年 7 月 12 日发布，上传日期 7 月 25 日，记录署名 NASA 科学可视化工作室与 KBR Wyle 服务团队，公有领域。
+note: '一帧 2022 年 7 月的影像：韦布空间望远镜首批影像发布广播的媒体简报第五部分，源站著录写明 2022 年 7 月 12 日发布，上传日期 7 月 25 日，记录署名 NASA 科学可视化工作室与 KBR
+  Wyle 服务团队，公有领域。
+
   简报第五部分进入发布后半程：从深场与星云转向系外行星与更远的宇宙学议题。NASA 把发布会拆成六段存档，本身就说明这次发布的信息密度——一场发布会装下了一个望远镜时代的全部「开局」。影像按段归档，观众的回看路径因此被设计成「重播发布会」。
+
   第五部分之后还有第六部分收尾，整个发布会以「望远镜时代」的叙事弧线组织——从深场到星云、从恒星到行星，六个段落构成了一部完整的「开局宣言」。
-  看这帧影像先找与前一帧的连续性：同一个人、同一块屏、不同的图——系列的「连续感」，就是发布会的「节奏感」。
+
+  看这帧影像先找与前一帧的连续性：同一个人、同一块屏、不同的图——系列的「连续感」，就是发布会的「节奏感」。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![The James Webb Space Telescope First I](https://photo21c.chenhua.net/photos/2020s/auto-cefcf93c-27e15c84.png)

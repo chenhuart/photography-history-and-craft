@@ -7,7 +7,7 @@ review_status: clean
 title: Vertical lines (13921845034).jpg
 title_zh: 垂直线
 year: 2014
-date_label: '2014-03-01 16:00'
+date_label: 2014-03-01 16:00
 era: 21世纪
 kind: 当代
 theme: 技艺
@@ -36,14 +36,15 @@ license_snapshot:
   fetched_at: '2026-12-11T22:42:16'
   raw_license: CC BY 2.0
   credit: Vertical lines
-  description: Renovated building at Campo Pequeno 42 in Lisbon. At the time of this posting, the Street View in Google Maps was still showing the building before renovations. Check it out while you can for a jaw-dr
-  date_original: '2014-03-01 16:00'
-  source_ref: 'File:Vertical lines (13921845034).jpg'
-  file_or_record: 'File:Vertical lines (13921845034).jpg'
+  description: Renovated building at Campo Pequeno 42 in Lisbon. At the time of this posting, the Street View in
+    Google Maps was still showing the building before renovations. Check it out while you can for a jaw-dr
+  date_original: 2014-03-01 16:00
+  source_ref: File:Vertical lines (13921845034).jpg
+  file_or_record: File:Vertical lines (13921845034).jpg
 evidence:
   claim: 2014 垂直线
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:Vertical lines (13921845034).jpg'
+  catalog_id: File:Vertical lines (13921845034).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Vertical_lines_(13921845034).jpg
   checked_at: '2026-12-11'
   status: 已核对源站著录
@@ -59,16 +60,21 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/1/11/Vertical_lines_%2813921845034%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/1/11/Vertical_lines_%2813921845034%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2014 年 3 月 1 日拍摄于纽约的几何题材照片，作者为来自纽约的 Bosc d’Anjou，CC BY 2.0 授权；源站著录的题名就叫《垂直线》——这张照片本身就是命题作文。
-  
+note: '一张 2014 年 3 月 1 日拍摄于纽约的几何题材照片，作者为来自纽约的 Bosc d’Anjou，CC BY 2.0 授权；源站著录的题名就叫《垂直线》——这张照片本身就是命题作文。
+
+
   原注把它定位为「建筑几何的第一课」：线条向哪边倾斜，透视就往哪边倒。柱廊的垂直线是建筑照片的命脉——机位一旦上仰或下俯，竖线就会朝画面顶部或底部收敛，移轴或后期矫正，本质都是把垂直线还给眼睛。
-  
+
+
   这类照片的价值不在「拍到了什么建筑」，而在把透视规律可视化：同一栋楼，仰拍与平拍的竖线走向完全不同，看照片就是看几何关系。原注称它是「建筑几何的第一课」——第一课教的不是构图，而是透视的因果：倾斜不是缺陷，是相机姿态的记录。
-  
+
+
   纽约的街景提供了最密集的垂直线素材，随手一拍就是透视练习。
-  
-  看这张照片先找竖线的收敛方向，再对照画面里的水平参照物——先查垂直线，是读这类照片唯一正确的入口。
+
+
+  看这张照片先找竖线的收敛方向，再对照画面里的水平参照物——先查垂直线，是读这类照片唯一正确的入口。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

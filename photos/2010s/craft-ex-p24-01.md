@@ -36,14 +36,18 @@ license_snapshot:
   fetched_at: '2026-12-11T22:42:16'
   raw_license: CC BY 2.0
   credit: Own work
-  description: A planner is open to a new week with blank pages on a wooden desk. Nearby are colored pencils, glasses, and ink, suggesting an organized workspace for creative tasks.
+  description: A planner is open to a new week with blank pages on a wooden desk. Nearby are colored pencils, glasses,
+    and ink, suggesting an organized workspace for creative tasks.
   date_original: '2019-09-13 09:54:20'
-  source_ref: 'File:Working on a planning session with stationery items, notebook, and colorful pencils on a wooden desk.jpg'
-  file_or_record: 'File:Working on a planning session with stationery items, notebook, and colorful pencils on a wooden desk.jpg'
+  source_ref: File:Working on a planning session with stationery items, notebook, and colorful pencils on a wooden
+    desk.jpg
+  file_or_record: File:Working on a planning session with stationery items, notebook, and colorful pencils on a
+    wooden desk.jpg
 evidence:
   claim: 2019 计划会桌面
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:Working on a planning session with stationery items, notebook, and colorful pencils on a wooden desk.jpg'
+  catalog_id: File:Working on a planning session with stationery items, notebook, and colorful pencils on a wooden
+    desk.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Working_on_a_planning_session_with_stationery_items,_notebook,_and_colorful_pencils_on_a_wooden_desk.jpg
   checked_at: '2026-12-11'
   status: 已核对源站著录
@@ -59,12 +63,17 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Working_on_a_planning_session_with_stationery_items%2C_notebook%2C_and_colorful_pencils_on_a_wooden_desk.jpg/1920px-Working_on_a_planning_session_with_stationery_items%2C_notebook%2C_and_colorful_pencils_on_a_wooden_desk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/51/Working_on_a_planning_session_with_stationery_items%2C_notebook%2C_and_colorful_pencils_on_a_wooden_desk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2019 年 9 月 13 日拍摄的桌面照片：木桌上摊着文具、笔记本与彩色铅笔，Shixart1985 摄，CC BY 2.0 授权；源站题名即「在木桌上进行计划会，配有文具、笔记本与彩色铅笔」。
+note: '一张 2019 年 9 月 13 日拍摄的桌面照片：木桌上摊着文具、笔记本与彩色铅笔，Shixart1985 摄，CC BY 2.0 授权；源站题名即「在木桌上进行计划会，配有文具、笔记本与彩色铅笔」。
+
   原注读作「拍摄计划的前身」：一场计划会的桌面——拍什么、怎么拍、按什么顺序，开拍前写在纸上。笔记本、便签与彩笔是这个场景的全部道具，也是所有创意工作的最小配置：拍摄计划写在这一页纸上，也能交给别人执行。
+
   手绘故事板则是拍摄清单的视觉版——把文字计划升级成分格画面，现场执行时误差更小。
+
   拍摄计划写在这一页纸上，也能交给别人执行——笔记本、便签与彩笔是所有创意工作的最小配置；手绘故事板则是拍摄清单的视觉版。
-  看这张桌面先找「计划的三要素」：要拍什么（主题）、怎么拍（方式）、按什么顺序（优先级）——桌上的笔记本与彩笔，就是这三样东西的物理形态。
+
+  看这张桌面先找「计划的三要素」：要拍什么（主题）、怎么拍（方式）、按什么顺序（优先级）——桌上的笔记本与彩笔，就是这三样东西的物理形态。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

@@ -37,9 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T11:33:46'
   raw_license: Public domain
   credit: Photographer of IOC
-  description: 1908 Marathon Windsor castle | Marathon's start at 1908 Olympic Games.
-    | 100 anni di sport in fotografia , supplement of « Gazzetta dello Sport », 11
-    aprile 1987. | 1908-07-24
+  description: 1908 Marathon Windsor castle | Marathon's start at 1908 Olympic Games. | 100 anni di sport in fotografia
+    , supplement of « Gazzetta dello Sport », 11 aprile 1987. | 1908-07-24
   date_original: '1908'
   source_ref: File:1908 Marathon Windsor castle.png
   file_or_record: File:1908 Marathon Windsor castle.png
@@ -70,12 +69,17 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: efe9e2e2068504186c9036b0beac525d8366f3fab32110f49d5c5a5067ac6cc4
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1908 年 7 月 24 日拍摄的纪实照片：1908 年伦敦奥运会马拉松的起点——温莎城堡（Windsor Castle）。记录出自国际奥委会（IOC）摄影师，影像后收入意大利《体育报》1987 年 4 月 11 日的百年体育摄影特刊《体育百年影像》（100 anni di sport in fotografia），经维基共享资源开放，公有领域。
-  
-  源站著录交代了赛事规则：1908 年奥运会马拉松从温莎城堡起跑——因为起跑点要面向王室寝宫，让选手出发时能向女王致意；终点是体育场。这个细节让马拉松成为奥运史上唯一从王宫出发的比赛。照片记录的是起点时刻：城堡、起跑线与等待的选手。IOC 摄影师的系统记录从 1908 年开始，这帧影像因此属于奥运会影像档案的最早期层。
-  
-  看这张照片先找温莎城堡与起跑线的关系：赛道从哪里开始、王室窗口在哪里；再想这届奥运会的创新：马拉松距离因场地而定，42.195 公里的标准化还要再等十余年。
+note: '一张 1908 年 7 月 24 日拍摄的纪实照片：1908 年伦敦奥运会马拉松的起点——温莎城堡（Windsor Castle）。记录出自国际奥委会（IOC）摄影师，影像后收入意大利《体育报》1987 年 4
+  月 11 日的百年体育摄影特刊《体育百年影像》（100 anni di sport in fotografia），经维基共享资源开放，公有领域。
+
+
+  源站著录交代了赛事规则：1908 年奥运会马拉松从温莎城堡起跑——因为起跑点要面向王室寝宫，让选手出发时能向女王致意；终点是体育场。这个细节让马拉松成为奥运史上唯一从王宫出发的比赛。照片记录的是起点时刻：城堡、起跑线与等待的选手。IOC
+  摄影师的系统记录从 1908 年开始，这帧影像因此属于奥运会影像档案的最早期层。
+
+
+  看这张照片先找温莎城堡与起跑线的关系：赛道从哪里开始、王室窗口在哪里；再想这届奥运会的创新：马拉松距离因场地而定，42.195 公里的标准化还要再等十余年。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![1908 Marathon Windsor castle](https://photo20c.chenhua.net/photos/1900s/auto-416b8dd7-efe9e2e2.png)

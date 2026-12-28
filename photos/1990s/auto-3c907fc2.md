@@ -37,12 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-16T19:16:56'
   raw_license: Public domain
   credit: NASA Image and Video Library
-  description: STS031-S-130 - The astronauts of STS-31 pose for a quick photo near
-    the Space Shuttle Discovery following a smooth landing on the runway at Edwards
-    Air Force Base to complete a highly successful five-day mission. Pictured, left
-    to right, are Astronauts Steven A. Hawley, Charles F. Bolden Jr., Kathryn D. Sullivan,
-    Loren J. Shriver, and Bruce McCandless II. Theirs was an Earth orbital flight
-    during which the Hubble Space Telescope (HST) was sent toward its 15-year mission.
+  description: STS031-S-130 - The astronauts of STS-31 pose for a quick photo near the Space Shuttle Discovery following
+    a smooth landing on the runway at Edwards Air Force Base to complete a highly successful five-day mission. Pictured,
+    left to right, are Astronauts Steven A. Hawley, Charles F. Bolden Jr., Kathryn D. Sullivan, Loren J. Shriver,
+    and Bruce McCandless II. Theirs was an Earth orbital flight during which the Hubble Space Telescope (HST) was
+    sent toward its 15-year mission.
   date_original: Taken on 29 April 1990
   source_ref: File:STS-31 crew poses on EAFB concrete runway after egressing Discovery.jpg
   file_or_record: File:STS-31 crew poses on EAFB concrete runway after egressing Discovery.jpg
@@ -73,11 +72,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 4e0f5174b109b82edb2d9f5ee2cd8490a4db4ce8ef2f2f8a06e98651d5c5b5d3
 image_processing: long-edge-1600-q82
-note: |-
-  一帧 1990 年 4 月 29 日的航天影像：STS-31 乘组在爱德华兹空军基地混凝土跑道旁、发现号轨道器前合影，编号 STS031-S-130。源站著录写明五人自左至右为霍利、小博尔登、沙利文、施赖弗与麦克坎德雷斯，任务顺利完成五天飞行。记录署名 NASA，公有领域。
+note: '一帧 1990 年 4 月 29 日的航天影像：STS-31 乘组在爱德华兹空军基地混凝土跑道旁、发现号轨道器前合影，编号 STS031-S-130。源站著录写明五人自左至右为霍利、小博尔登、沙利文、施赖弗与麦克坎德雷斯，任务顺利完成五天飞行。记录署名
+  NASA，公有领域。
+
   任务后的合影是航天的传统收尾：人、机器、完成的任务同框。STS-31 把哈勃送入轨道，五位宇航员里有两位将执行舱外活动、一位后来成为 NASA 局长——但这帧影像此刻只是一次平安落地后的普通合影：跑道、轨道器、五张笑脸。
+
   看这帧合影先找身后的发现号：机身的热釉瓦与轮胎——一架飞过的机器，落地后要重新变成「可飞」的样子。
-  补充：画面中五人并排站立，身后发现号轮胎与机身热釉瓦清晰；帧编号 STS031-S-130，出自 NASA 档案影像。
+
+  补充：画面中五人并排站立，身后发现号轮胎与机身热釉瓦清晰；帧编号 STS031-S-130，出自 NASA 档案影像。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![STS-31 crew poses on EAFB concrete runway after egressing Discovery](https://photo20c.chenhua.net/photos/1990s/auto-3c907fc2-4e0f5174.jpg)

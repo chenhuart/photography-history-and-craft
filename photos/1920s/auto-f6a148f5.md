@@ -37,10 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T10:23:59'
   raw_license: Public domain
   credit: National Photo Company Collection
-  description: 'Parachute jumping LCCN2016827566 | Title: Parachute jumping Abstract/medium:
-    1 negative : glass ; 4 x 5 in. or smaller | Library of Congress Catalog: https://lccn.loc.gov/2016827566
-    Image download: https://cdn.loc.gov/service/pnp/npcc/01200/01211v.jpg Original
-    url: https://www.loc.gov/pictures/item/2016827566/ | 1920'
+  description: 'Parachute jumping LCCN2016827566 | Title: Parachute jumping Abstract/medium: 1 negative : glass
+    ; 4 x 5 in. or smaller | Library of Congress Catalog: https://lccn.loc.gov/2016827566 Image download: https://cdn.loc.gov/service/pnp/npcc/01200/01211v.jpg
+    Original url: https://www.loc.gov/pictures/item/2016827566/ | 1920'
   date_original: '1920'
   source_ref: File:Parachute jumping LCCN2016827566.jpg
   file_or_record: File:Parachute jumping LCCN2016827566.jpg
@@ -71,14 +70,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 91cd31e5e0b6cb7bd40ab21b75ac5298855f74cdd7509958cc868f020149bc46
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1920 年的玻璃干版照片：降落伞跳跃（Parachute jumping）。出自美国国家摄影公司收藏（国会图书馆编号 LCCN2016827566），规格为 4×5 英寸或更小的玻璃干版，经维基共享资源开放，公有领域。
-  
+note: '一张 1920 年的玻璃干版照片：降落伞跳跃（Parachute jumping）。出自美国国家摄影公司收藏（国会图书馆编号 LCCN2016827566），规格为 4×5 英寸或更小的玻璃干版，经维基共享资源开放，公有领域。
+
+
   画面记录跳伞瞬间：伞衣张开的状态与跳跃者的姿态构成主体；玻璃干版工艺的快门与感光限制，使空中影像的捕捉格外珍贵，这张照片是那一年代技术条件下的成功记录。
-  
+
+
   与同批其他降落伞试验照同属二十年代航空技术档案：跳伞在当时兼有军事验证与马戏表演两副面孔，国家摄影公司的图库则把一切公共事件变成可售图像，供应报刊与剪贴——照片的生产与流通本身就是媒体史。
-  
-  看这张照片先找伞衣张开的瞬间——玻璃干版快门有限，能留下空中姿态的照片，都是运气与技术的双重成果；一秒钟的成败，凝固在玻璃上百年。
+
+
+  看这张照片先找伞衣张开的瞬间——玻璃干版快门有限，能留下空中姿态的照片，都是运气与技术的双重成果；一秒钟的成败，凝固在玻璃上百年。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Parachute jumping LCCN2016827566](https://photo20c.chenhua.net/photos/1920s/auto-f6a148f5-91cd31e5.jpg)

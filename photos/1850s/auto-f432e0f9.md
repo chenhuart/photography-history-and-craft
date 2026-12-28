@@ -37,11 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T10:02:57'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: 'Bookbinder''s Fillet | Bookbinders'' mitred single-line fillet with
-    3 7/8" diameter brass wheel with 17" wooden handle. Title: Bookbinder''s Fillet
-    | Missouri History Museum URL: http://images.mohistory.org/image/3CC1F3BC-E7E4-CCD4-7E16-91A85F171CA1//original.jpg
-    Gallery: http://collections.mohistory.org/resource/221201 | between 1850 and 1900
-    date QS:P,+1500-00-00T00:00:00Z/6,P1319,+1850-00-00T00:00:00Z/9,P1326,+1900-00-00T00:00:00Z/9'
+  description: 'Bookbinder''s Fillet | Bookbinders'' mitred single-line fillet with 3 7/8" diameter brass wheel
+    with 17" wooden handle. Title: Bookbinder''s Fillet | Missouri History Museum URL: http://images.mohistory.org/image/3CC1F3BC-E7E4-CCD4-7E16-91A85F171CA1//original.jpg
+    Gallery: http://collections.mohistory.org/resource/221201 | between 1850 and 1900 date QS:P,+1500-00-00T00:00:00Z/6,P1319,+1850-00-00T00:00:00Z/9,P1326,+1900-00-00T00:00:00Z/9'
   date_original: '1850'
   source_ref: File:Bookbinder's Fillet.jpg
   file_or_record: File:Bookbinder's Fillet.jpg
@@ -72,12 +70,15 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 10a3105463a559571b652160a264a76f389621f2dcadbeabcb6e5b1f446628b8
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1850–1900 年间的照片，源站题名「Bookbinders’ Fillet」：装订工用的烫金线轮——带 直径约 3 ⅞ 英寸的黄铜轮盘与 17 英寸木柄的斜角单线烫具。密苏里历史博物馆藏（馆藏图片档案），经维基共享资源开放，公有领域。
-  
+note: '一张约 1850–1900 年间的照片，源站题名「Bookbinders’ Fillet」：装订工用的烫金线轮——带 直径约 3 ⅞ 英寸的黄铜轮盘与 17 英寸木柄的斜角单线烫具。密苏里历史博物馆藏（馆藏图片档案），经维基共享资源开放，公有领域。
+
+
   这不是人像也不是风景，而是一件工具的档案照：书装帧的「fillet」是压印封面装饰线条的烫轮，黄铜轮缘刻着细线，加热后在皮革上烫出金色纹路——19 世纪精装书封面上那些细金线，就出自这种工具。照片把一件手工工具当作「标本」拍摄，是博物馆记录行业史的典型方式：工具本身不会说话，但它身上留着手的记忆。
-  
-  看这张照片先看轮盘与木柄的比例：一件手工工具的完整形制——烫金线轮在今天的精装书里已绝迹，这张照片是它作为「行业文物」的最后形象之一。
+
+
+  看这张照片先看轮盘与木柄的比例：一件手工工具的完整形制——烫金线轮在今天的精装书里已绝迹，这张照片是它作为「行业文物」的最后形象之一。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Bookbinder's Fillet](https://photo19c.chenhua.net/photos/1850s/auto-f432e0f9-10a31054.jpg)

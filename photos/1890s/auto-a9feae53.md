@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Elephant Hunting, Antique Glass Lantern Slide, c. 1890"
-title_original: "Elephant Hunting, Antique Glass Lanter"
+title: Elephant Hunting, Antique Glass Lantern Slide, c. 1890
+title_original: Elephant Hunting, Antique Glass Lanter
 title_note: 按源站题名补全
 year: 1890
 date_label: '1890'
@@ -39,9 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-08T22:10:30'
   raw_license: Public domain
   credit: Unsigned
-  description: Elephant Hunting, Antique Glass Lantern Slide, c. 1890 | Elephant Hunting,
-    Antique Glass Lantern Slide, c. 1890 | Antique Glass Lantern Slide | Glass magic
-    lantern slide dating from c. 1890
+  description: Elephant Hunting, Antique Glass Lantern Slide, c. 1890 | Elephant Hunting, Antique Glass Lantern
+    Slide, c. 1890 | Antique Glass Lantern Slide | Glass magic lantern slide dating from c. 1890
   date_original: '1890'
   source_ref: File:Elephant Hunting, Antique Glass Lantern Slide, c. 1890.jpg
   file_or_record: File:Elephant Hunting, Antique Glass Lantern Slide, c. 1890.jpg
@@ -72,12 +71,16 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 00dd05a98447dbcb37f68ee5317bd92ce6bf0ddcdf1ea1bc347db4f16bc94381
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1890 年的玻璃幻灯正片：猎象场景（Elephant Hunting）。记录作者不详（源站未著录），经维基共享资源开放，公有领域；源站著录仅标「Antique Glass Lantern Slide」与年代，无拍摄地点与人物信息。
-  
-  玻璃幻灯正片（glass lantern slide）是 19 世纪末家庭与公共演讲的媒介：一盏幻灯机把玻璃片投上白墙，故事、风景与「异邦奇观」在黑暗中放大。猎象题材在 19 世纪的影像语境里多指向南亚与东南亚的殖民狩猎——王室与贵族的 sport hunting 常由随行的职业摄影师记录，再制成幻灯供人「看」；此帧作者不详、地点不详，恰是这类流通幻灯的常态：影像被大量复制，名字却湮没。
-  
-  看这张幻灯先找画面中的象与人的关系：围猎、驱赶还是近距离射击，动作决定场景性质；再看地形与植被——热带丛林或草原的暗示；最后找玻璃板的边缘：卡纸框与编号是幻灯作为商品的身份证，也是它流通史的痕迹。
+note: '一张约 1890 年的玻璃幻灯正片：猎象场景（Elephant Hunting）。记录作者不详（源站未著录），经维基共享资源开放，公有领域；源站著录仅标「Antique Glass Lantern Slide」与年代，无拍摄地点与人物信息。
+
+
+  玻璃幻灯正片（glass lantern slide）是 19 世纪末家庭与公共演讲的媒介：一盏幻灯机把玻璃片投上白墙，故事、风景与「异邦奇观」在黑暗中放大。猎象题材在 19 世纪的影像语境里多指向南亚与东南亚的殖民狩猎——王室与贵族的
+  sport hunting 常由随行的职业摄影师记录，再制成幻灯供人「看」；此帧作者不详、地点不详，恰是这类流通幻灯的常态：影像被大量复制，名字却湮没。
+
+
+  看这张幻灯先找画面中的象与人的关系：围猎、驱赶还是近距离射击，动作决定场景性质；再看地形与植被——热带丛林或草原的暗示；最后找玻璃板的边缘：卡纸框与编号是幻灯作为商品的身份证，也是它流通史的痕迹。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Elephant Hunting, Antique Glass Lanter](https://photo19c.chenhua.net/photos/1890s/auto-a9feae53-00dd05a9.jpg)

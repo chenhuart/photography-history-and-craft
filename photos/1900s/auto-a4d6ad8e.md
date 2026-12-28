@@ -37,11 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T11:32:43'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Sydney Ferry FAIRLIGHT at Dawes Point circa 1900 | Sydney Ferry FAIRLIGHT
-    at Dawes Point circa 1900 Graeme Andrews, Manly ferry FAIRLIGHT (1) at Dawes Point,
-    circa 1900 [A-00076220]. City of Sydney Archives, accessed 03 May 2020, https://archives.cityofsydney.nsw.gov.au/nodes/view/697200
-    | https://archives.cityofsydney.nsw.gov.au/nodes/view/697200 | circa 1900 date
-    QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Sydney Ferry FAIRLIGHT at Dawes Point circa 1900 | Sydney Ferry FAIRLIGHT at Dawes Point circa 1900
+    Graeme Andrews, Manly ferry FAIRLIGHT (1) at Dawes Point, circa 1900 [A-00076220]. City of Sydney Archives,
+    accessed 03 May 2020, https://archives.cityofsydney.nsw.gov.au/nodes/view/697200 | https://archives.cityofsydney.nsw.gov.au/nodes/view/697200
+    | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1900'
   source_ref: File:Sydney Ferry FAIRLIGHT at Dawes Point circa 1900.jpg
   file_or_record: File:Sydney Ferry FAIRLIGHT at Dawes Point circa 1900.jpg
@@ -74,10 +73,12 @@ image_original_sha256: 5e51907d84bc00d098c891da1723e1d20f31df0a260d39f15e6a2cfca
 image_processing: long-edge-1600-q82
 title_original: 'Sydney Ferry FAIRLIGHT at Dawes Point '
 title_note: 按源站描述补全题名
-note: |-
-  一张约 1900 年的纪实照片：悉尼渡轮 FAIRLIGHT 号停在道斯角（Dawes Point）。记录署名 Graeme Andrews，悉尼市档案馆馆藏，编号 A-00076220，经维基共享资源开放，公有领域。
-  
-  源站著录只有一句地点说明：渡轮 FAIRLIGHT 在道斯角，约 1900 年。道斯角位于悉尼港入口，是港口交通的节点；渡轮则是悉尼港百年来的骨干交通。这张照片的价值在于记录城市基础设施的日常一面：船、码头、岸线，没有仪式，只有交通。看这张照片先找船体与岸线的关系，再注意水面与背景建筑——港湾影像里的「日常」往往比仪式更能说明一座城市如何运转。渡轮影像在悉尼城市档案里数量惊人，因为港口是这个城市的立身之本。道斯角的位置今天仍属悉尼港入口，照片里的船与岸线关系，是解读这座城市百年变迁的第一手材料。渡轮与码头的位置关系决定了城市的生长方向：道斯角的渡轮线把北岸人口与市中心连在一起，港湾影像因此也是城市空间史的证据。看这张照片可以把船、岸、桥三条线分开读——各自的形制对应着不同的年代层。
+note: '一张约 1900 年的纪实照片：悉尼渡轮 FAIRLIGHT 号停在道斯角（Dawes Point）。记录署名 Graeme Andrews，悉尼市档案馆馆藏，编号 A-00076220，经维基共享资源开放，公有领域。
+
+
+  源站著录只有一句地点说明：渡轮 FAIRLIGHT 在道斯角，约 1900 年。道斯角位于悉尼港入口，是港口交通的节点；渡轮则是悉尼港百年来的骨干交通。这张照片的价值在于记录城市基础设施的日常一面：船、码头、岸线，没有仪式，只有交通。看这张照片先找船体与岸线的关系，再注意水面与背景建筑——港湾影像里的「日常」往往比仪式更能说明一座城市如何运转。渡轮影像在悉尼城市档案里数量惊人，因为港口是这个城市的立身之本。道斯角的位置今天仍属悉尼港入口，照片里的船与岸线关系，是解读这座城市百年变迁的第一手材料。渡轮与码头的位置关系决定了城市的生长方向：道斯角的渡轮线把北岸人口与市中心连在一起，港湾影像因此也是城市空间史的证据。看这张照片可以把船、岸、桥三条线分开读——各自的形制对应着不同的年代层。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Sydney Ferry FAIRLIGHT at Dawes Point circa 1900](https://photo20c.chenhua.net/photos/1900s/auto-a4d6ad8e-5e51907d.jpg)

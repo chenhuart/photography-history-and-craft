@@ -37,9 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T11:33:07'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Краузе Николай Иеронимович ! | Nikolay Hieronimovich Krause | Из личной
-    коллекции фотографий | before 1900 date QS:P,+1900-00-00T00:00:00Z/7,P1326,+1900-00-00T00:00:00Z/9
-    года
+  description: Краузе Николай Иеронимович ! | Nikolay Hieronimovich Krause | Из личной коллекции фотографий | before
+    1900 date QS:P,+1900-00-00T00:00:00Z/7,P1326,+1900-00-00T00:00:00Z/9 года
   date_original: '1900'
   source_ref: File:Краузе Николай Иеронимович !.jpg
   file_or_record: File:Краузе Николай Иеронимович !.jpg
@@ -70,14 +69,19 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: b02c0030616943a7ecb3a4eb75794bb683341e5b436197497585c7e0f0ba06a8
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1900 年前的影像记录：题为「Краузе Николай Иеронимович」的照片——尼古拉·耶罗尼莫维奇·克劳泽（Nikolai Hieronimovich Krause）。记录作者不详，来源维基共享资源，公有领域；源站著录只有一句：Из личной коллекции фотографий（出自私人照片收藏），并注明年代早于 1900 年。
-  
+note: '一张 1900 年前的影像记录：题为「Краузе Николай Иеронимович」的照片——尼古拉·耶罗尼莫维奇·克劳泽（Nikolai Hieronimovich Krause）。记录作者不详，来源维基共享资源，公有领域；源站著录只有一句：Из
+  личной коллекции фотографий（出自私人照片收藏），并注明年代早于 1900 年。
+
+
   这张照片属于个人收藏的肖像照片：题名给出的姓名显示这是一张人物肖像，克劳泽的姓氏与名示显示其德裔背景（Krause 为德语姓氏），在沙俄时期的中亚与俄国境内，德裔社群是常见的多元族群构成之一。源站著录信息极少——没有摄影师、没有地点；正文按题名与收藏来源展开，不虚构人物身份与画面细节。看这张照片先注意肖像的形制：世纪之交的私人肖像多为胸像或半身，背景简洁。
-  
+
+
   1900 年前正是俄国的肖像摄影成熟期；这张照片经私人收藏流传，公有领域开放。
-  
-  看这张照片先找肖像的姿态与服饰：姓名之外的信息全在画面里；再想收藏来源——一张来自私人收藏的照片，本身就是家庭记忆的实物。
+
+
+  看这张照片先找肖像的姿态与服饰：姓名之外的信息全在画面里；再想收藏来源——一张来自私人收藏的照片，本身就是家庭记忆的实物。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Краузе Николай Иеронимович !](https://photo20c.chenhua.net/photos/1900s/auto-eec891e0-b02c0030.jpg)

@@ -37,9 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T10:04:43'
   raw_license: Public domain
   credit: Unknown author
-  description: Habana - Hotel Victoria | Photomechanical print (postcard) Divided
-    back Formerly "Hotel Vedado", located on 19th street, between L & M. | Digital
-    scan of postcard | circa 1950 date QS:P,+1950-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Habana - Hotel Victoria | Photomechanical print (postcard) Divided back Formerly "Hotel Vedado",
+    located on 19th street, between L & M. | Digital scan of postcard | circa 1950 date QS:P,+1950-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1950'
   source_ref: File:Habana - Hotel Victoria.jpg
   file_or_record: File:Habana - Hotel Victoria.jpg
@@ -70,12 +69,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: a744c21aeb402914712dfcb738864bb22b080fa5c049537e92ef0a75884146b1
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1950 年的哈瓦那明信片：维多利亚酒店（Hotel Victoria），采用 photomechanical print，背面分隔（divided back）。源站著录写明其位置：第 19 街、L 与 M 街之间，前身为「Hotel Vedado」。记录作者不详（源站未著录），影像为明信片数字扫描，经维基共享资源开放，公有领域。
-  
+note: '一张约 1950 年的哈瓦那明信片：维多利亚酒店（Hotel Victoria），采用 photomechanical print，背面分隔（divided back）。源站著录写明其位置：第 19 街、L 与
+  M 街之间，前身为「Hotel Vedado」。记录作者不详（源站未著录），影像为明信片数字扫描，经维基共享资源开放，公有领域。
+
+
   1950 年的哈瓦那维达多（Vedado）区是酒店与公寓集中的街区，第 19 街一带紧邻海滨与商业区；酒店更名（从 Vedado 到 Victoria）本身就是城市商业史的一页——酒店的名字更迭，记录着街区的业态变迁。明信片是那个年代游客把城市带走的介质：印刷厂印好风景，游客在背面写留言，寄往各地。
-  
-  看这张明信片先看正面图与地址：酒店立面的印刷、街道位置标注——一张 1950 年的哈瓦那酒店明信片，就是城市旅游史的印刷品，卡背的留言栏还空着，等待一个 1950 年的游客写下第一句话，卡背的分隔线就是留言的起点。
+
+
+  看这张明信片先看正面图与地址：酒店立面的印刷、街道位置标注——一张 1950 年的哈瓦那酒店明信片，就是城市旅游史的印刷品，卡背的留言栏还空着，等待一个 1950 年的游客写下第一句话，卡背的分隔线就是留言的起点。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Habana - Hotel Victoria](https://photo20c.chenhua.net/photos/1950s/auto-6acb7af7-a744c21a.jpg)

@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Terra Nova expedition at the South Pole"
-title_original: "Terra Nova expedition at the South Pol"
+title: Terra Nova expedition at the South Pole
+title_original: Terra Nova expedition at the South Pol
 title_note: 按源站题名补全
 year: 1912
 date_label: '1912'
@@ -39,13 +39,11 @@ license_snapshot:
   fetched_at: '2026-11-09T11:43:29'
   raw_license: Public domain
   credit: Henry Bowers (1883 - 1912)
-  description: 'Terra Nova expedition at the South Pole - LOC 3a18826u | Members of
-    the Terra Nova expedition at the South Pole: Robert F. Scott, Lawrence Oates,
-    Henry R. Bowers, Edward A. Wilson, and Edgar Evans. | This image is available
-    from the United States Library of Congress ''s Prints and Photographs division
-    under the digital ID cph.3a18826 . This tag does not indicate the copyright status
-    of the attached work. A normal copyright tag is still required. See Commons:Licensing
-    . | between 1912 and 1913 date QS:P,+1912-00-00T00:00:00Z/8,P1319,+1912-00-00T00:00:00Z/9,P1326,+1913-00-00T00:00:00Z/9'
+  description: 'Terra Nova expedition at the South Pole - LOC 3a18826u | Members of the Terra Nova expedition at
+    the South Pole: Robert F. Scott, Lawrence Oates, Henry R. Bowers, Edward A. Wilson, and Edgar Evans. | This
+    image is available from the United States Library of Congress ''s Prints and Photographs division under the
+    digital ID cph.3a18826 . This tag does not indicate the copyright status of the attached work. A normal copyright
+    tag is still required. See Commons:Licensing . | between 1912 and 1913 date QS:P,+1912-00-00T00:00:00Z/8,P1319,+1912-00-00T00:00:00Z/9,P1326,+1913-00-00T00:00:00Z/9'
   date_original: '1912'
   source_ref: File:Terra Nova expedition at the South Pole - LOC 3a18826u.jpg
   file_or_record: File:Terra Nova expedition at the South Pole - LOC 3a18826u.jpg
@@ -76,12 +74,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 0da605bf977a75bb4f4502751194d3bd3827398e00052e06bddfb12aa99981e6
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1912 年的纪实照片：新西兰『新发现号』（Terra Nova）探险队在南极点——Robert F. Scott、Lawrence Oates、Henry R. Bowers、Edward A. Wilson 与 Edgar Evans 五人。记录署名 Henry Bowers（1883–1912），藏美国国会图书馆（数字号 cph.3a18826），公有领域。
-  
+note: '一张约 1912 年的纪实照片：新西兰『新发现号』（Terra Nova）探险队在南极点——Robert F. Scott、Lawrence Oates、Henry R. Bowers、Edward A. Wilson
+  与 Edgar Evans 五人。记录署名 Henry Bowers（1883–1912），藏美国国会图书馆（数字号 cph.3a18826），公有领域。
+
+
   Scott 探险队 1912 年 1 月抵达南极点，发现阿蒙森已于一个月前到达；返程中全员因补给耗尽与极端天气遇难。这批由队员 Bowers 拍摄、经国会图书馆收藏的影像，记录了五人小组在极点的最后时光——拍摄者本人也在数月后离世，影像因此成为绝响：拍照片的人没能活着把照片带回去。
-  
-  来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先注意五人在雪原上的站位与装备：拖橇、雪橇犬与毛皮服装构成极地探险的标准形象——照片拍下的不是风景，而是人类向极点最后的一次集体抵达；五个人站成一排的姿态，是这次探险最著名的画面之一。
+
+
+  来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先注意五人在雪原上的站位与装备：拖橇、雪橇犬与毛皮服装构成极地探险的标准形象——照片拍下的不是风景，而是人类向极点最后的一次集体抵达；五个人站成一排的姿态，是这次探险最著名的画面之一。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Terra Nova expedition at the South Pol](https://photo20c.chenhua.net/photos/1910s/auto-c36deb90-0da605bf.jpg)

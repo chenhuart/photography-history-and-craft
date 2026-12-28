@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Photograph - Group Aboard Ship, Chinese, circa 1930s-1940s"
-title_original: "Photograph - Group Aboard Ship, Chines"
+title: Photograph - Group Aboard Ship, Chinese, circa 1930s-1940s
+title_original: Photograph - Group Aboard Ship, Chines
 title_note: 按源站题名补全
 year: 1930
 date_label: '1930'
@@ -39,14 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-09T10:25:29'
   raw_license: Public domain
   credit: Museums Victoria Collections
-  description: 'Photograph - Group Aboard Ship, Chinese, circa 1930s-1940s | Photograph
-    of a group of adults and children taken on a ship. The people in the photograph
-    are mainly Chinese, and it is likely some members of the Gung family are depicted
-    in the photograph. The Gung family travelled frequently between Australia and
-    China from the 1920s to the 1950s. The Gung family collection documents their
-    experiences of migrating and living in Australia from the 1920s to the 1960s and
-    the gradual easing of the White Australia policy. The man seated centrally at
-    the front of the group has been identified as Wong '
+  description: 'Photograph - Group Aboard Ship, Chinese, circa 1930s-1940s | Photograph of a group of adults and
+    children taken on a ship. The people in the photograph are mainly Chinese, and it is likely some members of
+    the Gung family are depicted in the photograph. The Gung family travelled frequently between Australia and China
+    from the 1920s to the 1950s. The Gung family collection documents their experiences of migrating and living
+    in Australia from the 1920s to the 1960s and the gradual easing of the White Australia policy. The man seated
+    centrally at the front of the group has been identified as Wong '
   date_original: '1930'
   source_ref: File:Photograph - Group Aboard Ship, Chinese, circa 1930s-1940s.jpg
   file_or_record: File:Photograph - Group Aboard Ship, Chinese, circa 1930s-1940s.jpg
@@ -77,14 +75,19 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: a776780cdaf7c5aef291cfd3bd47eaa9d40a0031a7d58b9d210822952e06dc1f
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1930–1940 年代的船上合影照片：中国乘客群体。影像出自维多利亚博物馆（Museums Victoria）收藏；源站著录：照片中成人与儿童在船上合影，人物以中国面孔为主，可能是 Gung（龚）家族成员——该家族在 1920–1950 年代往返于澳大利亚与中国之间，其收藏记录了他们的经历。记录未详署名，经维基共享资源开放，公有领域。
-  
+note: '一张约 1930–1940 年代的船上合影照片：中国乘客群体。影像出自维多利亚博物馆（Museums Victoria）收藏；源站著录：照片中成人与儿童在船上合影，人物以中国面孔为主，可能是 Gung（龚）家族成员——该家族在
+  1920–1950 年代往返于澳大利亚与中国之间，其收藏记录了他们的经历。记录未详署名，经维基共享资源开放，公有领域。
+
+
   画面以船上群像为主体：成人与儿童在船上的合影；船舱或甲板环境构成背景，照片记录了华人移民往返中澳的航程——家族收藏的流传说明其社群史价值。
-  
+
+
   1930–1940 年代的华人移民在澳大利亚与中国间航行，船是主要交通方式；Gung 家族的收藏（Museums Victoria 藏）是华人移民史的私人档案；这张照片因此是移民史与家族史的交叉材料，船上合影是离散社群的常见记录形式。
-  
-  看这张照片先找船上的人物排位与服饰——航程中的家族影像；一张照片里的船，是离散社群的移动家园，合影是他们对「在一起」的坚持。
+
+
+  看这张照片先找船上的人物排位与服饰——航程中的家族影像；一张照片里的船，是离散社群的移动家园，合影是他们对「在一起」的坚持。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Photograph - Group Aboard Ship, Chines](https://photo20c.chenhua.net/photos/1930s/auto-f501f17a-a776780c.jpg)

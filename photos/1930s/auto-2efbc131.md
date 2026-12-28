@@ -32,16 +32,14 @@ commercial_ok: true
 usage_code: U1
 fetched_at: '2026-11-08T22:14:23'
 upstream: commons
-classification: heuristic（按检索词与题名推断，可校正）；region 由 regionfix v1.0 按整词词库校正；provenance
-  v1.0 补齐 rights
+classification: heuristic（按检索词与题名推断，可校正）；region 由 regionfix v1.0 按整词词库校正；provenance v1.0 补齐 rights
 license_snapshot:
   fetched_at: '2026-11-08T22:14:23'
   raw_license: Public domain
   credit: Sloan (?)
-  description: 'Dust Bowl - Dallas, South Dakota 1936 | Buried machinery in barn lot
-    in Dallas , South Dakota , United States during the Dust Bowl , an agricultural,
-    ecological, and economic disaster in the Great Plains region of North America
-    in 1936 | United States Department of Agriculture; Image Number: 00di0971 (original
+  description: 'Dust Bowl - Dallas, South Dakota 1936 | Buried machinery in barn lot in Dallas , South Dakota ,
+    United States during the Dust Bowl , an agricultural, ecological, and economic disaster in the Great Plains
+    region of North America in 1936 | United States Department of Agriculture; Image Number: 00di0971 (original
     link now dead) | Taken on 13 May 1936'
   date_original: '1936'
   source_ref: File:Dust Bowl - Dallas, South Dakota 1936.jpg
@@ -74,14 +72,19 @@ image_repo: 20century
 image_original_sha256: 17d06a65d0f1c59f097ff935115f52fd41c30413e3d23dba611b1c7947f24d76
 image_processing: long-edge-1600-q82
 topic_note: 人工按题名/画面复核校正
-note: |-
-  一张 1936 年 5 月 13 日的纪实照片：南达科他州 Dallas 的农舍场院，机械被尘暴积土掩埋。源站著录：这是大尘暴（Dust Bowl）时期——北美大平原地区的农业、生态与经济灾难——的现场记录；摄影出自美国农业部系统，署名 Sloan（?），影像编号 00di0971。经维基共享资源开放，公有领域。
-  
+note: '一张 1936 年 5 月 13 日的纪实照片：南达科他州 Dallas 的农舍场院，机械被尘暴积土掩埋。源站著录：这是大尘暴（Dust Bowl）时期——北美大平原地区的农业、生态与经济灾难——的现场记录；摄影出自美国农业部系统，署名
+  Sloan（?），影像编号 00di0971。经维基共享资源开放，公有领域。
+
+
   画面以被埋机械为主体：农舍场院中半没于土堆的农机具构成场景；「掩埋的机械」是尘暴最直观的物证——被埋的不只是机器，还有农场生活的秩序。农业部系统的拍摄说明照片兼具灾情记录与行政存档性质。
-  
+
+
   1936 年大尘暴波及大平原诸州，南达科他州是受灾州之一；这类照片记录了尘暴对农业基础设施的侵蚀，是生态史与经济史的双重档案。源站原始链接已失效，照片经由维基共享资源流通。
-  
-  看这张照片先找机械被埋的深度——土堆的高度就是灾情的刻度；一张照片里的农场，是尘暴年代的废墟标本。
+
+
+  看这张照片先找机械被埋的深度——土堆的高度就是灾情的刻度；一张照片里的农场，是尘暴年代的废墟标本。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Dust Bowl - Dallas, South Dakota 1936](https://photo20c.chenhua.net/photos/1930s/auto-2efbc131-17d06a65.jpg)

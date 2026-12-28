@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Disfranchised! Melbourne Punch comic 1866"
-title_original: "Disfranchised! Melbourne Punch comic 1"
+title: Disfranchised! Melbourne Punch comic 1866
+title_original: Disfranchised! Melbourne Punch comic 1
 title_note: 按源站题名补全
 year: 1866
 date_label: '1866'
@@ -39,11 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T10:00:53'
   raw_license: Public domain
   credit: Melbourne Punch
-  description: 'Disfranchised! Melbourne Punch comic 1866 | Melbourne Punch comic,
-    1 February 1866. Caption: DISFRANCHISED! Indignant Ex-Electress — What! no votes?
-    and yet you admit that thing (meaning small gentleman in centre) to the privilege.
-    | DISFRANCHISED! (1866, February 1). Melbourne Punch (Vic. : 1855 - 1900), p.
-    4. Newspapers Collection, State Library Victoria | 1866-02-01'
+  description: 'Disfranchised! Melbourne Punch comic 1866 | Melbourne Punch comic, 1 February 1866. Caption: DISFRANCHISED!
+    Indignant Ex-Electress — What! no votes? and yet you admit that thing (meaning small gentleman in centre) to
+    the privilege. | DISFRANCHISED! (1866, February 1). Melbourne Punch (Vic. : 1855 - 1900), p. 4. Newspapers Collection,
+    State Library Victoria | 1866-02-01'
   date_original: '1866'
   source_ref: File:Disfranchised! Melbourne Punch comic 1866.jpg
   file_or_record: File:Disfranchised! Melbourne Punch comic 1866.jpg
@@ -74,11 +73,15 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: fa8306f4cbccdf1327ec845e5cb27093ea5aa401d06b9e16b9888afb234bff9f
 image_processing: long-edge-1600-q82
-note: |-
-  一帧 1866 年 2 月 1 日的漫画影像：《被剥夺选举权！》（Disfranchised!），出自墨尔本《Punch》漫画杂志。记录署名 Melbourne Punch（维多利亚州 1855–1900 年刊），经维基共享资源开放，公有领域，藏维多利亚州立图书馆报纸馆藏。
+note: '一帧 1866 年 2 月 1 日的漫画影像：《被剥夺选举权！》（Disfranchised!），出自墨尔本《Punch》漫画杂志。记录署名 Melbourne Punch（维多利亚州 1855–1900 年刊），经维基共享资源开放，公有领域，藏维多利亚州立图书馆报纸馆藏。
+
   源站著录保留了漫画题词：「愤怒的前女选民——什么！没有投票权？却承认那个东西（指中间的小个子先生）享有此项特权。」——这是澳大利亚选举权论争的图像证词：1860 年代南澳与维多利亚相继通过选举法扩大白人男性选举权，部分女性一度登记入册，后被逐出；漫画以「前女选民」的愤怒讽刺这一反转。
+
   看这帧图先读中间人物与题词的关系：漫画把法律议题压缩成一个街景对话，图像与文字互相坐实——读 19 世纪漫画，题词就是图例。
-  补充：画面为被剥夺选举权漫画，人物与文字构成主体；观看时先找漫画人物，再看标题文字。
+
+  补充：画面为被剥夺选举权漫画，人物与文字构成主体；观看时先找漫画人物，再看标题文字。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Disfranchised! Melbourne Punch comic 1](https://photo19c.chenhua.net/photos/1860s/auto-b25fd0c9-fa8306f4.jpg)

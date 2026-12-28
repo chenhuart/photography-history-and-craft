@@ -37,11 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T11:40:44'
   raw_license: Public domain
   credit: NASA Marshall Space Flight Center
-  description: 'Mercury Project (6100319) | The launch of the Mercury Atlas (MA-2),
-    an unmarned suborbital Mercury capsule test on February 24, 1961. | This image
-    or video was catalogued by George C. Marshall Space Flight Center of the United
-    States National Aeronautics and Space Administration (NASA) under Photo ID: 6100319
-    . | Taken on 24 February 1961'
+  description: 'Mercury Project (6100319) | The launch of the Mercury Atlas (MA-2), an unmarned suborbital Mercury
+    capsule test on February 24, 1961. | This image or video was catalogued by George C. Marshall Space Flight Center
+    of the United States National Aeronautics and Space Administration (NASA) under Photo ID: 6100319 . | Taken
+    on 24 February 1961'
   date_original: '1961'
   source_ref: File:Mercury Project (6100319).jpg
   file_or_record: File:Mercury Project (6100319).jpg
@@ -72,12 +71,17 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: b9c461864991146a9081a8372af37afcfeac2d79d05943b3430a887da2f89b80
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1961 年 2 月 24 日的纪实照片：水星-阿特拉斯 2 号（Mercury Atlas MA-2）的发射——一次不载人的水星舱亚轨道测试飞行。记录署名 NASA，影像由马歇尔太空飞行中心编目（编号 6100319），经维基共享资源开放，公有领域。
-  
+note: '一张 1961 年 2 月 24 日的纪实照片：水星-阿特拉斯 2 号（Mercury Atlas MA-2）的发射——一次不载人的水星舱亚轨道测试飞行。记录署名 NASA，影像由马歇尔太空飞行中心编目（编号
+  6100319），经维基共享资源开放，公有领域。
+
+
   水星计划先用不载人飞行验证系统：MA-2 于 1961 年 2 月 24 日发射，验证阿特拉斯火箭与水星舱的组合；同年 5 月自由 7 号与 7 月友谊 7 号的载人飞行都以这类测试为基础。这张发射照片属于计划早期的测试档案。
-  
-  看这张照片先看发射瞬间：火箭离台的烟焰、发射台的构型——一次不载人的测试，为载人的水星计划铺路；MA-2 是无水星舱无人的系统验证，测试档案为载人飞行铺路，MA-2 的编号属于计划序列，测试飞行也有自己的档案，编号 6100319 就是证明，测试档案是计划的第一层，水星计划以测试飞行起家。
+
+
+  看这张照片先看发射瞬间：火箭离台的烟焰、发射台的构型——一次不载人的测试，为载人的水星计划铺路；MA-2 是无水星舱无人的系统验证，测试档案为载人飞行铺路，MA-2 的编号属于计划序列，测试飞行也有自己的档案，编号 6100319
+  就是证明，测试档案是计划的第一层，水星计划以测试飞行起家。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Mercury Project (6100319)](https://photo20c.chenhua.net/photos/1960s/auto-d2a85d06-b9c46186.jpg)

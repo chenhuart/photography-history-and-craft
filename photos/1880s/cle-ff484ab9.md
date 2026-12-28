@@ -64,12 +64,17 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 6af60827731d033e4605987c337898a48634cf20871e10bf50e790fde8b04c75
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1887 年的照片：题名「辛迪亚王公、贵族与高级官员，瓜廖尔」（Maharaja Scindia, Nobles, and High Officials, Gwalior），瓜廖尔（今中央印度邦）的土邦宫廷题材。记录署名拉贾·丁·达亚尔（Raja Deen Dayal，1844–1905），现藏克利夫兰艺术博物馆，编号 2016.266.16，以 CC0 开放；源站未附著录，画面内容以题名为据。
-  
-  辛迪亚（Scindia）是马拉塔帝国最强悍的王公家族，瓜廖尔为其首府；王公在 1857 年兵变后选择效忠英廷，地位得以保全，宫廷仪式与肖像摄影随之繁盛。达亚尔是辛迪亚宫廷的常客，为王公与贵族留影是他的重要工作——团体肖像里，王公居中、贵族与官员分列两侧，队列本身就是一种政治地图：谁靠近权力，一目了然。1887 年正值孟买建省与英印帝国礼仪的鼎盛期，这类宫廷合影即其图像见证。
-  
-  看这张照片先找队列的中心：王公的位置、坐具与华盖是权力坐标；再看服饰的等级差异——头巾形制、佩剑与项链的规制，是土邦宫廷身份的无声语言。
+note: '一张 1887 年的照片：题名「辛迪亚王公、贵族与高级官员，瓜廖尔」（Maharaja Scindia, Nobles, and High Officials, Gwalior），瓜廖尔（今中央印度邦）的土邦宫廷题材。记录署名拉贾·丁·达亚尔（Raja
+  Deen Dayal，1844–1905），现藏克利夫兰艺术博物馆，编号 2016.266.16，以 CC0 开放；源站未附著录，画面内容以题名为据。
+
+
+  辛迪亚（Scindia）是马拉塔帝国最强悍的王公家族，瓜廖尔为其首府；王公在 1857 年兵变后选择效忠英廷，地位得以保全，宫廷仪式与肖像摄影随之繁盛。达亚尔是辛迪亚宫廷的常客，为王公与贵族留影是他的重要工作——团体肖像里，王公居中、贵族与官员分列两侧，队列本身就是一种政治地图：谁靠近权力，一目了然。1887
+  年正值孟买建省与英印帝国礼仪的鼎盛期，这类宫廷合影即其图像见证。
+
+
+  看这张照片先找队列的中心：王公的位置、坐具与华盖是权力坐标；再看服饰的等级差异——头巾形制、佩剑与项链的规制，是土邦宫廷身份的无声语言。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Maharaja Scindia, Nobles, and High Officials, Gwalior](https://photo19c.chenhua.net/photos/1880s/cle-ff484ab9-6af60827.jpg)

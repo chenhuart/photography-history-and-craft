@@ -37,22 +37,17 @@ license_snapshot:
   fetched_at: '2026-11-16T19:56:44'
   raw_license: Public domain
   credit: https://www.flickr.com/photos/nasa2explore/9365860176/ ; see also https://images.nasa.gov/details-S75-29719
-  description: The ASTP Apollo Command Module, with astronauts Thomas P. Stafford,
-    Vance D. Brand and Donald K. Slayton aboard, nears a touchdown in the Central
-    Pacific Ocean to conclude the historic joint U.S.-USSR Apollo-Soyuz Test Project
-    docking mission in Earth orbit. The spacecraft splashed down in the Hawaiian Islands
-    area at 4:18 p.m. (CDT), July 24, 1975.
+  description: The ASTP Apollo Command Module, with astronauts Thomas P. Stafford, Vance D. Brand and Donald K.
+    Slayton aboard, nears a touchdown in the Central Pacific Ocean to conclude the historic joint U.S.-USSR Apollo-Soyuz
+    Test Project docking mission in Earth orbit. The spacecraft splashed down in the Hawaiian Islands area at 4:18
+    p.m. (CDT), July 24, 1975.
   date_original: Taken on 24 July 1975
-  source_ref: File:The ASTP Apollo Command Module nears a touchdown in the Central
-    Pacific Ocean.jpg
-  file_or_record: File:The ASTP Apollo Command Module nears a touchdown in the Central
-    Pacific Ocean.jpg
+  source_ref: File:The ASTP Apollo Command Module nears a touchdown in the Central Pacific Ocean.jpg
+  file_or_record: File:The ASTP Apollo Command Module nears a touchdown in the Central Pacific Ocean.jpg
 evidence:
-  claim: 1975-07-24 《The ASTP Apollo Command Module nears a touchdown in the Central
-    Pacific Ocean》，维基共享资源文件页著录
+  claim: 1975-07-24 《The ASTP Apollo Command Module nears a touchdown in the Central Pacific Ocean》，维基共享资源文件页著录
   basis: Wikimedia Commons 文件页著录（题名、日期、许可逐项核对）
-  catalog_id: File:The ASTP Apollo Command Module nears a touchdown in the Central
-    Pacific Ocean.jpg
+  catalog_id: File:The ASTP Apollo Command Module nears a touchdown in the Central Pacific Ocean.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:The_ASTP_Apollo_Command_Module_nears_a_touchdown_in_the_Central_Pacific_Ocean.jpg
   checked_at: '2026-11-16'
   status: 已核对源站著录
@@ -76,12 +71,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 5ef704ccb2a9c0a7145dfe56542d546a1620d64ff0f4fc5d6fa501a11c234335
 image_processing: long-edge-1600-q82
-note: |-
-  一帧 1975 年 7 月的航天影像：阿波罗指令舱在中太平洋上空接近溅落点，舱内是斯塔福德、布兰德与斯莱顿三名美国宇航员，任务为美苏阿波罗-联盟测试计划的对接飞行，源站著录记溅落时间为 1975 年 7 月 24 日下午 4 时 18 分（中部夏令时间），地点在夏威夷群岛附近。记录署名 NASA，公有领域。
-  
+note: '一帧 1975 年 7 月的航天影像：阿波罗指令舱在中太平洋上空接近溅落点，舱内是斯塔福德、布兰德与斯莱顿三名美国宇航员，任务为美苏阿波罗-联盟测试计划的对接飞行，源站著录记溅落时间为 1975 年 7 月 24
+  日下午 4 时 18 分（中部夏令时间），地点在夏威夷群岛附近。记录署名 NASA，公有领域。
+
+
   阿波罗时代的返回方式是海上溅落：指令舱以降落伞减速砸进海面，回收舰队随即出动。这帧影像拍的是溅落前的最后一段——历史任务结束的方式不是降落跑道，而是重新变回一条船。ASTP 作为美苏首次联合任务，它的落幕也带着外交意味：两个系统的飞船在同一片海域收尾。
-  
-  看这帧影像先找舱体下方的伞具与尾焰：航天器的「最后一英里」，靠的是五十年前的降落伞工艺。
+
+
+  看这帧影像先找舱体下方的伞具与尾焰：航天器的「最后一英里」，靠的是五十年前的降落伞工艺。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![The ASTP Apollo Command Module nears a touchdown in the Central Pacific Ocean](https://photo20c.chenhua.net/photos/1970s/auto-36af7e7b-5ef704cc.jpg)

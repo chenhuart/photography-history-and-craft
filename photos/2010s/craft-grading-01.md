@@ -36,14 +36,15 @@ license_snapshot:
   fetched_at: '2026-12-10T21:55:10'
   raw_license: CC BY-SA 4.0
   credit: Own work
-  description: Attendee editing Wikipedia. "Women in Cinema" editatona at Mexico Film Archives, Cineteca Nacional, Mexico City.
+  description: Attendee editing Wikipedia. "Women in Cinema" editatona at Mexico Film Archives, Cineteca Nacional,
+    Mexico City.
   date_original: '2016-10-15 22:55:37'
-  source_ref: 'File:Editatona Mujeres en el cine - 8.jpg'
-  file_or_record: 'File:Editatona Mujeres en el cine - 8.jpg'
+  source_ref: File:Editatona Mujeres en el cine - 8.jpg
+  file_or_record: File:Editatona Mujeres en el cine - 8.jpg
 evidence:
   claim: 2016 影像编辑工作坊
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:Editatona Mujeres en el cine - 8.jpg'
+  catalog_id: File:Editatona Mujeres en el cine - 8.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Editatona_Mujeres_en_el_cine_-_8.jpg
   checked_at: '2026-12-10'
   status: 已核对源站著录
@@ -59,12 +60,17 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Editatona_Mujeres_en_el_cine_-_8.jpg/1920px-Editatona_Mujeres_en_el_cine_-_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/3/34/Editatona_Mujeres_en_el_cine_-_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2016 年 10 月 15 日夜晚拍摄的影像编辑工作坊照片，ProtoplasmaKid 摄，CC BY-SA 4.0 授权；源站题名含「Editatona Mujeres en el cine」——一场电影领域的影像编辑工作坊。
+note: '一张 2016 年 10 月 15 日夜晚拍摄的影像编辑工作坊照片，ProtoplasmaKid 摄，CC BY-SA 4.0 授权；源站题名含「Editatona Mujeres en el cine」——一场电影领域的影像编辑工作坊。
+
   原注把它读成数码调色的协作形态：多人同屏调色，调色从个人暗房手艺变成流水线工序。调色曾是暗房里师傅带徒弟的手艺，数码时代它变成了可以协作的空间：多人同屏调色、参数共享、版本管理。但核心没变——用影调与色彩讲情绪。
+
   这张照片记录的是工作坊现场：屏幕、座位、讨论，调色的「暗房」从暗室搬到了明处的桌子。
+
   调色曾是暗房里师傅带徒弟的手艺，数码时代它变成了可以协作的空间：多人同屏调色、参数共享、版本管理——但核心没变，用影调与色彩讲情绪。
-  看这张现场照先找协作的证据：多人围着同一块屏幕还是各调各的——参数共享与版本管理，是数码调色与暗房手艺的分界线。
+
+  看这张现场照先找协作的证据：多人围着同一块屏幕还是各调各的——参数共享与版本管理，是数码调色与暗房手艺的分界线。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

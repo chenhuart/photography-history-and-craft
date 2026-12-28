@@ -36,14 +36,14 @@ license_snapshot:
   fetched_at: '2026-12-11T21:40:14'
   raw_license: CC BY-SA 3.0
   credit: Own work
-  description: 'en:Passe-Partout (framing)'
+  description: en:Passe-Partout (framing)
   date_original: '2013-04-21'
-  source_ref: 'File:Passe-Partout - 2013-04-21 at 15-52-17.jpg'
-  file_or_record: 'File:Passe-Partout - 2013-04-21 at 15-52-17.jpg'
+  source_ref: File:Passe-Partout - 2013-04-21 at 15-52-17.jpg
+  file_or_record: File:Passe-Partout - 2013-04-21 at 15-52-17.jpg
 evidence:
   claim: 2013 卡纸装裱作品
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:Passe-Partout - 2013-04-21 at 15-52-17.jpg'
+  catalog_id: File:Passe-Partout - 2013-04-21 at 15-52-17.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Passe-Partout_-_2013-04-21_at_15-52-17.jpg
   checked_at: '2026-12-11'
   status: 已核对源站著录
@@ -59,12 +59,17 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Passe-Partout_-_2013-04-21_at_15-52-17.jpg/1920px-Passe-Partout_-_2013-04-21_at_15-52-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/d/d6/Passe-Partout_-_2013-04-21_at_15-52-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2013 年 4 月 21 日拍摄的卡纸装裱作品照片，Kjetil Ree 摄，CC BY-SA 3.0 授权；源站题名用英语写着「Passe-Partout」（卡纸装裱）。
+note: '一张 2013 年 4 月 21 日拍摄的卡纸装裱作品照片，Kjetil Ree 摄，CC BY-SA 3.0 授权；源站题名用英语写着「Passe-Partout」（卡纸装裱）。
+
   原注的读法是「装裱的第一层是卡纸」：一幅用卡纸装裱的作品——窗口压住画边，纸面与作品之间留出呼吸。卡纸装裱（passe-partout）是职业摄影师的成品展示方式：卡纸决定作品的气质，颜色、宽度、材质都在替作品说话，装裱是作品与观众的第一层对话。窗口压住画边，纸面与作品之间留出呼吸的空间——留白不是浪费纸，是给作品与观众之间留一段缓冲的距离。
+
   窗口的大小与卡纸的宽度，直接决定观众站在多远看这幅作品。
+
   看这幅装裱先读卡纸：窗口的宽度与卡纸的颜色是否在替作品说话——卡纸选对了，作品的气人才出得来。
-  卡纸与作品的叠层关系在画面里清晰可辨——窗口边缘、纸面质感与留白比例同时入镜，装裱作为「第一层对话」的物态呈现无遗。
+
+  卡纸与作品的叠层关系在画面里清晰可辨——窗口边缘、纸面质感与留白比例同时入镜，装裱作为「第一层对话」的物态呈现无遗。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

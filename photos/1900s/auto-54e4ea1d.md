@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 16"
-title_original: "Le Tonkin vers 1900 - Kiến Trúc Việt-V"
+title: Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 16
+title_original: Le Tonkin vers 1900 - Kiến Trúc Việt-V
 title_note: 按源站题名补全
 year: 1900
 date_label: '1900'
@@ -39,14 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-09T11:38:16'
   raw_license: Public domain
   credit: Uncredited photographer.
-  description: Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 16 | A photograph
-    showcasing the society of the French protectorate of Tonkin during the 1900's.
-    | Những bức ảnh độc về Hà Nội năm 1900. - Quán bar của người Pháp, Nhà máy rượu
-    đầu tiên của Hà Nội, chân dung một ông quan... là những hình ảnh đặc sắc về Hà
-    Nội trong ấn phẩm "Bắc Kỳ năm 1900" xuất bản ở Pháp hơn một thế kỷ trước. , www.pinterest.com
-    ( Ecosia search / Source image ). Le Tonkin vers 1900. - tháng 11 17, 2013 , Kiến
-    Trúc Việt-Vietnam Architecture ( Ecosia search / Source image ). | 1900s date
-    QS:P,+1900-00-00T00:00:00Z/8
+  description: Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 16 | A photograph showcasing the society
+    of the French protectorate of Tonkin during the 1900's. | Những bức ảnh độc về Hà Nội năm 1900. - Quán bar của
+    người Pháp, Nhà máy rượu đầu tiên của Hà Nội, chân dung một ông quan... là những hình ảnh đặc sắc về Hà Nội
+    trong ấn phẩm "Bắc Kỳ năm 1900" xuất bản ở Pháp hơn một thế kỷ trước. , www.pinterest.com ( Ecosia search /
+    Source image ). Le Tonkin vers 1900. - tháng 11 17, 2013 , Kiến Trúc Việt-Vietnam Architecture ( Ecosia search
+    / Source image ). | 1900s date QS:P,+1900-00-00T00:00:00Z/8
   date_original: '1900'
   source_ref: File:Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 16.jpg
   file_or_record: File:Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 16.jpg
@@ -77,12 +75,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: c9d12541ceccc4fff5dad02142a3796ea7e6de87ffe5a15216bbff1f07899879
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1900 年的黑白纪实照片：法属东京（Tonkin，今越南北部）的社会影像，作者不详，公有领域。源站著录给出系列信息：出自法国出版的一本关于北圻（Bắc Kỳ）1900 年的影像集，收录哈巴内（河内）的法国酒吧、哈巴内第一家酿酒厂、一位官员的肖像等「独特的影像」；该出版在法国刊行已逾一世纪。
-  
+note: '一张约 1900 年的黑白纪实照片：法属东京（Tonkin，今越南北部）的社会影像，作者不详，公有领域。源站著录给出系列信息：出自法国出版的一本关于北圻（Bắc Kỳ）1900 年的影像集，收录哈巴内（河内）的法国酒吧、哈巴内第一家酿酒厂、一位官员的肖像等「独特的影像」；该出版在法国刊行已逾一世纪。
+
+
   世纪之交的河内，法式建筑与本地市井构成殖民城市的日常图景：林荫大道旁是咖啡馆与商铺，远处是寺庙与城墙；酒类制造是殖民经济的重要行业，河内第一家酿酒厂的出现提示了殖民城市消费结构的西化。这类影像集是殖民时代「人类学视野」的产物——既记录也分类，既展示也治理，城市被整理成可供母国消费的景观。照片经维基共享资源开放，公有领域。
-  
-  看这张照片先找建筑立面与街道铺面的材料差别：殖民城市的两层皮，就写在砖石与竹木的分界上。
+
+
+  看这张照片先找建筑立面与街道铺面的材料差别：殖民城市的两层皮，就写在砖石与竹木的分界上。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Le Tonkin vers 1900 - Kiến Trúc Việt-V](https://photo20c.chenhua.net/photos/1900s/auto-54e4ea1d-c9d12541.jpg)

@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "John Sulman on a horse in military uniform"
-title_original: "John Sulman on a horse in military uni"
+title: John Sulman on a horse in military uniform
+title_original: John Sulman on a horse in military uni
 title_note: 按源站题名补全
 year: 1900
 date_label: '1900'
@@ -39,10 +39,9 @@ license_snapshot:
   fetched_at: '2026-11-09T11:34:24'
   raw_license: Public domain
   credit: Charlemont and Co.
-  description: John Sulman on a horse in military uniform | John Sulman on a horse
-    in military uniform, ca.1900, photographer unknown, from vintage print, State
-    Library of New South Wales PXD 963 | State Library of New South Wales PXD 963
-    | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
+  description: John Sulman on a horse in military uniform | John Sulman on a horse in military uniform, ca.1900,
+    photographer unknown, from vintage print, State Library of New South Wales PXD 963 | State Library of New South
+    Wales PXD 963 | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1900'
   source_ref: File:John Sulman on a horse in military uniform.jpg
   file_or_record: File:John Sulman on a horse in military uniform.jpg
@@ -73,12 +72,17 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: dd267d9e09d2785c83fbb9eccd896c69266307dd576227ff6ec0d6ce48b04469
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1900 年的纪实照片：约翰·萨尔蒙（John Sulman）身着军装骑在马上。记录出自 Charlemont and Co 照相馆，属 vintage print，藏于新南威尔士州立图书馆（State Library of New South Wales），编号 PXD 963，经维基共享资源开放，公有领域。
-  
-  源站著录给出两处信息：骑马者署名约翰·萨尔蒙；影像为 vintage print（后期翻印照片），原始底片的拍摄者不详。骑马肖像在世纪之交是身份影像的经典格式——马匹、军装与姿态共同宣告某种地位或荣誉。Charlemont and Co 是悉尼的商业照相馆，其档案留存大量澳洲政要与名人影像。萨尔蒙的身份在画面里没有更多说明，影像的功能是纪念性的：为一次(public)场合或一种社会角色留下标准像。
-  
-  看这张照片先读军装的细节：帽徽、肩章与佩剑——制服的等级语言；再看马的姿态与人的坐姿：骑术与镜头的配合，一张肖像的「体面」如何摆出来。
+note: '一张约 1900 年的纪实照片：约翰·萨尔蒙（John Sulman）身着军装骑在马上。记录出自 Charlemont and Co 照相馆，属 vintage print，藏于新南威尔士州立图书馆（State
+  Library of New South Wales），编号 PXD 963，经维基共享资源开放，公有领域。
+
+
+  源站著录给出两处信息：骑马者署名约翰·萨尔蒙；影像为 vintage print（后期翻印照片），原始底片的拍摄者不详。骑马肖像在世纪之交是身份影像的经典格式——马匹、军装与姿态共同宣告某种地位或荣誉。Charlemont
+  and Co 是悉尼的商业照相馆，其档案留存大量澳洲政要与名人影像。萨尔蒙的身份在画面里没有更多说明，影像的功能是纪念性的：为一次(public)场合或一种社会角色留下标准像。
+
+
+  看这张照片先读军装的细节：帽徽、肩章与佩剑——制服的等级语言；再看马的姿态与人的坐姿：骑术与镜头的配合，一张肖像的「体面」如何摆出来。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![John Sulman on a horse in military uni](https://photo20c.chenhua.net/photos/1900s/auto-3e0d07d8-dd267d9e.jpg)

@@ -36,14 +36,15 @@ license_snapshot:
   fetched_at: '2026-12-11T21:40:14'
   raw_license: CC BY 4.0
   credit: Own work
-  description: “Fine Art Print 1/3” is a limited-edition fine art print from the conceptual art project Light and Relic by Sebastian Blume. The image shows a photographic documentation of the physical print as an ob
+  description: “Fine Art Print 1/3” is a limited-edition fine art print from the conceptual art project Light and
+    Relic by Sebastian Blume. The image shows a photographic documentation of the physical print as an ob
   date_original: '2025'
-  source_ref: 'File:Fine Art Print 1-3 — Light and Relic.jpg'
-  file_or_record: 'File:Fine Art Print 1-3 — Light and Relic.jpg'
+  source_ref: File:Fine Art Print 1-3 — Light and Relic.jpg
+  file_or_record: File:Fine Art Print 1-3 — Light and Relic.jpg
 evidence:
   claim: 2025 限量艺术微喷 1/3
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:Fine Art Print 1-3 — Light and Relic.jpg'
+  catalog_id: File:Fine Art Print 1-3 — Light and Relic.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Fine_Art_Print_1-3_%E2%80%94_Light_and_Relic.jpg
   checked_at: '2026-12-11'
   status: 已核对源站著录
@@ -59,11 +60,16 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/2/2d/Fine_Art_Print_1-3_%E2%80%94_Light_and_Relic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/2/2d/Fine_Art_Print_1-3_%E2%80%94_Light_and_Relic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2025 年上传的限量微喷照片：概念艺术项目《光与遗物》的限量艺术微喷，SebastianBlumeArt 摄，CC BY 4.0 授权；源站题名即「Fine Art Print 1-3——Light and Relic」。
+note: '一张 2025 年上传的限量微喷照片：概念艺术项目《光与遗物》的限量艺术微喷，SebastianBlumeArt 摄，CC BY 4.0 授权；源站题名即「Fine Art Print 1-3——Light and
+  Relic」。
+
   原注的读法是「收藏品身份的三件套」：编号 1/3 的手写标记——版次、编号与签名。限量版画的意义在编号与签名：1/3 的手写标记承诺了稀缺性与作者责任；版数一旦卖完就不再加印，编号是藏品的身份，也是作者对作品流通的控制。数字微喷时代，限量靠的是承诺而非物理限制。
+
   限量微喷的稀有性不在技术门槛，而在作者对版数的承诺——1/3 就是承诺的凭证；签名、版次、编号三件套齐了，作品才从「印刷品」变成「收藏品」。
-  看这张微喷先找编号：1/3 的手写标记就是它的身份证——签名、版次、编号三件套齐了，作品才从「印刷品」变成「收藏品」；限量微喷的稀有性不在技术，而在作者对版数的承诺——这张 1/3 就是承诺的凭证。
+
+  看这张微喷先找编号：1/3 的手写标记就是它的身份证——签名、版次、编号三件套齐了，作品才从「印刷品」变成「收藏品」；限量微喷的稀有性不在技术，而在作者对版数的承诺——这张 1/3 就是承诺的凭证。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

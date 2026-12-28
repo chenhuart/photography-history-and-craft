@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Two monks working in the blacksmith shop at Mission Santa Barbara, ca.1900 (CHS-4070)"
-title_original: "Two monks working in the blacksmith sh"
+title: Two monks working in the blacksmith shop at Mission Santa Barbara, ca.1900 (CHS-4070)
+title_original: Two monks working in the blacksmith sh
 title_note: 按源站题名补全
 year: 1900
 date_label: '1900'
@@ -39,24 +39,19 @@ license_snapshot:
   fetched_at: '2026-11-09T12:32:06'
   raw_license: Public domain
   credit: Pierce, C.C. (Charles C.), 1861-1946
-  description: Two monks working in the blacksmith shop at Mission Santa Barbara,
-    ca.1900 (CHS-4070) | Two monks working in the blacksmith shop at Mission Santa
-    Barbara, ca.1900 Photograph of two monks working in the blacksmith shop at Mission
-    Santa Barbara, ca.1900. They are both wearing the traditional Franciscan habit.
-    One, at left, holds a small item just pulled from the forge (at back) with long
-    tongs on an anvil. He holds a hammer in his other hand. The other brother holds
-    a large sledge hammer over his shoulder facing the first brother. Sundry blacksmith
-    paraphernalia is visible in the wooden shop aro
+  description: Two monks working in the blacksmith shop at Mission Santa Barbara, ca.1900 (CHS-4070) | Two monks
+    working in the blacksmith shop at Mission Santa Barbara, ca.1900 Photograph of two monks working in the blacksmith
+    shop at Mission Santa Barbara, ca.1900. They are both wearing the traditional Franciscan habit. One, at left,
+    holds a small item just pulled from the forge (at back) with long tongs on an anvil. He holds a hammer in his
+    other hand. The other brother holds a large sledge hammer over his shoulder facing the first brother. Sundry
+    blacksmith paraphernalia is visible in the wooden shop aro
   date_original: '1900'
-  source_ref: File:Two monks working in the blacksmith shop at Mission Santa Barbara,
-    ca.1900 (CHS-4070).jpg
-  file_or_record: File:Two monks working in the blacksmith shop at Mission Santa Barbara,
-    ca.1900 (CHS-4070).jpg
+  source_ref: File:Two monks working in the blacksmith shop at Mission Santa Barbara, ca.1900 (CHS-4070).jpg
+  file_or_record: File:Two monks working in the blacksmith shop at Mission Santa Barbara, ca.1900 (CHS-4070).jpg
 evidence:
   claim: 1900 《Two monks working in the blacksmith sh》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Two monks working in the blacksmith shop at Mission Santa Barbara,
-    ca.1900 (CHS-4070).jpg
+  catalog_id: File:Two monks working in the blacksmith shop at Mission Santa Barbara, ca.1900 (CHS-4070).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Two_monks_working_in_the_blacksmith_shop_at_Mission_Santa_Barbara,_ca.1900_(CHS-4070).jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -80,10 +75,13 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: cec5584f78360d5a495eea8c0ab24dfe81458ba5cbbcf10a901c6e1816301362
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1900 年的纪实照片：两名方济会修士在圣巴巴拉修道院的铁匠铺里劳作。记录署名 C.C. Pierce（1861–1946），来源维基共享资源，公有领域，编号 CHS-4070。
-  
-  源站著录给出了清晰的画面：两人都穿着传统方济会会衣，左侧一人在炉边用长钳夹着一件刚锻打好的小物件。修道院作坊里的手工艺是这一时期影像的常见题材——铁匠铺、织坊、磨坊，记录者关注的不是仪式而是劳作本身。修道院经济在西班牙加州时期自有其手工业体系，铁匠铺为修士与社区打制工具与器具，这张照片让一个几乎消失的日常场景留了影。看这张照片先看炉火与铁砧的关系：修士的会衣与铁匠的工具同框，宗教生活与日常生计在同一个空间里并存，这正是这批照片最耐看的地方。Pierce 活跃于世纪之交的加利福尼亚，其照片多经 California Historic Library 等机构数字化入 Commons，编号 CHS 系列即其馆藏标识。修道院铁匠铺这样的场景在后世的修葺中已难再见，这张照片因此兼有工艺史与建筑史的双重价值。
+note: '一张约 1900 年的纪实照片：两名方济会修士在圣巴巴拉修道院的铁匠铺里劳作。记录署名 C.C. Pierce（1861–1946），来源维基共享资源，公有领域，编号 CHS-4070。
+
+
+  源站著录给出了清晰的画面：两人都穿着传统方济会会衣，左侧一人在炉边用长钳夹着一件刚锻打好的小物件。修道院作坊里的手工艺是这一时期影像的常见题材——铁匠铺、织坊、磨坊，记录者关注的不是仪式而是劳作本身。修道院经济在西班牙加州时期自有其手工业体系，铁匠铺为修士与社区打制工具与器具，这张照片让一个几乎消失的日常场景留了影。看这张照片先看炉火与铁砧的关系：修士的会衣与铁匠的工具同框，宗教生活与日常生计在同一个空间里并存，这正是这批照片最耐看的地方。Pierce
+  活跃于世纪之交的加利福尼亚，其照片多经 California Historic Library 等机构数字化入 Commons，编号 CHS 系列即其馆藏标识。修道院铁匠铺这样的场景在后世的修葺中已难再见，这张照片因此兼有工艺史与建筑史的双重价值。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Two monks working in the blacksmith sh](https://photo20c.chenhua.net/photos/1900s/auto-a054a05c-cec5584f.jpg)

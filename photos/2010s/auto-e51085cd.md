@@ -37,14 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-08T22:16:37'
   raw_license: Public domain
   credit: NASA, ESA, and the Hubble Heritage Team (STScI/AURA)
-  description: Pillars of creation 2014 HST WFC3-UVIS full-res denoised | NASA's Hubble
-    Space Telescope has revisited the famous Pillars of Creation , originally photographed
-    in 1995, revealing a sharper and wider view of the structures in this visible-light
-    image. Astronomers combined several Hubble exposures to assemble the wider view.
-    The towering pillars are about 5 light-years tall. The dark, finger-like feature
-    at bottom right may be a smaller version of the giant pillars. The new image was
-    taken with Hubble's versatile and sharp-eyed Wide Field Camera 3 . The pillars
-    are bathed in the blistering ultra
+  description: Pillars of creation 2014 HST WFC3-UVIS full-res denoised | NASA's Hubble Space Telescope has revisited
+    the famous Pillars of Creation , originally photographed in 1995, revealing a sharper and wider view of the
+    structures in this visible-light image. Astronomers combined several Hubble exposures to assemble the wider
+    view. The towering pillars are about 5 light-years tall. The dark, finger-like feature at bottom right may be
+    a smaller version of the giant pillars. The new image was taken with Hubble's versatile and sharp-eyed Wide
+    Field Camera 3 . The pillars are bathed in the blistering ultra
   date_original: '2014'
   source_ref: File:Pillars of creation 2014 HST WFC3-UVIS full-res denoised.jpg
   file_or_record: File:Pillars of creation 2014 HST WFC3-UVIS full-res denoised.jpg
@@ -75,11 +73,16 @@ image_century: 21century
 image_repo: 21century
 image_original_sha256: e41ddb45e0fb19f8e1d73fb59dfe7da3e3036c0586339eb22043e623dc6eee22
 image_processing: long-edge-1600-q82
-note: |-
-  一帧 2014 年的影像：哈勃空间望远镜以宽视野相机 3 号紫外可见光通道（WFC3-UVIS）重访「创生之柱」，源站著录写明与 1995 年的原始拍摄相比，这次可见光影像更锐、视野更宽，由多帧曝光合成，柱体高约 5 光年，暗色指状结构是柱间气流，记录署名 NASA、ESA 与哈勃遗产团队（STScI/AURA），公有领域。
+note: '一帧 2014 年的影像：哈勃空间望远镜以宽视野相机 3 号紫外可见光通道（WFC3-UVIS）重访「创生之柱」，源站著录写明与 1995 年的原始拍摄相比，这次可见光影像更锐、视野更宽，由多帧曝光合成，柱体高约
+  5 光年，暗色指状结构是柱间气流，记录署名 NASA、ESA 与哈勃遗产团队（STScI/AURA），公有领域。
+
   1995 年的「创生之柱」是哈勃最著名的图像之一；2014 年的重访隔了 19 年，相机换了、分辨率翻了倍。鹰状星云里的这三根柱是恒星形成的现场——柱顶的气柱正在被年轻恒星的辐射侵蚀，最终会散。两次拍摄之间，宇宙没有变，变的只是看它的能力。
+
   创生之柱的柱体由分子气体与尘埃构成，高度约五光年——柱顶的气柱正在被附近年轻恒星的紫外辐射侵蚀，这种侵蚀在几百万年的尺度上会彻底摧毁柱体。
-  看这帧影像先找柱顶的「丝状物」：那些细丝是被恒星风吹散的气体——创生与毁灭，在同一张照片里。
+
+  看这帧影像先找柱顶的「丝状物」：那些细丝是被恒星风吹散的气体——创生与毁灭，在同一张照片里。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Pillars of creation 2014 HST WFC3-UVIS](https://photo21c.chenhua.net/photos/2010s/auto-e51085cd-e41ddb45.jpg)

@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: Album de l'Isthme de Suez - A. Couvreux entrepreneur à Vigneux (S&O) - Cuvier,
-  photographe à El-Guisr (Egypte) - btv1b84514946 (43 of 48)
+title: Album de l'Isthme de Suez - A. Couvreux entrepreneur à Vigneux (S&O) - Cuvier, photographe à El-Guisr (Egypte)
+  - btv1b84514946 (43 of 48)
 year: 1860
 date_label: 1860s
 era: 19世纪
@@ -38,21 +38,20 @@ license_snapshot:
   fetched_at: '2026-11-16T20:21:33'
   raw_license: Public domain
   credit: Bibliothèque nationale de France
-  description: 'Sujet : Canaux -- Conception et construction Chantiers de construction
-    Travaux publics -- Équipement Engins de terrassement Locomotives Suez, Canal de
-    (Égypte) Port-Saïd (Égypte) Ismaïlia (Égypte) Paysages -- 1800-1869 Vues d''architecture
-    -- 1800-1869 Langue : français'
+  description: 'Sujet : Canaux -- Conception et construction Chantiers de construction Travaux publics -- Équipement
+    Engins de terrassement Locomotives Suez, Canal de (Égypte) Port-Saïd (Égypte) Ismaïlia (Égypte) Paysages --
+    1800-1869 Vues d''architecture -- 1800-1869 Langue : français'
   date_original: 1867 date QS:P571,+1867-00-00T00:00:00Z/9
-  source_ref: File:Album de l'Isthme de Suez - A. Couvreux entrepreneur à Vigneux
-    (S&O) - Cuvier, photographe à El-Guisr (Egypte) - btv1b84514946 (43 of 48).jpg
-  file_or_record: File:Album de l'Isthme de Suez - A. Couvreux entrepreneur à Vigneux
-    (S&O) - Cuvier, photographe à El-Guisr (Egypte) - btv1b84514946 (43 of 48).jpg
+  source_ref: File:Album de l'Isthme de Suez - A. Couvreux entrepreneur à Vigneux (S&O) - Cuvier, photographe à
+    El-Guisr (Egypte) - btv1b84514946 (43 of 48).jpg
+  file_or_record: File:Album de l'Isthme de Suez - A. Couvreux entrepreneur à Vigneux (S&O) - Cuvier, photographe
+    à El-Guisr (Egypte) - btv1b84514946 (43 of 48).jpg
 evidence:
-  claim: 1860s 《Album de l'Isthme de Suez - A. Couvreux entrepreneur à Vigneux (S&O)
-    - Cuvier, photographe à El-Guisr (Egypte) - btv1b84514946 (43 of 48)》，维基共享资源文件页著录
+  claim: 1860s 《Album de l'Isthme de Suez - A. Couvreux entrepreneur à Vigneux (S&O) - Cuvier, photographe à El-Guisr
+    (Egypte) - btv1b84514946 (43 of 48)》，维基共享资源文件页著录
   basis: Wikimedia Commons 文件页著录（题名、日期、许可逐项核对）
-  catalog_id: File:Album de l'Isthme de Suez - A. Couvreux entrepreneur à Vigneux
-    (S&O) - Cuvier, photographe à El-Guisr (Egypte) - btv1b84514946 (43 of 48).jpg
+  catalog_id: File:Album de l'Isthme de Suez - A. Couvreux entrepreneur à Vigneux (S&O) - Cuvier, photographe à
+    El-Guisr (Egypte) - btv1b84514946 (43 of 48).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Album_de_l%27Isthme_de_Suez_-_A._Couvreux_entrepreneur_%C3%A0_Vigneux_%28S%26O%29_-_Cuvier%2C_photographe_%C3%A0_El-Guisr_%28Egypte%29_-_btv1b84514946_%2843_of_48%29.jpg
   checked_at: '2026-11-16'
   status: 已核对源站著录
@@ -76,11 +75,16 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: d1a449b503abd1cb3531d67bee13f7dedfc31334a8320470e0bccba713f390e0
 image_processing: long-edge-1600-q82
-note: |-
-  一帧 1860 年代苏伊士地峡 album 照片：《苏伊士地峡相册》第 43 幅（共 48 幅）。记录署名库维耶（Cuvier），1860 年代驻埃及摄影师，为法国承包商 A. 库弗雷（Entreprise Couvreux，维涅）拍摄；经维基共享资源开放，公有领域，法国国家图书馆藏（编号 btv1b84514946）。
+note: '一帧 1860 年代苏伊士地峡 album 照片：《苏伊士地峡相册》第 43 幅（共 48 幅）。记录署名库维耶（Cuvier），1860 年代驻埃及摄影师，为法国承包商 A. 库弗雷（Entreprise Couvreux，维涅）拍摄；经维基共享资源开放，公有领域，法国国家图书馆藏（编号
+  btv1b84514946）。
+
   相册编号 43 已近尾声——源站法文主题词显示相册覆盖运河施工各工序与塞得港、伊斯梅利亚等聚落，后段多为竣工阶段的场景。1869 年运河通航在即，工程影像从「挖土」转向「成形」：码头、船闸与城镇面貌逐步取代单纯的工地。
+
   看这帧图先找工程成形的迹象：渠道、岸壁或建筑——与相册前段的机械特写对读，可以看出同一工程在影像里的生命周期。
-  补充：画面为苏伊士地峡相册第 43 幅，地峡工程与沙漠构成主体；观看时先找工程的走向，再看地貌的分布。
+
+  补充：画面为苏伊士地峡相册第 43 幅，地峡工程与沙漠构成主体；观看时先找工程的走向，再看地貌的分布。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Album de l'Isthme de Suez - A. Couvreux entrepreneur à Vigneux (S&O) - Cuvier, photographe à El-Guisr (Egypte) - btv1b84514946 (43 of 48)](https://photo19c.chenhua.net/photos/1860s/auto-a431c3f4-d1a449b5.jpg)

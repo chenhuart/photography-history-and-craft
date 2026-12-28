@@ -37,16 +37,14 @@ license_snapshot:
   fetched_at: '2026-11-08T21:26:44'
   raw_license: Public domain
   credit: William Anders
-  description: AS08-13-2329 | The first Earthrise photographed by humans | NASA Apollo
-    Archive ( http://www.hq.nasa.gov/office/pao/History/alsj/a410/AS8-13-2329HR.jpg
+  description: AS08-13-2329 | The first Earthrise photographed by humans | NASA Apollo Archive ( http://www.hq.nasa.gov/office/pao/History/alsj/a410/AS8-13-2329HR.jpg
     ) | 1968-12-24
   date_original: '1968'
   source_ref: File:AS08-13-2329.jpg
   file_or_record: File:AS08-13-2329.jpg
 evidence:
   claim: 1968 年阿波罗 8 号第一张地出，NASA 档案编号 AS08-13-2329
-  basis: Wikimedia Commons 文件页著录（题名 AS08-13-2329，描述写明 the first Earthrise photographed
-    by humans）
+  basis: Wikimedia Commons 文件页著录（题名 AS08-13-2329，描述写明 the first Earthrise photographed by humans）
   catalog_id: File:AS08-13-2329.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:AS08-13-2329.jpg
   checked_at: '2026-11-08'
@@ -71,12 +69,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 93eb5406ddc91e67f32c832a3099e0de89a97fc2bcd318c4108ff554e7b2fb15
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1968 年 12 月 24 日的航天影像：阿波罗 8 号绕到月球背面又转回来时，地球从月球地平线上升起——人类第一次拍下「自己住的地方是一个升起的天体」。档案编号 AS08-13-2329，记录署名威廉·安德斯（William Anders），影像经维基共享资源开放，公有领域。
-  
+note: '一张 1968 年 12 月 24 日的航天影像：阿波罗 8 号绕到月球背面又转回来时，地球从月球地平线上升起——人类第一次拍下「自己住的地方是一个升起的天体」。档案编号 AS08-13-2329，记录署名威廉·安德斯（William
+  Anders），影像经维基共享资源开放，公有领域。
+
+
   阿波罗 8 号是人类第一次载人绕月飞行：三名宇航员进入月球轨道，从月球背面出来后拍到地球升起的瞬间。此前人类拍过无数次地球，但从来没有从这个角度——家园不再是脚下的地面，而是可以看见升起与落下的球体——人类第一次从外部看自己的家。后来所有关于整体的说法，差不多都从这一帧开始。
-  
-  看这帧图先找地球的位置：月球地平线之上、弧形的晨昏线，地球的蓝色与月面的灰白同框——一张照片改变了人类看自己的方式。
+
+
+  看这帧图先找地球的位置：月球地平线之上、弧形的晨昏线，地球的蓝色与月面的灰白同框——一张照片改变了人类看自己的方式。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![第一次看见地出](https://photo20c.chenhua.net/photos/1960s/1968-earthrise-first-93eb5406.jpg)

@@ -36,12 +36,11 @@ classification: provenance v1.0 补齐 rights
 license_snapshot:
   fetched_at: '2026-11-08T20:01:14'
   raw_license: pd
-  credit: This image is available from the United States Library of Congress 's Prints
-    and Photographs division under the digital ID jpd.02541 . This tag does not indicat
-  description: 'An attack on Beijing Castle during the Boxer Rebellion . Translation
-    of Japanese text: Top, center: The Fall of the Pekin Castle The Hostile Army Being
-    Beaten Away From The Imperial Castle By The Allied Armies (same as English on
-    bottom) To'
+  credit: This image is available from the United States Library of Congress 's Prints and Photographs division
+    under the digital ID jpd.02541 . This tag does not indicat
+  description: 'An attack on Beijing Castle during the Boxer Rebellion . Translation of Japanese text: Top, center:
+    The Fall of the Pekin Castle The Hostile Army Being Beaten Away From The Imperial Castle By The Allied Armies
+    (same as English on bottom) To'
   date_original: September 1900 date QS:P571,+1900-09-00T00:00:00Z/10
   source_ref: null
   file_or_record: File:Beijing Castle Boxer Rebellion 1900 FINAL.jpg
@@ -72,8 +71,10 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 07f10adfdc1cfc7746191472a9fb1a79e6b8a7ec2d0fdddc81ee6dbec56e9876
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1900 年的纪实照片：义和团运动期间的北京城，记录了城墙、街口与行人的场景。作者为日本摄影师笠原仲二郎，来源为维基共享资源，公有领域。源站日文说明记载了北京城一带的战事，画面把城墙、街口与行人一起收进底片。1900 年是列强在华军事与外交活动最密集的年份之一，北京城内的战事与占领被多国的随军或随使摄影者记录；笠原仲二郎是日本随军摄影师，这类照片之所以散落在多国馆藏中，正是因为那个年代列强在华都有类似的活动。笠原仲二郎的日本随军摄影记录，是这批影像中少数由东亚摄影者留下的现场记录。看这张照片先找城墙与建筑的轮廓，再注意画面中人物的活动——那是那个动荡年代的现场感，也是这座城市被镜头记录的早期时刻之一。
+note: 一张 1900 年的纪实照片：义和团运动期间的北京城，记录了城墙、街口与行人的场景。作者为日本摄影师笠原仲二郎，来源为维基共享资源，公有领域。源站日文说明记载了北京城一带的战事，画面把城墙、街口与行人一起收进底片。1900
+  年是列强在华军事与外交活动最密集的年份之一，北京城内的战事与占领被多国的随军或随使摄影者记录；笠原仲二郎是日本随军摄影师，这类照片之所以散落在多国馆藏中，正是因为那个年代列强在华都有类似的活动。笠原仲二郎的日本随军摄影记录，是这批影像中少数由东亚摄影者留下的现场记录。看这张照片先找城墙与建筑的轮廓，再注意画面中人物的活动——那是那个动荡年代的现场感，也是这座城市被镜头记录的早期时刻之一。
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![1900 年的北京城](https://photo20c.chenhua.net/photos/1900s/commons-1900-beijing-07f10adf.jpg)

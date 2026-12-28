@@ -37,25 +37,19 @@ license_snapshot:
   fetched_at: '2026-11-16T19:16:41'
   raw_license: Public domain
   credit: NASA Image and Video Library JSC Gateway to Astronaut Photography of Earth
-  description: STS031-76-023 - During STS-31, the Hubble Space Telescope (HST) grappled
-    by the remote manipulator system (RMS) end effector is held in appendage deploy
-    position above Discovery, Orbiter Vehicle (OV) 103. The solar array (SA) bistem
-    cassette has been released from its latch fittings. The bistem spreader bars begin
-    to unfurl the SA wing. The secondary deployment mechanism (SDM) handle is visible
-    at the SA end. Stowed against either side of the HST System Support Module (SSM)
-    forward shell are the high-gain antennae (HGA). Puerto Rico and the Dominican
-    Republic are recognizable at the left of the frame.
+  description: STS031-76-023 - During STS-31, the Hubble Space Telescope (HST) grappled by the remote manipulator
+    system (RMS) end effector is held in appendage deploy position above Discovery, Orbiter Vehicle (OV) 103. The
+    solar array (SA) bistem cassette has been released from its latch fittings. The bistem spreader bars begin to
+    unfurl the SA wing. The secondary deployment mechanism (SDM) handle is visible at the SA end. Stowed against
+    either side of the HST System Support Module (SSM) forward shell are the high-gain antennae (HGA). Puerto Rico
+    and the Dominican Republic are recognizable at the left of the frame.
   date_original: '1990-04-25'
-  source_ref: File:STS-31 Hubble Space Telescope (HST) pre-deployment procedures aboard
-    Discovery.jpg
-  file_or_record: File:STS-31 Hubble Space Telescope (HST) pre-deployment procedures
-    aboard Discovery.jpg
+  source_ref: File:STS-31 Hubble Space Telescope (HST) pre-deployment procedures aboard Discovery.jpg
+  file_or_record: File:STS-31 Hubble Space Telescope (HST) pre-deployment procedures aboard Discovery.jpg
 evidence:
-  claim: 1990-04-25 《STS-31 Hubble Space Telescope (HST) pre-deployment procedures
-    aboard Discovery》，维基共享资源文件页著录
+  claim: 1990-04-25 《STS-31 Hubble Space Telescope (HST) pre-deployment procedures aboard Discovery》，维基共享资源文件页著录
   basis: Wikimedia Commons 文件页著录（题名、日期、许可逐项核对）
-  catalog_id: File:STS-31 Hubble Space Telescope (HST) pre-deployment procedures aboard
-    Discovery.jpg
+  catalog_id: File:STS-31 Hubble Space Telescope (HST) pre-deployment procedures aboard Discovery.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:STS-31_Hubble_Space_Telescope_%28HST%29_pre-deployment_procedures_aboard_Discovery.jpg
   checked_at: '2026-11-16'
   status: 已核对源站著录
@@ -79,11 +73,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: a89380cf642df0712dda679b70dca429fea61f534a953a79f525731ab603da16
 image_processing: long-edge-1600-q82
-note: |-
-  一帧 1990 年 4 月 25 日的航天影像：STS-31 任务中哈勃空间望远镜的部署前程序，编号 STS031-76-023。源站著录写明：机械臂末端执行器抓持的望远镜被保持在「附翼部署位置」，太阳翼双稳态盒已解除锁扣，展开杆开始舒展太阳翼，次级部署机构的把手可见。记录署名 NASA，公有领域。
+note: '一帧 1990 年 4 月 25 日的航天影像：STS-31 任务中哈勃空间望远镜的部署前程序，编号 STS031-76-023。源站著录写明：机械臂末端执行器抓持的望远镜被保持在「附翼部署位置」，太阳翼双稳态盒已解除锁扣，展开杆开始舒展太阳翼，次级部署机构的把手可见。记录署名
+  NASA，公有领域。
+
   部署前程序是一连串「解除」：锁扣、插销、线缆连接逐一释放，每一步都有检查单。这帧影像拍的是解除链的中段——盒子已开、翼已展、把手可见，机械动作环环相扣。太空任务里没有「一次性动作」，只有被拆成几十步的「小动作」。
+
   看这帧影像先找那个把手：一个小小的机械件，决定两台太阳翼能不能打开——复杂系统的成败，常常系在最不起眼的零件上。
-  补充：画面中展开杆与把手细节清晰，太阳翼半展，机械臂稳持镜体；帧编号 STS031-76-023，出自 NASA 档案影像。
+
+  补充：画面中展开杆与把手细节清晰，太阳翼半展，机械臂稳持镜体；帧编号 STS031-76-023，出自 NASA 档案影像。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![STS-31 Hubble Space Telescope (HST) pre-deployment procedures aboard Discovery](https://photo20c.chenhua.net/photos/1990s/auto-a21c35b7-a89380cf.jpg)

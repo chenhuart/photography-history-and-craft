@@ -37,10 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-08T22:21:46'
   raw_license: Public domain
   credit: George Grantham Bain Collection
-  description: Johnny Evers 1910 FINAL2sh | Johnny Evers (1881 – 1947), Major League
-    Baseball player and manager | This image is available from the United States Library
-    of Congress 's Prints and Photographs division under the digital ID cph.3c09114
-    . This tag does not indicate the copyright status of the attached work. A normal
+  description: Johnny Evers 1910 FINAL2sh | Johnny Evers (1881 – 1947), Major League Baseball player and manager
+    | This image is available from the United States Library of Congress 's Prints and Photographs division under
+    the digital ID cph.3c09114 . This tag does not indicate the copyright status of the attached work. A normal
     copyright tag is still required. See Commons:Licensing . | 1910
   date_original: '1910'
   source_ref: File:Johnny Evers 1910 FINAL2sh.jpg
@@ -72,12 +71,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 334b4fc91fd8c76cc23ae2789ee4262eb8b865b951e96f11d44f11ec85770854
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1910 年的新闻照片：棒球手 Johnny Evers（1881–1947）。记录署名 George Grantham Bain Collection，藏美国国会图书馆（数字号 cph.3c09114），公有领域；源站著录：Evers 是美国职棒大联盟球员与管理者。
-  
+note: '一张 1910 年的新闻照片：棒球手 Johnny Evers（1881–1947）。记录署名 George Grantham Bain Collection，藏美国国会图书馆（数字号 cph.3c09114），公有领域；源站著录：Evers
+  是美国职棒大联盟球员与管理者。
+
+
   Johnny Evers 是 1910 年代大联盟最著名的二垒手之一，效力芝加哥小熊队期间以防守技巧与球场智慧著称，也是著名的『Tinker to Evers to Chance』双杀组合成员，后来入选棒球名人堂；贝因图片社为其拍摄肖像，记录了棒球明星在世纪之交的公众形象——明星脸孔是体育新闻的硬通货，照片是明星制度的基础材料。
-  
-  来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先注意球员的着装与姿态：棒球制服的早期形制与站姿的正式感，说明这是肖像照而非比赛照——明星照片的功能是把运动员变成可辨认的公众符号；注意手套与球帽的细节，那是球员身份的道具语言，也是年代判断的依据。
+
+
+  来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先注意球员的着装与姿态：棒球制服的早期形制与站姿的正式感，说明这是肖像照而非比赛照——明星照片的功能是把运动员变成可辨认的公众符号；注意手套与球帽的细节，那是球员身份的道具语言，也是年代判断的依据。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Johnny Evers 1910 FINAL2sh](https://photo20c.chenhua.net/photos/1910s/auto-fa2ef93b-334b4fc9.jpg)

@@ -37,13 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-08T21:58:22'
   raw_license: Public domain
   credit: Unknown photographer
-  description: Avro Tudor - The Berlin Airlift 1948 - 1949 HU98410 | The Berlin Airlift
-    1948 - 1949 A civil registered Avro Tudor V, G-AKBY, of Airflight Ltd (owned by
-    the wartime commander of No 8 Group RAF, Air Vice Marshal Donald Bennett) refuels
-    at Wunstorf aerodrome during the Berlin Airlift, November 1948. Tudor V aircraft
-    were used as fuel tankers during the Airlift. | http://media.iwm.org.uk/iwm/mediaLib//11/media-11817/large.jpg
-    This photograph HU 98410 comes from the collections of the Imperial War Museums
-    . | Taken in November 1948
+  description: Avro Tudor - The Berlin Airlift 1948 - 1949 HU98410 | The Berlin Airlift 1948 - 1949 A civil registered
+    Avro Tudor V, G-AKBY, of Airflight Ltd (owned by the wartime commander of No 8 Group RAF, Air Vice Marshal Donald
+    Bennett) refuels at Wunstorf aerodrome during the Berlin Airlift, November 1948. Tudor V aircraft were used
+    as fuel tankers during the Airlift. | http://media.iwm.org.uk/iwm/mediaLib//11/media-11817/large.jpg This photograph
+    HU 98410 comes from the collections of the Imperial War Museums . | Taken in November 1948
   date_original: '1948'
   source_ref: File:Avro Tudor - The Berlin Airlift 1948 - 1949 HU98410.jpg
   file_or_record: File:Avro Tudor - The Berlin Airlift 1948 - 1949 HU98410.jpg
@@ -74,12 +72,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 50e3c703452aa715d1b9568ff306c609171a0d2136d45ca2a68341e587b4491d
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1948 年 11 月的柏林空运纪实照片：一架民航注册的 Avro Tudor V 型运输机 G-AKBY，属 Airflight 公司（老板为二战时期皇家空军第 8 大队指挥官唐纳德·贝内特空军准将），正在温斯多夫机场加油。源站著录写明，图多尔 V 型机在空运期间被用作燃料运输机。记录作者不详（源站未著录），影像属帝国战争博物馆馆藏（编号 HU 98410），经维基共享资源开放，公有领域。
-  
+note: '一张 1948 年 11 月的柏林空运纪实照片：一架民航注册的 Avro Tudor V 型运输机 G-AKBY，属 Airflight 公司（老板为二战时期皇家空军第 8 大队指挥官唐纳德·贝内特空军准将），正在温斯多夫机场加油。源站著录写明，图多尔
+  V 型机在空运期间被用作燃料运输机。记录作者不详（源站未著录），影像属帝国战争博物馆馆藏（编号 HU 98410），经维基共享资源开放，公有领域。
+
+
   柏林空运的运力缺口，靠征用民航填补：Airflight 这类由战时航空界人士组建的公司，把图多尔客机改作燃料货机，与军机共同构成输油网络。温斯多夫机场是中转节点，加油画面正是空运的「加油循环」——燃料进来，才能再运出去。
-  
-  看这张照片先认机型：图多尔的机身与机翼布局、加油的态势——一架民航客机，就这样成了空运的输油管——机身挂民航牌，肚子里装的是燃料。
+
+
+  看这张照片先认机型：图多尔的机身与机翼布局、加油的态势——一架民航客机，就这样成了空运的输油管——机身挂民航牌，肚子里装的是燃料。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Avro Tudor - The Berlin Airlift 1948 -](https://photo20c.chenhua.net/photos/1940s/auto-98b7d8e1-50e3c703.jpg)

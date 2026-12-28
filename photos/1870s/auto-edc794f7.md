@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Commune de Paris barricade rue de Castiglione 2"
-title_original: "Commune de Paris barricade rue de Cast"
+title: Commune de Paris barricade rue de Castiglione 2
+title_original: Commune de Paris barricade rue de Cast
 title_note: 按源站题名补全
 year: 1871
 date_label: '1871'
@@ -39,11 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T11:38:45'
   raw_license: Public domain
   credit: Bruno Braquehais
-  description: Commune de Paris barricade rue de Castiglione 2 | Exposition La Commune
-    de Paris à l'Hôtel de Ville de Paris (18 mars - 28 mai 2011) - Barricade sur la
-    place Vendôme au débouché de la rue de Castiglione - Photo de Bruno Braquehais,
-    bibliothèque historique de la Ville de Paris. | bibliothèque historique de la
-    Ville de Paris | 1871
+  description: Commune de Paris barricade rue de Castiglione 2 | Exposition La Commune de Paris à l'Hôtel de Ville
+    de Paris (18 mars - 28 mai 2011) - Barricade sur la place Vendôme au débouché de la rue de Castiglione - Photo
+    de Bruno Braquehais, bibliothèque historique de la Ville de Paris. | bibliothèque historique de la Ville de
+    Paris | 1871
   date_original: '1871'
   source_ref: File:Commune de Paris barricade rue de Castiglione 2.jpg
   file_or_record: File:Commune de Paris barricade rue de Castiglione 2.jpg
@@ -74,12 +73,17 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 738028077b481e4129ca5897f9918b36fb1f2cb8d12949085fc278b6a5509b5b
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1871 年的欧洲纪实照片：巴黎公社期间卡斯蒂廖内街（rue de Castiglione）的街垒，旺多姆广场方向。记录署名 Bruno Braquehais，经维基共享资源开放，公有领域；出自巴黎市历史图书馆，曾被用于 2011 年巴黎市政厅「巴黎公社」展览。
-  
-  源站著录写明：街垒位于旺多姆广场，自卡斯蒂廖内街方向进入处；照片由 Braquehais 拍摄。 Braquehais 是公社街垒最早的记录者之一，这张照片与同街的另一帧构成系列：同一处街垒被反复拍摄，说明它本身已是「事件」——被反复拍摄的街垒，已经不只是工事。卡斯蒂廖内街靠近杜乐丽宫，属城市中心——街垒在此，说明公社防线深入 palace 区域。
-  
-  看这张照片先找街垒与广场的关系：封锁的角度与材料；再看周边建筑的体量——中心区的街垒，比边缘区更壮观，也更说明冲突的规模。
+note: '一张 1871 年的欧洲纪实照片：巴黎公社期间卡斯蒂廖内街（rue de Castiglione）的街垒，旺多姆广场方向。记录署名 Bruno Braquehais，经维基共享资源开放，公有领域；出自巴黎市历史图书馆，曾被用于
+  2011 年巴黎市政厅「巴黎公社」展览。
+
+
+  源站著录写明：街垒位于旺多姆广场，自卡斯蒂廖内街方向进入处；照片由 Braquehais 拍摄。 Braquehais 是公社街垒最早的记录者之一，这张照片与同街的另一帧构成系列：同一处街垒被反复拍摄，说明它本身已是「事件」——被反复拍摄的街垒，已经不只是工事。卡斯蒂廖内街靠近杜乐丽宫，属城市中心——街垒在此，说明公社防线深入
+  palace 区域。
+
+
+  看这张照片先找街垒与广场的关系：封锁的角度与材料；再看周边建筑的体量——中心区的街垒，比边缘区更壮观，也更说明冲突的规模。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Commune de Paris barricade rue de Cast](https://photo19c.chenhua.net/photos/1870s/auto-edc794f7-73802807.jpg)

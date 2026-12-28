@@ -37,10 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-08T21:58:10'
   raw_license: Public domain
   credit: Cofod, Arthur Jr
-  description: Hindenburg disaster (2) | Left side view of German airship Zeppelin
-    LZ 129 'Hindenburg' burning at Lakehurst, New Jersey, 6 May 1937; the disaster
-    occured while the airship was landing. In this photo, three-quarters of the airship,
-    which is level, appears to be on fire. | http://airandspace.si.edu/collections/artifact.cfm?object=siris_arc_364850
+  description: Hindenburg disaster (2) | Left side view of German airship Zeppelin LZ 129 'Hindenburg' burning at
+    Lakehurst, New Jersey, 6 May 1937; the disaster occured while the airship was landing. In this photo, three-quarters
+    of the airship, which is level, appears to be on fire. | http://airandspace.si.edu/collections/artifact.cfm?object=siris_arc_364850
     | Taken on 6 May 1937
   date_original: '1937'
   source_ref: File:Hindenburg disaster (2).jpg
@@ -72,14 +71,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 3f6c8abea36d1f000062fa73417f30d911be8ceb1e12dae0bfc48458a60cfc01
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1937 年 5 月 6 日的新闻照片：兴登堡号飞艇燃烧场景之二。摄影出自 Arthur Cofod Jr.；源站著录：飞艇左侧视角，约四分之三的艇身起火且保持水平——灾难发生在着陆过程中。影像经维基共享资源开放，公有领域。
-  
+note: '一张 1937 年 5 月 6 日的新闻照片：兴登堡号飞艇燃烧场景之二。摄影出自 Arthur Cofod Jr.；源站著录：飞艇左侧视角，约四分之三的艇身起火且保持水平——灾难发生在着陆过程中。影像经维基共享资源开放，公有领域。
+
+
   画面以水平姿态的飞艇为主体：约四分之三的艇身燃烧，艇体保持平衡；与同系列另一张（auto-027727b9）相比，这张的姿态更水平，火焰覆盖更大，是灾难序列中的关键帧。
-  
+
+
   兴登堡号灾难发生于 1937 年 5 月 6 日，是商业航空史的转折点；Cofod 的同系列照片以不同瞬间构成完整记录，这张的水平姿态说明燃烧尚处于早期阶段——序列照片的价值，在于它们拼出了时间。
-  
-  看这张照片先比较两张同系列照片的姿态差异——上仰与水平的两张，把灾难的时间轴显影出来；单张照片是新闻，序列才是历史。
+
+
+  看这张照片先比较两张同系列照片的姿态差异——上仰与水平的两张，把灾难的时间轴显影出来；单张照片是新闻，序列才是历史。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Hindenburg disaster (2)](https://photo20c.chenhua.net/photos/1930s/auto-1e01cc77-3f6c8abe.jpg)

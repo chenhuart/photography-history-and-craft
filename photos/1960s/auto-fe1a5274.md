@@ -37,15 +37,13 @@ license_snapshot:
   fetched_at: '2026-11-09T10:15:45'
   raw_license: Public domain
   credit: Dragiša Modrinjak
-  description: Odprtje otroškega vrtca v Ulici heroja Nandeta na Teznem 1960 (2) |
-    Odprtje otroškega vrtca v Ulici heroja Nandeta na Teznem. | This image is available
-    from the Večer website under the reference number 230425 . This tag does not indicate
-    the copyright status of the attached work. A normal copyright tag is still required.
+  description: Odprtje otroškega vrtca v Ulici heroja Nandeta na Teznem 1960 (2) | Odprtje otroškega vrtca v Ulici
+    heroja Nandeta na Teznem. | This image is available from the Večer website under the reference number 230425
+    . This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required.
     See Commons:Licensing for more information. | 1960-03-13
   date_original: '1960'
   source_ref: File:Odprtje otroškega vrtca v Ulici heroja Nandeta na Teznem 1960 (2).jpg
-  file_or_record: File:Odprtje otroškega vrtca v Ulici heroja Nandeta na Teznem 1960
-    (2).jpg
+  file_or_record: File:Odprtje otroškega vrtca v Ulici heroja Nandeta na Teznem 1960 (2).jpg
 evidence:
   claim: 1960 《Odprtje otroškega vrtca v Ulici heroja》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
@@ -73,11 +71,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: b4660349b18965872b053c295b7d606fdc0457f7a94b763f32c24b7df56788ef
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1960 年 3 月的纪实照片：南斯拉夫（今斯洛文尼亚）特兹内村英雄楠代特街一所幼儿园的开园典礼，画面应为一场社区集会。记录署名 Dragiša Modrinjak，照片由当地报纸《Večer》以编号 230425 存档，经维基共享资源开放，公有领域。
+note: '一张 1960 年 3 月的纪实照片：南斯拉夫（今斯洛文尼亚）特兹内村英雄楠代特街一所幼儿园的开园典礼，画面应为一场社区集会。记录署名 Dragiša Modrinjak，照片由当地报纸《Večer》以编号 230425
+  存档，经维基共享资源开放，公有领域。
+
   源站著录同时提醒：这条档案标签不代表作品版权状态，正常的使用仍需核对授权。战后南斯拉夫的社会建设里，幼儿园、托儿所这类社区设施是「新生活」的基础件——开园典礼是乡镇生活里少数会被拍照留档的公共时刻，这类照片构成基层社会史的底色。
+
   看这张照片先找横幅与人群的位置：一场乡镇典礼的视觉中心是谁定的——照片的构图本身就是时代的排序。
-  补充：画面中横幅与人群环绕幼儿园建筑，社区集会场面可见；帧编号 230425，出自当地报纸存档影像。
+
+  补充：画面中横幅与人群环绕幼儿园建筑，社区集会场面可见；帧编号 230425，出自当地报纸存档影像。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Odprtje otroškega vrtca v Ulici heroja](https://photo20c.chenhua.net/photos/1960s/auto-fe1a5274-b4660349.jpg)

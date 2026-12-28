@@ -38,12 +38,12 @@ license_snapshot:
   credit: Own work
   description: Camera repairer or technician working on a camera sd card slot in Accra Ghana
   date_original: '2024-04-03 17:13:01'
-  source_ref: 'File:Camera technician.jpg'
-  file_or_record: 'File:Camera technician.jpg'
+  source_ref: File:Camera technician.jpg
+  file_or_record: File:Camera technician.jpg
 evidence:
   claim: 2024 相机技师
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:Camera technician.jpg'
+  catalog_id: File:Camera technician.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Camera_technician.jpg
   checked_at: '2026-12-11'
   status: 已核对源站著录
@@ -59,11 +59,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Camera_technician.jpg/1920px-Camera_technician.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/4d/Camera_technician.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2024 年 4 月 3 日下午拍摄于加纳阿克拉的照片：工作台上的相机技师，Amuzujoe 摄，CC BY-SA 4.0 授权；源站题名即「相机技师」。
+note: '一张 2024 年 4 月 3 日下午拍摄于加纳阿克拉的照片：工作台上的相机技师，Amuzujoe 摄，CC BY-SA 4.0 授权；源站题名即「相机技师」。
+
   原注的读法是「保养把故障挡在拍摄之前」：快门组与反光板箱是消耗件，定期保养把故障挡在拍摄之前。相机是机械设备：快门组与反光板箱是消耗件，技师的工作台是摄影行业的另一半——让每一台在役设备多活几年。今天每一台还在快门的相机背后，都有人在替它续命。
+
   看技师工作台先找消耗件：快门组、反光板箱、密封圈——保养就是把更换频率高的零件挡在故障之前，这是摄影行业的另一半；阿克拉的工作台记录，正是这门「另一半行业」的实拍样本——每一台在役相机背后都有这样一张工作台。
-  工作台上摊开工具与零件，技师在台前操作的姿态入镜——日常维护的真实场景，比任何说明书都更接近这门行业的另一半。
+
+  工作台上摊开工具与零件，技师在台前操作的姿态入镜——日常维护的真实场景，比任何说明书都更接近这门行业的另一半。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

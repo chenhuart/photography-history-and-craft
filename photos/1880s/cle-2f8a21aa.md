@@ -64,10 +64,13 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 45c8a28d7f19598bb88977f1d1d9d40b143e1fb3bbf9313dcbcd16b90b174954
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1882 至 1887 年间的纪实照片「Elephant Battery on March at Jhansi」：占西（Jhansi）的象兵队（Elephant Battery）行军场景。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.6），CC0 开放。
-  
-  19 世纪英属印度的炮兵编制中确有以大象驮运重炮的「炮兵队」，占西作为驻军要地，其军事影像留存甚多；Deen Dayal 为军官与官方拍摄操典、仪式与装备，是这类照片的主要来源。象队驮运重炮的组合在 19 世纪末已属没落，这类影像因此是军事史的活化石。看这张照片先找象与炮的关系：象队驮运炮组的队形、人与象的配合，这种「动物重武器」的组合只出现于特定的殖民军事语境——照片记录的是一支正在消失的部队的日常。一支正在消失的部队的日常，被镜头完整记录——活化石的影像价值正在于此。象与炮的组合只出现于殖民军事语境——这张照片因此成了孤证式的记录。
+note: '一张约 1882 至 1887 年间的纪实照片「Elephant Battery on March at Jhansi」：占西（Jhansi）的象兵队（Elephant Battery）行军场景。记录署名 Raja
+  Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.6），CC0 开放。
+
+
+  19 世纪英属印度的炮兵编制中确有以大象驮运重炮的「炮兵队」，占西作为驻军要地，其军事影像留存甚多；Deen Dayal 为军官与官方拍摄操典、仪式与装备，是这类照片的主要来源。象队驮运重炮的组合在 19 世纪末已属没落，这类影像因此是军事史的活化石。看这张照片先找象与炮的关系：象队驮运炮组的队形、人与象的配合，这种「动物重武器」的组合只出现于特定的殖民军事语境——照片记录的是一支正在消失的部队的日常。一支正在消失的部队的日常，被镜头完整记录——活化石的影像价值正在于此。象与炮的组合只出现于殖民军事语境——这张照片因此成了孤证式的记录。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Elephant Battery on March at Jhansi](https://photo19c.chenhua.net/photos/1880s/cle-2f8a21aa-45c8a28d.jpg)

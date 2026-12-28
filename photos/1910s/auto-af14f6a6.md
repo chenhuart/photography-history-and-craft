@@ -37,12 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-09T07:28:20'
   raw_license: Public domain
   credit: Theodor Hilsdorf , Munich (1868-1944)
-  description: 'Ferdinand Graf von Zeppelin um 1915 | Ferdinand Graf von Zeppelin
-    (1838-1917). Halbporträt sitzend, mit einem Familienfoto in der rechten Hand.
-    Fotografie von Theodor Hilsdorf, München um 1915. Vintage print mit Ausschnitt-Kennzeichnung
-    und Atelieraufdruck verso. Silbergelatine chamoise halbmatt, Karton; 21,3 x 17,2
-    cm | http://www.deutschefotothek.de/documents/obj/90075595 Eigentümer: SLUB /
-    Deutsche Fotothek, Reproduktion nach Vorlage Deutsche Akademie der Künste | 1915'
+  description: 'Ferdinand Graf von Zeppelin um 1915 | Ferdinand Graf von Zeppelin (1838-1917). Halbporträt sitzend,
+    mit einem Familienfoto in der rechten Hand. Fotografie von Theodor Hilsdorf, München um 1915. Vintage print
+    mit Ausschnitt-Kennzeichnung und Atelieraufdruck verso. Silbergelatine chamoise halbmatt, Karton; 21,3 x 17,2
+    cm | http://www.deutschefotothek.de/documents/obj/90075595 Eigentümer: SLUB / Deutsche Fotothek, Reproduktion
+    nach Vorlage Deutsche Akademie der Künste | 1915'
   date_original: '1915'
   source_ref: File:Ferdinand Graf von Zeppelin um 1915.jpg
   file_or_record: File:Ferdinand Graf von Zeppelin um 1915.jpg
@@ -73,12 +72,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 247732da62a20b8f2edcab1d8524cf91c8fe89d301b61c8e20e13e4daf304878
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1915 年的银盐照片：齐柏林伯爵（Ferdinand Graf von Zeppelin，1838–1917）的坐姿半身像，手中持一张家庭照片。记录署名慕尼黑摄影师 Theodor Hilsdorf，藏德国萨克森州立与普鲁士国家图书馆（SLUB），21.3×17.2 厘米，棕调半亚光银盐照片附纸板，公有领域。
-  
+note: '一张约 1915 年的银盐照片：齐柏林伯爵（Ferdinand Graf von Zeppelin，1838–1917）的坐姿半身像，手中持一张家庭照片。记录署名慕尼黑摄影师 Theodor Hilsdorf，藏德国萨克森州立与普鲁士国家图书馆（SLUB），21.3×17.2
+  厘米，棕调半亚光银盐照片附纸板，公有领域。
+
+
   齐柏林是硬式飞艇的发明人与齐柏林飞艇公司的创始人，一战期间其名字与德国战略空袭联系在一起，成为时代符号。这张约拍摄于一战期间的肖像由慕尼黑摄影家 Hilsdorf 制作，背面有影棚印记与裁切标记，是典型的影棚宣传式肖像。
-  
-  来源为德国照片文献库（Deutschefotothek）/SLUB 藏，公有领域。看这张照片先注意他手中的家庭照：一张公开展览的肖像里夹着一张私密影像，这种公私的并置是世纪之交名人肖像的常用修辞——人物被同时塑造成公众符号与家庭成员。
+
+
+  来源为德国照片文献库（Deutschefotothek）/SLUB 藏，公有领域。看这张照片先注意他手中的家庭照：一张公开展览的肖像里夹着一张私密影像，这种公私的并置是世纪之交名人肖像的常用修辞——人物被同时塑造成公众符号与家庭成员。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Ferdinand Graf von Zeppelin um 1915](https://photo20c.chenhua.net/photos/1910s/auto-af14f6a6-247732da.jpg)

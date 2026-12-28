@@ -32,14 +32,13 @@ commercial_ok: true
 usage_code: U1
 fetched_at: '2026-11-08T22:18:32'
 upstream: commons
-classification: heuristic（按检索词与题名推断，可校正）；region 由 regionfix v1.0 按整词词库校正；provenance
-  v1.0 补齐 rights
+classification: heuristic（按检索词与题名推断，可校正）；region 由 regionfix v1.0 按整词词库校正；provenance v1.0 补齐 rights
 license_snapshot:
   fetched_at: '2026-11-08T22:18:32'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Musicians Jilala music in Morocco, 1900 | musicians of the "Jilala"
-    sufi brotherhood | French colonial image | 1900
+  description: Musicians Jilala music in Morocco, 1900 | musicians of the "Jilala" sufi brotherhood | French colonial
+    image | 1900
   date_original: '1900'
   source_ref: File:Musicians Jilala music in Morocco, 1900.png
   file_or_record: File:Musicians Jilala music in Morocco, 1900.png
@@ -72,12 +71,15 @@ image_original_sha256: 1f8858af4cb4b0df3deccae16fc0dbb44fba10c8e559cf3a60d6aa12d
 image_processing: long-edge-1600-q82
 title_original: Musicians Jilala music in Morocco, 190…
 title_note: 按源站描述补全题名
-note: |-
-  一张 1900 年的纪实照片：摩洛哥吉拉莱（Jilala）苏非教团的乐师。记录未著录拍摄者，源站注明为法国殖民时期的影像（French colonial image），经维基共享资源开放，公有领域。
-  
+note: '一张 1900 年的纪实照片：摩洛哥吉拉莱（Jilala）苏非教团的乐师。记录未著录拍摄者，源站注明为法国殖民时期的影像（French colonial image），经维基共享资源开放，公有领域。
+
+
   源站著录交代了双重语境：其一，Jilala 是摩洛哥与北非的苏非（sufi）教团，以音乐与dance参与宗教仪式，鼓、笛与吟唱构成其仪式核心；其二，这张照片出自法国殖民影像——1900 年前后的摩洛哥正处于法国势力渗透期，殖民者的镜头把北非的宗教生活当作「民族志标本」记录。这类影像保存了苏非仪式的物质形态，也嵌在殖民观看的框架里：被拍摄者不是作为主体，而是作为「被研究的对象」出现。
-  
-  看这张照片先读乐器与姿态：鼓的形制、吹奏者的口型、身体的节奏；再想教团的空间：仪式在何处发生——清真寺、扎维亚（zawiya）还是旷野。
+
+
+  看这张照片先读乐器与姿态：鼓的形制、吹奏者的口型、身体的节奏；再想教团的空间：仪式在何处发生——清真寺、扎维亚（zawiya）还是旷野。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Musicians Jilala music in Morocco, 1900](https://photo20c.chenhua.net/photos/1900s/auto-452feda3-1f8858af.png)

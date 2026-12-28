@@ -35,15 +35,16 @@ classification: heuristic（按检索词与题名推断，可校正）
 license_snapshot:
   fetched_at: '2026-12-11T22:42:16'
   raw_license: CC BY 2.0
-  credit: 'https://www.flickr.com/photos/paxtonscameravideodigital/16583367137'
-  description: Another angle may help someone new to photography understand all of the different aspects to a camera and help them choose the best camera for them.
+  credit: https://www.flickr.com/photos/paxtonscameravideodigital/16583367137
+  description: Another angle may help someone new to photography understand all of the different aspects to a camera
+    and help them choose the best camera for them.
   date_original: '2015-03-12'
-  source_ref: 'File:Nikon camera top angle.jpg'
-  file_or_record: 'File:Nikon camera top angle.jpg'
+  source_ref: File:Nikon camera top angle.jpg
+  file_or_record: File:Nikon camera top angle.jpg
 evidence:
   claim: 2015 尼康相机顶视图
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:Nikon camera top angle.jpg'
+  catalog_id: File:Nikon camera top angle.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Nikon_camera_top_angle.jpg
   checked_at: '2026-12-11'
   status: 已核对源站著录
@@ -59,10 +60,12 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/7/76/Nikon_camera_top_angle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/76/Nikon_camera_top_angle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2015 年 3 月 12 日由 Paxtons Camera Video Digital 拍摄的尼康相机顶视图照片：记录来源维基共享资源，授权 CC BY 2.0。画面呈现尼康机顶俯视图：模式转盘、曝光补偿与快门速度各就各位——熟悉顶盖布局，是盲操曝光的第一步；尼康机顶的布局是胶片时代延续下来的「机械秩序」：模式转盘、快门速度盘、曝光补偿盘各占一个位置，手指不用看就能摸到。曝光三角练习：快门、光圈、感光度三者的联动关系是摄影曝光的基础；尼康机顶俯视图里，模式转盘、曝光补偿与快门速度各就各位——熟悉顶盖布局，等于把曝光逻辑长在手上。练习时先固定一个角，观察另外两个角如何替你付账。
-  
-  机顶先找三要素转盘：快门、光圈、曝光补偿各占一个位置——布局就是逻辑，摸熟了闭眼也能调。尼康的顶盖布局历经胶片到数码的迭代而基本稳定，老摄影师的肌肉记忆在换机后依然可用——布局的传承就是品牌的传承。
+note: '一张 2015 年 3 月 12 日由 Paxtons Camera Video Digital 拍摄的尼康相机顶视图照片：记录来源维基共享资源，授权 CC BY 2.0。画面呈现尼康机顶俯视图：模式转盘、曝光补偿与快门速度各就各位——熟悉顶盖布局，是盲操曝光的第一步；尼康机顶的布局是胶片时代延续下来的「机械秩序」：模式转盘、快门速度盘、曝光补偿盘各占一个位置，手指不用看就能摸到。曝光三角练习：快门、光圈、感光度三者的联动关系是摄影曝光的基础；尼康机顶俯视图里，模式转盘、曝光补偿与快门速度各就各位——熟悉顶盖布局，等于把曝光逻辑长在手上。练习时先固定一个角，观察另外两个角如何替你付账。
+
+
+  机顶先找三要素转盘：快门、光圈、曝光补偿各占一个位置——布局就是逻辑，摸熟了闭眼也能调。尼康的顶盖布局历经胶片到数码的迭代而基本稳定，老摄影师的肌肉记忆在换机后依然可用——布局的传承就是品牌的传承。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

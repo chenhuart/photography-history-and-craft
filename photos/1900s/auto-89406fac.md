@@ -37,11 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T11:34:58'
   raw_license: Public domain
   credit: File URL IIIF manifest Catalog record
-  description: '1900 Interior View (approximately 1900) - DPLA - 9b38df3cab7f3b9edd646a43179591c6
-    | A woman holding a small book stands next to a table and bookshelf in this interior
-    view of a home around 1900. The room also contains a guitar, music stand and an
-    upholstered chair. Terms associated with the photograph are: dwellings | living
-    rooms | File URL IIIF manifest Catalog record | 1900'
+  description: '1900 Interior View (approximately 1900) - DPLA - 9b38df3cab7f3b9edd646a43179591c6 | A woman holding
+    a small book stands next to a table and bookshelf in this interior view of a home around 1900. The room also
+    contains a guitar, music stand and an upholstered chair. Terms associated with the photograph are: dwellings
+    | living rooms | File URL IIIF manifest Catalog record | 1900'
   date_original: '1900'
   source_ref: File:1900 Interior View (approximately 1900) - DPLA - 9b38df3cab7f3b9edd646a43179591c6.jpg
   file_or_record: File:1900 Interior View (approximately 1900) - DPLA - 9b38df3cab7f3b9edd646a43179591c6.jpg
@@ -74,14 +73,18 @@ image_original_sha256: f65cc760782d5a97c7f4a06919ea7f11f1e6ccbac3be61bdd16b2d0ea
 image_processing: long-edge-1600-q82
 title_original: 1900 Interior View (approximately 1900
 title_note: 按源站描述补全题名
-note: |-
-  一张约 1900 年的室内纪实照片：一位手持小册子的女子站在桌旁与书架边，房间里还有一把吉他、一个谱架与一把软垫扶手椅，出自美国数字公共图书馆（DPLA）联合目录，编号 9b38df3cab7f3b9edd646a43179591c6，作者不详，经维基共享资源开放，公有领域。源站著录将照片主题标注为「住宅」「起居室」。
-  
+note: '一张约 1900 年的室内纪实照片：一位手持小册子的女子站在桌旁与书架边，房间里还有一把吉他、一个谱架与一把软垫扶手椅，出自美国数字公共图书馆（DPLA）联合目录，编号 9b38df3cab7f3b9edd646a43179591c6，作者不详，经维基共享资源开放，公有领域。源站著录将照片主题标注为「住宅」「起居室」。
+
+
   这是一幅世纪之交中产家庭起居室的定格：书架、乐器与软垫家具是当时「有教养家庭」的标准配置，吉他与谱架尤其点出家庭音乐生活的存在——钢琴或吉他在客厅中占据一席之地，是维多利亚时代家庭文化的重要标志。手持小册子的女子可能正在阅读或展示读物，画面因此带有叙事性：不是摆拍的僵直肖像，而是室内生活的切片。
-  
+
+
   DPLA 的收藏来自各地图书馆与档案馆的数字化联合。公有领域意味着可自由利用。
-  
-  看这张照片先找吉他、谱架与书架的组合，再想「起居室」这个词——1900 年的客厅既是接待空间，也是家庭文化的舞台。
+
+
+  看这张照片先找吉他、谱架与书架的组合，再想「起居室」这个词——1900 年的客厅既是接待空间，也是家庭文化的舞台。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![1900 Interior View (approximately 1900) - DPLA - 9b38df3cab7f3b9edd646a43179591c6](https://photo20c.chenhua.net/photos/1900s/auto-89406fac-f65cc760.jpg)

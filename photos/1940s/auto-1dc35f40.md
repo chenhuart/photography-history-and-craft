@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Ruins of the Reichstag in Berlin, 3 June 1945. BU8573"
-title_original: "Ruins of the Reichstag in Berlin, 3 Ju"
+title: Ruins of the Reichstag in Berlin, 3 June 1945. BU8573
+title_original: Ruins of the Reichstag in Berlin, 3 Ju
 title_note: 按源站题名补全
 year: 1945
 date_label: '1945'
@@ -39,11 +39,9 @@ license_snapshot:
   fetched_at: '2026-11-08T22:15:05'
   raw_license: Public domain
   credit: No 5 Army Film & Photographic Unit, Hewitt (Sgt)
-  description: Ruins of the Reichstag in Berlin, 3 June 1945. BU8573 | Ruins of the
-    Reichstag in Berlin, 3 June 1945. The Reichstag after the allied bombing of Berlin.
-    | http://media.iwm.org.uk/iwm/mediaLib//39/media-39747/large.jpg This photograph
-    BU 8573 comes from the collections of the Imperial War Museums . | Taken on 3
-    June 1945
+  description: Ruins of the Reichstag in Berlin, 3 June 1945. BU8573 | Ruins of the Reichstag in Berlin, 3 June
+    1945. The Reichstag after the allied bombing of Berlin. | http://media.iwm.org.uk/iwm/mediaLib//39/media-39747/large.jpg
+    This photograph BU 8573 comes from the collections of the Imperial War Museums . | Taken on 3 June 1945
   date_original: '1945'
   source_ref: File:Ruins of the Reichstag in Berlin, 3 June 1945. BU8573.jpg
   file_or_record: File:Ruins of the Reichstag in Berlin, 3 June 1945. BU8573.jpg
@@ -75,12 +73,16 @@ image_repo: 20century
 image_original_sha256: dc038f52a1a1c331b5c82ab5e227927f71b773ce3f3bd401e4da785c281fd912
 image_processing: long-edge-1600-q82
 topic_note: 人工按题名/画面复核校正
-note: |-
-  一张 1945 年 6 月 3 日的柏林纪实照片：德国国会大厦（Reichstag）在盟军轰炸后的废墟，断墙与焦黑的梁架占据画面。记录署名 Hewitt 下士，隶属英国陆军第五军电影与摄影队，影像属帝国战争博物馆馆藏（编号 BU 8573），经维基共享资源开放，公有领域。
-  
+note: '一张 1945 年 6 月 3 日的柏林纪实照片：德国国会大厦（Reichstag）在盟军轰炸后的废墟，断墙与焦黑的梁架占据画面。记录署名 Hewitt 下士，隶属英国陆军第五军电影与摄影队，影像属帝国战争博物馆馆藏（编号
+  BU 8573），经维基共享资源开放，公有领域。
+
+
   柏林在战争最后一年遭反复空袭，地面战又将这座首都打成废墟；国会大厦是纳粹政权的象征建筑，它的残骸在盟军影像里有特殊分量——1945 年春苏军已抵柏林外围，英军部队随后进入市区，随军摄影队留下了这批废墟记录。国会大厦后来的命运（重建为联邦议会办公地）让这帧照片更显珍贵：一个政权的结局，先以砖石的状态被拍了下来。
-  
-  看这张照片先找穹顶与断墙：哪些结构还在、烧灼的痕迹在哪里——一座象征建筑的死亡现场，比宣言更早说明战争结束的方式。
+
+
+  看这张照片先找穹顶与断墙：哪些结构还在、烧灼的痕迹在哪里——一座象征建筑的死亡现场，比宣言更早说明战争结束的方式。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Ruins of the Reichstag in Berlin, 3 Ju](https://photo20c.chenhua.net/photos/1940s/auto-1dc35f40-dc038f52.jpg)

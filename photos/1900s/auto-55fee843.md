@@ -37,21 +37,17 @@ license_snapshot:
   fetched_at: '2026-11-09T11:30:40'
   raw_license: Public domain
   credit: Matson Collection
-  description: 'Egyptian views. The Pyramids of Gizeh. Nile Valley from the Great
-    Pyramid LOC matpc.00100 | Title: Egyptian views. The Pyramids of Gizeh. Nile Valley
-    from the Great Pyramid Abstract/medium: G. Eric and Edith Matson Photograph Collection
-    Physical description: 1 negative : | Library of Congress Catalog: https://www.loc.gov/pictures/collection/matpc/item/mpc2004000276/PP
+  description: 'Egyptian views. The Pyramids of Gizeh. Nile Valley from the Great Pyramid LOC matpc.00100 | Title:
+    Egyptian views. The Pyramids of Gizeh. Nile Valley from the Great Pyramid Abstract/medium: G. Eric and Edith
+    Matson Photograph Collection Physical description: 1 negative : | Library of Congress Catalog: https://www.loc.gov/pictures/collection/matpc/item/mpc2004000276/PP
     Original url: http://hdl.loc.gov/loc.pnp/matpc.00100 | 1900'
   date_original: '1900'
-  source_ref: File:Egyptian views. The Pyramids of Gizeh. Nile Valley from the Great
-    Pyramid LOC matpc.00100.jpg
-  file_or_record: File:Egyptian views. The Pyramids of Gizeh. Nile Valley from the
-    Great Pyramid LOC matpc.00100.jpg
+  source_ref: File:Egyptian views. The Pyramids of Gizeh. Nile Valley from the Great Pyramid LOC matpc.00100.jpg
+  file_or_record: File:Egyptian views. The Pyramids of Gizeh. Nile Valley from the Great Pyramid LOC matpc.00100.jpg
 evidence:
   claim: 1900 《Egyptian views. The Pyramids of Gizeh.》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Egyptian views. The Pyramids of Gizeh. Nile Valley from the Great
-    Pyramid LOC matpc.00100.jpg
+  catalog_id: File:Egyptian views. The Pyramids of Gizeh. Nile Valley from the Great Pyramid LOC matpc.00100.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Egyptian_views._The_Pyramids_of_Gizeh._Nile_Valley_from_the_Great_Pyramid_LOC_matpc.00100.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -75,12 +71,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 1f2f03b2b74f62de09ba8cdf303b0c2a6f888bd08f050d8b192594e79af980ea
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1900 年的黑白纪实照片：从大金字塔（Great Pyramid）俯瞰尼罗河谷，编号 matpc.00100，出自「埃及影像」系列。记录署名 G. Eric 与 Edith Matson（Matson 收藏），美国国会图书馆藏，玻璃底片，公有领域。
-  
+note: '一张约 1900 年的黑白纪实照片：从大金字塔（Great Pyramid）俯瞰尼罗河谷，编号 matpc.00100，出自「埃及影像」系列。记录署名 G. Eric 与 Edith Matson（Matson
+  收藏），美国国会图书馆藏，玻璃底片，公有领域。
+
+
   金字塔与尼罗河谷的关系是埃及文明的基本构图：河谷是绿洲与生命的线，金字塔是沙漠边缘的地标。世纪之交，金字塔既是考古学的现场，也是欧洲游客与学者到访开罗后的必访之地；登塔观景是当时通行的旅游项目。Matson 收藏以系统的圣地影像记录著称，这张「从金字塔看河谷」的视角，把观者放在塔顶之上——一种把观看变成测绘的姿态。照片经维基共享资源开放，公有领域。
-  
-  看这张照片先找河谷的绿线与沙漠的黄线，再找河谷尽头隐约的城郭：一张照片里的埃及，就是这两条线夹出的全部舞台，而视线尽头是它三千年的纵深。
+
+
+  看这张照片先找河谷的绿线与沙漠的黄线，再找河谷尽头隐约的城郭：一张照片里的埃及，就是这两条线夹出的全部舞台，而视线尽头是它三千年的纵深。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Egyptian views. The Pyramids of Gizeh.](https://photo20c.chenhua.net/photos/1900s/auto-55fee843-1f2f03b2.jpg)

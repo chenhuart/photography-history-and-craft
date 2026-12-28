@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Avro Tudor at Wunstorf - The Berlin Airlift 1948 - 1949 HU98416"
-title_original: "Avro Tudor at Wunstorf - The Berlin Ai"
+title: Avro Tudor at Wunstorf - The Berlin Airlift 1948 - 1949 HU98416
+title_original: Avro Tudor at Wunstorf - The Berlin Ai
 title_note: 按源站题名补全
 year: 1948
 date_label: '1948'
@@ -39,12 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T09:34:10'
   raw_license: Public domain
   credit: Unknown photographer
-  description: Avro Tudor at Wunstorf - The Berlin Airlift 1948 - 1949 HU98416 | The
-    Berlin Airlift 1948 - 1949 A civil registered Avro Tudor C5, G-AKBZ 'Star Falcon',
-    of British South American Airways at Wunstorf aerodrome during the Berlin Airlift,
-    1948. This aircraft was used as a fuel freighter during the Airlift. | http://media.iwm.org.uk/iwm/mediaLib//11/media-11823/large.jpg
-    This photograph HU 98416 comes from the collections of the Imperial War Museums
-    . | Taken in 1948
+  description: Avro Tudor at Wunstorf - The Berlin Airlift 1948 - 1949 HU98416 | The Berlin Airlift 1948 - 1949
+    A civil registered Avro Tudor C5, G-AKBZ 'Star Falcon', of British South American Airways at Wunstorf aerodrome
+    during the Berlin Airlift, 1948. This aircraft was used as a fuel freighter during the Airlift. | http://media.iwm.org.uk/iwm/mediaLib//11/media-11823/large.jpg
+    This photograph HU 98416 comes from the collections of the Imperial War Museums . | Taken in 1948
   date_original: '1948'
   source_ref: File:Avro Tudor at Wunstorf - The Berlin Airlift 1948 - 1949 HU98416.jpg
   file_or_record: File:Avro Tudor at Wunstorf - The Berlin Airlift 1948 - 1949 HU98416.jpg
@@ -75,12 +73,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 40a6030fb446aae2b0d29f6452902059011f75a463f2981f3c45567e3b32a50c
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1948 年的柏林空运纪实照片：一架民航注册的 Avro Tudor C5 型运输机 G-AKBZ「Star Falcon」，属英国南美航空公司（BSAA），在温斯多夫机场；源站著录写明这架飞机在空运期间被用作燃料货机。记录作者不详（源站未著录），影像属帝国战争博物馆馆藏（编号 HU 98416），经维基共享资源开放，公有领域。
-  
+note: '一张 1948 年的柏林空运纪实照片：一架民航注册的 Avro Tudor C5 型运输机 G-AKBZ「Star Falcon」，属英国南美航空公司（BSAA），在温斯多夫机场；源站著录写明这架飞机在空运期间被用作燃料货机。记录作者不详（源站未著录），影像属帝国战争博物馆馆藏（编号
+  HU 98416），经维基共享资源开放，公有领域。
+
+
   柏林空运期间，英国南美航空公司的图多尔客机与同批民航机一样，被征调参与燃料运输——私营航空公司的机队成为空运网络的一部分。温斯多夫机场是德北的中转站，照片拍下滑行或停场的瞬间，机身仍保留民航注册号，与军用运输机形成对照。
-  
-  看这张照片先看注册号与机型：G-AKBZ 的民航标识、图多尔的机身——一家航空公司的明星客机，在空运里的角色是送油——燃料进了肚，柏林才有明天的口粮——油就是空运的血液。
+
+
+  看这张照片先看注册号与机型：G-AKBZ 的民航标识、图多尔的机身——一家航空公司的明星客机，在空运里的角色是送油——燃料进了肚，柏林才有明天的口粮——油就是空运的血液。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Avro Tudor at Wunstorf - The Berlin Ai](https://photo20c.chenhua.net/photos/1940s/auto-ba8e4bb0-40a6030f.jpg)

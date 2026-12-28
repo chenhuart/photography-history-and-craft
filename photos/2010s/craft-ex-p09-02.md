@@ -38,12 +38,12 @@ license_snapshot:
   credit: Own work
   description: A newly married Greek couple perform the so called 'money dance' at a wedding in London
   date_original: '2010-03-27 21:38:28'
-  source_ref: 'File:Jay Rowden creative wedding reportage photography London-2.jpg'
-  file_or_record: 'File:Jay Rowden creative wedding reportage photography London-2.jpg'
+  source_ref: File:Jay Rowden creative wedding reportage photography London-2.jpg
+  file_or_record: File:Jay Rowden creative wedding reportage photography London-2.jpg
 evidence:
   claim: 2010 伦敦婚礼纪实
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:Jay Rowden creative wedding reportage photography London-2.jpg'
+  catalog_id: File:Jay Rowden creative wedding reportage photography London-2.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Jay_Rowden_creative_wedding_reportage_photography_London-2.jpg
   checked_at: '2026-12-11'
   status: 已核对源站著录
@@ -59,14 +59,18 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/2/21/Jay_Rowden_creative_wedding_reportage_photography_London-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/2/21/Jay_Rowden_creative_wedding_reportage_photography_London-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2010 年 3 月 27 日拍摄的伦敦婚礼纪实照片：Jay Rowden 镜头下的仪式现场——记录署名 Jayrowden，来源维基共享资源，CC BY-SA 4.0 授权，是作者「创意婚礼纪实」系列中的一帧。
-  
+note: '一张 2010 年 3 月 27 日拍摄的伦敦婚礼纪实照片：Jay Rowden 镜头下的仪式现场——记录署名 Jayrowden，来源维基共享资源，CC BY-SA 4.0 授权，是作者「创意婚礼纪实」系列中的一帧。
+
+
   原注的关键词是「序列」：仪式、人群与细节各就各位——一场小事的完整叙事，从入场到送别。纪实不是单张照片，而是有来处、有节奏的序列：人物各有背景，场景各有起承，单张只是点，串起来才是线。原注还借赶骡路作比——一张纪实肖像的背后同样是一条完整的路。
-  
+
+
   婚礼纪实是纪实摄影里门槛看似最低、实则最考验组织能力的品类：它要求摄影师在仪式流程之间同时兼顾大场景、人物关系与细节特写，让整组照片合起来能讲完一天。
-  
-  看这帧照片先找叙事层次：仪式在哪个位置、人群站在哪、细节藏在哪个角落——再想这张单帧放回整场婚礼的序列里，承担的是哪一环。
+
+
+  看这帧照片先找叙事层次：仪式在哪个位置、人群站在哪、细节藏在哪个角落——再想这张单帧放回整场婚礼的序列里，承担的是哪一环。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

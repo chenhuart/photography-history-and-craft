@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Blinde vrouwelijke straatmuzikant A Blind Street Musician"
-title_original: "Blinde vrouwelijke straatmuzikant A Bl"
+title: Blinde vrouwelijke straatmuzikant A Blind Street Musician
+title_original: Blinde vrouwelijke straatmuzikant A Bl
 title_note: 按源站题名补全
 year: 1895
 date_label: '1895'
@@ -39,24 +39,19 @@ license_snapshot:
   fetched_at: '2026-11-09T10:13:22'
   raw_license: CC0
   credit: Rijksmuseum
-  description: 'Blinde vrouwelijke straatmuzikant A Blind Street Musician (titel op
-    object), RP-F-2001-7-1570-47 | Identificatie Titel(s): Blinde vrouwelijke straatmuzikant.
-    A Blind Street Musician (titel op object) Objecttype: fotomechanische afdruk bladzijde
-    Objectnummer: RP-F-2001-7-1570-47 Opschriften / Merken: opschrift, recto, gedrukt:
-    ‘Corresponding with (...) humble situation.’ Vervaardiging Vervaardiger: fotograaf:
-    anoniem, clichémaker: Kazumasa Ogawa Plaats vervaardiging: fotograaf: Japanclichémaker:
-    Tokyo Datering: ca. 1895 - in of voor ca. 1900 Fysieke kenmerken: sleutel in lichtdruk
-    met kleurenli'
+  description: 'Blinde vrouwelijke straatmuzikant A Blind Street Musician (titel op object), RP-F-2001-7-1570-47
+    | Identificatie Titel(s): Blinde vrouwelijke straatmuzikant. A Blind Street Musician (titel op object) Objecttype:
+    fotomechanische afdruk bladzijde Objectnummer: RP-F-2001-7-1570-47 Opschriften / Merken: opschrift, recto, gedrukt:
+    ‘Corresponding with (...) humble situation.’ Vervaardiging Vervaardiger: fotograaf: anoniem, clichémaker: Kazumasa
+    Ogawa Plaats vervaardiging: fotograaf: Japanclichémaker: Tokyo Datering: ca. 1895 - in of voor ca. 1900 Fysieke
+    kenmerken: sleutel in lichtdruk met kleurenli'
   date_original: '1895'
-  source_ref: File:Blinde vrouwelijke straatmuzikant A Blind Street Musician (titel
-    op object), RP-F-2001-7-1570-47.jpg
-  file_or_record: File:Blinde vrouwelijke straatmuzikant A Blind Street Musician (titel
-    op object), RP-F-2001-7-1570-47.jpg
+  source_ref: File:Blinde vrouwelijke straatmuzikant A Blind Street Musician (titel op object), RP-F-2001-7-1570-47.jpg
+  file_or_record: File:Blinde vrouwelijke straatmuzikant A Blind Street Musician (titel op object), RP-F-2001-7-1570-47.jpg
 evidence:
   claim: 1895 《Blinde vrouwelijke straatmuzikant A Bl》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Blinde vrouwelijke straatmuzikant A Blind Street Musician (titel
-    op object), RP-F-2001-7-1570-47.jpg
+  catalog_id: File:Blinde vrouwelijke straatmuzikant A Blind Street Musician (titel op object), RP-F-2001-7-1570-47.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Blinde_vrouwelijke_straatmuzikant_A_Blind_Street_Musician_(titel_op_object),_RP-F-2001-7-1570-47.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -80,12 +75,17 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 4c130556a5e5c241a428e2f0661bde8f0fee1a12bd35d6f31c53ac9f9ac34f7f
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1895 年的照片，荷兰题材「盲眼女街头音乐家」（Blinde vrouwelijke straatmuzikant / A Blind Street Musician）：源站著录标为 photomechanische afdruk（机械感光印刷品），藏荷兰国家博物馆（Rijksmuseum），编号 RP-F-2001-7-1570-47，经维基共享资源开放，CC0。著录另录一行印出的文字：「Corresponding with (...) humble situation.」
-  
+note: '一张约 1895 年的照片，荷兰题材「盲眼女街头音乐家」（Blinde vrouwelijke straatmuzikant / A Blind Street Musician）：源站著录标为 photomechanische
+  afdruk（机械感光印刷品），藏荷兰国家博物馆（Rijksmuseum），编号 RP-F-2001-7-1570-47，经维基共享资源开放，CC0。著录另录一行印出的文字：「Corresponding with (...)
+  humble situation.」
+
+
   19 世纪末的欧洲城市，街头音乐家是底层生计的典型图像：手风琴、小提琴与歌唱换取铜板，盲人音乐家更被当作「命运的寓言」而被摄影师反复拍摄。这帧的印文「与其卑微处境相称」提示了它的出版语境——很可能出自某部以社会类型为题的摄影图集（如各国「类型照片」集册），每张配一句道德化或感伤的题词。盲眼女乞乐者的影像因此不只是纪实，也是维多利亚时代「同情式观看」的标本：镜头对准贫困，却把贫困讲成故事。
-  
-  看这张照片先读印文残句，再找画面里的乐器与手：盲人的手指往往在「听」音乐——那个姿态是这类影像最动人的细节；最后看服装的完整度：体面的衣着与残缺的视力的反差，正是题词要讲的故事。
+
+
+  看这张照片先读印文残句，再找画面里的乐器与手：盲人的手指往往在「听」音乐——那个姿态是这类影像最动人的细节；最后看服装的完整度：体面的衣着与残缺的视力的反差，正是题词要讲的故事。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Blinde vrouwelijke straatmuzikant A Bl](https://photo19c.chenhua.net/photos/1890s/auto-1d2f28ec-4c130556.jpg)

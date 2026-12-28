@@ -7,7 +7,7 @@ review_status: clean
 title: Wien, Volksgarten, Theseustempel -- 2018 -- 3128.jpg
 title_zh: 忒修斯神庙
 year: 2018
-date_label: 'Taken on 14 June 2018, 19:39'
+date_label: Taken on 14 June 2018, 19:39
 era: 21世纪
 kind: 当代
 theme: 技艺
@@ -37,13 +37,13 @@ license_snapshot:
   raw_license: CC BY-SA 4.0
   credit: Own work
   description: Theseustempel, Volksgarten , Vienna , Austria
-  date_original: 'Taken on 14 June 2018, 19:39'
-  source_ref: 'File:Wien, Volksgarten, Theseustempel -- 2018 -- 3128.jpg'
-  file_or_record: 'File:Wien, Volksgarten, Theseustempel -- 2018 -- 3128.jpg'
+  date_original: Taken on 14 June 2018, 19:39
+  source_ref: File:Wien, Volksgarten, Theseustempel -- 2018 -- 3128.jpg
+  file_or_record: File:Wien, Volksgarten, Theseustempel -- 2018 -- 3128.jpg
 evidence:
   claim: 2018 忒修斯神庙
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:Wien, Volksgarten, Theseustempel -- 2018 -- 3128.jpg'
+  catalog_id: File:Wien, Volksgarten, Theseustempel -- 2018 -- 3128.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Wien,_Volksgarten,_Theseustempel_--_2018_--_3128.jpg
   checked_at: '2026-12-11'
   status: 已核对源站著录
@@ -59,12 +59,17 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Wien%2C_Volksgarten%2C_Theseustempel_--_2018_--_3128.jpg/1920px-Wien%2C_Volksgarten%2C_Theseustempel_--_2018_--_3128.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/72/Wien%2C_Volksgarten%2C_Theseustempel_--_2018_--_3128.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2018 年 6 月 14 日傍晚拍摄的建筑照片：维也纳人民公园的忒修斯神庙，Dietmar Rabich 摄，CC BY-SA 4.0 授权，原片编号即按「维也纳、人民公园、忒修斯神庙、2018」著录。
+note: '一张 2018 年 6 月 14 日傍晚拍摄的建筑照片：维也纳人民公园的忒修斯神庙，Dietmar Rabich 摄，CC BY-SA 4.0 授权，原片编号即按「维也纳、人民公园、忒修斯神庙、2018」著录。
+
   神庙以雅典忒修斯为名，是 19 世纪新古典主义风格的纪念性建筑；照片里的柱廊原注称为「建筑照的考卷」——机位端正，线条才站得住。建筑摄影的基本功就在这里：柱廊的垂直线是命脉，线条向哪边倾斜，透视就向哪边歪；移轴或后期矫正，本质都是把垂直线还给眼睛。
+
   傍晚的侧光让柱列的明暗层次分明，正是检查线条的好时机。
+
   傍晚的侧光让柱列的明暗层次分明，正是检查线条的好时机——柱廊的垂直线是命脉，线条向哪边倾斜，透视就向哪边歪。
-  看这张照片先查垂直线：眼睛默认垂直线是垂直的，画面替它歪了就会被察觉——柱廊若歪向一边，透视就错了。
+
+  看这张照片先查垂直线：眼睛默认垂直线是垂直的，画面替它歪了就会被察觉——柱廊若歪向一边，透视就错了。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

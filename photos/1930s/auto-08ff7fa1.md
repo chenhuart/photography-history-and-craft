@@ -37,8 +37,7 @@ license_snapshot:
   fetched_at: '2026-11-09T09:33:49'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Lily Bell Street in Kanda Jinbocho 1931 | 関東大震災復興後の神田神保町すずらん通り。 | 『明治・大正・昭和
-    東京写真大集成』149ページ | 1931~1932
+  description: Lily Bell Street in Kanda Jinbocho 1931 | 関東大震災復興後の神田神保町すずらん通り。 | 『明治・大正・昭和 東京写真大集成』149ページ | 1931~1932
   date_original: '1931'
   source_ref: File:Lily Bell Street in Kanda Jinbocho 1931.jpg
   file_or_record: File:Lily Bell Street in Kanda Jinbocho 1931.jpg
@@ -71,14 +70,18 @@ image_original_sha256: 27867bb2bf72cad2d1f955b7d58ee8d429d506a5f4b3d8619f4ffc5d2
 image_processing: long-edge-1600-q82
 title_original: Lily Bell Street in Kanda Jinbocho 193…
 title_note: 按源站描述补全题名
-note: |-
-  一张 1931–1932 年的东京街景照片：神田神保町的铃兰通り（Suzuran-dōri）。源站著录：这是关东大震灾复兴后的神田神保町铃兰街；影像出自《明治・大正・昭和 東京写真大集成》第 149 页。记录未详署名，经维基共享资源开放，公有领域。
-  
+note: '一张 1931–1932 年的东京街景照片：神田神保町的铃兰通り（Suzuran-dōri）。源站著录：这是关东大震灾复兴后的神田神保町铃兰街；影像出自《明治・大正・昭和 東京写真大集成》第 149 页。记录未详署名，经维基共享资源开放，公有领域。
+
+
   画面是街道景观：店铺、招牌与行人构成主体；铃兰通り是神保町书街的一部分，震灾后的复兴街景因此带有重建时代的印记——照片记录的不仅是街，还有城市的记忆修复。
-  
+
+
   1923 年关东大震灾后，神田神保町一带经历系统复兴；铃兰通り作为书街与咖啡馆聚集地，是知识分子消费空间。这张照片出自东京写真集成类出版物，图像与出版史共同构成城市档案。
-  
-  看这张照片先看招牌与建筑风格——复兴年代的街景比战前更规整；一张街道照片里的城市，是经历过灾难后重新组织的城市。
+
+
+  看这张照片先看招牌与建筑风格——复兴年代的街景比战前更规整；一张街道照片里的城市，是经历过灾难后重新组织的城市。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Lily Bell Street in Kanda Jinbocho 1931](https://photo20c.chenhua.net/photos/1930s/auto-08ff7fa1-27867bb2.jpg)

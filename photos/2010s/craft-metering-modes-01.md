@@ -7,7 +7,7 @@ review_status: clean
 title: Sekonic L-308S Flashmate digital light meter.jpg
 title_zh: 世光 L-308S 测光表
 year: 2012
-date_label: '2012-02-18 09:48'
+date_label: 2012-02-18 09:48
 era: 21世纪
 kind: 当代
 theme: 技艺
@@ -37,13 +37,13 @@ license_snapshot:
   raw_license: CC BY-SA 2.0
   credit: 7dcp2185798-flash-meter
   description: Flash meter - photo for an article about light measuring on my blog
-  date_original: '2012-02-18 09:48'
-  source_ref: 'File:Sekonic L-308S Flashmate digital light meter.jpg'
-  file_or_record: 'File:Sekonic L-308S Flashmate digital light meter.jpg'
+  date_original: 2012-02-18 09:48
+  source_ref: File:Sekonic L-308S Flashmate digital light meter.jpg
+  file_or_record: File:Sekonic L-308S Flashmate digital light meter.jpg
 evidence:
   claim: 2012 世光 L-308S 测光表
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:Sekonic L-308S Flashmate digital light meter.jpg'
+  catalog_id: File:Sekonic L-308S Flashmate digital light meter.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Sekonic_L-308S_Flashmate_digital_light_meter.jpg
   checked_at: '2026-12-10'
   status: 已核对源站著录
@@ -59,12 +59,18 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Sekonic_L-308S_Flashmate_digital_light_meter.jpg/1920px-Sekonic_L-308S_Flashmate_digital_light_meter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/1/1e/Sekonic_L-308S_Flashmate_digital_light_meter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2012 年 2 月 18 日拍摄的测光表照片：世光（Sekonic）L-308S 数字测光表，来自德国莫费尔德-瓦尔多夫的 Wolfgang Lonien 摄，CC BY-SA 2.0 授权；源站题名即「世光 L-308S 数字测光表」。
+note: '一张 2012 年 2 月 18 日拍摄的测光表照片：世光（Sekonic）L-308S 数字测光表，来自德国莫费尔德-瓦尔多夫的 Wolfgang Lonien 摄，CC BY-SA 2.0 授权；源站题名即「世光
+  L-308S 数字测光表」。
+
   原注的读法是「模式决定读数含义」：中央重点与点测光一键切换——测光模式的选择直接改变读数的含义。测光模式里，评价测光看全局、中央重点看中心、点测看小块；双指针测光表分别指示光圈与快门组合，模式差异在表盘上一目了然。模式选错，读数再准也白搭。
+
   L-308S 是数字测光表的代表型号，一键切换中央重点与点测。
+
   看这块表先分指针与模式：中央重点与点测的切换键在哪、读数落在哪个模式——读对模式才读得对数。
-  表身与刻度盘在画面里完整呈现，模式切换键的位置可辨——数字测光表的界面语言，从这块表上可以直接读出来。
+
+  表身与刻度盘在画面里完整呈现，模式切换键的位置可辨——数字测光表的界面语言，从这块表上可以直接读出来。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

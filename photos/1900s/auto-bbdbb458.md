@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "San Francisco in ruins from Lawrence Captive Airship, 1906 edit3"
-title_original: "San Francisco in ruins from Lawrence C"
+title: San Francisco in ruins from Lawrence Captive Airship, 1906 edit3
+title_original: San Francisco in ruins from Lawrence C
 title_note: 按源站题名补全
 year: 1906
 date_label: '1906'
@@ -38,18 +38,16 @@ classification: heuristic（按检索词与题名推断，可校正）
 license_snapshot:
   fetched_at: '2026-11-09T12:05:21'
   raw_license: Public domain
-  credit: 'Transferred from en.wikipedia to Commons. (Original text : Digital reproduction
-    or scan of original photo. Under US laws'
-  description: 'San Francisco in ruins from Lawrence Captive Airship, 1906 edit3 |
-    San Francisco in ruins from Lawrence Captive Airship, 1906 Temporary file, edit
-    for FPC | Transferred from en.wikipedia to Commons. (Original text : Digital reproduction
-    or scan of original photo. Under US laws mechanical reproduction of a work does
-    not create an additional copyright to that of the original. Category:Mechanical
-    reproductions of original works in need of additional detail ) | Taken in 1906'
+  credit: 'Transferred from en.wikipedia to Commons. (Original text : Digital reproduction or scan of original photo.
+    Under US laws'
+  description: 'San Francisco in ruins from Lawrence Captive Airship, 1906 edit3 | San Francisco in ruins from Lawrence
+    Captive Airship, 1906 Temporary file, edit for FPC | Transferred from en.wikipedia to Commons. (Original text
+    : Digital reproduction or scan of original photo. Under US laws mechanical reproduction of a work does not create
+    an additional copyright to that of the original. Category:Mechanical reproductions of original works in need
+    of additional detail ) | Taken in 1906'
   date_original: '1906'
   source_ref: File:San Francisco in ruins from Lawrence Captive Airship, 1906 edit3.jpg
-  file_or_record: File:San Francisco in ruins from Lawrence Captive Airship, 1906
-    edit3.jpg
+  file_or_record: File:San Francisco in ruins from Lawrence Captive Airship, 1906 edit3.jpg
 evidence:
   claim: 1906 《San Francisco in ruins from Lawrence C》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
@@ -77,10 +75,13 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 8ebcd45a1e53ededb9b762de9746af7dbca54f6c56dcc88542864b26d928951b
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1906 年的纪实照片：从劳伦斯 captive airship（系留气球）上俯瞰的废墟中的旧金山。记录署名作者不详，经维基共享资源开放，公有领域；图片为原始照片的数字复制或扫描。
-  
-  源站著录交代了视角：从 Lawrence Captive Airship 上拍摄——1906 年地震后，摄影师乘坐系留气球升空拍摄城市损毁全貌。这类航拍影像在 1906 年是新技术的应用：气球升空，废墟尽收眼底。看这张照片先注意画面的俯瞰视角与烟雾分布，再找街道网格的轮廓——只有从空中才能读出火灾过境的完整路径。系留气球航拍在 1906 年是冒险的技术：摄影师乘气球升空，在废墟上方完成拍摄。这类影像与地面街景互为补充——只有俯瞰才能读出火灾过境的完整路径与街区尺度。俯瞰视角在灾难影像里是稀缺的：只有气球、风筝或高楼能提供。这张照片的烟迹与废墟分布因此具有情报价值——城市损毁的完整图景只有从空中才能读出。
+note: '一张 1906 年的纪实照片：从劳伦斯 captive airship（系留气球）上俯瞰的废墟中的旧金山。记录署名作者不详，经维基共享资源开放，公有领域；图片为原始照片的数字复制或扫描。
+
+
+  源站著录交代了视角：从 Lawrence Captive Airship 上拍摄——1906 年地震后，摄影师乘坐系留气球升空拍摄城市损毁全貌。这类航拍影像在 1906 年是新技术的应用：气球升空，废墟尽收眼底。看这张照片先注意画面的俯瞰视角与烟雾分布，再找街道网格的轮廓——只有从空中才能读出火灾过境的完整路径。系留气球航拍在
+  1906 年是冒险的技术：摄影师乘气球升空，在废墟上方完成拍摄。这类影像与地面街景互为补充——只有俯瞰才能读出火灾过境的完整路径与街区尺度。俯瞰视角在灾难影像里是稀缺的：只有气球、风筝或高楼能提供。这张照片的烟迹与废墟分布因此具有情报价值——城市损毁的完整图景只有从空中才能读出。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![San Francisco in ruins from Lawrence C](https://photo20c.chenhua.net/photos/1900s/auto-bbdbb458-8ebcd45a.jpg)

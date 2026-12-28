@@ -37,9 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T12:06:55'
   raw_license: Public domain
   credit: File URL IIIF manifest Catalog record
-  description: 'Group portrait (approximately 1900) - DPLA - 8a41e182a6527b39aa6055a1eb25d561
-    | Terms associated with the photograph are: men | women | girl | portraits | interior
-    | dwellings | File URL IIIF manifest Catalog record | 1900'
+  description: 'Group portrait (approximately 1900) - DPLA - 8a41e182a6527b39aa6055a1eb25d561 | Terms associated
+    with the photograph are: men | women | girl | portraits | interior | dwellings | File URL IIIF manifest Catalog
+    record | 1900'
   date_original: '1900'
   source_ref: File:Group portrait (approximately 1900) - DPLA - 8a41e182a6527b39aa6055a1eb25d561.jpg
   file_or_record: File:Group portrait (approximately 1900) - DPLA - 8a41e182a6527b39aa6055a1eb25d561.jpg
@@ -72,12 +72,16 @@ image_original_sha256: ace6a817cd6f77f465d929224ba7e6a9fe3a9bbc223d212f5d0836f3a
 image_processing: long-edge-1600-q82
 title_original: 'Group portrait (approximately 1900) - '
 title_note: 按源站描述补全题名
-note: |-
-  一张约 1900 年的纪实照片：一组室内合影。记录出自数字公共图书馆联盟（DPLA）的目录档案，维基共享资源开放，公有领域。源站的著录只有主题词：男人、女人、女孩、肖像、室内、住所——没有人名、地点与拍摄者，连年代也只作「约 1900」。
-  
+note: '一张约 1900 年的纪实照片：一组室内合影。记录出自数字公共图书馆联盟（DPLA）的目录档案，维基共享资源开放，公有领域。源站的著录只有主题词：男人、女人、女孩、肖像、室内、住所——没有人名、地点与拍摄者，连年代也只作「约
+  1900」。
+
+
   这是一张信息稀薄的家庭合影：按那个年代的惯例，它大概率出自照相馆的棚内布景——幕布、家具与植物道具拼出一个「家」，全家人为一次重要的拍照聚集。DPLA 把全美数百家图书馆、档案馆与博物馆的数字化藏品汇成统一检索入口，这类无主家庭影像是其收藏的常见品类：正因为没有名字，它们反而成为「时代群像」的样本——服装、发型、室内陈设都是世纪之交的通用样式。
-  
-  看这张照片先读衣饰与道具：谁的服装最正式、谁的年纪最小；再想无名合影的命运——它从某个家庭的相册流入公共档案，成为任何人都能检索的「1900 年左右」。
+
+
+  看这张照片先读衣饰与道具：谁的服装最正式、谁的年纪最小；再想无名合影的命运——它从某个家庭的相册流入公共档案，成为任何人都能检索的「1900 年左右」。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Group portrait (approximately 1900) - DPLA - 8a41e182a6527b39aa6055a1eb25d561](https://photo20c.chenhua.net/photos/1900s/auto-2037a8ec-ace6a817.jpg)

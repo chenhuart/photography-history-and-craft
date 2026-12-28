@@ -37,10 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-08T21:47:15'
   raw_license: Public domain
   credit: Southworth & Hawes en
-  description: Unidentified woman c1850 daguerreotype by Southworth & Hawes | Retouched
-    daguerreotype of unidentified woman. The sitter in this daguerreotype was previously
-    incorrectly identified by the Metropolitan Museum of Art as Susan B. Anthony .
-    | The Metropolitan Museum of Art | circa 1850 date QS:P,+1850-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Unidentified woman c1850 daguerreotype by Southworth & Hawes | Retouched daguerreotype of unidentified
+    woman. The sitter in this daguerreotype was previously incorrectly identified by the Metropolitan Museum of
+    Art as Susan B. Anthony . | The Metropolitan Museum of Art | circa 1850 date QS:P,+1850-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1850'
   source_ref: File:Unidentified woman c1850 daguerreotype by Southworth & Hawes.jpg
   file_or_record: File:Unidentified woman c1850 daguerreotype by Southworth & Hawes.jpg
@@ -71,12 +70,17 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 17696d02ef40bc09730e21de6c9dc576e988e44a7c1161206312e1cdea411a2a
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1850 年的银版肖像，源站题名「Unidentified woman c1850 daguerreotype」：一位身份未明的女士，源站著录说明这张银版经过修饰（retouched），曾被大都会艺术博物馆误认为是苏珊·B·安东尼。记录署名摄影师 Southworth & Hawes，现藏大都会艺术博物馆，经维基共享资源开放，公有领域。
-  
-  Southworth & Hawes 是 1840–50 年代波士顿最成功的摄影工作室，阿尔伯特·索斯沃思与约瑟夫·霍斯合作的银版肖像以精致著称，客户多是新英格兰的名门。这张「无名女士」的银版提醒我们：19 世纪的摄影档案里，大量肖像只有面孔没有名字——身份识别是后人反复考订的事，一次误认就可能流传多年。银版是 1839 年公布后的第一种商业工艺，一块铜版一张孤品，画面随角度反转。
-  
-  看这张照片先找修饰痕迹：源站著录 retouched——修版在银版时代常见，用笔在铜版上轻刮补饰；再看衣饰与发型，那里面藏着比「安东尼」更可靠的时代信息。
+note: '一张约 1850 年的银版肖像，源站题名「Unidentified woman c1850 daguerreotype」：一位身份未明的女士，源站著录说明这张银版经过修饰（retouched），曾被大都会艺术博物馆误认为是苏珊·B·安东尼。记录署名摄影师
+  Southworth & Hawes，现藏大都会艺术博物馆，经维基共享资源开放，公有领域。
+
+
+  Southworth & Hawes 是 1840–50 年代波士顿最成功的摄影工作室，阿尔伯特·索斯沃思与约瑟夫·霍斯合作的银版肖像以精致著称，客户多是新英格兰的名门。这张「无名女士」的银版提醒我们：19 世纪的摄影档案里，大量肖像只有面孔没有名字——身份识别是后人反复考订的事，一次误认就可能流传多年。银版是
+  1839 年公布后的第一种商业工艺，一块铜版一张孤品，画面随角度反转。
+
+
+  看这张照片先找修饰痕迹：源站著录 retouched——修版在银版时代常见，用笔在铜版上轻刮补饰；再看衣饰与发型，那里面藏着比「安东尼」更可靠的时代信息。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Unidentified woman c1850 daguerreotype](https://photo19c.chenhua.net/photos/1850s/auto-4c1be3bf-17696d02.jpg)

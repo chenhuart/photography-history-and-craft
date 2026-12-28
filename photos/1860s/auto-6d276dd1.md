@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Railroad, near Devil's Slide, Utah - NARA - 519551"
-title_original: "Railroad, near Devil's Slide, Utah - N"
+title: Railroad, near Devil's Slide, Utah - NARA - 519551
+title_original: Railroad, near Devil's Slide, Utah - N
 title_note: 按源站题名补全
 year: 1869
 date_label: '1869'
@@ -39,8 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T09:35:09'
   raw_license: Public domain
   credit: Timothy H. O'Sullivan
-  description: Railroad, near Devil's Slide, Utah | U.S. National Archives and Records
-    Administration | 1869 date QS:P571,+1869-00-00T00:00:00Z/9
+  description: Railroad, near Devil's Slide, Utah | U.S. National Archives and Records Administration | 1869 date
+    QS:P571,+1869-00-00T00:00:00Z/9
   date_original: '1869'
   source_ref: File:Railroad, near Devil's Slide, Utah - NARA - 519551.jpg
   file_or_record: File:Railroad, near Devil's Slide, Utah - NARA - 519551.jpg
@@ -71,11 +71,15 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: c9a8794af7aefc36038f8c2e6d3ca57f8ac6626315e13538e041ddf67a7dcff0
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1869 年的照片：《犹他州魔鬼滑坡附近的铁路》。记录署名蒂莫西·H·奥 Sullivan（Timothy H. O Sullivan），美国国家档案馆馆藏（编号 NARA 519551），经维基共享资源开放，公有领域。源站著录只有题名与年份，画面以穿越山地岩壁的铁路工程为可见主体。
+note: '一张 1869 年的照片：《犹他州魔鬼滑坡附近的铁路》。记录署名蒂莫西·H·奥 Sullivan（Timothy H. O Sullivan），美国国家档案馆馆藏（编号 NARA 519551），经维基共享资源开放，公有领域。源站著录只有题名与年份，画面以穿越山地岩壁的铁路工程为可见主体。
+
   1869 年正是美国第一条横贯大陆铁路完工之年，奥 Sullivan 时任地质勘查团摄影师，随库克等人对西部勘查测绘拍照，留下了铁路沿线与西部地貌的一批关键影像。「魔鬼滑坡」指岩体塌落的险段，铁路在此类地段往往要以路基与护墙硬闯。这张照片因此同时是交通史与地质史的双重记录。
+
   看这张照片先找轨道如何贴著岩壁走：工程的选线逻辑与山体的天然裂纹互相妥协，照片把这种妥协固定在岩层与铁轨的关系里。
-  补充：画面为魔鬼滑坡附近的铁路，工程与山地岩壁构成主体；观看时先找铁路的走向，再看岩壁的形态。
+
+  补充：画面为魔鬼滑坡附近的铁路，工程与山地岩壁构成主体；观看时先找铁路的走向，再看岩壁的形态。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Railroad, near Devil's Slide, Utah - N](https://photo19c.chenhua.net/photos/1860s/auto-6d276dd1-c9a8794a.jpg)

@@ -4,8 +4,8 @@ collection: photos
 content_type: postcard
 type_evidence: 源站描述/题名：明信片或照相印刷
 review_status: clean
-title: "Guantanamo Bay - Boxing match, U.S. Naval Station"
-title_original: "Guantanamo Bay - Boxing match, U.S. Na"
+title: Guantanamo Bay - Boxing match, U.S. Naval Station
+title_original: Guantanamo Bay - Boxing match, U.S. Na
 title_note: 按源站题名补全
 year: 1910
 date_label: '1910'
@@ -39,8 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T10:13:13'
   raw_license: Public domain
   credit: H. H. Stratton
-  description: Guantanamo Bay - Boxing match, U.S. Naval Station | Photomechanical
-    print (postcard) Divided back | Digital scan of postcard | circa 1910 date QS:P,+1910-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Guantanamo Bay - Boxing match, U.S. Naval Station | Photomechanical print (postcard) Divided back
+    | Digital scan of postcard | circa 1910 date QS:P,+1910-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1910'
   source_ref: File:Guantanamo Bay - Boxing match, U.S. Naval Station.jpg
   file_or_record: File:Guantanamo Bay - Boxing match, U.S. Naval Station.jpg
@@ -71,8 +71,9 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 9ec86979c452c99b15db547b62da12b8feba6dc15286f1ead1f3626ee0d94169
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1910 年发行的明信片：关塔那摩湾美国海军基地的一场拳击比赛，机械照相印相明信片，分背式。作者为 H.H. 斯特拉顿，来源为维基共享资源，公有领域。关塔那摩湾是古巴东南部的海军基地，1903 年起美国在此获得租地权并建立海军站；这张明信片把基地内的体育活动印成图像，属于当时海军生活记录的常见题材。分背式明信片是二十世纪初的标准形制：正面图像、背面分两栏，左侧写地址、右侧写留言，廉价而普及。这类明信片多为照相石印或影印工艺，画面影调偏硬但细节尚存。看这张明信片先看正面的图像：拳击台的布局与观众围法，那是二十世纪初体育娱乐的日常形态，也是海军基地内部生活的记录；再看背面的分栏线——那是这张卡片的身份标识。
+note: 一张约 1910 年发行的明信片：关塔那摩湾美国海军基地的一场拳击比赛，机械照相印相明信片，分背式。作者为 H.H. 斯特拉顿，来源为维基共享资源，公有领域。关塔那摩湾是古巴东南部的海军基地，1903 年起美国在此获得租地权并建立海军站；这张明信片把基地内的体育活动印成图像，属于当时海军生活记录的常见题材。分背式明信片是二十世纪初的标准形制：正面图像、背面分两栏，左侧写地址、右侧写留言，廉价而普及。这类明信片多为照相石印或影印工艺，画面影调偏硬但细节尚存。看这张明信片先看正面的图像：拳击台的布局与观众围法，那是二十世纪初体育娱乐的日常形态，也是海军基地内部生活的记录；再看背面的分栏线——那是这张卡片的身份标识。
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Guantanamo Bay - Boxing match, U.S. Na](https://photo20c.chenhua.net/photos/1910s/auto-68cbc6ac-9ec86979.jpg)

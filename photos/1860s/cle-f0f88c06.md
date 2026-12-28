@@ -64,12 +64,16 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 7d6b4d9f24c02c5265794eb40b0f2fce199efec3b0e75b93c24f968e1b50cb82
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1865 年的欧洲纪实照片：法国杜菲尼河（Doufine）畔的桥（Pont-de-Buis）。记录署名法国摄影家 Jules DuClos（1824–1879），现藏克利夫兰艺术博物馆（编号 1996.242），以 CC0 开放。
-  
+note: '一张约 1865 年的欧洲纪实照片：法国杜菲尼河（Doufine）畔的桥（Pont-de-Buis）。记录署名法国摄影家 Jules DuClos（1824–1879），现藏克利夫兰艺术博物馆（编号 1996.242），以
+  CC0 开放。
+
+
   源站著录只给出题名，画面细节待核。1860 年代的法国，桥与河流是风景摄影最经典的题材：桥是人造的秩序，河是自然的流动，两者同框即构成画面张力——桥连接两岸，河分隔两岸，照片把这种矛盾收进一格。DuClos 这批影像多摄于法国各省，属于把「乡土」拍进相册的潮流——照片既记录地理，也满足城市读者对乡村的想象：杜菲尼河畔的桥，是那个年代法国乡村照片里最典型的题材之一。
-  
-  看这张照片先找桥的结构：拱的数量、桥墩与水流的关系；再看两岸——1860 年代的法国乡村桥照片，往往藏着最具体的生活痕迹：道路、房屋、过河的人。
+
+
+  看这张照片先找桥的结构：拱的数量、桥墩与水流的关系；再看两岸——1860 年代的法国乡村桥照片，往往藏着最具体的生活痕迹：道路、房屋、过河的人。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Pont-de-Buis, on the Doufine, France](https://photo19c.chenhua.net/photos/1860s/cle-f0f88c06-7d6b4d9f.jpg)

@@ -39,12 +39,12 @@ license_snapshot:
   credit: Own work
   description: Wide panorama of the eroded badlands of the Furnace Creek Formation from Zabriskie Point.
   date_original: '2026-04-25 12:10:20'
-  source_ref: 'File:Badlands from Zabriskie Point, panorama, Death Valley National Park, California.jpg'
-  file_or_record: 'File:Badlands from Zabriskie Point, panorama, Death Valley National Park, California.jpg'
+  source_ref: File:Badlands from Zabriskie Point, panorama, Death Valley National Park, California.jpg
+  file_or_record: File:Badlands from Zabriskie Point, panorama, Death Valley National Park, California.jpg
 evidence:
   claim: 2026 死亡谷全景
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:Badlands from Zabriskie Point, panorama, Death Valley National Park, California.jpg'
+  catalog_id: File:Badlands from Zabriskie Point, panorama, Death Valley National Park, California.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Badlands_from_Zabriskie_Point,_panorama,_Death_Valley_National_Park,_California.jpg
   checked_at: '2026-12-11'
   status: 已核对源站著录
@@ -60,11 +60,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Badlands_from_Zabriskie_Point%2C_panorama%2C_Death_Valley_National_Park%2C_California.jpg/1920px-Badlands_from_Zabriskie_Point%2C_panorama%2C_Death_Valley_National_Park%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/a2/Badlands_from_Zabriskie_Point%2C_panorama%2C_Death_Valley_National_Park%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2026 年 4 月 25 日中午拍摄的照片：死亡谷扎布里斯基角的接片全景，Christian David 摄，CC BY-SA 4.0 授权；源站题名完整著录：加州死亡谷国家公园、扎布里斯基角全景。
+note: '一张 2026 年 4 月 25 日中午拍摄的照片：死亡谷扎布里斯基角的接片全景，Christian David 摄，CC BY-SA 4.0 授权；源站题名完整著录：加州死亡谷国家公园、扎布里斯基角全景。
+
   原注的读法是「荒原的层次在横幅里才展得开」：多帧拼出广角视野。全景接片用多帧合成宽幅画面——死亡谷的荒原与冰岛的海蚀拱门都需要超宽视角；接片的难点在重叠区对齐与透视一致，节点 rotation 没调好，接出来就是断裂的地平线。
+
   看这张全景先查地平线：荒原的层次是否连贯——断裂的地平线就是接片失败的签名；横幅里展得开的，正是单帧装不下的荒原；扎布里斯基角的荒原层层叠叠，横幅里的层次才是它真实的样子——接片把「看不过来」的场面摊平成一张画。
-  荒原的层层台地在横幅里依次展开，色彩从暖褐过渡到青灰——接片把「看不过来」的场面摊平成一张画，横幅的叙事优势直接可见。
+
+  荒原的层层台地在横幅里依次展开，色彩从暖褐过渡到青灰——接片把「看不过来」的场面摊平成一张画，横幅的叙事优势直接可见。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

@@ -37,8 +37,7 @@ license_snapshot:
   fetched_at: '2026-11-08T21:59:08'
   raw_license: Public domain
   credit: NASA
-  description: Apollo 11 video after moonwalk | Apollo 11 video after moonwalk - still
-    | NASA | 1969-07-20
+  description: Apollo 11 video after moonwalk | Apollo 11 video after moonwalk - still | NASA | 1969-07-20
   date_original: '1969'
   source_ref: File:Apollo 11 video after moonwalk.jpg
   file_or_record: File:Apollo 11 video after moonwalk.jpg
@@ -69,12 +68,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 57d08a9131000c01e6b109f3ddce35902f42a554ffa9a5489d19612c18528182
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1969 年 7 月 20 日的航天影像：阿波罗 11 号月面行走后的视频静帧——源站著录注明这是「Apollo 11 video after moonwalk」的静帧（still）。记录署名 NASA，影像经维基共享资源开放，公有领域。
-  
+note: '一张 1969 年 7 月 20 日的航天影像：阿波罗 11 号月面行走后的视频静帧——源站著录注明这是「Apollo 11 video after moonwalk」的静帧（still）。记录署名 NASA，影像经维基共享资源开放，公有领域。
+
+
   1969 年 7 月 20 日，阿姆斯特朗与奥尔德林在月面活动约两小时；任务期间的电视直播把月面画面传回地球，数亿人观看。这帧静帧属于电视传输的记录——月面行走不仅被胶片拍下，也被视频信号记录，双轨存档；电视把登月从新闻变成了直播事件。
-  
-  看这张影像先看画面的质量：视频信号的颗粒、月面场景的构图——一场全球直播的中间帧，就是登月任务的另一条证据链；胶片与视频双轨记录，才拼出完整的月面行走；电视把登月变成直播事件，静帧是直播的证据，视频档案与胶片档案并列，两条证据链都收进任务档案。
+
+
+  看这张影像先看画面的质量：视频信号的颗粒、月面场景的构图——一场全球直播的中间帧，就是登月任务的另一条证据链；胶片与视频双轨记录，才拼出完整的月面行走；电视把登月变成直播事件，静帧是直播的证据，视频档案与胶片档案并列，两条证据链都收进任务档案。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Apollo 11 video after moonwalk](https://photo20c.chenhua.net/photos/1960s/auto-d01d997c-57d08a91.jpg)

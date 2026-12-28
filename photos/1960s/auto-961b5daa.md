@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Astronaut Edwin Aldrin descends the Lunar Module ladder, AS11-40-5868"
-title_original: "Astronaut Edwin Aldrin descends the Lu"
+title: Astronaut Edwin Aldrin descends the Lunar Module ladder, AS11-40-5868
+title_original: Astronaut Edwin Aldrin descends the Lu
 title_note: 按源站题名补全
 year: 1969
 date_label: '1969'
@@ -39,24 +39,19 @@ license_snapshot:
   fetched_at: '2026-11-09T12:05:44'
   raw_license: Public domain
   credit: Neil A. Armstrong
-  description: 'Astronaut Edwin Aldrin descends the Lunar Module ladder, AS11-40-5868
-    (21037483754) | Apollo 11 Hasselblad image from film magazine 40/S - EVA The NASA
-    Special Publication 246, Lunar Photographs from Apollos 8, 10, and 11 (1971) has
-    the following caption for this photo: Astronaut Edwin E. (Buzz) Aldrin, Jr. ,
-    descends the ladder of the lunar module to the lunar surface for the first time.
-    This photo was used in Figure 1-24 in the Apollo 11 Preliminary Science Report
-    (NASA SP-214), 1969, which has the following caption: Astronaut Aldrin descends
-    the ladder to the lunar surface. (NASA AS11-40-58'
+  description: 'Astronaut Edwin Aldrin descends the Lunar Module ladder, AS11-40-5868 (21037483754) | Apollo 11
+    Hasselblad image from film magazine 40/S - EVA The NASA Special Publication 246, Lunar Photographs from Apollos
+    8, 10, and 11 (1971) has the following caption for this photo: Astronaut Edwin E. (Buzz) Aldrin, Jr. , descends
+    the ladder of the lunar module to the lunar surface for the first time. This photo was used in Figure 1-24 in
+    the Apollo 11 Preliminary Science Report (NASA SP-214), 1969, which has the following caption: Astronaut Aldrin
+    descends the ladder to the lunar surface. (NASA AS11-40-58'
   date_original: '1969'
-  source_ref: File:Astronaut Edwin Aldrin descends the Lunar Module ladder, AS11-40-5868
-    (21037483754).jpg
-  file_or_record: File:Astronaut Edwin Aldrin descends the Lunar Module ladder, AS11-40-5868
-    (21037483754).jpg
+  source_ref: File:Astronaut Edwin Aldrin descends the Lunar Module ladder, AS11-40-5868 (21037483754).jpg
+  file_or_record: File:Astronaut Edwin Aldrin descends the Lunar Module ladder, AS11-40-5868 (21037483754).jpg
 evidence:
   claim: 1969 《Astronaut Edwin Aldrin descends the Lu》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Astronaut Edwin Aldrin descends the Lunar Module ladder, AS11-40-5868
-    (21037483754).jpg
+  catalog_id: File:Astronaut Edwin Aldrin descends the Lunar Module ladder, AS11-40-5868 (21037483754).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Astronaut_Edwin_Aldrin_descends_the_Lunar_Module_ladder,_AS11-40-5868_(21037483754).jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -80,12 +75,17 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: c20d0b08f7efff2c29aecafdf7aab0580dcbfa7329bf2f96b94ebfce21a0dcbc
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1969 年 7 月 20 日的航天影像：宇航员埃德温·奥尔德林（Edwin E. Buzz Aldrin Jr.）沿登月舱梯子首次下到月面——阿波罗 11 号哈苏相机（胶片舱 40/S）拍摄。影像编号 AS11-40-5868，记录署名尼尔·A·阿姆斯特朗（Neil A. Armstrong），经维基共享资源开放，公有领域。NASA 出版物《Lunar Photographs from Apollos 8, 10, and 11》（1971）为此图著录：奥尔德林第一次走下登月舱梯子、踏上月面。
-  
+note: '一张 1969 年 7 月 20 日的航天影像：宇航员埃德温·奥尔德林（Edwin E. Buzz Aldrin Jr.）沿登月舱梯子首次下到月面——阿波罗 11 号哈苏相机（胶片舱 40/S）拍摄。影像编号
+  AS11-40-5868，记录署名尼尔·A·阿姆斯特朗（Neil A. Armstrong），经维基共享资源开放，公有领域。NASA 出版物《Lunar Photographs from Apollos 8, 10, and
+  11》（1971）为此图著录：奥尔德林第一次走下登月舱梯子、踏上月面。
+
+
   奥尔德林紧随阿姆斯特朗下舱，成为第二个踏上月球的人；这张照片由指令长阿姆斯特朗拍摄，梯子、月面与舱外服构成登月史的标志性画面。哈苏相机的 70 毫米胶片以细节著称，梯子上的每一步都被完整记录。
-  
-  看这张影像先看梯子与脚步：奥尔德林在梯子上的位置、月面的颗粒——人类在另一个星球上的第一级台阶，就拍在这一帧；哈苏相机的胶片把每一步都留在 70 毫米底片上，登月影像以此传世。
+
+
+  看这张影像先看梯子与脚步：奥尔德林在梯子上的位置、月面的颗粒——人类在另一个星球上的第一级台阶，就拍在这一帧；哈苏相机的胶片把每一步都留在 70 毫米底片上，登月影像以此传世。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Astronaut Edwin Aldrin descends the Lu](https://photo20c.chenhua.net/photos/1960s/auto-961b5daa-c20d0b08.jpg)

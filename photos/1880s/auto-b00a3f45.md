@@ -36,12 +36,10 @@ classification: 按 1883 年布鲁克林大桥通车主题归入
 license_snapshot:
   fetched_at: '2026-11-16T19:19:35'
   raw_license: Public domain
-  credit: This file is from the Mechanical Curator collection , a set of over 1 million
-    images scanned from out-of-copyright books and released to Flickr Commons by the
-    British Library in London, England. View image on Flickr View all images from
-    book View catalogue entry for book .
-  description: This view was taken from exactly in the center of the Bridge, locking
-    towards Brooklyn.
+  credit: This file is from the Mechanical Curator collection , a set of over 1 million images scanned from out-of-copyright
+    books and released to Flickr Commons by the British Library in London, England. View image on Flickr View all
+    images from book View catalogue entry for book .
+  description: This view was taken from exactly in the center of the Bridge, locking towards Brooklyn.
   date_original: 1883 date QS:P571,+1883-00-00T00:00:00Z/9
   source_ref: File:New York and Brooklyn Bridge (1883) - Plate 9.jpg
   file_or_record: File:New York and Brooklyn Bridge (1883) - Plate 9.jpg
@@ -72,16 +70,21 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 0f3d468add2d6608d24724557ca474000cfee1263ba5fb1521c79c8048b148e6
 image_processing: long-edge-1600-q82
-note: |-
-  一幅 1883 年的版画：《New York and Brooklyn Bridge (1883) - Plate 9》（纽约与布鲁克林大桥图版九），作者佚名；来源维基共享资源，公有领域。
-  
+note: '一幅 1883 年的版画：《New York and Brooklyn Bridge (1883) - Plate 9》（纽约与布鲁克林大桥图版九），作者佚名；来源维基共享资源，公有领域。
+
+
   源站著录交代了视角：画面自大桥正中央拍摄，朝向布鲁克林方向——即站在桥面中段平视两端的构图。19 世纪末，摄影照片经版画制版后进入图版集流通，大桥通车年的纪念图版多成套发行，Plate 9 说明它出自一个系列：同组照片从不同机位记录同一座桥。
-  
+
+
   布鲁克林大桥 1883 年通车，是当时世界最大的悬索桥；系列图版让它成为「可翻阅的工程奇观」。
-  
+
+
   这类图版的价值在于：同一座桥被多个视点反复记录，构成完整图像档案。
-  
-  看这幅版画先找桥面的纵深与两端的桥塔，再看缆索的弧线——中央视点把桥的对称性呈现得最完整。系列图版让同一座桥被多个视点记录，构成完整的图像档案。
+
+
+  看这幅版画先找桥面的纵深与两端的桥塔，再看缆索的弧线——中央视点把桥的对称性呈现得最完整。系列图版让同一座桥被多个视点记录，构成完整的图像档案。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![New York and Brooklyn Bridge (1883) - Plate 9](https://photo19c.chenhua.net/photos/1880s/auto-b00a3f45-0f3d468a.jpg)

@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Small outboard flat boat at Bill Williams Fork in the Colorado River, ca.1900 (CHS-3430)"
-title_original: "Small outboard flat boat at Bill Willi"
+title: Small outboard flat boat at Bill Williams Fork in the Colorado River, ca.1900 (CHS-3430)
+title_original: Small outboard flat boat at Bill Willi
 title_note: 按源站题名补全
 year: 1900
 date_label: '1900'
@@ -39,24 +39,19 @@ license_snapshot:
   fetched_at: '2026-11-08T22:23:09'
   raw_license: Public domain
   credit: C. C. Pierce
-  description: Small outboard flat boat at Bill Williams Fork in the Colorado River,
-    ca.1900 (CHS-3430) | Small outboard flat boat at Bill Williams Fork in the Colorado
-    River, ca.1900 Photograph of a small outboard flat boat at the mouth of Bill Williams
-    River , a tributary of the Colorado River, ca.1900. At center, an outboard flat
-    boat is moored to the shore with a rope tied around a rock at one end of the boat.
-    The paddles stick up out of the oarlocks on both sides of the boat. There are
-    boxes and other contents scattered within the body of the boat. In the foreground,
-    the near shore consists of cracked d
+  description: Small outboard flat boat at Bill Williams Fork in the Colorado River, ca.1900 (CHS-3430) | Small
+    outboard flat boat at Bill Williams Fork in the Colorado River, ca.1900 Photograph of a small outboard flat
+    boat at the mouth of Bill Williams River , a tributary of the Colorado River, ca.1900. At center, an outboard
+    flat boat is moored to the shore with a rope tied around a rock at one end of the boat. The paddles stick up
+    out of the oarlocks on both sides of the boat. There are boxes and other contents scattered within the body
+    of the boat. In the foreground, the near shore consists of cracked d
   date_original: '1900'
-  source_ref: File:Small outboard flat boat at Bill Williams Fork in the Colorado
-    River, ca.1900 (CHS-3430).jpg
-  file_or_record: File:Small outboard flat boat at Bill Williams Fork in the Colorado
-    River, ca.1900 (CHS-3430).jpg
+  source_ref: File:Small outboard flat boat at Bill Williams Fork in the Colorado River, ca.1900 (CHS-3430).jpg
+  file_or_record: File:Small outboard flat boat at Bill Williams Fork in the Colorado River, ca.1900 (CHS-3430).jpg
 evidence:
   claim: 1900 《Small outboard flat boat at Bill Willi》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Small outboard flat boat at Bill Williams Fork in the Colorado
-    River, ca.1900 (CHS-3430).jpg
+  catalog_id: File:Small outboard flat boat at Bill Williams Fork in the Colorado River, ca.1900 (CHS-3430).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Small_outboard_flat_boat_at_Bill_Williams_Fork_in_the_Colorado_River,_ca.1900_(CHS-3430).jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -80,12 +75,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 7867bc953cc680f624872c06e57605db2e71cea4cd89bad33692500f42f4403b
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1900 年的黑白纪实照片：科罗拉多河比尔·威廉斯支流（Bill Williams Fork）河口的一艘外挂机平底船，编号 CHS-3430。记录署名 C. C. Pierce，公有领域。源站著录写道：平底船系泊于岸，一端以绳结系于岩石；画面中央是船与岸边的人物。
-  
-  世纪之交的科罗拉多河水系是西南部的运输与灌溉动脉：平底船（flat boat）吃水浅，适合在沙洲与支流间航行，是拓殖年代最实用的船型，常用于摆渡、运货与探路。比尔·威廉斯河是科罗拉多河的重要支流，河口一带是牧人与旅人的补给点。C. C. Pierce 是亚利桑那领地时期的商业摄影师，其底片今多由历史收藏机构整理开放。照片经维基共享资源开放，公有领域。
-  
-  看这张照片先找船与岸的系泊方式：一根绳、一块石——在没有码头的河段，这就是全部的基础设施。
+note: '一张约 1900 年的黑白纪实照片：科罗拉多河比尔·威廉斯支流（Bill Williams Fork）河口的一艘外挂机平底船，编号 CHS-3430。记录署名 C. C. Pierce，公有领域。源站著录写道：平底船系泊于岸，一端以绳结系于岩石；画面中央是船与岸边的人物。
+
+
+  世纪之交的科罗拉多河水系是西南部的运输与灌溉动脉：平底船（flat boat）吃水浅，适合在沙洲与支流间航行，是拓殖年代最实用的船型，常用于摆渡、运货与探路。比尔·威廉斯河是科罗拉多河的重要支流，河口一带是牧人与旅人的补给点。C.
+  C. Pierce 是亚利桑那领地时期的商业摄影师，其底片今多由历史收藏机构整理开放。照片经维基共享资源开放，公有领域。
+
+
+  看这张照片先找船与岸的系泊方式：一根绳、一块石——在没有码头的河段，这就是全部的基础设施。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Small outboard flat boat at Bill Willi](https://photo20c.chenhua.net/photos/1900s/auto-5a64c2ec-7867bc95.jpg)

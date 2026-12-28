@@ -37,13 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-16T19:16:54'
   raw_license: Public domain
   credit: NASA Image and Video Library
-  description: STS031-S-136 - STS-31 Discovery, Orbiter Vehicle (OV) 103, rolls along
-    concrete runway 22 at Edwards Air Force Base (EAFB), California, after nose landing
-    gear (NLG) and main landing gear (MLG) touchdown. This view looks down OV-103's
-    port side from the space shuttle main engines (SSMEs) to the nose section. The
-    SSMEs are gimbaled to their descent position and the rudder/speedbrake is deployed
-    on the vertical stabilizer. Wheel stop occurred at 6:51 am (Pacific Daylight Time
-    (PDT)). In the distance EAFB facilities are visible.
+  description: STS031-S-136 - STS-31 Discovery, Orbiter Vehicle (OV) 103, rolls along concrete runway 22 at Edwards
+    Air Force Base (EAFB), California, after nose landing gear (NLG) and main landing gear (MLG) touchdown. This
+    view looks down OV-103's port side from the space shuttle main engines (SSMEs) to the nose section. The SSMEs
+    are gimbaled to their descent position and the rudder/speedbrake is deployed on the vertical stabilizer. Wheel
+    stop occurred at 6:51 am (Pacific Daylight Time (PDT)). In the distance EAFB facilities are visible.
   date_original: Taken on 29 April 1990
   source_ref: File:STS-31 Discovery, lands on EAFB concrete runway 22.jpg
   file_or_record: File:STS-31 Discovery, lands on EAFB concrete runway 22.jpg
@@ -74,11 +72,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 5c99ba1cb1acf855e8cb4e7528e345418f1bab2755bcd9dbe832821adc4b230e
 image_processing: long-edge-1600-q82
-note: |-
-  一帧 1990 年 4 月的航天影像：「发现号」轨道器（OV-103）在 STS-31 任务后降落在爱德华兹空军基地 22 号混凝土跑道，编号 STS031-S-136，源站著录记前起落架与主起落架接地的瞬间，视角自机身主发动机看向机头，记录署名 NASA，公有领域。
+note: '一帧 1990 年 4 月的航天影像：「发现号」轨道器（OV-103）在 STS-31 任务后降落在爱德华兹空军基地 22 号混凝土跑道，编号 STS031-S-136，源站著录记前起落架与主起落架接地的瞬间，视角自机身主发动机看向机头，记录署名
+  NASA，公有领域。
+
   STS-31 的任务是把哈勃空间望远镜送入轨道；降落在跑道而非湖床，说明航天飞机进入成熟期后跑道着陆成为常规。这帧影像拍的是接地一刻的侧面：发动机喷管已转到着陆位置，方向舵与减速板张开——所有动作都在为「无动力滑翔的最后一分钟」服务。
+
   看这帧影像先找放下的减速板：航天飞机的「刹车」，是一开始设计好的姿态。
-  补充：画面近处可见机身前段的发动机舱与机头座舱盖，跑道混凝土在前景延伸；帧出自 NASA STS-31 档案，是接地瞬间的侧机位记录。
+
+  补充：画面近处可见机身前段的发动机舱与机头座舱盖，跑道混凝土在前景延伸；帧出自 NASA STS-31 档案，是接地瞬间的侧机位记录。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![STS-31 Discovery, lands on EAFB concrete runway 22](https://photo20c.chenhua.net/photos/1990s/auto-02de485e-5c99ba1c.jpg)

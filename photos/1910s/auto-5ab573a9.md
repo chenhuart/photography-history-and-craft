@@ -37,9 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T07:32:56'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Glen Woollen Mills during spring flood. 1910 | A closer view of the
-    Glen Woollen Mills during spring flood, with the Barraclough house to the right,
-    sporting its distinctive rooflines and chimneys. | https://lmmontgomerynorvalyears.files.wordpress.com/2014/03/gw-flood2.jpg
+  description: Glen Woollen Mills during spring flood. 1910 | A closer view of the Glen Woollen Mills during spring
+    flood, with the Barraclough house to the right, sporting its distinctive rooflines and chimneys. | https://lmmontgomerynorvalyears.files.wordpress.com/2014/03/gw-flood2.jpg
     | 1910-03-15
   date_original: '1910'
   source_ref: File:Glen Woollen Mills during spring flood. 1910.jpg
@@ -71,8 +70,9 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 2bc30bd73281dbbae36e2ca25762d258ca6a3e19b377be270e401b4b2590af4b
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1910 年 3 月 15 日拍摄的纪实照片：格伦毛纺厂在春汛期间的近景，画面右侧是巴拉尔德一家住宅，以其独特的屋顶轮廓线与烟囱著称。作者不详，来源为维基共享资源，公有领域，照片后由社区博客数字化。春汛是依靠水力驱动的毛纺厂面临的季节性威胁：春季融雪与降雨让河流水位上升，厂房与住宅都暴露在洪水中；这张照片记录的正是洪水中的工厂与住宅，属于当时地方新闻摄影的记录方式。这类照片多为银盐印相，画面朴素、没有布置。看这张照片先找水面与建筑底部的边界——洪水淹到哪一层；再看厂房与住宅的屋顶轮廓差异，那是工业建筑与居住建筑在同一场洪水中的不同姿态，也是水力时代小镇生活的季节性风险记录。
+note: 一张 1910 年 3 月 15 日拍摄的纪实照片：格伦毛纺厂在春汛期间的近景，画面右侧是巴拉尔德一家住宅，以其独特的屋顶轮廓线与烟囱著称。作者不详，来源为维基共享资源，公有领域，照片后由社区博客数字化。春汛是依靠水力驱动的毛纺厂面临的季节性威胁：春季融雪与降雨让河流水位上升，厂房与住宅都暴露在洪水中；这张照片记录的正是洪水中的工厂与住宅，属于当时地方新闻摄影的记录方式。这类照片多为银盐印相，画面朴素、没有布置。看这张照片先找水面与建筑底部的边界——洪水淹到哪一层；再看厂房与住宅的屋顶轮廓差异，那是工业建筑与居住建筑在同一场洪水中的不同姿态，也是水力时代小镇生活的季节性风险记录。
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Glen Woollen Mills during spring flood](https://photo20c.chenhua.net/photos/1910s/auto-5ab573a9-2bc30bd7.jpg)

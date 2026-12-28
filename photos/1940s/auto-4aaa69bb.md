@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Broadcasting records over the radio, 1940s"
-title_original: "Broadcasting records over the radio, 1"
+title: Broadcasting records over the radio, 1940s
+title_original: Broadcasting records over the radio, 1
 title_note: 按源站题名补全
 year: 1940
 date_label: '1940'
@@ -39,9 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T10:04:20'
   raw_license: Public domain
   credit: Archives of the Finnish Broadcasting Company Yle
-  description: Broadcasting records over the radio, 1940s | Radio announcer sitting
-    at the controls, with records on a turntable. Estimated date of the photograph
-    is within a decade. | https://www.flickr.com/photos/124495553@N05/14295535382/
+  description: Broadcasting records over the radio, 1940s | Radio announcer sitting at the controls, with records
+    on a turntable. Estimated date of the photograph is within a decade. | https://www.flickr.com/photos/124495553@N05/14295535382/
     | 1 January 1940, 09:56:53
   date_original: '1940'
   source_ref: File:Broadcasting records over the radio, 1940s.jpg
@@ -73,12 +72,15 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 53e1875653f6196d5808e50a1823b62f8fd8698fd020feccc0afaf6c304b2f9b
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1940 年代的纪实照片：一位电台播音员坐在控制台前，转盘上放着唱片，正在播音。记录出自芬兰广播公司（Yle）档案馆，源站著录注明照片的估计年代在十年之内，影像经维基共享资源开放，公有领域。
-  
+note: '一张 1940 年代的纪实照片：一位电台播音员坐在控制台前，转盘上放着唱片，正在播音。记录出自芬兰广播公司（Yle）档案馆，源站著录注明照片的估计年代在十年之内，影像经维基共享资源开放，公有领域。
+
+
   1940 年代的广播黄金期，唱片播音、直播节目与战时新闻播报构成电台的日常，而播音与控制台的影像正是媒介史的实物证据——播音员坐在麦克风与转盘之间，声音从此进入千家万户。Yle 档案馆保存的这批照片记录的是北欧公共广播的早期形态：技术简单，仪式感却一点不少。
-  
-  看这张照片先看控制台：转盘上的唱片、麦克风的位置——一个播音员的工位，就是 1940 年代电台的最小全景——声音的工业从这里起步——播音室是电台的最小现场——声音的工业，从这里开始。
+
+
+  看这张照片先看控制台：转盘上的唱片、麦克风的位置——一个播音员的工位，就是 1940 年代电台的最小全景——声音的工业从这里起步——播音室是电台的最小现场——声音的工业，从这里开始。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Broadcasting records over the radio, 1](https://photo20c.chenhua.net/photos/1940s/auto-4aaa69bb-53e18756.jpg)

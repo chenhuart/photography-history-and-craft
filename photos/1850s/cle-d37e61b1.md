@@ -64,12 +64,17 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: de79e7ddd8205a1e80b021f8b8fda68db3048a76b69af4fbe6f07473426d3208
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1858 年的蛋白印相照片：题名「马杜赖米纳克希·孙德什瓦拉寺入口」（Entrance to the Minakshi Sundareshvara Temple, Madurai），画面主体是马杜赖这座寺庙的入口门楼。记录署名 Linnaeus Tripe 上尉（Captain Linnaeus Tripe，1822–1902），现藏克利夫兰艺术博物馆，编号 2020.212，CC0 开放。
-  
-  米纳克希·孙德什瓦拉寺供奉湿婆之妻米纳克希，是马杜赖的城市中心，寺庙建筑群历朝扩建，门楼（gopuram）高耸如塔。Tripe 的印度建筑记录以「一寺多帧」为标准：入口、庭院、塔墙逐一入镜，题名精确如图纸。蛋白印相自 1850 年代成为主流，影调细腻、适合成册——他的图志正是这样流通于官方与收藏市场。门楼在镜头里既是建筑也是符号：寺庙的「脸面」，也是城市身份的宣言。
-  
-  看这张照片先找门楼的垂直层次：底座、塔身、顶饰的收分——印度教门楼的「向上」是宇宙观的翻译，Tripe 把它拍成了立面的语法。
+note: '一张 1858 年的蛋白印相照片：题名「马杜赖米纳克希·孙德什瓦拉寺入口」（Entrance to the Minakshi Sundareshvara Temple, Madurai），画面主体是马杜赖这座寺庙的入口门楼。记录署名
+  Linnaeus Tripe 上尉（Captain Linnaeus Tripe，1822–1902），现藏克利夫兰艺术博物馆，编号 2020.212，CC0 开放。
+
+
+  米纳克希·孙德什瓦拉寺供奉湿婆之妻米纳克希，是马杜赖的城市中心，寺庙建筑群历朝扩建，门楼（gopuram）高耸如塔。Tripe 的印度建筑记录以「一寺多帧」为标准：入口、庭院、塔墙逐一入镜，题名精确如图纸。蛋白印相自 1850
+  年代成为主流，影调细腻、适合成册——他的图志正是这样流通于官方与收藏市场。门楼在镜头里既是建筑也是符号：寺庙的「脸面」，也是城市身份的宣言。
+
+
+  看这张照片先找门楼的垂直层次：底座、塔身、顶饰的收分——印度教门楼的「向上」是宇宙观的翻译，Tripe 把它拍成了立面的语法。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Entrance to the Minakshi Sundareshvara Temple, Madurai](https://photo19c.chenhua.net/photos/1850s/cle-d37e61b1-de79e7dd.jpg)

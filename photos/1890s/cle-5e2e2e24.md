@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "India. Calcutta. Upper Chitpore Road (A), after photo by Dr. Kurt Boeck"
-title_original: "India. Calcutta. Upper Chitpore Road (A), after photo by Dr. Kurt Boec"
+title: India. Calcutta. Upper Chitpore Road (A), after photo by Dr. Kurt Boeck
+title_original: India. Calcutta. Upper Chitpore Road (A), after photo by Dr. Kurt Boec
 title_note: 按源站题名补全
 year: 1890
 date_label: c. 1890–1910
@@ -40,8 +40,7 @@ license_snapshot:
   raw_license: CC0
   asserted_by: 克利夫兰艺术博物馆
 evidence:
-  claim: c. 1890–1910，India. Calcutta. Upper Chitpore Road (A), after photo by Dr.
-    Kurt Boec。
+  claim: c. 1890–1910，India. Calcutta. Upper Chitpore Road (A), after photo by Dr. Kurt Boec。
   basis: 馆方开放数据著录（CC0）
   catalog_id: '2019.187'
   reference_url: https://www.clevelandart.org/art/2019.187
@@ -67,12 +66,16 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: dbf7e08b362f4922b4a09a064077df75cc07848f9ff5bd19ba4b4a765894b0fb
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1890 至 1910 年的照片：「India. Calcutta. Upper Chitpore Road」——印度加尔各答的 Upper Chitpore Road（上奇特波尔路），依库尔特·博克博士的原照制作。记录出自苏黎世 Photoglob 公司，藏克利夫兰艺术博物馆，编号 2019.187，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
-  
+note: '一张约 1890 至 1910 年的照片：「India. Calcutta. Upper Chitpore Road」——印度加尔各答的 Upper Chitpore Road（上奇特波尔路），依库尔特·博克博士的原照制作。记录出自苏黎世
+  Photoglob 公司，藏克利夫兰艺术博物馆，编号 2019.187，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
+
+
   Photoglob 以光刻彩色工艺把世界城市的街景做成出版画片，这批「依原照制作」的照片注明原照出自博克博士，说明 Photoglob 扮演的是出版方而非拍摄者。奇特波尔路一带是世纪末加尔各答的商业与居住区，街道影像属于殖民城市档案的常见品类——道路、店铺、行人与车马，构成一座英属印度首府的日常切面。
-  
-  看这张照片先注意街道的进深与两侧立面：殖民城市的街景照常用一点透视交代道路，照片的价值在于让这条已经消失或改名的路重新可走——这张图就是它曾经存在的证据。
+
+
+  看这张照片先注意街道的进深与两侧立面：殖民城市的街景照常用一点透视交代道路，照片的价值在于让这条已经消失或改名的路重新可走——这张图就是它曾经存在的证据。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![India. Calcutta. Upper Chitpore Road (A), after photo by Dr. Kurt Boec](https://photo19c.chenhua.net/photos/1890s/cle-5e2e2e24-dbf7e08b.jpg)

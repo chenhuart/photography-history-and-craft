@@ -37,9 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T07:34:17'
   raw_license: Public domain
   credit: 'FOTO:Fortepan — ID 21997 : Adományozó/Donor: Lakatos Mária.'
-  description: Family tableau in photo studio (1900). Fortepan 21997 | Black-and-white
-    family photo, studio tableau photo, 1900 | http://fortepan.hu/_photo/display/21997.jpg
-    | 1900
+  description: Family tableau in photo studio (1900). Fortepan 21997 | Black-and-white family photo, studio tableau
+    photo, 1900 | http://fortepan.hu/_photo/display/21997.jpg | 1900
   date_original: '1900'
   source_ref: File:Family tableau in photo studio (1900). Fortepan 21997.jpg
   file_or_record: File:Family tableau in photo studio (1900). Fortepan 21997.jpg
@@ -70,14 +69,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 4204b6ca5e1c6374c1ed788c5b278f83fb3dbead9fd1b7033ea9e9fef4959e7f
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1900 年的黑白照片：照相馆里的全家福摆拍（studio tableau photo）。记录出自 Fortepan 匈牙利图片档案（编号 21997），捐赠者 Lakatos Mária；来源维基共享资源，公有领域。
-  
+note: '一张 1900 年的黑白照片：照相馆里的全家福摆拍（studio tableau photo）。记录出自 Fortepan 匈牙利图片档案（编号 21997），捐赠者 Lakatos Mária；来源维基共享资源，公有领域。
+
+
   世纪之交的中欧家庭照相以「摆拍」（tableau）为常态：照相馆里，全家按年龄与性别排定位置——长辈居中端坐、晚辈站立或环绕，背景是画布布景或道具；这张照片的「黑白、摆拍」特征正是当时家庭纪念照的标准形态。看这张照片先找人物的排布：谁坐、谁站、谁在中央——摆拍的队列就是家庭秩序的呈现；再看服装的正式程度——全家福意味着把最好的衣服穿在身上。
-  
+
+
   1900 年前后，照相馆是中欧城市与城镇的家庭记忆基础设施；Fortepan 档案以捐赠方式保存了这批照片，公有领域开放。
-  
-  看这张照片先数代际与位置：长辈与晚辈的关系在排布里；再看照相馆布景——画布背景与道具的摆拍语法，是照片时代家庭仪式的证据。
+
+
+  看这张照片先数代际与位置：长辈与晚辈的关系在排布里；再看照相馆布景——画布背景与道具的摆拍语法，是照片时代家庭仪式的证据。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Family tableau in photo studio (1900).](https://photo20c.chenhua.net/photos/1900s/auto-fc6145a5-4204b6ca.jpg)

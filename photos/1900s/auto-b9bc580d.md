@@ -37,21 +37,17 @@ license_snapshot:
   fetched_at: '2026-11-09T11:30:38'
   raw_license: Public domain
   credit: Matson Collection
-  description: 'Egyptian views; The pyramids of Gizeh. Tourists ascending the Great
-    Pyramid LOC matpc.01498 | Title: Egyptian views; The pyramids of Gizeh. Tourists
-    ascending the Great Pyramid Abstract/medium: G. Eric and Edith Matson Photograph
-    Collection Physical description: 1 negative : | Library of Congress Catalog: https://www.loc.gov/pictures/collection/matpc/item/mpc2004001590/PP
+  description: 'Egyptian views; The pyramids of Gizeh. Tourists ascending the Great Pyramid LOC matpc.01498 | Title:
+    Egyptian views; The pyramids of Gizeh. Tourists ascending the Great Pyramid Abstract/medium: G. Eric and Edith
+    Matson Photograph Collection Physical description: 1 negative : | Library of Congress Catalog: https://www.loc.gov/pictures/collection/matpc/item/mpc2004001590/PP
     Original url: http://hdl.loc.gov/loc.pnp/matpc.01498 | 1900'
   date_original: '1900'
-  source_ref: File:Egyptian views; The pyramids of Gizeh. Tourists ascending the Great
-    Pyramid LOC matpc.01498.jpg
-  file_or_record: File:Egyptian views; The pyramids of Gizeh. Tourists ascending the
-    Great Pyramid LOC matpc.01498.jpg
+  source_ref: File:Egyptian views; The pyramids of Gizeh. Tourists ascending the Great Pyramid LOC matpc.01498.jpg
+  file_or_record: File:Egyptian views; The pyramids of Gizeh. Tourists ascending the Great Pyramid LOC matpc.01498.jpg
 evidence:
   claim: 1900 《Egyptian views; The pyramids of Gizeh.》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Egyptian views; The pyramids of Gizeh. Tourists ascending the Great
-    Pyramid LOC matpc.01498.jpg
+  catalog_id: File:Egyptian views; The pyramids of Gizeh. Tourists ascending the Great Pyramid LOC matpc.01498.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Egyptian_views;_The_pyramids_of_Gizeh._Tourists_ascending_the_Great_Pyramid_LOC_matpc.01498.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -75,10 +71,13 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 4b8f5a65a313b662d8805a0bf5a6df2349c77ca5cd53d7262c41fbc2a1a8b7ab
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1900 年的纪实照片：游客正在攀登大金字塔。记录出自 Matson 摄影集（G. Eric and Edith Matson Photograph Collection），美国国会图书馆藏，编号 matpc.01498，公有领域。
-  
-  源站著录很简短：埃及景观，吉萨金字塔，游客攀登大金字塔。世纪之交的吉萨是欧洲游客的朝圣地之一——攀登金字塔是当时流行的旅游项目，危险与刺激并存。Matson collection 里的这类照片记录了景观的「可消费」一面：考古遗址同时是冒险景点。看这张照片先找游客在金字塔上的位置与姿态，再注意金字塔台阶的形制——攀登路线就是影像的叙事线。攀登金字塔在世纪之交是导游服务的一部分：游客由背夫协助沿台阶登顶。Matson 收藏里的这类照片记录了景观的消费方式，也记录了金字塔作为冒险对象的现代形象。游客攀登金字塔的照片在 Matson 收藏里数量可观，因为这是当时最受欢迎的旅游项目之一。照片里的攀登路线与今天的保护性封闭形成对照，景观利用方式的变化就在这几帧里。
+note: '一张 1900 年的纪实照片：游客正在攀登大金字塔。记录出自 Matson 摄影集（G. Eric and Edith Matson Photograph Collection），美国国会图书馆藏，编号 matpc.01498，公有领域。
+
+
+  源站著录很简短：埃及景观，吉萨金字塔，游客攀登大金字塔。世纪之交的吉萨是欧洲游客的朝圣地之一——攀登金字塔是当时流行的旅游项目，危险与刺激并存。Matson collection 里的这类照片记录了景观的「可消费」一面：考古遗址同时是冒险景点。看这张照片先找游客在金字塔上的位置与姿态，再注意金字塔台阶的形制——攀登路线就是影像的叙事线。攀登金字塔在世纪之交是导游服务的一部分：游客由背夫协助沿台阶登顶。Matson
+  收藏里的这类照片记录了景观的消费方式，也记录了金字塔作为冒险对象的现代形象。游客攀登金字塔的照片在 Matson 收藏里数量可观，因为这是当时最受欢迎的旅游项目之一。照片里的攀登路线与今天的保护性封闭形成对照，景观利用方式的变化就在这几帧里。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Egyptian views; The pyramids of Gizeh.](https://photo20c.chenhua.net/photos/1900s/auto-b9bc580d-4b8f5a65.jpg)

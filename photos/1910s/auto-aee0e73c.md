@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "US 64th regiment celebrate the Armistice"
-title_original: "US 64th regiment celebrate the Armisti"
+title: US 64th regiment celebrate the Armistice
+title_original: US 64th regiment celebrate the Armisti
 title_note: 按源站题名补全
 year: 1918
 date_label: '1918'
@@ -39,9 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-08T22:14:00'
   raw_license: Public domain
   credit: U.S. Army
-  description: US 64th regiment celebrate the Armistice | Men of U.S. 64th Regiment,
-    7th Infantry Division, celebrate the news of the Armistice, November 11, 1918
-    | U.S. National Archive | 1918-11-11
+  description: US 64th regiment celebrate the Armistice | Men of U.S. 64th Regiment, 7th Infantry Division, celebrate
+    the news of the Armistice, November 11, 1918 | U.S. National Archive | 1918-11-11
   date_original: '1918'
   source_ref: File:US 64th regiment celebrate the Armistice.jpg
   file_or_record: File:US 64th regiment celebrate the Armistice.jpg
@@ -72,12 +71,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 0ff8573796d96a3be370dbd8524a2707fa48750a55c273e45a39303649093c86
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1918 年 11 月 11 日的纪实照片：美国陆军第 64 团（第 7 步兵师）庆祝停战消息。记录出自美国国家档案馆，经维基共享资源开放，公有领域；源站著录：士兵们庆祝停战协定消息，日期为 1918 年 11 月 11 日。
-  
+note: '一张 1918 年 11 月 11 日的纪实照片：美国陆军第 64 团（第 7 步兵师）庆祝停战消息。记录出自美国国家档案馆，经维基共享资源开放，公有领域；源站著录：士兵们庆祝停战协定消息，日期为 1918 年
+  11 月 11 日。
+
+
   1918 年 11 月 11 日晨，协约国与德国签署停战协定，第一次世界大战结束；驻法国的美军部队在停战消息传来时聚集庆祝。第 64 团隶属纽约国民警卫队组成的第 7 师，这张照片记录的正是普通士兵在战场后方迎接停战的一刻——战争影像的结尾，往往是这样没有战壕的场面：欢呼取代了戒备。
-  
-  来源为美国国家档案馆藏品，公有领域。看这张照片先找人物的表情与肢体语言：没有战斗装备的紧绷，取而代之的是松弛与聚集——从战斗到庆祝的转换，就发生在同一支部队身上，这是照片最动人的地方；注意有没有人还穿着战斗装备，那是战争尚未远去的证据。
+
+
+  来源为美国国家档案馆藏品，公有领域。看这张照片先找人物的表情与肢体语言：没有战斗装备的紧绷，取而代之的是松弛与聚集——从战斗到庆祝的转换，就发生在同一支部队身上，这是照片最动人的地方；注意有没有人还穿着战斗装备，那是战争尚未远去的证据。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![US 64th regiment celebrate the Armisti](https://photo20c.chenhua.net/photos/1910s/auto-aee0e73c-0ff85737.jpg)

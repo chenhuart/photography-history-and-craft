@@ -37,13 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-09T12:11:33'
   raw_license: Public domain
   credit: Ann Rosener
-  description: 'As the shift changes, workers pour out of the shipyards 8b07454v |
-    Title: Production. Submarines. As the shift changes, workers pour out of the shipyards
-    at Manitowoc, Wisconsin, where submarines are built on a twenty-four-hour day,
-    seven-day week basis | This image is available from the United States Library
-    of Congress ''s Prints and Photographs division under the digital ID fsa.8b07454
-    . This tag does not indicate the copyright status of the attached work. A normal
-    copyright tag is still required. See Commons:Licensing . | August 1942 date QS:P571,+1942-08-00T00:00:00Z/10'
+  description: 'As the shift changes, workers pour out of the shipyards 8b07454v | Title: Production. Submarines.
+    As the shift changes, workers pour out of the shipyards at Manitowoc, Wisconsin, where submarines are built
+    on a twenty-four-hour day, seven-day week basis | This image is available from the United States Library of
+    Congress ''s Prints and Photographs division under the digital ID fsa.8b07454 . This tag does not indicate the
+    copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing . | August
+    1942 date QS:P571,+1942-08-00T00:00:00Z/10'
   date_original: '1942'
   source_ref: File:As the shift changes, workers pour out of the shipyards 8b07454v.jpg
   file_or_record: File:As the shift changes, workers pour out of the shipyards 8b07454v.jpg
@@ -74,12 +73,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 61c270c10c6d8c3004b08a9a6f9679d37195e3a5afe30bf0629dec2741684f6e
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1942 年的纪实照片：威斯康星州马尼托沃克（Manitowoc）的造船厂，换班时分工人涌出厂区——这里建造的潜艇按每天二十四小时、每周七天的节奏生产。记录署名安·罗森纳（Ann Rosener），属美国农场安全管理局（FSA）战时纪实项目，影像由美国国会图书馆藏（数字编号 fsa.8b07454），经维基共享资源开放，公有领域。
-  
+note: '一张 1942 年的纪实照片：威斯康星州马尼托沃克（Manitowoc）的造船厂，换班时分工人涌出厂区——这里建造的潜艇按每天二十四小时、每周七天的节奏生产。记录署名安·罗森纳（Ann Rosener），属美国农场安全管理局（FSA）战时纪实项目，影像由美国国会图书馆藏（数字编号
+  fsa.8b07454），经维基共享资源开放，公有领域。
+
+
   1942 年的美国参战仅半年，潜艇是大西洋反潜战的关键武器，马尼托沃克的造船厂为此全速运转；「倒班不停工」意味着工人没有真正的休息日，换班时刻的人流就是战时工业的脉搏；马尼托沃克因此成为中西部潜艇生产的名镇，造船台的灯火昼夜不熄。罗森纳这批照片记录的是战争工业的时间制度：二十四小时、七天一周，人跟着船台走。
-  
-  看这张照片先找人流：涌出厂门的工人密度、换班的时刻感——一场没有白昼的战争生产，就写在厂门口。
+
+
+  看这张照片先找人流：涌出厂门的工人密度、换班的时刻感——一场没有白昼的战争生产，就写在厂门口。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![As the shift changes, workers pour out](https://photo20c.chenhua.net/photos/1940s/auto-7d51d7e2-61c270c1.jpg)

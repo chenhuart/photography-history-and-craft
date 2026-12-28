@@ -37,14 +37,15 @@ license_snapshot:
   fetched_at: '2026-12-10T21:55:10'
   raw_license: CC BY-SA 4.0
   credit: Own work
-  description: Kazakh ethnic studio portrait. A woman wearing traditional Kazakh clothing drinks kumys from a leather vessel (torsyk), symbolizing nomadic culture and heritage.
+  description: Kazakh ethnic studio portrait. A woman wearing traditional Kazakh clothing drinks kumys from a leather
+    vessel (torsyk), symbolizing nomadic culture and heritage.
   date_original: '2026-01-24 00:18:11'
-  source_ref: 'File:Kazakh ethnic portrait studio 1.jpg'
-  file_or_record: 'File:Kazakh ethnic portrait studio 1.jpg'
+  source_ref: File:Kazakh ethnic portrait studio 1.jpg
+  file_or_record: File:Kazakh ethnic portrait studio 1.jpg
 evidence:
   claim: 2026 哈萨克族影室肖像
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: 'File:Kazakh ethnic portrait studio 1.jpg'
+  catalog_id: File:Kazakh ethnic portrait studio 1.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Kazakh_ethnic_portrait_studio_1.jpg
   checked_at: '2026-12-10'
   status: 已核对源站著录
@@ -60,11 +61,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Kazakh_ethnic_portrait_studio_1.jpg/1920px-Kazakh_ethnic_portrait_studio_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/8b/Kazakh_ethnic_portrait_studio_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: |-
-  一张 2026 年 1 月 24 日凌晨拍摄的影室肖像照片：影室里的哈萨克族肖像，Aktanbay 摄，CC BY-SA 4.0 授权；源站题名即「哈萨克民族影室肖像 1」。
+note: '一张 2026 年 1 月 24 日凌晨拍摄的影室肖像照片：影室里的哈萨克族肖像，Aktanbay 摄，CC BY-SA 4.0 授权；源站题名即「哈萨克民族影室肖像 1」。
+
   原注的读法是「肤色还原的基准」：柔光箱下的肤色还原，依赖白平衡基准与皮肤色块的准确判断。肤色还原依赖白平衡基准与皮肤色块的准确判断：柔光箱下的肤色最接近肉眼所见，色卡灰阶是参照；不同肤色的色相范围很宽，「正确肤色」不是某一个值，是一个合理的范围。
+
   看这张肖像先找基准：色卡灰阶与标准色块是参照——柔光箱下的肤色最接近肉眼所见；正确肤色是一个合理范围，不是一个值。
-  影室背景纯净，柔光箱的光效让肤色呈现均匀过渡——影室肖像的标准配置下，肤色还原的基准讨论有了具体的画面载体。
+
+  影室背景纯净，柔光箱的光效让肤色呈现均匀过渡——影室肖像的标准配置下，肤色还原的基准讨论有了具体的画面载体。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 

@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "Darimon, Alfred, Reutlinger, BNF Gallica"
-title_original: "Darimon, Alfred, Reutlinger, BNF Galli"
+title: Darimon, Alfred, Reutlinger, BNF Gallica
+title_original: Darimon, Alfred, Reutlinger, BNF Galli
 title_note: 按源站题名补全
 year: 1860
 date_label: '1860'
@@ -39,9 +39,9 @@ license_snapshot:
   fetched_at: '2026-11-09T10:03:05'
   raw_license: Public domain
   credit: Charles Reutlinger
-  description: Darimon, Alfred, Reutlinger, BNF Gallica | Alfred Darimon (1819 - 1902),
-    homme politique et journaliste français. | Bibliothèque nationale de France |
-    circa 1860 date QS:P,+1860-00-00T00:00:00Z/9,P1480,Q5727902 . 31/01/2017 for upload
+  description: Darimon, Alfred, Reutlinger, BNF Gallica | Alfred Darimon (1819 - 1902), homme politique et journaliste
+    français. | Bibliothèque nationale de France | circa 1860 date QS:P,+1860-00-00T00:00:00Z/9,P1480,Q5727902 .
+    31/01/2017 for upload
   date_original: '1860'
   source_ref: File:Darimon, Alfred, Reutlinger, BNF Gallica.jpg
   file_or_record: File:Darimon, Alfred, Reutlinger, BNF Gallica.jpg
@@ -72,11 +72,15 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: b93ab95017ed81c7ad5c2fd20081b6a2f3390340518a3c9640851be618952eb9
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1860 年的照片：《阿尔弗雷德·达里蒙》肖像。记录署名德国出生的巴黎摄影师罗伊特林格（Charles Reutlinger），藏法国国家图书馆（Gallica 数字化），经维基共享资源开放，公有领域。源站著录写明：达里蒙（1819–1902），法国政治家与记者。
+note: '一张约 1860 年的照片：《阿尔弗雷德·达里蒙》肖像。记录署名德国出生的巴黎摄影师罗伊特林格（Charles Reutlinger），藏法国国家图书馆（Gallica 数字化），经维基共享资源开放，公有领域。源站著录写明：达里蒙（1819–1902），法国政治家与记者。
+
   罗伊特林格是第二帝国时期巴黎首屈一指的肖像摄影师，客户遍及政界、文坛与社交界；他的影室以背景幕布与灯光控制著称，是当时「肖像工业化」的代表。达里蒙作为记者与政治家，其影像属于那个年代精英圈层的标准留影。
+
   看这张照片先注意姿势与背景：1860 年代巴黎肖像的惯用程式是四分之三侧身、手扶扶手或文件、深色幕布——程式越标准，越说明摄影已进入公共身份的塑造环节。
-  补充：画面为阿尔弗雷德·达里蒙肖像，照片的服装与姿态构成主体；观看时先找面部刻画，再看服饰细节。
+
+  补充：画面为阿尔弗雷德·达里蒙肖像，照片的服装与姿态构成主体；观看时先找面部刻画，再看服饰细节。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Darimon, Alfred, Reutlinger, BNF Galli](https://photo19c.chenhua.net/photos/1860s/auto-e0d4eca0-b93ab950.jpg)

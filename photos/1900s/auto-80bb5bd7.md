@@ -37,12 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T11:35:32'
   raw_license: Public domain
   credit: William James
-  description: Man sleeping in front of shop | A man sleeping in front of a shop in
-    the Ward. Toronto, Canada. | This image is available from the City of Toronto
-    Archives , listed under the archival citation Fonds 1244, Item 2547 . This tag
-    does not indicate the copyright status of the attached work. A normal copyright
-    tag is still required. See Commons:Licensing for more information. | circa 1909
-    date QS:P,+1909-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Man sleeping in front of shop | A man sleeping in front of a shop in the Ward. Toronto, Canada. |
+    This image is available from the City of Toronto Archives , listed under the archival citation Fonds 1244, Item
+    2547 . This tag does not indicate the copyright status of the attached work. A normal copyright tag is still
+    required. See Commons:Licensing for more information. | circa 1909 date QS:P,+1909-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1909'
   source_ref: File:Man sleeping in front of shop.jpg
   file_or_record: File:Man sleeping in front of shop.jpg
@@ -73,14 +71,19 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: f04d61d2eedc13494299ad6a7d73d152371bbb6865b060557a0496d9d27c6904
 image_processing: long-edge-1600-q82
-note: |-
-  一张约 1909 年的纪实照片：一名男子在店铺门前 sleeping（睡着），地点是加拿大多伦多 The Ward 区，出自多伦多市档案馆藏，引用编号 Fonds 1244, Item 2547，署名 William James，经维基共享资源开放，公有领域。
-  
+note: '一张约 1909 年的纪实照片：一名男子在店铺门前 sleeping（睡着），地点是加拿大多伦多 The Ward 区，出自多伦多市档案馆藏，引用编号 Fonds 1244, Item 2547，署名 William
+  James，经维基共享资源开放，公有领域。
+
+
   The Ward 是多伦多市中心的历史街区，世纪之交这里是移民与低收入工人聚居区，街巷密集、混杂着商业与居住功能。这张照片记录的不是事件而是日常：一个人在店铺门前入睡，画面因此具有社会史价值——城市贫困、劳工疲惫与公共空间的边界，都在这一个场景里。源站著录只有地点与画面一句话，细节留白，恰是这类快照的力量。
-  
+
+
   多伦多市档案收藏了大量街景与市井影像，这张属于其中记录普通人的一帧。公有领域意味着可自由研究引用。
-  
-  看这张照片先看人物与店铺门面的空间关系，再想 1909 年的多伦多：一个 sleeping 的背影，可能比任何统计数字都更接近这座城市的历史。
+
+
+  看这张照片先看人物与店铺门面的空间关系，再想 1909 年的多伦多：一个 sleeping 的背影，可能比任何统计数字都更接近这座城市的历史。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Man sleeping in front of shop](https://photo20c.chenhua.net/photos/1900s/auto-80bb5bd7-f04d61d2.jpg)

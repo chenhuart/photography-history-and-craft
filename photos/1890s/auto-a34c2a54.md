@@ -4,8 +4,7 @@ collection: photos
 content_type: print
 type_evidence: 源站描述：Photomechanical print
 review_status: clean
-title: Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy Land, ca.
-  1895
+title: Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy Land, ca. 1895
 year: 1890
 date_label: '1890'
 era: 19世纪
@@ -38,24 +37,19 @@ license_snapshot:
   fetched_at: '2026-11-09T10:23:29'
   raw_license: Public domain
   credit: Not credited
-  description: 'Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy Land,
-    ca. 1895 | General view of Damascus with Minaret of the Bride of the Umayyad Mosque
-    in the foreground, between 1890 and 1900. Photomechanical print (photocrom, color).
-    Reproduction Number: LC-DIG-ppmsca-02668 (digital file from original) Call Number:
-    LOT 13424, no. 029 [item] [P&P] | This image is available from the United States
-    Library of Congress ''s Prints and Photographs division under the digital ID ppmsca.02668
-    . This tag does not indicate the copyright status of the attached work. A normal
-    copyright tag is still requ'
+  description: 'Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy Land, ca. 1895 | General view of
+    Damascus with Minaret of the Bride of the Umayyad Mosque in the foreground, between 1890 and 1900. Photomechanical
+    print (photocrom, color). Reproduction Number: LC-DIG-ppmsca-02668 (digital file from original) Call Number:
+    LOT 13424, no. 029 [item] [P&P] | This image is available from the United States Library of Congress ''s Prints
+    and Photographs division under the digital ID ppmsca.02668 . This tag does not indicate the copyright status
+    of the attached work. A normal copyright tag is still requ'
   date_original: '1890'
-  source_ref: File:Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy
-    Land, ca. 1895.jpg
-  file_or_record: File:Flickr - …trialsanderrors - Minaret of the Bride, Damascus,
-    Holy Land, ca. 1895.jpg
+  source_ref: File:Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy Land, ca. 1895.jpg
+  file_or_record: File:Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy Land, ca. 1895.jpg
 evidence:
   claim: 1890 《Flickr - …trialsanderrors - Minaret of》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy
-    Land, ca. 1895.jpg
+  catalog_id: File:Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy Land, ca. 1895.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Flickr_-_%E2%80%A6trialsanderrors_-_Minaret_of_the_Bride,_Damascus,_Holy_Land,_ca._1895.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -81,12 +75,17 @@ image_original_sha256: 19dd56644ff6b77a83acc5bd2ec4f5dac2c4c6e095c4cc328dfba3e6b
 image_processing: long-edge-1600-q82
 title_original: Flickr - …trialsanderrors - Minaret of
 title_note: 按源站描述补全题名
-note: |-
-  一幅约 1890 至 1900 年的 Photochrom（石印彩色）印刷品：大马士革全景，新娘宣礼塔（Minaret of the Bride）在前。记录作者不详（源站未著录），经维基共享资源开放，公有领域；藏美国国会图书馆，reproduction number LC-DIG-ppmsca-02668，call number LOT 13424, no. 029；媒介著录为 photomechanical print（Photochrom, color），即黑白底片分色套印的彩色印刷。
-  
-  新娘宣礼塔是大马士革倭马亚大清真寺（Umayyad Mosque）的三座宣礼塔之一，清真寺原址为基督教圣约翰教堂与罗马朱庇特神庙，17 世纪后又被易名为「新娘」——大马士革的城市层叠史就写在这座塔上。Photochrom 在 1890 年代把近东名城以彩色印刷品行销，大马士革的「绿洲与宣礼塔」是其招牌题材；此帧由国会图书馆收藏，说明它出自出版图集或旅行纪念册。
-  
-  看这幅印刷品先找宣礼塔与清真寺轮廓：倭马亚清真寺的塔群与 courtyard 是画面主体；再看城市铺展——大马士革的屋顶与棕榈构成绿洲平原；最后看套印色彩：Photochrom 的赭墙与蓝天对比，是它的招牌配色，也是「东方风景」的商品化样式。
+note: '一幅约 1890 至 1900 年的 Photochrom（石印彩色）印刷品：大马士革全景，新娘宣礼塔（Minaret of the Bride）在前。记录作者不详（源站未著录），经维基共享资源开放，公有领域；藏美国国会图书馆，reproduction
+  number LC-DIG-ppmsca-02668，call number LOT 13424, no. 029；媒介著录为 photomechanical print（Photochrom, color），即黑白底片分色套印的彩色印刷。
+
+
+  新娘宣礼塔是大马士革倭马亚大清真寺（Umayyad Mosque）的三座宣礼塔之一，清真寺原址为基督教圣约翰教堂与罗马朱庇特神庙，17 世纪后又被易名为「新娘」——大马士革的城市层叠史就写在这座塔上。Photochrom
+  在 1890 年代把近东名城以彩色印刷品行销，大马士革的「绿洲与宣礼塔」是其招牌题材；此帧由国会图书馆收藏，说明它出自出版图集或旅行纪念册。
+
+
+  看这幅印刷品先找宣礼塔与清真寺轮廓：倭马亚清真寺的塔群与 courtyard 是画面主体；再看城市铺展——大马士革的屋顶与棕榈构成绿洲平原；最后看套印色彩：Photochrom 的赭墙与蓝天对比，是它的招牌配色，也是「东方风景」的商品化样式。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy Land, ca. 1895](https://photo19c.chenhua.net/photos/1890s/auto-a34c2a54-19dd5664.jpg)

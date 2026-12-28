@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: "David Ben-Gurion dressed in Burmese national costume during his visit to Burma. D684-059"
-title_original: "David Ben-Gurion dressed in Burmese na"
+title: David Ben-Gurion dressed in Burmese national costume during his visit to Burma. D684-059
+title_original: David Ben-Gurion dressed in Burmese na
 title_note: 按源站题名补全
 year: 1961
 date_label: '1961'
@@ -39,23 +39,18 @@ license_snapshot:
   fetched_at: '2026-11-09T09:36:22'
   raw_license: Public domain
   credit: Paul Goldman
-  description: David Ben-Gurion dressed in Burmese national costume during his visit
-    to Burma. D684-059 | P.m. David Ben-Gurion dressed in Burmese national costume
-    during his visit to Rangoon as guest of prime minister U Nu in Burma. | This is
-    available from National Photo Collection of Israel, Photography dept. Government
-    Press Office ( link ), under the digital ID D684-059 . This tag does not indicate
-    the copyright status of the attached work. A normal copyright tag is still required.
-    See Commons:Licensing for more information. | 1961-05-01
+  description: David Ben-Gurion dressed in Burmese national costume during his visit to Burma. D684-059 | P.m. David
+    Ben-Gurion dressed in Burmese national costume during his visit to Rangoon as guest of prime minister U Nu in
+    Burma. | This is available from National Photo Collection of Israel, Photography dept. Government Press Office
+    ( link ), under the digital ID D684-059 . This tag does not indicate the copyright status of the attached work.
+    A normal copyright tag is still required. See Commons:Licensing for more information. | 1961-05-01
   date_original: '1961'
-  source_ref: File:David Ben-Gurion dressed in Burmese national costume during his
-    visit to Burma. D684-059.jpg
-  file_or_record: File:David Ben-Gurion dressed in Burmese national costume during
-    his visit to Burma. D684-059.jpg
+  source_ref: File:David Ben-Gurion dressed in Burmese national costume during his visit to Burma. D684-059.jpg
+  file_or_record: File:David Ben-Gurion dressed in Burmese national costume during his visit to Burma. D684-059.jpg
 evidence:
   claim: 1961 《David Ben-Gurion dressed in Burmese na》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:David Ben-Gurion dressed in Burmese national costume during his
-    visit to Burma. D684-059.jpg
+  catalog_id: File:David Ben-Gurion dressed in Burmese national costume during his visit to Burma. D684-059.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:David_Ben-Gurion_dressed_in_Burmese_national_costume_during_his_visit_to_Burma._D684-059.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -79,12 +74,16 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 1ae840de8671a618056c1baaa2d377280855c6b53dfa6f492229aeb1022cc472
 image_processing: long-edge-1600-q82
-note: |-
-  一张 1961 年的纪实照片：以色列总理本-古里安在访问缅甸期间身着缅甸民族服装，源站著录记为他在缅甸总理吴努邀请下访问仰光期间的留影。记录署名 Paul Goldman，来源维基共享资源，出自以色列政府新闻处国家摄影集（编号 D684-059），公有领域。
-  
+note: '一张 1961 年的纪实照片：以色列总理本-古里安在访问缅甸期间身着缅甸民族服装，源站著录记为他在缅甸总理吴努邀请下访问仰光期间的留影。记录署名 Paul Goldman，来源维基共享资源，出自以色列政府新闻处国家摄影集（编号
+  D684-059），公有领域。
+
+
   上世纪初到六十年代，国家互访时的着装互换是外交场合的惯例：主人以本国服饰接待贵宾，既是礼遇，也是一种姿态的宣告——这张照片拍下的正是这一时刻。照片出自政府新闻处体系，属官方档案：每一张都有编号、有用途，是六十年代外交影像被系统记录下来的例子。
-  
-  看这张照片先注意服装：一位中东欧出身、以西装形象示人的政治人物，换上了东南亚的筒裙式民族服装——衣服先说明了此行的姿态，再说明人物是谁。
+
+
+  看这张照片先注意服装：一位中东欧出身、以西装形象示人的政治人物，换上了东南亚的筒裙式民族服装——衣服先说明了此行的姿态，再说明人物是谁。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![David Ben-Gurion dressed in Burmese na](https://photo20c.chenhua.net/photos/1960s/auto-f1e9cf1c-1ae840de.jpg)

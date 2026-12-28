@@ -38,8 +38,7 @@ license_snapshot:
   raw_license: CC0
   asserted_by: 克利夫兰艺术博物馆
 evidence:
-  claim: 1851–52，Sphinxes with a Human Head and with a Ram Head at Point Y. Karnak
-    (The。
+  claim: 1851–52，Sphinxes with a Human Head and with a Ram Head at Point Y. Karnak (The。
   basis: 馆方开放数据著录（CC0）
   catalog_id: '1992.331'
   reference_url: https://www.clevelandart.org/art/1992.331
@@ -65,15 +64,19 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: e302712ebe63c8dc1c4cd1c068c2cbd4130b330b66dee209486eb8ca39c425c8
 image_processing: long-edge-1600-q82
-title_original: Sphinxes with a Human Head and with a Ram Head at Point Y. Karnak
-  (The…
+title_original: Sphinxes with a Human Head and with a Ram Head at Point Y. Karnak (The…
 title_note: 按 Cleveland 对象页补全
-note: |-
-  一张 1851–52 年的照片，源站题名「Sphinxes with a Human Head and with a Ram Head at Point Y. Karnak (Thebes)」——卡尔纳克（底比斯）Y 点的人首与羊首斯芬克斯。记录署名 Félix Teynard（法国，1817–1892），现藏克利夫兰艺术博物馆（编号 1992.331），CC0 开放。
-  
-  Teynard 在 1851–52 年完成埃及与努比亚的旅行拍摄，留下数百张盐纸照片，是早期「考古摄影」的代表：他不是猎奇，而是为文献与博物馆记录古迹。卡尔纳克的斯芬克斯大道（人首狮身与羊首狮身两种）是底比斯最重要的遗存之一，1850 年代尚埋在沙土与废墟中，能入镜本身就是记录成就。照片为纪实照片类别，具体印相工艺源站未著录。
-  
-  看这张照片先看两种斯芬克斯的排列：成排的石兽在沙漠之光里延伸——一张照片同时记录了考古现场与摄影术的精确，这是「为记录而拍」的早期范本——斯芬克斯在沙土里等了千年，等来第一批为它们拍照的人。
+note: '一张 1851–52 年的照片，源站题名「Sphinxes with a Human Head and with a Ram Head at Point Y. Karnak (Thebes)」——卡尔纳克（底比斯）Y
+  点的人首与羊首斯芬克斯。记录署名 Félix Teynard（法国，1817–1892），现藏克利夫兰艺术博物馆（编号 1992.331），CC0 开放。
+
+
+  Teynard 在 1851–52 年完成埃及与努比亚的旅行拍摄，留下数百张盐纸照片，是早期「考古摄影」的代表：他不是猎奇，而是为文献与博物馆记录古迹。卡尔纳克的斯芬克斯大道（人首狮身与羊首狮身两种）是底比斯最重要的遗存之一，1850
+  年代尚埋在沙土与废墟中，能入镜本身就是记录成就。照片为纪实照片类别，具体印相工艺源站未著录。
+
+
+  看这张照片先看两种斯芬克斯的排列：成排的石兽在沙漠之光里延伸——一张照片同时记录了考古现场与摄影术的精确，这是「为记录而拍」的早期范本——斯芬克斯在沙土里等了千年，等来第一批为它们拍照的人。'
+record_class: photograph
+record_class_basis: default curated photograph (not in event-group audit)
 ---
 
 ![Sphinxes with a Human Head and with a Ram Head at Point Y. Karnak (Thebes)](https://photo19c.chenhua.net/photos/1850s/cle-06a426ad-e302712e.jpg)
