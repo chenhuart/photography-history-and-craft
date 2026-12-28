@@ -66,6 +66,7 @@ note: '一张 1924 年埃里克·萨蒂为戏剧《Relâche》写的手稿笔记
   这页手稿先找涂改：哪一处被划掉又重写——修改处就是思考的节点；再看页边的批注——计划与即兴并存。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: a1fbed11daa51cf944d35e44e9dcfa732ccd57d70c8bfcf6b819b6c1ebd94e2c
 ---
 
 

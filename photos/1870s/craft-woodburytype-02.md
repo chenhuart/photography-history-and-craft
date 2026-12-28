@@ -69,6 +69,7 @@ note: '一张 1877 年伦敦七岔街（Seven Dials）旧衣店的 woodburytype 
   这张照片先看门口的明暗：暗门洞与亮街面同时保留细节——连续影调的功劳；再看人物与店铺的关系——纪实摄影的重量全在「在场」二字。 街头纪实的意义正在于此。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: dd30c14796a45fc7e9fefcb2d8ba7ed090da47c6868070fe5de1c8b1d9512c27
 ---
 
 

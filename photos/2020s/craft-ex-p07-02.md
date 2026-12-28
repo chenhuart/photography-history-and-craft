@@ -75,6 +75,7 @@ note: '一张 2025 年 5 月 10 日中午拍摄于德国福伊希特小镇的照
   看这张肖像先找光比：亮面与暗面的反差由窗洞大小决定——挪远一点、把窗挪大一点，光质就换了，这就是光线的几何。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 3f318ed7c3528b3a04b91a9f9ddca4282224d69fb3701043f033cfdcd0ccbac9
 ---
 
 ![小窗光肖像](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Window_light_portrait_using_a_small_window_that_raises_the_contrast_-_taken_in_the_Streckenw%C3%A4rterhaus_in_the_market_town_of_Feucht.jpg/1920px-Window_light_portrait_using_a_small_window_that_raises_the_contrast_-_taken_in_the_Streckenw%C3%A4rterhaus_in_the_market_town_of_Feucht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

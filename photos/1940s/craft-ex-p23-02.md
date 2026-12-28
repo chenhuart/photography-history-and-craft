@@ -66,6 +66,7 @@ note: '一张 1946 年 4 月 5 日魁北克图书馆印书专题的照片：记�
   这张照片先找印刷机与纸张流——印速与精度的节拍；再看装订与裁切——最后一道工序决定成书的手感。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 1d6581b397016109c61f39316188870735471dba640b3b6cc14ebd08c36beee6
 ---
 
 

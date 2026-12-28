@@ -68,6 +68,7 @@ note: '一张约 1860 年南印度泰米尔纳德邦寺门（gopura）的玻璃�
   这张照片先想立体镜：两张略不同的照片经双镜融合，门塔的层层雕刻获得纵深——立体照片对建筑题材的优势，恰恰在于让「高」与「深」同时可见。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 379f447cc757980d9aaf09a1140d766ca80ac7489b747cef6c4cf9eb2328c93c
 ---
 
 

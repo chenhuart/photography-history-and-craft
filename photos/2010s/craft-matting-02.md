@@ -70,6 +70,7 @@ note: '一张 2013 年 7 月 11 日夜间拍摄的卡纸装裱照片，作者未
   裁切版让画面集中于卡纸与作品的叠层本身——装裱的细节被放大呈现，观看距离与姿态的讨论有了最直接的物证。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 8a706a1269a704f1fc154c6b77ec2586ed9dd72c4a9ce8eed6f40e8cebb48711
 ---
 
 

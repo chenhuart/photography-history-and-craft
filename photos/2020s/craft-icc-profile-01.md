@@ -68,6 +68,7 @@ note: '一张 2026 年 7 月 3 日上午拍摄的照片：35 毫米 IT8 校准�
   目标片上的色块按网格排列，从暖到冷、从深到浅铺开——每一格都是实验室标定过的色值，胶片形态的校准目标也因此便于随身携带与批量比对。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 9b010fb4b59283c9c4cd2145b8bd581602c259f1440505478dd134f68088e707
 ---
 
 

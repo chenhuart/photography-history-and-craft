@@ -70,6 +70,7 @@ note: '一张 2026 年 1 月 24 日凌晨拍摄的影室肖像照片：影室里
   影室背景纯净，柔光箱的光效让肤色呈现均匀过渡——影室肖像的标准配置下，肤色还原的基准讨论有了具体的画面载体。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 5e13c1d00da4c32cf70a1461a5c260b8be995af0027f06447d10fc7f4a791a40
 ---
 
 

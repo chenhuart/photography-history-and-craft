@@ -69,6 +69,7 @@ note: '一张 2021 年 2 月 19 日拍摄的机身照片：索尼 A7R IV 机身�
   看这张机身先找传感器：裸露的感光面就是清洁与卡口保护的对象——备份的逻辑不在贵贱，在「换上去不用重新学」。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: fb2bddd1a6c8831e234372f6016bc5af2ed24351faea3ae6462ee2038b97b7a7
 ---
 
 

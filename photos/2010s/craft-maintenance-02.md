@@ -69,6 +69,7 @@ note: '一张 2016 年上传的合影照片（记录日期著录为 2018 年 5 �
   合影里团队成员围在巡天相机周边，这台巨型设备的体积与人形成直接对照——人类大型数码相机的工程尺度，在合影里一目了然。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: acb39a28e1ca8f90835ce6c52780af55092bbd4698b072a3356fccee36de563b
 ---
 
 

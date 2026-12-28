@@ -69,6 +69,7 @@ note: '一张 2021 年 2 月 19 日下午拍摄的照片：索尼 A7R IV 背面�
   照片本身记录的就是「核对曝光」这个动作现场：机身背面、翻开的屏幕与握持的手同时入镜——器材记录里，这种自指的构图恰好说明了直方图回放在日常拍摄中的位置。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 1262f9cbe133735ebc4799a106fbecb07e7d7ca520a754bf0184f87c67edc5c4
 ---
 
 

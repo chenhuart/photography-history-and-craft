@@ -65,6 +65,7 @@ note: '一张 2016 年 11 月 17 日由 Kyle Murfin kwmurf 拍摄的洛杉矶车
   慢门样张先分两层：静止的路面与建筑是凝固的点，光带是流动的线——点线同框，慢门才算拍对了；再看光带的颜色——车灯的红白就是夜的笔迹。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 98adec4b5e9d711f21d9de6075d5a226f53135d5ac1e29d51bd42864bb39905d
 ---
 
 

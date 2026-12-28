@@ -69,6 +69,7 @@ note: '一张 2026 年 4 月 25 日中午拍摄的照片：死亡谷扎布里斯
   荒原的层层台地在横幅里依次展开，色彩从暖褐过渡到青灰——接片把「看不过来」的场面摊平成一张画，横幅的叙事优势直接可见。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 1ac7881195acf8baeca152766653802d25ed757d4ea57d4334e34028e2cfd5ca
 ---
 
 

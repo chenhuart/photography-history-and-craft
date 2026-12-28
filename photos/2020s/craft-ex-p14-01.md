@@ -73,6 +73,7 @@ note: '一张 2025 年 10 月 14 日傍晚拍摄的照片：黄昏里的粉蓝�
   看这张照片先找冷暖分界：天空的蓝与墙面的粉在哪个位置交界——黄昏自带的冷暖对比，是这张照片的全部色彩张力。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 803c19fafc7353e8137bab5d80dd7c621d927b8c62253fcd3cc373f697dd94f4
 ---
 
 ![黄昏的粉蓝公寓](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/DFC_2247_A_colorful_pink-and-blue_apartment_building_lines_a_quiet_street_at_dusk_as_a_motorcycle_with_a_sidecar_rides_past_under_glowing_streetlights.jpg/1920px-DFC_2247_A_colorful_pink-and-blue_apartment_building_lines_a_quiet_street_at_dusk_as_a_motorcycle_with_a_sidecar_rides_past_under_glowing_streetlights.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

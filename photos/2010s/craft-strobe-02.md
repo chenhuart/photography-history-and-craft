@@ -68,6 +68,7 @@ note: '一张 2019 年 4 月 16 日拍摄的影室器材照片：闪光灯头与
   灯头与金属反光罩并列陈列，附件的体积与方向关系可见——两种附件的同框，正是硬光与软光对照讨论的实物起点。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 092618f684751d3b3912fd76f40826df813563f3f63c86ac11c12a21ddc5342a
 ---
 
 

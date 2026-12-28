@@ -68,6 +68,7 @@ note: '一张 2008 年 10 月 21 日由 ManoSeca 拍摄的喀仑丁山脉（Cali
   风光前景先数纵深：近景岩石、中景营地、远景山脊，三层都在框里——前景塌了，纵深就没了；再看岩群的纹理——前景的质感就是画面的开场白。喀仑丁山脉的岩群在低角度光线下纹理尽出，前景的粗糙质感与远山的柔和轮廓形成对比，纵深就靠这种「质感差」拉开。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: c3e79880487e6c05ada60b10b0ce33e26588773a9a91bd68a71da474a587f5ba
 ---
 
 

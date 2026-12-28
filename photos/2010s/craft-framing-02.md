@@ -69,6 +69,7 @@ note: '一张 2012 年 6 月 20 日拍摄的画框照片：大尺寸的琥珀嵌
   看这只框先分清两层：石片嵌花的图案是一层，框与画的关系是另一层——先认工艺，再想框该不该抢戏。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 5a5a22a8ec86c25f8ac03b0040f57674ee0c88075a7b4f20aa6b2327509f2706
 ---
 
 

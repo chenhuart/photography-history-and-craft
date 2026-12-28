@@ -68,6 +68,7 @@ note: '一张 2009 年 1 月 21 日由 Ryan McFarland 拍摄的 Acer Aspire One 
   这台上网本先想它的位置：外拍三件套（相机、存储卡、备份设备）里它是最容易被忽略的一环；再看接口——外拍备份的物理通道。2009 年的上网本笨重、屏幕小，但它让「现场备份」从口号变成可行的日常——工具的门槛降一点，纪律就能落地一点。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 748a7af1dc3b50a00b3647dea4aa62d78ad3d33a7a99d8a32d556d11651ebe17
 ---
 
 

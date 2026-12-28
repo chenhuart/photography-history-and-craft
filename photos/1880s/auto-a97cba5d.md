@@ -66,9 +66,9 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: null
+image: https://photo19c.chenhua.net/photos/1880s/auto-a97cba5d-74f2db13.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Frances_Benjamin_Johnston_on_a_balcony_of_the_State%2C_War_and_Navy_Building_with_a_tripod-mounted_camera%2C_photographing_an_unidentified_man_LOC_5890981208.jpg/960px-Frances_Benjamin_Johnston_on_a_balcony_of_the_State%2C_War_and_Navy_Building_with_a_tripod-mounted_camera%2C_photographing_an_unidentified_man_LOC_5890981208.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-image_sha256: 346812fb7175eeca08c74149549ac9e5bb7a46987d23129443f1f7a8397a5079
+image_sha256: c0127f001e0d5a11a4e654d0518709c0060fc5b958c69e4582d3700c195fd646
 image_width: 960
 image_height: 742
 image_bytes: 196508

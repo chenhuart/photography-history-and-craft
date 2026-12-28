@@ -67,6 +67,7 @@ note: '一张 1888 年的蛋白印相照片：十三名工人着装的合影，�
   这张照片先数队列：前后排的间距与站位——合影的组织术就是当时的等级与工种地图；再看白边与影调——蛋白印相的温润灰阶。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 8ec94c0a2e48c004b456060fcf1861a43594316f356bbe4d013a8c18dbab1243
 ---
 
 ![1888年温顿照片印相](https://upload.wikimedia.org/wikipedia/commons/e/ec/Print%2C_photographic._051888._Winton_%28Jessup%29._%28bd2a4d14-4312-453c-82ab-846a529922cf%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)

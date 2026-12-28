@@ -71,6 +71,7 @@ note: '一张 2012 年 2 月 18 日拍摄的测光表照片：世光（Sekonic�
   表身与刻度盘在画面里完整呈现，模式切换键的位置可辨——数字测光表的界面语言，从这块表上可以直接读出来。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: a44e9f4985efaa3eb168122a5f0f892a10da826ae34309ec1a37b0d7eb4177d3
 ---
 
 

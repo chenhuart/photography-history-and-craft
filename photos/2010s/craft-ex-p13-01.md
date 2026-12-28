@@ -71,6 +71,7 @@ note: '一张 2015 年 5 月 15 日拍摄的黄蜂复眼微距照片，Nunzio Sa
   看这张照片先找焦平面上的结构：复眼的小格是否每一只都清晰——微距的锐度考题不是拍得到，是拍得清结构。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 351a7f8d6ee84a5ccfc01a1d7f647918a210de460f92d3b460c25f10315ca951
 ---
 
 

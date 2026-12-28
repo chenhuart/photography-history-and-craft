@@ -72,6 +72,7 @@ note: '一张 1910 年由雅各布·埃尔斯沃思·赖哈德设计的 water gl
   这张照片先看玻璃筒的平面接口：光线如何经平面进入镜头——这是水下光学的第一原理；再看盖子的开合设计——防水与换片的权衡。赖哈德的这套装置后来被多所大学与博物馆复制使用，水下摄影从他的实验起步成为常规科学手段。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 73eeebb65fe3031cd12d7f99447296d5c15b8411842d17d3ad7d69c6c862933e
 ---
 
 ![Reighard 水下观察水罐](https://upload.wikimedia.org/wikipedia/commons/4/41/FMIB_42273_Water_glass_designedto_be_used_for_observation_or_photography_of_objects_under_water_The_cover_is_shown_at_the_left.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)

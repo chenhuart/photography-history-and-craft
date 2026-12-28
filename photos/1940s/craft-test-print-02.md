@@ -66,6 +66,7 @@ note: '一张 1947 年 1 月 13 日福特·鲍尔斯在陶氏化学摄影实验�
   这张照片先找试条：放大机旁的小纸条——试印的位置就是经验的入口；再看放大机与相纸的排列——实验室的印相流程一目了然。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 9aba0441e1b61ad9dc5107776cb907f4e0a68e96356aa461059b0315d52a2be0
 ---
 
 ![工业实验室的印相师](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Ford_Bowers_printing_photographs_in_Dow_Photographic_Laboratory_-_DPLA_-_e3bd18f48093cf13c394dda1fd42c2b6.jpg/1920px-Ford_Bowers_printing_photographs_in_Dow_Photographic_Laboratory_-_DPLA_-_e3bd18f48093cf13c394dda1fd42c2b6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

@@ -70,6 +70,7 @@ note: '一张 2018 年 6 月 14 日傍晚拍摄的建筑照片：维也纳人民
   看这张照片先查垂直线：眼睛默认垂直线是垂直的，画面替它歪了就会被察觉——柱廊若歪向一边，透视就错了。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 60eb2a8669408119bc7ab8b3b4f1a442bf0c2a5eb14fd4f976552b312d943004
 ---
 
 

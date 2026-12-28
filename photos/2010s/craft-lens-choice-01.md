@@ -70,6 +70,7 @@ note: '一张 2018 年 3 月 28 日深夜拍摄的器材照片：不断增长的
   照片里各支镜头按体量与焦段排开，镜身口径与前端直径的差别肉眼可辨——收藏的物理布局，本身就是选型档案的另一种写法。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 4f3cc54475f5914998a3bc75e6eb4da2ab7831086e00a848e74ded5a96922a85
 ---
 
 

@@ -67,6 +67,7 @@ note: '一张法国摄影师艾蒂安·卡尔雅 1876 年为维克多·雨果拍
   这张肖像先看色调：棕调如何让雨果的白发与背景融成一体；再看边缘——影调的柔和过渡是调色的另一重功劳。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 6003db15b5b7bc57053705d92db8c6aa86a9396f1be90d3de52338bb1f84bdd9
 ---
 
 

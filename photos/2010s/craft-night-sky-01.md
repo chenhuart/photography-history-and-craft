@@ -72,6 +72,7 @@ note: '一张 2019 年 10 月 29 日夜晚拍摄的银河照片：挪威 Åbyfjo
   银河从峡湾水面上方升起，水面倒映着星光——前景与水面的加入让银河有了参照，暗空的纯净程度在倒影里同样可见。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: f0bfef6d889923e802d2ea66a3bd3453b602072ca7241b0c6a5465faf88dbe88
 ---
 
 

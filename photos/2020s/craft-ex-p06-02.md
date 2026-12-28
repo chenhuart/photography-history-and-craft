@@ -69,6 +69,7 @@ note: '一张 2023 年 1 月 15 日傍晚拍摄的照片：宾得 MZ-30 的内�
   看这张照片先找触发瞬间：闪光灯弹起、正在发光的那一帧——补光的第一课，就从这只机顶灯开始：弹起、触发、回电，整套动作与影室灯同源——只是把整个闪光系统压缩进了机顶。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: d26d3aaeaf4f0b930d75d468c884589e4954efdda7dfa848251ee19e0b067eca
 ---
 
 

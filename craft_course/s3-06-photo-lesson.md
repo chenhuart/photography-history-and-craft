@@ -31,7 +31,7 @@ entries:
 - ex-p09
 - curves
 - zoom-lens
-- reading-today-07-22-img2
+- reading-today-11-05-img1
 prereq:
 - s3-05-photo-lesson
 date: '2026-12-16'

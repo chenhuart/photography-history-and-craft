@@ -68,6 +68,7 @@ note: '一张 1940 年代演员梅尔文·道格拉斯的影棚肖像照片：�
   这张肖像先看色调：暖褐的浓度——药液配方的指纹；再看布光：好莱坞影棚的伦勃朗式布光如何塑造面孔——那个年代的明星形象工程。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: ee84db4dad6a10344175d3c5328316b6aef3d3e565a761323701de9a5d987b75
 ---
 
 

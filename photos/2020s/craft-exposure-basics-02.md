@@ -71,6 +71,7 @@ note: '一张 2021 年 3 月 19 日下午拍摄的照片：富士 X-E4 顶部拨
   看机身顶盖先找三要素转盘：快门、光圈、曝光补偿各占一个位置——布局就是逻辑，摸熟了闭眼也能调。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: e4a467259ef3ea46862cdb78c6ac2ad208ee0dd287bb5448f293d2ebeaa0e11f
 ---
 
 

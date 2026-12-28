@@ -70,6 +70,7 @@ note: '一张 1877 年伦敦 Covent Garden 卖花女的 woodburytype 照片：�
   这张照片先看花的明度：浅色花束在深色街道背景里如何分离——连续影调让层次不靠网点堆叠；再看人物的手与花——劳动与美在同一个画面里。汤姆逊的街景系列后来印成画册出版，让 woodburytype 从实验室工艺变成大众读物的图像语言。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 44c855adaf3b7f0664d1c333cd680ba5e516bfd39ac0cf929824d5ac3b5c6102
 ---
 
 

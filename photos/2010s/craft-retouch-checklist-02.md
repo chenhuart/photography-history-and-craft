@@ -71,6 +71,7 @@ note: '一张 2013 年 11 月 4 日拍摄的工作场景照片：研究员在戴
   研究员盯着屏幕、手部停留在输入设备上的姿态入镜——长时间屏幕工序的身体语言被记录，顺序与清单的纪律性有了现场对应。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 59f2b5a11c4e3d1148f2025e93573ed61a1b868c869553e10f37b104618b6a8e
 ---
 
 ![工作站前的研究员](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Scientist_working_with_personal_computer%2C_2013_%28Dell_Precision_T3500_Workstation%29.jpeg/1920px-Scientist_working_with_personal_computer%2C_2013_%28Dell_Precision_T3500_Workstation%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

@@ -68,6 +68,7 @@ note: '一张 1857 年拍摄的埃及卢克索拉美西姆寝庙倒伏巨像照�
   这张照片先看巨像与配景的比例关系：巨像的尺度需要参照物；再看天空与沙地的影调——湿版负片的灰阶是那个年代的质感签名。湿版时代的埃及摄影多由随行的勘测队或商人摄影家完成，照片经船运回欧洲后才得以发表。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 80c1ea1763d026e12bc6dae7f56a31af5d852a0d1ba47f10a94c1ff92247d0f7
 ---
 
 

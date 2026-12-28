@@ -70,6 +70,7 @@ note: '一张 2018 年 9 月 23 日拍摄的彩色负片条照片，LoMit 摄，
   看这条负片先认橙色片基，再看银影的互补色走向——橙色蒙版是彩色负片的身份标记，扫描反转之后才会还原真色，负像读正像是扫描的第一课。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 2c9e5a24b22cac9c86951055d03b2eeec0655d9e6a8745a2f62ad1a425a13e21
 ---
 
 

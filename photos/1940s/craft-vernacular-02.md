@@ -70,6 +70,7 @@ note: '一张 1947 年 7 月邮戳的瑞典赫尔辛堡明信片照片：内容�
   这张明信片先看票面：寄信人与收信人的字迹——邮戳与手写是明信片作为「通讯」的体温；再看街景——城市形象如何被批量印制。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: c0365ae53cb490aad60a320411159381c61153743bfada78d40f751470d3f7e4
 ---
 
 

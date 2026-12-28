@@ -69,6 +69,7 @@ note: '一张 2024 年 11 月 8 日傍晚拍摄的色卡照片：2024 款 X-Rite
   看这张色卡先找灰阶：从白到黑的中性过渡是基准中的基准——标准色块定肤色，灰阶定中性，两者合起来才是完整的校准参照；Passport 2 的便携折页设计，正是为了让摄影师把它带进每一个现场。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 60a3bd2ac215f7a71352c836005650a2d28f15010205ae74b6ce1e2b9ab74ff9
 ---
 
 

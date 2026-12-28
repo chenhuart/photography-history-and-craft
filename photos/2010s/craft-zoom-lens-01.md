@@ -68,6 +68,7 @@ note: '一张 2015 年 3 月 5 日拍摄的镜头器材照片：Canon EF 70-200m
   镜身的变焦环行程与型号铭文清晰可辨——一支覆盖多焦段的物理体现被直接记录，恒定光圈的配置清单一目了然。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 2901efa3254d250034cbfc5f39c7f4805ed7b1768ba550a65d087e874669ea40
 ---
 
 

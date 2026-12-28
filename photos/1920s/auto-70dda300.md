@@ -65,9 +65,9 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: null
+image: https://photo20c.chenhua.net/photos/1920s/auto-70dda300-1f8f10e8.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/In_farthest_Burma_-_the_record_of_an_arduous_journey_of_exploration_and_research_through_the_unknown_frontier_territory_of_Burma_and_Tibet_%281921%29_%2814784336365%29.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-image_sha256: 4c614d1f93d8b653585762c267acfa0225ae06bb5e45ad91ebad156d17f2a6bc
+image_sha256: 7bbedf2f48cdf43116d9545ef089e26bcd690d02ba536404cd1002c72f36be59
 image_width: 960
 image_height: 627
 image_bytes: 202974

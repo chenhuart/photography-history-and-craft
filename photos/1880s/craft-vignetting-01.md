@@ -70,6 +70,7 @@ note: '一张圣卡洛斯（San Carlos）Apache 女性的工作室肖像，约 1
   这张照片先看边缘：面孔到边缘的柔退晕如何把背景让位给主体；再看眼神——工作室肖像里最难得的是被摄者与镜头的对视。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: ad56cafd79bb75048321faaa277f1f38ad45c03c26754043ae978f85ca89d18a
 ---
 
 

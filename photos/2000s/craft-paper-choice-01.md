@@ -67,6 +67,7 @@ note: '一张 2006 年 3 月 23 日由 Marcela（推定）拍摄的 ORWO 相纸�
   这张照片先读包装上的信息：品牌、面名与克重——选纸的第一手资料；再想 ORWO 的历史——东德工业品的年代感本身就是一种选择理由。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 488fd8f12e34f07096e569790d6f9af5d0b2393fbdf8b31ff0bc2411597c2a6b
 ---
 
 

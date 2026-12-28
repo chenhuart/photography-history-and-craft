@@ -67,6 +67,7 @@ note: '一张约 1880 年的 Alley 啤酒广告彩色打样照片：记录由 Bo
   这张打样先看颜色：广告色的饱和度与套准——打样的价值就在「先错后印」；再看版式——文字与图形的关系在打样上定型。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: c19b2c4b3515a2711ebba9631a449fbe472baf26a12f3f3247138517651d43d1
 ---
 
 

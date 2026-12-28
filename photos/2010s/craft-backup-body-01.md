@@ -65,6 +65,7 @@ note: '一张 2013 年 5 月 27 日由 decltype 拍摄的佳能 EOS-1D X 机身�
   这台机身先找双卡槽与手柄——专业机的可靠性配置；再看按键布局——肌肉记忆的物理基础。EOS-1D X 的双电池手柄与双卡槽设计，把「备份」做进了机身本身：备份不只是多一台机器，是每个环节的冗余。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: b10ddfe632b7571e48907c245d75ed7568545e5a301a4acbe2665e9617b62336
 ---
 
 

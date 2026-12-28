@@ -68,6 +68,7 @@ note: '一张 1895 年的画意派风格摄影作品《A Brown Study》的照片
   这张照片先看焦点：柔焦在哪里开始——画意派用模糊换氛围；再看棕调——同一张底片换个色调就是另一种情绪。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 062c1818f96c870976800366aeeec7da9855a21cdcb629eadd3f959381e87dc6
 ---
 
 

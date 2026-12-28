@@ -71,6 +71,7 @@ note: '一张 2010 年 3 月 27 日拍摄的伦敦婚礼纪实照片：Jay Rowde
   看这帧照片先找叙事层次：仪式在哪个位置、人群站在哪、细节藏在哪个角落——再想这张单帧放回整场婚礼的序列里，承担的是哪一环。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: aec827ae6557e273d7df08f550d141231a18239f6a38e25fc77a65cd99ef2002
 ---
 
 

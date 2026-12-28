@@ -70,6 +70,7 @@ note: '一张 1983 年 10 月 23 日洪都拉斯 Ahuas Tara II（Big Pine）行�
   这张照片先找试条：放大机旁的小纸条——试印的位置就是经验的入口；再看放大机的光路——实验室印相的完整流程。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: aac3ca7666744323cba78c1684883689f7a03a52dd4fda16a5769b4084e89746
 ---
 
 ![实验室里的放大机操作](https://upload.wikimedia.org/wikipedia/commons/8/83/A_photographer_uses_a_print_enlarger_while_processing_film_inside_a_lab_at_the_American_Consulate_during_the_Ahuas_Tara_II_%28Big_Pine%29_operation_-_DPLA_-_debcbfcbd9a9b0848113bf584ada760d.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)

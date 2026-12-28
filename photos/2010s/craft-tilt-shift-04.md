@@ -70,6 +70,7 @@ note: '一张 2011 年 4 月 26 日拍摄的英国建筑照片：布里斯托大
   哥特式立面的竖向线条在画面里彼此平行——upward shift 的工作成果被直接记录，建筑摄影的标准用途有了实物样本。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 0cb1e384f8da4983c2511073b55acebe72688f8f162e9519bdddc417e287a84c
 ---
 
 

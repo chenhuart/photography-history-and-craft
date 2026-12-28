@@ -66,6 +66,7 @@ note: '一张 1969 年 12 月 1 日英国班戈（Bangor）摄影暗房的照片
   这张照片先找安全灯：红灯下的显影盘——暗房的光学纪律；再看放大机的光路——从底片到相纸的一条直线。安全灯的波长选择也有讲究：相纸用的橙红灯与胶片用的暗红灯不同，暗房里每种光都有自己的「禁区」。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: dbf43748c01dd664681abd84ab50e9380c925dadd652b722e2c09c4e9de0c7b9
 ---
 
 

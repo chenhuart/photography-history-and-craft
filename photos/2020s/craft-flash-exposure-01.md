@@ -69,6 +69,7 @@ note: '一张 2023 年 9 月 26 日拍摄的照片：德国陆军预备役摄影
   看这张训练照先找位置关系：灯头、被摄体、相机三者的相对位置——闪光曝光的成败，就写在位置与测量的配合里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 229d4b37f1b2d07e5daa873c0c3fa5bc72d9c4396dac8b8d9a98fb319c9daecf
 ---
 
 

@@ -66,6 +66,7 @@ note: '一张 1969 年 10 月布朗大学超文本编辑系统控制台的照片
   这张照片先找控制面板：每个按键对应什么操作——固化流程的物证；再看输入输出区——1969 年的「人机交互」长什么样。超文本编辑系统的理念后来在万维网时代开花结果——「链接与节点」的思想比它落地的年代早了二十年。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: f76ff5b31a7030734ab5293b053c7c3126cbc32e86a029512109242b250f0d26
 ---
 
 

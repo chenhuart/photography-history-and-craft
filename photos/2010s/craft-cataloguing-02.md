@@ -66,6 +66,7 @@ note: '一张 2018 年 7 月 21 日由 Alexandre Dulaunoy 拍摄的艺术摄影�
   这页接触印相先练网格扫视：整版一眼扫过，先被抓住的那帧就是候选；再看编号——编目的骨架。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 7823fdbea239850b7f67c83dccbedda45098d6187f3df6b58a730f8b98d893eb
 ---
 
 

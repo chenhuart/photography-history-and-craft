@@ -67,6 +67,7 @@ note: '一张 2017 年 11 月 25 日由 Giuseppe Milo 拍摄的纽约斑马线�
   街头照片先找决定性的半秒：伞张开的一瞬、两人擦肩的一瞬——早一秒晚一秒，关系就不成立；再看黑白——去掉颜色后，形状与影调就是全部语言。黑白处理让纽约斑马线的「线条感」更突出：斑马线的白、影子的黑、行人的灰，画面本身就是一幅几何构成。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 58a4816b9c0a2c6a61b810f81d79b65943207c482a0f0124a35e82291daa64ec
 ---
 
 

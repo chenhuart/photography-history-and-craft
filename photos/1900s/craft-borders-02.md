@@ -66,6 +66,7 @@ note: '一张约 1900 年的照片明信片：斯夸米什（Squaxin）领袖的
   这张明信片先看边距与画面的比例：图像被压缩到中央，边距让出书写区——形式就是功能；再看领袖的服饰细节——明信片时代的民族志图像如何被批量生产与消费。明信片时代的领袖肖像大量流通，图像的意义早已超出记录本身——它参与塑造了公众对「原住民」的集体想象。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 2ce01561c7f5c6b7789073e9ea0304a1eeca29ae4bf2e4d4349518938a2bed83
 ---
 
 

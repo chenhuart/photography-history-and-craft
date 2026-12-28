@@ -69,6 +69,7 @@ note: '一张汉堡肖像摄影师鲁道夫·迪尔科普（Rudolf Dührkoop）�
   这张肖像先看背景布与光影：单灯式正面布光如何塑造面孔；再看女孩的姿态——19 世纪末儿童肖像是「被安排的安静」。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 726aac24f6c0af1abfc869e379bd8a9e291c745b890e462ae6e4cf46c97c140c
 ---
 
 ![Dührkoop 工作室双女孩 CDV](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Portrait_of_two_young_girls_by_Rudolf_D%C3%BChrkoop_%28c.1890s%29_%286934902469%29.jpg/1920px-Portrait_of_two_young_girls_by_Rudolf_D%C3%BChrkoop_%28c.1890s%29_%286934902469%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

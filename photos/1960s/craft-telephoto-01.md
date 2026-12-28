@@ -68,6 +68,7 @@ note: '一张 1966 年 10 月 20 日登记的 Telephoto Cycle 长焦自行车相
   这张照片先找安装位：相机如何固定在自行车上——机械结构的智慧；再想长焦的压缩感——远处山体像贴在背景上，这是长焦把空间压扁的副作用也是魅力。这件藏品的登记日期是 1966 年，而相机设计更早——博物馆的著录把「入藏」与「制造」分开记录，是机构纪律。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: dc220dbc98144ecb6b9bc20fbce01f2c46f1aab87d1bb5eca36927e7b384e006
 ---
 
 

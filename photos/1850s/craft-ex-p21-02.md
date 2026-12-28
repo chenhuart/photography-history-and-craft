@@ -65,6 +65,7 @@ note: '一张布鲁克林博物馆藏品收纳盒的彩色照片：盒具断代�
   这张照片先找盒上的编号：一串数字就是整个馆藏体系的入口，也是一件物品从「东西」变成「藏品」的标志。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 10123eab600eb31e257201df14dffdac642f971c83e8d65b02bca53022392201
 ---
 
 

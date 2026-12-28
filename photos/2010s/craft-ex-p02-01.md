@@ -67,6 +67,7 @@ note: '一张 2016 年 5 月 30 日由 Joe Haupt from USA 拍摄的 1950 年代�
   这枚测光表先找指针与刻度——读数的机械直觉；再看入射罩（如配）——读光不读反射的原理。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: bf86199181589a9459445bc67b5fa89e19ad0b7914394d49632ab29f793b9ec6
 ---
 
 

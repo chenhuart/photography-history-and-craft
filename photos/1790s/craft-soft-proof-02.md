@@ -68,6 +68,7 @@ note: '一张 1790 至 1800 年花卉印花布试印样张的照片：画面为�
   这张样张先看纹样缠枝的接合处：对版是试印的考题；再看颜色的深浅过渡——大货之前，每一版印刷都是这样先在纸上验过的。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: f5e40d8ab718dbdd7345174b21b530b29324b6529e45a7fd9df02c882fd09919
 ---
 
 

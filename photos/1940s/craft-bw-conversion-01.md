@@ -67,6 +67,7 @@ note: '一张安塞尔·亚当斯 1942 年拍摄的特顿山与蛇河黑白照�
   这张照片先找十个区：从天空到山脊到水面，影调分了几级；再看棱线——构图的几何学藏在取景里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 83ef4afc2df1f0714ea8cf9a096f3a6cbe1e7e84682f96f3e474c8d82396da35
 ---
 
 

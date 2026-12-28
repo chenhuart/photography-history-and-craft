@@ -52,9 +52,9 @@ figures:
   caption_zh: Mathew B Brady，《美国国会 · 影像 2》，1802-03-16，Commons。
   caption_en: Mathew B Brady, 1802-03-16, Wikimedia Commons.
   credit: Commons · Public domain
-- id: today-05-19-img2
+- id: today-03-16-img2
   kind: record
-  record: today-05-19-img2
+  record: today-03-16-img2
   caption_zh: Mathew B Brady，《美国国会 · 影像 2》，1828-05-19，Commons。
   caption_en: Mathew B Brady, 1828-05-19, Wikimedia Commons.
   credit: Commons · Public domain
@@ -133,7 +133,7 @@ era: 1800-1860
 
 {{figure:today-03-16-img2}}
 
-{{figure:today-05-19-img2}}
+{{figure:today-03-16-img2}}
 
 {{figure:today-07-02-img5}}
 
@@ -204,7 +204,7 @@ After the war the government did not buy the archive as he had hoped. His busine
 
 {{figure:today-03-16-img2}}
 
-{{figure:today-05-19-img2}}
+{{figure:today-03-16-img2}}
 
 {{figure:today-07-02-img5}}
 

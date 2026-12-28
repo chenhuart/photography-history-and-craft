@@ -70,6 +70,7 @@ note: '一张 2019 年 4 月 16 日拍摄的器材照片：方形柔光箱（squ
   方形箱体的四个棱角与灯头的组合形态清晰可辨——与同日圆形柔光箱的对照关系在画面之外成立，形状决定眼神的教具就此配对。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: a94fdb90c748f1e2fe004a4dfcda6670e3998657c3f9aff8c4d7dee2d0e7131c
 ---
 
 

@@ -71,6 +71,7 @@ note: '一张 2012 年 12 月 26 日拍摄于香港的风景照片：与上一�
   shift 之后峰景垂直线保持平行——与未矫正版对照，透视校正的因果被压缩进两帧画面，原理不用文字讲，对比就是讲解。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 2953f228f1cb5e6b956eda7494478297e14345fe7ff8c9f9d6a2bc75826bd633
 ---
 
 

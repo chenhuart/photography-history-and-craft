@@ -67,6 +67,7 @@ note: '一张 1994 年新奥尔良的彩色接触印相照片：记录由 Infrog
   这张样张先练网格扫视：整版一眼扫过，先被抓住的那帧就是候选；再看放弃的格子——废片不是浪费，是下一张的教训。1994 年的新奥尔良接触印相还保留着那个年代城市影像的质地：胶片的宽容度与颗粒感，是数字时代很难复刻的「城市肌理」。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 58a0e6d8de13f8f35b043a85cf828b99e38fe73d103e9fc2b5ae3853bdc30a79
 ---
 
 

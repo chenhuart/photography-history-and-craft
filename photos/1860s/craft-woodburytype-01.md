@@ -68,6 +68,7 @@ note: '一张法国摄影师艾蒂安·卡尔雅约 1862 年拍摄的夏尔·波
   这张肖像先看光影分配：深色背景吞掉肩部以下，面孔与手是仅有的亮部——木刻版工艺的连续影调让这种明暗过渡毫无阶梯感；再看眼神——卡尔雅最擅长抓住文人身上的对峙感。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 1d5e46b7310cd1983ee901c121494548114f3110289c07e58054843658b02948
 ---
 
 ![波德莱尔 woodburytype 肖像](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/%C3%89tienne_Carjat%2C_Portrait_of_Charles_Baudelaire%2C_circa_1862.jpg/1920px-%C3%89tienne_Carjat%2C_Portrait_of_Charles_Baudelaire%2C_circa_1862.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

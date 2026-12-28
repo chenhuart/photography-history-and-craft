@@ -71,6 +71,7 @@ note: '一张 2016 年 10 月 15 日夜晚拍摄的影像编辑工作坊照片�
   看这张现场照先找协作的证据：多人围着同一块屏幕还是各调各的——参数共享与版本管理，是数码调色与暗房手艺的分界线。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: f73f525297b9a3e709ea4da43f4fed2a91556bc6ced80b4767bed6c6d8d52b16
 ---
 
 

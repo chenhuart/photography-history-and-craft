@@ -69,6 +69,7 @@ note: '一张 1890 年代的市场摄影师工作照：记录署名作者不详�
   这张照片先看相机形态：皮腔、镜头与毛玻璃屏的三角结构——座机的全部逻辑都在这条光路上；再看三脚架的架设——野外作业的稳定性全靠它。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: e23fef5c1c3d734817caf432d5210c5425c6a6513a197af9435820686aa1e3c2
 ---
 
 

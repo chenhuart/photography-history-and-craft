@@ -70,6 +70,7 @@ note: '一张 2012 年 9 月 18 日拍摄的镜头器材照片：Olympus 11-22mm
   镜身结构与前组口径在画面里可辨——变焦镜头的配置清单即工作说明书，这支记录的实物价值正在于此。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: cd1038465c87350a9d5302d9bfd496ef5d21f5516481a955427e2fd45ddb12ba
 ---
 
 

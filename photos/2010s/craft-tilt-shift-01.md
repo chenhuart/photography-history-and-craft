@@ -71,6 +71,7 @@ note: '一张 2012 年 12 月 26 日拍摄于香港的风景照片：维多利�
   峰景的垂直线在画面里向顶部聚拢——未矫正状态的透视自然规律被直接记录，作为对照基线的价值就在这道「歪」里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 62fd355a856a15e31b46c9e9e55035c7bcd790bca102fb672dbe26a66efcddf3
 ---
 
 

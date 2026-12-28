@@ -68,6 +68,7 @@ note: '一张联邦军将领安布罗斯·伯恩赛德的湿版火棉胶肖像�
   这张肖像先看布光：单侧主光塑造面部的立体感——布雷迪工作室的标准肖像语法；再看影调层次——湿版负片的灰阶厚重而温润，是那个年代的质感签名。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 88100cd561ea82f1fa23c308b8c989bc5cb9616f37306a8a13e509794a2c27dc
 ---
 
 

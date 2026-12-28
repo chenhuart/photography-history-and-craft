@@ -71,6 +71,7 @@ note: '一张 2022 年 9 月 11 日下午拍摄的镜头照片：卡尔·蔡司�
   镜身的铭文与结构细节在画面里清晰可辨——东德时期光学工业的量产经典，其形态被直接记录，二手流通物的身世一目了然。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 96924dbd10b9ce49bf578d5d4de9b2ede080599974cc501a68601eacf3b2ca37
 ---
 
 

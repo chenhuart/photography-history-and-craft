@@ -70,6 +70,7 @@ note: '一张 2024 年 10 月 14 日傍晚拍摄的照片：杜尔门旧弹药�
   看这张光绘先找光轨的走向：光源移动的轨迹就是画笔的路径——建筑是画布，光是笔，曝光时长决定这笔有多长；旧弹药库的砖墙做底，光轨叠上去，就是一张夜景长曝的实验答卷。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 134a17cee80c34250a052726b30ac16cf86dd73f5e40e0d5d20811a2f75db4e3
 ---
 
 

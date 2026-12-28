@@ -69,6 +69,7 @@ note: '一张 2024 年 6 月 16 日凌晨 2 时 24 分拍摄的夜雾照片，�
   看这张照片先找影调分层：雾把远景压成灰、近景压成暗——黑白摄影比的就是灰阶层次，颜色退场后影调独奏；凌晨的夜雾里几乎没有光污染，正是影调分层最安静的考题现场。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: a0355dd3fdad6d92dd87af764dfc121aa4c40e841f49af4335f3defffa771fc3
 ---
 
 

@@ -69,6 +69,7 @@ note: '一张 2023 年 10 月 3 日拍摄的镜头照片：Argus Sandmar 100mm �
   镜身与铭牌在画面里完整呈现——战后占领期德国生产的实物记录，这支镜头同时是光学器材与时代注脚的双重身份可见。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 9c037a1e4e2361ad7021802a8b10784be50f26fc3b45250ac055b97578ea5265
 ---
 
 

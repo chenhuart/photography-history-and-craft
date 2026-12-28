@@ -65,6 +65,7 @@ note: '一张 2008 年 12 月 10 日由 Tony Webster from Minneapolis 拍摄的�
   影室设备先查完好的归位：灯架锁紧、引闪配对、附件齐全——布光效率藏在器材纪律里；再看束光板的角度——光斑的边界就是控光的边界。束光板的开合角度可以无级调整：光斑从窄条到全开，一盏灯的控光范围就能覆盖多种布光需求。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 4e73b1dc41906922d426031b3ca068d2847ed99c29db036a6cda5d68436725a2
 ---
 
 

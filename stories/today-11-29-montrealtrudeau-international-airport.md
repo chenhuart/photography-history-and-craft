@@ -3,13 +3,12 @@ id: today-11-29-montrealtrudeau-international-airport
 collection: photos
 type: 事件
 title: 1963年11月29日：蒙特婁-杜魯道國際機場
-subtitle: 蒙特利尔皮埃尔·埃利奥特·特鲁多国际机场（法语：Aéroport international Pierre-Elliott-Trudeau de
-  Montréa…
+subtitle: 蒙特利尔皮埃尔·埃利奥特·特鲁多国际机场（法语：Aéroport international Pierre-Elliott-Trudeau de Montréa…
 status: published
 date: '1963-11-29'
 date_label: '1963-11-29'
 place: ''
-cover: today-11-29-img1
+cover: today-11-29-img2
 themes:
 - 历史
 sources:
@@ -21,8 +20,6 @@ chapters:
   text: 蒙特利尔特鲁多机场的前身是蒙特利尔多佛尔国际机场。多佛尔机场在二战的时候便由于它的天气条件优秀而开始应用。它曾经成为过全北美第三繁忙的机场。之后由于多伦多的兴起，许多航班开始转向多伦多。之后加拿大政府开始大力推广与建设蒙特利尔新机场——蒙特利尔米拉贝尔国际机场，可由于飞往蒙特利尔航线的逐渐减少和多佛尔机场距离市区更近的缘故，新机场被慢慢废弃。加拿大联邦政府于2004年1月1日正式更名蒙特利尔多佛尔国际机场为蒙特利尔皮埃尔·爱略特·特鲁多国际机场，以纪念前总理皮埃尔·特鲁多。
     蒙特利尔特鲁多机场共有3条跑道：两条东北-西南向的平行跑道和一条东西向的跑道。
   items:
-  - id: today-11-29-img1
-    caption: 蒙特婁-杜魯道國際機場 · 影像 1
   - id: today-11-29-img2
     caption: 蒙特婁-杜魯道國際機場 · 影像 2
 - title: 现场

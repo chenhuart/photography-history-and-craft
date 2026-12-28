@@ -67,6 +67,7 @@ note: '一组 1860 年代的立体照片视图卡照片：共九张，题材为�
   这组视图卡先想象使用场景：卡片插入立体镜、旋钮调焦，平面影像在眼前「立」起来——19 世纪的 3D 不靠眼镜，靠大脑。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 8e282bc6ea0c74e5ed4580098b5c0f7d2e639bc3cd995cb04ec18d0a11762be1
 ---
 
 ![1860 年代立体照片组卡](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/-Group_of_9_Stereograph_Views_of_Carriages%2C_Stagecoaches%2C_and_Wagons-_MET_DP75416.jpg/1920px--Group_of_9_Stereograph_Views_of_Carriages%2C_Stagecoaches%2C_and_Wagons-_MET_DP75416.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

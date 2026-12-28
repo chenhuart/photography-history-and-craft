@@ -48,6 +48,7 @@ record_class_basis: Stage0B round24 ai keyword heuristic (not human verified)
 event_group_topic: 2011年日本東北地方太平洋近海地震
 event_group_size: 6
 event_audit_review_status: ai_heuristic
+image_sha256: b1814624ceb7a23b020a97f688eb907127d8dbd98c23749ec6bf019e0f5c05c6
 ---
 
 与「2011年日本東北地方太平洋近海地震」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

@@ -66,6 +66,7 @@ note: '一张 2009 年 3 月 28 日由 DanaJill Photography 拍摄的手绘分�
   分镜先排优先级：哪格必拍、哪格可弃——清单不是限制，是把创意提前排好序，现场才有余地给意外；再看每格的构图——分镜的「画」不必精细，但「关系」必须清楚：前景是什么、主体在哪、背景留什么。分镜草图的价值不在「画得好」，在「想清楚」：每一格回答一个问题——观众要看什么、从哪里看、看完得到什么。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: c1d9aeb7e8eec286bb4965ca03ce126f9bbf9de8c5527057771e2e537e0d4cdf
 ---
 
 

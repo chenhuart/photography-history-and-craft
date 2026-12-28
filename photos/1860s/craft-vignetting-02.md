@@ -68,6 +68,7 @@ note: '一张 1864 年 2 月 9 日由华盛顿的安东尼·伯杰工作室拍�
   这张肖像先看边缘：面孔到边缘的柔过渡如何消解背景——晕影不是缺陷，是那个年代的肖像语法；再看林肯的神情——1864 年的镜头定格的是一位疲惫而沉稳的战时领袖。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 632a7c1ec68c39c06c205f9e9f06901be26989e1ba48c1884b09c3dc703a9cd8
 ---
 
 

@@ -34,9 +34,9 @@ figures:
   caption_zh: 同期影像（非作者作品）：Unknown，《哥吉拉 (1954年) · 影像 3》，1954-11-03，Commons。
   caption_en: 'Period reference (not by the subject): Unknown, 1954-11-03, Wikimedia Commons.'
   credit: Commons · Public domain
-- id: today-11-03-img4
+- id: today-09-01-img5
   kind: record
-  record: today-11-03-img4
+  record: today-09-01-img5
   caption_zh: 同期影像（非作者作品）：Toho Company Ltd.，《哥吉拉 (1954年) · 影像 4》，1954-11-03，Commons。
   caption_en: 'Period reference (not by the subject): Toho Company Ltd., 1954-11-03, Wikimedia Commons.'
   credit: Commons · Public domain
@@ -112,7 +112,7 @@ era: 1914-1945
 
 {{figure:today-11-03-img3}}
 
-{{figure:today-11-03-img4}}
+{{figure:today-09-01-img5}}
 
 {{figure:today-11-03-img5}}
 
@@ -182,7 +182,7 @@ He shot fashion and the Black Panthers, commerce and politics in one career. Kle
 
 {{figure:today-11-03-img3}}
 
-{{figure:today-11-03-img4}}
+{{figure:today-09-01-img5}}
 
 {{figure:today-11-03-img5}}
 

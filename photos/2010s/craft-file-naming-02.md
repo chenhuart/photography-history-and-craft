@@ -70,6 +70,7 @@ note: '一张 2017 年 5 月 30 日发布的俯拍桌面工作区照片，Jeff S
   看这张俯拍图先找「分区」：电脑区、书写区、杂物区各在哪个位置——物理桌面的分区逻辑，就是数字文件库的目录逻辑。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: d0b68faf83d82013232e613fac16acea1d656af397ca14c890d62f5eb84556ab
 ---
 
 

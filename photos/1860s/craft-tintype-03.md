@@ -68,6 +68,7 @@ note: '一张约 1860 年代的锡版小照照片：一位青年男子的肖像�
   这张小照先看脸在画幅里的占比：这么小的画面里，面部几乎顶满画幅——微型肖像的构图没有环境的余地；再看衣领与发型的细节——工艺分辨率有限，但轮廓依然利落。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 27feb70f9f06c77826fa6878250151fa2c785512bec99dd134b97c8389517987
 ---
 
 ![青年男子锡版小照](https://upload.wikimedia.org/wikipedia/commons/d/df/Tintype_photographic_portrait_of_young_man%2C_likely_Edwin_Brown%2C_ca_1860s_-_DPLA_-_9cf403975edf7e1439483780d84002ad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)

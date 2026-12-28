@@ -75,6 +75,7 @@ note: '一张 2014 年 3 月 1 日拍摄于纽约的几何题材照片，作者�
   看这张照片先找竖线的收敛方向，再对照画面里的水平参照物——先查垂直线，是读这类照片唯一正确的入口。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 63bd140b5b159b94ca6c0e91db18d3d41b55b3444abbf8a798309cb7cfac4d31
 ---
 
 

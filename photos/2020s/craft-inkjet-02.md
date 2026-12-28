@@ -71,6 +71,7 @@ note: '一张 2023 年 2 月 24 日上午拍摄的照片：佳能 imagePROGRAF T
   宽幅机身的工程白配色与图纸生产定位一致——设备的外形语言就是它的用途说明书，看机器先读它的体积。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: fcfb447c117598cba6a708e72da5c8c664c42f1d79bf2fa6aa7ec7fac302d52b
 ---
 
 

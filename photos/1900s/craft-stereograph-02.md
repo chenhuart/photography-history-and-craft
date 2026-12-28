@@ -68,6 +68,7 @@ note: '一张 1903 年由 Underwood & Underwood 出版的尼亚加拉瀑布立�
   立体照片从略微不同的角度拍摄两张，经立体镜观看融合成有深度的影像，是 1850–1900 年最流行的居家观图设备——看立体照片先想立体镜：两张略不同的照片经双镜融合成有深度的影像——19 世纪的 3D 不靠眼镜，靠大脑。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 53bb99e451e25396e102d78f14fc1866641f740830ed09eafc1ea09fee5a2994
 ---
 
 

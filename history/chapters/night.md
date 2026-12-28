@@ -52,9 +52,9 @@ figures:
   caption_zh: Airman 1st Class Julia Lebens，《F-117夜鷹攻擊機 · 影像 1》，1981-06-18，Commons。
   caption_en: Airman 1st Class Julia Lebens, 1981-06-18, Wikimedia Commons.
   credit: Commons · Public domain
-- id: today-06-18-img2
+- id: today-02-06-img2
   kind: record
-  record: today-06-18-img2
+  record: today-02-06-img2
   caption_zh: Staff Sgt. Aaron Allmon II，《F-117夜鷹攻擊機 · 影像 2》，1981-06-18，Commons。
   caption_en: Staff Sgt. Aaron Allmon II, 1981-06-18, Wikimedia Commons.
   credit: Commons · Public domain
@@ -64,9 +64,9 @@ figures:
   caption_zh: U.S. Air Force photo by Master Sgt. Lance Cheung，《F-117夜鷹攻擊機 · 影像 3》，1981-06-18，Commons。
   caption_en: U.S. Air Force photo by Master Sgt. Lance Cheung, 1981-06-18, Wikimedia Commons.
   credit: Commons · Public domain
-- id: today-06-18-img4
+- id: today-02-08-img1
   kind: record
-  record: today-06-18-img4
+  record: today-02-08-img1
   caption_zh: 'Turkmenistan.airlines.frontview.arp.jpg: elfuser
 
     derivative work: Elfuser，《F-117夜鷹攻擊機 · 影像 4》，1981-06-18，Commons。'
@@ -164,11 +164,11 @@ updated: '2026-12-17'
 
 {{figure:today-06-18-img1}}
 
-{{figure:today-06-18-img2}}
+{{figure:today-02-06-img2}}
 
 {{figure:today-06-18-img3}}
 
-{{figure:today-06-18-img4}}
+{{figure:today-02-08-img1}}
 
 {{figure:today-06-18-img5}}
 
@@ -238,11 +238,11 @@ Night-shift workers, bars, stage doors and people sleeping rough form another ni
 
 {{figure:today-06-18-img1}}
 
-{{figure:today-06-18-img2}}
+{{figure:today-02-06-img2}}
 
 {{figure:today-06-18-img3}}
 
-{{figure:today-06-18-img4}}
+{{figure:today-02-08-img1}}
 
 {{figure:today-06-18-img5}}
 

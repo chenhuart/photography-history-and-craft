@@ -71,6 +71,7 @@ note: '一张 2014 年 5 月 20 日拍摄的色标组照片：喷墨输出的色
   这组色标以实拍方式呈现，多份介质样张同框陈列——介质之间的差异被直接摆进画面，色标组的存在理由一目了然。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 5027b4e5e14790c9c290f1e6e2f3444c183a97d410467f94969266c53190d65f
 ---
 
 

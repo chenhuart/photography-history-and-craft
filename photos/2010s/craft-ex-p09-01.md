@@ -66,6 +66,7 @@ note: '一张 2019 年 8 月 23 日由 Arriero Moran 拍摄的哥伦比亚骡夫
   纪实序列先看人物来处：骡夫背后是赶骡路，婚礼背后是仪式流程——单张照片是点，序列才是线；再看莫兰的神态——职业尊严在眼神里。纪实肖像的「来处」也存在于照片之外：莫兰的赶骡路、他的工具与他的日常，构成了这张肖像的完整语境。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 3cda2971934df85e5a0976c363a067ca28630f1d5f98060734dc18bf37ecb245
 ---
 
 

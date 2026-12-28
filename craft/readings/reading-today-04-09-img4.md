@@ -1,19 +1,19 @@
 ---
-id: reading-today-04-09-img4
+id: reading-today-01-18-img4
 collection: readings
 site: photo
 source_module: photo-history/photo_data.py
-work: today-04-09-img4
+work: today-01-18-img4
 tier: A
 dek_zh: 一张囚犯登记照：画面删掉的东西，和历史要追问的东西一样多。
 dek_en: 'A prisoner registration photo: it deletes as much as history must ask.'
-hero: today-04-09-img4
+hero: today-01-18-img4
 hero_caption_zh: 威廉·布拉斯拍摄的奥斯维辛囚犯登记照，奥斯维辛-比克瑙国家博物馆藏。
 hero_caption_en: Auschwitz prisoner registration photo by Wilhelm Brasse, Auschwitz-Birkenau State Museum.
 hero_credit: Wilhelm Brasse · Public domain · 维基共享资源
 figures:
-- id: today-04-09-img4
-  record: today-04-09-img4
+- id: today-01-18-img4
+  record: today-01-18-img4
   caption_zh: 威廉·布拉斯拍摄的奥斯维辛囚犯登记照，奥斯维辛-比克瑙国家博物馆藏。
   caption_en: Auschwitz prisoner registration photo by Wilhelm Brasse, Auschwitz-Birkenau State Museum.
   credit: Wilhelm Brasse · Public domain · 维基共享资源

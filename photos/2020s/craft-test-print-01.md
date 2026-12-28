@@ -69,6 +69,7 @@ note: '一张 2025 年 10 月 2 日拍摄的照片：中画幅黑白试印——
   试印的网格一格一格排开，每格影调逐级递变——暗房纪律的物证形态被直接记录，试条作为保险单的证据属性一目了然。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: ed92471ac15b3bae0309655d3f21a2c7419957cbba0d04d256508cc220956f78
 ---
 
 

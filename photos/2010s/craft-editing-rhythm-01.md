@@ -67,6 +67,7 @@ note: '一张 2019 年 11 月 13 日由 Nancy Wong 拍摄的剧社演出接触�
   这页印相先找第 12A 格：主角的定格——编号就是顺序的语言；再看整版网格——演出节奏在网格里排成序列。演出摄影的接触印相还有个特点：同一瞬间的多个连拍帧被并排比较，编辑从「连拍里挑最好的一格」开始。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 80ad297a9cb447386f469154ff02b988876a35bb7f848f694f816d44238838ee
 ---
 
 

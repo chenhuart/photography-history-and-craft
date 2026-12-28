@@ -74,6 +74,7 @@ note: '一张 2024 年 11 月 19 日深夜拍摄的照片：夜里发红的酒�
   看这张夜景先找光源的色温分区：门里的红与街上的蓝各占一边——白平衡偏向哪边，观众第一眼就落在哪边。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 5cc9453821232e440a104cadbdc8ab0da68b34a61fef8e0ec2b52139714c9f36
 ---
 
 ![红色酒吧门面的夜巷](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/DSC_7686_A_dimly_lit_sidewalk_at_night_with_a_small_bar_glowing_red_patrons_seated_at_the_counter_and_colorful_lights_and_flags_hanging_from_the_awning.jpg/1920px-DSC_7686_A_dimly_lit_sidewalk_at_night_with_a_small_bar_glowing_red_patrons_seated_at_the_counter_and_colorful_lights_and_flags_hanging_from_the_awning.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

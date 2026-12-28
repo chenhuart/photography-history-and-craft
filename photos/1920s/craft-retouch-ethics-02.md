@@ -68,6 +68,7 @@ note: '一张 1923 年 5 月塞尔达·菲茨杰拉德肖像的修复版照片�
   这张修复版先对照原图：修复者动了什么、留了什么——告知修复范围，是修复伦理的第一条。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 70f7c21a4031b0b36f5ab11993dad823b853e5593902f65710e01cdee49c5c8f
 ---
 
 

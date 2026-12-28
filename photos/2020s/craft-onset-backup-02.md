@@ -68,6 +68,7 @@ note: '一张 2022 年 3 月 26 日拍摄的照片：创见 256GB CFexpress Type
   卡身标识与金色触点在画面里清晰可辨——Type B 的规格特征被直接记录，高速与大容量这两个关键词有了实物对应。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 42cf4115a9c1908c4931e2e30dbf65e0d153c24e6b0bef0ae7f781706026f88c
 ---
 
 

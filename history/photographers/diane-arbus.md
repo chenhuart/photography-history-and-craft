@@ -28,9 +28,9 @@ figures:
   caption_zh: 同期影像（非作者作品）：USAF，《F-104星式戰鬥機 · 影像 2》，1958-05-16，Commons。
   caption_en: 'Period reference (not by the subject): USAF, 1958-05-16, Wikimedia Commons.'
   credit: Commons · Public domain
-- id: today-05-16-img3
+- id: today-02-08-img1
   kind: record
-  record: today-05-16-img3
+  record: today-02-08-img1
   caption_zh: '同期影像（非作者作品）：Turkmenistan.airlines.frontview.arp.jpg: elfuser
 
     derivative work: Elfuser，《F-104星式戰鬥機 · 影像 3》，1958-05-16，Commons。'
@@ -116,7 +116,7 @@ era: 1914-1945
 
 {{figure:today-05-16-img2}}
 
-{{figure:today-05-16-img3}}
+{{figure:today-02-08-img1}}
 
 {{figure:today-05-16-img4}}
 
@@ -185,7 +185,7 @@ Some say she turned the vulnerable into spectacle, others that she gave them the
 
 {{figure:today-05-16-img2}}
 
-{{figure:today-05-16-img3}}
+{{figure:today-02-08-img1}}
 
 {{figure:today-05-16-img4}}
 

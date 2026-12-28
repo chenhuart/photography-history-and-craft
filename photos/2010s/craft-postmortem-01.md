@@ -70,6 +70,7 @@ note: '一张 2017 年 7 月 11 日拍摄的素描本照片：大都会艺术博
   页面上的涂改与批注层层叠叠，草图与文字并存——素描本作为工作过程物证的形态被完整记录，不修边幅正是它的价值。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 3e46d887ed26681dd2b17fc0c88a8b2542cb44aae48ce602d9caa8202bef543a
 ---
 
 

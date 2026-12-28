@@ -68,6 +68,7 @@ note: '一张 2025 年 9 月 10 日上午拍摄的生态照片：熊蜂停在一
   看这张照片先找焦平面：熊蜂的复眼在焦平面上根根分明，花蕊之外全部融化——这条清晰与模糊的分界线，就是光圈写下的。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 6aed674503985d6243fcf82b36d1b130b9741a71493cff9965a53605dc32a4fc
 ---
 
 

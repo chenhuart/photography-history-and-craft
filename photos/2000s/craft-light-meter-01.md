@@ -67,6 +67,7 @@ note: '一张 2008 年 11 月 16 日由 Charles Lanteigne 拍摄的世光（Seko
   测光表先分入射反射：入射罩读照向主体的光，反射窗读主体弹回的光——暗场景用入射，逆光用点测；再看闪光同步接口——闪光曝光的触发方式。 表是最可靠的证人。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: ce2ec0f03fa89b177d130cff12108a4378f1c1e6b062e51cb93f299296b8d1d3
 ---
 
 

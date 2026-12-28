@@ -70,6 +70,7 @@ note: '一张 2013 年 12 月 8 日拍摄的蛾翅鳞片微距照片，Maximilia
   微距摄影的锐度以瓦片边缘可数为标准——这是检验镜头与对焦耐心的双重考题，也是器材之外最诚实的练习。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 31c9434b25eececcaf662d75af2c3e19c31c6739ad8629a9b98e697077a80f2e
 ---
 
 

@@ -66,6 +66,7 @@ note: '一张安东尼奥·葛兰西档案文献与照片的混存现场照片�
   这张照片先找成排的盒与标签——秩序本身就是保存的一部分；再看文献与照片的分区——混存的代价与必要。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: f2d11d5e85c2b5743c1dd48bc926e9ba71ee7e9dddf21d1bb7ffcc2101b39a95
 ---
 
 

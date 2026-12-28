@@ -53,6 +53,7 @@ record_class_basis: Stage0B round24 ai keyword heuristic (not human verified)
 event_group_topic: 亞當航空574號班機空難
 event_group_size: 6
 event_audit_review_status: ai_heuristic
+image_sha256: cdd1b518bf77d32419c76be1681a6a3d3d018a31a9e700aac2b7e55530dc886b
 ---
 
 与「亞當航空574號班機空難」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

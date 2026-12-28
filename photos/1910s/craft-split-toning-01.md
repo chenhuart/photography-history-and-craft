@@ -67,6 +67,7 @@ note: '一张乔治·华盛顿·卡弗肖像的棕调修复版照片，约 1910 
   这张修复版先看冷暖分区：暗部与亮部的色相差——分离调色的教科书样本；再看面部细节——修复版在补色与补全之间的取舍。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: e039bde18e8ba7335c89304768292cc763bf4ec5f27dc2e421e233d84954f9b7
 ---
 
 

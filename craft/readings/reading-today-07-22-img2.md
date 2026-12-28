@@ -1,19 +1,19 @@
 ---
-id: reading-today-07-22-img2
+id: reading-today-11-05-img1
 collection: readings
 site: photo
 source_module: photo-history/photo_data.py
-work: today-07-22-img2
+work: today-11-05-img1
 tier: A
 dek_zh: 从月球背面回来的路上，地球升起来了：位置决定证词。
 dek_en: 'On the way back from the far side, the Earth rose: position decides testimony.'
-hero: today-07-22-img2
+hero: today-11-05-img1
 hero_caption_zh: 阿波罗 8 号的“地球升起”，1968 年，维基共享资源。
 hero_caption_en: Apollo 8's Earthrise, 1968, Wikimedia Commons.
 hero_credit: Apollo 8 crewmember Bill Anders · Public domain · 维基共享资源
 figures:
-- id: today-07-22-img2
-  record: today-07-22-img2
+- id: today-11-05-img1
+  record: today-11-05-img1
   caption_zh: 阿波罗 8 号的“地球升起”，1968 年，维基共享资源。
   caption_en: Apollo 8's Earthrise, 1968, Wikimedia Commons.
   credit: Apollo 8 crewmember Bill Anders · Public domain · 维基共享资源

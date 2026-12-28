@@ -68,6 +68,7 @@ note: '一张 2022 年 1 月 7 日晚间拍摄的照片：SD 卡读卡器，Dine
   读卡器的接口与机身形态在画面里清晰可辨——导入链上最容易被忽视的一环，它的实物形态被直接记录在案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: fc77de81ccd3d54f64d196587667e72ef5a40ec6a2ceb5fdb94ea3389d42c2ad
 ---
 
 

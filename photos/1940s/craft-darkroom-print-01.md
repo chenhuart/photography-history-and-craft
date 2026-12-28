@@ -66,6 +66,7 @@ note: '一张 1943 年 6 月 25 日由 ACME 新闻图片社拍摄的艾达·怀�
   这张照片先看暗房的设备：放大机、显影盘与安全灯——暗房的标准配置；再看怀曼的手与药水盘——照片在她手里慢慢浮现的瞬间。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 767e983bd76d9233aed9e0ad0cc9d6b4b87a0c4777b1443054ca603f9082166e
 ---
 
 

@@ -68,6 +68,7 @@ note: '一张 1870 年拍摄的犹他州达格特县布朗斯霍洛绿河立体�
   这张照片先想立体镜：河谷的纵深、岩壁的层次在双镜里同时成立——19 世纪的 3D 不靠眼镜，靠大脑；再看河道弯曲——立体视角让地理信息的读取更真实。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 830bb38728f72f34cdfa759d3a3c900593b8b74879966c55757bb45711f3d79a
 ---
 
 

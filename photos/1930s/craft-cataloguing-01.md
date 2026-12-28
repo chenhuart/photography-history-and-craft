@@ -66,6 +66,7 @@ note: '一张约 1939 年由 Marcia AM Clark 拍摄的接触印相样本册照�
   这页接触印相先练三秒扫视：整版网格一眼扫过，先被抓住的那帧就是候选——选片练的就是这种直觉速度；再看页码与编号——编目的骨架。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: bc3bcf7380cc4734ee96c39f0c9f66023459ed09bd579efc14cba710eb29aa19
 ---
 
 

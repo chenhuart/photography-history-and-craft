@@ -73,6 +73,7 @@ note: '一张 2020 年 6 月 22 日清晨 5 时 57 分拍摄的照片：老挝�
   画面里，楠辛旺山下的喀斯特群峰浮在晨雾之上，云层被日出染成橙红与青紫两层——雾气温和了岩壁的硬度，色彩层次在时段里自行展开，无须后期制造。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 48847628207cb0722f11a7a816e9c933a62e9977542789a74e6030e580b4c3c9
 ---
 
 

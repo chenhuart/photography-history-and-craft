@@ -67,6 +67,7 @@ note: '一张 2007 年 3 月 18 日由 Hämmerle S 拍摄的网络存储设备�
   这台设备先数盘位：多盘冗余的硬件基础；再看接口——远程访问的物理通道。NAS 的盘位冗余不等于备份：RAID 防的是硬盘坏，不防误删与勒索——副本原则里「多份」永远优先于「互备」。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 8e019edc4dc9f38e7648b20f90ad64e83e8fafdfa8854946cccb67e6a164aa90
 ---
 
 

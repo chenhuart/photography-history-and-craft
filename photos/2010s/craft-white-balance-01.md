@@ -72,6 +72,7 @@ note: '一张 2014 年 10 月 26 日早晨拍摄的色卡照片：X-Rite ColorCh
   色卡的便携形态与色块阵列被直接记录——灰阶与标准色块作为白平衡物理锚点的角色，在这张器材照里有了实物对应。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: e2e47985589d75c6d1c54c7a0174ff75c7613544fbc4c1f4b42238fa957d3796
 ---
 
 

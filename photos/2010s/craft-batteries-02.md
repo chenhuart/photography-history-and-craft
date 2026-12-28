@@ -66,6 +66,7 @@ note: '一张 2010 年 9 月 19 日由 CHIN.DENG 拍摄的尼康 D700 装电池�
   这套装备先想竖拍场景：手柄的竖拍快门让竖构图的手感与横拍一致；再看配重——手柄的配重让长镜头的平衡改善。D700 加手柄的总重量接近两公斤，配重的增加让竖拍时的手腕压力更均匀——重量的分配也是人体工学。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 823769628bea8f79ecf2b6b3662a7a63e937ec88f9c3d27166b5560963437df9
 ---
 
 

@@ -65,6 +65,7 @@ note: '一张约 1965 年的明信片相纸照片：相纸背面印有 Agfa（�
   这张照片先看纸背的标识：品牌与面名——选纸的第一手资料；再看纸基的白度与纹理——相纸的「底色」决定印相的底色。相纸背面的厂标与批号是暗房里的「出厂证明」：同一品牌不同批次的反差可能漂移，老练的暗房师会留样比对。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 74d1de47e2d99ff3246a85933827869e1feb339943d5e2f81c974c2e5182240d
 ---
 
 

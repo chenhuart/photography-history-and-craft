@@ -66,6 +66,7 @@ note: '一张 1995 年由 Dmitry Makeev 拍摄的相纸漂白与调色工艺样�
   这组样张先比色相：同一张底片调出几种色调——配方的调色盘；再看耐久性差异——调色的第二重意义。漂白与调色的组合在当代工艺里常被用来做「做旧」效果：药水的浓度与时间决定旧到什么程度，样张页就是实验日志。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: da7ccf8588418ed71d3988b825c160d3883f65d85d27ae96ac0984a60d96c34b
 ---
 
 

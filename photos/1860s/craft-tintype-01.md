@@ -69,6 +69,7 @@ note: '一张 1863 至 1865 年间拍摄的联邦军非裔美国士兵塞缪尔�
   这张照片先看构图：一家人的站位与目光方向——锡版照的正面构图是那个年代的标准肖像语法；再看影面特有的金属光泽，那是铁皮基底的身份证。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 44eb8cf95c3d2cde68dcbf080d3d243d460260ce8bbbf56aa94d7acac91acc20
 ---
 
 

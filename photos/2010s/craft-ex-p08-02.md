@@ -67,6 +67,7 @@ note: '一张 2014 年 9 月 4 日由 Oliver Propst 拍摄的旧金山过街照�
   街头照片先找决定性的半秒：伞张开的一瞬、两人擦肩的一瞬——早一秒晚一秒，关系就不成立；再看影子——地面的影像是另一层构图。旧金山的坡道让过街场景自带倾斜的动势：行人的身体前倾与伞的倾斜方向一致，画面有一种「上坡的集体姿态」。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 91a1f0240ba3c6492b9e90775d2f4f1b31ff5c15aa2e0d5ee2e8a9834158cb5d
 ---
 
 

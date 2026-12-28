@@ -71,6 +71,7 @@ note: '一张 2020 年 1 月 9 日拍摄的对比照片：各类相机并排对�
   看这张对比图先找形态差异：反光镜箱的有无、取景窗的位置、握把的深浅——这些决定你怎么拿它，比像素数字更先影响手感。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 8f18f5dd45b0fe032911ceefba05340663890ba9dcdb336731315bbf951b545f
 ---
 
 

@@ -70,6 +70,7 @@ note: '一张 2021 年 12 月 10 日拍摄的手绘故事板照片，Iván Lópe
   故事板一格一格排开，手绘线条与构图框线并存——视觉化的优先级表被直接记录，现场执行的脚本形态一目了然。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: c8592b01b2f9be62a687a71107e7ae95b8d59c2ca3752605e97b79954d026c91
 ---
 
 

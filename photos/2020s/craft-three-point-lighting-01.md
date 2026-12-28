@@ -70,6 +70,7 @@ note: '一张 2020 年 1 月 23 日中午拍摄的布光设置照片：三点布
   三灯三角的几何在背面视角下最完整——灯位关系是布光的骨架，看懂三角就看懂了人像布光的起点。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: e6a3a107b9e218bc783ae40ec5e446499437b60cf60637b5414c319a07ed0598
 ---
 
 

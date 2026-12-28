@@ -68,6 +68,7 @@ note: '一张 2014 年 9 月 17 日上午拍摄的照片：携带相机与三脚
   摄影师携带相机与三脚架行进步道的姿态入镜——支撑系统被背负的状态被直接记录，重量与展开速度的讨论有了画面载体。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 60454b17f92da011bc638b75d50ddfb17a147a0c283169cc86c2ed9da4cee20c
 ---
 
 

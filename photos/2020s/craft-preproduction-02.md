@@ -69,6 +69,7 @@ note: '一张 2025 年 11 月 6 日上传的照片：CRATER 团队在哥斯达�
   勘察队行进在火山口的岩壳地带，地形起伏与植被分布入镜——实地踩点的现场感被直接记录，前期准备的科研版有了画面对应。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 3826de163c212702f6321b2a80d15eb21c959dadcf814ee34447be789323ef8f
 ---
 
 

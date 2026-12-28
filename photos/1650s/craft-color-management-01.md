@@ -68,6 +68,7 @@ note: '一张 1653 年书籍印刷商印记（Druckermarke）的彩色照片：�
   这枚印记先看构图与铭文：徽记、格言与press mark 合起来，是一个四百年老品牌的视觉合同。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 031cb37396c8199fe8d150a5f44031ea6b55211302532981550acc60ce52c923
 ---
 
 ![印刷商印记（1653）](https://upload.wikimedia.org/wikipedia/commons/0/0d/Nikolaes_Heinsius_the_Elder%2C_Poemata_%28Elzevier_1653%29%2C_Druckermarke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)

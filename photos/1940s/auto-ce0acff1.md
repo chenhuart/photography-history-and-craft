@@ -65,9 +65,9 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: null
+image: https://photo20c.chenhua.net/photos/1940s/auto-ce0acff1-9e316678.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/A_cat_sitting_in_the_fairlead_of_the_barque_PAMIR%2C_1947_%288183697984%29.jpg/960px-A_cat_sitting_in_the_fairlead_of_the_barque_PAMIR%2C_1947_%288183697984%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-image_sha256: c74372334b52dfea49e48ddf496b8d93231474d994502f5525abddf1b9dd6412
+image_sha256: d17c59b3c39752ac13c1ee72d673ae39b14339b6bfef1f8829213520893897e9
 image_width: 960
 image_height: 781
 image_bytes: 180241

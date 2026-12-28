@@ -31,7 +31,7 @@ entries:
 - ex-p03
 - contact-sheet
 - view-camera
-- reading-today-04-09-img4
+- reading-today-01-18-img4
 prereq:
 - s2-11-photo-lesson
 date: '2026-12-16'

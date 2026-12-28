@@ -76,6 +76,7 @@ note: '一张 2013 年 4 月 27 日在印度加尔各答拍摄的机器照片：
   展会上这台机器以完整形态陈列，宽幅走纸通道与多色墨组的位置关系清晰可辨——广告级大幅面打印机的物理结构，在器材照里以最直接的方式呈现。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: cda9d3821f52f28c3aeabbb96ecde13e4ff50634ffa2802e1ef7f179eec1410f
 ---
 
 ![颜料墨大幅面打印机](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Canon_imagePROGRAF_iPF8300_-_Pigment_Inkjet_Printer_-_MediaExpo_2013_-_Milan_Mela_Complex_-_Kolkata_2013-04-27_6464.JPG/1920px-Canon_imagePROGRAF_iPF8300_-_Pigment_Inkjet_Printer_-_MediaExpo_2013_-_Milan_Mela_Complex_-_Kolkata_2013-04-27_6464.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

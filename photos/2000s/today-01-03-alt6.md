@@ -53,6 +53,7 @@ record_class_basis: Stage0B round24 ai keyword heuristic (not human verified)
 event_group_topic: Flash Airlines Flight 604
 event_group_size: 6
 event_audit_review_status: ai_heuristic
+image_sha256: 4ddf3d2f99d044f4f0a8be3b9823852d2066d1c59369e066e779ec4c6b27f7ad
 ---
 
 与「Flash Airlines Flight 604」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

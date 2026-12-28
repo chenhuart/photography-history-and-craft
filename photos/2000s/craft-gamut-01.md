@@ -66,6 +66,7 @@ note: '一张 2005 年 7 月 25 日拍摄的潘通色卡样本册（nuancier）�
   色卡先翻目标色号：专色的价值就是把差不多变成就是这个色——编号是色卡的字母表；再对照印刷品——色卡与成品的差异就是色域差异的现场。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: ad7a7d71e638793b5002ea6109adfcc08fe60ae47d5a2caea7a5c1889c2f5fd3
 ---
 
 

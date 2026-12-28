@@ -68,6 +68,7 @@ note: '一张 1864 年优胜美地 Cathedral Rocks（主教岩）与水中倒影
   这张照片先看倒影：水面把岩壁完整复制，对称构图让花岗岩显得更庄严；再看天空与岩面的明暗过渡——湿版对高光的压缩让岩石的体积感全靠中灰层次撑起来。蛋白印相的高光清透与湿版负片的丰富灰阶相配，是 1860 年代风景照的顶级组合，也是早期优胜美地影像的质感标准。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 31e2aa6b22f8c0be3aa1d12a1207f1c81ca36580d66843d72c2ffb4cf409a9a4
 ---
 
 

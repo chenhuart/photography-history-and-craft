@@ -68,6 +68,7 @@ note: '一张 2023 年 12 月 17 日拍摄的照片：一桌摊开的摄影书�
   摊开的书页与封面在画面里占据主体——书籍作为授权条款最集中的载体，静物化的拍摄方式恰好呼应了源站题名「静物·摄影书」。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: b6d51dc5d62efc00e399d0ea51c3b3a72dc80acbcdf77102c883eacef7d3c276
 ---
 
 

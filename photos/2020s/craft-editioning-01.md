@@ -70,6 +70,7 @@ note: '一张 2025 年上传的限量微喷照片：概念艺术项目《光与�
   看这张微喷先找编号：1/3 的手写标记就是它的身份证——签名、版次、编号三件套齐了，作品才从「印刷品」变成「收藏品」；限量微喷的稀有性不在技术，而在作者对版数的承诺——这张 1/3 就是承诺的凭证。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: af839891e8ff73b76b4f20450ed693a8fb3d169b445acd1aa8ae27c95ac752eb
 ---
 
 

@@ -67,6 +67,7 @@ note: '一张安塞尔·亚当斯 1943 年拍摄的农工与威廉姆森山黑�
   这张照片先看人物与山的比例——劳动的尺度感；再看天空的影调——滤镜选择的直接证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 45a1ad2ab80b519b79d84d7154535938c1198cd8fd38c43c5b5ca6491012a2ec
 ---
 
 

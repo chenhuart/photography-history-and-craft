@@ -73,6 +73,7 @@ note: '一张 2014 年 4 月 3 日拍摄的修图前后对照照片，Joe Mabel 
   同一台机器的两个版本并置，差异区域一眼可辨——前后对照的形式本身就是清单的第一步，修版记录的价值在于差异可见。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 3c2f7475c959706885764c2a63d52c0cae1eeb192b60444b296779fd3de4ad34
 ---
 
 ![修图前后对照](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Before-and-after_image_of_extensive_photo_retouche_on_picture_of_a_DEC_PDP-10_%28DECsystem_10%29_mainframe_computer_system.jpg/1920px-Before-and-after_image_of_extensive_photo_retouche_on_picture_of_a_DEC_PDP-10_%28DECsystem_10%29_mainframe_computer_system.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

@@ -67,6 +67,7 @@ note: '一张 2018 年 12 月 16 日由 Tony Webster from Minneapolis 拍摄的 
   这只气吹先想清洁顺序：先吹后擦，任何湿式清洁都在吹尘之后；再看火箭腔的储气设计——风力的稳定性就是清洁的安全性。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: a493d6344be155f3b08e21f878f879750b9e440b13f8986d6f52d80132b2685b
 ---
 
 

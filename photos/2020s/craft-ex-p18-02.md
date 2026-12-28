@@ -69,6 +69,7 @@ note: '一张 2025 年 8 月 24 日傍晚拍摄的照片：诺德奈海滨步道
   看这张夜景先找灯带与暗部的分界：灯的层次是否完整、暗部是否死黑——黑白夜景的成败，全在灰阶的分层上；灯带提亮、暗部压深，加减光的权力在这张夜景里用得最明显。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 84921614a5a48030934ec33dcdd39d9377afd4555f96ff83752ad5b2a3b1654c
 ---
 
 

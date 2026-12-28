@@ -70,6 +70,7 @@ note: '一张 2007 年 11 月 19 日由 Binksternet（英文维基百科）拍�
   这张照片先找红杉与加油站的并置——自然巨物与商业设施的并排，就是美国路边文化的切片；再看招牌的字体——路边广告的设计语言。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: b94c76c08e0fd625aa4901bbb5e2df241985bccdda319399f9862c7532825d8f
 ---
 
 

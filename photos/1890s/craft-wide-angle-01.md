@@ -72,6 +72,7 @@ note: '一张约 1890 至 1910 年间拍摄的塔斯马尼亚霍巴特港湾全�
   这张照片先看层次：前景港湾、中景城镇、远景山脉——广角的三层纵深如何安排；再看桅杆与建筑的比例——广角让近处物体放大、远处缩小，空间的戏剧性就是取景的戏剧性。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: da137cd1956f96e8db0a07f563db437e0b53b343633a0a1b1d4e0de91a4ffd70
 ---
 
 ![霍巴特港广角视图](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Gezicht_op_Hobart_met_schepen_in_de_haven_en_achterliggende_bergen_Hobart_from_the_Bay_%28titel_op_object%29%2C_RP-F-F01103-B.jpg/1920px-Gezicht_op_Hobart_met_schepen_in_de_haven_en_achterliggende_bergen_Hobart_from_the_Bay_%28titel_op_object%29%2C_RP-F-F01103-B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

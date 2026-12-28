@@ -66,6 +66,7 @@ note: '一张 2015 年 3 月 12 日由 Paxtons Camera Video Digital 拍摄的尼
   机顶先找三要素转盘：快门、光圈、曝光补偿各占一个位置——布局就是逻辑，摸熟了闭眼也能调。尼康的顶盖布局历经胶片到数码的迭代而基本稳定，老摄影师的肌肉记忆在换机后依然可用——布局的传承就是品牌的传承。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: a46836c2848b826bd067ed7a91a144492fcd4f9093f8e5104037df181736d744
 ---
 
 

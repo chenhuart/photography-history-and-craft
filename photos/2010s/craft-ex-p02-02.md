@@ -73,6 +73,7 @@ note: '一张 2013 年 6 月 21 日由 Joe Haupt from USA 拍摄的美能达 SR-
   这套 SR-T 101 组合的保存状态良好：镜身无霉无雾，是收藏级成色——老机器的寿命取决于保存而非使用。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 3a189ee7f99351db20c31a1575996f50c93350afea0c7c97a5814eb53729a066
 ---
 
 ![美能达 SR-T 101](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Vintage_Minolta_SR-T_101_35mm_SLR_Camera_with_MC_Rokkor%2C_PF_1-14%2C_f_%3D_58_Minolta_Lens%2C_Also_35mm_F2.8_and_135mm_F2.8_Lens_%289102234387%29.jpg/1920px-Vintage_Minolta_SR-T_101_35mm_SLR_Camera_with_MC_Rokkor%2C_PF_1-14%2C_f_%3D_58_Minolta_Lens%2C_Also_35mm_F2.8_and_135mm_F2.8_Lens_%289102234387%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

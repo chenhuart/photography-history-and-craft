@@ -70,6 +70,7 @@ note: '一张 2013 年 4 月 21 日拍摄的卡纸装裱作品照片，Kjetil Re
   卡纸与作品的叠层关系在画面里清晰可辨——窗口边缘、纸面质感与留白比例同时入镜，装裱作为「第一层对话」的物态呈现无遗。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 4f626473c5af4e92c6b359f07ab8c4795439c1d50c72d36479a038bdaa4c8a06
 ---
 
 

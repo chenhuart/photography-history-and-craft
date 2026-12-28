@@ -63,9 +63,9 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: null
+image: https://photo20c.chenhua.net/photos/1910s/auto-0eb13a59-c692d5a6.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Midnight_sun%2C_over_the_Ross_Sea%2C_Antarctic%2C_December_1910.jpg/960px-Midnight_sun%2C_over_the_Ross_Sea%2C_Antarctic%2C_December_1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-image_sha256: dfc60ab826b8634cd1fb358726917d837bdcd81f03f7548a544d3acc074f5dfd
+image_sha256: ff553cccffbcab106fdc89ef36f224a2dc5620f84e17e084cd6fbda32574493d
 image_width: 960
 image_height: 671
 image_bytes: 176748

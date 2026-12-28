@@ -67,6 +67,7 @@ note: '一张 1864 年威士忌贸易卡片校样版的照片：题为「第 101
   这张校样先数网格：一版排几张卡、之间留多少出血位——19 世纪商业印刷的节约术全在版式里。校样版还有一层用途：寄给远处的客户或代理商确认，印刷时代的「远程审校」靠的就是它。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 89252bc0ef0470fe64c2a6a52824cf4a1a1ff0bbf220af03246cd91b141538c0
 ---
 
 

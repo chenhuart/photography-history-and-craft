@@ -66,6 +66,7 @@ note: '一张 2007 年 4 月 21 日由 Alejandro Forero Cuervo from Zurich 拍�
   这张照片先找轮廓：桥的轮廓线是否完整——剪影全靠形状说话；再看雾的层次——晨雾的灰阶让剪影不至于死黑；最后想测光决策——同样的场景，测光点不同就是两种结果。剪影摄影的成败在轮廓的「可读性」：形状太复杂就成一团黑，太简单又失去信息——好剪影是形状的平衡。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: b5c12fcb71c3a73b85b261e02c55d3ad17fb6be55ef382eadd74376fbdd2fa24
 ---
 
 

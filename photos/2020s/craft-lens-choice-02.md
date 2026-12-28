@@ -70,6 +70,7 @@ note: '一张 2026 年 5 月 19 日傍晚拍摄的照片：华沙皇家浴场公
   画面里摄影师倚着粗大的长焦蹲守，镜身长度几乎与人等高——200-400 的存在感被直接拍进画面，器材的分量与拍摄的距离感同时可见。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 28caab44a1e0123b03af255a7da86149911b76d28dcbbd879cb7fd277d7cd6da
 ---
 
 

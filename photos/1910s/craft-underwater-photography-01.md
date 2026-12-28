@@ -72,6 +72,7 @@ note: '一张 1910 年由雅各布·埃尔斯沃思·赖哈德在水下拍摄的
   这张照片先看鱼的姿态：雌鱼直立、雄鱼环绕的抱对序列——行为记录的价值在于时序；再看水体通透度——能见度决定了这类照片的极限。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 3d04e098bb5655f007bac2eba928b61c195e1558a3fcfedab306405d927543a9
 ---
 
 ![水下拍摄产卵的杜父鱼](https://upload.wikimedia.org/wikipedia/commons/7/7f/FMIB_42287_Photograph_of_adace_in_the_act_of_spawning_The_female_is_in_the_upright_position_The_male_has_either_not_completed_his_embrace.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)

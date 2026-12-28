@@ -71,6 +71,7 @@ note: '一张 2015 年 8 月 13 日傍晚拍摄于挪威卑尔根的黑白街头
   看这张照片先找影调分层：雾把远景压成灰、人物压成黑——黑白摄影比的就是灰阶的层次，颜色退场后影调独奏。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 96075a4638e222b45b33e6a9176488aaa35149b9418f37270511fc2c3b5ce0dc
 ---
 
 

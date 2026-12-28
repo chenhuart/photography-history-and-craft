@@ -66,6 +66,7 @@ note: '一张 2009 年 3 月由 Muhammad Mahdi Karim 拍摄的焦点堆栈寄生
   堆栈样张先找全景深：从复眼到足尖每一层都清晰——单张做不到，堆栈做得到，这就是多帧合成的意义；再看复眼的刚毛——最细的层次也在焦点里。堆栈合成的代价是时间：逐层拍摄加软件对齐，一张好片的工作量是单张的十倍——微距的「清楚」从来不是免费的。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 19f1064feaedc1c2413281fd9049684641e027797f6c83cd47b920774e57a837
 ---
 
 

@@ -69,6 +69,7 @@ note: '一张 2021 年 6 月 15 日傍晚拍摄的静物照片：玻璃碗盛草
   看这张静物先找碗的高光与透光：单灯侧上的光如何在透明碗上留下高光、又如何穿透碗壁——水晶碗的布光，全在这些细节里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 4801a6951e876ac7c434148d51beed3d678e2c3eef42dc2593a2aeaf7056b8a1
 ---
 
 

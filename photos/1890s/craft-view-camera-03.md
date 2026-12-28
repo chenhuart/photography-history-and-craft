@@ -68,6 +68,7 @@ note: '一张意大利摄影师路易吉·诺诺（Luigi Nono）的工作室研�
   这张照片先看姿态与手的位置：习作关注的是构图单元而非个性；再看与成品的距离——摄影如何从记录工具变成创作流程的一环。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: e5c9e2221023b4d9fb93b2a0d9eca42f4fb0567cf7c6aa0c395c6bee9d808105
 ---
 
 

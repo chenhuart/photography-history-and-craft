@@ -65,6 +65,7 @@ note: '一张 2017 年 4 月 26 日由 Alexander Andrews 拍摄的摄影师背�
   这只包先想背负：肩带、腰带与重心的分配——重量落在哪里决定一天的体力；再看隔层——器材的秩序就是取放的效率。 手感是练出来的。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 9bbf54573c25a804ec1b52bcb964359ceca6ed5b928523c43961dcb138d3effd
 ---
 
 

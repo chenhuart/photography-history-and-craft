@@ -72,6 +72,7 @@ note: '一张 2012 年 4 月 5 日从国际空间站拍摄的星轨照片，NASA
   画面里星轨呈同心弧线展开，空间站结构一角入镜——轨道视角的星轨连地球反光的干扰都压得住，是暗光拍摄极限案例的最直接样本。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 769e806f944a9c30c6c62b3becd03aa8cbfd3a1d43e47ebcb4d6b7a540904364
 ---
 
 

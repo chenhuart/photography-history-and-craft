@@ -69,6 +69,7 @@ note: '一张 2020 年 5 月 5 日下午拍摄的照片：手持引闪器的设�
   引闪器屏幕上的设置项在画面里占据中心位置——输出档位、通道与组别以数字形式排列，正是「把感觉换成读数」这句话在器材身上的具象化。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 98b429485b5276cce72b31b49105b1b48c326747120f1475922b4456bd831393
 ---
 
 

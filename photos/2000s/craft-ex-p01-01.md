@@ -71,6 +71,7 @@ note: '一张 2008 年 10 月 30 日由 ML5 拍摄的佳能 EOS 100 SLR 相机�
   机身顶盖先找三要素转盘：快门、光圈、曝光补偿各占一个位置——布局就是逻辑，摸熟了闭眼也能调；再看五档全自动的象形图标——相机替你决定的那些模式。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 684a5df8aeb08e0b232e8f7caf51a82a9eb683b611c580e532af625255f8b82b
 ---
 
 ![相机顶部的控制轮盘](https://upload.wikimedia.org/wikipedia/commons/6/6b/Canon_EOS_100_SLR_camera_top_left_control_wheel%2C_with_5_fully_automatic_modes_for_standard_situations_%28cf._pictograms%29%2C_and_Av_-_Tv_-_P_-_M_-_Depth_of_Field.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)

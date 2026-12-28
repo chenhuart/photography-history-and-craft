@@ -46,6 +46,7 @@ record_class_basis: Stage0B round24 ai keyword heuristic (not human verified)
 event_group_topic: 2013年穆尔龙卷风
 event_group_size: 12
 event_audit_review_status: ai_heuristic
+image_sha256: 38264a6174d588ca05d753220f36d4dc7fd371fba83c6f804f8c992cf4b7aa37
 ---
 
 与「2013年穆尔龙卷风」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

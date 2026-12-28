@@ -69,6 +69,7 @@ note: '一张 2020 年 1 月 23 日拍摄的测光表照片：高森（Gossen）
   看这块表先找入射罩：白色球罩就是入射式读数的传感器——它读的是落在被摄体上的光，ETTR 的曝光判断就从这里开始：入射罩把照向被摄体的光收进来，表针给出的读数，就是向右曝光时「还能推多亮」的依据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 41ff31ba279205442868c4d3936c17fd475387d2ce203579f2888be2fb0df623
 ---
 
 

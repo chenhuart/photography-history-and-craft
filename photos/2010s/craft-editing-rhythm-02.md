@@ -66,6 +66,7 @@ note: '一张 2018 年 8 月 19 日由 Asghar Khamseh 拍摄的伊朗新闻机�
   这张照片先看桌面上的照片排布——顺序在桌面成型；再看编辑的手势——选片的身体语言。桌面法在数字时代并未消失：很多编辑仍习惯把选中的照片摊开在屏幕上「排一排」——顺序感是人的直觉，不是算法的专利。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 4d10bd01e2e706389a4e2923a954a9b83e8314dac18ee29f727752d9d1839c71
 ---
 
 

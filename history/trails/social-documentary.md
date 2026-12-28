@@ -35,7 +35,7 @@ stage: Stage 7
 
 1. `auto-86f62749` — 以《Championnat de France de football USFSA 1910》为入口，观察从里斯、海因到 FSA、戈德布拉特与当代纪实在不同材料与制度中的具体形态。
 2. `today-10-28-img1` — 以《圣路易斯 (密苏里州) · 影像 1》为入口，观察从里斯、海因到 FSA、戈德布拉特与当代纪实在不同材料与制度中的具体形态。
-3. `today-10-28-img2` — 以《圣路易斯 (密苏里州) · 影像 2》为入口，观察从里斯、海因到 FSA、戈德布拉特与当代纪实在不同材料与制度中的具体形态。
+3. `today-02-05-img5` — 以《圣路易斯 (密苏里州) · 影像 2》为入口，观察从里斯、海因到 FSA、戈德布拉特与当代纪实在不同材料与制度中的具体形态。
 4. `today-10-28-img3` — 以《圣路易斯 (密苏里州) · 影像 3》为入口，观察从里斯、海因到 FSA、戈德布拉特与当代纪实在不同材料与制度中的具体形态。
 5. `today-10-28-img4` — 以《圣路易斯 (密苏里州) · 影像 4》为入口，观察从里斯、海因到 FSA、戈德布拉特与当代纪实在不同材料与制度中的具体形态。
 6. `today-10-28-img5` — 以《圣路易斯 (密苏里州) · 影像 5》为入口，观察从里斯、海因到 FSA、戈德布拉特与当代纪实在不同材料与制度中的具体形态。
@@ -70,7 +70,7 @@ stage: Stage 7
 
 1. `auto-86f62749` — Use Championnat de France de football USFSA 1910 as an entry point for seeing how this theme takes concrete form across materials and institutions.
 2. `today-10-28-img1` — Use 圣路易斯 (密苏里州) · 影像 1 as an entry point for seeing how this theme takes concrete form across materials and institutions.
-3. `today-10-28-img2` — Use 圣路易斯 (密苏里州) · 影像 2 as an entry point for seeing how this theme takes concrete form across materials and institutions.
+3. `today-02-05-img5` — Use 圣路易斯 (密苏里州) · 影像 2 as an entry point for seeing how this theme takes concrete form across materials and institutions.
 4. `today-10-28-img3` — Use 圣路易斯 (密苏里州) · 影像 3 as an entry point for seeing how this theme takes concrete form across materials and institutions.
 5. `today-10-28-img4` — Use 圣路易斯 (密苏里州) · 影像 4 as an entry point for seeing how this theme takes concrete form across materials and institutions.
 6. `today-10-28-img5` — Use 圣路易斯 (密苏里州) · 影像 5 as an entry point for seeing how this theme takes concrete form across materials and institutions.

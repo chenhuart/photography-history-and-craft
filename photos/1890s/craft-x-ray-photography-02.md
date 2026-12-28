@@ -68,6 +68,7 @@ note: '一张 1896 年 3 月 2 日由米哈伊洛·普平拍摄的霰弹枪伤�
   这帧图先找弹丸：白色高密度点散布在骨影之间——每一个点都是一个待取出的异物；再看手的轮廓——伤口的入口已经可见，射线把诊断变成了「看图说话」。从伦琴的第一张手到这张伤手片只隔了两个月，X 光的临床化速度证明：新工具的价值在被使用的那一刻才开始。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 98a09be8110515bd2489114f9fafcee038f4cdd761a1b971d5dc13094e2cb2e1
 ---
 
 

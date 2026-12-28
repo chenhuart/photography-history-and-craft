@@ -69,6 +69,7 @@ note: '一张 2020 年 1 月 23 日拍摄的测光表照片：高森（Gossen）
   表身的入射罩与反射窗在画面里并存可辨——一块表覆盖两种读法的全能形态，从器材照上就能直接确认。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: b49888dd615b3e10ff71e5d3085c8067a9a55bf6d37da72b7fc27d6b4d36b95c
 ---
 
 

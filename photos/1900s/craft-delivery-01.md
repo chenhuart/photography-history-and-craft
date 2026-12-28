@@ -65,6 +65,7 @@ note: '一张 1905 至 1915 年间由谢尔盖·普罗库丁-戈尔斯基拍摄�
   这张照片先看包装工序：装箱、封盖与标签的排列——工业流程的节奏就在队列里；再看工人的手部动作——交付的质量藏在每一双手里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: dafc1178e6f2176b4c23cfc64cbcec58f80f0208965e77f30de2ced3d9264ee4
 ---
 
 

@@ -69,6 +69,7 @@ note: '一张 2008 年 11 月 23 日由 David from Colorado Springs 拍摄的红
   这张照片先对比单帧与合成：同一场景里暗部与亮部的细节差——HDR 的意义一目了然；再看植被的白与天空的暗——红外滤镜的痕迹。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 68806218c6ae4fe3f89a4b8fe48da35b143555aef3dc2018d0c10adf5b4f8015
 ---
 
 

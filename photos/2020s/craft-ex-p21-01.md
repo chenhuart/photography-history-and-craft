@@ -68,6 +68,7 @@ note: '一张 2021 年 3 月 13 日晚间发布的档案照片：国家档案馆
   看这排档案盒先找编号与位置表：每一盒的编号对应排架的哪一格——档案的秩序，就写在编号与排架的对应关系里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 0361096eb4a42af8517cd870027cbae39a413ef2f300446ed33a6915fc9ccc8e
 ---
 
 ![国家档案馆的密集架](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Photograph_of_Storage_Boxes%2C_Used_in_National_Archives_Stack_Area_-_DPLA_-_b2200ed66f97530c2610fe2621cadad4.jpg/1920px-Photograph_of_Storage_Boxes%2C_Used_in_National_Archives_Stack_Area_-_DPLA_-_b2200ed66f97530c2610fe2621cadad4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

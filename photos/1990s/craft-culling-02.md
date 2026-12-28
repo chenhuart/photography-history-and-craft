@@ -66,6 +66,7 @@ note: '一张 1993 年秋季米兰的接触印相照片：记录由 Infrogmation
   这张样张先练网格扫视：整版一眼扫过，先被抓住的那帧就是候选；再看颗粒——廉价胶片的粗糙感如何变成另一种质感。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 2e820e84458970e3c09526bb9299cbd857ebb2e765de4eb2367ce365b7077ae4
 ---
 
 

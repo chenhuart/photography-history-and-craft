@@ -45,6 +45,7 @@ record_class_basis: Stage0B round24 ai keyword heuristic (not human verified)
 event_group_topic: 英法海底隧道
 event_group_size: 6
 event_audit_review_status: ai_heuristic
+image_sha256: f09db8e28a0f016608742fb0f1dbb6ee6923dbf6a30a34b2657e7b0a4b0cab11
 ---
 
 与「英法海底隧道」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

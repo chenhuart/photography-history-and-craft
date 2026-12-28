@@ -70,6 +70,7 @@ note: '一张约 1905 年的赠阅组合设计稿照片：为波士顿阿灵顿�
   这张设计稿先看色块排布：图稿如何用色纸拼出最终彩窗的构图；再看签名与注记——设计稿上的每一行字都是制作指令。赠阅组合册的收信人会收到全套图稿的副本，工作室的名字与风格随册子传遍同行与客户圈。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 03de961dbf437c845a00800cc7e203186fbb22b6c6d6118e2707a2d84b2d9e51
 ---
 
 ![赠阅组合里的设计稿](https://upload.wikimedia.org/wikipedia/commons/b/b1/Design_for_beatitude_window_in_presentation_portfolio_for_Arlington_Street_Church%2C_Boston%2C_Massachusetts_MET_17l.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)

@@ -70,6 +70,7 @@ note: '一张 2013 年 3 月 26 日拍摄的器材照片：相机热靴上的外
   小型柔光箱卡在热靴闪光灯上，连接方式与箱体体积一目了然——便携接法的关键细节被直接记录，最轻量影室的形态可见。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: cde5ee5af280befe820b1674115729fee69c38028ec64270be5b646dbf7d5394
 ---
 
 

@@ -74,6 +74,7 @@ note: '一张 2019 年 9 月 13 日拍摄的桌面照片：木桌上摊着文具
   看这张桌面先找「计划的三要素」：要拍什么（主题）、怎么拍（方式）、按什么顺序（优先级）——桌上的笔记本与彩笔，就是这三样东西的物理形态。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 0bd4aee6d46b43573df762848ac5fcd630a3ae40045ffd4060af209513890154
 ---
 
 

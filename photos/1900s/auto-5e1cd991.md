@@ -63,9 +63,9 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: null
+image: https://photo20c.chenhua.net/photos/1900s/auto-5e1cd991-8b8be04f.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Northampton_General_Hospital%2C_Grafton_Ward%2C_Men%27s_Surgical.jpg/960px-Northampton_General_Hospital%2C_Grafton_Ward%2C_Men%27s_Surgical.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-image_sha256: 256c154d689c98ae74fa1d3b0ed202ba7c7db65996c0e8dd254ceae5b72a09b1
+image_sha256: 7dbc6a2f64aafe0bec75b34c68ff1510064389fee65b6fdd4abf7cc1aa7f6300
 image_width: 960
 image_height: 617
 image_bytes: 137677

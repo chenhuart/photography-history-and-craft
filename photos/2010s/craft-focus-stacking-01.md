@@ -70,6 +70,7 @@ note: '一张 2018 年 7 月 25 日合成的耧斗菜照片：23 帧焦点堆栈
   看这张样张先找全景深：从花苞到枯荚每一层都清晰——单张做不到，堆栈做得到，这就是多帧合成的意义。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 8836547808e5e0e4d7231eed87efe725132c1e28318a7095e0b9043c54be526d
 ---
 
 

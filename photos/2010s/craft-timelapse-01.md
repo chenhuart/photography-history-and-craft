@@ -70,6 +70,7 @@ note: '一张 2014 年 9 月 25 日上传的星轨堆栈照片（starstax），A
   星轨弧线连续展开，圆心处的星点最为密集——多帧叠加的成果被直接记录，时间成快门的极端形态在这张画面里可见。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: b7ce7caf9e09f292f00cbc480d05d96195ae5ba816db79c476a6c44ffc2e16c5
 ---
 
 

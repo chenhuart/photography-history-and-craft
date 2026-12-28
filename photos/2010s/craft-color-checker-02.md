@@ -68,6 +68,7 @@ note: '一张 2013 年 2 月 21 日由 Wolfgang Lonien from Moerfelden-Walldorf 
   Lab 值都有出厂标定，偏离即偏差，量化从这里开始。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 8e3f3cd22345712df35d9f6846c3e3787c5976b1b83805580d2a49f4e4d1cd84
 ---
 
 

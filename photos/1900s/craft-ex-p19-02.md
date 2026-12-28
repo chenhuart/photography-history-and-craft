@@ -67,6 +67,7 @@ note: '一张 1900 年前后铁路相册细节的照片：内容为信号楼照�
   这张照片先看棕褐的均匀度——印相纸与药液的批次差异会在色相里留下痕迹；再看信号楼的结构——铁路档案的取景总是把「设施」放在中心。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: e67b66b0a84f2489e21a7b3bd1f3beb4de414ad6c9e12ddf739985f13af9433d
 ---
 
 ![老铁路相册细节](https://upload.wikimedia.org/wikipedia/commons/c/cf/Vintage_Railway_Album-_3_%28detail%29_-_signal_box_possibly_at_Harrow_%26_Wealdstone_%284728309305%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)

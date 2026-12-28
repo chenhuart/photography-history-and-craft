@@ -67,6 +67,7 @@ note: '一张 1905 至 1915 年间由政府印刷局明信片印刷机的工作�
   这张照片先找印刷机与纸带：机器的速度与纸张的流量——工业印相的节拍；再看工人的站位——人机配合就是当时的效率学。印刷机的速度与精度是互相牵制的：印得越快，套准与墨量控制越难——工业印刷的历史就是一部「在速度中保精度」的历史。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 487502d970ff646d3d3fe580bcbd1a98efce471ef374a4f0114c15564d6c93f3
 ---
 
 

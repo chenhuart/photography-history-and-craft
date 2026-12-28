@@ -68,6 +68,7 @@ note: '一张 2026 年 2 月 26 日拍摄的影室照片：影室里的产品摄
   看这个影室先找光域的边界：柔光箱与反光板各在哪一侧、产品落在光域的哪个位置——输出与光圈的配合，决定产品表面的明暗分布。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: a264d27808e01f65e88dda45c6e85b1af1af58b70122429da700585d6de09b7f
 ---
 
 

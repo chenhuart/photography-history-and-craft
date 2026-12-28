@@ -69,6 +69,7 @@ note: '一张 2025 年 8 月 23 日傍晚拍摄的照片：阿尔比大教堂的
   画面里，阿尔比大教堂的砖塔沉成纯黑块面，人物立于画面一角同样只剩剪影，天空是唯一的高光区域——建筑与人物共享同一种减法，形状取代细节成为全部信息。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: d6858c4dabaa1bc1a0195fd4a349e9ce8fdd2bb8795cc831e7c026485d25f11d
 ---
 
 

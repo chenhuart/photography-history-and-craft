@@ -70,6 +70,7 @@ note: '一张 2013 年 4 月 16 日拍摄的长曝光照片：ND400 减 13 档�
   看这张照片先找水面的雾化程度：波纹被六秒曝光抹平成雾面——没有 ND 镜，同样的白昼只能曝成一团白。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: be7f7be34674383cde24f31a5789d377fbe497ac77ac1a6899082349602c4df4
 ---
 
 

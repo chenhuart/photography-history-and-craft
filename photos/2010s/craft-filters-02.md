@@ -70,6 +70,7 @@ note: '一张 2012 年 4 月 29 日拍摄的器材照片：Tiffen 55mm 圆偏振
   看这张器材照先注意口径与品牌标识，再想使用场景：同一块偏振镜，转与不转之间隔着整个饱和度——转一圈看变化，就是偏振镜的全部用法。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 670c7333d32c45feb4b011b4fe321366f149e5d1fe0aacf07e4d791a3dfb64c8
 ---
 
 

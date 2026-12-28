@@ -71,6 +71,7 @@ note: '一张 2017 年 5 月 28 日拍摄于美国纽约州特洛伊的画框工
   看这面墙先按材质与颜色分区：木质、金属、亮色、哑光各占一片——再看每根框条的断面形状，同一张作品换个框就是换种气质。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 4aeb456fae7177239aa28c5574e1bb75037c078b32cef812cec99121aa785b08
 ---
 
 

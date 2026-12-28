@@ -70,6 +70,7 @@ note: '一张 2024 年 9 月 6 日夜间拍摄的照片：瑞典 Tuntorp 天线�
   弧线绕天极旋转，拱极星不离地平线——天线做前景参照，地面与天旋钉在同一帧里，地球自转的签名写在圆心。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 26907d2f775943d4a6e98cdb67139ef58ad2880fd06a3ba5e217ee7fe7cbfca1
 ---
 
 

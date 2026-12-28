@@ -11,63 +11,63 @@ dek_en: Science needs evidence and photographs look like evidence, yet photograp
 years_zh: 1840–2000
 years_en: 1840–2000
 difficulty: 进阶
-hero: today-07-04-img1
+hero: today-01-05-img1
 hero_caption_zh: NASA, ESA, J. Hester and A. Loll，《中国天文学史 · 影像 1》，1054-07-04，Commons。
 hero_caption_en: NASA, ESA, J. Hester and A. Loll, 1054-07-04, Wikimedia Commons.
 hero_credit: Commons · Public domain
 image_pack: curation/image-packs/photo/science.json
 figures:
-- id: today-07-04-img1
+- id: today-01-05-img1
   kind: record
-  record: today-07-04-img1
+  record: today-01-05-img1
   caption_zh: NASA, ESA, J. Hester and A. Loll，《中国天文学史 · 影像 1》，1054-07-04，Commons。
   caption_en: NASA, ESA, J. Hester and A. Loll, 1054-07-04, Wikimedia Commons.
   credit: Commons · Public domain
-- id: today-07-04-img2
+- id: today-05-10-img2
   kind: record
-  record: today-07-04-img2
+  record: today-05-10-img2
   caption_zh: Anville, Jean Baptiste Bourguignon d'，《中国天文学史 · 影像 2》，1054-07-04，Commons。
   caption_en: Anville, Jean Baptiste Bourguignon d', 1054-07-04, Wikimedia Commons.
   credit: Commons · Public domain
-- id: today-07-04-img3
+- id: today-05-10-img3
   kind: record
-  record: today-07-04-img3
+  record: today-05-10-img3
   caption_zh: Gary Todd from Xinzheng, China，《中国天文学史 · 影像 3》，1054-07-04，Commons。
   caption_en: Gary Todd from Xinzheng, China, 1054-07-04, Wikimedia Commons.
   credit: Commons · CC0
-- id: today-07-04-img4
+- id: today-05-10-img4
   kind: record
-  record: today-07-04-img4
+  record: today-05-10-img4
   caption_zh: Gary Todd from Xinzheng, China，《中国天文学史 · 影像 4》，1054-07-04，Commons。
   caption_en: Gary Todd from Xinzheng, China, 1054-07-04, Wikimedia Commons.
   credit: Commons · CC0
-- id: today-07-04-img5
+- id: today-05-10-img5
   kind: record
-  record: today-07-04-img5
+  record: today-05-10-img5
   caption_zh: NASA，《中国天文学史 · 影像 5》，1054-07-04，Commons。
   caption_en: NASA, 1054-07-04, Wikimedia Commons.
   credit: Commons · Public domain
-- id: today-07-04-img6
+- id: today-05-10-img6
   kind: record
-  record: today-07-04-img6
+  record: today-05-10-img6
   caption_zh: Mainly based on 徐光啟's 《崇禎曆書》，《中国天文学史 · 影像 6》，1054-07-04，Commons。
   caption_en: Mainly based on 徐光啟's 《崇禎曆書》, 1054-07-04, Wikimedia Commons.
   credit: Commons · Public domain
-- id: today-09-09-img1
+- id: today-01-05-img1
   kind: record
-  record: today-09-09-img1
+  record: today-01-05-img1
   caption_zh: NASA, ESA, J. Hester and A. Loll，《利克天文台 · 影像 1》，1892-09-09，Commons。
   caption_en: NASA, ESA, J. Hester and A. Loll, 1892-09-09, Wikimedia Commons.
   credit: Commons · Public domain
-- id: today-09-09-img2
+- id: today-01-22-img1
   kind: record
-  record: today-09-09-img2
+  record: today-01-22-img1
   caption_zh: NASA/JPL，《利克天文台 · 影像 2》，1892-09-09，Commons。
   caption_en: NASA/JPL, 1892-09-09, Wikimedia Commons.
   credit: Commons · Public domain
-- id: today-09-09-img3
+- id: today-11-05-img1
   kind: record
-  record: today-09-09-img3
+  record: today-11-05-img1
   caption_zh: Apollo 8 crewmember Bill Anders，《利克天文台 · 影像 3》，1892-09-09，Commons。
   caption_en: Apollo 8 crewmember Bill Anders, 1892-09-09, Wikimedia Commons.
   credit: Commons · Public domain
@@ -155,21 +155,21 @@ updated: '2026-12-17'
 
 20 世纪中期以后，相机被送上天。地球从外面看是一颗球，这个画面改变了环境运动、地图和日常语言。“蓝色星球”不是发现，而是一张成功的照片。
 
-{{figure:today-07-04-img2}}
+{{figure:today-05-10-img2}}
 
-{{figure:today-07-04-img3}}
+{{figure:today-05-10-img3}}
 
-{{figure:today-07-04-img4}}
+{{figure:today-05-10-img4}}
 
-{{figure:today-07-04-img5}}
+{{figure:today-05-10-img5}}
 
-{{figure:today-07-04-img6}}
+{{figure:today-05-10-img6}}
 
-{{figure:today-09-09-img1}}
+{{figure:today-01-05-img1}}
 
-{{figure:today-09-09-img2}}
+{{figure:today-01-22-img1}}
 
-{{figure:today-09-09-img3}}
+{{figure:today-11-05-img1}}
 
 {{figure:today-09-09-img4}}
 
@@ -231,21 +231,21 @@ Laboratory photographs require the same angle, light and distance so results can
 
 From the mid-twentieth century cameras went into space. The Earth seen from outside is a sphere, and that image changed environmental politics, maps and ordinary language. The blue planet was not a discovery but a successful photograph.
 
-{{figure:today-07-04-img2}}
+{{figure:today-05-10-img2}}
 
-{{figure:today-07-04-img3}}
+{{figure:today-05-10-img3}}
 
-{{figure:today-07-04-img4}}
+{{figure:today-05-10-img4}}
 
-{{figure:today-07-04-img5}}
+{{figure:today-05-10-img5}}
 
-{{figure:today-07-04-img6}}
+{{figure:today-05-10-img6}}
 
-{{figure:today-09-09-img1}}
+{{figure:today-01-05-img1}}
 
-{{figure:today-09-09-img2}}
+{{figure:today-01-22-img1}}
 
-{{figure:today-09-09-img3}}
+{{figure:today-11-05-img1}}
 
 {{figure:today-09-09-img4}}
 

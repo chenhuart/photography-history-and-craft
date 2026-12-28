@@ -68,6 +68,7 @@ note: '一张 2019 年 2 月 12 日傍晚拍摄的影室闪光灯头正面照片
   灯头正面的控制面板与造型灯开关布局清晰可辨——影室闪光的操作界面被直接记录，输出档位与开关的位置关系一目了然。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 1f193bf5cce376a8b640cc37e937175b540d6710e8a344f77dea4904da18de4e
 ---
 
 

@@ -67,6 +67,7 @@ note: '一张 2009 年 6 月 30 日由 Lauren 拍摄的英国福比海滩（Form
   这张照片先想测光陷阱：沙面的高反射率会让机身以为场景太亮而自动减光；再看沙丘的层次——阴影与亮部的过渡就是曝光补偿的试金石。沙丘的浅色表面在正午光线下反射极强，测光补偿与雪地同理：白色场景的曝光要「反着来」，机身会自动骗你。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 45b26fcd745a7a4bfa1b15cbe6f747ea7fc1f015619c71e924e068691f30f3d1
 ---
 
 

@@ -65,9 +65,9 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: null
+image: https://photo20c.chenhua.net/photos/1900s/auto-2a1fbe17-95b3e489.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Vardebygging_p%C3%A5_nordspissen_av_Axel_Heiberg_Land%2C_1900_%2815616355253%29.jpg/960px-Vardebygging_p%C3%A5_nordspissen_av_Axel_Heiberg_Land%2C_1900_%2815616355253%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-image_sha256: b349437a0782b27e0d4ff2ede51c0cfbf1b58e7700fdcb7481f0a04e9a4c667a
+image_sha256: bd8ede5a68c526cba925fd1e4f02fba86ec843e6beead37b87e15b40617b32cf
 image_width: 960
 image_height: 722
 image_bytes: 170988

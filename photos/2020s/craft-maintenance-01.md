@@ -68,6 +68,7 @@ note: '一张 2024 年 4 月 3 日下午拍摄于加纳阿克拉的照片：工�
   工作台上摊开工具与零件，技师在台前操作的姿态入镜——日常维护的真实场景，比任何说明书都更接近这门行业的另一半。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 96e8d093685c3294a70085db41cc611fb204bca38dcd5c06c90a69f6d1bed915
 ---
 
 

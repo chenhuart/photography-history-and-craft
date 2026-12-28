@@ -70,6 +70,7 @@ note: '一张 2015 年 5 月 18 日拍摄的镜头器材照片：Hartblei 80mm f
   镜身与旋转环的结构在画面里清晰可辨——可旋转前组的机械设计被直接记录，Super-Rotator 名字的由来一目了然。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 00100f612637f221c902d9446a4808f58911e2f1e96bcb64bcef9301163d4577
 ---
 
 

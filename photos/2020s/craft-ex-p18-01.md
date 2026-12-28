@@ -69,6 +69,7 @@ note: '一张 2021 年 4 月 16 日下午拍摄的照片：杜尔门田野的黑
   看这张黑白先找「手」的痕迹：天空与田野的明暗分配是否自然——加减光做得好，看不出加过减过，只看到更对的层次。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 141f2f12ae78b59341573da8fd530dd9ab64df72af561b14d6f0882d6b93dfd1
 ---
 
 

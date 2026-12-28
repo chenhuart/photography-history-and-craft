@@ -66,6 +66,7 @@ note: '一张 1989 年 10 月 19 日白宫新闻处的接触样张照片：属�
   这张样张先练三秒扫视：整版网格一眼扫过，先被抓住的那帧就是候选——选片练的就是这种直觉速度；再看编号——白宫照片的编目方式。白宫照片档案的接触样张按日期与事件编号，选片、归档与发布在同一套编号体系里完成，纪律就是效率。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 439d99464a938c492b61f51066050e9cd5744bc6d093dce49e3e08e2d0eea74f
 ---
 
 

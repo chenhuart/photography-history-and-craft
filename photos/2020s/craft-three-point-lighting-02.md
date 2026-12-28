@@ -68,6 +68,7 @@ note: '一张 2020 年 1 月 23 日中午拍摄的布光设置照片：同一三
   正面视角下被摄体与相机的位置关系可见——背面图看不到的缺口在这一张里补全，两个视角合起来才是完整的灯位图。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 3a1ab0188251c52e0952ad44ef966d33b928c51913a6a4d530fc2cc5e0c6ecd0
 ---
 
 

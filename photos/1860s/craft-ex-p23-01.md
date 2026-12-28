@@ -70,6 +70,7 @@ note: '一张 1861 年瑞典摄影相册页的照片：《1861 年兰斯克鲁�
   这页相册先看排布：囚犯像的顺序与编号方式——19 世纪机构的档案思维全在版式里。这类要塞相册的价值在于「系统」：同一批人、同一机位、同一光线的连续记录，让个人面孔成为制度档案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: e51a052b15aaa70e3ca8bf962de3e653e83eab57d7134c587f7e783b927c4069
 ---
 
 

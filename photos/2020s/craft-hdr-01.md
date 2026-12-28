@@ -71,6 +71,7 @@ note: '一张 2020 年 1 月 15 日早晨 7 时 40 分拍摄的照片：瑞士 F
   这张 HDR 记录的是日内瓦湖北岸山脊的日出：太阳尚未翻过山线，天空已呈橙蓝渐变，山体只余轮廓——高差与光比都摆在明面上，是检验 HDR 合成质量的天然考题。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: fca3b215e8ac44ac63f0fdc88925afc50a53bd729aaac69439a9bc3fd692a2d6
 ---
 
 

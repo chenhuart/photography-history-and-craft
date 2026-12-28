@@ -66,6 +66,7 @@ note: '一张 2009 年 5 月 4 日由 Afrank99 拍摄的 CompactFlash 转 SD 适
   这张照片先想卡口更替史：CF 到 SD 再到 CFexpress——每一代适配器都是过渡的代价；再看适配器的触点——多一组触点就多一个故障点。适配器时代的经验是：能直插就直插，转接只用于应急——每多一个转接环节，数据安全就多一分不确定性。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 5ec6b1a36ef9f228507c9888f405de7b5bab620eccfa74e9ce3aa25668f2f526
 ---
 
 

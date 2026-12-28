@@ -70,6 +70,7 @@ note: '一张 2015 年 3 月 8 日拍摄的桌面静物照片：各种物件摆�
   看这张静物先分主次：找出最亮的那一件，再看它的亮度是否明显高于陪衬——三档亮度排布就是这类照片的骨架。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: bfcf4f4e7a1a134d5fb43dc7bf81ac3805ec358a64c15687d5bbb6bfcf85a910
 ---
 
 

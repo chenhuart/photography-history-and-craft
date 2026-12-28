@@ -40,7 +40,7 @@ stage: Stage 7
 5. `today-03-11-alt4` — 以《2011年日本東北地方太平洋近海地震 · 影像 4》为入口，观察以华人、日本、印度与中东照相馆为中心，看本地在不同材料与制度中的具体形态。
 6. `today-03-11-alt5` — 以《2011年日本東北地方太平洋近海地震 · 影像 5》为入口，观察以华人、日本、印度与中东照相馆为中心，看本地在不同材料与制度中的具体形态。
 7. `today-03-11-alt6` — 以《2011年日本東北地方太平洋近海地震 · 影像 6》为入口，观察以华人、日本、印度与中东照相馆为中心，看本地在不同材料与制度中的具体形态。
-8. `today-08-12-img1` — 以《日本航空123號班機空難 · 影像 1》为入口，观察以华人、日本、印度与中东照相馆为中心，看本地在不同材料与制度中的具体形态。
+8. `today-02-08-img1` — 以《日本航空123號班機空難 · 影像 1》为入口，观察以华人、日本、印度与中东照相馆为中心，看本地在不同材料与制度中的具体形态。
 
 
 
@@ -75,7 +75,7 @@ stage: Stage 7
 5. `today-03-11-alt4` — Use 2011年日本東北地方太平洋近海地震 · 影像 4 as an entry point for seeing how this theme takes concrete form across materials and institutions.
 6. `today-03-11-alt5` — Use 2011年日本東北地方太平洋近海地震 · 影像 5 as an entry point for seeing how this theme takes concrete form across materials and institutions.
 7. `today-03-11-alt6` — Use 2011年日本東北地方太平洋近海地震 · 影像 6 as an entry point for seeing how this theme takes concrete form across materials and institutions.
-8. `today-08-12-img1` — Use 日本航空123號班機空難 · 影像 1 as an entry point for seeing how this theme takes concrete form across materials and institutions.
+8. `today-02-08-img1` — Use 日本航空123號班機空難 · 影像 1 as an entry point for seeing how this theme takes concrete form across materials and institutions.
 
 
 

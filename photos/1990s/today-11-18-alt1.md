@@ -52,6 +52,7 @@ record_class_basis: Stage0B round24 ai keyword heuristic (not human verified)
 event_group_topic: 得克萨斯农工大学
 event_group_size: 18
 event_audit_review_status: ai_heuristic
+image_sha256: de53a6e9ca2bc1acea310f9604bcb0a30a03de1ff54e49f25df057b3bf438844
 ---
 
 与「得克萨斯农工大学」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

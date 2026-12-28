@@ -71,6 +71,7 @@ note: '一张 2014 年 10 月 30 日发布的桌面工作区照片，Luke Chesse
   看这张照片先注意物件的归位方式，再对照自己的文件库：日期前缀是否统一、关键词是否在文件名里——找不到的文件等于不存在，命名是管理的第一课。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: acffa12e77df14177030ab078ebc176f2261fd75e2346cfca254cc3d33697137
 ---
 
 

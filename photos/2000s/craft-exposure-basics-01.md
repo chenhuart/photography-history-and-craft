@@ -66,6 +66,7 @@ note: '一张 2007 年 6 月 3 日由 Nikonmadness 拍摄的佳能 EOS-1D Mark I
   机身顶盖先找三要素转盘：快门、光圈、曝光补偿各占一个位置——布局就是逻辑，摸熟了闭眼也能调；再看手柄与按钮——专业机的人体工学。专业机身的转盘多有锁定与自定义键，布局的「稳定」是专业摄影的隐性资产：肌肉记忆越可靠，现场越不慌。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 578d4d884eb159e8de656684c7e08cd054015a8b3d839bfee4f4d863dda46e13
 ---
 
 

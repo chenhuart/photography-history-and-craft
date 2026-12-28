@@ -68,6 +68,7 @@ note: '一张 2019 年 4 月 16 日拍摄的器材照片：影室闪光灯头装
   圆形柔光箱装在灯头上，箱体与灯头的连接结构清晰可辨——bowens 卡口的接法被直接记录，附件挂接的通用语法有了实物呈现。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: ceb1396c67b2669e2162f3587f1ffb5416c733a4698d65df2fe599340c79e8f9
 ---
 
 

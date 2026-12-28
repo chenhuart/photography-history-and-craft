@@ -69,6 +69,7 @@ note: '一张 2025 年 12 月 8 日拍摄的微距照片：印度花苞上觅食
   蚂蚁的触角与复眼在画面里占据视觉中心，花苞的柔和曲面构成背景——一刚一柔的同框让「按尺寸校锐」的功课有了具体对象。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 9fa82e1efffc21d2efc338d2bfdc15042d8eb46de4dc165c1a1722e2837034f6
 ---
 
 

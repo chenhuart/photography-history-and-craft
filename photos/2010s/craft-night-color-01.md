@@ -71,6 +71,7 @@ note: '一张 2019 年 6 月 6 日夜晚拍摄的东京新宿歌舞伎町街景�
   街牌层层叠叠挂满立面，品红、橙黄与冷白的光带在画面里分区出现——歌舞伎町的色温混杂被直接拍进画面，教材级的光源分布一目了然。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 2a29bb4e0f915dd350239192ada3bb9c80d259eafe068f73a544e7026b713a90
 ---
 
 

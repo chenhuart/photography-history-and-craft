@@ -73,6 +73,7 @@ note: '一张 2021 年 4 月 4 日中午拍摄的微距照片：白鸽羽毛羽�
   羽枝与羽轴的分界在放大倍率 3 倍的画面里纤毫毕现——断口边缘的干净程度就是锐化质量的直接读数，微距的刻度属性在此完全成立。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 185b84e5aa19b232bd52e242b0741694e4d27403542be923901aec90b4aedd71
 ---
 
 ![白羽羽轴微距](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Detail_of_white_dove_feather_-_rhachis_with_gap_between_barbs_-_DSG2101-1_-_2021-04-04_%28magnification_ratio_3x_-_HiRes%29.jpg/1920px-Detail_of_white_dove_feather_-_rhachis_with_gap_between_barbs_-_DSG2101-1_-_2021-04-04_%28magnification_ratio_3x_-_HiRes%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

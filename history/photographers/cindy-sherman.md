@@ -36,15 +36,15 @@ figures:
   caption_en: 'Period reference (not by the subject): NASA/JPL, Inspection of the Center Engraving on the Nickel Plated Mother
     Record, 1977, Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
-- id: today-02-18-img1
+- id: today-01-31-img1
   kind: record
-  record: today-02-18-img1
+  record: today-01-31-img1
   caption_zh: 同期影像（非作者作品）：NASA，《美国国家航空航天局 · 影像 1》，1977-02-18，Commons。
   caption_en: 'Period reference (not by the subject): NASA, 1977-02-18, Wikimedia Commons.'
   credit: Commons · Public domain
-- id: today-02-18-img2
+- id: today-01-31-img2
   kind: record
-  record: today-02-18-img2
+  record: today-01-31-img2
   caption_zh: 同期影像（非作者作品）：NASA/Radislav Sinyak，《美国国家航空航天局 · 影像 2》，1977-02-18，Commons。
   caption_en: 'Period reference (not by the subject): NASA/Radislav Sinyak, 1977-02-18, Wikimedia Commons.'
   credit: Commons · Public domain
@@ -114,9 +114,9 @@ era: 1945-1970
 
 {{figure:auto-768ea122}}
 
-{{figure:today-02-18-img1}}
+{{figure:today-01-31-img1}}
 
-{{figure:today-02-18-img2}}
+{{figure:today-01-31-img2}}
 
 本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
 
@@ -183,9 +183,9 @@ She later made fashion, horror, clown and social-media-like selfies, changing ma
 
 {{figure:auto-768ea122}}
 
-{{figure:today-02-18-img1}}
+{{figure:today-01-31-img1}}
 
-{{figure:today-02-18-img2}}
+{{figure:today-01-31-img2}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 

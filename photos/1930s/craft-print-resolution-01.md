@@ -71,6 +71,7 @@ note: '一张 1939 年 11 月 8 日美国雕刻印刷局为圣诞季加班的照
   这张照片先找机器与纸流——工业印相的节拍；再看工人的排班——峰值生产的组织学。钞票与邮票的印刷密度标准，后来成了整个工业印刷业的精度标杆——「政府级」三个字就是分辨率的背书。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 521f9c2c92c094f7e6b18a0920ed537a48290b1f2b9d84d307ed6c15b045712d
 ---
 
 ![雕刻印刷局的圣诞加班](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Christmas_%27spirits%27_rush_hits_Bureau_of_Engraving_and_Printing._Washington%2C_D.C.%2C_Nov._8._In_anticipation_of_an_unusual_Christmas_%27spirits%27_rush%2C_the_U.S._Bureau_of_Engraving_and_Printing_is_LCCN2016876575.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

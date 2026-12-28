@@ -70,6 +70,7 @@ note: '一张 2010 年 10 月 31 日拍摄的显示器校准现场照片，Ra Bo
   现场照里校色仪与屏幕、软件界面同框——校准工作的完整状态被记录，链条起点的工作方式看得见的。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: a726187b1115865194f5fff7e61856152ee79e2403dcbd1e7a787d201fb82aa9
 ---
 
 ![显示器校准现场](https://upload.wikimedia.org/wikipedia/commons/c/cb/Monitor_Calibration_2010-by-RaBoe-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)

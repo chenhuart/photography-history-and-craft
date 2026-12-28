@@ -69,6 +69,7 @@ note: '一张 2026 年 1 月 15 日上午拍摄的照片：波兰塔特拉山冬
   山体覆雪、天空清朗，雪面反射的亮度占据画面主体——大面积白色面前，测光表的「中灰」假设面临的考验被直接摆进画面。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: cc74e64a022e1b2b4fad1fb2fe4138d34682fe16cb871bfda4e4e352764ae6a9
 ---
 
 

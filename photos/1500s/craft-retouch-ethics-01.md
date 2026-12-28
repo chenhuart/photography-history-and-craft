@@ -67,6 +67,7 @@ note: '一张法国博物馆修复研究中心（C2RMF）修复版蒙娜丽莎�
   这张图先想两个版本的对照：修复前去掉了什么、保住了什么——修复不是让它变新，是让它回到接近被制作时的状态，每一步都要有依据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: bc7e67bc8d775b9cf7569efb69a56696a8e35afd391cbf8574b897fbee4c3c34
 ---
 
 

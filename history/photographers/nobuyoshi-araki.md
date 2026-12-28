@@ -10,21 +10,21 @@ dek_en: He photographed Tokyo, women, flowers and death in such quantity that it
 years_zh: 1940–
 years_en: 1940–
 difficulty: 入门
-hero: today-12-15-img1
+hero: today-10-18-img1
 hero_caption_zh: NASA - Jet Propulsion Laboratory，《金星7號 · 影像 1》，1970-12-15，Commons。
 hero_caption_en: NASA - Jet Propulsion Laboratory, 1970-12-15, Wikimedia Commons.
 hero_credit: Commons · Public domain
 image_pack: curation/image-packs/photo/nobuyoshi-araki.json
 figures:
-- id: today-12-15-img1
+- id: today-10-18-img1
   kind: record
-  record: today-12-15-img1
+  record: today-10-18-img1
   caption_zh: 同期影像（非作者作品）：NASA - Jet Propulsion Laboratory，《金星7號 · 影像 1》，1970-12-15，Commons。
   caption_en: 'Period reference (not by the subject): NASA - Jet Propulsion Laboratory, 1970-12-15, Wikimedia Commons.'
   credit: Commons · Public domain
-- id: today-12-15-img2
+- id: today-10-18-img2
   kind: record
-  record: today-12-15-img2
+  record: today-10-18-img2
   caption_zh: 同期影像（非作者作品）：NASA / JHU/APL，《金星7號 · 影像 2》，1970-12-15，Commons。
   caption_en: 'Period reference (not by the subject): NASA / JHU/APL, 1970-12-15, Wikimedia Commons.'
   credit: Commons · Public domain
@@ -107,7 +107,7 @@ era: 1914-1945
 
 他的女性照片常被批评为物化，也常被辩护为对欲望的坦白。无论站在哪边，都无法否认他把摄影推到了公共礼俗的边缘。
 
-{{figure:today-12-15-img2}}
+{{figure:today-10-18-img2}}
 
 {{figure:today-12-15-img3}}
 
@@ -177,7 +177,7 @@ Sentimental Journey shows Yoko on a boat, in bed and in a hospital bed. The most
 
 His photographs of women are often called objectifying and often defended as candour about desire. Either way, he pushed photography to the edge of public propriety.
 
-{{figure:today-12-15-img2}}
+{{figure:today-10-18-img2}}
 
 {{figure:today-12-15-img3}}
 

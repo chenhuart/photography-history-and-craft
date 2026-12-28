@@ -70,6 +70,7 @@ note: '一张 2013 年 9 月 13 日拍摄的器材照片：一套完整的柔光
   灯架、灯头与柔光箱成套摆开，件数与收纳形态清晰可辨——便携布光的完整清单被直接记录，外拍配置的物质基础一目了然。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: c32828c585216419b47e743a43dab327e0e55b356eb16d182c24c4e6d9ba215a
 ---
 
 

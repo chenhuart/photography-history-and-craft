@@ -66,6 +66,7 @@ note: '一张 1968 年 1 月美国陆军工兵队审阅合同文件的照片：�
   这张照片先看文件的摆放与签字区——授权文书的「最后一米」；再看审阅者的手势——合同审查的日常姿势。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: f375322cdf0695ce2d683cb12fc6d302f79240117c74895415b58e5be90a6239
 ---
 
 

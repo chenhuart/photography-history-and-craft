@@ -72,6 +72,7 @@ note: '一张 1906 年纽约摄影分离派小画廊（Little Galleries of the P
   这张照片先看展墙与观众：画意派展览的陈列方式——摄影作品第一次被像绘画一样挂上墙；再看画廊的格局——一个小空间如何承载一场运动。小画廊后来迁址并持续运营到 1917 年，斯蒂格里茨把欧洲画意摄影的 standards 与美国本土实践在这里接了轨。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: cba6ca3dc2579963adae5f0eb8142abd915382e83dcc564c51b1e81a14d0427e
 ---
 
 ![摄影分离派小画廊](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/The_Little_Galleries_of_the_Photo-Secession_..._opening_exhibition%2C_November_24%2C_1905-January_5%2C_1906_LCCN2003652522.jpg/1920px-The_Little_Galleries_of_the_Photo-Secession_..._opening_exhibition%2C_November_24%2C_1905-January_5%2C_1906_LCCN2003652522.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

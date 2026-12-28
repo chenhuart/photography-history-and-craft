@@ -45,6 +45,7 @@ record_class_basis: Stage0B round24 ai keyword heuristic (not human verified)
 event_group_topic: 纽约三角内衣工厂火灾
 event_group_size: 6
 event_audit_review_status: ai_heuristic
+image_sha256: 589cdd1fff65fbc1af828ebe59e7e4b7a6490504b4ab0fe2ba96bf87ca4ae7a3
 ---
 
 与「纽约三角内衣工厂火灾」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

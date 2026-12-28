@@ -69,6 +69,7 @@ note: '一张 2018 年 6 月 14 日夜间拍摄的器材杂项照片，Alex Star
   杂项收藏的物理布局被直接记录——广角镜头在其中的角色与体积可见，收藏者对视角多样性的偏好写在布局里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 01a97481b4f6014dd52e8c1a2626be5c63ce7c4393b21b0c5568266b3421ab6e
 ---
 
 

@@ -66,6 +66,7 @@ note: '一张 2006 年 1 月 8 日由 Lozère（推定）拍摄的负片与正�
   负片先认橙色片基：彩色负片的橙色是片基颜色不是影像颜色，扫描反转后才会还原真色——负像读正像是扫描的第一课；再看正片的色彩还原——反转后颜色是否准确。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 270961d73df918e63415a7dc5e85123506bb30cbbc0ccddb489d2a77629299b2
 ---
 
 

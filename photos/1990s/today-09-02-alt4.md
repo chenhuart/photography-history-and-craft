@@ -45,6 +45,7 @@ record_class_basis: Stage0B round24 ai keyword heuristic (not human verified)
 event_group_topic: 瑞士航空111號班機空難
 event_group_size: 12
 event_audit_review_status: ai_heuristic
+image_sha256: 36ed9b28a982e8bd9aa78ac6cf0b91277e16e11c9181db76534b747423b90375
 ---
 
 与「瑞士航空111號班機空難」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

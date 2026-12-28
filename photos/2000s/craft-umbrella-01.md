@@ -67,6 +67,7 @@ note: '一张 2008 年 10 月 15 日由 Aunt Owwee 拍摄的影室布光设置�
   伞灯先算角度：45° 是经典的主光入射角，光从侧上方向下打；再看灯与伞的相对位置——跳伞（伞面反射）与直打（伞面透射）的光质完全不同。伞灯的角度与距离决定光斑大小：离被摄体越近光越散，越远光越聚——布光的几何学就是距离与角度的算术。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: c4ce34295f0096ddbabe578e78da51fafa0d9f2de76f73f656ead3697de02d42
 ---
 
 

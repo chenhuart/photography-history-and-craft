@@ -70,6 +70,7 @@ note: '一张 Edward S. Curtis 约 1904 年拍摄的 Jicarilla（希卡里拉）
   这张肖像先看色调：棕调如何让肤色与背景统一在暖色里；再看眼神与饰件——人类学档案里的个人面孔。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 32cea88f281ad73cd7c9480f3b6f8fc7c6067407994a005b95a8b041205d1125
 ---
 
 

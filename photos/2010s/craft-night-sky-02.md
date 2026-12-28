@@ -72,6 +72,7 @@ note: '一张 2016 年 3 月 28 日清晨拍摄的银河照片：ESO 天文台�
   地平线附近的银心明亮，星点密度自下而上递减——ESO 所在的干旱高原让这条银河带呈现出教科书级的形态，暗空资源的实物示范。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 0b3dfca0f380d1dbf32b4b65030ab36aa45ab96a49eac48a4cb504adba1553cf
 ---
 
 

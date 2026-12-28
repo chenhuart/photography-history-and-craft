@@ -68,6 +68,7 @@ note: '一张 2008 年 11 月 23 日由 David from Colorado Springs 拍摄的红
   这张照片先找「假」的白：红外下的植被反射红外光变白——这是判断红外影像的第一特征；再看天空的暗——红外滤镜挡住蓝光的效果。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 446bae9b63504b8bd40d361dd9eecdaff9095b1d1fdb9ee7a58659f31d478e60
 ---
 
 

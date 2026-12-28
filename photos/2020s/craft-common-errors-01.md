@@ -70,6 +70,7 @@ note: '一张 2023 年 1 月 13 日傍晚拍摄的照片：室内拍摄间隙坐
   看这张照片先找「检查」的姿态：手在拨盘上、眼在屏幕上——检查不是仪式，是把每个设置过一遍脑子；回来才发现废片，是最贵的错误。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 180be04cddb1e95c2acef4c72028a993543e3335f3f59b1088597bc4249d0439
 ---
 
 

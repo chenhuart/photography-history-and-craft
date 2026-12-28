@@ -70,6 +70,7 @@ note: '一张 2021 年 11 月 16 日下午拍摄的存储卡照片：SanDisk 8MB
   卡身正面朝向镜头，品牌标识与容量标注清晰可辨——8MB 这个数字被直接拍进画面，容量史的对照感因此更加直观。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 0147421c598b71547f79d1578c10bb7184b9c752408a17de92aeffb3dae03e12
 ---
 
 

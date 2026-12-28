@@ -47,6 +47,7 @@ record_class_basis: Stage0B round24 ai keyword heuristic (not human verified)
 event_group_topic: 所羅門·古根漢美術館
 event_group_size: 6
 event_audit_review_status: ai_heuristic
+image_sha256: 0cca749b01a5c59553a1ac2e3ea9ea429d1ad073e3bb8fc7a87d7473845f611e
 ---
 
 与「所羅門·古根漢美術館」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

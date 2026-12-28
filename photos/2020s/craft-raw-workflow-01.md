@@ -69,6 +69,7 @@ note: '一张 2025 年 7 月 21 日中午拍摄的照片：从相机取出、正
   SD 卡插入机身、传输指示灯的状态入镜——导入环节的第一公里被直接记录，备份纪律的现场注脚就在这张画面里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: ac43e6ad0a4040c69fc011dfec5e6807d7f374c68839533530cbcd47727168c5
 ---
 
 

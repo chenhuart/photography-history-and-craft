@@ -71,6 +71,7 @@ note: '一张 2023 年 1 月 3 日拍摄的 ICM 照片：挪威 Myrstigen 步道
   看这张照片先找「动」的痕迹：哪些边缘是相机移动拉出来的虚化、哪些主体依然清晰——一次曝光里的时间，就叠在这两种状态之间；步道上的树做静止参照，正是 ICM 练习里最容易读出「动」的题材。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: ae3cc62ba9bceb2839320c38cd7c836257e1c0959f2907762dfd90a12a6206f8
 ---
 
 

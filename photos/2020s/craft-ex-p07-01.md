@@ -69,6 +69,7 @@ note: '一张 2022 年 10 月 5 日拍摄的肖像照片：一张只用环境光
   看这张肖像先找光源方向：窗在左则右脸暗，顶光则眼窝深——光的方向就是脸的立体图，附件一个都不需要。环境光肖像的练习重点，就是先读懂现场的光，再决定站的位置——光先于灯，是这门练习的第一课。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 4c355a5cc63e8b836a8e78b264511524294ab627a1540236cd1b7a7b3ce756b7
 ---
 
 

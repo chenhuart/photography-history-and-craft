@@ -68,6 +68,7 @@ note: '一张 2015 年拍摄的潘通色卡裁切样本照片，原始上传者�
   裁切后的色块与编号并置，专色坐标被直接记录——色域比较的实体教具形态，在这张样本上完整呈现。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: c2eb69a61e3ae1f8f37e1808847fdfc61c8cbf81cd8a5bdb2f391680528263b2
 ---
 
 

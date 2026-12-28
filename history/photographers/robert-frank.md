@@ -41,9 +41,9 @@ figures:
   caption_zh: 同期影像（非作者作品）：USAF，《F-104星式戰鬥機 · 影像 2》，1958-05-16，Commons。
   caption_en: 'Period reference (not by the subject): USAF, 1958-05-16, Wikimedia Commons.'
   credit: Commons · Public domain
-- id: today-05-16-img3
+- id: today-02-08-img1
   kind: record
-  record: today-05-16-img3
+  record: today-02-08-img1
   caption_zh: '同期影像（非作者作品）：Turkmenistan.airlines.frontview.arp.jpg: elfuser
 
     derivative work: Elfuser，《F-104星式戰鬥機 · 影像 3》，1958-05-16，Commons。'
@@ -120,7 +120,7 @@ era: 1914-1945
 
 {{figure:today-05-16-img2}}
 
-{{figure:today-05-16-img3}}
+{{figure:today-02-08-img1}}
 
 本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
 
@@ -190,7 +190,7 @@ The first edition was called anti-American, ugly and technically careless. It is
 
 {{figure:today-05-16-img2}}
 
-{{figure:today-05-16-img3}}
+{{figure:today-02-08-img1}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 

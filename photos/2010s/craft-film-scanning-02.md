@@ -71,6 +71,7 @@ note: '一张 2015 年 4 月 8 日早晨拍摄的胶片照片，Friedrich Haag �
   看这张照片先数幅面：哪几条是 135、哪几条是 120、哪几张是即时成像——分错类，扫描参数就全错。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: bb045a08a7f9beb3e4c763c25ba2b337f61e93e6aca7b739d36bed804b8e83b6
 ---
 
 

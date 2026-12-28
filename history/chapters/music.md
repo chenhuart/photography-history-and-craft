@@ -58,9 +58,9 @@ figures:
   caption_zh: Gottscho, Samuel H.，《无线电城音乐厅 · 影像 1》，1932-12-27，Commons。
   caption_en: Gottscho, Samuel H., 1932-12-27, Wikimedia Commons.
   credit: Commons · Public domain
-- id: today-12-27-img2
+- id: today-10-26-img1
   kind: record
-  record: today-12-27-img2
+  record: today-10-26-img1
   caption_zh: Jonathunder，《无线电城音乐厅 · 影像 2》，1932-12-27，Commons。
   caption_en: Jonathunder, 1932-12-27, Wikimedia Commons.
   credit: Commons · Public domain
@@ -168,7 +168,7 @@ updated: '2026-12-17'
 
 {{figure:today-12-27-img1}}
 
-{{figure:today-12-27-img2}}
+{{figure:today-10-26-img1}}
 
 {{figure:today-12-27-img3}}
 
@@ -242,7 +242,7 @@ Audience faces, hands and density are the other half of music photography. Pictu
 
 {{figure:today-12-27-img1}}
 
-{{figure:today-12-27-img2}}
+{{figure:today-10-26-img1}}
 
 {{figure:today-12-27-img3}}
 

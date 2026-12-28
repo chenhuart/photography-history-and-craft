@@ -69,6 +69,7 @@ note: '一张 1996 年 9 月哥伦布市弗兰克林顿社区委员会档案笔�
   这页笔记先找时间表与名单——计划的骨架；再看涂改与补页——手写档案的「现场感」。纸质档案的数字化是近年社区记忆保存的潮流：扫描归档让手写笔记本进入检索系统，原件继续按无酸标准存放。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: e44664d9ce70d060565b463398f000ed22d98cc1bc585a09384ba94100788370
 ---
 
 ![社区档案笔记本](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Franklinton_Area_Commission_Profile_Notebook_-_DPLA_-_edf7210d01a840ed3aacd4c32611f98f_%28page_12%29.jpg/1920px-Franklinton_Area_Commission_Profile_Notebook_-_DPLA_-_edf7210d01a840ed3aacd4c32611f98f_%28page_12%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

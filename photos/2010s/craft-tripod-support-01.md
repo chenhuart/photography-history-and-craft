@@ -68,6 +68,7 @@ note: '一张 2018 年 4 月 25 日（依 EXIF 数据著录）拍摄的器材照
   相机与三脚架的组合形态被直接记录——支撑系统的地基属性在这张器材照里一目了然，锁定结构的细节可见。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 6620ff7e6bbe55776cd4555563f278d585b6f3876785960aeb189c58056bee73
 ---
 
 

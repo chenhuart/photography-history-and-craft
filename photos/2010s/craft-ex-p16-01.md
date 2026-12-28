@@ -70,6 +70,7 @@ note: '一张 2010 年 6 月 20 日的接触样张（contact sheet）示例照�
   看这张样张先练三秒扫视：整版网格一眼扫过，先被抓住的那帧就是候选——选片练的就是这种直觉速度。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 91a33dfc78b2883e74dedad3fef75c3944cfab285ab028efe5f27e45915ce2c8
 ---
 
 

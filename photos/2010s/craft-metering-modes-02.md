@@ -71,6 +71,7 @@ note: '一张 2017 年 4 月 24 日拍摄的测光表照片：世光（Sekonic�
   表盘正面朝向镜头，双指针与刻度环的细节清晰可辨——指针式测光表把读数方式全部画在盘面上，直观性正是它的设计语言。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 1b1a2f7bc0873d8c503958017d40c9c20a899cbfba8260478d9cc553ac2fa9b7
 ---
 
 

@@ -68,6 +68,7 @@ note: '一张 1951 年 4 月 18 日朝鲜战地印相水洗的照片：记录署
   这张照片先看河水与容器——战地条件的全部限制都在里面；再看技术员的手与相纸——漂洗的节奏决定这张照片能活多久。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: e56019d0a4609a2378537923393e538a9629b55af466ad77caf231bbea0763fa
 ---
 
 ![战地河水漂片](https://upload.wikimedia.org/wikipedia/commons/3/30/Army_lab_tech_washing_prints_in_Korean_river_army.mil-2008-06-16-120235.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)

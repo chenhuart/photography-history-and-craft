@@ -46,9 +46,9 @@ figures:
   caption_zh: Lt. William C Jones，《俄国内战 · 影像 5》，1919-08-18，Commons。
   caption_en: Lt. William C Jones, 1919-08-18, Wikimedia Commons.
   credit: Commons · Public domain
-- id: today-08-18-img6
+- id: today-08-18-img5
   kind: record
-  record: today-08-18-img6
+  record: today-08-18-img5
   caption_zh: Lt. William C Jones，《俄国内战 · 影像 6》，1919-08-18，Commons。
   caption_en: Lt. William C Jones, 1919-08-18, Wikimedia Commons.
   credit: Commons · Public domain
@@ -126,7 +126,7 @@ updated: '2026-12-01'
 
 {{figure:today-08-18-img5}}
 
-{{figure:today-08-18-img6}}
+{{figure:today-08-18-img5}}
 
 {{figure:auto-016d6fdc}}
 
@@ -245,7 +245,7 @@ Break the process into three small samples: one for coating only, one for exposu
 
 {{figure:today-08-18-img5}}
 
-{{figure:today-08-18-img6}}
+{{figure:today-08-18-img5}}
 
 {{figure:auto-016d6fdc}}
 

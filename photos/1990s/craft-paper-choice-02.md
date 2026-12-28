@@ -67,6 +67,7 @@ note: '一张 1993 年由 Dmitry Makeev 拍摄、后人扫描的相纸样品照�
   这组样品先比反差：同一张底片在不同纸上的黑白分布；再看表面质感——光面的亮与绒面的柔，决定影像的「性格」。样张的保存同样重要：相纸样品会随时间褪色，暗房师习惯在样张上标注纸名与批次，让「选择记录」本身也持久。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 4e6e1105be559b2037a1e80cf531c2a8d4200b7be831b9c3521886ed194f0075
 ---
 
 

@@ -74,6 +74,7 @@ note: '一张 19 世纪末巴勒斯坦 Garizim（以革仁）山的全景彩色�
   这张照片先看全景的展开方式：山势如何随视角延伸；再看色彩——早期彩色工艺的饱和度与褪色痕迹，本身就是年代的证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 97e06c3c8881bb557d1fdcaf3521d892e625706f8c4a00d03355d2ab370950a7
 ---
 
 ![Garizim 山全景彩色照](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/PALESTINIAN_PANORAMA._COLOR_PHOTO_TAKEN_IN_THE_LATE_19TH_CENTURY_BY_FRENCH_PHOTOGRAPHER%2C_BONFILS._%D7%A6%D7%99%D7%9C%D7%95%D7%9D_%D7%A6%D7%91%D7%A2_%D7%9E%D7%A1%D7%95%D7%A3_%D7%94%D7%9E%D7%90%D7%94_%D7%9419_%D7%A9%D7%9C_%D7%94%D7%A6%D7%9C%D7%9D_%D7%94%D7%A6%D7%A8%D7%A4%D7%AA%D7%99_%D7%91%D7%95%D7%A0%D7%A4%D7%99%D7%A1_%D7%90%D7%A9%D7%A8_%D7%AA%D7%A2%D7%93_%D7%91D311-044.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

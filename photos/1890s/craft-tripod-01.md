@@ -69,6 +69,7 @@ note: '一张 1895 年由美国摄影家威廉·亨利·杰克逊在阿穆尔河
   这张照片先找三脚架与相机：机身的角度与摄影师的位置——野外摄影的几何学；再看周边的设备——一车家当就是当时的移动暗房。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: f6ac786e53c30038feb552f5df1f6006613c6d4dbfb9d7fa5a7b0d641d4d8390
 ---
 
 ![阿穆尔河野外拍摄现场](https://upload.wikimedia.org/wikipedia/commons/1/17/Photographing_Goldi_shaman_on_the_Amur_River%2C_north_of_Khabarovsk_LCCN2004708128.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)

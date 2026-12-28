@@ -66,6 +66,7 @@ note: '一张 2014 年 11 月 8 日由 Sascha Kohlmann 拍摄的夜骑者照片�
   慢门样张先分两层：车架结构是凝固的点，光带是流动的线——点线同框，慢门才算拍对了；再看背景的光带走向——车灯轨迹就是夜的书法。夜骑摄影的技术要点是「追焦与慢门」的平衡：车架清晰要求主体相对静止，光带要求背景运动——两者同框全靠快门时机的选择。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: e1169668a7b5c64f738962af2f036afe0449e90ecd5272413938b331239bec61
 ---
 
 

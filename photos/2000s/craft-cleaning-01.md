@@ -66,6 +66,7 @@ note: '一张 2008 年 2 月 29 日由 CMBJ 拍摄的镜头清洁套装照片：
   这套工具先数齐不齐：四件套是底线；再看气吹的出气口——先吹后擦的第一步。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 5bb2f2634d1306907eabfe780c17a58d788e5d17cd483ae75425274ad83ee19f
 ---
 
 

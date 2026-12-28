@@ -69,6 +69,7 @@ note: '一张 2026 年 8 月 27 日下午拍摄的照片：闪灯加慢门拖影
   看这张照片先找「凝固」与「拖影」的分界：猫的边缘清晰（闪光凝固），背景有光带（慢门记录）——两种曝光叠在同一帧里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: f792507de3b72ebeebd3fadf0f4d70c28d7a197da6fe3c238d592e97fb69a2de
 ---
 
 

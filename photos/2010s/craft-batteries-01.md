@@ -66,6 +66,7 @@ note: '一张 2017 年 5 月 7 日由 Tinh tế Photo 拍摄的索尼 NP-FZ100 �
   这组电池与充电器先想备电排班：一块在用、一块在充、一块备用——外拍的电量管理就是排班表；再看触点——清洁的触点是最便宜的保养。充电器上的指示灯与排班逻辑看似小事，却是外拍纪律的起点：电量管理从「出门前」开始，而不是从「没电时」开始。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: f5afda857a02b370e6b92f8e27a2ad370b3873b4597e2efed892487871781ea6
 ---
 
 

@@ -66,6 +66,7 @@ note: "一张 2008 年 5 月 26 日由 Daniel Schwen 拍摄的帝国大厦全景
   \ HDR 让它从「一座楼」变成「一片城」——视角的扩展也是叙事的扩展。"
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 8036a6ff5359ce64735e1c630c663c4b055ea0cf986455b0e61b11de4673f590
 ---
 
 

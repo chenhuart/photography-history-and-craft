@@ -71,6 +71,7 @@ note: '一张 2010 年 9 月 10 日夜间上传的照片：现代对 1860 年代
   肖像的银影层次与版面痕迹在画面里可辨——现代复刻对湿版质感的致敬被直接记录，表面特征的辨识度来自这些痕迹。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 3addbc5f48f7be28ab2bf1938a7464679d1f45724cc2c7fab10552b4d15d3670
 ---
 
 

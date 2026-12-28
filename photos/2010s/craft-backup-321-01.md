@@ -67,6 +67,7 @@ note: '一张 2010 年 10 月 29 日由 Evan-Amos 拍摄的外接 USB 机械硬�
   这只硬盘先想它的位置：本地副本的第一层，不是保险箱；再看接口——USB 是它的速度与依赖。机械硬盘的「怕摔」不是夸张：读写中的磁头与盘片距离只有纳米级，一次跌落就是物理划伤——副本要放在「安全区」。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 4a1a8b44734d6d03b17fd654a971fdce77c79bbb6c17fcd2e20e2b7eaa852faa
 ---
 
 

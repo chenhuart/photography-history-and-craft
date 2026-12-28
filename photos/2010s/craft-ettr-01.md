@@ -66,6 +66,7 @@ note: '一张 2011 年 4 月 23 日由 marsupium photography 拍摄的手持测�
   这张照片先找测光表的读数窗口——曝光计划的起点；再想 ETTR 的逻辑：宁可右曝不可欠曝，直方图靠右是信噪比的最大化。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: b2915e5cdde241cdfc36a1ba839de5a384a8ebccfe395a8136e0785e3317b3f4
 ---
 
 

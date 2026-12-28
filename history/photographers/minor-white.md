@@ -28,9 +28,9 @@ figures:
   caption_zh: 'President (1981-1989 : Reagan). White House Photographic Office. 1981-1989，《罗纳德·里根 · 影像 6》，1964-10-27，Commons。'
   caption_en: 'President (1981-1989 : Reagan). White House Photographic Office. 1981-1989, 1964-10-27, Wikimedia Commons.'
   credit: Commons · Public domain
-- id: today-12-03-img1
+- id: today-01-14-img1
   kind: record
-  record: today-12-03-img1
+  record: today-01-14-img1
   caption_zh: Ollie Atkins, chief White House photographer at the time. See ARC record.，《艾維斯·皮禮士利 · 影像 1》，1968-12-03，Commons。
   caption_en: Ollie Atkins, chief White House photographer at the time. See ARC record., 1968-12-03, Wikimedia Commons.
   credit: Commons · Public domain
@@ -109,7 +109,7 @@ era: 1880-1914
 
 {{figure:today-10-27-img6}}
 
-{{figure:today-12-03-img1}}
+{{figure:today-01-14-img1}}
 
 {{figure:today-11-10-img3}}
 
@@ -181,7 +181,7 @@ His classes valued intuition, writing and long looking, often asking students to
 
 {{figure:today-10-27-img6}}
 
-{{figure:today-12-03-img1}}
+{{figure:today-01-14-img1}}
 
 {{figure:today-11-10-img3}}
 

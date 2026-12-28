@@ -69,6 +69,7 @@ note: '一张 2024 年 8 月 23 日中午拍摄的照片：世光（Sekonic）Sp
   表身正面朝向镜头，白色入射罩与表体刻度清晰可辨——Speedmaster 系列旗舰的全能形态，从这块表身上就能读出来。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: f005479bda56ff99f40fe99314e52f547a65017390862df6f41738cfecf447f4
 ---
 
 

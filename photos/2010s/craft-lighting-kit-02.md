@@ -70,6 +70,7 @@ note: '一张 2012 年 5 月 12 日拍摄的影室灯光设备照片，Christoph
   灯架与附件在画面里成排陈列，场馆空间把它们的高矮与疏密直接呈现出来——展会场景让「齐不齐」成为一眼可见的检验。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: b2bb21428957dc5eae9d7134465f91bc714963974fda88cea41950514d75b876
 ---
 
 

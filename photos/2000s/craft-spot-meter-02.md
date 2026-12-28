@@ -68,6 +68,7 @@ note: '一张 2009 年 9 月 12 日由 George Rex from London 拍摄的 Sangamo 
   点测先想读哪块：1% 点测对人脸、5% 点测对场景——点测的精度来自你把光圈得多小；再看硒光电池窗——无电池供电的时代特征。Weston Master V 的刻度盘上印着 ASA 与 DIN 双标准，胶片时代的感光度换算全靠它——工具的「全能」是时代的产物。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: d419b44e2a0f5c81c95a6e752d4cbdfcb80fbf5c1665b7f5149ec7c7c7230cb2
 ---
 
 

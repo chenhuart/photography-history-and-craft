@@ -65,6 +65,7 @@ note: '画面呈现博纳尔的肖像素描或版画肖像，标注为艺术家�
   这张印样先看线条：版画肖像的刀法与层次——雷东的炭笔与石版语言如何转成版画；再看样张标记——艺术家自留的那一版，往往是质量与情感的锚点。雷东的版画以石版与 lithograph 为主，他的自留样张常常只有个位数，是版画收藏里最被珍视的部分。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: ff69436f5100df25e00cddea7d6621fd162866213cd694ebcb57282cd8197f83
 ---
 
 

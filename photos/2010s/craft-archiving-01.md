@@ -65,6 +65,7 @@ note: '一张 2011 年 3 月 5 日由 Maggie Jones 拍摄的伦敦博物馆库�
   库房照片先找成排的盒与标签——秩序本身就是保存的一部分；再看架位与通道——库房的动线设计就是效率设计。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 019627519a08cc9f07841c36fce7c11be8eebefea818dbc89acc4d6d66b9c4a4
 ---
 
 

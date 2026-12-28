@@ -68,6 +68,7 @@ note: '一张 2024 年 1 月 22 日下午拍摄的照片：带尘垢与划痕的
   看这张幻灯片先找尘点与划痕的位置：放大后它们无处遁形——清洁与修复从扫描这一步开始，这是胶片数字化的第一道工序；幻灯片（diapositive）本身就是正像介质，扫描时更要注意尘垢在正像上的显眼程度。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: f0a86a0d33e5472d903ed71c9e9927102d3028bb481d5ef928655cf8b7c5e0a1
 ---
 
 

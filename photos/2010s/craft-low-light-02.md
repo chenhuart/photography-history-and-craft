@@ -72,6 +72,7 @@ note: '一张 2013 年 8 月 14 日深夜 23 时 15 分拍摄的星轨照片：�
   弧线从画面一角扫向另一角，圆心落在构图的空白处——长曝之下星点连成连续轨迹，星轨的完整程度与曝光时长直接相关。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 51bb557b59d0df082bc7f0fa31bab25af1af09ebc0ce012b3635b447cc46fe25
 ---
 
 

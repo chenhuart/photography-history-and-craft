@@ -66,6 +66,7 @@ note: '一张 1915 年的鸡蛋包装玻璃底片照片：记录署名哈里斯-
   这张照片先看蛋的排列：蛋托如何把冲击力分散——包装工程的直觉版；再看装箱与封箱流程——交付的质量藏在每道工序里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: e264ea791e5184d226bf5b482c8e6aa58872cd89d886be1ca881e262924c5bee
 ---
 
 

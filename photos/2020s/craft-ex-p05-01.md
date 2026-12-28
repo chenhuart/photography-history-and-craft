@@ -71,6 +71,7 @@ note: '一张 2022 年 8 月 1 日凌晨 2 时 18 分拍摄的照片：厄希嫩
   看这张照片先找倒影：银河在水里的镜像是否完整——倒影是第二层曝光，拍好它比单拍星空难一倍。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 1a487a84bcdbd62aeb7a47522133055a1113ee66d3e2438cf604d1ae66d4774b
 ---
 
 

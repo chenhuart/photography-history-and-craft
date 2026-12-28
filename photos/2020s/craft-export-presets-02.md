@@ -70,6 +70,7 @@ note: '一张 2026 年 10 月 15 日上传的照片：绿色荧光屏上跑着�
   看这块绿屏先找「参数」与「预览」的分工：波形是设定的可视化，界面是流程的容器——预设的价值，就是把这两样从每次手动变成一次固化。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: f75a01f2210e04457612a09dc950873798508355ca6c4bd7106bbbc28cbfad5c
 ---
 
 

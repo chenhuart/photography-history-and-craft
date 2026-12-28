@@ -69,6 +69,7 @@ note: '一张 2025 年 12 月 1 日上午拍摄的柔焦花卉照片：柔焦里
   看这张照片先找「虚化」的意图：整帧没有一处锐利——这是故意的选择，不是失手；同一支镜头收小光圈，花会全部站直。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 07df866c2247bf8d5275833a97e4b143b92ef59ddee73210a845bfd2e0015409
 ---
 
 

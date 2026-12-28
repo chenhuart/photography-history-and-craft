@@ -66,6 +66,7 @@ note: '一张 2008 年 12 月 1 日（依据 Exif 数据）由 Edward Xuereb 拍
   照片先查文件头：拍摄参数、时间、版权——元数据是照片的身份档案；再看屏幕的像素点阵——显示设备本身就是「读元数据」的窗口：屏幕上每一像素都由文件头里的数据驱动。元数据的完整性也影响照片的归档价值：机构收藏要求每张照片带完整的拍摄信息与版权状态，文件头就是「出生证明」。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: ac0e02ea01913301f24dcb51481528277617ae6a28dec6b79417f22ff23dd4b4
 ---
 
 

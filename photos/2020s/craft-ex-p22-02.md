@@ -71,6 +71,7 @@ note: '一张 2024 年 2 月 16 日拍摄的照片：圣加仑修道院档案馆
   看这个展陈先找排列的节奏：作品之间的间距与高度是否统一——上墙之前的排列与呼吸，就是这场展览的编辑逻辑。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 90a062a7f1d8151370b99863d3cd01b1be508261e208b34a51fd8b3104d3526b
 ---
 
 ![档案馆前厅展陈](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Exhibition_display_in_the_foyer%2C_Stiftsarchiv_and_Staatsarchiv_St._Gallen%2C_St._Gallen%2C_Switzerland_julesvernex2.jpg/1920px-Exhibition_display_in_the_foyer%2C_Stiftsarchiv_and_Staatsarchiv_St._Gallen%2C_St._Gallen%2C_Switzerland_julesvernex2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

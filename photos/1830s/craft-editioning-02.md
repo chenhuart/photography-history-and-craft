@@ -67,6 +67,7 @@ note: '一张 1831 年的铜版画照片：宾夕法尼亚美术学院建筑，�
   这幅版画先看线条：排线与交叉线如何被刻刀构造出体积与明暗；再看版面下方的题刻区——署名、年代与版次信息就是版画的「合同」。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 1feeecbc51acdfea96fc1156cf9c17b5962a6aa8937b9051d295f1f1215bdaa5
 ---
 
 ![美术学院铜版画](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Pennsylvania_Academy_of_the_Fine_Arts_-_engd._by_C.G._Childs._LCCN2015650311.jpg/1920px-Pennsylvania_Academy_of_the_Fine_Arts_-_engd._by_C.G._Childs._LCCN2015650311.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

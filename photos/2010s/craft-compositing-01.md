@@ -68,6 +68,7 @@ note: '一张 2016 年 7 月 28 日前由 Toomore Chiang 拍摄的台北双重�
   这张照片先找两个现场：画面里叠着几层影像——Splitzer 的半遮幅让两次曝光各占一半再交叠；再看交叠处——时间的压缩感就在重叠的半秒里。Splitzer 的半遮幅设计让两次曝光各占画面一半再交叠：双重曝光的「魔法」其实是一块铁片与一台相机的配合。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: a2dbea43bd0a7140c79d85416dccca44e9405b75aa40001e2f60964f3160f57f
 ---
 
 

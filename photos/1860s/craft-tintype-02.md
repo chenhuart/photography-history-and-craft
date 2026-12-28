@@ -68,6 +68,7 @@ note: '一张法国女演员莎拉·伯恩哈特（1844–1923）的锡版肖像
   这张肖像先看面部布光与姿态：舞台训练过的演员，眼神与头的角度都带着职业痕迹——那是表演者面对镜头的自我管理；再看影面的银灰金属底——再想想这类肖像当年在多少家庭客厅里被传阅过。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: b056dbcaae0ed8e68a6749a9ed51f3a73259eac6014abf7b2fec6be356c06b28
 ---
 
 

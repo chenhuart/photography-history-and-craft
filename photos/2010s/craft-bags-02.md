@@ -66,6 +66,7 @@ note: '一张 2019 年 5 月 2 日由 Dmitry Makeev 拍摄的相机内胆包（F
   这个内胆包先看隔层的排布：机身与镜头的分隔位置——取放顺序就是隔层设计；再看缓冲材质——器材的寿命藏在缓冲里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 9ec40096297da4abd2d075c92e84f96d15710d76a6e6ddc2d74d028d35a3779b
 ---
 
 

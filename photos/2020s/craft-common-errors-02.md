@@ -69,6 +69,7 @@ note: '一张 2023 年 4 月 22 日下午拍摄的照片：举起相机准备拍
   看这张照片先找握持的姿态：相机举到眼前、手指在快门上——按下快门前的那一秒检查，就是这张照片记录的全部内容。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 3a931563f009ac1ddb103127cbee120d1f0e07740b79946b14773e9151b192ef
 ---
 
 

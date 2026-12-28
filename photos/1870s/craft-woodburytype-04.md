@@ -68,6 +68,7 @@ note: '一张 1879 年演员亨利·欧文爵士的 woodburytype 肖像：记录
   这张肖像先看面部影调：从亮额头到暗侧脸的过渡毫无颗粒——连续影调是 woodburytype 的招牌；再看姿态——舞台演员的镜头意识。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 61a913a79a23d83431075af84c5699566d6466b22ceaf223646d12a3e838fdf0
 ---
 
 ![Henry Irving woodburytype 肖像](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Sir_Henry_Irving._Woodburytype%2C_1879._Wellcome_V0027563.jpg/1920px-Sir_Henry_Irving._Woodburytype%2C_1879._Wellcome_V0027563.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

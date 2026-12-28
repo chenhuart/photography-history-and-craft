@@ -69,6 +69,7 @@ note: '一张 2020 年 12 月 27 日拍摄的旁轴相机照片：徕卡 M6 Clas
   看这台 M6 先找取景窗与黄场框：旁轴取景没有反光镜箱，取景与成像光路分离——形态的差异，就写在取景窗的位置上。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 6551569d9ba978e4d9cb2c86660e2ce4dc275df9a361cafe06db68cf960e16c1
 ---
 
 

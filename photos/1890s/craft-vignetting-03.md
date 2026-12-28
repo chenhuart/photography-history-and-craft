@@ -69,6 +69,7 @@ note: '一张俄罗斯摄政皇太后玛丽亚·费奥多罗夫娜的肖像照�
   这张肖像先看边缘处理：柔退晕如何让华服消失在暗部；再看饰件的细节——宫廷肖像的珠宝与刺绣就是微缩的权力地图。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: d685637f550701fed0aa9ba494b7414a5026e915020b871a063c80331d6c9aed
 ---
 
 

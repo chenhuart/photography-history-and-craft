@@ -72,6 +72,7 @@ note: '一张 2017 年 5 月 27 日拍摄的校色仪照片：ColorHug2 开源�
   校色仪吸附在屏幕上的工作状态被直接记录——器材与屏幕的关系一目了然，这是色彩管理最日常的现场证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: d79a16a5c8a0b87ea6b803db2ca8cf6fb08520e848ee9ca776b959e0ef2323e2
 ---
 
 

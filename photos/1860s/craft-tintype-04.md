@@ -67,6 +67,7 @@ note: '一张约 1860 年两名男子在影室摆拍斗殴的锡版照片：记�
   这张照片先分辨真假：两人的肌肉张力与表情都是表演，但他们愿意为镜头表演，本身就是时代最诚实的材料——虚构的场景，真实的姿态。这类摆拍照片也提醒我们：影室里的「真实」从来是被安排的，但安排本身是时代趣味的真实记录。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 9749cb49f253187a2365384e59e6b78297239ba756f0797011fdff9eeec26d2b
 ---
 
 

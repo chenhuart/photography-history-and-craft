@@ -70,6 +70,7 @@ note: '一张 2014 年 8 月 17 日傍晚拍摄的全景照片：冰岛 Dyrhóla
   海蚀拱门在横幅里占据画面一侧，海岸线以完整弧度延伸——单帧装不下的场面在接片里摊开，拱门与海岸的连贯性正是检验接缝质量的标尺。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: b9cd5f67311720ceed1db1e30da81d4ddb9b9f63df24c7e78a04b3bc0e8bd4c2
 ---
 
 

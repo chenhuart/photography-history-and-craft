@@ -68,6 +68,7 @@ note: '一张 2004 年 10 月 4 日由 Don Ramey Logan 拍摄的 SpaceShipOne �
   这张照片先找检查单：每一行「项」与「确认」——保命程序的文本形态；再看舱内仪表——单人太空飞行的全部信息都在眼前。SpaceShipOne 是人类第一艘私人载人太空船，2004 年的这次飞行让它成为第一艘进入太空的私人飞船——检查单文化因此有了商业航天的注脚。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 96d8d09308ee0c84f2d1bff7ec9e9df3a69e8bea3b4766dc9cebd2b2416ef6f9
 ---
 
 ![太空船发射前检查单](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Brian_Binnie_runs_his_Prelaunch_Checklist_inside_SpaceShipOne_flight_17P_photo_Don_Ramey_Logan.jpg/1920px-Brian_Binnie_runs_his_Prelaunch_Checklist_inside_SpaceShipOne_flight_17P_photo_Don_Ramey_Logan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

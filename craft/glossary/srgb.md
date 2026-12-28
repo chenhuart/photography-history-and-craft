@@ -8,20 +8,20 @@ title_en: sRGB
 dek_zh: 互联网默认的色彩空间：你拍的颜色能不能被别人正确看到，由它说了算。
 dek_en: 'The internet''s default colour space: whether your colours survive depends on it.'
 difficulty: 进阶
-hero: craft-srgb-01
+hero: craft-color-checker-01
 hero_caption_zh: Jacek Halicki，《2024 X-Rite ColorChecker Passport Photo 2 (1).jpg》，2024，维基共享资源。
 hero_caption_en: Jacek Halicki, 2024 X-Rite ColorChecker Passport Photo 2 (1).jpg, 2024, Wikimedia Commons.
 hero_credit: 维基共享资源 · CC BY-SA 4.0
 figures:
-- id: craft-srgb-01
+- id: craft-color-checker-01
   kind: record
-  record: craft-srgb-01
+  record: craft-color-checker-01
   caption_zh: Jacek Halicki，《2024 X-Rite ColorChecker Passport Photo 2 (1).jpg》，2024，维基共享资源。
   caption_en: Jacek Halicki, 2024 X-Rite ColorChecker Passport Photo 2 (1).jpg, 2024, Wikimedia Commons.
   credit: 维基共享资源 · CC BY-SA 4.0
-- id: craft-srgb-02
+- id: craft-color-checker-02
   kind: record
-  record: craft-srgb-02
+  record: craft-color-checker-02
   caption_zh: Wolfgang Lonien from Moerfelden-Walldorf, Germany，《X-Rite ColorChecker Passport (detail).jpg》，2013，维基共享资源。
   caption_en: Wolfgang Lonien from Moerfelden-Walldorf, Germany, X-Rite ColorChecker Passport (detail).jpg,
     2013, Wikimedia Commons.
@@ -71,7 +71,7 @@ sRGB 是 1996 年由惠普和微软共同制定的标准色彩空间，目标是
 
 用标准色卡（如 ColorChecker）在同一光源下拍一张，软件里对色块生成修正配置，比凭感觉调白平衡可靠得多。色卡二十多个色块里，中灰排和肤色排最有诊断价值。
 
-{{figure:craft-srgb-02}}
+{{figure:craft-color-checker-02}}
 
 ### 延伸讲解
 

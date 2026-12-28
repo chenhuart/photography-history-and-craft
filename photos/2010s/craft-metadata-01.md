@@ -73,6 +73,7 @@ note: '一张 2010 年 9 月 13 日拍摄的相机照片：索尼 Cyber-shot DSC
   卡片机的正面构图让屏幕与按键布局尽收眼底——消费级相机的界面信息密集，正是普通人第一次接触 EXIF 读数的现场。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 83ba31040ada4cd4a5e71345d42b52e777587597bedcbbccd0a2aafedd549f7d
 ---
 
 

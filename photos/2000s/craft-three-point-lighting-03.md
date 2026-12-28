@@ -67,6 +67,7 @@ note: '一张 2007 年 10 月 23 日由 James Jeffrey 拍摄的三点布光人�
   三点布光先找三角：主光、辅光、轮廓光围着被摄体成三角——光比定反差，轮廓光定分离；再看样张的明暗：主光侧的脸是亮部，辅光侧的暗部保留细节——光比的控制就是情绪的控制。三点布光的瓦数配比（300:150）说明轮廓光不必太强：它的任务是「勾边」不是「照明」，抢了主光的风头就本末倒置。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 35d4e72ab5470feb4abe02c4c3fe4c552976d90990526f1007ef9a00b66204db
 ---
 
 

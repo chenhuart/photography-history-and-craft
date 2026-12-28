@@ -70,6 +70,7 @@ note: '一张 2025 年 6 月 6 日上午拍摄的照片（依 EXIF 数据著录�
   看这张照片先数纵深：近景叠石、中景岸线、远景海天，三层都在框里——前景塌了，纵深就没了；低机位是排好这三层的前提。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 5f65deba114bdbbbf00cbc8a31ed449d7afe41e596af72693fdf8b4e94f9793a
 ---
 
 

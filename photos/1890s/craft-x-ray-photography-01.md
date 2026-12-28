@@ -69,6 +69,7 @@ note: '一张历史上第一张医学 X 光照片：1895 年 12 月 22 日，威
   这帧图先看戒指：金属的高吸收在骨影上投下清晰圆环——这是 X 光成像原理最直观的证明；再看指骨的分节——第一张医学照片就是解剖学的入门图。这张照片发表后不久，伦琴就公开了全部实验细节与底片，没有申请专利——X 光的命名「伦琴射线」从此属于全人类。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+image_sha256: 3366367287e4ec9e3bdc456b433bf81418da547a4df74fb8602b68430f0de59f
 ---
 
 ![伦琴夫人的手：史上首张医学 X 光](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg/1920px-First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
