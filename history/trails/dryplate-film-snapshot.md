@@ -37,16 +37,16 @@ stage: Stage 7
 2. `craft-borders-02` — 以《原住民领袖肖像明信片》为入口，观察干版、胶卷、柯达布朗尼与轻便相机如何把摄影从在不同材料与制度中的具体形态。
 3. `craft-ex-p17-02` — 以《明信片相纸上的厂标》为入口，观察干版、胶卷、柯达布朗尼与轻便相机如何把摄影从在不同材料与制度中的具体形态。
 4. `craft-print-resolution-02` — 以《明信片印刷机》为入口，观察干版、胶卷、柯达布朗尼与轻便相机如何把摄影从在不同材料与制度中的具体形态。
-5. `1961-cooper-t53-donington-park-2023-01` — 以《《1961 Cooper T53 Donington Park 2023 01》》为入口，观察干版、胶卷、柯达布朗尼与轻便相机如何把摄影从在不同材料与制度中的具体形态。
-6. `1836-39-pont-neuf-daguerre-and-fordos` — 以《《1836 39 Pont Neuf - Daguerre and Fordos》》为入口，观察干版、胶卷、柯达布朗尼与轻便相机如何把摄影从在不同材料与制度中的具体形态。
-7. `02020-0617-2-protest-against-abortion-restriction-in-krako` — 以《《02020 0617 (2) Protest against abortion restriction in Kraków, October 2020》》为入口，观察干版、胶卷、柯达布朗尼与轻便相机如何把摄影从在不同材料与制度中的具体形态。
-8. `001-volcano-eruption-of-litli-hrutur-in-iceland-in-2023-ph` — 以《《001 Volcano eruption of Litli-Hrútur in Iceland in 2023 Photo by Giles Laurent》》为入口，观察干版、胶卷、柯达布朗尼与轻便相机如何把摄影从在不同材料与制度中的具体形态。
+5. `craft-vernacular-02` — 以《1947 年赫尔辛堡明信片》为入口，观察干版、胶卷、柯达布朗尼与轻便相机如何把摄影从在不同材料与制度中的具体形态。
+6. `today-06-15-img1` — 以《埃德沃德·迈布里奇 · 影像 1》为入口，观察干版、胶卷、柯达布朗尼与轻便相机如何把摄影从在不同材料与制度中的具体形态。
+7. `today-06-15-img2` — 以《埃德沃德·迈布里奇 · 影像 2》为入口，观察干版、胶卷、柯达布朗尼与轻便相机如何把摄影从在不同材料与制度中的具体形态。
+8. `today-06-15-img3` — 以《埃德沃德·迈布里奇 · 影像 3》为入口，观察干版、胶卷、柯达布朗尼与轻便相机如何把摄影从在不同材料与制度中的具体形态。
 
 
 
 **为什么是这些作品**
 
-本条路线以 8 件作品组成一个可步行的图像序列。它们分布在不同的年代与区域，既有被视为经典锚点的作品，也包含近年扩建中补入的跨区域、跨媒介样本。干版、胶卷、柯达布朗尼与轻便相机如何把摄影从专业作坊带进街头、家庭与旅行。 因此不只是一句抽象宣言，而是在具体作品的形式选择、材料限制与制度条件中被反复检验。阅读时，建议把相邻作品成对比较：先看题材与构图，再看光线、颜色、尺度与边框，最后回到作者、赞助人与观看者的位置。
+本条路线以 8 件作品组成一个可步行的图像序列。它们分布在不同的年代与区域，既有被视为经典锚点的作品，也包含跨区域、跨媒介的对照样本。干版、胶卷、柯达布朗尼与轻便相机如何把摄影从专业作坊带进街头、家庭与旅行。 因此不只是一句抽象宣言，而是在具体作品的形式选择、材料限制与制度条件中被反复检验。阅读时，建议把相邻作品成对比较：先看题材与构图，再看光线、颜色、尺度与边框，最后回到作者、赞助人与观看者的位置。
 
 **导言**
 
@@ -72,16 +72,16 @@ stage: Stage 7
 2. `craft-borders-02` — Use Postcard, photographic print (BM Am,B59.60).jpg as an entry point for seeing how this theme takes concrete form across materials and institutions.
 3. `craft-ex-p17-02` — Use Agfa, logo on photographic paper used for postcards.jpg as an entry point for seeing how this theme takes concrete form across materials and institutions.
 4. `craft-print-resolution-02` — Use Gov't. Printing Office, postal card printing machine LOC hec.14451.jpg as an entry point for seeing how this theme takes concrete form across materials and institutions.
-5. `1961-cooper-t53-donington-park-2023-01` — Use 1961 Cooper T53 Donington Park 2023 01 as an entry point for seeing how this theme takes concrete form across materials and institutions.
-6. `1836-39-pont-neuf-daguerre-and-fordos` — Use 1836 39 Pont Neuf - Daguerre and Fordos as an entry point for seeing how this theme takes concrete form across materials and institutions.
-7. `02020-0617-2-protest-against-abortion-restriction-in-krako` — Use 02020 0617 (2) Protest against abortion restriction in Kraków, October 2020 as an entry point for seeing how this theme takes concrete form across materials and institutions.
-8. `001-volcano-eruption-of-litli-hrutur-in-iceland-in-2023-ph` — Use 001 Volcano eruption of Litli-Hrútur in Iceland in 2023 Photo by Giles Laurent as an entry point for seeing how this theme takes concrete form across materials and institutions.
+5. `craft-vernacular-02` — Use 1947-07-24a vykort Helsingborg Terrassen och Kärnan.jpg as an entry point for seeing how this theme takes concrete form across materials and institutions.
+6. `today-06-15-img1` — Use 埃德沃德·迈布里奇 · 影像 1 as an entry point for seeing how this theme takes concrete form across materials and institutions.
+7. `today-06-15-img2` — Use 埃德沃德·迈布里奇 · 影像 2 as an entry point for seeing how this theme takes concrete form across materials and institutions.
+8. `today-06-15-img3` — Use 埃德沃德·迈布里奇 · 影像 3 as an entry point for seeing how this theme takes concrete form across materials and institutions.
 
 
 
 **Why these works**
 
-The 8 works form a walkable sequence across periods and regions, combining recognised anchors with recent cross-regional and cross-media additions. The theme is not an abstract slogan but something tested in formal choices, material limits and institutional settings. Read adjacent works in pairs: compare subject and composition, then light, colour, scale and frame, and finally the positions of maker, patron and viewer.
+The 8 works form a walkable sequence across periods and regions, combining recognised anchors with cross-regional and cross-media examples. The theme is not an abstract slogan but something tested in formal choices, material limits and institutional settings. Read adjacent works in pairs: compare subject and composition, then light, colour, scale and frame, and finally the positions of maker, patron and viewer.
 
 **Introduction**
 

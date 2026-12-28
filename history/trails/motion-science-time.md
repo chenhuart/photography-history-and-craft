@@ -37,16 +37,16 @@ stage: Stage 7
 2. `today-06-15-img2` — 以《埃德沃德·迈布里奇 · 影像 2》为入口，观察从迈布里奇、梅雷到高速摄影与卫星连续图像，看在不同材料与制度中的具体形态。
 3. `today-06-15-img3` — 以《埃德沃德·迈布里奇 · 影像 3》为入口，观察从迈布里奇、梅雷到高速摄影与卫星连续图像，看在不同材料与制度中的具体形态。
 4. `today-06-15-img4` — 以《埃德沃德·迈布里奇 · 影像 4》为入口，观察从迈布里奇、梅雷到高速摄影与卫星连续图像，看在不同材料与制度中的具体形态。
-5. `1961-cooper-t53-donington-park-2023-01` — 以《《1961 Cooper T53 Donington Park 2023 01》》为入口，观察从迈布里奇、梅雷到高速摄影与卫星连续图像，看在不同材料与制度中的具体形态。
-6. `1836-39-pont-neuf-daguerre-and-fordos` — 以《《1836 39 Pont Neuf - Daguerre and Fordos》》为入口，观察从迈布里奇、梅雷到高速摄影与卫星连续图像，看在不同材料与制度中的具体形态。
-7. `001-volcano-eruption-of-litli-hrutur-in-iceland-in-2023-ph` — 以《《001 Volcano eruption of Litli-Hrútur in Iceland in 2023 Photo by Giles Laurent》》为入口，观察从迈布里奇、梅雷到高速摄影与卫星连续图像，看在不同材料与制度中的具体形态。
-8. `02020-0617-2-protest-against-abortion-restriction-in-krako` — 以《《02020 0617 (2) Protest against abortion restriction in Kraków, October 2020》》为入口，观察从迈布里奇、梅雷到高速摄影与卫星连续图像，看在不同材料与制度中的具体形态。
+5. `today-06-15-img5` — 以《埃德沃德·迈布里奇 · 影像 5》为入口，观察从迈布里奇、梅雷到高速摄影与卫星连续图像，看在不同材料与制度中的具体形态。
+6. `today-06-15-img6` — 以《埃德沃德·迈布里奇 · 影像 6》为入口，观察从迈布里奇、梅雷到高速摄影与卫星连续图像，看在不同材料与制度中的具体形态。
+7. `1840s-priest` — 以《一位神父的银版肖像》为入口，观察从迈布里奇、梅雷到高速摄影与卫星连续图像，看在不同材料与制度中的具体形态。
+8. `1843-daguerreotype` — 以《一个人把自己拍进了画室》为入口，观察从迈布里奇、梅雷到高速摄影与卫星连续图像，看在不同材料与制度中的具体形态。
 
 
 
 **为什么是这些作品**
 
-本条路线以 8 件作品组成一个可步行的图像序列。它们分布在不同的年代与区域，既有被视为经典锚点的作品，也包含近年扩建中补入的跨区域、跨媒介样本。从迈布里奇、梅雷到高速摄影与卫星连续图像，看摄影如何把时间切成可分析的片段。 因此不只是一句抽象宣言，而是在具体作品的形式选择、材料限制与制度条件中被反复检验。阅读时，建议把相邻作品成对比较：先看题材与构图，再看光线、颜色、尺度与边框，最后回到作者、赞助人与观看者的位置。
+本条路线以 8 件作品组成一个可步行的图像序列。它们分布在不同的年代与区域，既有被视为经典锚点的作品，也包含跨区域、跨媒介的对照样本。从迈布里奇、梅雷到高速摄影与卫星连续图像，看摄影如何把时间切成可分析的片段。 因此不只是一句抽象宣言，而是在具体作品的形式选择、材料限制与制度条件中被反复检验。阅读时，建议把相邻作品成对比较：先看题材与构图，再看光线、颜色、尺度与边框，最后回到作者、赞助人与观看者的位置。
 
 **导言**
 
@@ -72,16 +72,16 @@ stage: Stage 7
 2. `today-06-15-img2` — Use 埃德沃德·迈布里奇 · 影像 2 as an entry point for seeing how this theme takes concrete form across materials and institutions.
 3. `today-06-15-img3` — Use 埃德沃德·迈布里奇 · 影像 3 as an entry point for seeing how this theme takes concrete form across materials and institutions.
 4. `today-06-15-img4` — Use 埃德沃德·迈布里奇 · 影像 4 as an entry point for seeing how this theme takes concrete form across materials and institutions.
-5. `1961-cooper-t53-donington-park-2023-01` — Use 1961 Cooper T53 Donington Park 2023 01 as an entry point for seeing how this theme takes concrete form across materials and institutions.
-6. `1836-39-pont-neuf-daguerre-and-fordos` — Use 1836 39 Pont Neuf - Daguerre and Fordos as an entry point for seeing how this theme takes concrete form across materials and institutions.
-7. `001-volcano-eruption-of-litli-hrutur-in-iceland-in-2023-ph` — Use 001 Volcano eruption of Litli-Hrútur in Iceland in 2023 Photo by Giles Laurent as an entry point for seeing how this theme takes concrete form across materials and institutions.
-8. `02020-0617-2-protest-against-abortion-restriction-in-krako` — Use 02020 0617 (2) Protest against abortion restriction in Kraków, October 2020 as an entry point for seeing how this theme takes concrete form across materials and institutions.
+5. `today-06-15-img5` — Use 埃德沃德·迈布里奇 · 影像 5 as an entry point for seeing how this theme takes concrete form across materials and institutions.
+6. `today-06-15-img6` — Use 埃德沃德·迈布里奇 · 影像 6 as an entry point for seeing how this theme takes concrete form across materials and institutions.
+7. `1840s-priest` — Use 一位神父的银版肖像 as an entry point for seeing how this theme takes concrete form across materials and institutions.
+8. `1843-daguerreotype` — Use 一个人把自己拍进了画室 as an entry point for seeing how this theme takes concrete form across materials and institutions.
 
 
 
 **Why these works**
 
-The 8 works form a walkable sequence across periods and regions, combining recognised anchors with recent cross-regional and cross-media additions. The theme is not an abstract slogan but something tested in formal choices, material limits and institutional settings. Read adjacent works in pairs: compare subject and composition, then light, colour, scale and frame, and finally the positions of maker, patron and viewer.
+The 8 works form a walkable sequence across periods and regions, combining recognised anchors with cross-regional and cross-media examples. The theme is not an abstract slogan but something tested in formal choices, material limits and institutional settings. Read adjacent works in pairs: compare subject and composition, then light, colour, scale and frame, and finally the positions of maker, patron and viewer.
 
 **Introduction**
 
@@ -96,5 +96,9 @@ Three layers can guide the route. First, form: how does the image organise sight
 'Motion, Science and Time: Chronophotography and the High-Speed Shutter' is not a closed canon but a route that can keep growing. By placing 埃德沃德·迈布里奇 · 影像 1, 埃德沃德·迈布里奇 · 影像 2, 埃德沃德·迈布里奇 · 影像 3, 埃德沃德·迈布里奇 · 影像 4 in mutual illumination, it invites readers to continue along form, material, institution and cross-cultural circulation. New records will join the same theme as the archive expands; return to the site indexes to follow how images change across periods and regions.
 
 **Further reading and sources**
+
+**Further note**
+
+This route emphasises relationships rather than isolated masterpieces: returning images to materials, institutions and cross-cultural movement shows how people in different periods used pictures to pose questions, preserve memory and claim power.
 
 Read alongside the directions suggested in the outline (Library of Congress；Met；MIT Museum；《Time and Photography》) and the source links on each record page. This page offers a route introduction and viewing framework only; attribution, dating, holding and licences follow the individual records. Open-archive metadata varies, and corrections are welcome through the site feedback channel.

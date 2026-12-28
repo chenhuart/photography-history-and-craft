@@ -11,7 +11,7 @@ period: 跨时代
 years_zh: 前 36000—今
 years_en: c. 36000 BCE–present
 difficulty: 进阶
-hero: pearl-river-china-by-john-thomson-1870-wellcome-l0056229
+hero: 1852-bridge
 sources:
 - title: The Metropolitan Museum of Art · Heilbrunn Timeline of Art History
   title_en: The Metropolitan Museum of Art · Heilbrunn Timeline of Art History
@@ -33,24 +33,24 @@ stage: Stage 7
 
 **路线**
 
-1. `pearl-river-china-by-john-thomson-1870-wellcome-l0056229` — 以《《Pearl River,China, by John Thomson, 1870. Wellcome L0056229》》为入口，观察把 19 世纪风景摄影放回测量、铁路、旅游与在不同材料与制度中的具体形态。
-2. `pearl-river-china-by-john-thomson-1870-wellcome-l0056231` — 以《《Pearl River, China by John Thomson, 1870. Wellcome L0056231》》为入口，观察把 19 世纪风景摄影放回测量、铁路、旅游与在不同材料与制度中的具体形态。
-3. `pearl-river-china-by-john-thomson-1870-wellcome-l0056233` — 以《《Pearl River, China by John Thomson, 1870. Wellcome L0056233》》为入口，观察把 19 世纪风景摄影放回测量、铁路、旅游与在不同材料与制度中的具体形态。
-4. `pearl-river-china-by-john-thomson-1870-wellcome-l0056235` — 以《《Pearl River, China by John Thomson, 1870. Wellcome L0056235》》为入口，观察把 19 世纪风景摄影放回测量、铁路、旅游与在不同材料与制度中的具体形态。
-5. `pearl-river-china-photograph-by-john-thomson-1870-wellcome` — 以《《Pearl River, China. Photograph by John Thomson, 1870. Wellcome L0056223》》为入口，观察把 19 世纪风景摄影放回测量、铁路、旅游与在不同材料与制度中的具体形态。
-6. `a-cantonese-boat-girl-john-thomson-china-1869-the-wellcome` — 以《《A Cantonese boat girl. John Thomson. China, 1869. The Wellcome Collection, London》》为入口，观察把 19 世纪风景摄影放回测量、铁路、旅游与在不同材料与制度中的具体形态。
-7. `amoy-china-a-temple-by-john-thomson-1870-1871` — 以《《Amoy, China a temple by John Thomson, 1870-1871》》为入口，观察把 19 世纪风景摄影放回测量、铁路、旅游与在不同材料与制度中的具体形态。
-8. `ansel-adams-monolith-the-face-of-half-dome` — 以《《Ansel-adams-monolith-the-face-of-half-dome》》为入口，观察把 19 世纪风景摄影放回测量、铁路、旅游与在不同材料与制度中的具体形态。
+1. `1852-bridge` — 以《帕拉尔达的桥》为入口，观察把 19 世纪风景摄影放回测量、铁路、旅游与在不同材料与制度中的具体形态。
+2. `auto-0609da38` — 以《Panoramic view of Yosemite Valley and Half Dome in Yosemite National Park, ca.1890-1900 (CHS-1210)》为入口，观察把 19 世纪风景摄影放回测量、铁路、旅游与在不同材料与制度中的具体形态。
+3. `auto-0eb13a59` — 以《Midnight sun, over the Ross Sea, Antarctic, December 1910》为入口，观察把 19 世纪风景摄影放回测量、铁路、旅游与在不同材料与制度中的具体形态。
+4. `auto-1464e261` — 以《Beauty of the island Taiwan, China》为入口，观察把 19 世纪风景摄影放回测量、铁路、旅游与在不同材料与制度中的具体形态。
+5. `auto-2bb486b5` — 以《StateLibQld 2 240950 Hubmobile Red Cross ambulance with driver, ca. 1918》为入口，观察把 19 世纪风景摄影放回测量、铁路、旅游与在不同材料与制度中的具体形态。
+6. `auto-300b2543` — 以《Exterior view of the south facade and bell tower of the Mission San Gabriel, ca.1900 (CHS-570)》为入口，观察把 19 世纪风景摄影放回测量、铁路、旅游与在不同材料与制度中的具体形态。
+7. `auto-30eab1a7` — 以《Menam-rivier in Bangkok met gebouwen en boten, gezien vanaf de Royal Dock Yard Menam River from the Royal Dock Yard, B(..)ok》为入口，观察把 19 世纪风景摄影放回测量、铁路、旅游与在不同材料与制度中的具体形态。
+8. `auto-338942c4` — 以《View of Canton China, circa 1900. (51198220209)》为入口，观察把 19 世纪风景摄影放回测量、铁路、旅游与在不同材料与制度中的具体形态。
 
 
 
 **为什么是这些作品**
 
-本条路线以 8 件作品组成一个可步行的图像序列。它们分布在不同的年代与区域，既有被视为经典锚点的作品，也包含近年扩建中补入的跨区域、跨媒介样本。把 19 世纪风景摄影放回测量、铁路、旅游与殖民扩张，审视“空景”与“发现”的政治。 因此不只是一句抽象宣言，而是在具体作品的形式选择、材料限制与制度条件中被反复检验。阅读时，建议把相邻作品成对比较：先看题材与构图，再看光线、颜色、尺度与边框，最后回到作者、赞助人与观看者的位置。
+本条路线以 8 件作品组成一个可步行的图像序列。它们分布在不同的年代与区域，既有被视为经典锚点的作品，也包含跨区域、跨媒介的对照样本。把 19 世纪风景摄影放回测量、铁路、旅游与殖民扩张，审视“空景”与“发现”的政治。 因此不只是一句抽象宣言，而是在具体作品的形式选择、材料限制与制度条件中被反复检验。阅读时，建议把相邻作品成对比较：先看题材与构图，再看光线、颜色、尺度与边框，最后回到作者、赞助人与观看者的位置。
 
 **导言**
 
-“风景、帝国与测量：19 世纪旅行的眼睛”沿着一条清晰的问题线展开：把 19 世纪风景摄影放回测量、铁路、旅游与殖民扩张，审视“空景”与“发现”的政治。 本路线选取 8 件作品，从《《Pearl River,China, by John Thomson, 1870. Wellcome L0056229》》（东亚，1870）、《《Pearl River, China by John Thomson, 1870. Wellcome L0056231》》（东亚，1870）、《《Pearl River, China by John Thomson, 1870. Wellcome L0056233》》（东亚，1870）、《《Pearl River, China by John Thomson, 1870. Wellcome L0056235》》（东亚，1870）等对象出发，把作品放回其制作、观看与流通的现场，而不是把图像抽离成孤立的风格样本。路线中的每一件作品都给出了一个可继续追问的入口：谁制作、为谁而作、在何种空间被观看、后来又如何被复制、收藏或重写。 图像从来不是自然透明的窗口：它由画师、工匠、摄影师、印刷商、赞助人和观众共同塑造，并在复制、展览、出版与数字传播中获得新的生命。把作品放进较长的历史链条，可以看到同一主题如何被不同社会重新解释，也可以看到贸易、传教、战争与迁徙如何让图像跨越边界。比较不同地区的变体，不是为了寻找单一的起源或标准，而是为了理解图像在具体处境中的功能与意义。
+“风景、帝国与测量：19 世纪旅行的眼睛”沿着一条清晰的问题线展开：把 19 世纪风景摄影放回测量、铁路、旅游与殖民扩张，审视“空景”与“发现”的政治。 本路线选取 8 件作品，从《帕拉尔达的桥》（欧洲，1852）、《Panoramic view of Yosemite Valley and Half Dome in Yosemite National Park, ca.1890-1900 (CHS-1210)》（北美，1890）、《Midnight sun, over the Ross Sea, Antarctic, December 1910》（极地，1910）、《Beauty of the island Taiwan, China》（中国，1900）等对象出发，把作品放回其制作、观看与流通的现场，而不是把图像抽离成孤立的风格样本。路线中的每一件作品都给出了一个可继续追问的入口：谁制作、为谁而作、在何种空间被观看、后来又如何被复制、收藏或重写。 图像从来不是自然透明的窗口：它由画师、工匠、摄影师、印刷商、赞助人和观众共同塑造，并在复制、展览、出版与数字传播中获得新的生命。把作品放进较长的历史链条，可以看到同一主题如何被不同社会重新解释，也可以看到贸易、传教、战争与迁徙如何让图像跨越边界。比较不同地区的变体，不是为了寻找单一的起源或标准，而是为了理解图像在具体处境中的功能与意义。
 
 **怎样观看**
 
@@ -58,7 +58,7 @@ stage: Stage 7
 
 **结语**
 
-“风景、帝国与测量：19 世纪旅行的眼睛”不是封闭的经典名单，而是一条可以继续生长的路线。它把《《Pearl River,China, by John Thomson, 1870. Wellcome L0056229》》（东亚，1870）、《《Pearl River, China by John Thomson, 1870. Wellcome L0056231》》（东亚，1870）、《《Pearl River, China by John Thomson, 1870. Wellcome L0056233》》（东亚，1870）、《《Pearl River, China by John Thomson, 1870. Wellcome L0056235》》（东亚，1870）等作品放在彼此的映照中，邀请读者从形式、材料、制度与跨文化流动四个方向继续探索。后续扩建的新条目会沿着同一主题不断加入，读者可以回到站内检索与索引，继续追踪图像在不同时代与地域中的变化。
+“风景、帝国与测量：19 世纪旅行的眼睛”不是封闭的经典名单，而是一条可以继续生长的路线。它把《帕拉尔达的桥》（欧洲，1852）、《Panoramic view of Yosemite Valley and Half Dome in Yosemite National Park, ca.1890-1900 (CHS-1210)》（北美，1890）、《Midnight sun, over the Ross Sea, Antarctic, December 1910》（极地，1910）、《Beauty of the island Taiwan, China》（中国，1900）等作品放在彼此的映照中，邀请读者从形式、材料、制度与跨文化流动四个方向继续探索。后续扩建的新条目会沿着同一主题不断加入，读者可以回到站内检索与索引，继续追踪图像在不同时代与地域中的变化。
 
 **延展阅读与来源**
 
@@ -68,24 +68,24 @@ stage: Stage 7
 
 **Route**
 
-1. `pearl-river-china-by-john-thomson-1870-wellcome-l0056229` — Use Pearl River,China, by John Thomson, 1870. Wellcome L0056229 as an entry point for seeing how this theme takes concrete form across materials and institutions.
-2. `pearl-river-china-by-john-thomson-1870-wellcome-l0056231` — Use Pearl River, China by John Thomson, 1870. Wellcome L0056231 as an entry point for seeing how this theme takes concrete form across materials and institutions.
-3. `pearl-river-china-by-john-thomson-1870-wellcome-l0056233` — Use Pearl River, China by John Thomson, 1870. Wellcome L0056233 as an entry point for seeing how this theme takes concrete form across materials and institutions.
-4. `pearl-river-china-by-john-thomson-1870-wellcome-l0056235` — Use Pearl River, China by John Thomson, 1870. Wellcome L0056235 as an entry point for seeing how this theme takes concrete form across materials and institutions.
-5. `pearl-river-china-photograph-by-john-thomson-1870-wellcome` — Use Pearl River, China. Photograph by John Thomson, 1870. Wellcome L0056223 as an entry point for seeing how this theme takes concrete form across materials and institutions.
-6. `a-cantonese-boat-girl-john-thomson-china-1869-the-wellcome` — Use A Cantonese boat girl. John Thomson. China, 1869. The Wellcome Collection, London as an entry point for seeing how this theme takes concrete form across materials and institutions.
-7. `amoy-china-a-temple-by-john-thomson-1870-1871` — Use Amoy, China a temple by John Thomson, 1870-1871 as an entry point for seeing how this theme takes concrete form across materials and institutions.
-8. `ansel-adams-monolith-the-face-of-half-dome` — Use Ansel-adams-monolith-the-face-of-half-dome as an entry point for seeing how this theme takes concrete form across materials and institutions.
+1. `1852-bridge` — Use 帕拉尔达的桥 as an entry point for seeing how this theme takes concrete form across materials and institutions.
+2. `auto-0609da38` — Use Panoramic view of Yosemite Valley and Half Dome in Yosemite National Park, ca.1890-1900 (CHS-1210) as an entry point for seeing how this theme takes concrete form across materials and institutions.
+3. `auto-0eb13a59` — Use Midnight sun, over the Ross Sea, Antarctic, December 1910 as an entry point for seeing how this theme takes concrete form across materials and institutions.
+4. `auto-1464e261` — Use Beauty of the island Taiwan, China as an entry point for seeing how this theme takes concrete form across materials and institutions.
+5. `auto-2bb486b5` — Use StateLibQld 2 240950 Hubmobile Red Cross ambulance with driver, ca. 1918 as an entry point for seeing how this theme takes concrete form across materials and institutions.
+6. `auto-300b2543` — Use Exterior view of the south facade and bell tower of the Mission San Gabriel, ca.1900 (CHS-570) as an entry point for seeing how this theme takes concrete form across materials and institutions.
+7. `auto-30eab1a7` — Use Menam-rivier in Bangkok met gebouwen en boten, gezien vanaf de Royal Dock Yard Menam River from the Royal Dock Yard, B(..)ok as an entry point for seeing how this theme takes concrete form across materials and institutions.
+8. `auto-338942c4` — Use View of Canton China, circa 1900. (51198220209) as an entry point for seeing how this theme takes concrete form across materials and institutions.
 
 
 
 **Why these works**
 
-The 8 works form a walkable sequence across periods and regions, combining recognised anchors with recent cross-regional and cross-media additions. The theme is not an abstract slogan but something tested in formal choices, material limits and institutional settings. Read adjacent works in pairs: compare subject and composition, then light, colour, scale and frame, and finally the positions of maker, patron and viewer.
+The 8 works form a walkable sequence across periods and regions, combining recognised anchors with cross-regional and cross-media examples. The theme is not an abstract slogan but something tested in formal choices, material limits and institutional settings. Read adjacent works in pairs: compare subject and composition, then light, colour, scale and frame, and finally the positions of maker, patron and viewer.
 
 **Introduction**
 
-'Landscape, Empire and Survey: The Travelling Eye in the Nineteenth Century' follows a clear question: 把 19 世纪风景摄影放回测量、铁路、旅游与殖民扩张，审视“空景”与“发现”的政治。 This route gathers 8 works, beginning with Pearl River,China, by John Thomson, 1870. Wellcome L0056229, Pearl River, China by John Thomson, 1870. Wellcome L0056231, Pearl River, China by John Thomson, 1870. Wellcome L0056233, Pearl River, China by John Thomson, 1870. Wellcome L0056235, and places each image back into the settings of its making, viewing and circulation rather than isolating it as a free-floating style sample. Every work offers a question to carry forward: who made it, for whom, in what space was it seen, and how was it later copied, collected or rewritten? Images are never transparent windows: they are shaped by painters, craftspeople, photographers, printers, patrons and audiences, and gain new lives through reproduction, exhibition, publication and digital circulation. Placing works in longer historical chains reveals how the same theme is reinterpreted by different societies, and how trade, mission, war and migration carry images across borders. Comparing regional variants is not a search for a single origin or standard but a way to understand what images do in specific situations.
+'Landscape, Empire and Survey: The Travelling Eye in the Nineteenth Century' follows a clear question: 把 19 世纪风景摄影放回测量、铁路、旅游与殖民扩张，审视“空景”与“发现”的政治。 This route gathers 8 works, beginning with 帕拉尔达的桥, Panoramic view of Yosemite Valley and Half Dome in Yosemite National Park, ca.1890-1900 (CHS-1210), Midnight sun, over the Ross Sea, Antarctic, December 1910, Beauty of the island Taiwan, China, and places each image back into the settings of its making, viewing and circulation rather than isolating it as a free-floating style sample. Every work offers a question to carry forward: who made it, for whom, in what space was it seen, and how was it later copied, collected or rewritten? Images are never transparent windows: they are shaped by painters, craftspeople, photographers, printers, patrons and audiences, and gain new lives through reproduction, exhibition, publication and digital circulation. Placing works in longer historical chains reveals how the same theme is reinterpreted by different societies, and how trade, mission, war and migration carry images across borders. Comparing regional variants is not a search for a single origin or standard but a way to understand what images do in specific situations.
 
 **How to look**
 
@@ -93,7 +93,7 @@ Three layers can guide the route. First, form: how does the image organise sight
 
 **Conclusion**
 
-'Landscape, Empire and Survey: The Travelling Eye in the Nineteenth Century' is not a closed canon but a route that can keep growing. By placing Pearl River,China, by John Thomson, 1870. Wellcome L0056229, Pearl River, China by John Thomson, 1870. Wellcome L0056231, Pearl River, China by John Thomson, 1870. Wellcome L0056233, Pearl River, China by John Thomson, 1870. Wellcome L0056235 in mutual illumination, it invites readers to continue along form, material, institution and cross-cultural circulation. New records will join the same theme as the archive expands; return to the site indexes to follow how images change across periods and regions.
+'Landscape, Empire and Survey: The Travelling Eye in the Nineteenth Century' is not a closed canon but a route that can keep growing. By placing 帕拉尔达的桥, Panoramic view of Yosemite Valley and Half Dome in Yosemite National Park, ca.1890-1900 (CHS-1210), Midnight sun, over the Ross Sea, Antarctic, December 1910, Beauty of the island Taiwan, China in mutual illumination, it invites readers to continue along form, material, institution and cross-cultural circulation. New records will join the same theme as the archive expands; return to the site indexes to follow how images change across periods and regions.
 
 **Further reading and sources**
 
