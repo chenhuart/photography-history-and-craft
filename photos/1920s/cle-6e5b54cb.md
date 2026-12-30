@@ -64,8 +64,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 0e50ee9b52c31ebbeb6d3a10e27cf5388fa5319aed320ea8eb145498a14e0a70
 image_processing: long-edge-1600-q82
-note: '一张 1922–1923 年的摄影作品：《睡莲》（Nymphéa）。作者 Eugène Atget（1857–1927），法国摄影师，以系统记录巴黎旧建筑、街道与工艺品著称；此件现藏克利夫兰艺术博物馆（馆藏编号
-  2002.69），以 CC0 开放，源站无详细著录，内容依题名与作者语境推断。
+note: '一张 1922–1923 年的摄影作品：《睡莲》（Nymphéa）。作者 Eugène Atget（1857–1927），法国摄影师，以系统记录巴黎旧建筑、街道与工艺品著称；此件现藏克利夫兰艺术博物馆（馆藏编号 2002.69），以
+  CC0 开放，源站无详细著录，内容依题名与作者语境推断。
 
 
   「睡莲」是花卉题材：Atget 的镜头越过建筑，触及自然细节；其记录式目光自有冷静的物性——他拍花如拍物，不带浪漫滤镜，花朵在镜头下是对象而非抒情媒介。
@@ -77,6 +77,13 @@ note: '一张 1922–1923 年的摄影作品：《睡莲》（Nymphéa）。作�
   看这件作品先分辨它是照片还是速写：Atget 的影像既是文档也是诗，边界模糊；CC0 开放让它成为可自由研究的样本，观看无门槛，正是公共馆藏的意义。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Nymphéa》，作者或署名为Eugène Atget，年代著录为1922–23。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1922 by Eugène Atget, Nymphéa belongs to the visual tradition of transregional contexts and
+  is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with
+  composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1922–23，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Nymphéa (Eugène Atget, 1922) serves as a photographic print example of
+  selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Nymphéa](https://photo20c.chenhua.net/photos/1920s/cle-6e5b54cb-0e50ee9b.jpg)
@@ -88,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Atget 的晚期作品越过建筑，触及花卉与自然细节；「睡莲」这一题名令人联想到莫奈，但 Atget 的影像介乎文档与诗意之间——这正是他后来被现代主义者追认的原因：摄影师用拍档案的方式拍一朵花。
 
 看这件作品先分辨它是照片还是速写：Atget 的影像既是文档也是诗，边界模糊；CC0 开放让它成为可自由研究的样本，观看无门槛，正是公共馆藏的意义。
+
+## English
+
+Created around 1922 by Eugène Atget, Nymphéa belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Nymphéa (Eugène Atget, 1922) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

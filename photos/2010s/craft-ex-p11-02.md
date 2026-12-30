@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-11T22:42:16'
   raw_license: CC BY 2.0
   credit: Vertical lines
-  description: Renovated building at Campo Pequeno 42 in Lisbon. At the time of this posting, the Street View in
-    Google Maps was still showing the building before renovations. Check it out while you can for a jaw-dr
+  description: Renovated building at Campo Pequeno 42 in Lisbon. At the time of this posting, the Street View in Google Maps
+    was still showing the building before renovations. Check it out while you can for a jaw-dr
   date_original: 2014-03-01 16:00
   source_ref: File:Vertical lines (13921845034).jpg
   file_or_record: File:Vertical lines (13921845034).jpg
@@ -76,6 +76,15 @@ note: '一张 2014 年 3 月 1 日拍摄于纽约的几何题材照片，作者�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 63bd140b5b159b94ca6c0e91db18d3d41b55b3444abbf8a798309cb7cfac4d31
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《垂直线》，作者或署名为Bosc d'Anjou from New York, NY, USA，年代著录为2014-03-01 16:00。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Vertical lines (13921845034).jpg (Bosc d'Anjou from New York, NY, USA, c. 2014) is a photographic print work
+  from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2014-03-01 16:00，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Vertical lines (13921845034).jpg (Bosc d'Anjou from New York, NY, USA,
+  2014) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 
@@ -90,3 +99,9 @@ image_sha256: 63bd140b5b159b94ca6c0e91db18d3d41b55b3444abbf8a798309cb7cfac4d31
 纽约的街景提供了最密集的垂直线素材，随手一拍就是透视练习。
 
 看这张照片先找竖线的收敛方向，再对照画面里的水平参照物——先查垂直线，是读这类照片唯一正确的入口。
+
+## English
+
+Vertical lines (13921845034).jpg (Bosc d'Anjou from New York, NY, USA, c. 2014) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Vertical lines (13921845034).jpg (Bosc d'Anjou from New York, NY, USA, 2014) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

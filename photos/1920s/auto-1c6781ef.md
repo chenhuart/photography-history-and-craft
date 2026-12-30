@@ -39,9 +39,9 @@ license_snapshot:
   fetched_at: '2026-11-09T12:11:02'
   raw_license: Public domain
   credit: Arnold Genthe
-  description: Genthe - Royal Street French Quarter New Orleans 1920s - View With Wagon | View of roofs, workers
-    with ladders, street scene with wagon, 1200 block of Royal Street, New Orleans, 1923. | Photo by Arnold Genthe
-    Via Library of Congress website [1] | 1923
+  description: Genthe - Royal Street French Quarter New Orleans 1920s - View With Wagon | View of roofs, workers with ladders,
+    street scene with wagon, 1200 block of Royal Street, New Orleans, 1923. | Photo by Arnold Genthe Via Library of Congress
+    website [1] | 1923
   date_original: '1923'
   source_ref: File:Genthe - Royal Street French Quarter New Orleans 1920s - View With Wagon.jpg
   file_or_record: File:Genthe - Royal Street French Quarter New Orleans 1920s - View With Wagon.jpg
@@ -81,6 +81,16 @@ note: '一张 1923 年的纪实照片：新奥尔良法国区 Royal Street 1200 
   来源为维基共享资源，公有领域。看这张照片先注意马车与梯子的层次：1923 年的法国区还在用马车运输，而屋顶工人正在修缮建筑——新旧交通与建筑的叠合，让这张照片有了城市转型期的时间深度；注意屋顶的天际线，那是法国区的建筑特征。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Genthe - Royal Street French Quarter New Orleans 1920s - View With Wagon》，作者或署名为Arnold
+  Genthe，年代著录为1923。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1923 by Arnold Genthe, Genthe - Royal Street French Quarter New Orleans 1920s - View With
+  Wagon belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected
+  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
+  cataloguing and rights.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1923，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Genthe - Royal Street French Quarter New Orleans 1920s - View With Wagon (Arnold
+  Genthe, 1923) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 ![Genthe - Royal Street French Quarter N](https://photo20c.chenhua.net/photos/1920s/auto-1c6781ef-2562491b.jpg)
@@ -90,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Genthe 是世纪之交旧金山摄影世家，以《旧金山的片段》与南方城市影像著称；1920 年代他拍摄了新奥尔良法国区的街景。这张照片记录了 Royal Street 的日常：屋顶修理工、梯子与马车同框，是汽车时代早期城市改造现场的档案——新旧交通方式在同一条街上共存。
 
 来源为维基共享资源，公有领域。看这张照片先注意马车与梯子的层次：1923 年的法国区还在用马车运输，而屋顶工人正在修缮建筑——新旧交通与建筑的叠合，让这张照片有了城市转型期的时间深度；注意屋顶的天际线，那是法国区的建筑特征。
+
+## English
+
+Created around 1923 by Arnold Genthe, Genthe - Royal Street French Quarter New Orleans 1920s - View With Wagon belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the North America sequence, Genthe - Royal Street French Quarter New Orleans 1920s - View With Wagon (Arnold Genthe, 1923) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

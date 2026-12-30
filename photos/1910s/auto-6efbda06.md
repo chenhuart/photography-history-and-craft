@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T12:09:13'
   raw_license: Public domain
   credit: Agence Rol
-  description: 'Les bombes du zeppelin L-Z brûlé sur l''île de Fanöé [Fanø, Danemark] : [photographie de presse]
-    / [Agence Rol] | Sujet : Guerre mondiale (1914-1918) Bombes Allemagne. Heer -- Matériel Photographie de presse
-    -- 1900-1945 Référence bibliographique : Rol, 44114 Appartient à l’ensemble documentaire : Pho20Rol Couverture
-    : .. février 1915 Langue : français | Bibliothèque nationale de France | 1915 date QS:P571,+1915-00-00T00:00:00Z/9'
+  description: 'Les bombes du zeppelin L-Z brûlé sur l''île de Fanöé [Fanø, Danemark] : [photographie de presse] / [Agence
+    Rol] | Sujet : Guerre mondiale (1914-1918) Bombes Allemagne. Heer -- Matériel Photographie de presse -- 1900-1945 Référence
+    bibliographique : Rol, 44114 Appartient à l’ensemble documentaire : Pho20Rol Couverture : .. février 1915 Langue : français
+    | Bibliothèque nationale de France | 1915 date QS:P571,+1915-00-00T00:00:00Z/9'
   date_original: '1915'
   source_ref: File:Les bombes du zeppelin L-Z brûlé sur l'île de Fanöé (Fanø, Danemark) - btv1b69335166.jpg
   file_or_record: File:Les bombes du zeppelin L-Z brûlé sur l'île de Fanöé (Fanø, Danemark) - btv1b69335166.jpg
@@ -80,6 +80,14 @@ note: '一张 1915 年 2 月的新闻照片：落在丹麦 Fanø 岛上的齐柏
   来源为法国国家图书馆藏 Rol 影像档案（编号 Rol, 44114），公有领域。看这张照片先看炸弹的形制与周围围观的人群：一枚枚巨型航弹摊开在地，说明这不是一次战术行动，而是空战新武器第一次落到中立国土地上的实物证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Les bombes du zeppelin L-Z brûlé sur l》，作者或署名为Agence Rol，年代著录为1915。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Les bombes du zeppelin L-Z brûlé sur l (Agence Rol, c. 1915) is a photographic print work from transregional
+  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1915，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Les bombes du zeppelin L-Z brûlé sur l (Agence Rol, 1915) serves as a
+  photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Les bombes du zeppelin L-Z brûlé sur l](https://photo20c.chenhua.net/photos/1910s/auto-6efbda06-ca6768da.jpg)
@@ -89,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 战事初期，德国齐柏林飞艇开始对英国东海岸发动空袭；1915 年 2 月，一架编号 L-Z 的飞艇在英格兰西北岸被高射火力击中，坠落于丹麦 Fanø 岛海岸，机上炸弹遗落当地——这张照片记录的正是这些炸弹被拾获陈列的场景，是现存少见的飞艇坠落物影像。
 
 来源为法国国家图书馆藏 Rol 影像档案（编号 Rol, 44114），公有领域。看这张照片先看炸弹的形制与周围围观的人群：一枚枚巨型航弹摊开在地，说明这不是一次战术行动，而是空战新武器第一次落到中立国土地上的实物证据。
+
+## English
+
+Les bombes du zeppelin L-Z brûlé sur l (Agence Rol, c. 1915) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Les bombes du zeppelin L-Z brûlé sur l (Agence Rol, 1915) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: Double-decked coach used in transporting Six Companies, Inc., workmen from Boulder City to dam, Capacity
-  150 men - NARA - 293924
+title: Double-decked coach used in transporting Six Companies, Inc., workmen from Boulder City to dam, Capacity 150 men -
+  NARA - 293924
 year: 1930
 date_label: 1930s
 era: 20世纪
@@ -40,16 +40,16 @@ license_snapshot:
   credit: U.S. National Archives and Records Administration
   description: ''
   date_original: 27 July 1933 date QS:P571,+1933-07-27T00:00:00Z/11
-  source_ref: File:Double-decked coach used in transporting Six Companies, Inc., workmen from Boulder City to dam,
-    Capacity 150 men - NARA - 293924.jpg
-  file_or_record: File:Double-decked coach used in transporting Six Companies, Inc., workmen from Boulder City to
-    dam, Capacity 150 men - NARA - 293924.jpg
+  source_ref: File:Double-decked coach used in transporting Six Companies, Inc., workmen from Boulder City to dam, Capacity
+    150 men - NARA - 293924.jpg
+  file_or_record: File:Double-decked coach used in transporting Six Companies, Inc., workmen from Boulder City to dam, Capacity
+    150 men - NARA - 293924.jpg
 evidence:
-  claim: 1930s 《Double-decked coach used in transporting Six Companies, Inc., workmen from Boulder City to dam,
-    Capacity 150 men - NARA - 293924》，维基共享资源文件页著录
+  claim: 1930s 《Double-decked coach used in transporting Six Companies, Inc., workmen from Boulder City to dam, Capacity 150
+    men - NARA - 293924》，维基共享资源文件页著录
   basis: Wikimedia Commons 文件页著录（题名、日期、许可逐项核对）
-  catalog_id: File:Double-decked coach used in transporting Six Companies, Inc., workmen from Boulder City to dam,
-    Capacity 150 men - NARA - 293924.jpg
+  catalog_id: File:Double-decked coach used in transporting Six Companies, Inc., workmen from Boulder City to dam, Capacity
+    150 men - NARA - 293924.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Double-decked_coach_used_in_transporting_Six_Companies%2C_Inc.%2C_workmen_from_Boulder_City_to_dam%2C_Capacity_150_men_-_NARA_-_293924.jpg
   checked_at: '2026-11-16'
   status: 已核对源站著录
@@ -85,6 +85,15 @@ note: '一张 1930 年代的施工纪实照片：双层巴士，用于把 Six Co
   看这张照片先找巴士的容量标识与路线——一张照片里的班车，是万人工程的后勤史；大萧条时期最大工程的运转，靠的就是这类不起眼的记录。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Double-decked coach used in transporting Six Companies, Inc., workmen from Bould》，作者或署名为作者不详（源站未著录），年代著录为1930s。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1930 and attributed to the attributed maker, Double-decked coach used in transporting Six Companies,
+  Inc., workmen from Boulder City to uses photographic print to address selected themes imagery in the visual culture of North
+  America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
+  same region and period.
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1930s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Double-decked coach used in transporting Six Companies, Inc., workmen from Bould
+  (the attributed maker, 1930) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![Double-decked coach used in transporting Six Companies, Inc., workmen from Boulder City to dam, Capacity 150 men - NARA - 293924](https://photo20c.chenhua.net/photos/1930s/auto-7a30fe9c-65026804.jpg)
@@ -96,3 +105,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1930 年代胡佛水坝施工高峰雇佣逾万工人，Six Companies（六公司联合体）是承建商；Boulder City 是专为工程建设的城镇；这张巴士照片因此是工程社会史的档案——大工程的日常，藏在通勤里。
 
 看这张照片先找巴士的容量标识与路线——一张照片里的班车，是万人工程的后勤史；大萧条时期最大工程的运转，靠的就是这类不起眼的记录。
+
+## English
+
+Dated around 1930 and attributed to the attributed maker, Double-decked coach used in transporting Six Companies, Inc., workmen from Boulder City to uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the North America sequence, Double-decked coach used in transporting Six Companies, Inc., workmen from Bould (the attributed maker, 1930) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

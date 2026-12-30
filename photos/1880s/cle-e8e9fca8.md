@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: f14497af7098c68bd41e8f3ddc2fe04e2b33e3184927b5f22bd8e6cb2222d17f
 image_processing: long-edge-1600-q82
-note: '一张约 1880 年代的照片：题名「朱砂山，魔鬼滑坡」（Cinnabar Mountain, Devil Slide），美国西部风景题材，出自地理与地质景观的摄影记录。记录署名弗兰克·杰伊·海恩斯（Frank
-  Jay Haynes，1853–1921），现藏克利夫兰艺术博物馆，编号 1993.217，以 CC0 开放；源站未附著录，画面内容以题名为据。
+note: '一张约 1880 年代的照片：题名「朱砂山，魔鬼滑坡」（Cinnabar Mountain, Devil Slide），美国西部风景题材，出自地理与地质景观的摄影记录。记录署名弗兰克·杰伊·海恩斯（Frank Jay Haynes，1853–1921），现藏克利夫兰艺术博物馆，编号
+  1993.217，以 CC0 开放；源站未附著录，画面内容以题名为据。
 
 
   海恩斯是明尼阿波利斯职业摄影师，1886 年起被北太平洋铁路聘为官方摄影家，一生以落基山与黄石公园的影像著称，他的底片是铁路旅游宣传与地质调查的重要图像库。1880 年代正值美国西部「风景摄影商品化」的顶点：地质奇观被冠以「魔鬼」「地狱门户」之类的营销题名，印成
@@ -75,6 +75,13 @@ note: '一张约 1880 年代的照片：题名「朱砂山，魔鬼滑坡」（C
   看这张照片先找地层的色带与滑坡的擦痕：红色岩层与崩塌痕迹是地质题材的核心；再设想它在 1880 年代的观看方式——立体镜里的「身临其境」，正是这类影像的商品逻辑。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Cinnabar Mountain, Devil Slide》，作者或署名为Frank Jay Haynes，年代著录为1880s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1880 by Frank Jay Haynes, Cinnabar Mountain, Devil Slide belongs to the visual tradition of
+  transregional contexts and is rendered in photographic print. It can be read as a landscape image within regional visual
+  tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1880s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Cinnabar Mountain, Devil Slide (Frank Jay Haynes, 1880) serves as a photographic
+  print example of landscape imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Cinnabar Mountain, Devil Slide](https://photo19c.chenhua.net/photos/1880s/cle-e8e9fca8-f14497af.jpg)
@@ -84,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 海恩斯是明尼阿波利斯职业摄影师，1886 年起被北太平洋铁路聘为官方摄影家，一生以落基山与黄石公园的影像著称，他的底片是铁路旅游宣传与地质调查的重要图像库。1880 年代正值美国西部「风景摄影商品化」的顶点：地质奇观被冠以「魔鬼」「地狱门户」之类的营销题名，印成 stereoview 立体照片贩卖。此帧的题名即带这种时代色彩——山是朱砂色的山，滑坡是「魔鬼」造成的滑坡，命名本身就是一种观光文案。
 
 看这张照片先找地层的色带与滑坡的擦痕：红色岩层与崩塌痕迹是地质题材的核心；再设想它在 1880 年代的观看方式——立体镜里的「身临其境」，正是这类影像的商品逻辑。
+
+## English
+
+Created around 1880 by Frank Jay Haynes, Cinnabar Mountain, Devil Slide belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a landscape image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Cinnabar Mountain, Devil Slide (Frank Jay Haynes, 1880) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

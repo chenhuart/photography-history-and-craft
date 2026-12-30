@@ -39,12 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-09T10:00:24'
   raw_license: CC0
   credit: Rijksmuseum
-  description: 'Gezicht op de Taj Mahal in Agra Agra-Taj-Mahal front view (titel op object), RP-F-F02432 | Identificatie
-    Titel(s): Gezicht op de Taj Mahal in Agra. Agra-Taj-Mahal front view (titel op object) Objecttype: foto Objectnummer:
-    RP-F-F02432 Vervaardiging Vervaardiger: fotograaf: anoniem Plaats vervaardiging: onbekend Datering: 1850 - 1900
-    Fysieke kenmerken: albuminedruk Materiaal: papier karton Techniek: albuminedruk Afmetingen: foto: h 221 mm ×
-    b 284 mm, blad: h 237 mm × b 318 mm Onderwerp Wat: palace Waar: Taj Mahal Verwerving en rechten Verwerving:
-    overdracht van beheer 1994 Copyright: Publiek do'
+  description: 'Gezicht op de Taj Mahal in Agra Agra-Taj-Mahal front view (titel op object), RP-F-F02432 | Identificatie Titel(s):
+    Gezicht op de Taj Mahal in Agra. Agra-Taj-Mahal front view (titel op object) Objecttype: foto Objectnummer: RP-F-F02432
+    Vervaardiging Vervaardiger: fotograaf: anoniem Plaats vervaardiging: onbekend Datering: 1850 - 1900 Fysieke kenmerken:
+    albuminedruk Materiaal: papier karton Techniek: albuminedruk Afmetingen: foto: h 221 mm × b 284 mm, blad: h 237 mm × b
+    318 mm Onderwerp Wat: palace Waar: Taj Mahal Verwerving en rechten Verwerving: overdracht van beheer 1994 Copyright: Publiek
+    do'
   date_original: '1850'
   source_ref: File:Gezicht op de Taj Mahal in Agra Agra-Taj-Mahal front view (titel op object), RP-F-F02432.jpg
   file_or_record: File:Gezicht op de Taj Mahal in Agra Agra-Taj-Mahal front view (titel op object), RP-F-F02432.jpg
@@ -85,6 +85,14 @@ note: '一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名
   看这张照片先找建筑与花园的中轴线：对称是这张照片的全部语言——泰姬陵被拍成「完美对称」的图腾，而这种拍法本身，就是它被纳入全球图像史的方式；19 世纪的每张正面照，都在为这个图腾添一块砖。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Gezicht op de Taj Mahal in Agra Agra-Taj-Mahal front view》，作者或署名为Rijksmuseum，年代著录为1850。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1850 and attributed to Rijksmuseum, Gezicht op de Taj Mahal in Agra Agra-Taj-Mahal front view
+  uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional
+  visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1850，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Gezicht op de Taj Mahal in Agra Agra-Taj-Mahal front view (Rijksmuseum, 1850) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Gezicht op de Taj Mahal in Agra Agra-T](https://photo19c.chenhua.net/photos/1850s/auto-e2f8e86c-9317440d.jpg)
@@ -94,3 +102,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 正面照是泰姬陵影像里最标准的一张：白色大理石、中央穹顶、四座尖塔、对称的花园与水道——19 世纪中后期，这是游客必拍的角度，也是欧洲印刷品上「泰姬陵」的默认形象。荷兰国家博物馆的这批照片属于英属印度时期档案，作者佚名；它们的价值在于证明：这个形象在 1850–1900 年间已经定型。
 
 看这张照片先找建筑与花园的中轴线：对称是这张照片的全部语言——泰姬陵被拍成「完美对称」的图腾，而这种拍法本身，就是它被纳入全球图像史的方式；19 世纪的每张正面照，都在为这个图腾添一块砖。
+
+## English
+
+Dated around 1850 and attributed to Rijksmuseum, Gezicht op de Taj Mahal in Agra Agra-Taj-Mahal front view uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the South Asia sequence, Gezicht op de Taj Mahal in Agra Agra-Taj-Mahal front view (Rijksmuseum, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

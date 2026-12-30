@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-12-11T22:42:16'
   raw_license: CC BY 3.0
   credit: Imported from 500px ( archived version ) by the Archive Team . ( detail page )
-  description: '500px provided description: Check out my gallery at www.pixael.com/en/pictures if you want to see
-    more pictures. You can follow me on www.facebook.com/giuseppemilophoto twitter.com/pixael_com instagra'
+  description: '500px provided description: Check out my gallery at www.pixael.com/en/pictures if you want to see more pictures.
+    You can follow me on www.facebook.com/giuseppemilophoto twitter.com/pixael_com instagra'
   date_original: 25 November 2017, 18:28:46 (UTC)
   source_ref: File:Pedestrian Crossing New York Black And White Street Photography (239013123).jpeg
   file_or_record: File:Pedestrian Crossing New York Black And White Street Photography (239013123).jpeg
@@ -68,6 +68,14 @@ note: '一张 2017 年 11 月 25 日由 Giuseppe Milo 拍摄的纽约斑马线�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 58a4816b9c0a2c6a61b810f81d79b65943207c482a0f0124a35e82291daa64ec
+description_zh: 本页是一件收录于北美图像序列的摄影文献《纽约斑马线》，作者或署名为Giuseppe Milo，年代著录为25 November 2017, 18:28:46 (UTC)。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Pedestrian Crossing New York Black And White Street Photography (239013123).jpeg by Giuseppe Milo (c. 2017)
+  is a photography work in the regional visual tradition tradition of North America. The image opens a selected themes theme:
+  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为25 November 2017, 18:28:46 (UTC)，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Pedestrian Crossing New York Black And White Street Photography (239013123).jpeg
+  (Giuseppe Milo, 2017) serves as a photography example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 
@@ -76,3 +84,9 @@ image_sha256: 58a4816b9c0a2c6a61b810f81d79b65943207c482a0f0124a35e82291daa64ec
 一张 2017 年 11 月 25 日由 Giuseppe Milo 拍摄的纽约斑马线黑白街拍照片：记录来源维基共享资源，授权 CC BY 3.0。画面呈现纽约斑马线上的黑白街拍：构图先定、等人入位——决定性瞬间的老配方；黑白处理让画面回到形状与影调：伞、影子与行人的擦肩，关系在错身的半秒里发生，纽约的斑马线是街头摄影的「剧场」，每个人都是临时演员。街头时机练习：斑马线上的伞、影子与行人擦肩——关系在错身的半秒；街头摄影的核心是预判：在关系发生之前站好位，等它走进框里——好的街拍是「守株待兔」，兔子是关系。
 
 街头照片先找决定性的半秒：伞张开的一瞬、两人擦肩的一瞬——早一秒晚一秒，关系就不成立；再看黑白——去掉颜色后，形状与影调就是全部语言。黑白处理让纽约斑马线的「线条感」更突出：斑马线的白、影子的黑、行人的灰，画面本身就是一幅几何构成。
+
+## English
+
+Pedestrian Crossing New York Black And White Street Photography (239013123).jpeg by Giuseppe Milo (c. 2017) is a photography work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the North America sequence, Pedestrian Crossing New York Black And White Street Photography (239013123).jpeg (Giuseppe Milo, 2017) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -39,11 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T10:14:44'
   raw_license: Public domain
   credit: Sven Gustaf Hellström
-  description: '056 glass plate photograph by Sven Gustaf Hellström | Sven Gustaf Hellström (kamerans ägare) och
-    hans fästmö Märta Bergvall. De var vänner till Doris Pettersson och hennes fästman Gustaf Lindahl och pingsten
-    1917 bjudna till Doris föräldrars sommarträdgård Villa Viking på Linnégatan 141 i Nya Bellevue i Malmö, där
-    bilden är tagen. Fotografiet är en glasplåt i format 9 x 12 cm. Samtida påskrift på papperskopia: "117. Annandag
-    pingst 28 maj 1917." | Håkan Skogsjö | 1917-05-28'
+  description: '056 glass plate photograph by Sven Gustaf Hellström | Sven Gustaf Hellström (kamerans ägare) och hans fästmö
+    Märta Bergvall. De var vänner till Doris Pettersson och hennes fästman Gustaf Lindahl och pingsten 1917 bjudna till Doris
+    föräldrars sommarträdgård Villa Viking på Linnégatan 141 i Nya Bellevue i Malmö, där bilden är tagen. Fotografiet är en
+    glasplåt i format 9 x 12 cm. Samtida påskrift på papperskopia: "117. Annandag pingst 28 maj 1917." | Håkan Skogsjö | 1917-05-28'
   date_original: '1917'
   source_ref: File:056 glass plate photograph by Sven Gustaf Hellström.jpg
   file_or_record: File:056 glass plate photograph by Sven Gustaf Hellström.jpg
@@ -74,8 +73,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: cf1b8cdc2133fa46521fcd88185be51836376b77583de2831371cc193d9071fc
 image_processing: long-edge-1600-q82
-note: '一张 1917 年 5 月 28 日的玻璃底片照片：摄影师 Sven Gustaf Hellström 与其未婚妻 Märta Bergvall 在马尔默 Villa Viking 花园中。记录出自 Hellström
-  的玻璃底片收藏，9×12 厘米，经维基共享资源开放，公有领域；源站著录：两人是 Doris Pettersson 夫妇及其未婚夫 Gustaf Lindahl 的朋友，五旬节期间受邀到花园聚会。
+note: '一张 1917 年 5 月 28 日的玻璃底片照片：摄影师 Sven Gustaf Hellström 与其未婚妻 Märta Bergvall 在马尔默 Villa Viking 花园中。记录出自 Hellström 的玻璃底片收藏，9×12
+  厘米，经维基共享资源开放，公有领域；源站著录：两人是 Doris Pettersson 夫妇及其未婚夫 Gustaf Lindahl 的朋友，五旬节期间受邀到花园聚会。
 
 
   这批底片由 Hellström 本人拥有并保存，记录了他与未婚妻参加朋友聚会的场景——玻璃干板时代，摄影师本人也是家庭影像的消费者；同一批照片里既有被拍的客人，也有自拍留念的摄影师，两种身份在同一场合重叠：相机在谁手里，谁就掌握叙事权。
@@ -84,6 +83,14 @@ note: '一张 1917 年 5 月 28 日的玻璃底片照片：摄影师 Sven Gustaf
   来源为维基共享资源，公有领域。看这张照片先注意 9×12 厘米小幅面的构图：小底片意味着近距拍摄与浅景深，人物的面部成为画面中心——这种『小底片的大脸』是那个年代私人照片的典型亲密感；注意未婚妻的姿态与表情，那是被拍摄者的自然状态。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《056 glass plate photograph by Sven Gustaf Hellström》，作者或署名为Sven Gustaf Hellström，年代著录为1917。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: '056 glass plate photograph by Sven Gustaf Hellström by Sven Gustaf Hellström (c. 1917) is a photographic
+  print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme:
+  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1917，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, 056 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström,
+  1917) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![056 glass plate photograph by Sven Gus](https://photo20c.chenhua.net/photos/1910s/auto-e3314aa9-cf1b8cdc.jpg)
@@ -93,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这批底片由 Hellström 本人拥有并保存，记录了他与未婚妻参加朋友聚会的场景——玻璃干板时代，摄影师本人也是家庭影像的消费者；同一批照片里既有被拍的客人，也有自拍留念的摄影师，两种身份在同一场合重叠：相机在谁手里，谁就掌握叙事权。
 
 来源为维基共享资源，公有领域。看这张照片先注意 9×12 厘米小幅面的构图：小底片意味着近距拍摄与浅景深，人物的面部成为画面中心——这种『小底片的大脸』是那个年代私人照片的典型亲密感；注意未婚妻的姿态与表情，那是被拍摄者的自然状态。
+
+## English
+
+056 glass plate photograph by Sven Gustaf Hellström by Sven Gustaf Hellström (c. 1917) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, 056 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström, 1917) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

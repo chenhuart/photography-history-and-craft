@@ -76,6 +76,13 @@ note: '一张约 1878 至 1880 年的蛋白印相照片，题名《Cabulese》�
   看这张照片先别急于找「情节」——源站没有提供画面说明——不妨先注意蛋白印相特有的柔和影调与纸纹质感，再把题名当作坐标：这是 1870 年代末南亚影像档案里的一格。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Cabulese》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1878 and attributed to John Burke, Cabulese uses albumen print to address selected themes imagery
+  in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition
+  and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1878–80，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Cabulese (John Burke, 1878) serves as a albumen print example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Cabulese](https://photo19c.chenhua.net/photos/1870s/cle-afed50bc-d9753119.jpg)
@@ -87,3 +94,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 照片记录于 1878 至 1880 年：第二次英阿战争之后，英国在印度的影像记录大量流入博物馆收藏，Burke 这批随军照片即其代表之一。CC0 意味着这张照片可被自由复制与再利用。
 
 看这张照片先别急于找「情节」——源站没有提供画面说明——不妨先注意蛋白印相特有的柔和影调与纸纹质感，再把题名当作坐标：这是 1870 年代末南亚影像档案里的一格。
+
+## English
+
+Dated around 1878 and attributed to John Burke, Cabulese uses albumen print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Cabulese (John Burke, 1878) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

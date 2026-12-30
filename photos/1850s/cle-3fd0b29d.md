@@ -76,6 +76,16 @@ note: '一张 1851–52 年的照片，源站题名「General View of Monuments 
   看这张照片先找凿山神庙的立面与摄影帐篷的对比：神庙凿于山，相机架于沙——1851 年的阿布辛贝，人类的两种「刻痕」同时出现，这张照片是摄影术进入尼罗河上游的见证；帐篷入镜，等于给「观看」本身拍了一张照片。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《General View of Monuments Carved into Bedrock with Photographer's Dahabieh. Abu 》，作者或署名为Félix
+  Teynard，年代著录为1851–1852。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'General View of Monuments Carved into Bedrock with Photographer''s Dahabieh. Abu Simbel by Félix Teynard
+  (c. 1851) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens
+  a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source
+  record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1851–1852，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, General View of Monuments Carved into Bedrock with Photographer's Dahabieh.
+  Abu  (Félix Teynard, 1851) serves as a photographic print example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 ![General View of Monuments Carved into Bedrock with Photographer's Daha](https://photo19c.chenhua.net/photos/1850s/cle-3fd0b29d-9ca40222.jpg)
@@ -85,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 阿布辛贝是拉美西斯二世凿山而建的岩窟神庙，1850 年代尚在欧洲视野的边缘；Teynard 在 1851–52 年的埃及—努比亚拍摄中记录了它，照片里还出现了摄影帐篷（Dahabieh）——摄影队伍本身入镜，等于给「观看」拍了照。这类「摄影师在场」的照片在早期travel摄影中很典型：设备、帐篷、骆驼都是风景的一部分。照片为纪实照片类别，具体印相工艺源站未著录。
 
 看这张照片先找凿山神庙的立面与摄影帐篷的对比：神庙凿于山，相机架于沙——1851 年的阿布辛贝，人类的两种「刻痕」同时出现，这张照片是摄影术进入尼罗河上游的见证；帐篷入镜，等于给「观看」本身拍了一张照片。
+
+## English
+
+General View of Monuments Carved into Bedrock with Photographer's Dahabieh. Abu Simbel by Félix Teynard (c. 1851) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, General View of Monuments Carved into Bedrock with Photographer's Dahabieh. Abu  (Félix Teynard, 1851) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

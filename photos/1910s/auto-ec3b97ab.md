@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T09:34:02'
   raw_license: Public domain
   credit: 'Titanic_in_Southampton.jpg : unknown derivative work: César'
-  description: 'Titanic in Southampton (cropped) | Titanic at the docks of Southampton. | This file was derived
-    from: Titanic in Southampton.jpg : | 1912-04-10'
+  description: 'Titanic in Southampton (cropped) | Titanic at the docks of Southampton. | This file was derived from: Titanic
+    in Southampton.jpg : | 1912-04-10'
   date_original: '1912'
   source_ref: File:Titanic in Southampton (cropped).jpg
   file_or_record: File:Titanic in Southampton (cropped).jpg
@@ -78,6 +78,13 @@ note: '一张 1912 年 4 月 10 日的纪实照片：南安普敦码头边的泰
   来源为维基共享资源，公有领域。看这张照片先注意裁切边缘：船体与画框的关系被重新安排，原图中码头与人群的上下文被削弱——裁切改变的不只是画面，还有观看的焦点与叙事的指向；对比原始宽幅版，体会裁切如何把一艘船变成孤立的主体。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Titanic in Southampton (cropped)》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Titanic in Southampton (cropped) (the attributed maker, c. 1912) is a photographic print work from Europe,
+  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
+  picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Titanic in Southampton (cropped) (the attributed maker, 1912) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Titanic in Southampton (cropped)](https://photo20c.chenhua.net/photos/1910s/auto-ec3b97ab-1e90287d.jpg)
@@ -87,3 +94,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 裁切版的存在说明原始影像在流传中被反复编辑——为适应版面、构图或主题，图像的边缘被不断收拢。这张泰坦尼克号的裁切照片把视线集中于船体本身，码头环境的细节被部分移除，是一种典型的图像再利用：每次裁切都是对原图叙事的一次重写。
 
 来源为维基共享资源，公有领域。看这张照片先注意裁切边缘：船体与画框的关系被重新安排，原图中码头与人群的上下文被削弱——裁切改变的不只是画面，还有观看的焦点与叙事的指向；对比原始宽幅版，体会裁切如何把一艘船变成孤立的主体。
+
+## English
+
+Titanic in Southampton (cropped) (the attributed maker, c. 1912) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Titanic in Southampton (cropped) (the attributed maker, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -78,6 +78,14 @@ note: '一张约 1900 年的纪实照片：蒸汽机车「Burrawa」号。记录
   1900 年前后，澳大利亚铁路网仍在扩张，本地制造厂承担机车供应；这张照片经 Flickr 上的 Powerhouse Museum 相册流出，公有领域开放。看这张照片先数动轮：动轮数量与排布决定机车的速度与牵引力分配；再找烟囱与汽包——蒸汽机车的标志性轮廓都在画面上半部。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《F a steam locomotive, 'Burrawa'》，作者或署名为Clyde works in Granville, NSW，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1900 and attributed to Clyde works in Granville, NSW, F a steam locomotive, 'Burrawa' uses photographic
+  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, F a steam locomotive, 'Burrawa' (Clyde works in Granville, NSW, 1900)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![F a steam locomotive, 'Burrawa'](https://photo20c.chenhua.net/photos/1900s/auto-d3ffdadb-6ab638a8.jpg)
@@ -87,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Clyde Works 是新南威尔士历史悠久的机车车辆制造厂，这张照片记录的「Burrawa」号正是该厂出品的蒸汽机车。世纪之交正是蒸汽机车的成熟期：机车的名字常取自地方、部族或吉祥词，「Burrawa」即一例。看这张照片先找机车侧面的铭牌与名字——机车的身份就刻在车身上；再看车轮、连杆与锅炉的构造——那是蒸汽动力时代铁路机器的标准组成。
 
 1900 年前后，澳大利亚铁路网仍在扩张，本地制造厂承担机车供应；这张照片经 Flickr 上的 Powerhouse Museum 相册流出，公有领域开放。看这张照片先数动轮：动轮数量与排布决定机车的速度与牵引力分配；再找烟囱与汽包——蒸汽机车的标志性轮廓都在画面上半部。
+
+## English
+
+Dated around 1900 and attributed to Clyde works in Granville, NSW, F a steam locomotive, 'Burrawa' uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, F a steam locomotive, 'Burrawa' (Clyde works in Granville, NSW, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

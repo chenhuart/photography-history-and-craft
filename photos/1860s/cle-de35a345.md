@@ -74,6 +74,15 @@ note: '一张 1865 至 1868 年间拍摄、1869 至 1870 年间刊行的摄影�
   看这张照片先数柱子：柱距、柱头形制与拱的叠涩方式，是读一座建筑年代与风格的基本功；再看光影——柱廊的纵深靠明暗拉开，这是照片比图纸更能保存的部分。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Colonnades of Pirthi Raj, Delhi》，作者或署名为Louis-Théophile Marie Rousselet，年代著录为1865–68,
+  published 1869–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Colonnades of Pirthi Raj, Delhi (Louis-Théophile Marie Rousselet, c. 1865) is a photographic print work from
+  South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1865–68, published 1869–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Colonnades of Pirthi Raj, Delhi (Louis-Théophile Marie Rousselet, 1865) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Colonnades of Pirthi Raj, Delhi](https://photo19c.chenhua.net/photos/1860s/cle-de35a345-06693677.jpg)
@@ -83,3 +92,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录只给出题名，画面细节待核。德里是莫卧儿帝国的旧都，普里特维·拉杰的柱廊属于德里的伊斯兰建筑遗存——柱廊是这类建筑最常见的元素：一排柱子撑起拱券，既是结构也是立面节奏。1860 年代的摄影师把德里的古迹当作「东方帝国遗迹」来拍，这类影像多收入旅行图集，供欧洲读者想象一座曾经的首都；照片里的柱廊，是帝国留下的少数「还能看见」的部分。
 
 看这张照片先数柱子：柱距、柱头形制与拱的叠涩方式，是读一座建筑年代与风格的基本功；再看光影——柱廊的纵深靠明暗拉开，这是照片比图纸更能保存的部分。
+
+## English
+
+Colonnades of Pirthi Raj, Delhi (Louis-Théophile Marie Rousselet, c. 1865) is a photographic print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the South Asia sequence, Colonnades of Pirthi Raj, Delhi (Louis-Théophile Marie Rousselet, 1865) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 171c4ae7b3474953229f8a21461bb00f9237e3a6c5c7be927d071cdbe8586b08
 image_processing: long-edge-1600-q82
-note: '一张约 1854 年的照片：题名「索菲喷泉，君士坦丁堡」（Fountaine de la Sophie, Constantinople），画面主体是伊斯坦布尔的一座喷泉。记录署名欧内斯特·德·卡兰扎（Ernest
-  de Caranza，1837–1863），法国摄影师，现藏克利夫兰艺术博物馆，编号 2001.148，CC0 开放。
+note: '一张约 1854 年的照片：题名「索菲喷泉，君士坦丁堡」（Fountaine de la Sophie, Constantinople），画面主体是伊斯坦布尔的一座喷泉。记录署名欧内斯特·德·卡兰扎（Ernest de Caranza，1837–1863），法国摄影师，现藏克利夫兰艺术博物馆，编号
+  2001.148，CC0 开放。
 
 
   1850 年代的君士坦丁堡是欧洲旅行者必经之地：克里米亚战争（1853–56）就在邻境进行，使这座城市对西方读者格外醒目。「东方」题材——喷泉、宣礼塔、市场——构成早期旅行摄影的主流货架，摄影师按游客的期待配货，游客按自己的想象验收。卡兰扎去世时年仅二十六岁，留下的作品因此弥足珍贵。湿版时代户外曝光需要数秒，画面里静止的人与流动的人都有记录价值。
@@ -74,6 +74,15 @@ note: '一张约 1854 年的照片：题名「索菲喷泉，君士坦丁堡」�
   看这张照片先找喷泉的拱与水的轨迹：建筑几何与水的无序在一帧里共存，这是喷泉题材永远的看点；再看远景——1854 年的城市天际线里有什么。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Fountaine de la Sophie, Constantinople》，作者或署名为Ernest de Caranza，年代著录为c. 1854。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Fountaine de la Sophie, Constantinople (Ernest de Caranza, c. 1854) is a photographic print work from West
+  Asia and North Africa, placed within regional visual tradition and centred on the theme of selected themes. Look first at
+  the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为c. 1854，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the West Asia and North Africa sequence, Fountaine de la Sophie, Constantinople (Ernest de Caranza, 1854)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Fountaine de la Sophie, Constantinople](https://photo19c.chenhua.net/photos/1850s/cle-77dcb5ad-171c4ae7.jpg)
@@ -83,3 +92,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1850 年代的君士坦丁堡是欧洲旅行者必经之地：克里米亚战争（1853–56）就在邻境进行，使这座城市对西方读者格外醒目。「东方」题材——喷泉、宣礼塔、市场——构成早期旅行摄影的主流货架，摄影师按游客的期待配货，游客按自己的想象验收。卡兰扎去世时年仅二十六岁，留下的作品因此弥足珍贵。湿版时代户外曝光需要数秒，画面里静止的人与流动的人都有记录价值。
 
 看这张照片先找喷泉的拱与水的轨迹：建筑几何与水的无序在一帧里共存，这是喷泉题材永远的看点；再看远景——1854 年的城市天际线里有什么。
+
+## English
+
+Fountaine de la Sophie, Constantinople (Ernest de Caranza, c. 1854) is a photographic print work from West Asia and North Africa, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the West Asia and North Africa sequence, Fountaine de la Sophie, Constantinople (Ernest de Caranza, 1854) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

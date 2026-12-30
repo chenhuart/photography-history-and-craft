@@ -71,6 +71,14 @@ note: '一张 2020 年 1 月 23 日中午拍摄的布光设置照片：三点布
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: e6a3a107b9e218bc783ae40ec5e446499437b60cf60637b5414c319a07ed0598
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《三点布光设置（背面视角）》，作者或署名为SweetCanadianMullet，年代著录为2020-01-23 12:43:52。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2020 by SweetCanadianMullet, Three point lighting back.jpg belongs to the visual tradition
+  of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2020-01-23 12:43:52，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Three point lighting back.jpg (SweetCanadianMullet, 2020) serves as a
+  photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 
@@ -85,3 +93,9 @@ image_sha256: e6a3a107b9e218bc783ae40ec5e446499437b60cf60637b5414c319a07ed0598
 背面视角下三盏灯围成三角的布局完整可见——灯位关系从这个角度最清楚，三角结构的几何被直接记录在案。
 
 三灯三角的几何在背面视角下最完整——灯位关系是布光的骨架，看懂三角就看懂了人像布光的起点。
+
+## English
+
+Created around 2020 by SweetCanadianMullet, Three point lighting back.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Three point lighting back.jpg (SweetCanadianMullet, 2020) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

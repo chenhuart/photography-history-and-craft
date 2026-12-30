@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 97e651357c07978ed7d096362d13ace3b6470612048fc72e26ff3ddfa8be5b2d
 image_processing: long-edge-1600-q82
-note: '一张 1878–80 年间的蛋白印相照片：「Khyber Side of Sarkai Hill」——萨尔凯山的开伯尔一侧。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号
-  2024.6.i，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
+note: '一张 1878–80 年间的蛋白印相照片：「Khyber Side of Sarkai Hill」——萨尔凯山的开伯尔一侧。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号 2024.6.i，CC0
+  1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 
 
   这批照片多为 1878–80 年间英属印度军队在西北 frontier 的行军记录：开伯尔山口是兴都库什山系最著名的一条隘道，历来是南亚与中亚之间用兵与通商的走廊；萨尔凯山位于山口一带，「开伯尔一侧」说明照片拍的是山体的这一坡面——同一座山，从哪一侧拍，决定了画面里路的方向与村落的可见性。蛋白印相是当时照片复制的主流工艺，画面呈温润的银褐色调。Burke
@@ -75,6 +75,13 @@ note: '一张 1878–80 年间的蛋白印相照片：「Khyber Side of Sarkai H
   看这张照片先读坡面：山体的植被、岩层与山径如何分布——坡面影像的看点是「可通行性」：哪一段可以走人马、哪一段只剩岩壁；再看山径上有没有人的痕迹，那是画面里唯一的活动线索。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Khyber Side of Sarkai Hill》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Khyber Side of Sarkai Hill (John Burke, c. 1878) is a albumen print work from transregional contexts, placed
+  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
+  and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1878–80，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Khyber Side of Sarkai Hill (John Burke, 1878) serves as a albumen print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Khyber Side of Sarkai Hill](https://photo19c.chenhua.net/photos/1870s/cle-5bdbb494-97e65135.jpg)
@@ -84,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这批照片多为 1878–80 年间英属印度军队在西北 frontier 的行军记录：开伯尔山口是兴都库什山系最著名的一条隘道，历来是南亚与中亚之间用兵与通商的走廊；萨尔凯山位于山口一带，「开伯尔一侧」说明照片拍的是山体的这一坡面——同一座山，从哪一侧拍，决定了画面里路的方向与村落的可见性。蛋白印相是当时照片复制的主流工艺，画面呈温润的银褐色调。Burke 的署名说明这批照片多与随军摄影团队相关，具体拍摄者身份以馆藏著录为准。
 
 看这张照片先读坡面：山体的植被、岩层与山径如何分布——坡面影像的看点是「可通行性」：哪一段可以走人马、哪一段只剩岩壁；再看山径上有没有人的痕迹，那是画面里唯一的活动线索。
+
+## English
+
+Khyber Side of Sarkai Hill (John Burke, c. 1878) is a albumen print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Khyber Side of Sarkai Hill (John Burke, 1878) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

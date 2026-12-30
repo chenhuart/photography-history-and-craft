@@ -72,6 +72,13 @@ note: '一张 1886 年的照片「The Village of Horning」：霍宁（Horning�
   Emerson 的标志性语言，村庄的日常被拍成了「如画」的风景；他镜头里的村落，是劳动与居住的地方，不是景点。镜头里的村落是劳动与居住的地方，不是景点——自然主义摄影的乡村观由此立起。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《The Village of Horning》，作者或署名为Peter Henry Emerson，年代著录为1886。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: The Village of Horning (Peter Henry Emerson, c. 1886) is a photographic print work from transregional contexts,
+  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
+  picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1886，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, The Village of Horning (Peter Henry Emerson, 1886) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![The Village of Horning](https://photo19c.chenhua.net/photos/1880s/cle-3910ea2e-0f7e51b1.jpg)
@@ -79,3 +86,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张 1886 年的照片「The Village of Horning」：霍宁（Horning）村的乡村景观。记录署名 Peter Henry Emerson（1856–1936），英裔美国摄影家，1880 年代「自然主义摄影」运动的核心人物；现藏克利夫兰艺术博物馆（编号 2019.99），CC0 开放。
 
 1880 年代的英国乡村正处于艺术与摄影的交汇点：罗斯金式的自然观与绘画主义摄影都主张「如实观看」，Emerson 更以《摄影的自然主义》主张摄影师应像画家观察自然那样取舍焦点与景深——这幅村庄影像正是他在诺里奇乡村拍摄时期的实践，把「乡村」从风景明信片变回真实的生活场所。看这张照片先看焦点落在哪一层：前景清晰、远景柔化的处理是 Emerson 的标志性语言，村庄的日常被拍成了「如画」的风景；他镜头里的村落，是劳动与居住的地方，不是景点。镜头里的村落是劳动与居住的地方，不是景点——自然主义摄影的乡村观由此立起。
+
+## English
+
+The Village of Horning (Peter Henry Emerson, c. 1886) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, The Village of Horning (Peter Henry Emerson, 1886) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

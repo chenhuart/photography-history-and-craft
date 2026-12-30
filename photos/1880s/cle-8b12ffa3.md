@@ -71,6 +71,14 @@ note: '一张约 1882 至 1887 年间的多帧拼页相片：雷瓦（Rewa）的
   兰基肖尔·辛格与同页底部的 Mowhri Rahman Alli Khan 家庭，是 Deen Dayal 在雷瓦土邦拍摄的两组订单拼在一帧上的实例——印度教姓名与穆斯林姓名的家庭并置，一册之中可见土邦城镇的社群构成；单帧与家庭帧同页，也提示两位顾客可能分属不同社群或不同阶层的委托。看这张照片先看人物的服饰与头饰：名字与身份的对应只能在影像细节里核实，这类拼页的价值恰在于它保留了不同社群同框的瞬间——一页纸上是一个小镇的社会结构。一页纸上是一个小镇的社会结构——拼页的价值恰在社群同框。名字与身份的对应只能在影像细节里核实——拼页因此更珍贵。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Ramkishore Singh, Rewa (recto, top)》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Ramkishore Singh, Rewa (recto, top) (Raja Deen Dayal, c. 1882) is a photographic print work from transregional
+  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Ramkishore Singh, Rewa (recto, top) (Raja Deen Dayal, 1882) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Ramkishore Singh, Rewa (recto, top)](https://photo19c.chenhua.net/photos/1880s/cle-8b12ffa3-fb458557.jpg)
@@ -78,3 +86,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张约 1882 至 1887 年间的多帧拼页相片：雷瓦（Rewa）的兰基肖尔·辛格（Ramkishore Singh），位于相片正面上部。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.2.1），CC0 开放。
 
 兰基肖尔·辛格与同页底部的 Mowhri Rahman Alli Khan 家庭，是 Deen Dayal 在雷瓦土邦拍摄的两组订单拼在一帧上的实例——印度教姓名与穆斯林姓名的家庭并置，一册之中可见土邦城镇的社群构成；单帧与家庭帧同页，也提示两位顾客可能分属不同社群或不同阶层的委托。看这张照片先看人物的服饰与头饰：名字与身份的对应只能在影像细节里核实，这类拼页的价值恰在于它保留了不同社群同框的瞬间——一页纸上是一个小镇的社会结构。一页纸上是一个小镇的社会结构——拼页的价值恰在社群同框。名字与身份的对应只能在影像细节里核实——拼页因此更珍贵。
+
+## English
+
+Ramkishore Singh, Rewa (recto, top) (Raja Deen Dayal, c. 1882) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Ramkishore Singh, Rewa (recto, top) (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

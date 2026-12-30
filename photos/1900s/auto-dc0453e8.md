@@ -39,12 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-09T07:21:32'
   raw_license: CC0
   credit: Rijksmuseum
-  description: 'Chinese schepen (tongkans) in haven van Singapore, RP-F-F01149-FY | Identificatie Titel(s): Chinese
-    schepen (tongkans) in haven van Singapore Objecttype: foto albumblad Objectnummer: RP-F-F01149-FY Omschrijving:
-    Onderdeel van Reisalbum met foto''s van bedrijvigheid en bezienswaardigheden op Sumatra en Java en van de reis
-    naar en van Nederlands-Indië. Vervaardiging Vervaardiger: fotograaf: anoniem Plaats vervaardiging: Singapore
-    Datering: in of na 1908 - ca. 1920 Fysieke kenmerken: ontwikkelgelatinezilverdruk Materiaal: papier fotopapier
-    Techniek: ontwikkelgelatinezilverdruk Afmetingen: foto: h '
+  description: 'Chinese schepen (tongkans) in haven van Singapore, RP-F-F01149-FY | Identificatie Titel(s): Chinese schepen
+    (tongkans) in haven van Singapore Objecttype: foto albumblad Objectnummer: RP-F-F01149-FY Omschrijving: Onderdeel van
+    Reisalbum met foto''s van bedrijvigheid en bezienswaardigheden op Sumatra en Java en van de reis naar en van Nederlands-Indië.
+    Vervaardiging Vervaardiger: fotograaf: anoniem Plaats vervaardiging: Singapore Datering: in of na 1908 - ca. 1920 Fysieke
+    kenmerken: ontwikkelgelatinezilverdruk Materiaal: papier fotopapier Techniek: ontwikkelgelatinezilverdruk Afmetingen:
+    foto: h '
   date_original: '1908'
   source_ref: File:Chinese schepen (tongkans) in haven van Singapore, RP-F-F01149-FY.jpg
   file_or_record: File:Chinese schepen (tongkans) in haven van Singapore, RP-F-F01149-FY.jpg
@@ -75,8 +75,7 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 59e5826548a6e2c47cfc7642703ab35a0b62513c6f7542b1dbec0b918ecae1ae
 image_processing: long-edge-1600-q82
-note: '一张 1908 年的纪实照片：新加坡港的中国帆船（tongkan，舢板/中式帆船）。记录署名荷兰国立博物馆（Rijksmuseum），来源维基共享资源，CC0 1.0 开放；源站著录注明这是一张相册页照片（foto
-  albumblad），出自一本记录苏门答腊与爪哇风物以及往返荷属东印度航行见闻的旅行相册，拍摄者为匿名摄影师。
+note: '一张 1908 年的纪实照片：新加坡港的中国帆船（tongkan，舢板/中式帆船）。记录署名荷兰国立博物馆（Rijksmuseum），来源维基共享资源，CC0 1.0 开放；源站著录注明这是一张相册页照片（foto albumblad），出自一本记录苏门答腊与爪哇风物以及往返荷属东印度航行见闻的旅行相册，拍摄者为匿名摄影师。
 
 
   中式帆船是东南亚海域的传统船型：桁帆船帆、尖底船身，在港口与岛屿间承运货物与乘客。1908 年的新加坡是海峡殖民地的核心港口，华人商船往来频繁；这本旅行相册以照片记录苏门答腊与爪哇的商业与景观，新加坡港的中国帆船正是其中一环。看这张照片先找船帆与船体：中式帆的形制与西式纵帆不同；再看港口的密度——多艘帆船与码头设施同框。
@@ -88,6 +87,14 @@ note: '一张 1908 年的纪实照片：新加坡港的中国帆船（tongkan，
   看这张照片先数船：帆船的密度就是港口的繁忙度；再看船与码头的关系——中国帆船如何停靠与装卸。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Chinese schepen (tongkans) in haven van Singapore》，作者或署名为Rijksmuseum，年代著录为1908。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1908 by Rijksmuseum, Chinese schepen (tongkans) in haven van Singapore belongs to the visual
+  tradition of Southeast Asia and is rendered in photographic print. It can be read as a selected themes image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为东南亚序列补充一件纪实照片样本，年代著录为1908，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Southeast Asia sequence, Chinese schepen (tongkans) in haven van Singapore (Rijksmuseum, 1908) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Chinese schepen (tongkans) in haven va](https://photo20c.chenhua.net/photos/1900s/auto-dc0453e8-59e58265.jpg)
@@ -99,3 +106,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 相册页照片意味着这张照片原属一本手工贴制的旅行册，经博物馆数字化流传；CC0 开放。
 
 看这张照片先数船：帆船的密度就是港口的繁忙度；再看船与码头的关系——中国帆船如何停靠与装卸。
+
+## English
+
+Created around 1908 by Rijksmuseum, Chinese schepen (tongkans) in haven van Singapore belongs to the visual tradition of Southeast Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Southeast Asia sequence, Chinese schepen (tongkans) in haven van Singapore (Rijksmuseum, 1908) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

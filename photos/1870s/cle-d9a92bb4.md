@@ -64,8 +64,7 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 68cf438d5d45685e704acaf406afc123bfe269a6c55c644894735fac74cd8130
 image_processing: long-edge-1600-q82
-note: '一张 1878 至 1880 年的蛋白印相照片，题名《Ameer (Shere Ali)》（埃米尔谢尔·阿里），记录署名 John Burke；来源为克利夫兰艺术博物馆（馆藏编号 2024.6.a），CC0 1.0
-  开放。
+note: '一张 1878 至 1880 年的蛋白印相照片，题名《Ameer (Shere Ali)》（埃米尔谢尔·阿里），记录署名 John Burke；来源为克利夫兰艺术博物馆（馆藏编号 2024.6.a），CC0 1.0 开放。
 
 
   源站未提供画面著录，可确认的信息来自题名与摄影师背景：Burke 是常驻印度的爱尔兰摄影师，1878 至 1880 年随英军拍摄第二次英阿战争影像；谢尔·阿里（Sher Ali）是阿富汗埃米尔，1879 年在位期间英国使团进入喀布尔引发战争，他本人旋即为政敌取代。这张照片记录的是这位埃米尔的形象，属于英国方面在战争期间积累的阿富汗人物影像。
@@ -80,6 +79,13 @@ note: '一张 1878 至 1880 年的蛋白印相照片，题名《Ameer (Shere Ali
   看这张照片先看人物的衣着、佩饰与姿态——埃米尔形象的塑造往往藏在线装与站姿里；再想拍照者与拍摄对象之间隔着怎样的权力关系。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Ameer (Shere Ali)》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Ameer (Shere Ali) (John Burke, c. 1878) is a albumen print work from transregional contexts, placed within
+  regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and
+  the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1878–80，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Ameer (Shere Ali) (John Burke, 1878) serves as a albumen print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Ameer (Shere Ali)](https://photo19c.chenhua.net/photos/1870s/cle-d9a92bb4-68cf438d.jpg)
@@ -93,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 人物题名与史事可对上号，是这批照片的档案价值所在。
 
 看这张照片先看人物的衣着、佩饰与姿态——埃米尔形象的塑造往往藏在线装与站姿里；再想拍照者与拍摄对象之间隔着怎样的权力关系。
+
+## English
+
+Ameer (Shere Ali) (John Burke, c. 1878) is a albumen print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Ameer (Shere Ali) (John Burke, 1878) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -40,11 +40,10 @@ license_snapshot:
   raw_license: Public domain
   credit: NASA
   description: 'The Shuttle Enterprise - GPN-2000-001363 | The Shuttle Enterprise rolls out of the Palmdale manufacturing
-    facilities with Star Trek television cast members. From left to right they are: Dr. James C. Fletcher (NASA
-    Administrator), DeForest Kelley (Dr. "Bones" McCoy), George Takei (Mr. Sulu), James Doohan (Chief Engineer Montgomery
-    "Scotty" Scott), Nichelle Nichols (Lt. Uhura), Leonard Nimoy (the indefatigable Mr. Spock), Gene Roddenberry
-    (The Great Bird of the Galaxy), Democratic Congressman Don Fuqua, and Walter Koenig (Ensign Pavel Chekov). |
-    http://dayton.hq.nasa.gov/IMAGES/LARGE/GPN-2000-00'
+    facilities with Star Trek television cast members. From left to right they are: Dr. James C. Fletcher (NASA Administrator),
+    DeForest Kelley (Dr. "Bones" McCoy), George Takei (Mr. Sulu), James Doohan (Chief Engineer Montgomery "Scotty" Scott),
+    Nichelle Nichols (Lt. Uhura), Leonard Nimoy (the indefatigable Mr. Spock), Gene Roddenberry (The Great Bird of the Galaxy),
+    Democratic Congressman Don Fuqua, and Walter Koenig (Ensign Pavel Chekov). | http://dayton.hq.nasa.gov/IMAGES/LARGE/GPN-2000-00'
   date_original: '1976'
   source_ref: File:The Shuttle Enterprise - GPN-2000-001363.jpg
   file_or_record: File:The Shuttle Enterprise - GPN-2000-001363.jpg
@@ -84,6 +83,13 @@ note: '一帧 1976 年的影像：航天飞机原型机「企业号」驶出帕�
   补充：画面中原型机与剧组演员并立，机身比例特异，背景为制造厂；帧编号 GPN-2000-001363，出自 NASA 档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《The Shuttle Enterprise - GPN-2000-001363》，作者或署名为NASA，年代著录为1976。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: The Shuttle Enterprise - GPN-2000-001363 (NASA, c. 1976) is a photographic print work from transregional contexts,
+  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
+  picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1976，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, The Shuttle Enterprise - GPN-2000-001363 (NASA, 1976) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![The Shuttle Enterprise - GPN-2000-0013](https://photo20c.chenhua.net/photos/1970s/auto-ee07251d-eda8d736.jpg)
@@ -94,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧影像先找演员与真机的比例：虚构的飞船与真实的原型机站在一起，谁更「未来」？
 补充：画面中原型机与剧组演员并立，机身比例特异，背景为制造厂；帧编号 GPN-2000-001363，出自 NASA 档案影像。
+
+## English
+
+The Shuttle Enterprise - GPN-2000-001363 (NASA, c. 1976) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, The Shuttle Enterprise - GPN-2000-001363 (NASA, 1976) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -37,12 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-09T11:40:17'
   raw_license: Public domain
   credit: Aussie~mobs
-  description: 'Spanish Government Building - Chicago World''s Fair 1893 | Published in January 1894 by The Historical
-    Publishing Company, author J. W. Buel, this book contains 300 photographs of every aspect of the fair. The World''s
-    Fair: Columbian Exposition (also known as the Chicago World''s Fair) was a world''s fair held in Chicago in
-    1893 to celebrate the 400th anniversary of Christopher Columbus'' arrival in the New World in 1492. At the core
-    of the fair was an area that quickly became known as the White City for its buildings with white stucco siding
-    and its streets illuminated by electric lights. | https'
+  description: 'Spanish Government Building - Chicago World''s Fair 1893 | Published in January 1894 by The Historical Publishing
+    Company, author J. W. Buel, this book contains 300 photographs of every aspect of the fair. The World''s Fair: Columbian
+    Exposition (also known as the Chicago World''s Fair) was a world''s fair held in Chicago in 1893 to celebrate the 400th
+    anniversary of Christopher Columbus'' arrival in the New World in 1492. At the core of the fair was an area that quickly
+    became known as the White City for its buildings with white stucco siding and its streets illuminated by electric lights.
+    | https'
   date_original: '1893'
   source_ref: File:Spanish Government Building - Chicago World's Fair 1893.jpg
   file_or_record: File:Spanish Government Building - Chicago World's Fair 1893.jpg
@@ -75,8 +75,8 @@ image_original_sha256: 7e2671431dfd5b2eccb5c5c80ac8532aa94b2a39d2ab0de0ab55aef92
 image_processing: long-edge-1600-q82
 title_original: 'Spanish Government Building - Chicago '
 title_note: 按源站描述补全题名
-note: '一张 1893 年的纪实照片：「Spanish Government Building – Chicago World’s Fair」——芝加哥世博会上的西班牙政府馆。出自 1894 年 1 月 Historical
-  Publishing Company 出版、J. W. Buel 所著的世博会图录，经维基共享资源开放，公有领域。
+note: '一张 1893 年的纪实照片：「Spanish Government Building – Chicago World’s Fair」——芝加哥世博会上的西班牙政府馆。出自 1894 年 1 月 Historical Publishing
+  Company 出版、J. W. Buel 所著的世博会图录，经维基共享资源开放，公有领域。
 
 
   1893 年的哥伦比亚博览会上，西班牙以政府名义建造国家馆参展，是各国借世博会展示国家形象的一部分：馆体风格、展品与陈列共同构成一场「国家演出」。世纪末的世博会是国际展示的竞技场，建筑是各国最先布置的台词——馆子立起来，国家叙事就开始了；照片把这场演出留成了档案。
@@ -85,6 +85,15 @@ note: '一张 1893 年的纪实照片：「Spanish Government Building – Chica
   看这张照片先注意馆体的立面语言：拱券、瓷砖与塔楼的组合是西班牙风情的舞台化表达；再看它与周边展馆的尺度关系——在一排「白城」建筑里，西班牙馆如何让自己被认出来。 ——国家馆的照片因此不只是建筑记录，也是一份外交影像：馆子是给观众看的，照片是给历史看的。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Spanish Government Building - Chicago World's Fair 1893》，作者或署名为Aussie~mobs，年代著录为1893。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Spanish Government Building - Chicago World's Fair 1893 (Aussie~mobs, c. 1893) is a photographic print work
+  from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the
+  organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1893，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Spanish Government Building - Chicago World's Fair 1893 (Aussie~mobs, 1893) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Spanish Government Building - Chicago World's Fair 1893](https://photo19c.chenhua.net/photos/1890s/auto-ec9dc23e-7e267143.jpg)
@@ -94,3 +103,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1893 年的哥伦比亚博览会上，西班牙以政府名义建造国家馆参展，是各国借世博会展示国家形象的一部分：馆体风格、展品与陈列共同构成一场「国家演出」。世纪末的世博会是国际展示的竞技场，建筑是各国最先布置的台词——馆子立起来，国家叙事就开始了；照片把这场演出留成了档案。
 
 看这张照片先注意馆体的立面语言：拱券、瓷砖与塔楼的组合是西班牙风情的舞台化表达；再看它与周边展馆的尺度关系——在一排「白城」建筑里，西班牙馆如何让自己被认出来。 ——国家馆的照片因此不只是建筑记录，也是一份外交影像：馆子是给观众看的，照片是给历史看的。
+
+## English
+
+Spanish Government Building - Chicago World's Fair 1893 (Aussie~mobs, c. 1893) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the North America sequence, Spanish Government Building - Chicago World's Fair 1893 (Aussie~mobs, 1893) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

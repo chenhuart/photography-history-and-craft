@@ -69,6 +69,13 @@ note: '一张 2024 年 1 月 22 日下午拍摄的照片：带尘垢与划痕的
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: f0a86a0d33e5472d903ed71c9e9927102d3028bb481d5ef928655cf8b7c5e0a1
+description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《待扫描的幻灯片》，作者或署名为PixelBrûlé，年代著录为2024-01-22 14:11:22。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 2024 and attributed to PixelBrûlé, Diapositive impuretées.jpg uses photographic print to address
+  selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition
+  and surface with related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2024-01-22 14:11:22，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Diapositive impuretées.jpg (PixelBrûlé, 2024) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -81,3 +88,9 @@ image_sha256: f0a86a0d33e5472d903ed71c9e9927102d3028bb481d5ef928655cf8b7c5e0a1
 扫描前先分清幅面与类型（135/120/即时成像），决定扫描精度与流程——幅面越大、颗粒越细，扫描分辨率要求越高。
 
 看这张幻灯片先找尘点与划痕的位置：放大后它们无处遁形——清洁与修复从扫描这一步开始，这是胶片数字化的第一道工序；幻灯片（diapositive）本身就是正像介质，扫描时更要注意尘垢在正像上的显眼程度。
+
+## English
+
+Dated around 2024 and attributed to PixelBrûlé, Diapositive impuretées.jpg uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, Diapositive impuretées.jpg (PixelBrûlé, 2024) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

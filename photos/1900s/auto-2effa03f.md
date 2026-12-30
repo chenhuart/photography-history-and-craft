@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-08T22:11:54'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Victoria Terminus, Bombay (c. 1900) | Hand captioned "Bombay G.I.P Ry Station" This is one of a selection
-    of lantern slides dating I estimate to c. 1900. The set appears to be a personal collection, with items connected
-    to Northern Ireland, missionary work, the YMCA, and India | Bombay GIP Railway Station (Chatrapati Shivaji Terminus,
-    Mumbai), c. 1900 | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Victoria Terminus, Bombay (c. 1900) | Hand captioned "Bombay G.I.P Ry Station" This is one of a selection of
+    lantern slides dating I estimate to c. 1900. The set appears to be a personal collection, with items connected to Northern
+    Ireland, missionary work, the YMCA, and India | Bombay GIP Railway Station (Chatrapati Shivaji Terminus, Mumbai), c. 1900
+    | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1900'
   source_ref: File:Victoria Terminus, Bombay (c. 1900).jpg
   file_or_record: File:Victoria Terminus, Bombay (c. 1900).jpg
@@ -81,6 +81,13 @@ note: '一张约 1900 年的幻灯片影像：印度孟买的维多利亚终点�
   看这张照片先读车站立面的尖拱与穹顶——哥特骨架上开着印度的花纹；再想幻灯片的年代：1900 年前后的客厅里，孟买是这样被看见的。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Victoria Terminus, Bombay (c. 1900)》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1900 and attributed to the attributed maker, Victoria Terminus, Bombay (c. 1900) uses photographic
+  print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition,
+  comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Victoria Terminus, Bombay (c. 1900) (the attributed maker, 1900) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Victoria Terminus, Bombay (c. 1900)](https://photo20c.chenhua.net/photos/1900s/auto-2effa03f-da2fb0e4.jpg)
@@ -90,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这座车站 1888 年落成，是维多利亚哥特式与印度本土装饰混合的杰作，如今是世界文化遗产。幻灯片（lantern slide）是世纪之交家庭与社团观图的媒介：用幻灯机把图像投上墙，配口述讲解——旅行归来者的「环游世界」就是这样完成的。这张幻灯片因此不只是车站影像，也是一段私人收藏史：某个收藏者把孟买车站与宗教、青年会记忆收在同一盒片子里。
 
 看这张照片先读车站立面的尖拱与穹顶——哥特骨架上开着印度的花纹；再想幻灯片的年代：1900 年前后的客厅里，孟买是这样被看见的。
+
+## English
+
+Dated around 1900 and attributed to the attributed maker, Victoria Terminus, Bombay (c. 1900) uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the South Asia sequence, Victoria Terminus, Bombay (c. 1900) (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

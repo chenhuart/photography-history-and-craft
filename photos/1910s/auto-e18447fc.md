@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T09:36:47'
   raw_license: Public domain
   credit: Bain News Service, publisher
-  description: 'Count Zeppelin LCCN2014696067 | Title: Count Zeppelin Abstract/medium: 1 negative : glass ; 5 x
-    7 in. or smaller. | Library of Congress Catalog: https://lccn.loc.gov/2014696067 Image download: https://cdn.loc.gov/service/pnp/ggbain/16000/16090v.jpg
+  description: 'Count Zeppelin LCCN2014696067 | Title: Count Zeppelin Abstract/medium: 1 negative : glass ; 5 x 7 in. or smaller.
+    | Library of Congress Catalog: https://lccn.loc.gov/2014696067 Image download: https://cdn.loc.gov/service/pnp/ggbain/16000/16090v.jpg
     Original url: https://www.loc.gov/pictures/item/2014696067/ | 1910'
   date_original: '1910'
   source_ref: File:Count Zeppelin LCCN2014696067.jpg
@@ -79,6 +79,14 @@ note: '一张约 1910 年的新闻照片：齐柏林伯爵肖像。记录署名 
   来源为美国国会图书馆贝因新闻社收藏，公有领域。看这张照片先注意肖像的构图与背景：正式站姿与简洁背景是名人肖像的标准配置——照片的功能不是记录个性，而是确立一个可被报纸反复使用的公众形象；注意他的手势与道具，那是人物自我呈现的设计。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Count Zeppelin LCCN2014696067》，作者或署名为Bain News Service, publisher，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1910 and attributed to Bain News Service, publisher, Count Zeppelin LCCN2014696067 uses photographic
+  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Count Zeppelin LCCN2014696067 (Bain News Service, publisher, 1910) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Count Zeppelin LCCN2014696067](https://photo20c.chenhua.net/photos/1910s/auto-e18447fc-52bda013.jpg)
@@ -88,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 齐柏林伯爵在 1910 年前后因飞艇事业成为国际名人，频繁访美并引发媒体关注；贝因图片社作为美国最早的职业新闻图片机构，为其拍摄了大量肖像与活动照片。这批照片记录了欧洲航空名人进入美国公众视野的过程——飞艇时代的明星制造术：发明家被拍成明星，明星脸孔被报纸反复使用。
 
 来源为美国国会图书馆贝因新闻社收藏，公有领域。看这张照片先注意肖像的构图与背景：正式站姿与简洁背景是名人肖像的标准配置——照片的功能不是记录个性，而是确立一个可被报纸反复使用的公众形象；注意他的手势与道具，那是人物自我呈现的设计。
+
+## English
+
+Dated around 1910 and attributed to Bain News Service, publisher, Count Zeppelin LCCN2014696067 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Count Zeppelin LCCN2014696067 (Bain News Service, publisher, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

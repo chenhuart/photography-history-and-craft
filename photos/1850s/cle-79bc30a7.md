@@ -74,6 +74,14 @@ note: '一张 1854 年的照片：题名「圣母之墓，耶路撒冷」（Tomb
   看这张照片先找石材的接缝与风化：萨尔茨曼的看点在于把圣地拍成「可读的建筑」——你能分辨出砌块，就能分辨出他看世界的方式。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Tomb of the Virgin, Jerusalem》，作者或署名为Auguste Salzmann，年代著录为1854。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Tomb of the Virgin, Jerusalem (Auguste Salzmann, c. 1854) is a photographic print work from West Asia and
+  North Africa, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1854，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the West Asia and North Africa sequence, Tomb of the Virgin, Jerusalem (Auguste Salzmann, 1854) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Tomb of the Virgin, Jerusalem](https://photo19c.chenhua.net/photos/1850s/cle-79bc30a7-2d135077.jpg)
@@ -83,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 萨尔茨曼是耶路撒冷摄影史的开创者：1854 年前后，他受法国官方派往圣地系统拍摄，是最早以近乎考古记录的方式对待圣城石材的摄影师之一。他的照片不只给朝圣者与游客，也给考古学——耶路撒冷的城墙、墓穴与教堂在 19 世纪中叶同时是宗教争端现场与学术现场，一帧照片两边都要交付。当时的湿版户外曝光以分钟计，朝圣者在画面里反而成了「静止的群众」。
 
 看这张照片先找石材的接缝与风化：萨尔茨曼的看点在于把圣地拍成「可读的建筑」——你能分辨出砌块，就能分辨出他看世界的方式。
+
+## English
+
+Tomb of the Virgin, Jerusalem (Auguste Salzmann, c. 1854) is a photographic print work from West Asia and North Africa, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the West Asia and North Africa sequence, Tomb of the Virgin, Jerusalem (Auguste Salzmann, 1854) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

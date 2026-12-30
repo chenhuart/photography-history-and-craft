@@ -37,13 +37,13 @@ license_snapshot:
   fetched_at: '2026-11-16T19:45:06'
   raw_license: Public domain
   credit: Great Images in NASA Description
-  description: On January 28, 1986, the Space Shuttle Challenger and her seven-member crew were lost when a ruptured
-    O-ring in the right Solid Rocket Booster caused an explosion soon after launch. After the accident, search and
-    recovery teams worked for months to bring debris from Shuttle to impoundment areas at the Kennedy Space Center
-    and the Cape Canaveral Air Force Station, where reconstruction teams separated the pieces of the orbiter from
-    those of the External Tank and the Solid Rocket Boosters. Taped squares on the floor turned the impoundment
-    areas into a grid in which the reconstruction teams could piece together the Shuttle debris like a puzzle with
-    many missing segments. Shown here is the reassembled Orbiter.
+  description: On January 28, 1986, the Space Shuttle Challenger and her seven-member crew were lost when a ruptured O-ring
+    in the right Solid Rocket Booster caused an explosion soon after launch. After the accident, search and recovery teams
+    worked for months to bring debris from Shuttle to impoundment areas at the Kennedy Space Center and the Cape Canaveral
+    Air Force Station, where reconstruction teams separated the pieces of the orbiter from those of the External Tank and
+    the Solid Rocket Boosters. Taped squares on the floor turned the impoundment areas into a grid in which the reconstruction
+    teams could piece together the Shuttle debris like a puzzle with many missing segments. Shown here is the reassembled
+    Orbiter.
   date_original: '1986-04-09'
   source_ref: File:STS-51-L Recovered Debris (Orbiter) - GPN-2004-00002.jpg
   file_or_record: File:STS-51-L Recovered Debris (Orbiter) - GPN-2004-00002.jpg
@@ -83,6 +83,14 @@ note: '一帧航天影像：挑战者号回收残骸中的轨道器部件，编�
   补充：画面中残骸陈列于扣留区，碎片边缘变形清晰，编号标记可见；帧编号 GPN-2004-00002，出自 NASA 档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《STS-51-L Recovered Debris (Orbiter) - GPN-2004-00002》，作者或署名为NASA，年代著录为1986。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'STS-51-L Recovered Debris (Orbiter) - GPN-2004-00002 by NASA (c. 1986) is a photographic print work in the
+  regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the
+  main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1986，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, STS-51-L Recovered Debris (Orbiter) - GPN-2004-00002 (NASA, 1986) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![STS-51-L Recovered Debris (Orbiter) - GPN-2004-00002](https://photo20c.chenhua.net/photos/1980s/auto-d2ab9b5f-21c0e321.jpg)
@@ -93,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧影像先找碎片的边缘：断裂的形状会说话——材料如何断，决定事故如何被解释。
 补充：画面中残骸陈列于扣留区，碎片边缘变形清晰，编号标记可见；帧编号 GPN-2004-00002，出自 NASA 档案影像。
+
+## English
+
+STS-51-L Recovered Debris (Orbiter) - GPN-2004-00002 by NASA (c. 1986) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, STS-51-L Recovered Debris (Orbiter) - GPN-2004-00002 (NASA, 1986) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

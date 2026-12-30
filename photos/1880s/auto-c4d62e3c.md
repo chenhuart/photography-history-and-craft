@@ -37,14 +37,13 @@ license_snapshot:
   fetched_at: '2026-11-16T19:19:39'
   raw_license: Public domain
   credit: Library of Congress [1]
-  description: 'TITLE: Excelsior CALL NUMBER: POS - TH - KIR, no. 21 (C size) [P&P] REPRODUCTION NUMBER: MEDIUM:
-    1 print (poster) : lithograph, color ; 53 x 74 cm. CREATED/PUBLISHED: Boston ; N.Y. : Forbes Co., c1883 [i.e.,
-    c1884] CREATOR: Forbes Co. RELATED NAMES: Kiralfy, Imre, 1845-1919. Kiralfy, Bolossy, d. 1932. NOTES: P2168
-    U.S. Copyright Office Created by "Forbes Co., Boston & N.Y." "Copyright 1883 by Imre & Bolossy Kiralfy." SUBJECTS:
-    Pointing fingers. Ships. Harbors--New York (State)--New York. Night. Brooklyn Bridge (New York, N.Y.) Historical
-    dramas. FORMAT: Theatrical posters American. Lithographs Color. PART OF: Theatrical Poster Collection (Library
-    of Congress) REPOSITORY: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA DIGITAL
-    ID: (intermediary roll film) var 1536 http://hdl.loc.gov/loc.pnp/var.1536 CARD #: var1994001484/PP'
+  description: 'TITLE: Excelsior CALL NUMBER: POS - TH - KIR, no. 21 (C size) [P&P] REPRODUCTION NUMBER: MEDIUM: 1 print (poster)
+    : lithograph, color ; 53 x 74 cm. CREATED/PUBLISHED: Boston ; N.Y. : Forbes Co., c1883 [i.e., c1884] CREATOR: Forbes Co.
+    RELATED NAMES: Kiralfy, Imre, 1845-1919. Kiralfy, Bolossy, d. 1932. NOTES: P2168 U.S. Copyright Office Created by "Forbes
+    Co., Boston & N.Y." "Copyright 1883 by Imre & Bolossy Kiralfy." SUBJECTS: Pointing fingers. Ships. Harbors--New York (State)--New
+    York. Night. Brooklyn Bridge (New York, N.Y.) Historical dramas. FORMAT: Theatrical posters American. Lithographs Color.
+    PART OF: Theatrical Poster Collection (Library of Congress) REPOSITORY: Library of Congress Prints and Photographs Division
+    Washington, D.C. 20540 USA DIGITAL ID: (intermediary roll film) var 1536 http://hdl.loc.gov/loc.pnp/var.1536 CARD #: var1994001484/PP'
   date_original: between circa 1883 and circa 1884 date QS:P,+1883-00-00T00:00:00Z/8,P1319,+1883-00-00T00:00:00Z/9,P1326,+1884-00-00T00:00:00Z/9,P1480,Q5727902
   source_ref: File:Excelsior Poster 1883 Brooklyn Bridge New York City.jpg
   file_or_record: File:Excelsior Poster 1883 Brooklyn Bridge New York City.jpg
@@ -79,8 +78,8 @@ note: '一幅约 1883 至 1884 年的彩色石印海报：《Excelsior Poster 18
   Kiralfy 兄弟的马戏演出相关；来源维基共享资源，公有领域。
 
 
-  源站著录交代了媒介与来源：彩色石印海报（lithograph, color），约 53×74 厘米，1883 年由 Imre Kiralfy  copyrights，Forbes Co. 承印，出自美国国会图书馆藏（编号
-  POS - TH - KIR, no. 21）。Excelsior 是 Kiralfy 兄弟在纽约演出的大型奇观剧名——1883 年大桥通车之际，以「大桥」为题的演出海报把工程奇观借入娱乐市场，海报画面多围绕大桥展开。
+  源站著录交代了媒介与来源：彩色石印海报（lithograph, color），约 53×74 厘米，1883 年由 Imre Kiralfy  copyrights，Forbes Co. 承印，出自美国国会图书馆藏（编号 POS - TH
+  - KIR, no. 21）。Excelsior 是 Kiralfy 兄弟在纽约演出的大型奇观剧名——1883 年大桥通车之际，以「大桥」为题的演出海报把工程奇观借入娱乐市场，海报画面多围绕大桥展开。
 
 
   19 世纪末的石印海报是大众娱乐广告的载体，彩色石印让海报在街头醒目。
@@ -89,6 +88,14 @@ note: '一幅约 1883 至 1884 年的彩色石印海报：《Excelsior Poster 18
   看这幅海报先找大桥的形象与标题字样，再看色彩与构图——海报的信息层级：先看什么、后看什么，是设计出来的。海报的图像层级设计——先看什么、后看什么，是街头广告的关键。标题字与画面的组合，决定了海报在街头的醒目程度。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的海报文献《Excelsior Poster 1883 Brooklyn Bridge New York City》，作者或署名为Forbes Co，年代著录为约 1883–1884。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Excelsior Poster 1883 Brooklyn Bridge New York City (Forbes Co, c. 1883) is a photographic print work from
+  North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为北美序列补充一件海报样本，年代著录为约 1883–1884，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Excelsior Poster 1883 Brooklyn Bridge New York City (Forbes Co, 1883) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Excelsior Poster 1883 Brooklyn Bridge New York City](https://photo19c.chenhua.net/photos/1880s/auto-c4d62e3c-2040cff8.jpg)
@@ -100,3 +107,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 19 世纪末的石印海报是大众娱乐广告的载体，彩色石印让海报在街头醒目。
 
 看这幅海报先找大桥的形象与标题字样，再看色彩与构图——海报的信息层级：先看什么、后看什么，是设计出来的。海报的图像层级设计——先看什么、后看什么，是街头广告的关键。标题字与画面的组合，决定了海报在街头的醒目程度。
+
+## English
+
+Excelsior Poster 1883 Brooklyn Bridge New York City (Forbes Co, c. 1883) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the North America sequence, Excelsior Poster 1883 Brooklyn Bridge New York City (Forbes Co, 1883) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

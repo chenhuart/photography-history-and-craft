@@ -73,6 +73,13 @@ note: '一张约 1855 年的照片，源站题名「Portrait of a Young Man」�
   看这张照片先找眼神与衣着：无名者的肖像反而最诚实——没有职业、没有头衔，只有一个人愿意被拍下来的那一刻；这种「普通」在 1855 年，已经开始成为摄影的主要内容——无名者的脸，反而是一个时代最宽的切面。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Portrait of a Young Man》，作者或署名为作者不详（源站未著录），年代著录为c. 1855。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Portrait of a Young Man by the attributed maker (c. 1855) is a photographic print work in the regional visual
+  tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is
+  framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1855，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Portrait of a Young Man (the attributed maker, 1855) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Portrait of a Young Man](https://photo19c.chenhua.net/photos/1850s/cle-16a553ab-fabf8aba.jpg)
@@ -82,3 +89,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1850 年代的肖像摄影正走向普及：火棉胶湿版让曝光时间从数十秒缩短到数秒，蛋白印相让照片可以批量复制，年轻人拍肖像不再是贵族专属。这张无名的「年轻人肖像」没有身份标注，只留下脸与姿态——大量 19 世纪中叶的无名肖像正是这样：照片保存了面孔，弄丢了名字，后人看的是「一个时代的普通人」。照片为纪实照片类别，具体印相工艺源站未著录。
 
 看这张照片先找眼神与衣着：无名者的肖像反而最诚实——没有职业、没有头衔，只有一个人愿意被拍下来的那一刻；这种「普通」在 1855 年，已经开始成为摄影的主要内容——无名者的脸，反而是一个时代最宽的切面。
+
+## English
+
+Portrait of a Young Man by the attributed maker (c. 1855) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Portrait of a Young Man (the attributed maker, 1855) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -37,12 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-08T22:00:41'
   raw_license: Public domain
   credit: Unidentified Photographer
-  description: Uniformed Letter Carrier with Child in Mailbag | This city letter carrier posed for a humorous photograph
-    with a young boy in his mailbag. After parcel post service was introduced in 1913, at least two children were
-    sent by the service (with stamps attached to their clothing, the children rode with railway and city carriers
-    to their destination). The Postmaster General quickly issued a regulation forbidding the sending of children
-    in the mail after hearing of those examples. | http://photography.si.edu/SearchImage.aspx?t=5&id=2001&q=A.2006-22
-    | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P148
+  description: Uniformed Letter Carrier with Child in Mailbag | This city letter carrier posed for a humorous photograph with
+    a young boy in his mailbag. After parcel post service was introduced in 1913, at least two children were sent by the service
+    (with stamps attached to their clothing, the children rode with railway and city carriers to their destination). The Postmaster
+    General quickly issued a regulation forbidding the sending of children in the mail after hearing of those examples. |
+    http://photography.si.edu/SearchImage.aspx?t=5&id=2001&q=A.2006-22 | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P148
   date_original: '1900'
   source_ref: File:Uniformed Letter Carrier with Child in Mailbag.jpg
   file_or_record: File:Uniformed Letter Carrier with Child in Mailbag.jpg
@@ -75,8 +74,7 @@ image_original_sha256: 6364149fb4dba81d84b77ae577784a3decb985d458162fbae047e7b2a
 image_processing: long-edge-1600-q82
 title_original: Uniformed Letter Carrier with Child in
 title_note: 按源站描述补全题名
-note: '一张约 1900 年的纪实照片：一名穿制服的城市邮差，邮差包里装着一个孩子。记录作者不详，来源维基共享资源，公有领域；源站著录完整记录了画面：这名城市邮差为一个幽默照片摆姿势，邮差包里装着一个小男孩；1913
-  年包裹邮政服务推出后，至少有两个孩子随这项服务寄出（孩子衣服上贴着邮票，随铁路邮车与城市邮差被送到目的地），邮政总长很快颁布规定禁止。
+note: '一张约 1900 年的纪实照片：一名穿制服的城市邮差，邮差包里装着一个孩子。记录作者不详，来源维基共享资源，公有领域；源站著录完整记录了画面：这名城市邮差为一个幽默照片摆姿势，邮差包里装着一个小男孩；1913 年包裹邮政服务推出后，至少有两个孩子随这项服务寄出（孩子衣服上贴着邮票，随铁路邮车与城市邮差被送到目的地），邮政总长很快颁布规定禁止。
 
 
   这张照片的标题与画面构成一个幽默场景：邮差与孩子同框——「邮差包里带孩子」的玩笑画面，正是世纪之交邮政文化的一部分。源站著录给出的背景很具体：1913 年包裹邮政服务启用后，真有孩子被当作包裹寄出，邮局随即出台规定禁止——照片的幽默与真实的边界只差一步。看这张照片先找邮差的制服与邮包：制服的标识是邮政系统的标志；再看孩子的位置与表情——幽默场景的叙事核心。
@@ -88,6 +86,15 @@ note: '一张约 1900 年的纪实照片：一名穿制服的城市邮差，邮�
   看这张照片先找制服与邮包：邮政身份的视觉标识；再想著录里的真实事件：包裹邮政时代孩子寄送的禁令——幽默照片背后的制度边界。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Uniformed Letter Carrier with Child in Mailbag》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1900 by the attributed maker, Uniformed Letter Carrier with Child in Mailbag belongs to the
+  visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image
+  within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
+  and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Uniformed Letter Carrier with Child in Mailbag (the attributed maker,
+  1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Uniformed Letter Carrier with Child in Mailbag](https://photo20c.chenhua.net/photos/1900s/auto-fcd6c171-6364149f.jpg)
@@ -99,3 +106,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1900 年前后的美国，城市邮差是社区熟悉的面孔；这张照片经维基共享资源流传，公有领域开放。
 
 看这张照片先找制服与邮包：邮政身份的视觉标识；再想著录里的真实事件：包裹邮政时代孩子寄送的禁令——幽默照片背后的制度边界。
+
+## English
+
+Created around 1900 by the attributed maker, Uniformed Letter Carrier with Child in Mailbag belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Uniformed Letter Carrier with Child in Mailbag (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

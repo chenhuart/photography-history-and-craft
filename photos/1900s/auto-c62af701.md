@@ -37,12 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-09T10:24:22'
   raw_license: Public domain
   credit: Pierce, C.C. (Charles C.), 1861-1946
-  description: 'Hopi Indian children playing on top of an adobe dwelling, ca.1900 (CHS-3929) | Hopi Indian children
-    playing on top of an adobe dwelling, ca.1900 Photograph of a group of eleven Hopi Indian children playing on
-    top of an adobe dwelling, ca.1900. Ten windows in the dwelling are visible. Someone is sitting on the sill of
-    the largest of them with their back turned toward the outside. Call number : CHS-3929 Photographer : Pierce,
-    C.C. (Charles C.), 1861-1946 Filename : CHS-3929 Coverage date : circa 1900 Part of collection : California
-    Historical Society Collection, 1860-1960 Type : images Part of s'
+  description: 'Hopi Indian children playing on top of an adobe dwelling, ca.1900 (CHS-3929) | Hopi Indian children playing
+    on top of an adobe dwelling, ca.1900 Photograph of a group of eleven Hopi Indian children playing on top of an adobe dwelling,
+    ca.1900. Ten windows in the dwelling are visible. Someone is sitting on the sill of the largest of them with their back
+    turned toward the outside. Call number : CHS-3929 Photographer : Pierce, C.C. (Charles C.), 1861-1946 Filename : CHS-3929
+    Coverage date : circa 1900 Part of collection : California Historical Society Collection, 1860-1960 Type : images Part
+    of s'
   date_original: '1900'
   source_ref: File:Hopi Indian children playing on top of an adobe dwelling, ca.1900 (CHS-3929).jpg
   file_or_record: File:Hopi Indian children playing on top of an adobe dwelling, ca.1900 (CHS-3929).jpg
@@ -82,6 +82,16 @@ note: '一张约 1900 年的纪实照片：十一名霍皮族（Hopi）儿童在
   的这批儿童影像在世纪之交常被用于教育展览。屋顶空间的利用是霍皮聚落的建筑智慧：平屋顶既是工作面也是社交场。这张照片里的孩子们把屋顶当游乐场，而窗台上的人背对屋外——聚落的公私边界就藏在这种日常的安排里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Hopi Indian children playing on top of an adobe dwelling, ca.1900 (CHS-3929)》，作者或署名为Pierce,
+  C.C. , 1861-1946，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Hopi Indian children playing on top of an adobe dwelling, ca.1900 (CHS-3929) (Pierce, C.C. , 1861-1946, c.
+  1900) is a photographic print work from South Asia, placed within regional visual tradition and centred on the theme of
+  selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source
+  page for title, medium and collection details.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Hopi Indian children playing on top of an adobe dwelling, ca.1900 (CHS-3929) (Pierce,
+  C.C. , 1861-1946, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 ![Hopi Indian children playing on top of an adobe dwelling, ca.1900 (CHS-3929)](https://photo20c.chenhua.net/photos/1900s/auto-c62af701-7c069f2e.jpg)
@@ -89,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张约 1900 年的纪实照片：十一名霍皮族（Hopi）儿童在 adobe 土坯房屋顶玩耍。记录署名 C.C. Pierce（1861–1946），来源维基共享资源，公有领域，编号 CHS-3929。
 
 源站著录交代了画面：十一名儿童在土坯房顶玩，房屋可见十扇窗，最大的一扇窗台上坐着一个人，背对屋外。土坯建筑是西南原住民社区的居住形制，屋顶是日常活动的延伸空间。看这张照片先注意孩子们在屋顶的位置与姿态，再找窗户与墙面的细节——霍皮族聚落的建筑特征在画面边缘完整呈现。土坯屋顶是霍皮聚落的公共空间：玩耍、晾晒与社交都在屋顶进行。这张照片里的窗户与人物的背姿，记录了聚落生活的私密与公共的边界。Pierce 的这批儿童影像在世纪之交常被用于教育展览。屋顶空间的利用是霍皮聚落的建筑智慧：平屋顶既是工作面也是社交场。这张照片里的孩子们把屋顶当游乐场，而窗台上的人背对屋外——聚落的公私边界就藏在这种日常的安排里。
+
+## English
+
+Hopi Indian children playing on top of an adobe dwelling, ca.1900 (CHS-3929) (Pierce, C.C. , 1861-1946, c. 1900) is a photographic print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the South Asia sequence, Hopi Indian children playing on top of an adobe dwelling, ca.1900 (CHS-3929) (Pierce, C.C. , 1861-1946, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

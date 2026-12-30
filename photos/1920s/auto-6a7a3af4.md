@@ -37,9 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T07:30:23'
   raw_license: Public domain
   credit: Item is held by John Oxley Library, State Library of Queensland.
-  description: StateLibQld 1 180935 Children playing in the paddock at Amiens, 1920 | Children playing in the paddock
-    at Amiens, 1920. The small buildings are a line of outside amenities behind the houses in the Soldier Settlement.
-    | Item is held by John Oxley Library, State Library of Queensland. | 1920
+  description: StateLibQld 1 180935 Children playing in the paddock at Amiens, 1920 | Children playing in the paddock at Amiens,
+    1920. The small buildings are a line of outside amenities behind the houses in the Soldier Settlement. | Item is held
+    by John Oxley Library, State Library of Queensland. | 1920
   date_original: '1920'
   source_ref: File:StateLibQld 1 180935 Children playing in the paddock at Amiens, 1920.jpg
   file_or_record: File:StateLibQld 1 180935 Children playing in the paddock at Amiens, 1920.jpg
@@ -72,8 +72,7 @@ image_original_sha256: 5a38c36d6f7c162f8cf9b68e78fd77ffbeade7fe4ee8e8e56942a607f
 image_processing: long-edge-1600-q82
 title_original: 'StateLibQld 1 180935 Children playing '
 title_note: 按源站描述补全题名
-note: '一张 1920 年的纪实照片：法国亚眠（Amiens）士兵安置区（Soldier Settlement），儿童在围栏空地上玩耍。记录出自昆士兰州立图书馆 John Oxley 图书馆（编号 StateLibQld
-  1 180935），经维基共享资源开放，公有领域；源站著录：小屋是安置区住宅后方的一排外部设施。
+note: '一张 1920 年的纪实照片：法国亚眠（Amiens）士兵安置区（Soldier Settlement），儿童在围栏空地上玩耍。记录出自昆士兰州立图书馆 John Oxley 图书馆（编号 StateLibQld 1 180935），经维基共享资源开放，公有领域；源站著录：小屋是安置区住宅后方的一排外部设施。
 
 
   一战后，法国北部索姆河沿岸的城镇在战争中被彻底摧毁，各国开展了士兵安置与土地重划计划；亚眠的 Soldier Settlement 是其中一例。这张照片记录了安置区中儿童的玩耍场景——战争结束后，生活在这里重新开始：儿童在废墟之上玩耍，是重建最朴素的证据。
@@ -82,6 +81,16 @@ note: '一张 1920 年的纪实照片：法国亚眠（Amiens）士兵安置区�
   来源为昆士兰州立图书馆藏照片档案，公有领域。看这张照片先注意背景中的小屋排与儿童的位置：安置区的临时性与儿童的天真相对照，说明照片记录的是重建中的日常——废墟之上，生活仍在继续；注意小屋的简朴构造，那是安置住房的典型形态。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《StateLibQld 1 180935 Children playing in the paddock at Amiens, 1920》，作者或署名为State Library
+  of Queensland，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1920 and attributed to State Library of Queensland, StateLibQld 1 180935 Children playing in
+  the paddock at Amiens, 1920 uses photographic print to address selected themes imagery in the visual culture of transregional
+  contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
+  same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, StateLibQld 1 180935 Children playing in the paddock at Amiens, 1920
+  (State Library of Queensland, 1920) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![StateLibQld 1 180935 Children playing in the paddock at Amiens, 1920](https://photo20c.chenhua.net/photos/1920s/auto-6a7a3af4-5a38c36d.jpg)
@@ -91,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一战后，法国北部索姆河沿岸的城镇在战争中被彻底摧毁，各国开展了士兵安置与土地重划计划；亚眠的 Soldier Settlement 是其中一例。这张照片记录了安置区中儿童的玩耍场景——战争结束后，生活在这里重新开始：儿童在废墟之上玩耍，是重建最朴素的证据。
 
 来源为昆士兰州立图书馆藏照片档案，公有领域。看这张照片先注意背景中的小屋排与儿童的位置：安置区的临时性与儿童的天真相对照，说明照片记录的是重建中的日常——废墟之上，生活仍在继续；注意小屋的简朴构造，那是安置住房的典型形态。
+
+## English
+
+Dated around 1920 and attributed to State Library of Queensland, StateLibQld 1 180935 Children playing in the paddock at Amiens, 1920 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, StateLibQld 1 180935 Children playing in the paddock at Amiens, 1920 (State Library of Queensland, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

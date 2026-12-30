@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 1663ded2e34f40efd89f17745accd88fbda8447656e8f7738f38708b6dd75a9f
 image_processing: long-edge-1600-q82
-note: '一张 1864 年的照片：《约塞米蒂：教堂岩与倒影》（Cathedral Rocks and Reflections, Yosemite）。记录署名美国摄影师查尔斯·利兰德·威德（Charles Leander
-  Weed，1824–1903），藏克利夫兰艺术博物馆（编号 1995.78），CC0 开放。源站未附著录描述，画面以题名为准。
+note: '一张 1864 年的照片：《约塞米蒂：教堂岩与倒影》（Cathedral Rocks and Reflections, Yosemite）。记录署名美国摄影师查尔斯·利兰德·威德（Charles Leander Weed，1824–1903），藏克利夫兰艺术博物馆（编号
+  1995.78），CC0 开放。源站未附著录描述，画面以题名为准。
 
   1860 年代是约塞米蒂影像史的起点期：威德是首个进入约塞米蒂拍摄的摄影师之一（1864 年），与基尔布赖德、沃特金斯同代；教堂岩（Cathedral Rocks）是优胜美地谷底的花岗岩巨砾群，倒影画面利用水面复制岩体。这批影像随东部出版物流传，为约塞米蒂的保护运动提供了视觉证据。
 
@@ -74,6 +74,14 @@ note: '一张 1864 年的照片：《约塞米蒂：教堂岩与倒影》（Cath
   补充：画面为约塞米蒂教堂岩与倒影，岩壁与水面构成主体；观看时先找岩壁的形态，再看倒影的完整性。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Cathedral Rocks and Reflections, Yosemite》，作者或署名为Charles Leander Weed，年代著录为1864。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Cathedral Rocks and Reflections, Yosemite (Charles Leander Weed, c. 1864) is a photographic print work from
+  North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1864，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Cathedral Rocks and Reflections, Yosemite (Charles Leander Weed, 1864) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Cathedral Rocks and Reflections, Yosemite](https://photo19c.chenhua.net/photos/1860s/cle-2592a2fa-1663ded2.jpg)
@@ -84,3 +92,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这张照片先找水面线与岩体的对称：倒影让「拍摄」变成「复制」，画面宁静得近乎制图——1864 年的约塞米蒂照片，既是风景也是地质档案。
 补充：画面为约塞米蒂教堂岩与倒影，岩壁与水面构成主体；观看时先找岩壁的形态，再看倒影的完整性。
+
+## English
+
+Cathedral Rocks and Reflections, Yosemite (Charles Leander Weed, c. 1864) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the North America sequence, Cathedral Rocks and Reflections, Yosemite (Charles Leander Weed, 1864) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

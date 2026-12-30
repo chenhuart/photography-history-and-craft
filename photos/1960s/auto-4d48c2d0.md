@@ -78,6 +78,13 @@ note: '一张 1960 年 1 月的纪实照片：赫尔辛基 Aikatalo 建筑的早
   看这张照片先看施工状态：脚手架的层数、结构的进度——一座 1960 年的在建建筑，就是城市生长史的切片；施工照片与竣工照并看，才能读出工期；照片存于赫尔辛基市档案，编号 HS 11，市档案保存了施工各阶段，照片可与竣工图对照，工期与工艺都在其中。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Aikatalo-1960》，作者或署名为作者不详（源站未著录），年代著录为1960。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1960 and attributed to the attributed maker, Aikatalo-1960 uses photographic print to address
+  selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
+  its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1960，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Aikatalo-1960 (the attributed maker, 1960) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Aikatalo-1960](https://photo20c.chenhua.net/photos/1960s/auto-4d48c2d0-6ff80fc4.jpg)
@@ -87,3 +94,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1960 年的赫尔辛基处于战后重建与城市扩张期，新建筑以现代主义风格为主；Aikatalo 的施工照片属于建筑档案——脚手架、结构与周边环境的记录，是研究赫尔辛基城市建筑史的第一手材料，照片存于市档案。这类照片由市政档案保存，记录的是城市生长的过程。
 
 看这张照片先看施工状态：脚手架的层数、结构的进度——一座 1960 年的在建建筑，就是城市生长史的切片；施工照片与竣工照并看，才能读出工期；照片存于赫尔辛基市档案，编号 HS 11，市档案保存了施工各阶段，照片可与竣工图对照，工期与工艺都在其中。
+
+## English
+
+Dated around 1960 and attributed to the attributed maker, Aikatalo-1960 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Aikatalo-1960 (the attributed maker, 1960) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

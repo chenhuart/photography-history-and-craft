@@ -74,6 +74,13 @@ note: '一张 1877 年的纪实照片：「Recruiting Sergeants at Westminster�
   看这张照片先分三层：征兵的官方场面在哪、候征或围观的人站在哪、背景建筑如何点出威斯敏斯特——社会纪实的读法，是从人群的位置关系读起，而不是先找主角。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Recruiting Sergeants at Westminster》，作者或署名为John Thomson，年代著录为1877。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1877 and attributed to John Thomson, Recruiting Sergeants at Westminster uses photographic print
+  to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing
+  its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1877，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Recruiting Sergeants at Westminster (John Thomson, 1877) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Recruiting Sergeants at Westminster](https://photo19c.chenhua.net/photos/1870s/cle-0d6f61d4-f7a538cc.jpg)
@@ -83,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Thomson 是苏格兰摄影先驱，1870 年代曾周游东亚记录风土，也回到伦敦拍摄街头底层生活；这批 1877 年的照片多属他在伦敦的社会纪实。威斯敏斯特是伦敦的政治中心，征兵场景出现在这里，说明照片记录的是城市与国家机器的交汇面——队列、告示与围观者，都是十九世纪后期都市动员的日常景观。当时的照片多为蛋白印相：以蛋清与盐调感光纸分版接触印相，画面呈银褐色调，适合收藏册流通。
 
 看这张照片先分三层：征兵的官方场面在哪、候征或围观的人站在哪、背景建筑如何点出威斯敏斯特——社会纪实的读法，是从人群的位置关系读起，而不是先找主角。
+
+## English
+
+Dated around 1877 and attributed to John Thomson, Recruiting Sergeants at Westminster uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, Recruiting Sergeants at Westminster (John Thomson, 1877) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

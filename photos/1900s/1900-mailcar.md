@@ -77,6 +77,13 @@ note: '一张约 1900 年的照片：波士顿街头一辆会分拣信件的邮�
   我们收它，是因为「现代生活」最早的形状，常常藏在这种不起眼的设施里。看这张照片先找车厢上的邮政标识与轨道，再想那年的城市邮件流：城市的速度，就是这样一格一格被运走的。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的官方档案文献《波士顿的邮政有轨车》，作者或署名为作者不详（源站未著录），年代著录为约 1900。它来自史密森尼 国家邮政博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1900 by the attributed maker, 波士顿的邮政有轨车 belongs to the visual tradition of North America and
+  is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with
+  composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为北美序列补充一件官方档案样本，年代著录为约 1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, 波士顿的邮政有轨车 (the attributed maker, 1900) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![波士顿的邮政有轨车](https://photo20c.chenhua.net/photos/1900s/1900-mailcar-671827ea.jpg)
@@ -86,3 +93,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 有轨车是当时波士顿的骨干交通，而这辆车身兼第二职：分拣与运输同车完成，邮件流跟着轨道流。这类图像的价值在于记录「现代生活」的基础设施——没有宣言，只有一辆兼作邮局的载具；邮政体系的效率，就写在它的车身结构上。
 
 我们收它，是因为「现代生活」最早的形状，常常藏在这种不起眼的设施里。看这张照片先找车厢上的邮政标识与轨道，再想那年的城市邮件流：城市的速度，就是这样一格一格被运走的。
+
+## English
+
+Created around 1900 by the attributed maker, 波士顿的邮政有轨车 belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the North America sequence, 波士顿的邮政有轨车 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

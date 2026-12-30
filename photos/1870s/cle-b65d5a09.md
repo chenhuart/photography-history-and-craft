@@ -79,6 +79,14 @@ note: '一张约 19 世纪末的摄影影像，馆藏题名为《Untitled (Venet
   看这张照片先找船身的弧线、船夫与桨，再留意水面与建筑的倒影——贡多拉题材的味道，多半在水光与拱门的组合里。19 世纪末的威尼斯影像多由本地照相馆与旅行摄影者制作，供访客带走这座城市的记忆。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Untitled (Venetian Gondola)》，作者或署名为作者不详（源站未著录），年代著录为late 1800s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Untitled (Venetian Gondola) by the attributed maker (c. 1875) is a photographic print work in the regional
+  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
+  is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为late 1800s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Untitled (Venetian Gondola) (the attributed maker, 1875) serves as a
+  photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Untitled (Venetian Gondola)](https://photo19c.chenhua.net/photos/1870s/cle-b65d5a09-e3e6e6b9.jpg)
@@ -92,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 该馆同批入藏多张同年代水城照片，可互为参照。
 
 看这张照片先找船身的弧线、船夫与桨，再留意水面与建筑的倒影——贡多拉题材的味道，多半在水光与拱门的组合里。19 世纪末的威尼斯影像多由本地照相馆与旅行摄影者制作，供访客带走这座城市的记忆。
+
+## English
+
+Untitled (Venetian Gondola) by the attributed maker (c. 1875) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Untitled (Venetian Gondola) (the attributed maker, 1875) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

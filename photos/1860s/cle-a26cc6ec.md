@@ -77,6 +77,13 @@ note: '一帧摄于 1863 至 1870 年间的山景照片：西姆拉，从 Jakko 
   看这张照片先找山脊的走向：哪一道是 Jakko、哪一道在更远处；再看西侧地平线——望西的画面里，远方往往连着平原的边界，那是山站看世界的方向。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Shimla. From Mount Jakko, Looking West》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1863 by Samuel Bourne, Shimla. From Mount Jakko, Looking West belongs to the visual tradition
+  of South Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Shimla. From Mount Jakko, Looking West (Samuel Bourne, 1863) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Shimla. From Mount Jakko, Looking West](https://photo19c.chenhua.net/photos/1860s/cle-a26cc6ec-29345e53.jpg)
@@ -88,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代西姆拉周边的高地既是军事与行政要点，也是避暑者的散步场所；伯恩的登高取景让山站与荒野在同一张照片里并存。CC0 许可下，这张照片可自由使用。
 
 看这张照片先找山脊的走向：哪一道是 Jakko、哪一道在更远处；再看西侧地平线——望西的画面里，远方往往连着平原的边界，那是山站看世界的方向。
+
+## English
+
+Created around 1863 by Samuel Bourne, Shimla. From Mount Jakko, Looking West belongs to the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the South Asia sequence, Shimla. From Mount Jakko, Looking West (Samuel Bourne, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

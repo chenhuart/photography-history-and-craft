@@ -37,9 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T11:32:39'
   raw_license: Public domain
   credit: Josephine Ethel Foster
-  description: Tram, Darlinghurst, Sydney, 1900 slnsw | Tram, Oxford and Flinders streets, Darlinghurst, Sydney,
-    1900, by Josephine Ethel Foster, vintage glass negative, Morrison Collection, State Library of New South Wales,
-    ON 146/218 | State Library of New South Wales, ON 146/218 | 1900
+  description: Tram, Darlinghurst, Sydney, 1900 slnsw | Tram, Oxford and Flinders streets, Darlinghurst, Sydney, 1900, by
+    Josephine Ethel Foster, vintage glass negative, Morrison Collection, State Library of New South Wales, ON 146/218 | State
+    Library of New South Wales, ON 146/218 | 1900
   date_original: '1900'
   source_ref: File:Tram, Darlinghurst, Sydney, 1900 slnsw.jpg
   file_or_record: File:Tram, Darlinghurst, Sydney, 1900 slnsw.jpg
@@ -83,6 +83,13 @@ note: '一张 1900 年的纪实照片：悉尼达令赫斯特（Darlinghurst）�
   看这张照片先找电车：它是画面里唯一「动」的元素；再看街道坡度——达令赫斯特的坡地与电车轨道的关系，就是城市地形的证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《Tram, Darlinghurst, Sydney, 1900 slnsw》，作者或署名为Josephine Ethel Foster，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1900 by Josephine Ethel Foster, Tram, Darlinghurst, Sydney, 1900 slnsw belongs to the visual
+  tradition of Oceania and is rendered in photographic print. It can be read as a selected themes image within regional visual
+  tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为大洋洲序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Oceania sequence, Tram, Darlinghurst, Sydney, 1900 slnsw (Josephine Ethel Foster, 1900) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Tram, Darlinghurst, Sydney, 1900 slnsw](https://photo20c.chenhua.net/photos/1900s/auto-da8ad46a-970ad39e.jpg)
@@ -94,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 玻璃底片是当时的档案载体，Morrison 合集让这批影像得以系统保存；公有领域开放。
 
 看这张照片先找电车：它是画面里唯一「动」的元素；再看街道坡度——达令赫斯特的坡地与电车轨道的关系，就是城市地形的证据。
+
+## English
+
+Created around 1900 by Josephine Ethel Foster, Tram, Darlinghurst, Sydney, 1900 slnsw belongs to the visual tradition of Oceania and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Oceania sequence, Tram, Darlinghurst, Sydney, 1900 slnsw (Josephine Ethel Foster, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

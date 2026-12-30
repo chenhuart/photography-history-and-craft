@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T12:02:50'
   raw_license: Public domain
   credit: Agence Rol. Agence photographique (commanditaire)
-  description: 'Mosquée de Paris, la salle du café et le fourneau : [photographie de presse] / [Agence Rol] | Sujet
-    : Cafés -- Paris (France) Paris (France) -- Mosquée de Paris Paris (France) -- Arrondissement (05e) Référence
-    bibliographique : Rol, 118078 Appartient à l’ensemble documentaire : Pho20Rol Image de presse Couverture : ..
-    avril 1927 Langue : français | Bibliothèque nationale de France | 1927 date QS:P571,+1927-00-00T00:00:00Z/9'
+  description: 'Mosquée de Paris, la salle du café et le fourneau : [photographie de presse] / [Agence Rol] | Sujet : Cafés
+    -- Paris (France) Paris (France) -- Mosquée de Paris Paris (France) -- Arrondissement (05e) Référence bibliographique
+    : Rol, 118078 Appartient à l’ensemble documentaire : Pho20Rol Image de presse Couverture : .. avril 1927 Langue : français
+    | Bibliothèque nationale de France | 1927 date QS:P571,+1927-00-00T00:00:00Z/9'
   date_original: '1927'
   source_ref: File:Mosquée de Paris, la salle du café et le fourneau - btv1b531772910.jpg
   file_or_record: File:Mosquée de Paris, la salle du café et le fourneau - btv1b531772910.jpg
@@ -82,6 +82,16 @@ note: '一张 1927 年 4 月的新闻照片：巴黎清真寺（Mosquée de Pari
   来源为法国国家图书馆 Rol 影像档案，公有领域。看这张照片先注意空间装饰的元素：瓷砖、拱券与水烟座椅的布置，说明这是北非建筑传统在巴黎的移植——一张咖啡馆照片，拍下的是一座清真寺的公共生活面；注意顾客的位置与姿态，那是社交空间的日常使用。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: '本页是一件收录于欧洲图像序列的纪实照片文献《Mosquée de Paris, la salle du café et le fourneau : [photographie de presse] / [》，作者或署名为Agence
+  Rol. Agence photographique，年代著录为1927。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。'
+description_en: 'Mosquée de Paris, la salle du café et le fourneau : [photographie de presse] / [Agence Rol (Agence Rol. Agence
+  photographique, c. 1927) is a photographic print work from Europe, placed within regional visual tradition and centred on
+  the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to
+  the source page for title, medium and collection details.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1927，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: 'In the Europe sequence, Mosquée de Paris, la salle du café et le fourneau : [photographie de presse] / [ (Agence
+  Rol. Agence photographique, 1927) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.'
 ---
 
 ![Mosquée de Paris, la salle du café et le fourneau : \[photographie de presse\] / \[Agence Rol\]](https://photo20c.chenhua.net/photos/1920s/auto-0213c3fa-66b1adb1.jpg)
@@ -91,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 巴黎清真寺 1926 年落成，是北非移民在法国社区宗教与社交生活的中心；寺内的咖啡馆与水烟区是男性访客的社交场所。ROL 图片社为报纸拍摄的内部场景照片，记录了这座建筑如何同时承担宗教、休闲与社区功能——一座清真寺的咖啡馆，是移民社群在异国的生活支点。
 
 来源为法国国家图书馆 Rol 影像档案，公有领域。看这张照片先注意空间装饰的元素：瓷砖、拱券与水烟座椅的布置，说明这是北非建筑传统在巴黎的移植——一张咖啡馆照片，拍下的是一座清真寺的公共生活面；注意顾客的位置与姿态，那是社交空间的日常使用。
+
+## English
+
+Mosquée de Paris, la salle du café et le fourneau : [photographie de presse] / [Agence Rol (Agence Rol. Agence photographique, c. 1927) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Mosquée de Paris, la salle du café et le fourneau : [photographie de presse] / [ (Agence Rol. Agence photographique, 1927) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

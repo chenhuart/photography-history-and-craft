@@ -59,8 +59,7 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/8/83/SEKONIC_TWINMATE_L208.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/83/SEKONIC_TWINMATE_L208.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: '一张 2017 年 4 月 24 日拍摄的测光表照片：世光（Sekonic）Twinmate L-208 指针式测光表，记录署名 Gisling，CC BY-SA 4.0 授权；源站题名即「SEKONIC TWINMATE
-  L208」。
+note: '一张 2017 年 4 月 24 日拍摄的测光表照片：世光（Sekonic）Twinmate L-208 指针式测光表，记录署名 Gisling，CC BY-SA 4.0 授权；源站题名即「SEKONIC TWINMATE L208」。
 
   原注的读法是「表盘上的模式一目了然」：双指针分别指示光圈与快门组合，测光模式的差异在表盘上一目了然。测光模式里评价测光看全局、中央重点看中心、点测看小块；指针式表盘把光圈与快门两组数值直接画在刻度盘上，读数与模式的关系看得见、摸得着。模式选错，读数再准也白搭。
 
@@ -72,6 +71,13 @@ note: '一张 2017 年 4 月 24 日拍摄的测光表照片：世光（Sekonic�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 1b1a2f7bc0873d8c503958017d40c9c20a899cbfba8260478d9cc553ac2fa9b7
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《世光 Twinmate L-208》，作者或署名为Gisling，年代著录为2017-04-24 19:33:03。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2017 by Gisling, SEKONIC TWINMATE L208.jpg belongs to the visual tradition of transregional
+  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2017-04-24 19:33:03，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, SEKONIC TWINMATE L208.jpg (Gisling, 2017) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -86,3 +92,9 @@ image_sha256: 1b1a2f7bc0873d8c503958017d40c9c20a899cbfba8260478d9cc553ac2fa9b7
 看这块表盘先找双指针：一根指光圈、一根指快门，两根针落在哪组刻度上，就是当前模式的读数——读对模式才读得对数。
 
 表盘正面朝向镜头，双指针与刻度环的细节清晰可辨——指针式测光表把读数方式全部画在盘面上，直观性正是它的设计语言。
+
+## English
+
+Created around 2017 by Gisling, SEKONIC TWINMATE L208.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, SEKONIC TWINMATE L208.jpg (Gisling, 2017) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

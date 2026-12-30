@@ -75,6 +75,13 @@ note: '一张 1878–80 年间的蛋白印相照片：「The Khan of Lalpura and
   看这张照片先排座位与站位：英军军官与地方首领的位置关系如何安排——合影的构图就是外交的构图；再看服饰细节：军装的徽章与地方的头巾、佩饰，是两种权力语言的并置。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《The Khan of Lalpura and Officers》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'The Khan of Lalpura and Officers by John Burke (c. 1878) is a albumen print work in the regional visual tradition
+  tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how
+  space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1878–80，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, The Khan of Lalpura and Officers (John Burke, 1878) serves as a albumen
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![The Khan of Lalpura and Officers](https://photo19c.chenhua.net/photos/1870s/cle-178ec7b9-bed777a9.jpg)
@@ -84,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这批照片多为 1878–80 年间英属印度军队在西北 frontier 的行军记录：拉尔普拉是开伯尔山口一带的村落与要塞，英军在这一带与地方势力周旋，与地方首领的合影属于「外交记录」——人物并置、姿态端正，照片本身就是双方关系的物证。蛋白印相是当时照片复制的主流工艺：以蛋清与盐调感光纸分版接触印相，适合成批流通，画面呈温润的银褐色调，军装与头巾的织物差异在影调里仍可分辨。Burke 的署名说明这批照片多与随军摄影团队相关，具体拍摄者身份以馆藏著录为准。
 
 看这张照片先排座位与站位：英军军官与地方首领的位置关系如何安排——合影的构图就是外交的构图；再看服饰细节：军装的徽章与地方的头巾、佩饰，是两种权力语言的并置。
+
+## English
+
+The Khan of Lalpura and Officers by John Burke (c. 1878) is a albumen print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, The Khan of Lalpura and Officers (John Burke, 1878) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

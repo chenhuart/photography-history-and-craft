@@ -64,13 +64,20 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 1ef04ee98328341dfc13dda4e2ed86320bd69ed8bdcaadaecf5714628efe7c57
 image_processing: long-edge-1600-q82
-note: '一张约 1882 至 1887 年间的纪实照片：占西专员公署（Commissioner’s house）建筑外观，位于相片正面。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号
-  2023.121.10.1），CC0 开放。
+note: '一张约 1882 至 1887 年间的纪实照片：占西专员公署（Commissioner’s house）建筑外观，位于相片正面。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.10.1），CC0
+  开放。
 
 
   专员（Commissioner）是英属印度分区的行政长官，其官邸是驻地的权力地标；Deen Dayal 拍摄了大量驻地建筑——官邸、教堂、兵营——它们与人物合影共同构成 1880 年代占西的「城市档案」，而这类建筑影像在当时的留存极为有限，是重建驻地城镇面貌的少数材料。看这张照片先找建筑的细部：外廊、窗户与屋顶的形式是殖民时期公共建筑的通用语汇；再看镜头前有无行人——官邸影像的价值一半在建筑，一半在其周围的生活痕迹；同一页上还有牧师居所与无题帧，一页拼出一段驻地史。一页拼出一段驻地史：官邸、牧师居所与无题帧同页，行政与宗教互为注脚。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Commissioner's house, Jhansi (recto)》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Commissioner''s house, Jhansi (recto) by Raja Deen Dayal (c. 1882) is a photographic print work in the regional
+  visual tradition tradition of South Asia. The image opens a selected themes theme: consider how the main subject is framed,
+  how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Commissioner's house, Jhansi (recto) (Raja Deen Dayal, 1882) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Commissioner's house, Jhansi (recto)](https://photo19c.chenhua.net/photos/1880s/cle-4a53bbf0-1ef04ee9.jpg)
@@ -78,3 +85,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张约 1882 至 1887 年间的纪实照片：占西专员公署（Commissioner’s house）建筑外观，位于相片正面。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.10.1），CC0 开放。
 
 专员（Commissioner）是英属印度分区的行政长官，其官邸是驻地的权力地标；Deen Dayal 拍摄了大量驻地建筑——官邸、教堂、兵营——它们与人物合影共同构成 1880 年代占西的「城市档案」，而这类建筑影像在当时的留存极为有限，是重建驻地城镇面貌的少数材料。看这张照片先找建筑的细部：外廊、窗户与屋顶的形式是殖民时期公共建筑的通用语汇；再看镜头前有无行人——官邸影像的价值一半在建筑，一半在其周围的生活痕迹；同一页上还有牧师居所与无题帧，一页拼出一段驻地史。一页拼出一段驻地史：官邸、牧师居所与无题帧同页，行政与宗教互为注脚。
+
+## English
+
+Commissioner's house, Jhansi (recto) by Raja Deen Dayal (c. 1882) is a photographic print work in the regional visual tradition tradition of South Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the South Asia sequence, Commissioner's house, Jhansi (recto) (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

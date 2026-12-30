@@ -77,6 +77,13 @@ note: '一张 1969 年 7 月 20 日的航天影像：阿波罗 11 号月面行�
   看这张影像先看画面的质量：视频信号的颗粒、月面场景的构图——一场全球直播的中间帧，就是登月任务的另一条证据链；胶片与视频双轨记录，才拼出完整的月面行走；电视把登月变成直播事件，静帧是直播的证据，视频档案与胶片档案并列，两条证据链都收进任务档案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Apollo 11 video after moonwalk》，作者或署名为NASA，年代著录为1969。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1969 and attributed to NASA, Apollo 11 video after moonwalk uses photographic print to address
+  selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
+  its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1969，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Apollo 11 video after moonwalk (NASA, 1969) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Apollo 11 video after moonwalk](https://photo20c.chenhua.net/photos/1960s/auto-d01d997c-57d08a91.jpg)
@@ -86,3 +93,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1969 年 7 月 20 日，阿姆斯特朗与奥尔德林在月面活动约两小时；任务期间的电视直播把月面画面传回地球，数亿人观看。这帧静帧属于电视传输的记录——月面行走不仅被胶片拍下，也被视频信号记录，双轨存档；电视把登月从新闻变成了直播事件。
 
 看这张影像先看画面的质量：视频信号的颗粒、月面场景的构图——一场全球直播的中间帧，就是登月任务的另一条证据链；胶片与视频双轨记录，才拼出完整的月面行走；电视把登月变成直播事件，静帧是直播的证据，视频档案与胶片档案并列，两条证据链都收进任务档案。
+
+## English
+
+Dated around 1969 and attributed to NASA, Apollo 11 video after moonwalk uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Apollo 11 video after moonwalk (NASA, 1969) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

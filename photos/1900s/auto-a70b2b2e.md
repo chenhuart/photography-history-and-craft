@@ -76,6 +76,15 @@ note: '一张 1900 年的纪实照片：阿根廷的香烟广告。源站著录�
   世纪之交阿根廷的烟草工业正在扩张，广告是商业影像的早期形态——印刷广告与店铺陈列是主要渠道，这张照片记录的可能是店铺招牌或产品陈列。商业广告影像是城市消费史的入口：它告诉你当时的人在买什么、商家如何吆喝。看这张照片先找画面里的文字与标识——广告的核心信息往往就在那几行字里；再想店铺的门面与街道的关系，那是消费场景的完整语境。世纪之交的阿根廷经历了咖啡与烟草消费的大众化，香烟广告从海报走向店铺与街头。这类照片记录的可能是店招或产品陈列，是研究拉美消费史与广告史的基层材料。广告影像的价值在于它记录了商家对大众心理的理解方式。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《El telegrafo fabrica tabaco argentina 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: El telegrafo fabrica tabaco argentina 1900 (the attributed maker, c. 1900) is a photographic print work from
+  transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, El telegrafo fabrica tabaco argentina 1900 (the attributed maker, 1900)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![El telegrafo fabrica tabaco argentina 1900](https://photo20c.chenhua.net/photos/1900s/auto-a70b2b2e-df04a633.jpg)
@@ -83,3 +92,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张 1900 年的纪实照片：阿根廷的香烟广告。源站著录很短：「阿根廷的香烟广告」，画面与烟草商业相关。记录署名作者不详，来源维基共享资源，公有领域。
 
 世纪之交阿根廷的烟草工业正在扩张，广告是商业影像的早期形态——印刷广告与店铺陈列是主要渠道，这张照片记录的可能是店铺招牌或产品陈列。商业广告影像是城市消费史的入口：它告诉你当时的人在买什么、商家如何吆喝。看这张照片先找画面里的文字与标识——广告的核心信息往往就在那几行字里；再想店铺的门面与街道的关系，那是消费场景的完整语境。世纪之交的阿根廷经历了咖啡与烟草消费的大众化，香烟广告从海报走向店铺与街头。这类照片记录的可能是店招或产品陈列，是研究拉美消费史与广告史的基层材料。广告影像的价值在于它记录了商家对大众心理的理解方式。
+
+## English
+
+El telegrafo fabrica tabaco argentina 1900 (the attributed maker, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, El telegrafo fabrica tabaco argentina 1900 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

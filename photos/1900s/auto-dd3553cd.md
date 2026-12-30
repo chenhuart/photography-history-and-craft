@@ -39,8 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T12:04:07'
   raw_license: Public domain
   credit: Lewis Hine
-  description: A little spinner in a Georgia Cotton Mill. | U.S. National Archives and Records Administration |
-    January 1909 date QS:P571,+1909-01-00T00:00:00Z/10
+  description: A little spinner in a Georgia Cotton Mill. | U.S. National Archives and Records Administration | January 1909
+    date QS:P571,+1909-01-00T00:00:00Z/10
   date_original: '1909'
   source_ref: File:A little spinner in a Georgia Cotton Mill. - NARA - 523157.jpg
   file_or_record: File:A little spinner in a Georgia Cotton Mill. - NARA - 523157.jpg
@@ -83,6 +83,15 @@ note: '一张 1909 年 1 月的纪实照片：佐治亚州一家棉纺厂里的�
   看这张照片先量孩子与机器的比例——童工问题的全部论点都在这个比例里；再找纱锭与线轴：纺纱厂的声音与灰尘被照片留成了静止的证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《A little spinner in a Georgia Cotton Mill. - NARA - 523157》，作者或署名为Lewis Hine，年代著录为1909。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: A little spinner in a Georgia Cotton Mill. - NARA - 523157 (Lewis Hine, c. 1909) is a photographic print work
+  from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1909，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, A little spinner in a Georgia Cotton Mill. - NARA - 523157 (Lewis Hine,
+  1909) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![A little spinner in a Georgia Cotton M](https://photo20c.chenhua.net/photos/1900s/auto-dd3553cd-1e3a6080.jpg)
@@ -94,3 +103,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1909 年是进步时代的高潮年份：罗斯福总统于该年召开州长会议讨论童工问题，海因的照片与记录是这场运动最重要的证据。这张照片公有领域开放。
 
 看这张照片先量孩子与机器的比例——童工问题的全部论点都在这个比例里；再找纱锭与线轴：纺纱厂的声音与灰尘被照片留成了静止的证据。
+
+## English
+
+A little spinner in a Georgia Cotton Mill. - NARA - 523157 (Lewis Hine, c. 1909) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, A little spinner in a Georgia Cotton Mill. - NARA - 523157 (Lewis Hine, 1909) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

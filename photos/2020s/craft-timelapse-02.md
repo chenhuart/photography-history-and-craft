@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-12-11T13:53:22'
   raw_license: CC BY-SA 4.0
   credit: Own work
-  description: Circumpolar stars in star trails over antennas at night, as seen from the water tower in Tuntorp,
-    Brastad, Lysekil Municipality, Sweden.
+  description: Circumpolar stars in star trails over antennas at night, as seen from the water tower in Tuntorp, Brastad,
+    Lysekil Municipality, Sweden.
   date_original: '2024-09-06 22:26:44'
   source_ref: File:Circumpolar stars in star trails over antennas in Tuntorp, Brastad.jpg
   file_or_record: File:Circumpolar stars in star trails over antennas in Tuntorp, Brastad.jpg
@@ -71,6 +71,15 @@ note: '一张 2024 年 9 月 6 日夜间拍摄的照片：瑞典 Tuntorp 天线�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 26907d2f775943d4a6e98cdb67139ef58ad2880fd06a3ba5e217ee7fe7cbfca1
+description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《天线上空拱极星轨》，作者或署名为W.carter，年代著录为2024-09-06 22:26:44。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Circumpolar stars in star trails over antennas in Tuntorp, Brastad.jpg (W.carter, c. 2024) is a photographic
+  print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2024-09-06 22:26:44，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Circumpolar stars in star trails over antennas in Tuntorp, Brastad.jpg (W.carter, 2024)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 
@@ -83,3 +92,9 @@ image_sha256: 26907d2f775943d4a6e98cdb67139ef58ad2880fd06a3ba5e217ee7fe7cbfca1
 看这张星轨先找圆心：所有弧线绕着天极转，拱极星不离地平线——天线做前景参照，地球的自转签名就写在弧线的圆心里；Tuntorp 的天线做前景，把「地面」与「天旋」钉在同一帧里——延时序列的完整性，决定弧线是否连续。
 
 弧线绕天极旋转，拱极星不离地平线——天线做前景参照，地面与天旋钉在同一帧里，地球自转的签名写在圆心。
+
+## English
+
+Circumpolar stars in star trails over antennas in Tuntorp, Brastad.jpg (W.carter, c. 2024) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Circumpolar stars in star trails over antennas in Tuntorp, Brastad.jpg (W.carter, 2024) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

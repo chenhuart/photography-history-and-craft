@@ -39,22 +39,19 @@ license_snapshot:
   fetched_at: '2026-11-09T10:00:28'
   raw_license: CC0
   credit: Rijksmuseum
-  description: 'Gezicht op de Taj Mahal vanaf de zijkant in Agra Agra-Taj-Mahal side view (titel op object), RP-F-F02433
-    | Identificatie Titel(s): Gezicht op de Taj Mahal vanaf de zijkant in Agra. Agra-Taj-Mahal side view (titel
-    op object) Objecttype: foto Objectnummer: RP-F-F02433 Vervaardiging Vervaardiger: fotograaf: anoniem Plaats
-    vervaardiging: onbekend Datering: 1850 - 1900 Fysieke kenmerken: albuminedruk Materiaal: papier karton Techniek:
-    albuminedruk Afmetingen: foto: h 221 mm × b 284 mm, blad: h 237 mm × b 318 mm Onderwerp Wat: palace Waar: Taj
-    Mahal Verwerving en rechten Verwerving: overdracht van b'
+  description: 'Gezicht op de Taj Mahal vanaf de zijkant in Agra Agra-Taj-Mahal side view (titel op object), RP-F-F02433 |
+    Identificatie Titel(s): Gezicht op de Taj Mahal vanaf de zijkant in Agra. Agra-Taj-Mahal side view (titel op object) Objecttype:
+    foto Objectnummer: RP-F-F02433 Vervaardiging Vervaardiger: fotograaf: anoniem Plaats vervaardiging: onbekend Datering:
+    1850 - 1900 Fysieke kenmerken: albuminedruk Materiaal: papier karton Techniek: albuminedruk Afmetingen: foto: h 221 mm
+    × b 284 mm, blad: h 237 mm × b 318 mm Onderwerp Wat: palace Waar: Taj Mahal Verwerving en rechten Verwerving: overdracht
+    van b'
   date_original: '1850'
-  source_ref: File:Gezicht op de Taj Mahal vanaf de zijkant in Agra Agra-Taj-Mahal side view (titel op object),
-    RP-F-F02433.jpg
-  file_or_record: File:Gezicht op de Taj Mahal vanaf de zijkant in Agra Agra-Taj-Mahal side view (titel op object),
-    RP-F-F02433.jpg
+  source_ref: File:Gezicht op de Taj Mahal vanaf de zijkant in Agra Agra-Taj-Mahal side view (titel op object), RP-F-F02433.jpg
+  file_or_record: File:Gezicht op de Taj Mahal vanaf de zijkant in Agra Agra-Taj-Mahal side view (titel op object), RP-F-F02433.jpg
 evidence:
   claim: 1850 《Gezicht op de Taj Mahal vanaf de zijka》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Gezicht op de Taj Mahal vanaf de zijkant in Agra Agra-Taj-Mahal side view (titel op object),
-    RP-F-F02433.jpg
+  catalog_id: File:Gezicht op de Taj Mahal vanaf de zijkant in Agra Agra-Taj-Mahal side view (titel op object), RP-F-F02433.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Gezicht_op_de_Taj_Mahal_vanaf_de_zijkant_in_Agra_Agra-Taj-Mahal_side_view_(titel_op_object),_RP-F-F02433.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -88,6 +85,15 @@ note: '一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名
   看这张照片先找穹顶的弧线与塔楼的对称：泰姬陵的对称性在正面最明显，在侧面则变成另一种秩序——同一座建筑，从不同方向拍，等于不同的照片；侧面这张的价值，正在于它把「正面照」没说清的结构说清了。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Gezicht op de Taj Mahal vanaf de zijkant in Agra Agra-Taj-Mahal side view》，作者或署名为Rijksmuseum，年代著录为1850。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Gezicht op de Taj Mahal vanaf de zijkant in Agra Agra-Taj-Mahal side view (Rijksmuseum, c. 1850) is a photographic
+  print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1850，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Gezicht op de Taj Mahal vanaf de zijkant in Agra Agra-Taj-Mahal side view (Rijksmuseum,
+  1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Gezicht op de Taj Mahal vanaf de zijka](https://photo19c.chenhua.net/photos/1850s/auto-c32f9a86-50b73958.jpg)
@@ -97,3 +103,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 侧面角度与正面、背面的组合，构成 19 世纪泰姬陵摄影的「多视角档案」：荷兰国家博物馆这批照片把建筑从四个方向各拍一遍，近似一套图像志。侧面照最能看出穹顶与四座小塔的体量关系，也能看出陵墓与平台、 Garden 的布局——正面照看气势，侧面照看结构。
 
 看这张照片先找穹顶的弧线与塔楼的对称：泰姬陵的对称性在正面最明显，在侧面则变成另一种秩序——同一座建筑，从不同方向拍，等于不同的照片；侧面这张的价值，正在于它把「正面照」没说清的结构说清了。
+
+## English
+
+Gezicht op de Taj Mahal vanaf de zijkant in Agra Agra-Taj-Mahal side view (Rijksmuseum, c. 1850) is a photographic print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the South Asia sequence, Gezicht op de Taj Mahal vanaf de zijkant in Agra Agra-Taj-Mahal side view (Rijksmuseum, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

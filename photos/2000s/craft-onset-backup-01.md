@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-11T21:40:14'
   raw_license: CC BY 2.0
   credit: https://www.flickr.com/photos/zieak/3217657200/
-  description: Use of this image should point a link to www.zieak.com. Thank you! With some encouraging from my
-    parents I decided to get a netbook for my three week trip in Peru and Ecuador. As an avid blogger and p
+  description: Use of this image should point a link to www.zieak.com. Thank you! With some encouraging from my parents I
+    decided to get a netbook for my three week trip in Peru and Ecuador. As an avid blogger and p
   date_original: '2009-01-21 17:49:03'
   source_ref: File:Acer Aspire One Netbook first impressions.jpg
   file_or_record: File:Acer Aspire One Netbook first impressions.jpg
@@ -60,15 +60,23 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/b/bb/Acer_Aspire_One_Netbook_first_impressions.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/b/bb/Acer_Aspire_One_Netbook_first_impressions.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: '一张 2009 年 1 月 21 日由 Ryan McFarland 拍摄的 Acer Aspire One 上网本照片：记录来源维基共享资源，授权 CC BY 2.0。画面呈现一台 Acer Aspire One
-  上网本——外拍现场的工作站：轻便、省电、能跑备份软件，现场三件套里最常被忽略的一件；2009 年的上网本是「第二台电脑」的雏形：比笔记本轻、比手机能干活，外拍时用来整理照片、跑备份软件、做现场编辑，「拍完当场备份」从理想变成可能。外拍现场的工作流：上网本与高速存储卡是两个时代的备份节点——CFexpress
-  的高速让 RAW 连拍不卡顿，但现场备份的纪律不变：拍一张备一张，卡里不留原件；卡是消耗品，备份才是保险。
+note: '一张 2009 年 1 月 21 日由 Ryan McFarland 拍摄的 Acer Aspire One 上网本照片：记录来源维基共享资源，授权 CC BY 2.0。画面呈现一台 Acer Aspire One 上网本——外拍现场的工作站：轻便、省电、能跑备份软件，现场三件套里最常被忽略的一件；2009
+  年的上网本是「第二台电脑」的雏形：比笔记本轻、比手机能干活，外拍时用来整理照片、跑备份软件、做现场编辑，「拍完当场备份」从理想变成可能。外拍现场的工作流：上网本与高速存储卡是两个时代的备份节点——CFexpress 的高速让 RAW 连拍不卡顿，但现场备份的纪律不变：拍一张备一张，卡里不留原件；卡是消耗品，备份才是保险。
 
 
   这台上网本先想它的位置：外拍三件套（相机、存储卡、备份设备）里它是最容易被忽略的一环；再看接口——外拍备份的物理通道。2009 年的上网本笨重、屏幕小，但它让「现场备份」从口号变成可行的日常——工具的门槛降一点，纪律就能落地一点。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 748a7af1dc3b50a00b3647dea4aa62d78ad3d33a7a99d8a32d556d11651ebe17
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《外拍现场的上网本》，作者或署名为Ryan McFarland，年代著录为2009-01-21 17:49:03。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Acer Aspire One Netbook first impressions.jpg (Ryan McFarland, c. 2009) is a photographic print work from
+  transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2009-01-21 17:49:03，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Acer Aspire One Netbook first impressions.jpg (Ryan McFarland, 2009)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 
@@ -77,3 +85,9 @@ image_sha256: 748a7af1dc3b50a00b3647dea4aa62d78ad3d33a7a99d8a32d556d11651ebe17
 一张 2009 年 1 月 21 日由 Ryan McFarland 拍摄的 Acer Aspire One 上网本照片：记录来源维基共享资源，授权 CC BY 2.0。画面呈现一台 Acer Aspire One 上网本——外拍现场的工作站：轻便、省电、能跑备份软件，现场三件套里最常被忽略的一件；2009 年的上网本是「第二台电脑」的雏形：比笔记本轻、比手机能干活，外拍时用来整理照片、跑备份软件、做现场编辑，「拍完当场备份」从理想变成可能。外拍现场的工作流：上网本与高速存储卡是两个时代的备份节点——CFexpress 的高速让 RAW 连拍不卡顿，但现场备份的纪律不变：拍一张备一张，卡里不留原件；卡是消耗品，备份才是保险。
 
 这台上网本先想它的位置：外拍三件套（相机、存储卡、备份设备）里它是最容易被忽略的一环；再看接口——外拍备份的物理通道。2009 年的上网本笨重、屏幕小，但它让「现场备份」从口号变成可行的日常——工具的门槛降一点，纪律就能落地一点。
+
+## English
+
+Acer Aspire One Netbook first impressions.jpg (Ryan McFarland, c. 2009) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Acer Aspire One Netbook first impressions.jpg (Ryan McFarland, 2009) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

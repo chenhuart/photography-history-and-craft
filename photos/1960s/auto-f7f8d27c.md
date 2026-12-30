@@ -77,6 +77,14 @@ note: '一张 1960 年的纪实照片，源站著录只有一句「1960s Maranel
   补充：画面中车间天窗采光，工位与流水线排布清晰，工人在各工位作业；帧出自维基共享资源档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《1960s Maranello making cars》，作者或署名为作者不详（源站未著录），年代著录为1960。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 1960s Maranello making cars (the attributed maker, c. 1960) is a photographic print work from transregional
+  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1960，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, 1960s Maranello making cars (the attributed maker, 1960) serves as a
+  photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![1960s Maranello making cars](https://photo20c.chenhua.net/photos/1960s/auto-f7f8d27c-9f302524.jpg)
@@ -87,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这张照片先看车间的光与布局：六十年代的厂房采光靠天窗与自然光，工位排布说明当时生产的组织方式——流水线还没有今天那样被机器人接管。
 补充：画面中车间天窗采光，工位与流水线排布清晰，工人在各工位作业；帧出自维基共享资源档案影像。
+
+## English
+
+1960s Maranello making cars (the attributed maker, c. 1960) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, 1960s Maranello making cars (the attributed maker, 1960) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

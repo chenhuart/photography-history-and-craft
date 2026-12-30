@@ -46,6 +46,13 @@ event_group_topic: 瑞士航空111號班機空難
 event_group_size: 12
 event_audit_review_status: ai_heuristic
 image_sha256: 36ed9b28a982e8bd9aa78ac6cf0b91277e16e11c9181db76534b747423b90375
+description_zh: 本页是一件收录于世界图像序列的摄影文献《瑞士航空111號班機空難 · 影像 4》，作者或署名为FAA，年代著录为1998-09-02。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1998 by FAA, 瑞士航空111號班機空難 · 影像 4 belongs to the visual tradition of the world and is rendered
+  in photography. It can be read as a selected themes image within regional visual tradition: begin with composition, light
+  and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为1998-09-02，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the the world sequence, 瑞士航空111號班機空難 · 影像 4 (FAA, 1998) serves as a photography example of selected themes
+  imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 与「瑞士航空111號班機空難」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -55,3 +62,9 @@ image_sha256: 36ed9b28a982e8bd9aa78ac6cf0b91277e16e11c9181db76534b747423b90375
 主题讲述这架 MD-11 冲入大西洋后粉碎性解体；从文件名看，这帧图记录的正是残骸的影像——残骸分布是判断撞击角度与解体过程的关键证据。从来源文件名看，画面主体是残骸。
 
 两者的关系是「同一事件的物质证据」：主题是空难，图像是它的残骸记录。看这帧图先找残骸的散落范围，再想主题里的调查——FAA 参与的残骸影像，是事故报告里最直观的附件。（记录署名与许可以源站著录为准，图像内容与推断可能存在出入，观看时请以画面为准。）
+
+## English
+
+Created around 1998 by FAA, 瑞士航空111號班機空難 · 影像 4 belongs to the visual tradition of the world and is rendered in photography. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the the world sequence, 瑞士航空111號班機空難 · 影像 4 (FAA, 1998) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

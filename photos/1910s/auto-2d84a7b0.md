@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: Demonstration at the Red Cross Emergency Ambulance Station in Washington, D.C., during the influenza pandemic
-  of 1918 LCCN2016844533 (cropped)
+title: Demonstration at the Red Cross Emergency Ambulance Station in Washington, D.C., during the influenza pandemic of 1918
+  LCCN2016844533 (cropped)
 title_original: Demonstration at the Red Cross Emergen
 title_note: 按源站题名补全
 year: 1918
@@ -40,21 +40,21 @@ license_snapshot:
   fetched_at: '2026-11-09T10:07:40'
   raw_license: Public domain
   credit: National Photo Company Collection
-  description: 'Demonstration at the Red Cross Emergency Ambulance Station in Washington, D.C., during the influenza
-    pandemic of 1918 LCCN2016844533 (cropped) | Title: Demonstration at the Red Cross Emergency Ambulance Station
-    in Washington, D.C., during the influenza pandemic of 1918 Abstract/medium: 1 negative : glass ; 4 x 5 in. or
-    smaller | Library of Congress Catalog: https://lccn.loc.gov/2016844533 Image download: https://cdn.loc.gov/service/pnp/npcc/18600/18661v.jpg
-    Original url: https://www.loc.gov/pictures/item/2016844533/ | 1918'
+  description: 'Demonstration at the Red Cross Emergency Ambulance Station in Washington, D.C., during the influenza pandemic
+    of 1918 LCCN2016844533 (cropped) | Title: Demonstration at the Red Cross Emergency Ambulance Station in Washington, D.C.,
+    during the influenza pandemic of 1918 Abstract/medium: 1 negative : glass ; 4 x 5 in. or smaller | Library of Congress
+    Catalog: https://lccn.loc.gov/2016844533 Image download: https://cdn.loc.gov/service/pnp/npcc/18600/18661v.jpg Original
+    url: https://www.loc.gov/pictures/item/2016844533/ | 1918'
   date_original: '1918'
-  source_ref: File:Demonstration at the Red Cross Emergency Ambulance Station in Washington, D.C., during the influenza
+  source_ref: File:Demonstration at the Red Cross Emergency Ambulance Station in Washington, D.C., during the influenza pandemic
+    of 1918 LCCN2016844533 (cropped).jpg
+  file_or_record: File:Demonstration at the Red Cross Emergency Ambulance Station in Washington, D.C., during the influenza
     pandemic of 1918 LCCN2016844533 (cropped).jpg
-  file_or_record: File:Demonstration at the Red Cross Emergency Ambulance Station in Washington, D.C., during the
-    influenza pandemic of 1918 LCCN2016844533 (cropped).jpg
 evidence:
   claim: 1918 《Demonstration at the Red Cross Emergen》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Demonstration at the Red Cross Emergency Ambulance Station in Washington, D.C., during the influenza
-    pandemic of 1918 LCCN2016844533 (cropped).jpg
+  catalog_id: File:Demonstration at the Red Cross Emergency Ambulance Station in Washington, D.C., during the influenza pandemic
+    of 1918 LCCN2016844533 (cropped).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Demonstration_at_the_Red_Cross_Emergency_Ambulance_Station_in_Washington,_D.C.,_during_the_influenza_pandemic_of_1918_LCCN2016844533_(cropped).jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -82,8 +82,24 @@ note: 一张 1918 年拍摄的纪实照片，为国会图书馆藏版的裁剪�
   年流感大流行期间，红十字会救护站是培训与演练的中心，这类照片记录了救护动作的标准化过程。看这张裁剪版先注意画面边缘的切割方式——裁掉了什么、保留了什么，那是图像被重新编辑的痕迹，也是理解这张照片流传史的一层。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Demonstration at the Red Cross Emergency Ambulance Station in Washington, D.C., 》，作者或署名为National
+  Photo Company Collection，年代著录为1918。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Demonstration at the Red Cross Emergency Ambulance Station in Washington, D.C., during the by National Photo
+  Company Collection (c. 1918) is a photographic print work in the regional visual tradition tradition of North America. The
+  image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how
+  the source record documents the object.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1918，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Demonstration at the Red Cross Emergency Ambulance Station in Washington, D.C.,  (National
+  Photo Company Collection, 1918) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![Demonstration at the Red Cross Emergen](https://photo20c.chenhua.net/photos/1910s/auto-2d84a7b0-1f63d00d.jpg)
 
 一张 1918 年拍摄的纪实照片，为国会图书馆藏版的裁剪图：华盛顿特区红十字会急救救护车站点在流感大流行期间的一次演示，玻璃干版底片，尺寸 4×5 英寸或更小。作者为国家照片公司，来源为美国国会图书馆，编号 LCCN2016844533，经维基共享资源开放，公有领域。这张裁剪版与全幅照片出自同一底片，裁剪改变了画面重心，让观者的注意力集中在演示的主体上——这是图像流通中的常见操作：同一底片可以被裁成不同版本，用于不同的版面与用途。1918 年流感大流行期间，红十字会救护站是培训与演练的中心，这类照片记录了救护动作的标准化过程。看这张裁剪版先注意画面边缘的切割方式——裁掉了什么、保留了什么，那是图像被重新编辑的痕迹，也是理解这张照片流传史的一层。
+
+## English
+
+Demonstration at the Red Cross Emergency Ambulance Station in Washington, D.C., during the by National Photo Company Collection (c. 1918) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the North America sequence, Demonstration at the Red Cross Emergency Ambulance Station in Washington, D.C.,  (National Photo Company Collection, 1918) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

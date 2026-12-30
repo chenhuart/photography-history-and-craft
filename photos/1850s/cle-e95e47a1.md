@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 639686cd5de4e7ad3f6415307b1ae4cbec489dbd95792464b53b32c13e886213
 image_processing: long-edge-1600-q82
-note: '一张 1854 年的照片：题名「耶路撒冷阿拉伯街区街道」（Street in the Arab Quarter, Jerusalem），画面主体是耶路撒冷阿拉伯区的一条街道。记录署名奥古斯特·萨尔茨曼（Auguste
-  Salzmann，1824–1872），法国摄影师，现藏克利夫兰艺术博物馆，编号 1990.120，CC0 开放。
+note: '一张 1854 年的照片：题名「耶路撒冷阿拉伯街区街道」（Street in the Arab Quarter, Jerusalem），画面主体是耶路撒冷阿拉伯区的一条街道。记录署名奥古斯特·萨尔茨曼（Auguste Salzmann，1824–1872），法国摄影师，现藏克利夫兰艺术博物馆，编号
+  1990.120，CC0 开放。
 
 
   1854 年前后，萨尔茨曼作为法国官方考察队成员在圣地系统拍摄，是耶路撒冷摄影史的开创者之一。他的镜头既对准石材与遗迹，也对准日常生活：阿拉伯区的街道、市场与居民构成「活的古城」——与冷峻的遗迹形成互补。19 世纪中叶的耶路撒冷是奥斯曼城市，宗教圣地与市井生活共处一城，欧洲观察者带着「东方学」的滤镜取景，但也留下了难以替代的市井记录。湿版时代户外曝光以秒计，行人反而成了「静止的流」，这张街景因此是早期城市纪实标本。
@@ -74,6 +74,14 @@ note: '一张 1854 年的照片：题名「耶路撒冷阿拉伯街区街道」�
   看这张照片先看街道的纵深与两侧建筑：石墙的质感与阴影的分布——萨尔茨曼拍生活也拍石材，两个耶路撒冷在同一帧里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Street in the Arab Quarter, Jerusalem》，作者或署名为Auguste Salzmann，年代著录为1854。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Street in the Arab Quarter, Jerusalem by Auguste Salzmann (c. 1854) is a photographic print work in the regional
+  visual tradition tradition of West Asia and North Africa. The image opens a selected themes theme: consider how the main
+  subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1854，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the West Asia and North Africa sequence, Street in the Arab Quarter, Jerusalem (Auguste Salzmann, 1854) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Street in the Arab Quarter, Jerusalem](https://photo19c.chenhua.net/photos/1850s/cle-e95e47a1-639686cd.jpg)
@@ -83,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1854 年前后，萨尔茨曼作为法国官方考察队成员在圣地系统拍摄，是耶路撒冷摄影史的开创者之一。他的镜头既对准石材与遗迹，也对准日常生活：阿拉伯区的街道、市场与居民构成「活的古城」——与冷峻的遗迹形成互补。19 世纪中叶的耶路撒冷是奥斯曼城市，宗教圣地与市井生活共处一城，欧洲观察者带着「东方学」的滤镜取景，但也留下了难以替代的市井记录。湿版时代户外曝光以秒计，行人反而成了「静止的流」，这张街景因此是早期城市纪实标本。
 
 看这张照片先看街道的纵深与两侧建筑：石墙的质感与阴影的分布——萨尔茨曼拍生活也拍石材，两个耶路撒冷在同一帧里。
+
+## English
+
+Street in the Arab Quarter, Jerusalem by Auguste Salzmann (c. 1854) is a photographic print work in the regional visual tradition tradition of West Asia and North Africa. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the West Asia and North Africa sequence, Street in the Arab Quarter, Jerusalem (Auguste Salzmann, 1854) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

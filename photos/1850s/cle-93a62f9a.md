@@ -64,17 +64,25 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 3250425aae5b8da587240e38b05ae889d8d8cad1f9a17031df189d8762f6e401
 image_processing: long-edge-1600-q82
-note: '一张 1857 至 1858 年的肖像照片：题名「约翰·D. 洛克菲勒像」（Portrait of John D. Rockefeller），画中人即未来的标准石油创始人，其时年仅二十七岁上下，尚未登上石油王座。记录署名
-  William C. North（1814–1890），俄亥俄州摄影师，现藏克利夫兰艺术博物馆，编号 2023.130，CC0 开放。
+note: '一张 1857 至 1858 年的肖像照片：题名「约翰·D. 洛克菲勒像」（Portrait of John D. Rockefeller），画中人即未来的标准石油创始人，其时年仅二十七岁上下，尚未登上石油王座。记录署名 William
+  C. North（1814–1890），俄亥俄州摄影师，现藏克利夫兰艺术博物馆，编号 2023.130，CC0 开放。
 
 
-  这是一张罕见的时间胶囊：洛克菲勒的石油帝国在 1863 年才开始，1857 年的他仍是克利夫兰的佣金商人与早期投资者——照片先于传奇。俄亥俄的摄影师为本地工商界拍摄肖像蔚然成风，客户名单里后来出了州长、参议员与实业家。此类影像多为
-  albumen 印相（蛋白印相），影调柔和，适合表现正装的毛呢与马甲面料。
+  这是一张罕见的时间胶囊：洛克菲勒的石油帝国在 1863 年才开始，1857 年的他仍是克利夫兰的佣金商人与早期投资者——照片先于传奇。俄亥俄的摄影师为本地工商界拍摄肖像蔚然成风，客户名单里后来出了州长、参议员与实业家。此类影像多为 albumen
+  印相（蛋白印相），影调柔和，适合表现正装的毛呢与马甲面料。
 
 
   看这张肖像先找眼神与衣领：一张后来的巨富像拍于发迹之前，表情里有没有预示——当然不保证有；但衣着的规整与镜头的郑重，已经是那个年代对「体面」的全部定义。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Portrait of John D. Rockefeller》，作者或署名为William C. North，年代著录为1857–58。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Portrait of John D. Rockefeller by William C. North (c. 1857) is a photographic print work in the regional
+  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
+  is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1857–58，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Portrait of John D. Rockefeller (William C. North, 1857) serves as a
+  photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Portrait of John D. Rockefeller](https://photo19c.chenhua.net/photos/1850s/cle-93a62f9a-3250425a.jpg)
@@ -84,3 +92,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这是一张罕见的时间胶囊：洛克菲勒的石油帝国在 1863 年才开始，1857 年的他仍是克利夫兰的佣金商人与早期投资者——照片先于传奇。俄亥俄的摄影师为本地工商界拍摄肖像蔚然成风，客户名单里后来出了州长、参议员与实业家。此类影像多为 albumen 印相（蛋白印相），影调柔和，适合表现正装的毛呢与马甲面料。
 
 看这张肖像先找眼神与衣领：一张后来的巨富像拍于发迹之前，表情里有没有预示——当然不保证有；但衣着的规整与镜头的郑重，已经是那个年代对「体面」的全部定义。
+
+## English
+
+Portrait of John D. Rockefeller by William C. North (c. 1857) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Portrait of John D. Rockefeller (William C. North, 1857) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

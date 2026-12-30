@@ -64,12 +64,10 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 2ab4e3ca4fd75e6f0f260aab76f983400377600866a2a8f93b08694528b24f85
 image_processing: long-edge-1600-q82
-note: '一张 1878 至 1880 年的蛋白印相照片，题名《General View of Dakka》（达卡全景），记录署名 John Burke；来源为克利夫兰艺术博物馆（馆藏编号 2024.6.x），CC0 1.0
-  开放。
+note: '一张 1878 至 1880 年的蛋白印相照片，题名《General View of Dakka》（达卡全景），记录署名 John Burke；来源为克利夫兰艺术博物馆（馆藏编号 2024.6.x），CC0 1.0 开放。
 
 
-  源站未提供画面著录，可确认的信息来自题名与摄影师背景：Burke 是常驻印度的爱尔兰摄影师，这批照片属于他在第二次英阿战争期间随英军拍摄的记录，也覆盖印度本土的城市影像；Dakka 即达卡（今孟加拉国达卡），恒河三角洲的历史名城，19
-  世纪以棉纺与河运著称。这张照片记录的正是这座城的全景。
+  源站未提供画面著录，可确认的信息来自题名与摄影师背景：Burke 是常驻印度的爱尔兰摄影师，这批照片属于他在第二次英阿战争期间随英军拍摄的记录，也覆盖印度本土的城市影像；Dakka 即达卡（今孟加拉国达卡），恒河三角洲的历史名城，19 世纪以棉纺与河运著称。这张照片记录的正是这座城的全景。
 
 
   蛋白印相是当时随军记录与商业摄影的主流工艺，城市全景属于影像集市的常见品类。
@@ -81,6 +79,13 @@ note: '一张 1878 至 1880 年的蛋白印相照片，题名《General View of 
   看这张照片先找城墙、河湾与屋顶的天际线，再看画面里有没有船只与集市——三角洲城市的轮廓，多半在水与城的交界上。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《General View of Dakka》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'General View of Dakka by John Burke (c. 1878) is a albumen print work in the regional visual tradition tradition
+  of transregional contexts. The image opens a landscape theme: consider how the main subject is framed, how space and colour
+  are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1878–80，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, General View of Dakka (John Burke, 1878) serves as a albumen print example
+  of landscape imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![General View of Dakka](https://photo19c.chenhua.net/photos/1870s/cle-ef6fd6e8-2ab4e3ca.jpg)
@@ -94,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 其价值在于：殖民时代的大城市被图像系统记录下来的例子。
 
 看这张照片先找城墙、河湾与屋顶的天际线，再看画面里有没有船只与集市——三角洲城市的轮廓，多半在水与城的交界上。
+
+## English
+
+General View of Dakka by John Burke (c. 1878) is a albumen print work in the regional visual tradition tradition of transregional contexts. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, General View of Dakka (John Burke, 1878) serves as a albumen print example of landscape imagery and a point of comparison with related works from the same region and across regions.

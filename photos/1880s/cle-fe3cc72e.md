@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 8a3a55a70c19f2b17898075e94046280635aebc7faa2feae608576b0139e34ac
 image_processing: long-edge-1600-q82
-note: '一张约 1882 至 87 年拍于南亚的照片：「贝沃德上尉的骆驼」（Captain Bailward’s camel），为达亚尔 album 册页中的一幅，以背面（verso, left）编号 2023.121.13.2
-  存藏。记录署名拉贾·丁·达亚尔（Raja Deen Dayal，1844–1905），现藏克利夫兰艺术博物馆，以 CC0 开放；源站未附著录，画面内容以题名为据。
+note: '一张约 1882 至 87 年拍于南亚的照片：「贝沃德上尉的骆驼」（Captain Bailward’s camel），为达亚尔 album 册页中的一幅，以背面（verso, left）编号 2023.121.13.2 存藏。记录署名拉贾·丁·达亚尔（Raja
+  Deen Dayal，1844–1905），现藏克利夫兰艺术博物馆，以 CC0 开放；源站未附著录，画面内容以题名为据。
 
 
   19 世纪英属印度的军队与公务体系里，骆驼是印度西北部与拉贾斯坦干旱地带的运输主力：驼队驮粮、驮炮、驮邮包，军官出行亦乘驼。贝沃德上尉的这峰骆驼被达亚尔收进册页，与占西的象队、牛车并列——英印后勤的三种主力在同一册中集齐，等于一份图像化的军需清单。编号标「背面左侧」提示它出自册页
@@ -75,6 +75,14 @@ note: '一张约 1882 至 87 年拍于南亚的照片：「贝沃德上尉的骆
   看这张照片先看驼具：鞍鞯、笼头与驮架的形制能判断它属军用还是私乘；再看背景的地貌与植被——骆驼出现的环境，往往就是这帧影像的地理注脚。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Captain Bailward's camel (verso, left)》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1882 and attributed to Raja Deen Dayal, Captain Bailward's camel (verso, left) uses photographic
+  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Captain Bailward's camel (verso, left) (Raja Deen Dayal, 1882) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Captain Bailward's camel (verso, left)](https://photo19c.chenhua.net/photos/1880s/cle-fe3cc72e-8a3a55a7.jpg)
@@ -84,3 +92,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 19 世纪英属印度的军队与公务体系里，骆驼是印度西北部与拉贾斯坦干旱地带的运输主力：驼队驮粮、驮炮、驮邮包，军官出行亦乘驼。贝沃德上尉的这峰骆驼被达亚尔收进册页，与占西的象队、牛车并列——英印后勤的三种主力在同一册中集齐，等于一份图像化的军需清单。编号标「背面左侧」提示它出自册页 verso 的左位，同纸他处或有其他影像，正反并观才能读全。
 
 看这张照片先看驼具：鞍鞯、笼头与驮架的形制能判断它属军用还是私乘；再看背景的地貌与植被——骆驼出现的环境，往往就是这帧影像的地理注脚。
+
+## English
+
+Dated around 1882 and attributed to Raja Deen Dayal, Captain Bailward's camel (verso, left) uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Captain Bailward's camel (verso, left) (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

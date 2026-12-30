@@ -37,12 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-09T10:23:25'
   raw_license: Public domain
   credit: Internet Archive Book Images
-  description: 'Cairo, Jerusalem, and Damascus- (1912) (14596594577) | Identifier : cairojerusalemda01marg ( find
-    matches ) Title : Cairo, Jerusalem, and Damascus: Year : 1912 ( 1910s ) Authors : Margoliouth, David Samuel,
-    1858-1940. (from old catalog) Tyrwhitt, Walter Spencer-Stanhope, 1859-1932, (from old catalog) illus Subjects
-    : Publisher : New York, Dodd, Mead and company Contributing Library : The Library of Congress Digitizing Sponsor
-    : The Library of Congress View Book Page : Book Viewer About This Book : Catalog Entry View All Images : All
-    Images From Book Click here to view book online to see this i'
+  description: 'Cairo, Jerusalem, and Damascus- (1912) (14596594577) | Identifier : cairojerusalemda01marg ( find matches
+    ) Title : Cairo, Jerusalem, and Damascus: Year : 1912 ( 1910s ) Authors : Margoliouth, David Samuel, 1858-1940. (from
+    old catalog) Tyrwhitt, Walter Spencer-Stanhope, 1859-1932, (from old catalog) illus Subjects : Publisher : New York, Dodd,
+    Mead and company Contributing Library : The Library of Congress Digitizing Sponsor : The Library of Congress View Book
+    Page : Book Viewer About This Book : Catalog Entry View All Images : All Images From Book Click here to view book online
+    to see this i'
   date_original: '1912'
   source_ref: File:Cairo, Jerusalem, and Damascus- (1912) (14596594577).jpg
   file_or_record: File:Cairo, Jerusalem, and Damascus- (1912) (14596594577).jpg
@@ -73,8 +73,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 39739e9e16ece5e1c578afe81ed6247608ede7aad08bf6b03e8a4e8a9609375e
 image_processing: long-edge-1600-q82
-note: '一张约 1912 年的照片：开罗、耶路撒冷与大马士革旅行图籍中的一帧。记录署名 Internet Archive Book Images（图书扫描），文字作者 D. S. Margoliouth、插图作者 W.
-  S. S. Tyrwhitt，1912 年纽约 Dodd, Mead 出版社刊行，公有领域。
+note: '一张约 1912 年的照片：开罗、耶路撒冷与大马士革旅行图籍中的一帧。记录署名 Internet Archive Book Images（图书扫描），文字作者 D. S. Margoliouth、插图作者 W. S. S. Tyrwhitt，1912
+  年纽约 Dodd, Mead 出版社刊行，公有领域。
 
 
   这本图籍是世纪之交西方出版业『东方题材』的代表作之一：作者以东方学者的考据与旅行者的观察为基础，配合 Tyrwhitt 的插图，向大众读者输出埃及与黎凡特的知识。Internet Archive 的扫描让这本书的图像进入公共数字档案——纸书变成可检索的数据，图像获得了第二次生命。
@@ -83,6 +83,15 @@ note: '一张约 1912 年的照片：开罗、耶路撒冷与大马士革旅行�
   来源为 Internet Archive 图书扫描影像，公有领域。看这张照片先注意扫描图像的版本特征：图书数字化后的插图带有原书的制版痕迹与纸张底色——数字保存没有消除介质，只是换了一种存在方式；注意扫描的边角与页码，那是纸本书的物理痕迹在数字空间的残留。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Cairo, Jerusalem, and Damascus- (1912)》，作者或署名为Internet Archive Book Images，年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1912 by Internet Archive Book Images, Cairo, Jerusalem, and Damascus- (1912) belongs to the
+  visual tradition of West Asia and North Africa and is rendered in photographic print. It can be read as a selected themes
+  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
+  and rights.'
+why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the West Asia and North Africa sequence, Cairo, Jerusalem, and Damascus- (1912) (Internet Archive Book Images,
+  1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Cairo, Jerusalem, and Damascus- (1912)](https://photo20c.chenhua.net/photos/1910s/auto-e1cb536d-39739e9e.jpg)
@@ -92,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这本图籍是世纪之交西方出版业『东方题材』的代表作之一：作者以东方学者的考据与旅行者的观察为基础，配合 Tyrwhitt 的插图，向大众读者输出埃及与黎凡特的知识。Internet Archive 的扫描让这本书的图像进入公共数字档案——纸书变成可检索的数据，图像获得了第二次生命。
 
 来源为 Internet Archive 图书扫描影像，公有领域。看这张照片先注意扫描图像的版本特征：图书数字化后的插图带有原书的制版痕迹与纸张底色——数字保存没有消除介质，只是换了一种存在方式；注意扫描的边角与页码，那是纸本书的物理痕迹在数字空间的残留。
+
+## English
+
+Created around 1912 by Internet Archive Book Images, Cairo, Jerusalem, and Damascus- (1912) belongs to the visual tradition of West Asia and North Africa and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the West Asia and North Africa sequence, Cairo, Jerusalem, and Damascus- (1912) (Internet Archive Book Images, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

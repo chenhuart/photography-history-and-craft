@@ -74,6 +74,13 @@ note: '一张 1856 至 1858 年的照片：题名「鲍德莱尔像」（Portrai
   看这张照片先找眼神：纳达尔的镜头从不躲闪，鲍德莱尔的凝视也不——两位艺术家对视的那一秒，是 19 世纪肖像最著名的一次。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Portrait of Baudelaire》，作者或署名为Nadar，年代著录为1856–58。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1856 and attributed to Nadar, Portrait of Baudelaire uses photographic print to address selected
+  themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
+  its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1856–58，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Portrait of Baudelaire (Nadar, 1856) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Portrait of Baudelaire](https://photo19c.chenhua.net/photos/1850s/cle-aaf6defc-9485696f.jpg)
@@ -83,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 纳达尔的肖像库是第二帝国巴黎文化史的核心档案：雨果、巴尔扎克、罗西尼、鲍德莱尔逐一入镜——他把摄影从手艺抬到「第七艺术」的位置，为文人拍照等于为时代立传。1850 年代他已凭「浮空舱」气球摄影实验闻名，工作室在巴黎左岸，肖像以光线层次与心理刻画著称。鲍德莱尔的面容——鹰钩鼻、深邃眼神——在此后无数肖像中被反复复制，这张约作于诗人写下《恶之花》出版前后。
 
 看这张照片先找眼神：纳达尔的镜头从不躲闪，鲍德莱尔的凝视也不——两位艺术家对视的那一秒，是 19 世纪肖像最著名的一次。
+
+## English
+
+Dated around 1856 and attributed to Nadar, Portrait of Baudelaire uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Portrait of Baudelaire (Nadar, 1856) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

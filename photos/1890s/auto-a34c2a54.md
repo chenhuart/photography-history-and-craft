@@ -37,12 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-09T10:23:29'
   raw_license: Public domain
   credit: Not credited
-  description: 'Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy Land, ca. 1895 | General view of
-    Damascus with Minaret of the Bride of the Umayyad Mosque in the foreground, between 1890 and 1900. Photomechanical
-    print (photocrom, color). Reproduction Number: LC-DIG-ppmsca-02668 (digital file from original) Call Number:
-    LOT 13424, no. 029 [item] [P&P] | This image is available from the United States Library of Congress ''s Prints
-    and Photographs division under the digital ID ppmsca.02668 . This tag does not indicate the copyright status
-    of the attached work. A normal copyright tag is still requ'
+  description: 'Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy Land, ca. 1895 | General view of Damascus
+    with Minaret of the Bride of the Umayyad Mosque in the foreground, between 1890 and 1900. Photomechanical print (photocrom,
+    color). Reproduction Number: LC-DIG-ppmsca-02668 (digital file from original) Call Number: LOT 13424, no. 029 [item] [P&P]
+    | This image is available from the United States Library of Congress ''s Prints and Photographs division under the digital
+    ID ppmsca.02668 . This tag does not indicate the copyright status of the attached work. A normal copyright tag is still
+    requ'
   date_original: '1890'
   source_ref: File:Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy Land, ca. 1895.jpg
   file_or_record: File:Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy Land, ca. 1895.jpg
@@ -79,13 +79,22 @@ note: '一幅约 1890 至 1900 年的 Photochrom（石印彩色）印刷品：�
   number LC-DIG-ppmsca-02668，call number LOT 13424, no. 029；媒介著录为 photomechanical print（Photochrom, color），即黑白底片分色套印的彩色印刷。
 
 
-  新娘宣礼塔是大马士革倭马亚大清真寺（Umayyad Mosque）的三座宣礼塔之一，清真寺原址为基督教圣约翰教堂与罗马朱庇特神庙，17 世纪后又被易名为「新娘」——大马士革的城市层叠史就写在这座塔上。Photochrom
-  在 1890 年代把近东名城以彩色印刷品行销，大马士革的「绿洲与宣礼塔」是其招牌题材；此帧由国会图书馆收藏，说明它出自出版图集或旅行纪念册。
+  新娘宣礼塔是大马士革倭马亚大清真寺（Umayyad Mosque）的三座宣礼塔之一，清真寺原址为基督教圣约翰教堂与罗马朱庇特神庙，17 世纪后又被易名为「新娘」——大马士革的城市层叠史就写在这座塔上。Photochrom 在 1890 年代把近东名城以彩色印刷品行销，大马士革的「绿洲与宣礼塔」是其招牌题材；此帧由国会图书馆收藏，说明它出自出版图集或旅行纪念册。
 
 
   看这幅印刷品先找宣礼塔与清真寺轮廓：倭马亚清真寺的塔群与 courtyard 是画面主体；再看城市铺展——大马士革的屋顶与棕榈构成绿洲平原；最后看套印色彩：Photochrom 的赭墙与蓝天对比，是它的招牌配色，也是「东方风景」的商品化样式。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于西亚·北非图像序列的印刷品文献《Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy Land, ca. 1895》，作者或署名为Not
+  credited，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1890 by Not credited, Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy Land,
+  ca. 1895 belongs to the visual tradition of West Asia and North Africa and is rendered in photographic print. It can be
+  read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check
+  the source page for cataloguing and rights.'
+why_here_zh: 该条目为西亚·北非序列补充一件印刷品样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the West Asia and North Africa sequence, Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy
+  Land, ca. 1895 (Not credited, 1890) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy Land, ca. 1895](https://photo19c.chenhua.net/photos/1890s/auto-a34c2a54-19dd5664.jpg)
@@ -95,3 +104,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 新娘宣礼塔是大马士革倭马亚大清真寺（Umayyad Mosque）的三座宣礼塔之一，清真寺原址为基督教圣约翰教堂与罗马朱庇特神庙，17 世纪后又被易名为「新娘」——大马士革的城市层叠史就写在这座塔上。Photochrom 在 1890 年代把近东名城以彩色印刷品行销，大马士革的「绿洲与宣礼塔」是其招牌题材；此帧由国会图书馆收藏，说明它出自出版图集或旅行纪念册。
 
 看这幅印刷品先找宣礼塔与清真寺轮廓：倭马亚清真寺的塔群与 courtyard 是画面主体；再看城市铺展——大马士革的屋顶与棕榈构成绿洲平原；最后看套印色彩：Photochrom 的赭墙与蓝天对比，是它的招牌配色，也是「东方风景」的商品化样式。
+
+## English
+
+Created around 1890 by Not credited, Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy Land, ca. 1895 belongs to the visual tradition of West Asia and North Africa and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the West Asia and North Africa sequence, Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy Land, ca. 1895 (Not credited, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

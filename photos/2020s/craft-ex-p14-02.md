@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 开放馆藏采集，来源页明确标注许可
 review_status: clean
-title: DSC 7686 A dimly lit sidewalk at night with a small bar glowing red patrons seated at the counter and colorful
-  lights and flags hanging from the awning.jpg
+title: DSC 7686 A dimly lit sidewalk at night with a small bar glowing red patrons seated at the counter and colorful lights
+  and flags hanging from the awning.jpg
 title_zh: 红色酒吧门面的夜巷
 year: 2024
 date_label: '2024-11-19 22:37:01'
@@ -38,18 +38,18 @@ license_snapshot:
   fetched_at: '2026-12-11T22:42:16'
   raw_license: CC BY-SA 4.0
   credit: Flickr
-  description: This atmospheric night photograph captures a lively street scene in Rayong, Thailand, where a small
-    open-air bar glows warmly against the darkness of the surrounding street. The bar's awning is decora
+  description: This atmospheric night photograph captures a lively street scene in Rayong, Thailand, where a small open-air
+    bar glows warmly against the darkness of the surrounding street. The bar's awning is decora
   date_original: '2024-11-19 22:37:01'
-  source_ref: File:DSC 7686 A dimly lit sidewalk at night with a small bar glowing red patrons seated at the counter
-    and colorful lights and flags hanging from the awning.jpg
-  file_or_record: File:DSC 7686 A dimly lit sidewalk at night with a small bar glowing red patrons seated at the
-    counter and colorful lights and flags hanging from the awning.jpg
+  source_ref: File:DSC 7686 A dimly lit sidewalk at night with a small bar glowing red patrons seated at the counter and colorful
+    lights and flags hanging from the awning.jpg
+  file_or_record: File:DSC 7686 A dimly lit sidewalk at night with a small bar glowing red patrons seated at the counter and
+    colorful lights and flags hanging from the awning.jpg
 evidence:
   claim: 2024 红色酒吧门面的夜巷
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:DSC 7686 A dimly lit sidewalk at night with a small bar glowing red patrons seated at the counter
-    and colorful lights and flags hanging from the awning.jpg
+  catalog_id: File:DSC 7686 A dimly lit sidewalk at night with a small bar glowing red patrons seated at the counter and colorful
+    lights and flags hanging from the awning.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:DSC_7686_A_dimly_lit_sidewalk_at_night_with_a_small_bar_glowing_red_patrons_seated_at_the_counter_and_colorful_lights_and_flags_hanging_from_the_awning.jpg
   checked_at: '2026-12-11'
   status: 已核对源站著录
@@ -75,6 +75,15 @@ note: '一张 2024 年 11 月 19 日深夜拍摄的照片：夜里发红的酒�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 5cc9453821232e440a104cadbdc8ab0da68b34a61fef8e0ec2b52139714c9f36
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《红色酒吧门面的夜巷》，作者或署名为PattayaPatrol，年代著录为2024-11-19 22:37:01。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: DSC 7686 A dimly lit sidewalk at night with a small bar glowing red patrons seated at the  (PattayaPatrol,
+  c. 2024) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on
+  the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to
+  the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2024-11-19 22:37:01，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, DSC 7686 A dimly lit sidewalk at night with a small bar glowing red patrons
+  seat (PattayaPatrol, 2024) serves as a photographic print example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 ![红色酒吧门面的夜巷](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/DSC_7686_A_dimly_lit_sidewalk_at_night_with_a_small_bar_glowing_red_patrons_seated_at_the_counter_and_colorful_lights_and_flags_hanging_from_the_awning.jpg/1920px-DSC_7686_A_dimly_lit_sidewalk_at_night_with_a_small_bar_glowing_red_patrons_seated_at_the_counter_and_colorful_lights_and_flags_hanging_from_the_awning.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
@@ -86,3 +95,9 @@ image_sha256: 5cc9453821232e440a104cadbdc8ab0da68b34a61fef8e0ec2b52139714c9f36
 色彩在这里不是还原问题，是取舍问题——白平衡设向哪边，哪边就更突出；夜间街景里两种色温的光源共存，选择就是风格。
 
 看这张夜景先找光源的色温分区：门里的红与街上的蓝各占一边——白平衡偏向哪边，观众第一眼就落在哪边。
+
+## English
+
+DSC 7686 A dimly lit sidewalk at night with a small bar glowing red patrons seated at the  (PattayaPatrol, c. 2024) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, DSC 7686 A dimly lit sidewalk at night with a small bar glowing red patrons seat (PattayaPatrol, 2024) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

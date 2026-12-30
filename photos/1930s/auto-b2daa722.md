@@ -82,6 +82,14 @@ note: '一张 1930 年 4 月 29 日的新闻照片：Camille du Gast（-du Gast 
   -du Gast 夫人是世纪 early 著名的女驾驶员与航空先驱，也是时尚人物；Rol 通讯社的这张照片记录了她的公众形象，裁剪版与原版另存 Gallica，版本信息是档案的一部分。看这张照片先找人物的姿态与服饰——先驱女性的公众形象；一张照片里的名人，是媒体时代的形象样本。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Camille du Gast (Rol, 1930-04-30) cropped》，作者或署名为Agence Rol，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1930 and attributed to Agence Rol, Camille du Gast (Rol, 1930-04-30) cropped uses photographic
+  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1930，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Camille du Gast (Rol, 1930-04-30) cropped (Agence Rol, 1930) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Camille du Gast (Rol, 1930-04-30) crop](https://photo20c.chenhua.net/photos/1930s/auto-b2daa722-b7358e39.jpg)
@@ -93,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1930 年 -du Gast 夫人已是年长但仍活跃于公众视野的人物；她的形象多次进入报刊；这张 Rol 通讯社照片因此是早期女性交通史与媒体史的档案——裁剪版与原版另存 Gallica，版本信息是档案的一部分。
 
 -du Gast 夫人是世纪 early 著名的女驾驶员与航空先驱，也是时尚人物；Rol 通讯社的这张照片记录了她的公众形象，裁剪版与原版另存 Gallica，版本信息是档案的一部分。看这张照片先找人物的姿态与服饰——先驱女性的公众形象；一张照片里的名人，是媒体时代的形象样本。
+
+## English
+
+Dated around 1930 and attributed to Agence Rol, Camille du Gast (Rol, 1930-04-30) cropped uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Camille du Gast (Rol, 1930-04-30) cropped (Agence Rol, 1930) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

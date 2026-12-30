@@ -37,19 +37,18 @@ license_snapshot:
   fetched_at: '2026-11-16T19:16:28'
   raw_license: Public domain
   credit: NASA Image and Video Library
-  description: S88-47723 - Artist concept shows the Hubble Space Telescope (HST) placed in orbit above the Earth's
-    distorting layer of atmosphere by Discovery, Orbiter Vehicle (OV) 103, during mission STS-31. Tracking and data
-    relay satellite (TDRS) is visible in the background and ground station is visible below on the Earth's surface.
-    HST is the first of the great observatories to go into service and one of NASA's highest priority scientific
-    spacecraft. Capable of observing in both visible and ultraviolet wavelengths, HST has been termed the most important
-    scientific instrument ever designed for use on orbit. It will literally be able to look back in time, observing
-    the universe as it existed early in its lifetime and providing information on how matter has evolved over the
-    eons. The largest scientific payload ever built, the 12 1/2-ton, 43-foot HST was developed by Lockheed Missiles
-    & Space Company, spacecraft prime contractor, and Perkin-Elmer Corporation, prime contractor for the optical
-    assembly. The European Space Agency (ESA) furnished the power generating solar array and one of the system's
-    five major instruments. Marshall Space Flight Center (MSFC) manages the HST project; Goddard Space Flight Center
-    (GSFC) will be responsible, when the spacecraft is in orbit, for controlling the telescope and processing the
-    images and instrument data returns.
+  description: S88-47723 - Artist concept shows the Hubble Space Telescope (HST) placed in orbit above the Earth's distorting
+    layer of atmosphere by Discovery, Orbiter Vehicle (OV) 103, during mission STS-31. Tracking and data relay satellite (TDRS)
+    is visible in the background and ground station is visible below on the Earth's surface. HST is the first of the great
+    observatories to go into service and one of NASA's highest priority scientific spacecraft. Capable of observing in both
+    visible and ultraviolet wavelengths, HST has been termed the most important scientific instrument ever designed for use
+    on orbit. It will literally be able to look back in time, observing the universe as it existed early in its lifetime and
+    providing information on how matter has evolved over the eons. The largest scientific payload ever built, the 12 1/2-ton,
+    43-foot HST was developed by Lockheed Missiles & Space Company, spacecraft prime contractor, and Perkin-Elmer Corporation,
+    prime contractor for the optical assembly. The European Space Agency (ESA) furnished the power generating solar array
+    and one of the system's five major instruments. Marshall Space Flight Center (MSFC) manages the HST project; Goddard Space
+    Flight Center (GSFC) will be responsible, when the spacecraft is in orbit, for controlling the telescope and processing
+    the images and instrument data returns.
   date_original: '1988-09-21'
   source_ref: File:Artist concept of the Hubble Space Telescope (HST) after STS-31 deployment.jpg
   file_or_record: File:Artist concept of the Hubble Space Telescope (HST) after STS-31 deployment.jpg
@@ -89,6 +88,15 @@ note: '一帧 1988 年 9 月的影像：哈勃空间望远镜由「发现号」�
   补充：画面中望远镜位于地球上空，大气层分界以色带表现；帧编号 S88-47723，出自 NASA 档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Artist concept of the Hubble Space Telescope (HST) after STS-31 deployment》，作者或署名为NASA，年代著录为1988-09-21。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1988 and attributed to NASA, Artist concept of the Hubble Space Telescope (HST) after STS-31
+  deployment uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read
+  it as part of regional visual tradition, comparing its composition and surface with related works from the same region and
+  period.
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1988-09-21，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Artist concept of the Hubble Space Telescope (HST) after STS-31 deployment
+  (NASA, 1988) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 ![Artist concept of the Hubble Space Telescope (HST) after STS-31 deployment](https://photo20c.chenhua.net/photos/1980s/auto-a185faa8-16ad3feb.jpg)
@@ -99,3 +107,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧概念图先找地球大气层的分界：望远镜与地面之间隔着的那层「抖动」，正是哈勃存在的理由。
 补充：画面中望远镜位于地球上空，大气层分界以色带表现；帧编号 S88-47723，出自 NASA 档案影像。
+
+## English
+
+Dated around 1988 and attributed to NASA, Artist concept of the Hubble Space Telescope (HST) after STS-31 deployment uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Artist concept of the Hubble Space Telescope (HST) after STS-31 deployment (NASA, 1988) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

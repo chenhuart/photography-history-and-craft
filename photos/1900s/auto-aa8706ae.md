@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T07:24:17'
   raw_license: Public domain
   credit: Unidentified creating agency
-  description: Original members stand at TCA Ground, Hobart, c.1900 | Photograph showing the original members’ stand
-    at the Tasmanian Cricket Association (TCA) Ground on the Queen's Domain, Hobart, Tasmania, circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
-    . The image depicts early spectator facilities and timber pavilion architecture, with attendees assembled on
-    the verandah. | Tasmanian Archives and Heritage Office, Item PH30/1/1256 | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Original members stand at TCA Ground, Hobart, c.1900 | Photograph showing the original members’ stand at the
+    Tasmanian Cricket Association (TCA) Ground on the Queen's Domain, Hobart, Tasmania, circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
+    . The image depicts early spectator facilities and timber pavilion architecture, with attendees assembled on the verandah.
+    | Tasmanian Archives and Heritage Office, Item PH30/1/1256 | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1900'
   source_ref: File:Original members stand at TCA Ground, Hobart, c.1900.jpg
   file_or_record: File:Original members stand at TCA Ground, Hobart, c.1900.jpg
@@ -81,6 +81,15 @@ note: '一张约 1900 年的纪实照片：塔斯马尼亚板球协会（TCA）�
   verandah 上，服装与姿态都值得细看。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《Original members stand at TCA Ground, Hobart, c.1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Original members stand at TCA Ground, Hobart, c.1900 (the attributed maker, c. 1900) is a photographic print
+  work from Oceania, placed within regional visual tradition and centred on the theme of selected themes. Look first at the
+  organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为大洋洲序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Oceania sequence, Original members stand at TCA Ground, Hobart, c.1900 (the attributed maker, 1900) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Original members stand at TCA Ground, Hobart, c.1900](https://photo20c.chenhua.net/photos/1900s/auto-aa8706ae-482bf1dd.jpg)
@@ -88,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张约 1900 年的纪实照片：塔斯马尼亚板球协会（TCA）球场（霍巴特女王 Domain 内）的原始会员看台。记录出自塔斯马尼亚档案馆，作者不详，经维基共享资源开放，公有领域。
 
 源站著录交代了内容：早期的观众设施与木造 pavilion 建筑，观众聚集在 verandah 上。板球是维多利亚时代最重要的移植运动之一，球场看台是社区体育的纪念碑。看这张照片先找看台的结构：木造 pavilion、verandah、聚集的人——早期体育设施的形制全在画面里；再想女王 Domain 的位置，那是霍巴特城市公共空间的起点。板球在 19 世纪的塔斯马尼亚是英国侨民文化的核心，球场看台是社区身份的建筑表达。这张照片记录的 verandah 式看台是澳大利亚早期体育建筑的典型形制：遮阳、通风、社交于一体。看台影像的社会史价值在于它记录了谁在看比赛：会员制的看台与免费看台的分野，是体育阶层化的早期证据。这张照片里的观众聚集在 verandah 上，服装与姿态都值得细看。
+
+## English
+
+Original members stand at TCA Ground, Hobart, c.1900 (the attributed maker, c. 1900) is a photographic print work from Oceania, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Oceania sequence, Original members stand at TCA Ground, Hobart, c.1900 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

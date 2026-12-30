@@ -65,8 +65,8 @@ image_repo: 19century
 image_original_sha256: 051b16067a5c3270c8664638bf1be963f60e103e93bbfe88b4c70f6c6aa7f29b
 image_processing: long-edge-1600-q82
 topic_note: 人工按题名/画面复核校正
-note: '一张约 1890 年的照片：「Darjeeling. Kinchinjunga and the Snows from Beechwood Park」——大吉岭，从山毛榉园望干城章嘉雪山。记录出自苏黎世 Photoglob
-  公司，藏克利夫兰艺术博物馆，编号 2018.217，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
+note: '一张约 1890 年的照片：「Darjeeling. Kinchinjunga and the Snows from Beechwood Park」——大吉岭，从山毛榉园望干城章嘉雪山。记录出自苏黎世 Photoglob 公司，藏克利夫兰艺术博物馆，编号
+  2018.217，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 
 
   大吉岭是英属印度时期的山地度假区，英国官员与商旅夏季由此上山避暑；从大吉岭山脊望去的干城章嘉峰（Kinchinjunga，世界第三高峰）是喜马拉雅最经典的远景之一。Photoglob 把这类山景做成光刻彩色画片，进入欧美家庭的「世界名胜」收藏——山景照片的生产，与殖民时代的度假文化同步：山是被「消费」的风景，也是被记录的档案。
@@ -75,6 +75,15 @@ note: '一张约 1890 年的照片：「Darjeeling. Kinchinjunga and the Snows f
   看这张照片先注意雪线的位置与山脊的层次：Photoglob 的工艺里，空气的远近靠色调的深浅交代——远景的雪山因此有了温度；这张图的价值，是让喜马拉雅在客厅里可见。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Darjeeling. Kinchinjunga and the Snows from Beechwood Park》，作者或署名为Photoglob Co，年代著录为1890。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Darjeeling. Kinchinjunga and the Snows from Beechwood Park (Photoglob Co, c. 1890) is a photographic print
+  work from transregional contexts, placed within regional visual tradition and centred on the theme of landscape. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Darjeeling. Kinchinjunga and the Snows from Beechwood Park (Photoglob
+  Co, 1890) serves as a photographic print example of landscape imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Darjeeling. Kinchinjunga and the Snows from Beechwood Park](https://photo19c.chenhua.net/photos/1890s/cle-b667de05-051b1606.jpg)
@@ -84,3 +93,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 大吉岭是英属印度时期的山地度假区，英国官员与商旅夏季由此上山避暑；从大吉岭山脊望去的干城章嘉峰（Kinchinjunga，世界第三高峰）是喜马拉雅最经典的远景之一。Photoglob 把这类山景做成光刻彩色画片，进入欧美家庭的「世界名胜」收藏——山景照片的生产，与殖民时代的度假文化同步：山是被「消费」的风景，也是被记录的档案。
 
 看这张照片先注意雪线的位置与山脊的层次：Photoglob 的工艺里，空气的远近靠色调的深浅交代——远景的雪山因此有了温度；这张图的价值，是让喜马拉雅在客厅里可见。
+
+## English
+
+Darjeeling. Kinchinjunga and the Snows from Beechwood Park (Photoglob Co, c. 1890) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Darjeeling. Kinchinjunga and the Snows from Beechwood Park (Photoglob Co, 1890) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

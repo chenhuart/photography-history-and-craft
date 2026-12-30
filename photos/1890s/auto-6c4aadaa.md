@@ -39,11 +39,11 @@ license_snapshot:
   fetched_at: '2026-11-09T11:29:13'
   raw_license: Public domain
   credit: Clement Lindley Wragge
-  description: Comparative dimensions of the Earth and Moon | Image showing size of Earth (on left) compared to
-    Moon (on right). Handwritten notes on tape surrounding image outlining comparitive diameters of Earth and Moon,
-    and 'density compared with water' of the Sun, Earth, and Moon. Tape covers original title exposed on the glass
-    plate 'Comparative dimensions of the Earth and Moon.' A lantern slide from Clement Lindley Wragge's collection,
-    located in the Auckland War Memorial Museum pictorial/photography archives. | https://www.aucklandmuseum.com/collections-research/collections/record/am_library-photogra
+  description: Comparative dimensions of the Earth and Moon | Image showing size of Earth (on left) compared to Moon (on right).
+    Handwritten notes on tape surrounding image outlining comparitive diameters of Earth and Moon, and 'density compared with
+    water' of the Sun, Earth, and Moon. Tape covers original title exposed on the glass plate 'Comparative dimensions of the
+    Earth and Moon.' A lantern slide from Clement Lindley Wragge's collection, located in the Auckland War Memorial Museum
+    pictorial/photography archives. | https://www.aucklandmuseum.com/collections-research/collections/record/am_library-photogra
   date_original: '1890'
   source_ref: File:Comparative dimensions of the Earth and Moon.jpg
   file_or_record: File:Comparative dimensions of the Earth and Moon.jpg
@@ -74,9 +74,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 4a766520605d94ee9fa119113567bbb7419d22a5b2d36319a9cc2e857601c83d
 image_processing: long-edge-1600-q82
-note: '一张约 1890 年的玻璃幻灯正片：地球与月球的尺寸对比图。记录出自新西兰气象学家克莱门特·林德利·拉格（Clement Lindley Wragge）的藏品，藏奥克兰战争纪念博物馆（Auckland War
-  Memorial Museum），经维基共享资源开放，公有领域。源站著录描述：左为地球、右为月球的尺寸对比；图周贴有胶带，上手写标注地月直径对比与日地月「相对水的密度」；胶带遮住了玻璃板上原题「Comparative dimensions
-  of the Earth and Moon」。
+note: '一张约 1890 年的玻璃幻灯正片：地球与月球的尺寸对比图。记录出自新西兰气象学家克莱门特·林德利·拉格（Clement Lindley Wragge）的藏品，藏奥克兰战争纪念博物馆（Auckland War Memorial Museum），经维基共享资源开放，公有领域。源站著录描述：左为地球、右为月球的尺寸对比；图周贴有胶带，上手写标注地月直径对比与日地月「相对水的密度」；胶带遮住了玻璃板上原题「Comparative
+  dimensions of the Earth and Moon」。
 
 
   拉格是 19 世纪末新西兰的气象学先驱，也以天文与气象幻灯演讲著称——他把科学数据制成玻璃幻灯，在讲座中向公众展示地球、月球与太阳的尺度关系。此帧正是这类科普幻灯：手绘或印刷的天体圆加上数据标注，等于给观众上一堂「宇宙尺度」的视觉课；胶带上的手写数字（直径、密度）是演讲者后来补注的，说明这张幻灯片被反复使用。
@@ -85,6 +84,14 @@ note: '一张约 1890 年的玻璃幻灯正片：地球与月球的尺寸对比�
   看这张幻灯先找两个天体的圆与比例：地月直径的实际比例在图上如何呈现；再看手写标注的笔迹与内容——那是科普的「数据层」；最后找胶带遮住的原始标题，它被盖住的部分恰恰是这张幻灯的「身份证」。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的纪实照片文献《Comparative dimensions of the Earth and Moon》，作者或署名为Clement Lindley Wragge，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Comparative dimensions of the Earth and Moon by Clement Lindley Wragge (c. 1890) is a photographic print
+  work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider
+  how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为太空序列补充一件纪实照片样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Comparative dimensions of the Earth and Moon (Clement Lindley Wragge,
+  1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Comparative dimensions of the Earth an](https://photo19c.chenhua.net/photos/1890s/auto-6c4aadaa-4a766520.jpg)
@@ -94,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 拉格是 19 世纪末新西兰的气象学先驱，也以天文与气象幻灯演讲著称——他把科学数据制成玻璃幻灯，在讲座中向公众展示地球、月球与太阳的尺度关系。此帧正是这类科普幻灯：手绘或印刷的天体圆加上数据标注，等于给观众上一堂「宇宙尺度」的视觉课；胶带上的手写数字（直径、密度）是演讲者后来补注的，说明这张幻灯片被反复使用。
 
 看这张幻灯先找两个天体的圆与比例：地月直径的实际比例在图上如何呈现；再看手写标注的笔迹与内容——那是科普的「数据层」；最后找胶带遮住的原始标题，它被盖住的部分恰恰是这张幻灯的「身份证」。
+
+## English
+
+Comparative dimensions of the Earth and Moon by Clement Lindley Wragge (c. 1890) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Comparative dimensions of the Earth and Moon (Clement Lindley Wragge, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

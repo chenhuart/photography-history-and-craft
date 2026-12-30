@@ -80,6 +80,13 @@ note: '一张 1936 年的东京纪实照片：公园通り（Kōenji）的咖啡
   看这张照片先看招牌与街道尺度——咖啡馆街的休闲氛围；一张照片里的街，是昭和东京的都市生活切片，摄影家的名字让无名街道有了艺术生命。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Cafe Street, Kouenji, 01,1936》，作者或署名为Kōyō Ishikawa，年代著录为1936。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1936 and attributed to Kōyō Ishikawa, Cafe Street, Kouenji, 01,1936 uses photographic print to
+  address selected themes imagery in the visual culture of East Asia. Read it as part of regional visual tradition, comparing
+  its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为东亚序列补充一件纪实照片样本，年代著录为1936，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the East Asia sequence, Cafe Street, Kouenji, 01,1936 (Kōyō Ishikawa, 1936) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Cafe Street, Kouenji, 01,1936](https://photo20c.chenhua.net/photos/1930s/auto-fc9ad8cd-dff5ce79.jpg)
@@ -91,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1936 年东京的公园通り（今高円寺一带）是住宅与商业混合区，咖啡馆街是都市休闲文化空间；石川光阳（1906–1985）的战前摄影记录东京日常，这张照片因此是都市生活史与摄影史的双重档案，展览图录的出版确认其艺术价值。
 
 看这张照片先看招牌与街道尺度——咖啡馆街的休闲氛围；一张照片里的街，是昭和东京的都市生活切片，摄影家的名字让无名街道有了艺术生命。
+
+## English
+
+Dated around 1936 and attributed to Kōyō Ishikawa, Cafe Street, Kouenji, 01,1936 uses photographic print to address selected themes imagery in the visual culture of East Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the East Asia sequence, Cafe Street, Kouenji, 01,1936 (Kōyō Ishikawa, 1936) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

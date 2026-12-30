@@ -71,8 +71,7 @@ image_processing: long-edge-1600-q82
 note: '一张 1888 年 12 月 26 日拍摄的摄影影像：埃菲尔铁塔，记录者泰奥菲尔·费奥（Théophile Féau），巴黎；来源维基共享资源，公有领域。
 
 
-  源站著录极简——只有题名与日期，可确认的信息来自摄影师与年代：费奥是巴黎职业摄影师，1888 年为铁塔留下了带日期的系列记录，这张属于其中一张。1888 年 12 月，铁塔上部结构已完工，塔顶即将安装天线与设施，1889
-  年 3 月底将随万国博览会正式落成——费奥的年末记录恰好覆盖了工程收尾阶段，把铁塔「最后几周」也留进了档案。
+  源站著录极简——只有题名与日期，可确认的信息来自摄影师与年代：费奥是巴黎职业摄影师，1888 年为铁塔留下了带日期的系列记录，这张属于其中一张。1888 年 12 月，铁塔上部结构已完工，塔顶即将安装天线与设施，1889 年 3 月底将随万国博览会正式落成——费奥的年末记录恰好覆盖了工程收尾阶段，把铁塔「最后几周」也留进了档案。
 
 
   带日期的系列照片价值在于时间序列：同一机位逐日对比，进度一目了然。
@@ -81,6 +80,13 @@ note: '一张 1888 年 12 月 26 日拍摄的摄影影像：埃菲尔铁塔，�
   看这张照片先看塔顶的结构与吊装的痕迹，再看节日气氛下的工地状态——年末的照片里，施工与节庆可能同框。年末的铁塔，已进入「落成倒计时」，照片因此带有里程碑性质。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Eiffel Tower 1888-12-26》，作者或署名为Théophile Féau，年代著录为1888-12-26。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Eiffel Tower 1888-12-26 (Théophile Féau, c. 1888) is a photographic print work from Europe, placed within
+  regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and
+  the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1888-12-26，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Eiffel Tower 1888-12-26 (Théophile Féau, 1888) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Eiffel Tower 1888-12-26](https://photo19c.chenhua.net/photos/1880s/auto-c31b8c07-08adbafb.jpg)
@@ -92,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 带日期的系列照片价值在于时间序列：同一机位逐日对比，进度一目了然。
 
 看这张照片先看塔顶的结构与吊装的痕迹，再看节日气氛下的工地状态——年末的照片里，施工与节庆可能同框。年末的铁塔，已进入「落成倒计时」，照片因此带有里程碑性质。
+
+## English
+
+Eiffel Tower 1888-12-26 (Théophile Féau, c. 1888) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Eiffel Tower 1888-12-26 (Théophile Féau, 1888) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

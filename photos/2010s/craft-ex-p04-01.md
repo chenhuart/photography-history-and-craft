@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-11T22:42:16'
   raw_license: CC BY-SA 3.0
   credit: Imported from 500px ( archived version ) by the Archive Team . ( detail page )
-  description: '500px provided description: Man On Bike Night [#blurred ,#unscharf ,#Zweirad ,#Schwenk ,#Nature
-    ,#Street Photography ,#People ,#Street ,#Woman ,#Tree ,#Menschen ,#Baum ,#Plant ,#Natur ,#Lighting ,#Fra'
+  description: '500px provided description: Man On Bike Night [#blurred ,#unscharf ,#Zweirad ,#Schwenk ,#Nature ,#Street Photography
+    ,#People ,#Street ,#Woman ,#Tree ,#Menschen ,#Baum ,#Plant ,#Natur ,#Lighting ,#Fra'
   date_original: 8 November 2014, 00:39:45 (UTC)
   source_ref: File:Man On Bike Night (98372045).jpeg
   file_or_record: File:Man On Bike Night (98372045).jpeg
@@ -67,6 +67,14 @@ note: '一张 2014 年 11 月 8 日由 Sascha Kohlmann 拍摄的夜骑者照片�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: e1169668a7b5c64f738962af2f036afe0449e90ecd5272413938b331239bec61
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《夜骑者》，作者或署名为Sascha Kohlmann，年代著录为8 November 2014, 00:39:45 (UTC)。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Man On Bike Night (98372045).jpeg by Sascha Kohlmann (c. 2014) is a photographic print work in the regional
+  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
+  is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为8 November 2014, 00:39:45 (UTC)，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Man On Bike Night (98372045).jpeg (Sascha Kohlmann, 2014) serves as a
+  photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 
@@ -75,3 +83,9 @@ image_sha256: e1169668a7b5c64f738962af2f036afe0449e90ecd5272413938b331239bec61
 一张 2014 年 11 月 8 日由 Sascha Kohlmann 拍摄的夜骑者照片：记录来源维基共享资源，授权 CC BY-SA 3.0。画面呈现夜里的骑车人：慢门把车轮与背景拉成光带，车架结构仍然清晰——运动与轨迹同框的教科书；夜骑的曝光通常在秒级：三脚架稳住相机，骑行者与光带同框，车架结构是凝固的点，光带是流动的线，「动」与「静」在同一帧里和解。慢门运动练习：秒级快门把运动拉成光带，车架结构仍然清晰——运动与轨迹同框；夜骑者与洛杉矶车灯轨迹是两种形态：前者主体清晰背景成带，后者全画面成光的书法。
 
 慢门样张先分两层：车架结构是凝固的点，光带是流动的线——点线同框，慢门才算拍对了；再看背景的光带走向——车灯轨迹就是夜的书法。夜骑摄影的技术要点是「追焦与慢门」的平衡：车架清晰要求主体相对静止，光带要求背景运动——两者同框全靠快门时机的选择。
+
+## English
+
+Man On Bike Night (98372045).jpeg by Sascha Kohlmann (c. 2014) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Man On Bike Night (98372045).jpeg (Sascha Kohlmann, 2014) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

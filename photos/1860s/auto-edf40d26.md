@@ -37,12 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-09T11:30:54'
   raw_license: Public domain
   credit: Eugenio Courret
-  description: 'Gaucho1868b | "Gaucho of the Argentine Republic" 1 photographic print: albumen. Restored version.
-    Cropped, artifacts and scratches removed. Some reconstruction of damaged areas, particularly in subject''s attire.
-    Histogram adjusted, colors balanced, and partial desaturation. | This image is available from the United States
-    Library of Congress ''s Prints and Photographs division under the digital ID ppmsca.19409 . This tag does not
-    indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing
-    . | 1868'
+  description: 'Gaucho1868b | "Gaucho of the Argentine Republic" 1 photographic print: albumen. Restored version. Cropped,
+    artifacts and scratches removed. Some reconstruction of damaged areas, particularly in subject''s attire. Histogram adjusted,
+    colors balanced, and partial desaturation. | This image is available from the United States Library of Congress ''s Prints
+    and Photographs division under the digital ID ppmsca.19409 . This tag does not indicate the copyright status of the attached
+    work. A normal copyright tag is still required. See Commons:Licensing . | 1868'
   date_original: '1868'
   source_ref: File:Gaucho1868b.jpg
   file_or_record: File:Gaucho1868b.jpg
@@ -83,6 +82,13 @@ note: '一张 1868 年的蛋白照片：《阿根廷的潘帕斯人》（Gaucho 
   补充：画面为阿根廷潘帕斯人蛋白照片，修复版影像；观看时先找人物姿态，再看服饰与背景。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Gaucho1868b》，作者或署名为Eugenio Courret，年代著录为1868。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Gaucho1868b by Eugenio Courret (c. 1868) is a photographic print work in the regional visual tradition tradition
+  of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and
+  colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1868，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Gaucho1868b (Eugenio Courret, 1868) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Gaucho1868b](https://photo19c.chenhua.net/photos/1860s/auto-edf40d26-6524a35c.jpg)
@@ -93,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这张照片先注意服饰与佩饰的修复痕迹：修复版越干净，越要记住原始底片上的损伤同样是流传史——高乔人形象在 1868 年被拍摄，本身就是民族身份建构的前夜。
 补充：画面为阿根廷潘帕斯人蛋白照片，修复版影像；观看时先找人物姿态，再看服饰与背景。
+
+## English
+
+Gaucho1868b by Eugenio Courret (c. 1868) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Gaucho1868b (Eugenio Courret, 1868) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

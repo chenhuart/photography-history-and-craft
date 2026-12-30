@@ -37,12 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-09T11:44:53'
   raw_license: Public domain
   credit: Agence Rol. Agence photographique (commanditaire)
-  description: 'Equipe anglaise, [football] association, [A. F.A], 1er janvier 1910 [à Colombes] : [photographie
-    de presse] / [Agence Rol] | Sujet : Joueurs de football -- Grande-Bretagne Colombes (Hauts-de-Seine, France)
-    -- Stade Yves du Manoir Football -- Equipes -- Grande-Bretagne -- Londres Photographie de presse -- 1900-1945
-    Référence bibliographique : Rol, 7918 Appartient à l’ensemble documentaire : Pho20Rol Appartient à l’ensemble
-    documentaire : MnS000 Couverture : 01 janvier 1910 Langue : français | Bibliothèque nationale de France | 1910
-    date QS:P571,+1910-00-00T00:00:00Z/9'
+  description: 'Equipe anglaise, [football] association, [A. F.A], 1er janvier 1910 [à Colombes] : [photographie de presse]
+    / [Agence Rol] | Sujet : Joueurs de football -- Grande-Bretagne Colombes (Hauts-de-Seine, France) -- Stade Yves du Manoir
+    Football -- Equipes -- Grande-Bretagne -- Londres Photographie de presse -- 1900-1945 Référence bibliographique : Rol,
+    7918 Appartient à l’ensemble documentaire : Pho20Rol Appartient à l’ensemble documentaire : MnS000 Couverture : 01 janvier
+    1910 Langue : français | Bibliothèque nationale de France | 1910 date QS:P571,+1910-00-00T00:00:00Z/9'
   date_original: '1910'
   source_ref: File:Equipe anglaise (football) association (A. F.A), 1er janvier 1910 (à Colombes) - btv1b6913243h.jpg
   file_or_record: File:Equipe anglaise (football) association (A. F.A), 1er janvier 1910 (à Colombes) - btv1b6913243h.jpg
@@ -83,6 +82,14 @@ note: '一张 1910 年 1 月 1 日的体育新闻照片：英格兰足球队在�
   来源为法国国家图书馆 Rol 影像档案，公有领域。看这张照片先注意球衣与队列：队员的排列方式说明这是一张集体合影而非比赛瞬间——合影的功能是记录『队伍』，照片里的队形就是团队的视觉定义；注意场地条件与服装的季节感，那是冬季训练的场景。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Equipe anglaise (football) association》，作者或署名为Agence Rol. Agence photographique，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1910 and attributed to Agence Rol. Agence photographique, Equipe anglaise (football) association
+  uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part
+  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Equipe anglaise (football) association (Agence Rol. Agence photographique,
+  1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Equipe anglaise (football) association](https://photo20c.chenhua.net/photos/1910s/auto-d89a7f7f-32b83819.jpg)
@@ -92,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 世纪之交，英国球队开始跨境访问赛，法国俱乐部与国家队也逐步组织化；这支英格兰队伍在 Colombes 的留影，是足球国际化早期的图像证据——比赛跨越英吉利海峡，也从民间游戏变成了有组织的国际交流，新年度的第一场合影为球队留下了年度记忆。
 
 来源为法国国家图书馆 Rol 影像档案，公有领域。看这张照片先注意球衣与队列：队员的排列方式说明这是一张集体合影而非比赛瞬间——合影的功能是记录『队伍』，照片里的队形就是团队的视觉定义；注意场地条件与服装的季节感，那是冬季训练的场景。
+
+## English
+
+Dated around 1910 and attributed to Agence Rol. Agence photographique, Equipe anglaise (football) association uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Equipe anglaise (football) association (Agence Rol. Agence photographique, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T09:35:10'
   raw_license: Public domain
   credit: Charles Roscoe Savage
-  description: Railroad1860 | Train running on Dale Creek Iron Viaduct, Wyoming. | Unknown source Unknown source
-    | between 1876 and 1885 date QS:P,+1850-00-00T00:00:00Z/7,P1319,+1876-00-00T00:00:00Z/9,P1326,+1885-00-00T00:00:00Z/9
+  description: Railroad1860 | Train running on Dale Creek Iron Viaduct, Wyoming. | Unknown source Unknown source | between
+    1876 and 1885 date QS:P,+1850-00-00T00:00:00Z/7,P1319,+1876-00-00T00:00:00Z/9,P1326,+1885-00-00T00:00:00Z/9
   date_original: '1876'
   source_ref: File:Railroad1860.png
   file_or_record: File:Railroad1860.png
@@ -72,13 +72,20 @@ image_processing: long-edge-1600-q82
 note: '一张 1876 至 1885 年间的北美纪实照片：行驶在怀俄明州戴尔溪铁高架桥（Dale Creek Iron Viaduct）上的火车。记录署名美国摄影家 Charles Roscoe Savage，经维基共享资源开放，公有领域。
 
 
-  源站著录写明：画面为火车行驶在戴尔溪铁高架桥上，来源未详，年代约 1876 至 1885 年。戴尔溪高架桥是联合太平洋铁路的工程遗迹：铸铁高架桥横跨峡谷，是横贯铁路时代工程技术的展示，也是铁路摄影里最常见的「工程奇观」题材。Savage
-  是犹他与西部摄影的代表人物，铁路照片是他作品的常见题材——1870 年代的铁路影像既是工程记录，也是「国家扩张」的图像宣传：火车把大陆连成一体，照片把火车拍成证据。
+  源站著录写明：画面为火车行驶在戴尔溪铁高架桥上，来源未详，年代约 1876 至 1885 年。戴尔溪高架桥是联合太平洋铁路的工程遗迹：铸铁高架桥横跨峡谷，是横贯铁路时代工程技术的展示，也是铁路摄影里最常见的「工程奇观」题材。Savage 是犹他与西部摄影的代表人物，铁路照片是他作品的常见题材——1870
+  年代的铁路影像既是工程记录，也是「国家扩张」的图像宣传：火车把大陆连成一体，照片把火车拍成证据。
 
 
   看这张照片先找高架桥的结构：铸铁桁架与桥墩的高度；再看火车的位置——画面里的火车既是主角也是尺度，桥的高度靠它来证明。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Railroad1860》，作者或署名为Charles Roscoe Savage，年代著录为1876。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1876 by Charles Roscoe Savage, Railroad1860 belongs to the visual tradition of North America
+  and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin
+  with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1876，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Railroad1860 (Charles Roscoe Savage, 1876) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Railroad1860](https://photo19c.chenhua.net/photos/1870s/auto-723aaee4-9bd4eeda.png)
@@ -88,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录写明：画面为火车行驶在戴尔溪铁高架桥上，来源未详，年代约 1876 至 1885 年。戴尔溪高架桥是联合太平洋铁路的工程遗迹：铸铁高架桥横跨峡谷，是横贯铁路时代工程技术的展示，也是铁路摄影里最常见的「工程奇观」题材。Savage 是犹他与西部摄影的代表人物，铁路照片是他作品的常见题材——1870 年代的铁路影像既是工程记录，也是「国家扩张」的图像宣传：火车把大陆连成一体，照片把火车拍成证据。
 
 看这张照片先找高架桥的结构：铸铁桁架与桥墩的高度；再看火车的位置——画面里的火车既是主角也是尺度，桥的高度靠它来证明。
+
+## English
+
+Created around 1876 by Charles Roscoe Savage, Railroad1860 belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the North America sequence, Railroad1860 (Charles Roscoe Savage, 1876) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -34,16 +34,15 @@ commercial_ok: true
 usage_code: U1
 fetched_at: '2026-11-08T22:15:35'
 upstream: commons
-classification: heuristic，postprocess 已按航天题材校正；region 由 regionfix v1.0 按整词词库校正；provenance v1.0 补齐 rights；reclass
-  v1.0 重判
+classification: heuristic，postprocess 已按航天题材校正；region 由 regionfix v1.0 按整词词库校正；provenance v1.0 补齐 rights；reclass v1.0 重判
 license_snapshot:
   fetched_at: '2026-11-08T22:15:35'
   raw_license: Public domain
   credit: NASA Johnson Space Center
-  description: 'MERCURY CAPSULE - WATER EGRESS TRAINING (s61-03256) | S61-03256 (13 Sept. 1961) --- Recovery of
-    Mercury spacecraft at end of the Mercury-Atlas 4 (MA-4) mission. Notice the extended antenna on top of the capsule.
-    Photo credit: NASA | This image or video was catalogued by Lyndon B. Johnson Space Center of the United States
-    National Aeronautics and Space Administration (NASA) under Photo ID: s61-03256 . | Taken on 1 March 1961'
+  description: 'MERCURY CAPSULE - WATER EGRESS TRAINING (s61-03256) | S61-03256 (13 Sept. 1961) --- Recovery of Mercury spacecraft
+    at end of the Mercury-Atlas 4 (MA-4) mission. Notice the extended antenna on top of the capsule. Photo credit: NASA |
+    This image or video was catalogued by Lyndon B. Johnson Space Center of the United States National Aeronautics and Space
+    Administration (NASA) under Photo ID: s61-03256 . | Taken on 1 March 1961'
   date_original: '1961'
   source_ref: File:MERCURY CAPSULE - WATER EGRESS TRAINING (s61-03256).jpg
   file_or_record: File:MERCURY CAPSULE - WATER EGRESS TRAINING (s61-03256).jpg
@@ -83,6 +82,14 @@ note: '一帧 1961 年 9 月的航天影像：水星太空舱的水上离舱训�
   补充：画面中舱体漂浮水面，宇航员正在离舱动作，舱顶天线伸出；帧编号 s61-03256，出自约翰逊航天中心档案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《MERCURY CAPSULE - WATER EGRESS TRAINING (s61-03256)》，作者或署名为NASA，年代著录为1961。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'MERCURY CAPSULE - WATER EGRESS TRAINING (s61-03256) by NASA (c. 1961) is a photographic print work in the
+  regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the
+  main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1961，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, MERCURY CAPSULE - WATER EGRESS TRAINING (s61-03256) (NASA, 1961) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![MERCURY CAPSULE - WATER EGRESS TRAININ](https://photo20c.chenhua.net/photos/1960s/auto-f50ae1d5-f1daf1d5.jpg)
@@ -93,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧影像先找那根天线，再想它连着什么：一条从太空舱连到海面的通讯链——早期航天里，摄影与回收永远是一对搭档。
 补充：画面中舱体漂浮水面，宇航员正在离舱动作，舱顶天线伸出；帧编号 s61-03256，出自约翰逊航天中心档案。
+
+## English
+
+MERCURY CAPSULE - WATER EGRESS TRAINING (s61-03256) by NASA (c. 1961) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, MERCURY CAPSULE - WATER EGRESS TRAINING (s61-03256) (NASA, 1961) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

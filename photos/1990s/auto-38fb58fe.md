@@ -37,11 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-16T19:16:43'
   raw_license: Public domain
   credit: NASA Image and Video Library
-  description: STS031-10-019 - The Hubble Space Telescope (HST), grappled by Discovery's, Orbiter Vehicle (OV) 103's,
-    remote manipulator system (RMS), is held in a pre-deployment position. During STS-31 checkout procedures, the
-    solar array (SA) panels and the high gain antennae (HGA) will be deployed. The starboard SA (center) and the
-    two HGA are stowed along side the Support System Module (SSM) forward shell. The sun highlights HST against
-    the blackness of space.
+  description: STS031-10-019 - The Hubble Space Telescope (HST), grappled by Discovery's, Orbiter Vehicle (OV) 103's, remote
+    manipulator system (RMS), is held in a pre-deployment position. During STS-31 checkout procedures, the solar array (SA)
+    panels and the high gain antennae (HGA) will be deployed. The starboard SA (center) and the two HGA are stowed along side
+    the Support System Module (SSM) forward shell. The sun highlights HST against the blackness of space.
   date_original: '1990-04-25'
   source_ref: File:Hubble Space Telescope (HST) grappled by Discovery's RMS during STS-31 checkout.jpg
   file_or_record: File:Hubble Space Telescope (HST) grappled by Discovery's RMS during STS-31 checkout.jpg
@@ -81,6 +80,15 @@ note: '一帧 1990 年 4 月 25 日的航天影像：哈勃空间望远镜被「
   补充：画面中机械臂末端抓持望远镜，太阳翼沿支撑系统收拢；帧编号 STS031-10-019，出自 NASA 档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Hubble Space Telescope (HST) grappled by Discovery's RMS during STS-31 checkout》，作者或署名为NASA，年代著录为1990-04-25。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Hubble Space Telescope (HST) grappled by Discovery's RMS during STS-31 checkout (NASA, c. 1990) is a photographic
+  print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes.
+  Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
+  and collection details.
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1990-04-25，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Hubble Space Telescope (HST) grappled by Discovery's RMS during STS-31
+  checkout (NASA, 1990) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![Hubble Space Telescope (HST) grappled by Discovery's RMS during STS-31 checkout](https://photo20c.chenhua.net/photos/1990s/auto-38fb58fe-fc48c902.jpg)
@@ -91,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧影像先找抓持点：一只机械手抓住一台价值数十亿美元的望远镜——抓的位置精度，以毫米计。
 补充：画面中机械臂末端抓持望远镜，太阳翼沿支撑系统收拢；帧编号 STS031-10-019，出自 NASA 档案影像。
+
+## English
+
+Hubble Space Telescope (HST) grappled by Discovery's RMS during STS-31 checkout (NASA, c. 1990) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Hubble Space Telescope (HST) grappled by Discovery's RMS during STS-31 checkout (NASA, 1990) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

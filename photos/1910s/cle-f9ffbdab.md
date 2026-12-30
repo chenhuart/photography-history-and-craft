@@ -64,8 +64,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: eac4ff7ac3e9a7d68e992a6432853b8ea295a2e5fef0381614394b3856a268c1
 image_processing: long-edge-1600-q82
-note: '一张约 1917 年的肖像照片：女作家 Honoré Willsie Morrow。记录署名 Gertrude Käsebier（1852–1934，美国画意摄影代表人物、摄影分离派核心成员），藏克利夫兰艺术博物馆（编号
-  2022.115），以 CC0 开放；源站著录未提供画面说明，此处依题名与工艺类别展开。
+note: '一张约 1917 年的肖像照片：女作家 Honoré Willsie Morrow。记录署名 Gertrude Käsebier（1852–1934，美国画意摄影代表人物、摄影分离派核心成员），藏克利夫兰艺术博物馆（编号 2022.115），以
+  CC0 开放；源站著录未提供画面说明，此处依题名与工艺类别展开。
 
 
   Käsebier 是美国摄影分离派（Photo-Secession）的核心成员，以柔焦画意肖像著称，客户多为作家、演员与知识分子，她主张摄影是一种独立艺术而非机械记录；Morrow 是 1910–20 年代美国通俗小说与西部题材作家。这张肖像出自名家之手，是世纪之交文人肖像摄影的代表作品：两位写作者被同一种媒介记录。
@@ -74,6 +74,14 @@ note: '一张约 1917 年的肖像照片：女作家 Honoré Willsie Morrow。�
   来源为克利夫兰艺术博物馆开放数据，CC0 1.0。看这张照片先注意柔焦的用光与背景处理：Käsebier 的肖像是用摄影机画的——边缘的柔和与光影的层次，把她与硬调纪实摄影区分开来；注意人物姿态与视线的方向，那是肖像的心理刻画所在。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Portrait of Honoré Willsie Morrow》，作者或署名为Gertrude Käsebier，年代著录为c. 1917。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1917 by Gertrude Käsebier, Portrait of Honoré Willsie Morrow belongs to the visual tradition
+  of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1917，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Portrait of Honoré Willsie Morrow (Gertrude Käsebier, 1917) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Portrait of Honoré Willsie Morrow](https://photo20c.chenhua.net/photos/1910s/cle-f9ffbdab-eac4ff7a.jpg)
@@ -83,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Käsebier 是美国摄影分离派（Photo-Secession）的核心成员，以柔焦画意肖像著称，客户多为作家、演员与知识分子，她主张摄影是一种独立艺术而非机械记录；Morrow 是 1910–20 年代美国通俗小说与西部题材作家。这张肖像出自名家之手，是世纪之交文人肖像摄影的代表作品：两位写作者被同一种媒介记录。
 
 来源为克利夫兰艺术博物馆开放数据，CC0 1.0。看这张照片先注意柔焦的用光与背景处理：Käsebier 的肖像是用摄影机画的——边缘的柔和与光影的层次，把她与硬调纪实摄影区分开来；注意人物姿态与视线的方向，那是肖像的心理刻画所在。
+
+## English
+
+Created around 1917 by Gertrude Käsebier, Portrait of Honoré Willsie Morrow belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Portrait of Honoré Willsie Morrow (Gertrude Käsebier, 1917) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

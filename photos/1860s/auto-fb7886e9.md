@@ -37,11 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T11:39:42'
   raw_license: Public domain
   credit: Mathew Benjamin Brady
-  description: 'Face detail, Ambrose Burnside (cropped) | "Portrait of Maj. Gen. Ambrose E. Burnside, officer of
-    the Federal Army". Negative: glass, wet collodion. | This image is available from the United States Library
-    of Congress ''s Prints and Photographs division under the digital ID cwpb.05368 . This tag does not indicate
-    the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing .
-    | between 1860 and 1865 date QS:P,+1860-00-00T00:00:00Z/8,P1319,+1860-00-00T00:00:00Z/9,P1326,+1865-00-00T00:00:00Z/9'
+  description: 'Face detail, Ambrose Burnside (cropped) | "Portrait of Maj. Gen. Ambrose E. Burnside, officer of the Federal
+    Army". Negative: glass, wet collodion. | This image is available from the United States Library of Congress ''s Prints
+    and Photographs division under the digital ID cwpb.05368 . This tag does not indicate the copyright status of the attached
+    work. A normal copyright tag is still required. See Commons:Licensing . | between 1860 and 1865 date QS:P,+1860-00-00T00:00:00Z/8,P1319,+1860-00-00T00:00:00Z/9,P1326,+1865-00-00T00:00:00Z/9'
   date_original: '1860'
   source_ref: File:Face detail, Ambrose Burnside (cropped).jpg
   file_or_record: File:Face detail, Ambrose Burnside (cropped).jpg
@@ -84,6 +83,14 @@ note: '一帧 1860 年的纪实照片影像：《面部特写，安布罗斯·�
   补充：画面为伯恩赛德面部特写裁切版，玻璃湿版底片；观看时先找面部细节，再看裁切范围。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Face detail, Ambrose Burnside (cropped)》，作者或署名为Mathew Benjamin Brady，年代著录为1860。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Face detail, Ambrose Burnside (cropped) by Mathew Benjamin Brady (c. 1860) is a photographic print work in
+  the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how
+  the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1860，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Face detail, Ambrose Burnside (cropped) (Mathew Benjamin Brady, 1860)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Face detail, Ambrose Burnside (cropped)](https://photo19c.chenhua.net/photos/1860s/auto-fb7886e9-269b3663.jpg)
@@ -94,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这张照片先对比完整肖像与特写的取景差异：裁切改变了叙事重心——全景讲职位，特写讲面孔；同一张底片，两种阅读方式。
 补充：画面为伯恩赛德面部特写裁切版，玻璃湿版底片；观看时先找面部细节，再看裁切范围。
+
+## English
+
+Face detail, Ambrose Burnside (cropped) by Mathew Benjamin Brady (c. 1860) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Face detail, Ambrose Burnside (cropped) (Mathew Benjamin Brady, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

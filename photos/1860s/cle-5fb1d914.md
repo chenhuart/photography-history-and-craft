@@ -77,6 +77,13 @@ note: '一帧约 1860 年的法国桥梁照片：里昂，罗讷河高架桥（V
   看这张照片先数桥拱：跨度与墩高揭示当时的结构逻辑；再看桥面上下的空间关系——工程影像的价值正在于把「怎么建起来的」拍成一页可查阅的图。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Lyon. Viaduc du Rhône》，作者或署名为Édouard Baldus，年代著录为c. 1860。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Lyon. Viaduc du Rhône by Édouard Baldus (c. 1860) is a photographic print work in the regional visual tradition
+  tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour
+  are organised, and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为c. 1860，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Lyon. Viaduc du Rhône (Édouard Baldus, 1860) serves as a photographic print example of
+  selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Lyon. Viaduc du Rhône](https://photo19c.chenhua.net/photos/1860s/cle-5fb1d914-2b9604e6.jpg)
@@ -88,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代的法国，铁路与桥梁是帝国的门面：鲍尔多斯受委托记录的不只是技术，也是政权的现代化叙事。这类照片既是档案也是宣传——桥墩的尺度与拱的韵律被刻意拍得庄严。CC0 许可下，这张工程影像可自由使用。
 
 看这张照片先数桥拱：跨度与墩高揭示当时的结构逻辑；再看桥面上下的空间关系——工程影像的价值正在于把「怎么建起来的」拍成一页可查阅的图。
+
+## English
+
+Lyon. Viaduc du Rhône by Édouard Baldus (c. 1860) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, Lyon. Viaduc du Rhône (Édouard Baldus, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

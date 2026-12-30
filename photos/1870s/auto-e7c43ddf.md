@@ -37,9 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T11:38:42'
   raw_license: Public domain
   credit: Unknown photographer
-  description: Commune de Paris barricade de la place Vendôme | Exposition La Commune de Paris à l'Hôtel de Ville
-    de Paris (18 mars - 28 mai 2011) - Barricade sur la place Vendôme au débouché de la rue de La Paix - Bibliothèque
-    historique de la Ville de Paris. | Own work | 1871
+  description: Commune de Paris barricade de la place Vendôme | Exposition La Commune de Paris à l'Hôtel de Ville de Paris
+    (18 mars - 28 mai 2011) - Barricade sur la place Vendôme au débouché de la rue de La Paix - Bibliothèque historique de
+    la Ville de Paris. | Own work | 1871
   date_original: '1871'
   source_ref: File:Commune de Paris barricade de la place Vendôme.jpg
   file_or_record: File:Commune de Paris barricade de la place Vendôme.jpg
@@ -70,8 +70,7 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 879d53ab67615b4bb3ab5c7af8264410542bdff8fda0e2329bd157d9ed0d437f
 image_processing: long-edge-1600-q82
-note: '一张 1871 年的欧洲纪实照片：巴黎公社期间旺多姆广场（place Vendôme）的街垒，和平街（rue de la Paix）出口处。作者不详（源站未著录），经维基共享资源开放，公有领域；曾被用于 2011
-  年巴黎市政厅「巴黎公社」展览。
+note: '一张 1871 年的欧洲纪实照片：巴黎公社期间旺多姆广场（place Vendôme）的街垒，和平街（rue de la Paix）出口处。作者不详（源站未著录），经维基共享资源开放，公有领域；曾被用于 2011 年巴黎市政厅「巴黎公社」展览。
 
 
   源站著录写明：街垒位于旺多姆广场，自和平街方向进入处；照片出自巴黎市历史图书馆。旺多姆广场是巴黎最昂贵的广场之一，和平街是当时最重要的街道之一——街垒筑在此处，是公社控制范围触及市中心的标记；这张与同地点的另一帧构成互证：同一处街垒，从不同方向拍，读出的空间信息不同。
@@ -80,6 +79,13 @@ note: '一张 1871 年的欧洲纪实照片：巴黎公社期间旺多姆广场�
   看这张照片先找街垒的封锁位置：它挡住的是哪个入口；再看广场立面的统一性——旺多姆广场的连续立面与街垒的临时性，是巴黎街垒照片最经典的对比。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Commune de Paris barricade de la place》，作者或署名为作者不详（源站未著录），年代著录为1871。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1871 by the attributed maker, Commune de Paris barricade de la place belongs to the visual
+  tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual
+  tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1871，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Commune de Paris barricade de la place (the attributed maker, 1871) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Commune de Paris barricade de la place](https://photo19c.chenhua.net/photos/1870s/auto-e7c43ddf-879d53ab.jpg)
@@ -89,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录写明：街垒位于旺多姆广场，自和平街方向进入处；照片出自巴黎市历史图书馆。旺多姆广场是巴黎最昂贵的广场之一，和平街是当时最重要的街道之一——街垒筑在此处，是公社控制范围触及市中心的标记；这张与同地点的另一帧构成互证：同一处街垒，从不同方向拍，读出的空间信息不同。
 
 看这张照片先找街垒的封锁位置：它挡住的是哪个入口；再看广场立面的统一性——旺多姆广场的连续立面与街垒的临时性，是巴黎街垒照片最经典的对比。
+
+## English
+
+Created around 1871 by the attributed maker, Commune de Paris barricade de la place belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, Commune de Paris barricade de la place (the attributed maker, 1871) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

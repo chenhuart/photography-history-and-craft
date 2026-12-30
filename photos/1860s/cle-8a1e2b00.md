@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: The Upper Himmalayahs. View on the New Road between India and China. Mt. Pangi with the Snowy Peaks of China
-  in the Distance
+title: The Upper Himmalayahs. View on the New Road between India and China. Mt. Pangi with the Snowy Peaks of China in the
+  Distance
 title_original: The Upper Himmalayahs. View on the New Road between India and China. M
 title_note: 按源站题名补全
 year: 1863
@@ -80,6 +80,16 @@ note: '一帧摄于 1863 或 1866 年的喜马拉雅照片：《上喜马拉雅�
   看这张照片先找道路的走向：它如何在山岭之间穿行；再看远山的雪线位置——「远处的中国雪山」在照片里的样子，是 19 世纪地理想象的实物证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《The Upper Himmalayahs. View on the New Road between India and China. Mt. Pangi w》，作者或署名为Samuel
+  Bourne，年代著录为1863 or 1866。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'The Upper Himmalayahs. View on the New Road between India and China. Mt. Pangi with the Sn by Samuel Bourne
+  (c. 1863) is a photographic print work in the regional visual tradition tradition of South Asia. The image opens a selected
+  themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
+  the object.'
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1863 or 1866，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, The Upper Himmalayahs. View on the New Road between India and China. Mt. Pangi w
+  (Samuel Bourne, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![The Upper Himmalayahs. View on the New Road between India and China. M](https://photo19c.chenhua.net/photos/1860s/cle-8a1e2b00-9f113b5a.jpg)
@@ -91,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代英属印度正关注喜马拉雅山口的战略与贸易通道，「新道」暗示这条路的开辟；照片兼具探险记录与地缘政治的想象。CC0 意味着这张照片可自由下载与再利用。
 
 看这张照片先找道路的走向：它如何在山岭之间穿行；再看远山的雪线位置——「远处的中国雪山」在照片里的样子，是 19 世纪地理想象的实物证据。
+
+## English
+
+The Upper Himmalayahs. View on the New Road between India and China. Mt. Pangi with the Sn by Samuel Bourne (c. 1863) is a photographic print work in the regional visual tradition tradition of South Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the South Asia sequence, The Upper Himmalayahs. View on the New Road between India and China. Mt. Pangi w (Samuel Bourne, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

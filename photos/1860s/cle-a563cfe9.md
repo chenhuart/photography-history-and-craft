@@ -77,6 +77,13 @@ note: '一帧摄于 1863 至 1870 年间的山站冬景照片：西姆拉，冬�
   看这张照片先找雪地与树影的反差：冬季照片的灰阶控制全在明暗之间；再看道路两旁的别墅在雪中的轮廓——季节如何改变一个地方的表情。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Shimla. View on the Mall in Winter》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1863 and attributed to Samuel Bourne, Shimla. View on the Mall in Winter uses photographic print
+  to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing
+  its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Shimla. View on the Mall in Winter (Samuel Bourne, 1863) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Shimla. View on the Mall in Winter](https://photo19c.chenhua.net/photos/1860s/cle-a563cfe9-202bb7ea.jpg)
@@ -88,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代的山站照片以夏景为主，冬景稀有——雪的亮度对早期印相是挑战，但也让这类影像更显珍贵。伯恩的系列记录了山站四季的不同面貌。CC0 许可下，这张照片可自由使用。
 
 看这张照片先找雪地与树影的反差：冬季照片的灰阶控制全在明暗之间；再看道路两旁的别墅在雪中的轮廓——季节如何改变一个地方的表情。
+
+## English
+
+Dated around 1863 and attributed to Samuel Bourne, Shimla. View on the Mall in Winter uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the South Asia sequence, Shimla. View on the Mall in Winter (Samuel Bourne, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

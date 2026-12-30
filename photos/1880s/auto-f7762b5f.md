@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T07:23:19'
   raw_license: Public domain
   credit: William Henry Jackson
-  description: Lavanderas, Mexico City, ca. 1900 | Photochrom of Lavanderas in Mexico City | This image is available
-    from the United States Library of Congress 's Prints and Photographs division under the digital ID cph.3g07193
-    . This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required.
-    See Commons:Licensing . | between 1884 and 1900 date QS:P,+1500-00-00T00:00:00Z/6,P1319,+1884-00-00T00:00:00Z/9,P1326,+1900-00-00T00:00:00Z/9
+  description: Lavanderas, Mexico City, ca. 1900 | Photochrom of Lavanderas in Mexico City | This image is available from
+    the United States Library of Congress 's Prints and Photographs division under the digital ID cph.3g07193 . This tag does
+    not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing
+    . | between 1884 and 1900 date QS:P,+1500-00-00T00:00:00Z/6,P1319,+1884-00-00T00:00:00Z/9,P1326,+1900-00-00T00:00:00Z/9
   date_original: '1884'
   source_ref: File:Lavanderas, Mexico City, ca. 1900.jpg
   file_or_record: File:Lavanderas, Mexico City, ca. 1900.jpg
@@ -85,6 +85,14 @@ note: '一幅彩色石印（Photochrom）印刷品：《Lavanderas, Mexico City�
   看这幅图先看人物的姿态与器皿，再看 Photochrom 的色层——彩色印刷让纪实照片第一次「有了颜色」。Photochrom 的分色制版工艺，让纪实照片第一次「有了颜色」。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中南美图像序列的彩色印刷文献《Lavanderas, Mexico City, ca. 1900》，作者或署名为William Henry Jackson，年代著录为1884。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Lavanderas, Mexico City, ca. 1900 (William Henry Jackson, c. 1884) is a photographic print work from transregional
+  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为中南美序列补充一件彩色印刷样本，年代著录为1884，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Lavanderas, Mexico City, ca. 1900 (William Henry Jackson, 1884) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Lavanderas, Mexico City, ca. 1900](https://photo19c.chenhua.net/photos/1880s/auto-f7762b5f-23896a3a.jpg)
@@ -96,3 +104,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1900 年前后的墨西哥城影像多面向外国观者，劳动场景是常见题材。
 
 看这幅图先看人物的姿态与器皿，再看 Photochrom 的色层——彩色印刷让纪实照片第一次「有了颜色」。Photochrom 的分色制版工艺，让纪实照片第一次「有了颜色」。
+
+## English
+
+Lavanderas, Mexico City, ca. 1900 (William Henry Jackson, c. 1884) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Lavanderas, Mexico City, ca. 1900 (William Henry Jackson, 1884) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

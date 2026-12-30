@@ -74,6 +74,15 @@ note: '一张约 1856 年的照片，源站题名「Landscape with Seated Figure
   看这张照片先看坐姿与水流的关系：人是被安排进风景的，而不是风景的中心——这种「人小景大」的布局，正是 19 世纪风景摄影向绘画学习的地方——溪流与坐影相映，风景照从此有了「人在自然中」的叙事。看这种照片，看的其实是摄影师的眼光；没有标题的约束，照片才最接近「为看而拍」的本意——一张风景里的闲坐者，让「自然」有了可以对照的比例尺。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Landscape with Seated Figure on Stream Bank》，作者或署名为Frank Chauvassaignes，年代著录为c. 1856。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Landscape with Seated Figure on Stream Bank (Frank Chauvassaignes, c. 1856) is a photographic print work from
+  transregional contexts, placed within regional visual tradition and centred on the theme of landscape. Look first at the
+  organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1856，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Landscape with Seated Figure on Stream Bank (Frank Chauvassaignes, 1856)
+  serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Landscape with Seated Figure on Stream Bank](https://photo19c.chenhua.net/photos/1850s/cle-01fc05ab-4fa69c03.jpg)
@@ -83,3 +92,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1850 年代的风景照里，「风景中的人」是常见配方：风景是主，人物是尺度与点缀——坐在溪边的人让画面有了参照，也让「自然」显得可以亲近。法国摄影师在 1850 年代正处在从银版转向火棉胶湿版与蛋白印相的阶段，风景题材是画意摄影的试验场：构图、光线、季节，都在练习。照片为纪实照片类别，具体印相工艺源站未著录。
 
 看这张照片先看坐姿与水流的关系：人是被安排进风景的，而不是风景的中心——这种「人小景大」的布局，正是 19 世纪风景摄影向绘画学习的地方——溪流与坐影相映，风景照从此有了「人在自然中」的叙事。看这种照片，看的其实是摄影师的眼光；没有标题的约束，照片才最接近「为看而拍」的本意——一张风景里的闲坐者，让「自然」有了可以对照的比例尺。
+
+## English
+
+Landscape with Seated Figure on Stream Bank (Frank Chauvassaignes, c. 1856) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Landscape with Seated Figure on Stream Bank (Frank Chauvassaignes, 1856) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

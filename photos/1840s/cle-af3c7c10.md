@@ -68,13 +68,20 @@ note: '一张 1841–42 年的盐纸照片：源站题名「Winter Trees Reflect
   2006.4），CC0 开放。
 
 
-  Talbot 的卡罗法以碘化银纸上涂单宁没食子敏化，1841 年获专利；盐纸法是同时代更便宜的路线，两者同属「纸负片」体系，印相可复制——这与银版的一块版一张孤品根本不同，也是摄影后来走向大众的关键。1841–42 年
-  Talbot 正致力于改进印相与出版《自然的铅笔》，这张冬树倒影正是把风景当作光影实验：树是实景，水面是第二层真实的镜像，暗部与倒影的层次考验着纸基工艺的宽容度。
+  Talbot 的卡罗法以碘化银纸上涂单宁没食子敏化，1841 年获专利；盐纸法是同时代更便宜的路线，两者同属「纸负片」体系，印相可复制——这与银版的一块版一张孤品根本不同，也是摄影后来走向大众的关键。1841–42 年 Talbot 正致力于改进印相与出版《自然的铅笔》，这张冬树倒影正是把风景当作光影实验：树是实景，水面是第二层真实的镜像，暗部与倒影的层次考验着纸基工艺的宽容度。
 
 
   看这张照片先看水面：倒影把树翻过来重画一遍，纸基上银的颗粒让暗部发暖——盐纸照片的调子是棕褐的，那种「旧纸感」就是它的皮肤。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的盐纸文献《Winter Trees Reflected in a Pond》，作者或署名为William Henry Fox Talbot，年代著录为1841–42。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1841 and attributed to William Henry Fox Talbot, Winter Trees Reflected in a Pond uses photographic
+  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件盐纸样本，年代著录为1841–42，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Winter Trees Reflected in a Pond (William Henry Fox Talbot, 1841) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Winter Trees Reflected in a Pond](https://photo19c.chenhua.net/photos/1840s/cle-af3c7c10-20c15599.jpg)
@@ -84,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Talbot 的卡罗法以碘化银纸上涂单宁没食子敏化，1841 年获专利；盐纸法是同时代更便宜的路线，两者同属「纸负片」体系，印相可复制——这与银版的一块版一张孤品根本不同，也是摄影后来走向大众的关键。1841–42 年 Talbot 正致力于改进印相与出版《自然的铅笔》，这张冬树倒影正是把风景当作光影实验：树是实景，水面是第二层真实的镜像，暗部与倒影的层次考验着纸基工艺的宽容度。
 
 看这张照片先看水面：倒影把树翻过来重画一遍，纸基上银的颗粒让暗部发暖——盐纸照片的调子是棕褐的，那种「旧纸感」就是它的皮肤。
+
+## English
+
+Dated around 1841 and attributed to William Henry Fox Talbot, Winter Trees Reflected in a Pond uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Winter Trees Reflected in a Pond (William Henry Fox Talbot, 1841) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

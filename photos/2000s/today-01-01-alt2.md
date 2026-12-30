@@ -34,15 +34,15 @@ audit:
   checked: '2026-11-16'
 note: '与「亞當航空574號班機空難」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
 
-  这张图与 2007-01-01「亚当航空 574 号班机空难」主题并无直接关联：从文件名推断，它拍的是 2003 年 9 月 14 日在苏黎世机场的南斯拉夫航空（JAT）波音 737-400——编号 YU-AOO。记录署名
-  Aero Icarus（来自瑞士苏黎世），来源维基共享资源，CC BY-SA 2.0 授权。
+  这张图与 2007-01-01「亚当航空 574 号班机空难」主题并无直接关联：从文件名推断，它拍的是 2003 年 9 月 14 日在苏黎世机场的南斯拉夫航空（JAT）波音 737-400——编号 YU-AOO。记录署名 Aero Icarus（来自瑞士苏黎世），来源维基共享资源，CC
+  BY-SA 2.0 授权。
 
   图像与主题的关系只能标注为「同期背景影像」：主题锚 2007-01-01 记录亚当航空 574 号班机空难——一架波音 737-400 在印尼上空失去联络；图像则是一架同型号（波音 737-400）的欧洲客机在苏黎世的记录，两者共享机型这一背景，但航司、地点与年代均无直接联系，作为检索得到的同期背景影像呈现。
 
   看这张图先想机型的普适：同一个 737-400 机队，飞在苏黎世与飞在爪哇上空——事故调查里，机型是共同的坐标，而结局取决于维护、天气与操作等无数细节；机型相同，不代表命运相同。
 
-  这是 2007 年 1 月 1 日「亞當航空574號班機空難」主题的相关历史影像。图像本身并非空难现场，而是一张飞机摄影：从文件名推断，它拍的是南斯拉夫航空（JAT Yugoslav Airlines）的波音 737-400，摄于
-  2003 年 9 月 14 日苏黎世机场（YU-AOO@ZRH）。记录署名 Aero Icarus，来源维基共享资源，CC BY-SA 2.0 开放。
+  这是 2007 年 1 月 1 日「亞當航空574號班機空難」主题的相关历史影像。图像本身并非空难现场，而是一张飞机摄影：从文件名推断，它拍的是南斯拉夫航空（JAT Yugoslav Airlines）的波音 737-400，摄于 2003
+  年 9 月 14 日苏黎世机场（YU-AOO@ZRH）。记录署名 Aero Icarus，来源维基共享资源，CC BY-SA 2.0 开放。
 
   这张照片与亚当日主题的关系只能标注为「同期背景影像」：两者同属 2000 年代初的民航语境——亚当日是 2007 年的空难，这张是 2003 年的欧洲航班记录；作为主题的同期背景影像，它呈现的是那个年代民航机队的普遍形态。
 
@@ -54,6 +54,13 @@ event_group_topic: 亞當航空574號班機空難
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: cdd1b518bf77d32419c76be1681a6a3d3d018a31a9e700aac2b7e55530dc886b
+description_zh: 本页是一件收录于世界图像序列的摄影文献《亞當航空574號班機空難 · 影像 2》，作者或署名为Aero Icarus from Zürich, Switzerland，年代著录为2007-01-01。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2007 by Aero Icarus from Zürich, Switzerland, 亞當航空574號班機空難 · 影像 2 belongs to the visual tradition
+  of the world and is rendered in photography. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为2007-01-01，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the the world sequence, 亞當航空574號班機空難 · 影像 2 (Aero Icarus from Zürich, Switzerland, 2007) serves as a photography
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 与「亞當航空574號班機空難」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -69,3 +76,9 @@ image_sha256: cdd1b518bf77d32419c76be1681a6a3d3d018a31a9e700aac2b7e55530dc886b
 这张照片与亚当日主题的关系只能标注为「同期背景影像」：两者同属 2000 年代初的民航语境——亚当日是 2007 年的空难，这张是 2003 年的欧洲航班记录；作为主题的同期背景影像，它呈现的是那个年代民航机队的普遍形态。
 
 看这张图先找飞机涂装：JAT 航空的机身标识；再看苏黎世机场的停机坪环境——2003 年的欧洲枢纽。
+
+## English
+
+Created around 2007 by Aero Icarus from Zürich, Switzerland, 亞當航空574號班機空難 · 影像 2 belongs to the visual tradition of the world and is rendered in photography. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the the world sequence, 亞當航空574號班機空難 · 影像 2 (Aero Icarus from Zürich, Switzerland, 2007) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

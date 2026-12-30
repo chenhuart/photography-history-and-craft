@@ -37,9 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-08T21:47:15'
   raw_license: Public domain
   credit: Southworth & Hawes en
-  description: Unidentified woman c1850 daguerreotype by Southworth & Hawes | Retouched daguerreotype of unidentified
-    woman. The sitter in this daguerreotype was previously incorrectly identified by the Metropolitan Museum of
-    Art as Susan B. Anthony . | The Metropolitan Museum of Art | circa 1850 date QS:P,+1850-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Unidentified woman c1850 daguerreotype by Southworth & Hawes | Retouched daguerreotype of unidentified woman.
+    The sitter in this daguerreotype was previously incorrectly identified by the Metropolitan Museum of Art as Susan B. Anthony
+    . | The Metropolitan Museum of Art | circa 1850 date QS:P,+1850-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1850'
   source_ref: File:Unidentified woman c1850 daguerreotype by Southworth & Hawes.jpg
   file_or_record: File:Unidentified woman c1850 daguerreotype by Southworth & Hawes.jpg
@@ -81,6 +81,14 @@ note: '一张约 1850 年的银版肖像，源站题名「Unidentified woman c18
   看这张照片先找修饰痕迹：源站著录 retouched——修版在银版时代常见，用笔在铜版上轻刮补饰；再看衣饰与发型，那里面藏着比「安东尼」更可靠的时代信息。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的银版文献《Unidentified woman c1850 daguerreotype》，作者或署名为Southworth & Hawes en，年代著录为1850。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Unidentified woman c1850 daguerreotype by Southworth & Hawes en (c. 1850) is a photographic print work in
+  the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how
+  the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件银版样本，年代著录为1850，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Unidentified woman c1850 daguerreotype (Southworth & Hawes en, 1850)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Unidentified woman c1850 daguerreotype](https://photo19c.chenhua.net/photos/1850s/auto-4c1be3bf-17696d02.jpg)
@@ -90,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Southworth & Hawes 是 1840–50 年代波士顿最成功的摄影工作室，阿尔伯特·索斯沃思与约瑟夫·霍斯合作的银版肖像以精致著称，客户多是新英格兰的名门。这张「无名女士」的银版提醒我们：19 世纪的摄影档案里，大量肖像只有面孔没有名字——身份识别是后人反复考订的事，一次误认就可能流传多年。银版是 1839 年公布后的第一种商业工艺，一块铜版一张孤品，画面随角度反转。
 
 看这张照片先找修饰痕迹：源站著录 retouched——修版在银版时代常见，用笔在铜版上轻刮补饰；再看衣饰与发型，那里面藏着比「安东尼」更可靠的时代信息。
+
+## English
+
+Unidentified woman c1850 daguerreotype by Southworth & Hawes en (c. 1850) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Unidentified woman c1850 daguerreotype (Southworth & Hawes en, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

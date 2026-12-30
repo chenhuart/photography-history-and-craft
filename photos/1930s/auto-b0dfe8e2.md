@@ -37,9 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T10:16:16'
   raw_license: Public domain
   credit: Agence de presse Meurisse
-  description: Maria Rasputin 1930 | Grigori Rasputin's daughter Maria Rasputin (1898-1977) being interviewed by
-    a journalist from the Spanish magazine Estampa in 1930. | Bibliothèque nationale de France | Taken on 10 November
-    1930
+  description: Maria Rasputin 1930 | Grigori Rasputin's daughter Maria Rasputin (1898-1977) being interviewed by a journalist
+    from the Spanish magazine Estampa in 1930. | Bibliothèque nationale de France | Taken on 10 November 1930
   date_original: '1930'
   source_ref: File:Maria Rasputin 1930.jpg
   file_or_record: File:Maria Rasputin 1930.jpg
@@ -70,8 +69,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 7deb398569b3d0babd0766f8d8a017126ebe9445149aeabcedb9fa935dff51e6
 image_processing: long-edge-1600-q82
-note: '一张 1930 年 11 月 10 日的新闻照片：Maria Rasputin 接受采访。影像由法国 Mcurisse 通讯社（Agence de presse Meurisse）拍摄；源站著录：格里高利·拉斯普京之女
-  Maria Rasputin（1898–1977）接受西班牙杂志《Estampa》记者采访。影像出自法国国家图书馆系统流通。经维基共享资源开放，公有领域。
+note: '一张 1930 年 11 月 10 日的新闻照片：Maria Rasputin 接受采访。影像由法国 Mcurisse 通讯社（Agence de presse Meurisse）拍摄；源站著录：格里高利·拉斯普京之女 Maria
+  Rasputin（1898–1977）接受西班牙杂志《Estampa》记者采访。影像出自法国国家图书馆系统流通。经维基共享资源开放，公有领域。
 
 
   画面以采访场景为主体：Maria Rasputin 与记者的对话状态构成场景；她的身份（沙皇俄国妖僧拉斯普京之女）使这张照片兼具新闻与历史人物档案价值——流亡者的媒体形象管理。
@@ -83,6 +82,13 @@ note: '一张 1930 年 11 月 10 日的新闻照片：Maria Rasputin 接受采�
   看这张照片先找采访的场景设置——记者与被访者的位置；一张照片里的采访，是历史人物流亡期的形象工程。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Maria Rasputin 1930》，作者或署名为Agence de presse Meurisse，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Maria Rasputin 1930 (Agence de presse Meurisse, c. 1930) is a photographic print work from transregional contexts,
+  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
+  picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1930，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Maria Rasputin 1930 (Agence de presse Meurisse, 1930) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Maria Rasputin 1930](https://photo20c.chenhua.net/photos/1930s/auto-b0dfe8e2-7deb3985.jpg)
@@ -94,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1930 年的 Maria Rasputin 流亡欧洲，以写作与公开露面维持生计；西班牙杂志《Estampa》的采访说明她仍是话题人物；这张照片因此是流亡史与媒体史的交叉档案——旧世界的残余如何在新世界被消费。
 
 看这张照片先找采访的场景设置——记者与被访者的位置；一张照片里的采访，是历史人物流亡期的形象工程。
+
+## English
+
+Maria Rasputin 1930 (Agence de presse Meurisse, c. 1930) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Maria Rasputin 1930 (Agence de presse Meurisse, 1930) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

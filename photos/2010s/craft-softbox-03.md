@@ -71,6 +71,14 @@ note: '一张 2013 年 9 月 13 日拍摄的器材照片：一套完整的柔光
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: c32828c585216419b47e743a43dab327e0e55b356eb16d182c24c4e6d9ba215a
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《柔光箱影室灯光套组》，作者或署名为Katie Chan，年代著录为2013-09-13 12:16:47。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: PhotoSEL LS21E52 Softbox Studio Lighting Kit.JPG (Katie Chan, c. 2013) is a photographic print work from transregional
+  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2013-09-13 12:16:47，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, PhotoSEL LS21E52 Softbox Studio Lighting Kit.JPG (Katie Chan, 2013) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 
@@ -85,3 +93,9 @@ image_sha256: c32828c585216419b47e743a43dab327e0e55b356eb16d182c24c4e6d9ba215a
 看这套设备先数件数：灯架、灯头、柔光箱、引闪各一件——外拍布光的便携性，就藏在件数与收纳体积里。
 
 灯架、灯头与柔光箱成套摆开，件数与收纳形态清晰可辨——便携布光的完整清单被直接记录，外拍配置的物质基础一目了然。
+
+## English
+
+PhotoSEL LS21E52 Softbox Studio Lighting Kit.JPG (Katie Chan, c. 2013) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, PhotoSEL LS21E52 Softbox Studio Lighting Kit.JPG (Katie Chan, 2013) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -71,6 +71,13 @@ note: '一张约 1882 至 1887 年间的纪实照片「Judging at the Horseshow 
   19 世纪的英属印度驻军定期举办马展，评马是军官社交季的重要项目；Deen Dayal 记录了这类场合的多个瞬间——评审、坐骑、骑手——把它们编成一套可出售的驻地影像，马展照片在当时的相册市场属于最受欢迎的品类之一，因为它同时有动物、制服与社交场面。看这张照片先找「评判」的动作：评审者俯身查看马匹的姿态、牵马者与围观者的位置关系，一场马展的秩序就在这些身体动作里展开；谁的马被查看、谁在旁记录，都是这场社交仪式的流程。一场马展的秩序全在身体动作里——评马是社交，也是那个年代驻地的仪式。谁的马被查看、谁在旁记录，都是这场社交仪式的流程。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Judging at the Horseshow at Jhansi》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1882 and attributed to Raja Deen Dayal, Judging at the Horseshow at Jhansi uses photographic
+  print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition,
+  comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Judging at the Horseshow at Jhansi (Raja Deen Dayal, 1882) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Judging at the Horseshow at Jhansi](https://photo19c.chenhua.net/photos/1880s/cle-418cac02-e1115b05.jpg)
@@ -78,3 +85,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张约 1882 至 1887 年间的纪实照片「Judging at the Horseshow at Jhansi」：占西马展（Horseshow）上的评审场景。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.11），CC0 开放。
 
 19 世纪的英属印度驻军定期举办马展，评马是军官社交季的重要项目；Deen Dayal 记录了这类场合的多个瞬间——评审、坐骑、骑手——把它们编成一套可出售的驻地影像，马展照片在当时的相册市场属于最受欢迎的品类之一，因为它同时有动物、制服与社交场面。看这张照片先找「评判」的动作：评审者俯身查看马匹的姿态、牵马者与围观者的位置关系，一场马展的秩序就在这些身体动作里展开；谁的马被查看、谁在旁记录，都是这场社交仪式的流程。一场马展的秩序全在身体动作里——评马是社交，也是那个年代驻地的仪式。谁的马被查看、谁在旁记录，都是这场社交仪式的流程。
+
+## English
+
+Dated around 1882 and attributed to Raja Deen Dayal, Judging at the Horseshow at Jhansi uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the South Asia sequence, Judging at the Horseshow at Jhansi (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

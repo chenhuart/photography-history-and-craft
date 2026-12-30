@@ -68,8 +68,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 6328acdb714086194b6a90ec58fb48ace0e33030a1319fe18078ce2e916df2a4
 image_processing: long-edge-1600-q82
-note: '一张 1969 年 7 月 20 日的阿波罗 11 号官方档案影像：一块金属牌被留在月面，上面写着「我们为全人类的和平而来」（Here from Planet Earth, men of peace: we came
-  in peace for all mankind）。记录署名 NASA，来源同为 NASA，属美国政府作品，公有领域。
+note: '一张 1969 年 7 月 20 日的阿波罗 11 号官方档案影像：一块金属牌被留在月面，上面写着「我们为全人类的和平而来」（Here from Planet Earth, men of peace: we came in peace
+  for all mankind）。记录署名 NASA，来源同为 NASA，属美国政府作品，公有领域。
 
 
   1969 年 7 月 20 日，阿波罗 11 号的登月舱「鹰」着陆静海基地，人类第一次踏上月球。这块铭牌是任务留给月面的纪念物，由宇航员亲手放置：日期精确到日，主语是「我们」——人类第一次把一句说给全体人的话，放在了地球之外。大事件最标准的样子，大概就是这样：一块金属、一句宣言、一个精确的日子——铭牌后来随登月舱留在月面，至今无人收回——一句给全人类的话，就那样留在了另一个星球上。
@@ -78,6 +78,13 @@ note: '一张 1969 年 7 月 20 日的阿波罗 11 号官方档案影像：一�
   看这张档案先找铭牌文字与月面背景：刻字的清晰度、月壤的痕迹——一块留在另一个世界的牌子，是那次任务最安静的遗物。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《留在月面的那块铭牌》，作者或署名为NASA，年代著录为1969-07-20。它来自NASA，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1969 and attributed to NASA, 留在月面的那块铭牌 uses photographic print to address selected themes imagery
+  in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition
+  and surface with related works from the same region and period.
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1969-07-20，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, 留在月面的那块铭牌 (NASA, 1969) serves as a photographic print example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![留在月面的那块铭牌](https://photo20c.chenhua.net/photos/1960s/1969-plaque-6328acdb.jpg)
@@ -87,3 +94,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1969 年 7 月 20 日，阿波罗 11 号的登月舱「鹰」着陆静海基地，人类第一次踏上月球。这块铭牌是任务留给月面的纪念物，由宇航员亲手放置：日期精确到日，主语是「我们」——人类第一次把一句说给全体人的话，放在了地球之外。大事件最标准的样子，大概就是这样：一块金属、一句宣言、一个精确的日子——铭牌后来随登月舱留在月面，至今无人收回——一句给全人类的话，就那样留在了另一个星球上。
 
 看这张档案先找铭牌文字与月面背景：刻字的清晰度、月壤的痕迹——一块留在另一个世界的牌子，是那次任务最安静的遗物。
+
+## English
+
+Dated around 1969 and attributed to NASA, 留在月面的那块铭牌 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, 留在月面的那块铭牌 (NASA, 1969) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -72,6 +72,13 @@ note: '一张约 1882 至 1887 年间的纪实照片：内穆奇（Neemuch）教
   1880 年代摄影的难题，曝光不足与暗角常使画面偏暗，这反而成为辨认那个年代室内照的特征。看这张照片先找光从哪扇窗进来：内景影像的纵深全靠自然光，暗部里藏着的结构比亮部更多——暗处的细节是检验老照片的入口。暗处的细节，正是检验那个年代室内照的入口。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Interior of Church, Neemuch (recto, right)》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Interior of Church, Neemuch (recto, right) by Raja Deen Dayal (c. 1882) is a photographic print work in the
+  regional visual tradition tradition of South Asia. The image opens a selected themes theme: consider how the main subject
+  is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Interior of Church, Neemuch (recto, right) (Raja Deen Dayal, 1882) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Interior of Church, Neemuch (recto, right)](https://photo19c.chenhua.net/photos/1880s/cle-4bfaa838-c53537d6.jpg)
@@ -79,3 +86,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张约 1882 至 1887 年间的纪实照片：内穆奇（Neemuch）教堂的内部，位于相片正面右侧。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.4.1），CC0 开放。
 
 19 世纪的印度驻地教堂多为教会或驻军资助兴建，内部陈设——长椅、讲坛、圣坛——是殖民社群信仰生活的核心场所；Deen Dayal 拍摄驻地建筑时连同内部一并记录，教堂影像因此兼具建筑史与社群史价值，而宗教建筑是驻地欧裔社群凝聚力的象征。室内弱光是 1880 年代摄影的难题，曝光不足与暗角常使画面偏暗，这反而成为辨认那个年代室内照的特征。看这张照片先找光从哪扇窗进来：内景影像的纵深全靠自然光，暗部里藏着的结构比亮部更多——暗处的细节是检验老照片的入口。暗处的细节，正是检验那个年代室内照的入口。
+
+## English
+
+Interior of Church, Neemuch (recto, right) by Raja Deen Dayal (c. 1882) is a photographic print work in the regional visual tradition tradition of South Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the South Asia sequence, Interior of Church, Neemuch (recto, right) (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

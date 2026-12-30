@@ -39,11 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T11:36:16'
   raw_license: Public domain
   credit: Banser
-  description: 'Maastricht, Ambachtsschool St Maartenslaan, smeden & lassen, 1930 | Leslokaal van de Ambachtsschool
-    aan de Sint Maartenslaan in Maastricht. Instructielokaal voor smederij en lastechniek. Geheel links leraar L.H.
-    van Bilsen. Fotocollectie RHCL Maastricht, GAM 281. | .mw-parser-output .smallcaps{font-variant:small-caps}
-    C.G. van der Grinten (1994): De Ambachtsschool , page 26-27. Maastrichts Silhouet #35. Stichting Historische
-    Reeks Maastricht, Maastricht. ISBN 90-70356-64-3 | 1930'
+  description: 'Maastricht, Ambachtsschool St Maartenslaan, smeden & lassen, 1930 | Leslokaal van de Ambachtsschool aan de
+    Sint Maartenslaan in Maastricht. Instructielokaal voor smederij en lastechniek. Geheel links leraar L.H. van Bilsen. Fotocollectie
+    RHCL Maastricht, GAM 281. | .mw-parser-output .smallcaps{font-variant:small-caps} C.G. van der Grinten (1994): De Ambachtsschool
+    , page 26-27. Maastrichts Silhouet #35. Stichting Historische Reeks Maastricht, Maastricht. ISBN 90-70356-64-3 | 1930'
   date_original: '1930'
   source_ref: File:Maastricht, Ambachtsschool St Maartenslaan, smeden & lassen, 1930.jpg
   file_or_record: File:Maastricht, Ambachtsschool St Maartenslaan, smeden & lassen, 1930.jpg
@@ -87,6 +86,15 @@ note: '一张 1930 年的荷兰纪实照片：马斯特里赫特工艺学校（A
   看这张照片先找锻工设备与焊枪的位置——教学空间里的机器排列，是技术教育史的物证；一张教室照片，记录了一个时代的工匠养成。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Maastricht, Ambachtsschool St Maartenslaan, smeden & lassen, 1930》，作者或署名为Banser，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1930 by Banser, Maastricht, Ambachtsschool St Maartenslaan, smeden & lassen, 1930 belongs
+  to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes
+  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
+  and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1930，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Maastricht, Ambachtsschool St Maartenslaan, smeden & lassen, 1930 (Banser,
+  1930) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Maastricht, Ambachtsschool St Maartens](https://photo20c.chenhua.net/photos/1930s/auto-13eeaebc-4e27691a.jpg)
@@ -98,3 +106,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1930 年的荷兰职业教育正体系化，工艺学校培养工业所需技工；这张照片出自地方历史收藏，与同校其他专业教室照片（钳工、汽车技术）构成系列，是研究地区教育史的常规材料。
 
 看这张照片先找锻工设备与焊枪的位置——教学空间里的机器排列，是技术教育史的物证；一张教室照片，记录了一个时代的工匠养成。
+
+## English
+
+Created around 1930 by Banser, Maastricht, Ambachtsschool St Maartenslaan, smeden & lassen, 1930 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Maastricht, Ambachtsschool St Maartenslaan, smeden & lassen, 1930 (Banser, 1930) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

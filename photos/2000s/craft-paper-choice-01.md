@@ -68,6 +68,14 @@ note: '一张 2006 年 3 月 23 日由 Marcela（推定）拍摄的 ORWO 相纸�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 488fd8f12e34f07096e569790d6f9af5d0b2393fbdf8b31ff0bc2411597c2a6b
+description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《ORWO 相纸包装》，作者或署名为No machine-readable author provided. Mar，年代著录为23 March 2006 (original
+  upload date)。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2006 by No machine-readable author provided. Marcela assum, Fotopapier-orwo.jpg belongs to
+  the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为23 March 2006 (original upload date)，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Fotopapier-orwo.jpg (No machine-readable author provided. Mar, 2006) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -76,3 +84,9 @@ image_sha256: 488fd8f12e34f07096e569790d6f9af5d0b2393fbdf8b31ff0bc2411597c2a6b
 一张 2006 年 3 月 23 日由 Marcela（推定）拍摄的 ORWO 相纸包装照片：记录来自英文维基百科，来源维基共享资源，授权 CC BY-SA 3.0。画面呈现 ORWO 相纸的包装——东德老厂的相纸产品线：ORWO 是德意志民主共和国（东德）的官方胶片与相纸品牌，照片与电影胶片在冷战时期是东德出口工业的一部分；包装上的品牌、面名与克重，是暗房里「选纸」的第一手资料，纸的身份从包装就开始。相纸的选择从包装上的品牌、面名与克重开始。相纸是输出的最后一环：光面、亚光、绒面、纤维基，各自不同的反差与质感；ORWO 与依尔福的样张册是暗房的选择依据——同一段影像，换一种纸就是换一种气质；选纸就是选「这张照片想被怎么看」。
 
 这张照片先读包装上的信息：品牌、面名与克重——选纸的第一手资料；再想 ORWO 的历史——东德工业品的年代感本身就是一种选择理由。
+
+## English
+
+Created around 2006 by No machine-readable author provided. Marcela assum, Fotopapier-orwo.jpg belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, Fotopapier-orwo.jpg (No machine-readable author provided. Mar, 2006) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

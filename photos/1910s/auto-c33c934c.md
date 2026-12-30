@@ -39,12 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-09T07:34:39'
   raw_license: Public domain
   credit: Sven Gustaf Hellström
-  description: 055 glass plate photograph by Sven Gustaf Hellström | Tryckerifaktorn Gustaf Adolf Petterson, född
-    1865, död 1942, och hans hustru Hedvig, född Pettersson 1869, död 1952, som 1904 hade flyttat från Stockholm
-    till Malmö. Bilden tagen annandag pingst 28 maj 1917 i deras sommarträdgård Villa Viking, Linnégatan 141, Nya
-    Bellevue, Malmö. Familjen Pettersson bestod av makarna Petterson samt barnen Gustav, kallad Gösta, senare Hedander,
-    och Dorotea, kallad Doris, gift Lindahl. I början av 1920-talet bebyggde makarna Pettersson tomten vid Linnégatan
-    med ett större egnahemshus och flyttade dit. Fotogra
+  description: 055 glass plate photograph by Sven Gustaf Hellström | Tryckerifaktorn Gustaf Adolf Petterson, född 1865, död
+    1942, och hans hustru Hedvig, född Pettersson 1869, död 1952, som 1904 hade flyttat från Stockholm till Malmö. Bilden
+    tagen annandag pingst 28 maj 1917 i deras sommarträdgård Villa Viking, Linnégatan 141, Nya Bellevue, Malmö. Familjen Pettersson
+    bestod av makarna Petterson samt barnen Gustav, kallad Gösta, senare Hedander, och Dorotea, kallad Doris, gift Lindahl.
+    I början av 1920-talet bebyggde makarna Pettersson tomten vid Linnégatan med ett större egnahemshus och flyttade dit.
+    Fotogra
   date_original: '1917'
   source_ref: File:055 glass plate photograph by Sven Gustaf Hellström.jpg
   file_or_record: File:055 glass plate photograph by Sven Gustaf Hellström.jpg
@@ -75,8 +75,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 6d03d54248a7f827ca25c590bd6d045397633c71cb3a8f6d47069a1d6f47dc36
 image_processing: long-edge-1600-q82
-note: '一张 1917 年 5 月 28 日的玻璃底片照片：瑞典印刷厂主 Gustaf Adolf Petterson（1865–1942）与妻子 Hedvig（1869–1952）在马尔默 Villa Viking
-  夏日花园中。记录署名摄影师 Sven Gustaf Hellström，9×12 厘米玻璃底片，经维基共享资源开放，公有领域。
+note: '一张 1917 年 5 月 28 日的玻璃底片照片：瑞典印刷厂主 Gustaf Adolf Petterson（1865–1942）与妻子 Hedvig（1869–1952）在马尔默 Villa Viking 夏日花园中。记录署名摄影师
+  Sven Gustaf Hellström，9×12 厘米玻璃底片，经维基共享资源开放，公有领域。
 
 
   Petterson 夫妇 1904 年从斯德哥尔摩移居马尔默；1917 年五旬节后第二天，他们在乡间别墅接待聚会，Hellström 在场拍摄了这批家庭照。玻璃干板是世纪之交业余与职业摄影的通用载体，9×12 厘米的小幅面适合便携拍摄，记录了北欧中产家庭的夏日社交——一张家庭合影，就是一次被镜头保存的家族聚会。
@@ -85,6 +85,15 @@ note: '一张 1917 年 5 月 28 日的玻璃底片照片：瑞典印刷厂主 Gu
   来源为维基共享资源，公有领域。看这张照片先注意花园背景与人物衣着：五月末的北欧光线明亮而低角度，玻璃底片的宽容度让天空容易过曝——这种『过曝的夏天』正是小底片时代的影像特征；注意夫妇俩的姿态与距离，那是那个年代夫妻肖像的惯常分寸。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《055 glass plate photograph by Sven Gustaf Hellström》，作者或署名为Sven Gustaf Hellström，年代著录为1917。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1917 by Sven Gustaf Hellström, 055 glass plate photograph by Sven Gustaf Hellström belongs
+  to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes
+  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
+  and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1917，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, 055 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström,
+  1917) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![055 glass plate photograph by Sven Gus](https://photo20c.chenhua.net/photos/1910s/auto-c33c934c-6d03d542.jpg)
@@ -94,3 +103,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Petterson 夫妇 1904 年从斯德哥尔摩移居马尔默；1917 年五旬节后第二天，他们在乡间别墅接待聚会，Hellström 在场拍摄了这批家庭照。玻璃干板是世纪之交业余与职业摄影的通用载体，9×12 厘米的小幅面适合便携拍摄，记录了北欧中产家庭的夏日社交——一张家庭合影，就是一次被镜头保存的家族聚会。
 
 来源为维基共享资源，公有领域。看这张照片先注意花园背景与人物衣着：五月末的北欧光线明亮而低角度，玻璃底片的宽容度让天空容易过曝——这种『过曝的夏天』正是小底片时代的影像特征；注意夫妇俩的姿态与距离，那是那个年代夫妻肖像的惯常分寸。
+
+## English
+
+Created around 1917 by Sven Gustaf Hellström, 055 glass plate photograph by Sven Gustaf Hellström belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, 055 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström, 1917) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

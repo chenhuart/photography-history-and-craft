@@ -70,6 +70,15 @@ note: '一张 2026 年 4 月 25 日中午拍摄的照片：死亡谷扎布里斯
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 1ac7881195acf8baeca152766653802d25ed757d4ea57d4334e34028e2cfd5ca
+description_zh: 本页是一件收录于北美图像序列的彩色照片文献《死亡谷全景》，作者或署名为Christian David，年代著录为2026-04-25 12:10:20。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Badlands from Zabriskie Point, panorama, Death Valley National Park, California.jpg (Christian David, c. 2026)
+  is a photographic print work from North America, placed within regional visual tradition and centred on the theme of landscape.
+  Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
+  and collection details.
+why_here_zh: 该条目为北美序列补充一件彩色照片样本，年代著录为2026-04-25 12:10:20，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Badlands from Zabriskie Point, panorama, Death Valley National Park, California.
+  (Christian David, 2026) serves as a photographic print example of landscape imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 
@@ -82,3 +91,9 @@ image_sha256: 1ac7881195acf8baeca152766653802d25ed757d4ea57d4334e34028e2cfd5ca
 看这张全景先查地平线：荒原的层次是否连贯——断裂的地平线就是接片失败的签名；横幅里展得开的，正是单帧装不下的荒原；扎布里斯基角的荒原层层叠叠，横幅里的层次才是它真实的样子——接片把「看不过来」的场面摊平成一张画。
 
 荒原的层层台地在横幅里依次展开，色彩从暖褐过渡到青灰——接片把「看不过来」的场面摊平成一张画，横幅的叙事优势直接可见。
+
+## English
+
+Badlands from Zabriskie Point, panorama, Death Valley National Park, California.jpg (Christian David, c. 2026) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the North America sequence, Badlands from Zabriskie Point, panorama, Death Valley National Park, California. (Christian David, 2026) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 3817c3452ba5f49cc2ca6639c6575cd84093f40c0adbce6bb8c25c0e032a3f72
 image_processing: long-edge-1600-q82
-note: '一张 1879 年的摄影影像，馆藏题名为《Untitled (Portrait of a Man)》（无题，男子肖像），记录署名 Étienne Carjat（法国，1828–1906）；来源为克利夫兰艺术博物馆（馆藏编号
-  2017.8.1），CC0 1.0 开放。
+note: '一张 1879 年的摄影影像，馆藏题名为《Untitled (Portrait of a Man)》（无题，男子肖像），记录署名 Étienne Carjat（法国，1828–1906）；来源为克利夫兰艺术博物馆（馆藏编号 2017.8.1），CC0
+  1.0 开放。
 
 
   源站未提供画面著录，可确认的信息来自题名与作者：Carjat 是巴黎著名摄影家，以文学与艺术界人物的肖像闻名——雨果、柏辽兹等人的经典形象多出自他手，他自创影棚布景与姿态设计，把肖像拍成「性格」而非样板；《Untitled》说明人物身份未被著录，但作者的题材偏好提示这是一张文艺界或社交界的男子肖像。
@@ -80,6 +80,13 @@ note: '一张 1879 年的摄影影像，馆藏题名为《Untitled (Portrait of 
   看这张照片先看人物的姿态、衣着与背景处理——Carjat 的功力就在「像谁」与「像什么」之间；再想这类肖像在当时的流通方式：album 相簿里的一张。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Untitled (Portrait of a Man)》，作者或署名为Etienne Carjat，年代著录为1879。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1879 by Etienne Carjat, Untitled (Portrait of a Man) belongs to the visual tradition of transregional
+  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1879，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Untitled (Portrait of a Man) (Etienne Carjat, 1879) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Untitled (Portrait of a Man)](https://photo19c.chenhua.net/photos/1870s/cle-f8db429d-3817c345.jpg)
@@ -93,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这张照片的价值在于巴黎文化圈的肖像档案。
 
 看这张照片先看人物的姿态、衣着与背景处理——Carjat 的功力就在「像谁」与「像什么」之间；再想这类肖像在当时的流通方式：album 相簿里的一张。
+
+## English
+
+Created around 1879 by Etienne Carjat, Untitled (Portrait of a Man) belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Untitled (Portrait of a Man) (Etienne Carjat, 1879) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

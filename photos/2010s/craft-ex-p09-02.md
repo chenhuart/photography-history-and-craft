@@ -72,6 +72,15 @@ note: '一张 2010 年 3 月 27 日拍摄的伦敦婚礼纪实照片：Jay Rowde
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: aec827ae6557e273d7df08f550d141231a18239f6a38e25fc77a65cd99ef2002
+description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《伦敦婚礼纪实》，作者或署名为Jayrowden，年代著录为2010-03-27 21:38:28。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Jay Rowden creative wedding reportage photography London-2.jpg (Jayrowden, c. 2010) is a photographic print
+  work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the
+  organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2010-03-27 21:38:28，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Jay Rowden creative wedding reportage photography London-2.jpg (Jayrowden, 2010) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 
@@ -84,3 +93,9 @@ image_sha256: aec827ae6557e273d7df08f550d141231a18239f6a38e25fc77a65cd99ef2002
 婚礼纪实是纪实摄影里门槛看似最低、实则最考验组织能力的品类：它要求摄影师在仪式流程之间同时兼顾大场景、人物关系与细节特写，让整组照片合起来能讲完一天。
 
 看这帧照片先找叙事层次：仪式在哪个位置、人群站在哪、细节藏在哪个角落——再想这张单帧放回整场婚礼的序列里，承担的是哪一环。
+
+## English
+
+Jay Rowden creative wedding reportage photography London-2.jpg (Jayrowden, c. 2010) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Jay Rowden creative wedding reportage photography London-2.jpg (Jayrowden, 2010) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

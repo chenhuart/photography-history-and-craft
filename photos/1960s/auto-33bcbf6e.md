@@ -38,9 +38,9 @@ license_snapshot:
   raw_license: Public domain
   credit: 'This image or video was catalogued by Lyndon B. Johnson Space Center of the United States National Aeronautics
     and Space Administration (NASA) under Photo ID: S65-29601 .'
-  description: S65-29601 (3 June 1965) --- Distant view of the launch of the Gemini-Titan 4 (GT-4) spacecraft from
-    Pad 19 at 10:16 a.m. (EST) on June 3, 1965. The Gemini IV spacecraft carried astronauts James A. McDivitt, command
-    pilot; and Edward H. White II, pilot, on a four-day, 62-revolution mission that lasted 97 hours and 56 minutes.
+  description: S65-29601 (3 June 1965) --- Distant view of the launch of the Gemini-Titan 4 (GT-4) spacecraft from Pad 19
+    at 10:16 a.m. (EST) on June 3, 1965. The Gemini IV spacecraft carried astronauts James A. McDivitt, command pilot; and
+    Edward H. White II, pilot, on a four-day, 62-revolution mission that lasted 97 hours and 56 minutes.
   date_original: Taken on 2 June 1965
   source_ref: File:LIFTOFF - GEMINI-TITAN (GT)-4 - CAPE (S65-29601).jpg
   file_or_record: File:LIFTOFF - GEMINI-TITAN (GT)-4 - CAPE (S65-29601).jpg
@@ -81,6 +81,14 @@ note: '一张 1965 年 6 月 3 日的航天档案影像：双子星-泰坦 4 号
   看这张影像先看尾焰与烟柱：火箭离台的瞬间、发射台的规模——一场发射的全部力量，都在这一帧的底部；远景让 GT-4 的发射成为可测量的事件，发射档案常以远景记录，尾焰与烟柱是力量最直接的证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《LIFTOFF - GEMINI-TITAN (GT)-4 - CAPE (S65-29601)》，作者或署名为NASA，年代著录为1965-06-03。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1965 by NASA, LIFTOFF - GEMINI-TITAN (GT)-4 - CAPE (S65-29601) belongs to the visual tradition
+  of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1965-06-03，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, LIFTOFF - GEMINI-TITAN (GT)-4 - CAPE (S65-29601) (NASA, 1965) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![LIFTOFF - GEMINI-TITAN (GT)-4 - CAPE (S65-29601)](https://photo20c.chenhua.net/photos/1960s/auto-33bcbf6e-7c416228.jpg)
@@ -90,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这张照片拍的是发射瞬间：火箭离台、尾焰与烟柱——双子星计划的第四飞，也是美国首次四天轨道任务，由远距离机位拍摄。远景拍摄让发射台与火箭的比例入画，是 NASA 发射档案的标准视角。
 
 看这张影像先看尾焰与烟柱：火箭离台的瞬间、发射台的规模——一场发射的全部力量，都在这一帧的底部；远景让 GT-4 的发射成为可测量的事件，发射档案常以远景记录，尾焰与烟柱是力量最直接的证据。
+
+## English
+
+Created around 1965 by NASA, LIFTOFF - GEMINI-TITAN (GT)-4 - CAPE (S65-29601) belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, LIFTOFF - GEMINI-TITAN (GT)-4 - CAPE (S65-29601) (NASA, 1965) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

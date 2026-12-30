@@ -37,12 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-09T11:41:31'
   raw_license: Public domain
   credit: 'Gopal Singh Chandan (1898–1969), as per: [3]'
-  description: 'Gurdwara Bazar at Nairobi, Kenya, 1939 | Sikh temple known nowadays as Gurdwara Bazar [alt. spelt
-    as ''Gurdwara Bazaar''] at Nairobi, Kenya, Africa, 1939. The temple is named as ''Sikh Temple Bazar'' on the
-    signboard in this photograph. Further details (from [1] : One of Kenya''s oldest Sikh Gurdwaras - Gurdwara Bazar,
-    founded in 1918 - and built by Sardar Gurdit Singh Nayer - and as photographed in 1939 by Gopal Singh Chandan
-    (1898-1969), before the wood and corrugated iron sheet structure was replaced with a more durable stone building.
-    The name of the Gurdwara is inscribed in Gurmukhi, Urdu and '
+  description: 'Gurdwara Bazar at Nairobi, Kenya, 1939 | Sikh temple known nowadays as Gurdwara Bazar [alt. spelt as ''Gurdwara
+    Bazaar''] at Nairobi, Kenya, Africa, 1939. The temple is named as ''Sikh Temple Bazar'' on the signboard in this photograph.
+    Further details (from [1] : One of Kenya''s oldest Sikh Gurdwaras - Gurdwara Bazar, founded in 1918 - and built by Sardar
+    Gurdit Singh Nayer - and as photographed in 1939 by Gopal Singh Chandan (1898-1969), before the wood and corrugated iron
+    sheet structure was replaced with a more durable stone building. The name of the Gurdwara is inscribed in Gurmukhi, Urdu
+    and '
   date_original: '1939'
   source_ref: File:Gurdwara Bazar at Nairobi, Kenya, 1939.jpg
   file_or_record: File:Gurdwara Bazar at Nairobi, Kenya, 1939.jpg
@@ -86,6 +86,14 @@ note: '一张 1939 年的纪实照片：肯尼亚内罗毕的锡克教庙宇（G
   看这张照片先找招牌上的名称——「Sikh Temple Bazar」的拼写是断代与断地的线索；一张庙宇照片，记录的是一个社群把信仰空间搬到大洋彼岸的历程。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于撒哈拉以南非洲图像序列的纪实照片文献《Gurdwara Bazar at Nairobi, Kenya, 1939》，作者或署名为作者不详（源站未著录），年代著录为1939。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Gurdwara Bazar at Nairobi, Kenya, 1939 by the attributed maker (c. 1939) is a photographic print work in
+  the regional visual tradition tradition of Sub-Saharan Africa. The image opens a selected themes theme: consider how the
+  main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为撒哈拉以南非洲序列补充一件纪实照片样本，年代著录为1939，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Sub-Saharan Africa sequence, Gurdwara Bazar at Nairobi, Kenya, 1939 (the attributed maker, 1939) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Gurdwara Bazar at Nairobi, Kenya, 1939](https://photo20c.chenhua.net/photos/1930s/auto-038aefe2-7b6927a1.jpg)
@@ -97,3 +105,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1939 年内罗毕的锡克社群已立足二十余年，庙宇是离散社群的核心设施；这类照片出自南亚离散研究文献（《论全球锡克教：早期阶段》），图像因此被学术系统收编，成为社群在非洲存在的证据。
 
 看这张照片先找招牌上的名称——「Sikh Temple Bazar」的拼写是断代与断地的线索；一张庙宇照片，记录的是一个社群把信仰空间搬到大洋彼岸的历程。
+
+## English
+
+Gurdwara Bazar at Nairobi, Kenya, 1939 by the attributed maker (c. 1939) is a photographic print work in the regional visual tradition tradition of Sub-Saharan Africa. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Sub-Saharan Africa sequence, Gurdwara Bazar at Nairobi, Kenya, 1939 (the attributed maker, 1939) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

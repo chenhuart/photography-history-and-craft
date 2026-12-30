@@ -75,6 +75,13 @@ note: '一张约 1842–43 年的照片：源站题名「Cleveland」——北�
   看这张照片先找湖岸线与最早的街屋：一座城市的童年被一块版或一张纸留住了——今天的克利夫兰是它的放大，而这张 1842 年的影像是它最初的底稿。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Cleveland》，作者或署名为Louis-Auguste Bisson，年代著录为c. 1842–1843。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1842 by Louis-Auguste Bisson, Cleveland belongs to the visual tradition of North America and
+  is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with
+  composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为c. 1842–1843，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Cleveland (Louis-Auguste Bisson, 1842) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Cleveland](https://photo19c.chenhua.net/photos/1840s/cle-3e2bb507-d12edf6c.jpg)
@@ -84,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这是现存最早的克利夫兰影像之一：1840 年代恰逢这座城市从湖畔村镇向港口城市生长的阶段，湖滨码头、仓库与街道开始成排出现。摄影术当时刚诞生三四年，能给一座北美城市留影本身就是稀罕事；这张照片因此既是一份城市档案，也是一次技术展示——把镜头搬到俄亥俄湖畔，本身就要跨越当时可观的距离。Bisson 后来以法国风景与人物摄影知名，这张早期北美记录归于他的名下。照片为纪实照片类别，具体印相工艺源站未著录。
 
 看这张照片先找湖岸线与最早的街屋：一座城市的童年被一块版或一张纸留住了——今天的克利夫兰是它的放大，而这张 1842 年的影像是它最初的底稿。
+
+## English
+
+Created around 1842 by Louis-Auguste Bisson, Cleveland belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the North America sequence, Cleveland (Louis-Auguste Bisson, 1842) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

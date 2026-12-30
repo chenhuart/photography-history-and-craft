@@ -39,10 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T12:27:46'
   raw_license: Public domain
   credit: Maison Ad Braun & Cie
-  description: 'Church of the Madeleine, Paris, France | Looking towards neo classical style church with pillared
-    portico supporting a pediment with biblical scene of Mary Magdalene and Christ in the tympanum. Letters beneath
-    carving: D.O.M. SVB. INVOC.S.M. MAGDALENAE. | This image is available from the Our Collections of the State
-    Library of Victoria under the Accession Number: | circa 1900 date QS:P571,+1900-00-00T00:00:00Z/9,P1480,Q5727902'
+  description: 'Church of the Madeleine, Paris, France | Looking towards neo classical style church with pillared portico
+    supporting a pediment with biblical scene of Mary Magdalene and Christ in the tympanum. Letters beneath carving: D.O.M.
+    SVB. INVOC.S.M. MAGDALENAE. | This image is available from the Our Collections of the State Library of Victoria under
+    the Accession Number: | circa 1900 date QS:P571,+1900-00-00T00:00:00Z/9,P1480,Q5727902'
   date_original: '1900'
   source_ref: File:Maison Braun & Cie, Church of the Madeleine, ca. 1900.jpg
   file_or_record: File:Maison Braun & Cie, Church of the Madeleine, ca. 1900.jpg
@@ -86,6 +86,14 @@ note: '一张约 1900 年的纪实照片：巴黎马德莱娜教堂（Church of 
   看这张照片先数柱子：新古典主义立面的秩序感来自柱廊的节奏；再看山花上的雕刻群——那是石头上的圣经故事；最后找铭文行：D.O.M. 是「奉神」的缩写。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Maison Braun & Cie, Church of the Madeleine, ca. 1900》，作者或署名为Maison Ad Braun & Cie，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Maison Braun & Cie, Church of the Madeleine, ca. 1900 by Maison Ad Braun & Cie (c. 1900) is a photographic
+  print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme:
+  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Maison Braun & Cie, Church of the Madeleine, ca. 1900 (Maison Ad Braun
+  & Cie, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 ![Maison Braun & Cie, Church of the Made](https://photo20c.chenhua.net/photos/1900s/auto-daac2672-4fe629dd.jpg)
@@ -97,3 +105,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 布朗公司的影像经维基共享资源以公有领域开放，可自由下载与再利用。
 
 看这张照片先数柱子：新古典主义立面的秩序感来自柱廊的节奏；再看山花上的雕刻群——那是石头上的圣经故事；最后找铭文行：D.O.M. 是「奉神」的缩写。
+
+## English
+
+Maison Braun & Cie, Church of the Madeleine, ca. 1900 by Maison Ad Braun & Cie (c. 1900) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Maison Braun & Cie, Church of the Madeleine, ca. 1900 (Maison Ad Braun & Cie, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

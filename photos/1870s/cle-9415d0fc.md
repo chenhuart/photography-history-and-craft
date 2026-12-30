@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 5a9e82123f9a7619575e49c9c2928340be0d66a4849e413b7597194c8932cba4
 image_processing: long-edge-1600-q82
-note: '一张约 1870 年的照片：「Pottergate, Lincoln, England」——英格兰林肯的波特门街。记录署名 James Valentine（英国，1815–1880），来源克利夫兰艺术博物馆，馆藏编号
-  2022.358，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
+note: '一张约 1870 年的照片：「Pottergate, Lincoln, England」——英格兰林肯的波特门街。记录署名 James Valentine（英国，1815–1880），来源克利夫兰艺术博物馆，馆藏编号 2022.358，CC0
+  1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
 
 
   James Valentine 是苏格兰早期职业摄影的先驱，1850 年代起在爱丁堡经营多家影室，以城市风景与建筑影像行销——他的工作室照片多被制版流通，是十九世纪「城市影像出版」的代表之一。林肯是英格兰的历史城市，波特门街一带近城堡与主教座堂；城市街道的取景属于瓦伦丁一脉的传统品类：街面的建筑立面、店铺与行人构成「英国城市日常」的图像档案。当时的照片多为蛋白印相：银褐色调里，石墙的质感与街道的纵深靠影调分层交代。
@@ -74,6 +74,13 @@ note: '一张约 1870 年的照片：「Pottergate, Lincoln, England」——英
   看这张照片先读街的空间：两侧建筑的高度与路面走向——城市街景的看点是「窄街的透视」；再看行人与马车，那是判断画面年代与活力的直接证据；留意招牌字迹，若可辨就是地点的注脚。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Pottergate, Lincoln, England》，作者或署名为James Valentine，年代著录为c. 1870。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1870 by James Valentine, Pottergate, Lincoln, England belongs to the visual tradition of Europe
+  and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin
+  with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为c. 1870，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Pottergate, Lincoln, England (James Valentine, 1870) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Pottergate, Lincoln, England](https://photo19c.chenhua.net/photos/1870s/cle-9415d0fc-5a9e8212.jpg)
@@ -83,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 James Valentine 是苏格兰早期职业摄影的先驱，1850 年代起在爱丁堡经营多家影室，以城市风景与建筑影像行销——他的工作室照片多被制版流通，是十九世纪「城市影像出版」的代表之一。林肯是英格兰的历史城市，波特门街一带近城堡与主教座堂；城市街道的取景属于瓦伦丁一脉的传统品类：街面的建筑立面、店铺与行人构成「英国城市日常」的图像档案。当时的照片多为蛋白印相：银褐色调里，石墙的质感与街道的纵深靠影调分层交代。
 
 看这张照片先读街的空间：两侧建筑的高度与路面走向——城市街景的看点是「窄街的透视」；再看行人与马车，那是判断画面年代与活力的直接证据；留意招牌字迹，若可辨就是地点的注脚。
+
+## English
+
+Created around 1870 by James Valentine, Pottergate, Lincoln, England belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, Pottergate, Lincoln, England (James Valentine, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

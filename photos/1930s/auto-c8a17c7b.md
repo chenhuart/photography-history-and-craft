@@ -37,11 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-09T10:07:29'
   raw_license: Public domain
   credit: Gus Pasquarella
-  description: Hindenburg burning, 1937 | FILE--This photo, taken during the initial explosion of the Hindenburg,
-    shows the 804-foot German zeppelin just before subsequent explosions sent the ship crashing to the ground at
-    Lakehurst Naval Air Station in Lakehurst, N.J., 6 May 1937. The roaring flames silhouette two men, at right
-    atop the mooring mast, dangerously close to the blasts. The scene stimulated NBC radio broadcaster Herbert Morrison
-    to give a memorable and highly emotion account of the disaster. (US NAVY) | US NAVY | 1937-05-06
+  description: Hindenburg burning, 1937 | FILE--This photo, taken during the initial explosion of the Hindenburg, shows the
+    804-foot German zeppelin just before subsequent explosions sent the ship crashing to the ground at Lakehurst Naval Air
+    Station in Lakehurst, N.J., 6 May 1937. The roaring flames silhouette two men, at right atop the mooring mast, dangerously
+    close to the blasts. The scene stimulated NBC radio broadcaster Herbert Morrison to give a memorable and highly emotion
+    account of the disaster. (US NAVY) | US NAVY | 1937-05-06
   date_original: '1937'
   source_ref: File:Hindenburg burning, 1937.jpg
   file_or_record: File:Hindenburg burning, 1937.jpg
@@ -85,6 +85,13 @@ note: '一张 1937 年 5 月 6 日的新闻照片：兴登堡号燃烧，初始�
   看这张照片先找系留塔顶的两人剪影——灾难中的在场者；一张照片里的剪影，是飞艇时代终点的人性坐标。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Hindenburg burning, 1937》，作者或署名为Gus Pasquarella，年代著录为1937。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1937 by Gus Pasquarella, Hindenburg burning, 1937 belongs to the visual tradition of transregional
+  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1937，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Hindenburg burning, 1937 (Gus Pasquarella, 1937) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Hindenburg burning, 1937](https://photo20c.chenhua.net/photos/1930s/auto-c8a17c7b-d826376b.jpg)
@@ -96,3 +103,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1937 年 5 月 6 日兴登堡号焚毁；NBC 广播记者 Herbert Morrison 的现场报道（「oh, the humanity!」）与照片共同构成灾难的媒体记忆；Pasquarella 的这张照片是流传最广的版本之一，系留塔上的身影成为标志性细节。
 
 看这张照片先找系留塔顶的两人剪影——灾难中的在场者；一张照片里的剪影，是飞艇时代终点的人性坐标。
+
+## English
+
+Created around 1937 by Gus Pasquarella, Hindenburg burning, 1937 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Hindenburg burning, 1937 (Gus Pasquarella, 1937) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

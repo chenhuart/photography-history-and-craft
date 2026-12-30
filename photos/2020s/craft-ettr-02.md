@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-10T21:55:10'
   raw_license: CC BY-SA 4.0
   credit: Own work
-  description: Gossen Sixtar light meter (1960s) On the large transparent dial, film speed is preset in ASA or DIN
-    units. For light metering, the large knurled wheel is turned to move the round pointer over the galv
+  description: Gossen Sixtar light meter (1960s) On the large transparent dial, film speed is preset in ASA or DIN units.
+    For light metering, the large knurled wheel is turned to move the round pointer over the galv
   date_original: '2020-01-23'
   source_ref: File:Gossen Sixtar-7592.jpg
   file_or_record: File:Gossen Sixtar-7592.jpg
@@ -70,6 +70,13 @@ note: '一张 2020 年 1 月 23 日拍摄的测光表照片：高森（Gossen）
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 41ff31ba279205442868c4d3936c17fd475387d2ce203579f2888be2fb0df623
+description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《Gossen Sixtar 测光表》，作者或署名为Raimond Spekking，年代著录为2020-01-23。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 2020 and attributed to Raimond Spekking, Gossen Sixtar-7592.jpg uses photographic print to address
+  selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition
+  and surface with related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2020-01-23，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Gossen Sixtar-7592.jpg (Raimond Spekking, 2020) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -82,3 +89,9 @@ image_sha256: 41ff31ba279205442868c4d3936c17fd475387d2ce203579f2888be2fb0df623
 入射罩把照向被摄体的光收进来，表针给出的读数就是向右曝光时「还能推多亮」的依据——入射式读数不反光测光，暗场景与逆光下比反射式更稳。
 
 看这块表先找入射罩：白色球罩就是入射式读数的传感器——它读的是落在被摄体上的光，ETTR 的曝光判断就从这里开始：入射罩把照向被摄体的光收进来，表针给出的读数，就是向右曝光时「还能推多亮」的依据。
+
+## English
+
+Dated around 2020 and attributed to Raimond Spekking, Gossen Sixtar-7592.jpg uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, Gossen Sixtar-7592.jpg (Raimond Spekking, 2020) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

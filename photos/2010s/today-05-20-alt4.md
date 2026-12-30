@@ -47,6 +47,13 @@ event_group_topic: 2013年穆尔龙卷风
 event_group_size: 12
 event_audit_review_status: ai_heuristic
 image_sha256: c6651cfa06e14bcccf87b1d7deb8fdb9134bff40ad7c2000f80c86a01bc58112
+description_zh: 本页是一件收录于世界图像序列的摄影文献《2013年穆尔龙卷风 · 影像 4》，作者或署名为SFC Kendall James，年代著录为2013-05-20。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2013 by SFC Kendall James, 2013年穆尔龙卷风 · 影像 4 belongs to the visual tradition of the world
+  and is rendered in photography. It can be read as a selected themes image within regional visual tradition: begin with composition,
+  light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为2013-05-20，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the the world sequence, 2013年穆尔龙卷风 · 影像 4 (SFC Kendall James, 2013) serves as a photography example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 与「2013年穆尔龙卷风」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -62,3 +69,9 @@ image_sha256: c6651cfa06e14bcccf87b1d7deb8fdb9134bff40ad7c2000f80c86a01bc58112
 主题锚的故事：5 月 20 日 EF5 龙卷风袭击穆尔市，24 人死亡、240 人受伤。灾难第八天，州长到访幸存者家庭——这张图属于灾难的政治与人文维度：官员的慰问、幸存者的讲述，共同构成灾后社会修复的图景：图像拍的不是废墟，而是废墟上的人。
 
 看这张图先找人物关系：州长与幸存者家庭的站位、表情——一场灾难后，权力与民间如何相互确认。一场灾难后，权力与民间如何相互确认；州长的到访，是幸存者被看见的方式。
+
+## English
+
+Created around 2013 by SFC Kendall James, 2013年穆尔龙卷风 · 影像 4 belongs to the visual tradition of the world and is rendered in photography. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the the world sequence, 2013年穆尔龙卷风 · 影像 4 (SFC Kendall James, 2013) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

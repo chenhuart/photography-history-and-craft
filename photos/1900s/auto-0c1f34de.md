@@ -39,11 +39,11 @@ license_snapshot:
   fetched_at: '2026-11-09T09:29:57'
   raw_license: Public domain
   credit: Author unknown
-  description: 'Botafogo Bay ca1910s Rio de Janeiro photo from USA Library of Congress 20412u | Title Brazil. Rio
-    de Janeiro, Botafogo Bay ( Baía de Botafogo ) . Date Created/Published [between 1909 and 1920] Medium: 1 negative
-    : glass ; 5 x 7 in. or smaller Repository Library of Congress Prints and Photographs Division Washington, D.C.
-    20540 USA Collections: National Photo Company Collection | https://www.loc.gov/pictures/item/npc2008000912 |
-    between circa 1909 and circa 1920 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1909-00-00T00:00:00Z/9,P1326,+1920-00-00T00:00:00Z/9,P1480,Q5727902'
+  description: 'Botafogo Bay ca1910s Rio de Janeiro photo from USA Library of Congress 20412u | Title Brazil. Rio de Janeiro,
+    Botafogo Bay ( Baía de Botafogo ) . Date Created/Published [between 1909 and 1920] Medium: 1 negative : glass ; 5 x 7
+    in. or smaller Repository Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA Collections:
+    National Photo Company Collection | https://www.loc.gov/pictures/item/npc2008000912 | between circa 1909 and circa 1920
+    date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1909-00-00T00:00:00Z/9,P1326,+1920-00-00T00:00:00Z/9,P1480,Q5727902'
   date_original: '1909'
   source_ref: File:Botafogo Bay ca1910s Rio de Janeiro photo from USA Library of Congress 20412u.jpg
   file_or_record: File:Botafogo Bay ca1910s Rio de Janeiro photo from USA Library of Congress 20412u.jpg
@@ -84,6 +84,15 @@ note: '一张约 1909 至 1920 年间的照片：「Botafogo Bay, Rio de Janeiro
   看这张照片先注意海湾的水岸与山丘的关系：里约的城市依山海而建，BOTAFogo 湾的画面里，水面、坡地与建筑各就各位——一座城市的地理，就是它的照片构图。 里约的城市依山海而建，BOTAFogo 湾的画面里，水面、坡地与建筑各就各位——一座城市的地理，就是它的照片构图；海湾因此成为里约的名片。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Botafogo Bay ca1910s Rio de Janeiro photo from USA Library of Congress 20412u》，作者或署名为作者不详（源站未著录），年代著录为1909。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Botafogo Bay ca1910s Rio de Janeiro photo from USA Library of Congress 20412u by the attributed maker (c.
+  1909) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens
+  a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source
+  record documents the object.'
+why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1909，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Botafogo Bay ca1910s Rio de Janeiro photo from USA Library of Congress
+  20412u (the attributed maker, 1909) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![Botafogo Bay ca1910s Rio de Janeiro ph](https://photo20c.chenhua.net/photos/1900s/auto-0c1f34de-dd8ebb01.jpg)
@@ -93,3 +102,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 BOTAFogo 湾是里约热内卢海湾的组成部分，世纪之交的里约正在为首都现代化改造；国家照片公司是华盛顿的老牌摄影机构，其库存覆盖拉美各国的风景与城市影像——这类照片多受美国官方或商业委托拍摄，是「门罗主义」时代美国视线中南美的图像档案。
 
 看这张照片先注意海湾的水岸与山丘的关系：里约的城市依山海而建，BOTAFogo 湾的画面里，水面、坡地与建筑各就各位——一座城市的地理，就是它的照片构图。 里约的城市依山海而建，BOTAFogo 湾的画面里，水面、坡地与建筑各就各位——一座城市的地理，就是它的照片构图；海湾因此成为里约的名片。
+
+## English
+
+Botafogo Bay ca1910s Rio de Janeiro photo from USA Library of Congress 20412u by the attributed maker (c. 1909) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Botafogo Bay ca1910s Rio de Janeiro photo from USA Library of Congress 20412u (the attributed maker, 1909) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

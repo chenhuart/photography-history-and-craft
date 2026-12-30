@@ -38,12 +38,11 @@ license_snapshot:
   raw_license: Public domain
   credit: 'This image or video was catalogued by Lyndon B. Johnson Space Center of the United States National Aeronautics
     and Space Administration (NASA) under Photo ID: S74-25259 .'
-  description: S74-25259 (June 1974) --- Four crewmen of the joint U.S.-USSR Apollo-Soyuz Test Project mission are
-    photographed beside a Soyuz spacecraft trainer during ASTP crew training activity at the Cosmonaut Training
-    Center (Star City) near Moscow. They are, left to right, astronaut Donald K. Slayton, docking module pilot of
-    the American ASTP prime crew; cosmonaut Valeriy N. Kubasov, engineer of the Soviet ASTP first (prime) crew;
-    cosmonaut Aleksey A. Leonov, commander of the Soviet ASTP first (prime) crew; and astronaut Thomas P. Stafford,
-    commander of the American ASTP prime crew.
+  description: S74-25259 (June 1974) --- Four crewmen of the joint U.S.-USSR Apollo-Soyuz Test Project mission are photographed
+    beside a Soyuz spacecraft trainer during ASTP crew training activity at the Cosmonaut Training Center (Star City) near
+    Moscow. They are, left to right, astronaut Donald K. Slayton, docking module pilot of the American ASTP prime crew; cosmonaut
+    Valeriy N. Kubasov, engineer of the Soviet ASTP first (prime) crew; cosmonaut Aleksey A. Leonov, commander of the Soviet
+    ASTP first (prime) crew; and astronaut Thomas P. Stafford, commander of the American ASTP prime crew.
   date_original: Taken in June 1974
   source_ref: File:TRAINING - APOLLO-SOYUZ TEST PROJECT (ASTP) (MOSCOW) (S74-25259).jpg
   file_or_record: File:TRAINING - APOLLO-SOYUZ TEST PROJECT (ASTP) (MOSCOW) (S74-25259).jpg
@@ -83,6 +82,14 @@ note: '一帧 1974 年 6 月的航天影像：阿波罗-联盟测试计划（AST
   补充：四人站成两排，教练器座舱盖敞开，室内照明均匀；帧出自 NASA 档案编号 S74-25259。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《TRAINING - APOLLO-SOYUZ TEST PROJECT (ASTP) (MOSCOW) (S74-25259)》，作者或署名为NASA，年代著录为1974-06。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1974 and attributed to NASA, TRAINING - APOLLO-SOYUZ TEST PROJECT (ASTP) (MOSCOW) (S74-25259)
+  uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part
+  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1974-06，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, TRAINING - APOLLO-SOYUZ TEST PROJECT (ASTP) (MOSCOW) (S74-25259) (NASA,
+  1974) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![TRAINING - APOLLO-SOYUZ TEST PROJECT (ASTP) (MOSCOW) (S74-25259)](https://photo20c.chenhua.net/photos/1970s/auto-05caa297-2f2dca51.jpg)
@@ -93,3 +100,9 @@ ASTP 是美苏首次联合太空任务，1975 年 7 月实现对接；联合训�
 
 看这帧影像先找四人站的位置关系：两套航天服、两种徽章站在同一架教练器旁——合影本身就是外交。
 补充：四人站成两排，教练器座舱盖敞开，室内照明均匀；帧出自 NASA 档案编号 S74-25259。
+
+## English
+
+Dated around 1974 and attributed to NASA, TRAINING - APOLLO-SOYUZ TEST PROJECT (ASTP) (MOSCOW) (S74-25259) uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, TRAINING - APOLLO-SOYUZ TEST PROJECT (ASTP) (MOSCOW) (S74-25259) (NASA, 1974) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

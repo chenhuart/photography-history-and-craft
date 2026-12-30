@@ -74,6 +74,15 @@ note: '一张 1865–68 年拍摄、1869–70 年出版的照片：《彭纳的�
   补充：画面为彭纳的拉吉与他的儿子们，人物群像构成主体；观看时先找人物的排布，再看服饰细节——1860 年代印度的王族影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《The Rajah and His Sons, Punnah》，作者或署名为Louis-Théophile Marie Rousselet，年代著录为1865–68,
+  published 1869–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1865 by Louis-Théophile Marie Rousselet, The Rajah and His Sons, Punnah belongs to the visual
+  tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within
+  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1865–68, published 1869–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, The Rajah and His Sons, Punnah (Louis-Théophile Marie Rousselet, 1865)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![The Rajah and His Sons, Punnah](https://photo19c.chenhua.net/photos/1860s/cle-1afc7649-508db725.jpg)
@@ -84,3 +93,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这张照片先注意人物排布：王公居中、子嗣列侍的构图是权力展示的程式——衣饰与佩剑的等级细节，在这类影像里比面部更值得读。
 补充：画面为彭纳的拉吉与他的儿子们，人物群像构成主体；观看时先找人物的排布，再看服饰细节——1860 年代印度的王族影像。
+
+## English
+
+Created around 1865 by Louis-Théophile Marie Rousselet, The Rajah and His Sons, Punnah belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, The Rajah and His Sons, Punnah (Louis-Théophile Marie Rousselet, 1865) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

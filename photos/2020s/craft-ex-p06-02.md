@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-11T22:42:16'
   raw_license: CC BY-SA 4.0
   credit: Own work
-  description: The built in flash of a SLR camera, Pentax MZ-30, firing. A reflector was set up in front of the
-    Pentax camera in a dark room. The camera taking the photo was set up much the same way you do when phot
+  description: The built in flash of a SLR camera, Pentax MZ-30, firing. A reflector was set up in front of the Pentax camera
+    in a dark room. The camera taking the photo was set up much the same way you do when phot
   date_original: '2023-01-15 18:18:06'
   source_ref: File:The built in flash of a SLR camera, Pentax MZ-30, firing 1.jpg
   file_or_record: File:The built in flash of a SLR camera, Pentax MZ-30, firing 1.jpg
@@ -70,6 +70,15 @@ note: '一张 2023 年 1 月 15 日傍晚拍摄的照片：宾得 MZ-30 的内�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: d26d3aaeaf4f0b930d75d468c884589e4954efdda7dfa848251ee19e0b067eca
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《MZ-30 内置闪光触发》，作者或署名为W.carter，年代著录为2023-01-15 18:18:06。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2023 by W.carter, The built in flash of a SLR camera, Pentax MZ-30, firing 1.jpg belongs to
+  the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes
+  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
+  and rights.'
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2023-01-15 18:18:06，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, The built in flash of a SLR camera, Pentax MZ-30, firing 1.jpg (W.carter,
+  2023) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 
@@ -82,3 +91,9 @@ image_sha256: d26d3aaeaf4f0b930d75d468c884589e4954efdda7dfa848251ee19e0b067eca
 机顶灯虽小，补光逻辑与影室灯同源——弹起、触发、回电，整套动作与影室灯同源，只是把整个闪光系统压缩进了机顶。
 
 看这张照片先找触发瞬间：闪光灯弹起、正在发光的那一帧——补光的第一课，就从这只机顶灯开始：弹起、触发、回电，整套动作与影室灯同源——只是把整个闪光系统压缩进了机顶。
+
+## English
+
+Created around 2023 by W.carter, The built in flash of a SLR camera, Pentax MZ-30, firing 1.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, The built in flash of a SLR camera, Pentax MZ-30, firing 1.jpg (W.carter, 2023) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -39,10 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T09:58:27'
   raw_license: Public domain
   credit: Department of State. Agency for International Development. 1961-10/1/1979
-  description: 'Marshall Plan Streptomycin Saves French Baby | This file was contributed to Wikimedia Commons by
-    National Archives and Records Administration as part of a cooperation project. The donation was facilitated
-    by the Digital Public Library of America , via its partner Digital Public Library of America . Record in source
-    catalog DPLA identifier: 91b8d5a90cbf2517424b35e627dd4ac8 National Archives Identifier: 19994588 | 1948-01-01/1967-12-31'
+  description: 'Marshall Plan Streptomycin Saves French Baby | This file was contributed to Wikimedia Commons by National
+    Archives and Records Administration as part of a cooperation project. The donation was facilitated by the Digital Public
+    Library of America , via its partner Digital Public Library of America . Record in source catalog DPLA identifier: 91b8d5a90cbf2517424b35e627dd4ac8
+    National Archives Identifier: 19994588 | 1948-01-01/1967-12-31'
   date_original: '1948'
   source_ref: File:Marshall Plan Streptomycin Saves French Baby - DPLA - 91b8d5a90cbf2517424b35e627dd4ac8.jpg
   file_or_record: File:Marshall Plan Streptomycin Saves French Baby - DPLA - 91b8d5a90cbf2517424b35e627dd4ac8.jpg
@@ -82,6 +82,16 @@ note: '一张 1948 年的纪实照片：马歇尔计划的链霉素（Streptomyc
   看这张照片先找医疗场景：婴儿、药品与医护的姿态——一剂药的画面，就是马歇尔计划最柔软的证明。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的航天影像文献《Marshall Plan Streptomycin Saves French Baby - DPLA - 91b8d5a90cbf2517424b35e627》，作者或署名为U.S.
+  Department of State，年代著录为1948。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Marshall Plan Streptomycin Saves French Baby - DPLA - 91b8d5a90cbf2517424b35e627dd4ac8 by U.S. Department
+  of State (c. 1948) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a
+  selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record
+  documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件航天影像样本，年代著录为1948，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Marshall Plan Streptomycin Saves French Baby - DPLA - 91b8d5a90cbf2517424b35e627 (U.S.
+  Department of State, 1948) serves as a photographic print example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 ![Marshall Plan Streptomycin Saves Frenc](https://photo20c.chenhua.net/photos/1940s/auto-e410ef27-f9ae4163.jpg)
@@ -91,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 链霉素是 1940 年代中期问世的抗生素，对结核等细菌感染的疗效显著；1948 年，马歇尔计划的援助把药品与医疗物资输入欧洲，「链霉素救了法国婴儿」的题材正是援助计划最动人的叙事单元——机器与粮食之外，药与医生也是援助。这批照片出自国务院公共影像档案，把经济计划拍成了人道故事——抗生素时代的援助，以救治命名——一剂药的画面，就是计划最动人的段落。
 
 看这张照片先找医疗场景：婴儿、药品与医护的姿态——一剂药的画面，就是马歇尔计划最柔软的证明。
+
+## English
+
+Marshall Plan Streptomycin Saves French Baby - DPLA - 91b8d5a90cbf2517424b35e627dd4ac8 by U.S. Department of State (c. 1948) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, Marshall Plan Streptomycin Saves French Baby - DPLA - 91b8d5a90cbf2517424b35e627 (U.S. Department of State, 1948) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

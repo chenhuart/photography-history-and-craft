@@ -71,6 +71,13 @@ note: '一张约 1882 至 1887 年间的多帧拼页相片：德文郡团驻占�
   英军团队在换防间隙集中拍摄合影，是驻地影像的常见生产方式；德文郡团此帧与格洛弗公司职员帧同页，背面拆分记录——工作室的样册一页多单，顾客按需购买——工作室的样册一页多单，顾客按需购买——工作室的样册一页多单，顾客按需购买；团队合影的价值在于完整，全连队、全职务的名单化影像，是军事档案里最可靠的一页。团队合影的价值在于完整：全连队、全职务的名单化影像，是军事档案里最可靠的一页。看这张照片先数队列的层数与人数：每一排是一个人，整张合影就是一份可核查的连队名册——合影是最民主的档案形式。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《B. c/o Devonshire Regiment, Jhansi (recto)》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: B. c/o Devonshire Regiment, Jhansi (recto) (Raja Deen Dayal, c. 1882) is a photographic print work from South
+  Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, B. c/o Devonshire Regiment, Jhansi (recto) (Raja Deen Dayal, 1882) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![B. c/o Devonshire Regiment, Jhansi (recto)](https://photo19c.chenhua.net/photos/1880s/cle-a63ba617-993a8a10.jpg)
@@ -78,3 +85,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张约 1882 至 1887 年间的多帧拼页相片：德文郡团驻占西部队，此帧位于相片正面，为整册页的拆分单帧。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.15.1），CC0 开放。
 
 英军团队在换防间隙集中拍摄合影，是驻地影像的常见生产方式；德文郡团此帧与格洛弗公司职员帧同页，背面拆分记录——工作室的样册一页多单，顾客按需购买——工作室的样册一页多单，顾客按需购买——工作室的样册一页多单，顾客按需购买；团队合影的价值在于完整，全连队、全职务的名单化影像，是军事档案里最可靠的一页。团队合影的价值在于完整：全连队、全职务的名单化影像，是军事档案里最可靠的一页。看这张照片先数队列的层数与人数：每一排是一个人，整张合影就是一份可核查的连队名册——合影是最民主的档案形式。
+
+## English
+
+B. c/o Devonshire Regiment, Jhansi (recto) (Raja Deen Dayal, c. 1882) is a photographic print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the South Asia sequence, B. c/o Devonshire Regiment, Jhansi (recto) (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

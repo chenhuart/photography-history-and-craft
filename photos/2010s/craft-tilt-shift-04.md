@@ -62,8 +62,8 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/West_front_of_Br
 source_image: https://upload.wikimedia.org/wikipedia/commons/3/37/West_front_of_Bristol_Cathedral_tilted_up_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2011 年 4 月 26 日拍摄的英国建筑照片：布里斯托大教堂西立面，用 upward shift 拍摄——NotFromUtrecht 摄，CC BY-SA 3.0 授权；源站题名即「布里斯托大教堂西立面，上仰视角」。
 
-  原注的读法是「拍竖立面而垂直线不收敛」：大教堂西立面是高耸的竖立面，普通机位仰拍必然让竖线收敛；用移轴的 upward shift 拍，相机保持水平、镜片上移，垂直线在画面里依然平行。这正是移轴镜头在建筑摄影里的标准用途：shift
-  控制透视、tilt 控制焦平面——建筑摄影用 upward shift 把垂直线拉直，微距用 tilt 做沙姆定律景深。
+  原注的读法是「拍竖立面而垂直线不收敛」：大教堂西立面是高耸的竖立面，普通机位仰拍必然让竖线收敛；用移轴的 upward shift 拍，相机保持水平、镜片上移，垂直线在画面里依然平行。这正是移轴镜头在建筑摄影里的标准用途：shift 控制透视、tilt
+  控制焦平面——建筑摄影用 upward shift 把垂直线拉直，微距用 tilt 做沙姆定律景深。
 
   看这张立面先查竖线：哥特式立面的垂直线是否彼此平行——平行，就是 shift 在工作；收敛，就是普通镜头的必然。
 
@@ -71,6 +71,14 @@ note: '一张 2011 年 4 月 26 日拍摄的英国建筑照片：布里斯托大
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 0cb1e384f8da4983c2511073b55acebe72688f8f162e9519bdddc417e287a84c
+description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《布里斯托大教堂西立面 shift》，作者或署名为NotFromUtrecht，年代著录为2011-04-26。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 2011 and attributed to NotFromUtrecht, West front of Bristol Cathedral tilted up view.jpg uses
+  photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2011-04-26，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, West front of Bristol Cathedral tilted up view.jpg (NotFromUtrecht, 2011) serves as a
+  photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 
@@ -83,3 +91,9 @@ image_sha256: 0cb1e384f8da4983c2511073b55acebe72688f8f162e9519bdddc417e287a84c
 看这张立面先查竖线：哥特式立面的垂直线是否彼此平行——平行，就是 shift 在工作；收敛，就是普通镜头的必然。
 
 哥特式立面的竖向线条在画面里彼此平行——upward shift 的工作成果被直接记录，建筑摄影的标准用途有了实物样本。
+
+## English
+
+Dated around 2011 and attributed to NotFromUtrecht, West front of Bristol Cathedral tilted up view.jpg uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, West front of Bristol Cathedral tilted up view.jpg (NotFromUtrecht, 2011) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

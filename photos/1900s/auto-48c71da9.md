@@ -71,8 +71,7 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 7994dfe1efbd2bd3832e4a061361e1b6174bbcd06f4b4c81d088c4da5ef0ab73
 image_processing: long-edge-1600-q82
-note: '一张约 1900 年的黑白纪实照片：华盛顿州西雅图巴勒德（Ballard）学区学生的合影，经数字公共图书馆（DPLA）开放，公有领域。源站著录只有一句转录——照片上的题字：「School class picture.
-  Ballard.」。
+note: '一张约 1900 年的黑白纪实照片：华盛顿州西雅图巴勒德（Ballard）学区学生的合影，经数字公共图书馆（DPLA）开放，公有领域。源站著录只有一句转录——照片上的题字：「School class picture. Ballard.」。
 
 
   班级合影是世纪之交美国学校的标准影像形式：师生按排就座，前排坐、后排站，照片上多手写姓名。巴勒德是西雅图北部沿斯克里普尔河发展起来的社区，1880 至 1900 年代因锯木厂与后来的工业兴起，吸引大量北欧移民定居，学校成为社区家庭子弟受教育与语言融入的机构；这张班级合影正是那段移民史与教育史交汇处的实物记录。照片由
@@ -82,6 +81,16 @@ note: '一张约 1900 年的黑白纪实照片：华盛顿州西雅图巴勒德�
   看这张照片先读题字与座次：世纪之交的班级照里，每个人的位置都是被安排好的——那张秩序本身就是一种史料。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Group portrait of Ballard schoolchildren, ca. 1900 - DPLA - 2f9d027c0ac3e61b7320》，作者或署名为File
+  URL IIIF manifest Catalog record，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Group portrait of Ballard schoolchildren, ca. 1900 - DPLA - 2f9d027c0ac3e61b732018616f777e (File URL IIIF
+  manifest Catalog record, c. 1900) is a photographic print work from transregional contexts, placed within regional visual
+  tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of
+  materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Group portrait of Ballard schoolchildren, ca. 1900 - DPLA - 2f9d027c0ac3e61b7320
+  (File URL IIIF manifest Catalog record, 1900) serves as a photographic print example of selected themes imagery and a point
+  of comparison with related works from the same region and across regions.
 ---
 
 ![Group portrait of Ballard schoolchildr](https://photo20c.chenhua.net/photos/1900s/auto-48c71da9-7994dfe1.jpg)
@@ -91,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 班级合影是世纪之交美国学校的标准影像形式：师生按排就座，前排坐、后排站，照片上多手写姓名。巴勒德是西雅图北部沿斯克里普尔河发展起来的社区，1880 至 1900 年代因锯木厂与后来的工业兴起，吸引大量北欧移民定居，学校成为社区家庭子弟受教育与语言融入的机构；这张班级合影正是那段移民史与教育史交汇处的实物记录。照片由 DPLA 数字公共图书馆收录，作者不详，公有领域。
 
 看这张照片先读题字与座次：世纪之交的班级照里，每个人的位置都是被安排好的——那张秩序本身就是一种史料。
+
+## English
+
+Group portrait of Ballard schoolchildren, ca. 1900 - DPLA - 2f9d027c0ac3e61b732018616f777e (File URL IIIF manifest Catalog record, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Group portrait of Ballard schoolchildren, ca. 1900 - DPLA - 2f9d027c0ac3e61b7320 (File URL IIIF manifest Catalog record, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -59,8 +59,8 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/SanDisk_CompactFlash_card_8MB_for_Nikon.jpg/1920px-SanDisk_CompactFlash_card_8MB_for_Nikon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/eb/SanDisk_CompactFlash_card_8MB_for_Nikon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: '一张 2021 年 11 月 16 日下午拍摄的存储卡照片：SanDisk 8MB CompactFlash 卡（尼康用），Threecharlie 摄，CC BY-SA 4.0 授权；源站题名即「尼康用 SanDisk
-  8MB CF 卡」。
+note: '一张 2021 年 11 月 16 日下午拍摄的存储卡照片：SanDisk 8MB CompactFlash 卡（尼康用），Threecharlie 摄，CC BY-SA 4.0 授权；源站题名即「尼康用 SanDisk 8MB
+  CF 卡」。
 
   原注的读法是「容量史即像素史」：从 8MB 到 2TB，存储卡的容量史就是像素史的注脚；这张 8MB 的 CF 卡是尼康时代的存储卡——今天的相机早已换成 CFexpress 与 SD，但「带多少卡出门」的焦虑从未变过。存储卡是消耗件也是瓶颈：速度决定连拍与视频上限，容量决定带多少帧出门；从
   8MB CF 卡到 CFexpress，卡口规格更替期适配器是过渡的桥——但别把适配器当常态，它多一个故障点。
@@ -71,6 +71,14 @@ note: '一张 2021 年 11 月 16 日下午拍摄的存储卡照片：SanDisk 8MB
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 0147421c598b71547f79d1578c10bb7184b9c752408a17de92aeffb3dae03e12
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《尼康用 SanDisk 8MB CF 卡》，作者或署名为Threecharlie，年代著录为2021-11-16 14:21:33。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 2021 and attributed to Threecharlie, SanDisk CompactFlash card 8MB for Nikon.jpg uses photographic
+  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2021-11-16 14:21:33，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, SanDisk CompactFlash card 8MB for Nikon.jpg (Threecharlie, 2021) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 
@@ -83,3 +91,9 @@ image_sha256: 0147421c598b71547f79d1578c10bb7184b9c752408a17de92aeffb3dae03e12
 看这张卡先认容量与规格：8MB 的 CF 卡装不下现在一张照片——存储卡是消耗件也是瓶颈，容量史就是像素史的注脚；这张 8MB 的 CF 卡是尼康时代的存储卡——今天的相机早已换成 CFexpress 与 SD，但「带多少卡出门」的焦虑从未变过。
 
 卡身正面朝向镜头，品牌标识与容量标注清晰可辨——8MB 这个数字被直接拍进画面，容量史的对照感因此更加直观。
+
+## English
+
+Dated around 2021 and attributed to Threecharlie, SanDisk CompactFlash card 8MB for Nikon.jpg uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, SanDisk CompactFlash card 8MB for Nikon.jpg (Threecharlie, 2021) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

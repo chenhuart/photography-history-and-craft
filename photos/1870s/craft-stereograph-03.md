@@ -69,6 +69,15 @@ note: '一张 1870 年拍摄的犹他州达格特县布朗斯霍洛绿河立体�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 830bb38728f72f34cdfa759d3a3c900593b8b74879966c55757bb45711f3d79a
+description_zh: 本页是一件收录于北美图像序列的立体照片文献《绿河立体照片视图》，作者或署名为U.S. Geological Survey，年代著录为Taken in 1870。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Green River, in Browns Hole Daggett County, Utah 1870 (Stereoscopic view) (30464449182).jp (U.S. Geological
+  Survey, c. 1870) is a photographic print work from North America, placed within regional visual tradition and centred on
+  the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the
+  source page for title, medium and collection details.
+why_here_zh: 该条目为北美序列补充一件立体照片样本，年代著录为Taken in 1870，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Green River, in Browns Hole Daggett County, Utah 1870 (Stereoscopic view) (30464
+  (U.S. Geological Survey, 1870) serves as a photographic print example of landscape imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 
@@ -77,3 +86,9 @@ image_sha256: 830bb38728f72f34cdfa759d3a3c900593b8b74879966c55757bb45711f3d79a
 一张 1870 年拍摄的犹他州达格特县布朗斯霍洛绿河立体照片：记录署名美国地质勘测局（U.S. Geological Survey），来源维基共享资源，公有领域。画面呈现河谷、岩壁与河道走向——这类照片出自美国西部的勘测摄影传统：地质勘测队与勘察摄影队用照片为偏远地区建档，立体版本让这些档案获得深度信息，供观看者「走进」峡谷；对东部的读者，立体照片里的西部比平面图更接近「实地」。立体照片从略微不同的角度拍摄两张，经立体镜观看融合成有深度的影像，是 19 世纪最流行的居家观图设备——玻璃负片立体蛋白照片，是那个年代的「3D 电影」。
 
 这张照片先想立体镜：河谷的纵深、岩壁的层次在双镜里同时成立——19 世纪的 3D 不靠眼镜，靠大脑；再看河道弯曲——立体视角让地理信息的读取更真实。
+
+## English
+
+Green River, in Browns Hole Daggett County, Utah 1870 (Stereoscopic view) (30464449182).jp (U.S. Geological Survey, c. 1870) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the North America sequence, Green River, in Browns Hole Daggett County, Utah 1870 (Stereoscopic view) (30464 (U.S. Geological Survey, 1870) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

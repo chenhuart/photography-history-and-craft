@@ -71,6 +71,15 @@ note: '一张 2018 年 3 月 28 日深夜拍摄的器材照片：不断增长的
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 4f3cc54475f5914998a3bc75e6eb4da2ab7831086e00a848e74ded5a96922a85
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《镜头收藏》，作者或署名为John Brighenti from Rockville, MD, Unite，年代著录为2018-03-28 23:46。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: My growing lens collection. (40429205344).jpg (John Brighenti from Rockville, MD, United States, c. 2018)
+  is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme
+  of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source
+  page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2018-03-28 23:46，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, My growing lens collection. (40429205344).jpg (John Brighenti from Rockville,
+  MD, Unite, 2018) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 
@@ -85,3 +94,9 @@ image_sha256: 4f3cc54475f5914998a3bc75e6eb4da2ab7831086e00a848e74ded5a96922a85
 看这面镜头墙先按焦段分区：广角、标准、长焦各占一片——再看定焦与变焦的比例，收藏者的偏好就写在布局里。
 
 照片里各支镜头按体量与焦段排开，镜身口径与前端直径的差别肉眼可辨——收藏的物理布局，本身就是选型档案的另一种写法。
+
+## English
+
+My growing lens collection. (40429205344).jpg (John Brighenti from Rockville, MD, United States, c. 2018) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, My growing lens collection. (40429205344).jpg (John Brighenti from Rockville, MD, Unite, 2018) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: cbdcfd024d7b7fab96bb0cd93e521a0d4a4a742a9f002276e61244589878e1a5
 image_processing: long-edge-1600-q82
-note: '一张约 1890 至 1910 年的照片：「India. Benares. Aurangzeb’s Mosque」——印度贝拿勒斯（瓦拉纳西）的奥朗则布清真寺，依库尔特·博克博士的原照制作。记录出自苏黎世 Photoglob
-  公司，藏克利夫兰艺术博物馆，编号 2019.185，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
+note: '一张约 1890 至 1910 年的照片：「India. Benares. Aurangzeb’s Mosque」——印度贝拿勒斯（瓦拉纳西）的奥朗则布清真寺，依库尔特·博克博士的原照制作。记录出自苏黎世 Photoglob 公司，藏克利夫兰艺术博物馆，编号
+  2019.185，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 
 
   贝拿勒斯是印度教圣城，恒河岸边的宗教建筑密集；「奥朗则布清真寺」的题名指向莫卧儿皇帝奥朗则布时期在贝拿勒斯建立的清真寺，这类带有争议历史的建筑题名，本身就是殖民时代命名的痕迹。Photoglob 把宗教建筑转成彩色画片，供欧美家庭收藏「印度」——建筑照片在世纪末是「帝国知识」的商品形态。
@@ -74,6 +74,16 @@ note: '一张约 1890 至 1910 年的照片：「India. Benares. Aurangzeb’s M
   看这张照片先注意清真寺的穹顶与宣礼塔：宗教建筑照的看点在轮廓线与天空的关系——Photoglob 的年代里，这张图是「印度」在西方客厅里的样子；一座清真寺，就这样被印成了明信片。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《India. Benares. Aurangzeb's Mosque, after a photo by Dr. Kurt Boeck》，作者或署名为Photoglob
+  Co，年代著录为c. 1890–1910。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: India. Benares. Aurangzeb's Mosque, after a photo by Dr. Kurt Boeck (Photoglob Co, c. 1890) is a photographic
+  print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为c. 1890–1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, India. Benares. Aurangzeb's Mosque, after a photo by Dr. Kurt Boeck (Photoglob Co,
+  1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![India. Benares. Aurangzeb's Mosque, after a photo by Dr. Kurt Boeck](https://photo19c.chenhua.net/photos/1890s/cle-aba5b439-cbdcfd02.jpg)
@@ -83,3 +93,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 贝拿勒斯是印度教圣城，恒河岸边的宗教建筑密集；「奥朗则布清真寺」的题名指向莫卧儿皇帝奥朗则布时期在贝拿勒斯建立的清真寺，这类带有争议历史的建筑题名，本身就是殖民时代命名的痕迹。Photoglob 把宗教建筑转成彩色画片，供欧美家庭收藏「印度」——建筑照片在世纪末是「帝国知识」的商品形态。
 
 看这张照片先注意清真寺的穹顶与宣礼塔：宗教建筑照的看点在轮廓线与天空的关系——Photoglob 的年代里，这张图是「印度」在西方客厅里的样子；一座清真寺，就这样被印成了明信片。
+
+## English
+
+India. Benares. Aurangzeb's Mosque, after a photo by Dr. Kurt Boeck (Photoglob Co, c. 1890) is a photographic print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the South Asia sequence, India. Benares. Aurangzeb's Mosque, after a photo by Dr. Kurt Boeck (Photoglob Co, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

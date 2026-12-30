@@ -37,21 +37,21 @@ license_snapshot:
   fetched_at: '2026-11-09T09:34:37'
   raw_license: Public domain
   credit: 'Publisher: M. Sternberg'
-  description: 'Hongkong- Butterfield & Swire''s Office, Chinese Export and Import Bank, Hongkong Telegraph Office,
-    Hongkong Club, Queen''s Building | The Miriam and Ira D. Wallach Division of Art, Prints and Photographs: Picture
-    Collection, The New York Public Library. "Hongkong: Butterfield & Swire''s Office, Chinese Export and Import
-    Bank, Hongkong Telegraph Office, Hongkong Club, Queen''s Building" The New York Public Library Digital Collections.
-    1900 - 1925. https://digitalcollections.nypl.org/items/45cf2fc0-8539-013b-3998-0242ac110004 | https://digitalcollections.nypl.org/items/45cf2fc0-8539-013b-3998-0242a'
+  description: 'Hongkong- Butterfield & Swire''s Office, Chinese Export and Import Bank, Hongkong Telegraph Office, Hongkong
+    Club, Queen''s Building | The Miriam and Ira D. Wallach Division of Art, Prints and Photographs: Picture Collection, The
+    New York Public Library. "Hongkong: Butterfield & Swire''s Office, Chinese Export and Import Bank, Hongkong Telegraph
+    Office, Hongkong Club, Queen''s Building" The New York Public Library Digital Collections. 1900 - 1925. https://digitalcollections.nypl.org/items/45cf2fc0-8539-013b-3998-0242ac110004
+    | https://digitalcollections.nypl.org/items/45cf2fc0-8539-013b-3998-0242a'
   date_original: '1900'
-  source_ref: File:Hongkong- Butterfield & Swire's Office, Chinese Export and Import Bank, Hongkong Telegraph Office,
+  source_ref: File:Hongkong- Butterfield & Swire's Office, Chinese Export and Import Bank, Hongkong Telegraph Office, Hongkong
+    Club, Queen's Building.jpeg
+  file_or_record: File:Hongkong- Butterfield & Swire's Office, Chinese Export and Import Bank, Hongkong Telegraph Office,
     Hongkong Club, Queen's Building.jpeg
-  file_or_record: File:Hongkong- Butterfield & Swire's Office, Chinese Export and Import Bank, Hongkong Telegraph
-    Office, Hongkong Club, Queen's Building.jpeg
 evidence:
   claim: 1900 《Hongkong- Butterfield & Swire's Office》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Hongkong- Butterfield & Swire's Office, Chinese Export and Import Bank, Hongkong Telegraph Office,
-    Hongkong Club, Queen's Building.jpeg
+  catalog_id: File:Hongkong- Butterfield & Swire's Office, Chinese Export and Import Bank, Hongkong Telegraph Office, Hongkong
+    Club, Queen's Building.jpeg
   reference_url: https://commons.wikimedia.org/wiki/File:Hongkong-_Butterfield_%26_Swire%27s_Office,_Chinese_Export_and_Import_Bank,_Hongkong_Telegraph_Office,_Hongkong_Club,_Queen%27s_Building.jpeg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -76,8 +76,8 @@ image_repo: 20century
 image_original_sha256: 66142d1d3916c6c63645e35e95ce10224fd2715dd14c105b81c5f2d395d3c075
 image_processing: long-edge-1600-q82
 note: '一张约 1900 年的纪实照片：香港的贸易与机构建筑群——太古洋行（Butterfield 与 Swire 洋行办公室）、对华出口进口银行（Chinese Export and Import Bank）、香港电报局（Hongkong
-  Telegraph Office）、港督俱乐部（Hongkong Club）与皇后大道大厦（Queens Building）。记录未著录拍摄者，出版者为 M. Sternberg，藏于纽约公共图书馆艺术、版画与照片部（Miriam
-  and Ira D. Wallach Division），经维基共享资源开放，公有领域。
+  Telegraph Office）、港督俱乐部（Hongkong Club）与皇后大道大厦（Queens Building）。记录未著录拍摄者，出版者为 M. Sternberg，藏于纽约公共图书馆艺术、版画与照片部（Miriam and
+  Ira D. Wallach Division），经维基共享资源开放，公有领域。
 
 
   源站著录的题名本身就是一份殖民商业地图：太古是英资最大的洋行之一，电报局连接伦敦与上海的电缆从这里登陆，皇后大厦是中环的地标。世纪之交的维多利亚城是远东贸易的枢纽：洋行、银行、俱乐部与通讯社同在一城，殖民城市的功能分区被影像当作「城市景观」记录。纽约公共图书馆的这张影像属于西方「远东知识」的收藏脉络。
@@ -86,6 +86,13 @@ note: '一张约 1900 年的纪实照片：香港的贸易与机构建筑群—�
   看这张照片先找各栋建筑的立面与招牌——不同机构的门面如何区分等级；再想街道的密度：一条街上聚集的，是大英帝国在远东的商业神经中枢。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Hongkong- Butterfield & Swire's Office》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Hongkong- Butterfield & Swire''s Office by the attributed maker (c. 1900) is a photographic print work in
+  the regional visual tradition tradition of China. The image opens a selected themes theme: consider how the main subject
+  is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the China sequence, Hongkong- Butterfield & Swire's Office (the attributed maker, 1900) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Hongkong- Butterfield & Swire's Office](https://photo20c.chenhua.net/photos/1900s/auto-3e413cb0-66142d1d.jpg)
@@ -95,3 +102,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录的题名本身就是一份殖民商业地图：太古是英资最大的洋行之一，电报局连接伦敦与上海的电缆从这里登陆，皇后大厦是中环的地标。世纪之交的维多利亚城是远东贸易的枢纽：洋行、银行、俱乐部与通讯社同在一城，殖民城市的功能分区被影像当作「城市景观」记录。纽约公共图书馆的这张影像属于西方「远东知识」的收藏脉络。
 
 看这张照片先找各栋建筑的立面与招牌——不同机构的门面如何区分等级；再想街道的密度：一条街上聚集的，是大英帝国在远东的商业神经中枢。
+
+## English
+
+Hongkong- Butterfield & Swire's Office by the attributed maker (c. 1900) is a photographic print work in the regional visual tradition tradition of China. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the China sequence, Hongkong- Butterfield & Swire's Office (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -39,8 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T09:26:11'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Sydney ferry KUBU under the Sydney Harbour Bridge under construction circa 1930 | Sydney ferry KUBU
-    under the Sydney Harbour Bridge under construction circa 1930 | https://www.facebook.com/FerriesOfSydney/photos/a.132811116882522/1632378380259114/
+  description: Sydney ferry KUBU under the Sydney Harbour Bridge under construction circa 1930 | Sydney ferry KUBU under the
+    Sydney Harbour Bridge under construction circa 1930 | https://www.facebook.com/FerriesOfSydney/photos/a.132811116882522/1632378380259114/
     | circa 1930 date QS:P,+1930-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1930'
   source_ref: File:Sydney ferry KUBU under the Sydney Harbour Bridge under construction circa 1930.jpg
@@ -81,10 +81,18 @@ note: '一张约 1930 年的悉尼纪实照片：悉尼渡轮 KUBU 号在正在�
   约 1930 年悉尼海港大桥正施工中（1932 年落成）；渡轮是悉尼港的主要公共交通工具，KUBU 号是其中一员；这类照片因渡轮爱好者社群的整理而流通，说明交通史档案在民间收藏中的生命力。
 
 
-  KUBU 号是悉尼港渡轮船队成员，船名以澳洲原住民语源命名；施工中的桥体钢架与日常渡轮同框，这张照片因此记录了建设与通勤并行的港口年代。看这张照片先找桥拱与渡轮的比例——施工中大桥的体量与日常渡轮的尺度对比；一张照片里的
-  harbor，是城市建设的现场直播。'
+  KUBU 号是悉尼港渡轮船队成员，船名以澳洲原住民语源命名；施工中的桥体钢架与日常渡轮同框，这张照片因此记录了建设与通勤并行的港口年代。看这张照片先找桥拱与渡轮的比例——施工中大桥的体量与日常渡轮的尺度对比；一张照片里的 harbor，是城市建设的现场直播。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《Sydney ferry KUBU under the Sydney Harbour Bridge under construction circa 1930》，作者或署名为作者不详（源站未著录），年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1930 by the attributed maker, Sydney ferry KUBU under the Sydney Harbour Bridge under construction
+  circa 1930 belongs to the visual tradition of Oceania and is rendered in photographic print. It can be read as a selected
+  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
+  cataloguing and rights.'
+why_here_zh: 该条目为大洋洲序列补充一件纪实照片样本，年代著录为1930，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Oceania sequence, Sydney ferry KUBU under the Sydney Harbour Bridge under construction circa 1930 (the
+  attributed maker, 1930) serves as a photographic print example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 ![Sydney ferry KUBU under the Sydney Har](https://photo20c.chenhua.net/photos/1930s/auto-2dc79ca2-22aec6e2.jpg)
@@ -96,3 +104,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 约 1930 年悉尼海港大桥正施工中（1932 年落成）；渡轮是悉尼港的主要公共交通工具，KUBU 号是其中一员；这类照片因渡轮爱好者社群的整理而流通，说明交通史档案在民间收藏中的生命力。
 
 KUBU 号是悉尼港渡轮船队成员，船名以澳洲原住民语源命名；施工中的桥体钢架与日常渡轮同框，这张照片因此记录了建设与通勤并行的港口年代。看这张照片先找桥拱与渡轮的比例——施工中大桥的体量与日常渡轮的尺度对比；一张照片里的 harbor，是城市建设的现场直播。
+
+## English
+
+Created around 1930 by the attributed maker, Sydney ferry KUBU under the Sydney Harbour Bridge under construction circa 1930 belongs to the visual tradition of Oceania and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Oceania sequence, Sydney ferry KUBU under the Sydney Harbour Bridge under construction circa 1930 (the attributed maker, 1930) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

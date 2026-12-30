@@ -69,6 +69,13 @@ note: '一张 2023 年 12 月 17 日拍摄的照片：一桌摊开的摄影书�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: b6d51dc5d62efc00e399d0ea51c3b3a72dc80acbcdf77102c883eacef7d3c276
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《桌上的摄影书》，作者或署名为Praveenapraviii，年代著录为2023-12-17。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 2023 and attributed to Praveenapraviii, Book still photography.jpg uses photographic print to
+  address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition,
+  comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2023-12-17，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Book still photography.jpg (Praveenapraviii, 2023) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -81,3 +88,9 @@ image_sha256: b6d51dc5d62efc00e399d0ea51c3b3a72dc80acbcdf77102c883eacef7d3c276
 看授权先问四个问题：署名给谁、用在哪、用多久、在哪些地区——四个答案决定一张照片的商业生命，书页间的授权知识就是这门生意的基础；摄影书是授权条款最集中的载体——署名、用途、期限、地域，每一条都写在合同里，也写在这类书页之间。
 
 摊开的书页与封面在画面里占据主体——书籍作为授权条款最集中的载体，静物化的拍摄方式恰好呼应了源站题名「静物·摄影书」。
+
+## English
+
+Dated around 2023 and attributed to Praveenapraviii, Book still photography.jpg uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Book still photography.jpg (Praveenapraviii, 2023) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

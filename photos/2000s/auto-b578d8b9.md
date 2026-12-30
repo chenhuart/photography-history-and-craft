@@ -37,11 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-08T21:59:30'
   raw_license: Public domain
   credit: NASA; edited by jjron (tilt corrected)
-  description: STS120LaunchHiRes-edit1 | The Space Shuttle Discovery and its seven-member STS-120 crew head toward
-    Earth-orbit and a scheduled link-up with the International Space Station. Liftoff from Kennedy Space Center's
-    launch pad 39A occurred at 11:38:19 a.m. (EDT). Onboard are astronauts Pam Melroy, commander; George Zamka,
-    pilot; Scott Parazynski, Stephanie Wilson, Doug Wheelock, European Space Agency's (ESA) Paolo Nespoli and Daniel
-    Tani, all mission specialists. | http://spaceflight.nasa.gov/gallery/images/shuttle/sts-120/html/sts120-s-028.html
+  description: STS120LaunchHiRes-edit1 | The Space Shuttle Discovery and its seven-member STS-120 crew head toward Earth-orbit
+    and a scheduled link-up with the International Space Station. Liftoff from Kennedy Space Center's launch pad 39A occurred
+    at 11:38:19 a.m. (EDT). Onboard are astronauts Pam Melroy, commander; George Zamka, pilot; Scott Parazynski, Stephanie
+    Wilson, Doug Wheelock, European Space Agency's (ESA) Paolo Nespoli and Daniel Tani, all mission specialists. | http://spaceflight.nasa.gov/gallery/images/shuttle/sts-120/html/sts120-s-028.html
     | Taken on 23 October 2007
   date_original: '2007'
   source_ref: File:STS120LaunchHiRes-edit1.jpg
@@ -83,6 +82,13 @@ note: '一帧 2007 年的航天影像：「发现号」航天飞机与 STS-120 �
   看这帧影像先找发射台的烟 cloud 与机身的角度：修正倾斜后，画面稳了——但稳的是构图，不是推力。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的航天影像文献《STS120LaunchHiRes-edit1》，作者或署名为NASA，年代著录为2007。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: STS120LaunchHiRes-edit1 (NASA, c. 2007) is a photographic print work from transregional contexts, placed within
+  regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and
+  the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件航天影像样本，年代著录为2007，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, STS120LaunchHiRes-edit1 (NASA, 2007) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![STS120LaunchHiRes-edit1](https://photo21c.chenhua.net/photos/2000s/auto-b578d8b9-9c9e3337.jpg)
@@ -94,3 +100,9 @@ STS-120 运送的是「 harmony」节点舱与乘组，任务本身是空间站�
 STS-120 任务运送的和谐号节点舱为国际空间站提供了额外的对接端口与居住空间，是空间站从「小型实验室」扩展为「多节点基地」的关键一步。
 
 看这帧影像先找发射台的烟 cloud 与机身的角度：修正倾斜后，画面稳了——但稳的是构图，不是推力。
+
+## English
+
+STS120LaunchHiRes-edit1 (NASA, c. 2007) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, STS120LaunchHiRes-edit1 (NASA, 2007) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -75,6 +75,15 @@ note: '一张 1870–80 年代的照片：「不列颠士兵、乘担架轿者�
   看这张照片先排人物：士兵、轿中被抬者、劳工的位置与视线方向——三类人物同框却不互动，这种「并置而不交流」正是殖民现场影像的典型结构；再看轿的形制，那是判断地点与年代的关键物证。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Untitled (British soldiers, man on palequin, and indgenous workers, recto)》，作者或署名为作者不详（源站未著录），年代著录为1870s-1880s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1870 and attributed to the attributed maker, Untitled (British soldiers, man on palequin, and
+  indgenous workers, recto) uses photographic print to address selected themes imagery in the visual culture of Europe. Read
+  it as part of regional visual tradition, comparing its composition and surface with related works from the same region and
+  period.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1870s-1880s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Untitled (British soldiers, man on palequin, and indgenous workers, recto) (the attributed
+  maker, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 ![Untitled (British soldiers, man on palequin, and indgenous workers, recto)](https://photo19c.chenhua.net/photos/1870s/cle-43a49ffe-b78c7fe8.jpg)
@@ -84,3 +93,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 题名交代了画面的三类人物：英国士兵、坐在 palequin（一种带顶的轿式担架）里的人、以及本地的劳工——这种组合常见于南亚的殖民语境：军官或公务人员出行时的仪从与随行劳工被一并摄入，照片同时记录了军事存在、交通方式与底层劳务。作者不详说明这张照片可能出自游历者或非职业摄影者之手，被收藏时未附拍摄背景。当时的照片多为蛋白印相：银褐色调里，军装、轿与工人的衣着在影调上各有区分。
 
 看这张照片先排人物：士兵、轿中被抬者、劳工的位置与视线方向——三类人物同框却不互动，这种「并置而不交流」正是殖民现场影像的典型结构；再看轿的形制，那是判断地点与年代的关键物证。
+
+## English
+
+Dated around 1870 and attributed to the attributed maker, Untitled (British soldiers, man on palequin, and indgenous workers, recto) uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, Untitled (British soldiers, man on palequin, and indgenous workers, recto) (the attributed maker, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -39,12 +39,11 @@ license_snapshot:
   fetched_at: '2026-11-09T10:02:39'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: 'Buddhist procession, Shanghai, Shanghai Shi, China, ca.1900-1919 (IMP-YDS-RG008-358-0008-0025) |
-    Buddhist procession, Shanghai, Shanghai Shi, China, ca.1900-1919 "This is a picture of a Buddhist procession
-    of some kind in Shanghai. The priests, with their orchestra of shrill flutes, are Buddhists (shaved heads).
-    An idol procession."; Captions for this set of lantern slides from the papers of Oliver and Jennie Logan, American
-    Presbyterian missionaries in Hunan, were provided by their daughter Elsa. Subject (aat) : general views Photographer
-    : Unidentified Filename : IMP-YDS-RG008-358-0008-0025 '
+  description: 'Buddhist procession, Shanghai, Shanghai Shi, China, ca.1900-1919 (IMP-YDS-RG008-358-0008-0025) | Buddhist
+    procession, Shanghai, Shanghai Shi, China, ca.1900-1919 "This is a picture of a Buddhist procession of some kind in Shanghai.
+    The priests, with their orchestra of shrill flutes, are Buddhists (shaved heads). An idol procession."; Captions for this
+    set of lantern slides from the papers of Oliver and Jennie Logan, American Presbyterian missionaries in Hunan, were provided
+    by their daughter Elsa. Subject (aat) : general views Photographer : Unidentified Filename : IMP-YDS-RG008-358-0008-0025 '
   date_original: '1900'
   source_ref: File:Buddhist procession, Shanghai, Shanghai Shi, China, ca.1900-1919 (IMP-YDS-RG008-358-0008-0025).jpg
   file_or_record: File:Buddhist procession, Shanghai, Shanghai Shi, China, ca.1900-1919 (IMP-YDS-RG008-358-0008-0025).jpg
@@ -85,6 +84,14 @@ note: '一张约 1900 至 1919 年的黑白纪实照片：上海的一次佛教�
   看这张照片先找乐队与神像的位置：一场游行的秩序，是由乐器、神像与香客的相对位置排定的。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Buddhist procession, Shanghai, Shanghai Shi, China, ca.1900-1919》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1900 and attributed to the attributed maker, Buddhist procession, Shanghai, Shanghai Shi, China,
+  ca.1900-1919 uses photographic print to address selected themes imagery in the visual culture of China. Read it as part
+  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the China sequence, Buddhist procession, Shanghai, Shanghai Shi, China, ca.1900-1919 (the attributed maker,
+  1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Buddhist procession, Shanghai, Shangha](https://photo20c.chenhua.net/photos/1900s/auto-6631ceb8-2897e633.jpg)
@@ -94,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 世纪之交的上海，佛教与民间信仰的游行仍是城市生活的重要景观：神像、仪仗、乐队与香客构成游行的全部要素；这张照片的记录来自幻灯片说明，提示它曾用于讲演或教学的展示。幻灯片的「图说」是那个年代影像知识传播的常见形式——照片与文字互为注脚。照片经维基共享资源开放，公有领域。
 
 看这张照片先找乐队与神像的位置：一场游行的秩序，是由乐器、神像与香客的相对位置排定的。
+
+## English
+
+Dated around 1900 and attributed to the attributed maker, Buddhist procession, Shanghai, Shanghai Shi, China, ca.1900-1919 uses photographic print to address selected themes imagery in the visual culture of China. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the China sequence, Buddhist procession, Shanghai, Shanghai Shi, China, ca.1900-1919 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

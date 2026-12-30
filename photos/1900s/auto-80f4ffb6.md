@@ -39,8 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T09:34:38'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Telegraph Station, Pointe-a-Pitre, Guadeloupe 3307226191 | Phos Guadeloupe/Martinique album ca 1900
-    | https://www.flickr.com/photos/caribbeanphotoarchive/albums/72157629149006677 | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Telegraph Station, Pointe-a-Pitre, Guadeloupe 3307226191 | Phos Guadeloupe/Martinique album ca 1900 | https://www.flickr.com/photos/caribbeanphotoarchive/albums/72157629149006677
+    | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1900'
   source_ref: File:Telegraph Station, Pointe-a-Pitre, Guadeloupe 3307226191.jpg
   file_or_record: File:Telegraph Station, Pointe-a-Pitre, Guadeloupe 3307226191.jpg
@@ -71,12 +71,11 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: d94033b1f61968a9331ab3995f2919070acaabd7fa38510d3170ff1f6e6c137a
 image_processing: long-edge-1600-q82
-note: '一张约 1900 年的纪实照片：瓜德罗普（Guadeloupe）皮特尔角城（Pointe-a-Pitre）的电信局（Telegraph Station），出自「Phos Guadeloupe/Martinique
-  album ca 1900」影像集，作者不详，图像经维基共享资源开放，公有领域。
+note: '一张约 1900 年的纪实照片：瓜德罗普（Guadeloupe）皮特尔角城（Pointe-a-Pitre）的电信局（Telegraph Station），出自「Phos Guadeloupe/Martinique album ca
+  1900」影像集，作者不详，图像经维基共享资源开放，公有领域。
 
 
-  皮特尔角城是瓜德罗普的主要港口与商业中心，电信局是世纪之交殖民行政与商业通讯的枢纽设施：电报线把加勒比海岛屿与法国本土、与美洲各地连接起来。这类建筑影像的价值在于记录基础设施的落地——一座城市的「在线程度」，在 1900
-  年就取决于它有没有电报局。
+  皮特尔角城是瓜德罗普的主要港口与商业中心，电信局是世纪之交殖民行政与商业通讯的枢纽设施：电报线把加勒比海岛屿与法国本土、与美洲各地连接起来。这类建筑影像的价值在于记录基础设施的落地——一座城市的「在线程度」，在 1900 年就取决于它有没有电报局。
 
 
   Phos 影像集是加勒比地区早期摄影的汇编，作者不详但按地点成集，便于检索。瓜德罗普当时为法国属地，影像集也反映了法国在加勒比的档案收集脉络。公有领域意味着可自由利用。
@@ -85,6 +84,14 @@ note: '一张约 1900 年的纪实照片：瓜德罗普（Guadeloupe）皮特尔
   看这张照片先找建筑立面与电信设施的元素，再想一张电报纸如何从皮特尔角城发出——岛屿与大陆的距离，被电报线压缩成了一分钟的等待。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Telegraph Station, Pointe-a-Pitre, Guadeloupe 3307226191》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1900 and attributed to the attributed maker, Telegraph Station, Pointe-a-Pitre, Guadeloupe 3307226191
+  uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part
+  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Telegraph Station, Pointe-a-Pitre, Guadeloupe 3307226191 (the attributed
+  maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 ![Telegraph Station, Pointe-a-Pitre, Gua](https://photo20c.chenhua.net/photos/1900s/auto-80f4ffb6-d94033b1.jpg)
@@ -96,3 +103,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Phos 影像集是加勒比地区早期摄影的汇编，作者不详但按地点成集，便于检索。瓜德罗普当时为法国属地，影像集也反映了法国在加勒比的档案收集脉络。公有领域意味着可自由利用。
 
 看这张照片先找建筑立面与电信设施的元素，再想一张电报纸如何从皮特尔角城发出——岛屿与大陆的距离，被电报线压缩成了一分钟的等待。
+
+## English
+
+Dated around 1900 and attributed to the attributed maker, Telegraph Station, Pointe-a-Pitre, Guadeloupe 3307226191 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Telegraph Station, Pointe-a-Pitre, Guadeloupe 3307226191 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

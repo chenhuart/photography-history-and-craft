@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal Agra-Entrancegate to Taj-Mahal-seen
-  from terrace of Taj
+title: Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal Agra-Entrancegate to Taj-Mahal-seen from
+  terrace of Taj
 title_original: Gezicht op de zuid poort van de Taj Ma
 title_note: 按源站题名补全
 year: 1850
@@ -40,22 +40,22 @@ license_snapshot:
   fetched_at: '2026-11-09T10:00:21'
   raw_license: CC0
   credit: Rijksmuseum
-  description: 'Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal Agra-Entrancegate
-    to Taj-Mahal-seen from terrace of Taj (titel op object), RP-F-F02436 | Identificatie Titel(s): Gezicht op de
-    zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal. Agra-Entrancegate to Taj-Mahal-seen from terrace
-    of Taj (titel op object) Objecttype: foto Objectnummer: RP-F-F02436 Vervaardiging Vervaardiger: fotograaf: anoniem
-    Plaats vervaardiging: onbekend Datering: 1850 - 1900 Fysieke kenmerken: albuminedruk Materiaal: papier karton
-    Techniek: albuminedruk Afmetingen: foto: h 221 mm × b 28'
+  description: 'Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal Agra-Entrancegate to Taj-Mahal-seen
+    from terrace of Taj (titel op object), RP-F-F02436 | Identificatie Titel(s): Gezicht op de zuid poort van de Taj Mahal
+    in Agra, gezien vanuit de Taj Mahal. Agra-Entrancegate to Taj-Mahal-seen from terrace of Taj (titel op object) Objecttype:
+    foto Objectnummer: RP-F-F02436 Vervaardiging Vervaardiger: fotograaf: anoniem Plaats vervaardiging: onbekend Datering:
+    1850 - 1900 Fysieke kenmerken: albuminedruk Materiaal: papier karton Techniek: albuminedruk Afmetingen: foto: h 221 mm
+    × b 28'
   date_original: '1850'
-  source_ref: File:Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal Agra-Entrancegate
-    to Taj-Mahal-seen from terrace of Taj (titel op object), RP-F-F02436.jpg
-  file_or_record: File:Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal Agra-Entrancegate
-    to Taj-Mahal-seen from terrace of Taj (titel op object), RP-F-F02436.jpg
+  source_ref: File:Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal Agra-Entrancegate to Taj-Mahal-seen
+    from terrace of Taj (titel op object), RP-F-F02436.jpg
+  file_or_record: File:Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal Agra-Entrancegate to
+    Taj-Mahal-seen from terrace of Taj (titel op object), RP-F-F02436.jpg
 evidence:
   claim: 1850 《Gezicht op de zuid poort van de Taj Ma》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal Agra-Entrancegate
-    to Taj-Mahal-seen from terrace of Taj (titel op object), RP-F-F02436.jpg
+  catalog_id: File:Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal Agra-Entrancegate to Taj-Mahal-seen
+    from terrace of Taj (titel op object), RP-F-F02436.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Gezicht_op_de_zuid_poort_van_de_Taj_Mahal_in_Agra,_gezien_vanuit_de_Taj_Mahal_Agra-Entrancegate_to_Taj-Mahal-seen_from_terrace_of_Taj_(titel_op_object),_RP-F-F02436.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -89,6 +89,15 @@ note: '一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名
   看这张照片先找大门与平台的高度关系：从上看下，建筑序列变成平面图——一张照片把「走进去」的体验翻转成「看全景」，这正是摄影对建筑的独特贡献。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal Ag》，作者或署名为Rijksmuseum，年代著录为1850。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal Agra-Entranc by Rijksmuseum
+  (c. 1850) is a photographic print work in the regional visual tradition tradition of South Asia. The image opens a selected
+  themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
+  the object.'
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1850，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal Ag
+  (Rijksmuseum, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![Gezicht op de zuid poort van de Taj Ma](https://photo19c.chenhua.net/photos/1850s/auto-f0a5ba19-573ab357.jpg)
@@ -98,3 +107,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这个角度少见于普通游客照：多数照片从大门拍向陵墓，而这张是从陵墓拍回大门——站在主建筑上回望来路，中轴线的另一端被收入画面。19 世纪中后期，这类「反向视角」说明摄影师已经开始有意识地探索建筑空间，而不只是记录外观；荷兰国家博物馆的这批印度影像属于英属印度时期档案，作者佚名。
 
 看这张照片先找大门与平台的高度关系：从上看下，建筑序列变成平面图——一张照片把「走进去」的体验翻转成「看全景」，这正是摄影对建筑的独特贡献。
+
+## English
+
+Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal Agra-Entranc by Rijksmuseum (c. 1850) is a photographic print work in the regional visual tradition tradition of South Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the South Asia sequence, Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal Ag (Rijksmuseum, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

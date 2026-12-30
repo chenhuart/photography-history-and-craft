@@ -74,6 +74,13 @@ note: '一张约 1874 年的纪实照片：「Untitled (The Forest of Fontainebl
   看这张照片先找光的入口：阳光从哪个方向切进林子，树干在逆光里成为剪影还是亮面——枫丹白露的影像史，本质上是一部「光如何穿过树冠」的历史；再看前景的落叶与苔痕，那是这类风景照的质感底座。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Untitled (The Forest of Fontainebleau)》，作者或署名为Constant Alexandre Famin，年代著录为c. 1874。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1874 by Constant Alexandre Famin, Untitled (The Forest of Fontainebleau) belongs to the visual
+  tradition of Europe and is rendered in photographic print. It can be read as a landscape image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为c. 1874，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Untitled (The Forest of Fontainebleau) (Constant Alexandre Famin, 1874) serves as a photographic
+  print example of landscape imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Untitled (The Forest of Fontainebleau)](https://photo19c.chenhua.net/photos/1870s/cle-16769bae-5ba80e37.jpg)
@@ -83,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 枫丹白露森林是巴黎东南的著名林地，自浪漫主义时代起就是画家与摄影家的取景地——巴比松画派在此写生，摄影术诞生后它又成了风景摄影的「标准片场」。Famin 的照片属于这类传统：森林的纵深、林间的空地、斜射的光，都是被反复经营的构图。当时的照片多为蛋白印相：银褐色调里，树皮的纹理与地面的落叶靠影调的细部分级呈现——没有色彩的辅助，森林的层次全交给光。
 
 看这张照片先找光的入口：阳光从哪个方向切进林子，树干在逆光里成为剪影还是亮面——枫丹白露的影像史，本质上是一部「光如何穿过树冠」的历史；再看前景的落叶与苔痕，那是这类风景照的质感底座。
+
+## English
+
+Created around 1874 by Constant Alexandre Famin, Untitled (The Forest of Fontainebleau) belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a landscape image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, Untitled (The Forest of Fontainebleau) (Constant Alexandre Famin, 1874) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

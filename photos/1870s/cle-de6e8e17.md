@@ -64,12 +64,11 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 27d22ff0b9fb87585430015f482ce08d320880f06f2d91b2c37b777534458e7c
 image_processing: long-edge-1600-q82
-note: '一张约 1870 年代的摄影影像，题名《Jade Belt Bridge, Beijing》（北京玉带桥），作者为英国摄影家托马斯·查尔德（Thomas Child，1841–1898）；来源为克利夫兰艺术博物馆（馆藏编号
-  2026.65），CC0 1.0 开放。
+note: '一张约 1870 年代的摄影影像，题名《Jade Belt Bridge, Beijing》（北京玉带桥），作者为英国摄影家托马斯·查尔德（Thomas Child，1841–1898）；来源为克利夫兰艺术博物馆（馆藏编号 2026.65），CC0
+  1.0 开放。
 
 
-  源站未提供画面著录，可确认的信息来自题名与作者：查尔德是长期居住在华的西人摄影师，以中国建筑、风景与社会影像著称；玉带桥位于北京颐和园昆明湖上，以高拱与如玉带般的桥身得名，是皇家园林水景的标志之一。1870 年代的昆明湖尚未经
-  1860 年焚毁后的重修，照片记录的应是当时的桥景与湖面。
+  源站未提供画面著录，可确认的信息来自题名与作者：查尔德是长期居住在华的西人摄影师，以中国建筑、风景与社会影像著称；玉带桥位于北京颐和园昆明湖上，以高拱与如玉带般的桥身得名，是皇家园林水景的标志之一。1870 年代的昆明湖尚未经 1860 年焚毁后的重修，照片记录的应是当时的桥景与湖面。
 
 
   1870 年代，中国园林影像多面向中外两类观者，属于中国风景摄影的早期大宗。
@@ -81,6 +80,13 @@ note: '一张约 1870 年代的摄影影像，题名《Jade Belt Bridge, Beijing
   看这张照片先看桥拱的弧度与水面倒影，再看岸边柳线与远山——玉带桥题材的关键在水与桥的呼应。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Jade Belt Bridge, Beijing》，作者或署名为Thomas Child，年代著录为1870s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1870 by Thomas Child, Jade Belt Bridge, Beijing belongs to the visual tradition of China and
+  is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with
+  composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为1870s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the China sequence, Jade Belt Bridge, Beijing (Thomas Child, 1870) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Jade Belt Bridge, Beijing](https://photo19c.chenhua.net/photos/1870s/cle-de6e8e17-27d22ff0.jpg)
@@ -94,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 查尔德的作品以系列编号流通，这张照片应属其中国系列之一。
 
 看这张照片先看桥拱的弧度与水面倒影，再看岸边柳线与远山——玉带桥题材的关键在水与桥的呼应。
+
+## English
+
+Created around 1870 by Thomas Child, Jade Belt Bridge, Beijing belongs to the visual tradition of China and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the China sequence, Jade Belt Bridge, Beijing (Thomas Child, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

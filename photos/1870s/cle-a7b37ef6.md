@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 2719d0a8ce4493d82fb2043e8a55f8a6f373be640611c1720698a197b2d9a9e9
 image_processing: long-edge-1600-q82
-note: '一张 1878–80 年间的蛋白印相照片：「Group of Afredees」——一组阿夫里迪人。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号 2024.6.aa，CC0
-  1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
+note: '一张 1878–80 年间的蛋白印相照片：「Group of Afredees」——一组阿夫里迪人。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号 2024.6.aa，CC0 1.0
+  开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 
 
   这批照片多为 1878–80 年间英属印度军队在西北 frontier 的行军记录：阿夫里迪人是开伯尔一带的山地族群，这类群像帧属于行军影像的人物采集——族群的装束、武器与队列被记录，服务于军事与民族志的双重回望：在十九世纪的帝国视野里，山地族群的图像既是情报，也是「风土保存」。蛋白印相是当时照片复制的主流工艺：以蛋清与盐调感光纸分版接触印相，适合成批流通，画面呈温润的银褐色调，头巾、衣袍与兵刃的质感靠影调分层交代。Burke
@@ -75,6 +75,13 @@ note: '一张 1878–80 年间的蛋白印相照片：「Group of Afredees」—
   看这张照片先读服饰与装备：头巾、衣料与佩兵如何点出族群身份——群像影像的看点是「物证优先」：没有题名的脸不可考，但穿戴的形制可以被读；再看队列的姿态：是摆定的合影还是途中的停留。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Group of Afredees》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1878 by John Burke, Group of Afredees belongs to the visual tradition of transregional contexts
+  and is rendered in albumen print. It can be read as a selected themes image within regional visual tradition: begin with
+  composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1878–80，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Group of Afredees (John Burke, 1878) serves as a albumen print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Group of Afredees](https://photo19c.chenhua.net/photos/1870s/cle-a7b37ef6-2719d0a8.jpg)
@@ -84,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这批照片多为 1878–80 年间英属印度军队在西北 frontier 的行军记录：阿夫里迪人是开伯尔一带的山地族群，这类群像帧属于行军影像的人物采集——族群的装束、武器与队列被记录，服务于军事与民族志的双重回望：在十九世纪的帝国视野里，山地族群的图像既是情报，也是「风土保存」。蛋白印相是当时照片复制的主流工艺：以蛋清与盐调感光纸分版接触印相，适合成批流通，画面呈温润的银褐色调，头巾、衣袍与兵刃的质感靠影调分层交代。Burke 的署名说明这批照片多与随军摄影团队相关，具体拍摄者身份以馆藏著录为准。
 
 看这张照片先读服饰与装备：头巾、衣料与佩兵如何点出族群身份——群像影像的看点是「物证优先」：没有题名的脸不可考，但穿戴的形制可以被读；再看队列的姿态：是摆定的合影还是途中的停留。
+
+## English
+
+Created around 1878 by John Burke, Group of Afredees belongs to the visual tradition of transregional contexts and is rendered in albumen print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Group of Afredees (John Burke, 1878) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

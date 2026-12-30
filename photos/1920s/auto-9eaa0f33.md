@@ -37,9 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T10:11:25'
   raw_license: Public domain
   credit: None listed
-  description: KFKU radio station studio (1925) | Photograph of the University radio program committee for radio
-    station KFKU. | Photograph included in the article "Listening In on KFKU", on page 13 of the January 1925 issue
-    of "The Graduate magazine of the University of Kansas". | 1925-01-01
+  description: KFKU radio station studio (1925) | Photograph of the University radio program committee for radio station KFKU.
+    | Photograph included in the article "Listening In on KFKU", on page 13 of the January 1925 issue of "The Graduate magazine
+    of the University of Kansas". | 1925-01-01
   date_original: '1925'
   source_ref: File:KFKU radio station studio (1925).jpg
   file_or_record: File:KFKU radio station studio (1925).jpg
@@ -70,8 +70,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: d71b9a17b256ce1e6704fb574c0abeba13a92036b1a2c4725a08e889b35e01e4
 image_processing: long-edge-1600-q82
-note: '一张 1925 年的纪实照片：堪萨斯大学电台（KFKU）的直播间，画面记录的是该台广播节目委员会成员。影像出自 1925 年 1 月《The Graduate magazine of the University
-  of Kansas》第 13 页《Listening In on KFKU》一文，记录未署名作者，经维基共享资源开放，公有领域。
+note: '一张 1925 年的纪实照片：堪萨斯大学电台（KFKU）的直播间，画面记录的是该台广播节目委员会成员。影像出自 1925 年 1 月《The Graduate magazine of the University of Kansas》第
+  13 页《Listening In on KFKU》一文，记录未署名作者，经维基共享资源开放，公有领域。
 
 
   画面是室内群像：委员会成员在直播间就位，房间里的话筒与发射设备构成背景——照片出版于校刊文章内，图像与文字互相作证，这是机构影像的标准生产方式。
@@ -83,6 +83,13 @@ note: '一张 1925 年的纪实照片：堪萨斯大学电台（KFKU）的直播
   看这张照片先找房间里的话筒与设备布局，再想这些委员会成员如何决定一个校园电台的声音：早期广播没有调音台，一张桌子、一支话筒就是一个时代的技术形态。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《KFKU radio station studio (1925)》，作者或署名为None listed，年代著录为1925。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: KFKU radio station studio (1925) (None listed, c. 1925) is a photographic print work from transregional contexts,
+  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
+  picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1925，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, KFKU radio station studio (1925) (None listed, 1925) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![KFKU radio station studio (1925)](https://photo20c.chenhua.net/photos/1920s/auto-9eaa0f33-d71b9a17.jpg)
@@ -94,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 二十年代中期美国校园广播正兴：KFKU 是早期大学电台之一，直播间照片多与校刊报道一同发表，是媒体史的原始档案——它记录的不只是房间，还有一个新兴媒介的组织形态与人事结构。
 
 看这张照片先找房间里的话筒与设备布局，再想这些委员会成员如何决定一个校园电台的声音：早期广播没有调音台，一张桌子、一支话筒就是一个时代的技术形态。
+
+## English
+
+KFKU radio station studio (1925) (None listed, c. 1925) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, KFKU radio station studio (1925) (None listed, 1925) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

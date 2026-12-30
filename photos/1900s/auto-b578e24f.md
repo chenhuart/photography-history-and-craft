@@ -37,12 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-09T07:21:22'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: 'Group of milkmen on a street in Manila, Philippines, ca.1900 (CHS-1579) | Group of milkmen on a
-    street in Manila, Philippines, ca.1900 Photograph of a group of milkmen on a street in Manila, Philippines,
-    ca.1900. The milkmen can be seen standing to the far left near a small hut. The men carry the milk in jars and
-    pitchers hanging from wooden rods over their shoulders. The men are all shown barefoot. Thatched dwellings are
-    visible behind them. To the far right, a group of five people can be seen sitting below a crudely constructed
-    awning. Call number : CHS-1579 Filename : CHS-1579 Coverage date'
+  description: 'Group of milkmen on a street in Manila, Philippines, ca.1900 (CHS-1579) | Group of milkmen on a street in
+    Manila, Philippines, ca.1900 Photograph of a group of milkmen on a street in Manila, Philippines, ca.1900. The milkmen
+    can be seen standing to the far left near a small hut. The men carry the milk in jars and pitchers hanging from wooden
+    rods over their shoulders. The men are all shown barefoot. Thatched dwellings are visible behind them. To the far right,
+    a group of five people can be seen sitting below a crudely constructed awning. Call number : CHS-1579 Filename : CHS-1579
+    Coverage date'
   date_original: '1900'
   source_ref: File:Group of milkmen on a street in Manila, Philippines, ca.1900 (CHS-1579).jpg
   file_or_record: File:Group of milkmen on a street in Manila, Philippines, ca.1900 (CHS-1579).jpg
@@ -79,6 +79,14 @@ note: '一张约 1900 年的纪实照片：菲律宾马尼拉街头的一群送�
   源站著录交代了画面：送奶人站在左侧一间小屋附近，用肩上的木杠挑着罐子和水壶装牛奶，人们都赤着脚。马尼拉在世纪之交是西班牙美国交替时期的港口城市，乳制品配送是城市生活的日常环节——挑担送奶的方式在当时的热带城市十分普遍。看这张照片先注意挑担的结构与罐子的数量，再找街道背景——日常劳动的影像往往比仪式更能说明城市的生活节奏。挑担送奶是热带城市在前工业时代的配送方式：陶瓷罐保冷，木杠分担重量，赤脚是劳工的日常。这批照片记录了马尼拉在现代化前夜的市政细节——牛奶供应链的最末一公里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Group of milkmen on a street in Manila》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1900 by the attributed maker, Group of milkmen on a street in Manila belongs to the visual
+  tradition of Southeast Asia and is rendered in photographic print. It can be read as a selected themes image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为东南亚序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Southeast Asia sequence, Group of milkmen on a street in Manila (the attributed maker, 1900) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Group of milkmen on a street in Manila](https://photo20c.chenhua.net/photos/1900s/auto-b578e24f-20b88d7d.jpg)
@@ -86,3 +94,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张约 1900 年的纪实照片：菲律宾马尼拉街头的一群送奶人。记录署名作者不详，来源维基共享资源，公有领域，编号 CHS-1579。
 
 源站著录交代了画面：送奶人站在左侧一间小屋附近，用肩上的木杠挑着罐子和水壶装牛奶，人们都赤着脚。马尼拉在世纪之交是西班牙美国交替时期的港口城市，乳制品配送是城市生活的日常环节——挑担送奶的方式在当时的热带城市十分普遍。看这张照片先注意挑担的结构与罐子的数量，再找街道背景——日常劳动的影像往往比仪式更能说明城市的生活节奏。挑担送奶是热带城市在前工业时代的配送方式：陶瓷罐保冷，木杠分担重量，赤脚是劳工的日常。这批照片记录了马尼拉在现代化前夜的市政细节——牛奶供应链的最末一公里。
+
+## English
+
+Created around 1900 by the attributed maker, Group of milkmen on a street in Manila belongs to the visual tradition of Southeast Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Southeast Asia sequence, Group of milkmen on a street in Manila (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

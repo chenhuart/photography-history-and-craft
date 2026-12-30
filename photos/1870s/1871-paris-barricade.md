@@ -37,12 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-08T21:27:00'
   raw_license: CC0
   credit: Attribué à Braquehais, Auguste Bruno (Dieppe, 18–01–1823 - La Celle-Saint-Cloud, 1875), photographe
-  description: 'La Commune 1871. Barricade rue de Castiglione, 1er arrondissement, Paris. PH20145 | Auteur(s): Attribué
-    à Braquehais, Auguste Bruno (Dieppe, 18–01–1823 - La Celle-Saint-Cloud, 1875), photographe Autres titres : La
-    Commune - Barricade rue Castiglione (Titre inscrit (lettre)), Barricade de la rue St Corentin (Titre inscrit
-    (lettre)) Date de production: En 1871 Type(s) d''objet(s): Photographie, Arts graphiques Dénomination(s): Photographie
-    Matériaux et techniques: Tirage sur papier albuminé Dimensions - Oeuvre: Hauteur : 16 cm Largeur : 21.4 cm Dimensions
-    - Montage ancien: Hauteur : 27.2 cm Large'
+  description: 'La Commune 1871. Barricade rue de Castiglione, 1er arrondissement, Paris. PH20145 | Auteur(s): Attribué à
+    Braquehais, Auguste Bruno (Dieppe, 18–01–1823 - La Celle-Saint-Cloud, 1875), photographe Autres titres : La Commune -
+    Barricade rue Castiglione (Titre inscrit (lettre)), Barricade de la rue St Corentin (Titre inscrit (lettre)) Date de production:
+    En 1871 Type(s) d''objet(s): Photographie, Arts graphiques Dénomination(s): Photographie Matériaux et techniques: Tirage
+    sur papier albuminé Dimensions - Oeuvre: Hauteur : 16 cm Largeur : 21.4 cm Dimensions - Montage ancien: Hauteur : 27.2
+    cm Large'
   date_original: '1871'
   source_ref: File:La Commune 1871. Barricade rue de Castiglione, 1er arrondissement, Paris. PH20145.jpg
   file_or_record: File:La Commune 1871. Barricade rue de Castiglione, 1er arrondissement, Paris. PH20145.jpg
@@ -77,13 +77,20 @@ note: '一张 1871 年的纪实照片：巴黎公社期间的卡斯蒂廖内街�
   PH20145），以 CC0 开放。
 
 
-  源站著录写明：1871 年，街垒位于第一区的卡斯蒂廖内街，另附两个别名——「公社：卡斯蒂廖内街街垒」与「圣科朗坦街街垒」。街垒是用铺路石与家具垒起的临时工事，巴黎公社时期街头最常见的事件痕迹。1871 年 3 月至 5
-  月，巴黎公社在七十余座街垒上与政府对峙，Braquehais 是最早拍摄街垒的摄影家之一——照片里多是石料、木料与街景，没有冲锋，只有筑垒的日常。起义最长的那段时间，其实是等待。
+  源站著录写明：1871 年，街垒位于第一区的卡斯蒂廖内街，另附两个别名——「公社：卡斯蒂廖内街街垒」与「圣科朗坦街街垒」。街垒是用铺路石与家具垒起的临时工事，巴黎公社时期街头最常见的事件痕迹。1871 年 3 月至 5 月，巴黎公社在七十余座街垒上与政府对峙，Braquehais
+  是最早拍摄街垒的摄影家之一——照片里多是石料、木料与街景，没有冲锋，只有筑垒的日常。起义最长的那段时间，其实是等待。
 
 
   看这张照片先找街垒的材料：铺路石、门板、家具的混合堆叠，是读一座城市防御方式的入口；街名留下来了，垒石头的人没有。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《卡斯蒂廖内街的街垒》，作者或署名为Braquehais, Auguste Bruno，年代著录为1871。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1871 and attributed to Braquehais, Auguste Bruno, 卡斯蒂廖内街的街垒 uses photographic print to address
+  selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition
+  and surface with related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1871，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 卡斯蒂廖内街的街垒 (Braquehais, Auguste Bruno, 1871) serves as a photographic print example of
+  selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![卡斯蒂廖内街的街垒](https://photo19c.chenhua.net/photos/1870s/1871-paris-barricade-11e748b4.jpg)
@@ -93,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录写明：1871 年，街垒位于第一区的卡斯蒂廖内街，另附两个别名——「公社：卡斯蒂廖内街街垒」与「圣科朗坦街街垒」。街垒是用铺路石与家具垒起的临时工事，巴黎公社时期街头最常见的事件痕迹。1871 年 3 月至 5 月，巴黎公社在七十余座街垒上与政府对峙，Braquehais 是最早拍摄街垒的摄影家之一——照片里多是石料、木料与街景，没有冲锋，只有筑垒的日常。起义最长的那段时间，其实是等待。
 
 看这张照片先找街垒的材料：铺路石、门板、家具的混合堆叠，是读一座城市防御方式的入口；街名留下来了，垒石头的人没有。
+
+## English
+
+Dated around 1871 and attributed to Braquehais, Auguste Bruno, 卡斯蒂廖内街的街垒 uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, 卡斯蒂廖内街的街垒 (Braquehais, Auguste Bruno, 1871) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

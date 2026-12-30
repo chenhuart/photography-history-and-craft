@@ -48,6 +48,13 @@ event_group_topic: 所羅門·古根漢美術館
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: c83b216c19e21493244c4db428004ff76a9712d657cb19447d56d521e9576505
+description_zh: 本页是一件收录于世界图像序列的摄影文献《所羅門·古根漢美術館 · 影像 2》，作者或署名为Piet Mondrian，年代著录为1994-10-21。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: '所羅門·古根漢美術館 · 影像 2 by Piet Mondrian (c. 1994) is a photography work in the regional visual tradition tradition
+  of the world. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are
+  organised, and how the source record documents the object.'
+why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为1994-10-21，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the the world sequence, 所羅門·古根漢美術館 · 影像 2 (Piet Mondrian, 1994) serves as a photography example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 与「所羅門·古根漢美術館」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -63,3 +70,9 @@ image_sha256: c83b216c19e21493244c4db428004ff76a9712d657cb19447d56d521e9576505
 蒙德里安是风格派运动的代表，把绘画减到直线、直角与原色，称之为「新造型主义」；这幅 1929 年的《构成》正是他成熟期的典型。从文件名推断，照片摄于所罗门·古根汉美术馆——纽约这座以现代艺术收藏立馆的机构，收藏有蒙德里安的重要作品。主题锚「所罗门·古根汉美术馆」记录 1994-10-21 当日的事件，图像则是馆内一件代表藏品的影像记录：美术馆主题与藏品影像，构成「馆」与「藏」的关系。
 
 看这幅图先找那几根黑色的线与几块原色面：蒙德里安把整幅画减到不能再减，1929 年的这幅《构成》就是这场减法最干净的证据。
+
+## English
+
+所羅門·古根漢美術館 · 影像 2 by Piet Mondrian (c. 1994) is a photography work in the regional visual tradition tradition of the world. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the the world sequence, 所羅門·古根漢美術館 · 影像 2 (Piet Mondrian, 1994) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

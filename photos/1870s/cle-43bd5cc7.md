@@ -73,6 +73,16 @@ note: '一张约 1870 年代的照片：「未题名：置于一盒中的一男�
   看这张照片先看「盒」：肖像与发饰在盒中的摆放关系——这类影像的看点不是单张照片，而是照片作为「物」的收藏方式；再看男女肖像的并置：他们是否是同一对人物、何种关系的线索只剩画面本身。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Untitled (Case with portraits of a man and woman and hair ornaments)》，作者或署名为作者不详（源站未著录），年代著录为c.
+  1870s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1870 and attributed to the attributed maker, Untitled (Case with portraits of a man and woman
+  and hair ornaments) uses photographic print to address selected themes imagery in the visual culture of transregional contexts.
+  Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region
+  and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1870s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Untitled (Case with portraits of a man and woman and hair ornaments)
+  (the attributed maker, 1870) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![Untitled (Case with portraits of a man and woman and hair ornaments)](https://photo19c.chenhua.net/photos/1870s/cle-43bd5cc7-01aa45fc.jpg)
@@ -82,3 +92,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 题名描述的是一组静物式的照片内容：一个盒子里放着男女肖像与发饰——这可能是个人纪念册的残件、摄影师的样片盒，或与丧仪、纪念相关的物件组合：把肖像与遗物收进同一盒中，是十九世纪私人纪念的常见做法。作者不详说明其来源脉络已不可考，只以实物形态入藏。当时的照片多为蛋白印相：银褐色调里，肖像的面部与发饰的细部靠影调分层交代。
 
 看这张照片先看「盒」：肖像与发饰在盒中的摆放关系——这类影像的看点不是单张照片，而是照片作为「物」的收藏方式；再看男女肖像的并置：他们是否是同一对人物、何种关系的线索只剩画面本身。
+
+## English
+
+Dated around 1870 and attributed to the attributed maker, Untitled (Case with portraits of a man and woman and hair ornaments) uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Untitled (Case with portraits of a man and woman and hair ornaments) (the attributed maker, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

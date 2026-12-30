@@ -77,6 +77,13 @@ note: '一帧约摄于 1860 年代末的工业题材照片：霍利街磨坊（H
   看这张照片先找烟囱与厂房的体量关系：工业建筑的高度如何改变天际线；再看建筑周边——磨坊从来不只是厂房，它围绕着一整套劳工与运输的生活。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Holy Street Mill》，作者或署名为Francis Bedford，年代著录为late 1860s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Holy Street Mill by Francis Bedford (c. 1860) is a photographic print work in the regional visual tradition
+  tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how
+  space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为late 1860s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Holy Street Mill (Francis Bedford, 1860) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Holy Street Mill](https://photo19c.chenhua.net/photos/1860s/cle-808e6c5f-fd95495b.jpg)
@@ -88,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代的英国，工业建筑既是经济引擎也是视觉新题材：照片开始记录工厂、铁路与矿区——「工业风景」作为一种品类正在形成。贝德福德的多元题材正处在这个转折上。CC0 意味着这张照片可自由下载与再利用。
 
 看这张照片先找烟囱与厂房的体量关系：工业建筑的高度如何改变天际线；再看建筑周边——磨坊从来不只是厂房，它围绕着一整套劳工与运输的生活。
+
+## English
+
+Holy Street Mill by Francis Bedford (c. 1860) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Holy Street Mill (Francis Bedford, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

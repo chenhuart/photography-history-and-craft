@@ -39,8 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T10:13:13'
   raw_license: Public domain
   credit: H. H. Stratton
-  description: Guantanamo Bay - Boxing match, U.S. Naval Station | Photomechanical print (postcard) Divided back
-    | Digital scan of postcard | circa 1910 date QS:P,+1910-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Guantanamo Bay - Boxing match, U.S. Naval Station | Photomechanical print (postcard) Divided back | Digital
+    scan of postcard | circa 1910 date QS:P,+1910-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1910'
   source_ref: File:Guantanamo Bay - Boxing match, U.S. Naval Station.jpg
   file_or_record: File:Guantanamo Bay - Boxing match, U.S. Naval Station.jpg
@@ -74,8 +74,23 @@ image_processing: long-edge-1600-q82
 note: 一张约 1910 年发行的明信片：关塔那摩湾美国海军基地的一场拳击比赛，机械照相印相明信片，分背式。作者为 H.H. 斯特拉顿，来源为维基共享资源，公有领域。关塔那摩湾是古巴东南部的海军基地，1903 年起美国在此获得租地权并建立海军站；这张明信片把基地内的体育活动印成图像，属于当时海军生活记录的常见题材。分背式明信片是二十世纪初的标准形制：正面图像、背面分两栏，左侧写地址、右侧写留言，廉价而普及。这类明信片多为照相石印或影印工艺，画面影调偏硬但细节尚存。看这张明信片先看正面的图像：拳击台的布局与观众围法，那是二十世纪初体育娱乐的日常形态，也是海军基地内部生活的记录；再看背面的分栏线——那是这张卡片的身份标识。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的明信片文献《Guantanamo Bay - Boxing match, U.S. Naval Station》，作者或署名为H. H. Stratton，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Guantanamo Bay - Boxing match, U.S. Naval Station (H. H. Stratton, c. 1910) is a photographic print work from
+  transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为跨地域序列补充一件明信片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Guantanamo Bay - Boxing match, U.S. Naval Station (H. H. Stratton, 1910)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Guantanamo Bay - Boxing match, U.S. Na](https://photo20c.chenhua.net/photos/1910s/auto-68cbc6ac-9ec86979.jpg)
 
 一张约 1910 年发行的明信片：关塔那摩湾美国海军基地的一场拳击比赛，机械照相印相明信片，分背式。作者为 H.H. 斯特拉顿，来源为维基共享资源，公有领域。关塔那摩湾是古巴东南部的海军基地，1903 年起美国在此获得租地权并建立海军站；这张明信片把基地内的体育活动印成图像，属于当时海军生活记录的常见题材。分背式明信片是二十世纪初的标准形制：正面图像、背面分两栏，左侧写地址、右侧写留言，廉价而普及。这类明信片多为照相石印或影印工艺，画面影调偏硬但细节尚存。看这张明信片先看正面的图像：拳击台的布局与观众围法，那是二十世纪初体育娱乐的日常形态，也是海军基地内部生活的记录；再看背面的分栏线——那是这张卡片的身份标识。
+
+## English
+
+Guantanamo Bay - Boxing match, U.S. Naval Station (H. H. Stratton, c. 1910) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Guantanamo Bay - Boxing match, U.S. Naval Station (H. H. Stratton, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

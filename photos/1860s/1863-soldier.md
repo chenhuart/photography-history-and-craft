@@ -78,6 +78,13 @@ note: '一张约 1863 年的美国内战照片：馆藏题名《躺着的士兵�
   看这张照片先找军装与装备：躺姿的内战士兵没有战斗，只有疲惫——战争摄影最动人的往往不是冲锋，而是冲锋之间的间隙。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的官方档案文献《躺着的士兵》，作者或署名为作者不详（源站未著录），年代著录为约 1863。它来自史密森尼 美国艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1863 by the attributed maker, 躺着的士兵 belongs to the visual tradition of North America and is
+  rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition,
+  light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为北美序列补充一件官方档案样本，年代著录为约 1863，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, 躺着的士兵 (the attributed maker, 1863) serves as a photographic print example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![躺着的士兵](https://photo19c.chenhua.net/photos/1860s/1863-soldier-49ec9415.jpg)
@@ -87,3 +94,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1863 年是内战的转折年：葛底斯堡与维克斯堡两役先后结束，战争影像开始进入官方档案——布雷迪工作室的摄影师随军拍摄战场、营地与伤兵，美国内战因此成为史上第一批被系统摄影记录的战争。没有冲锋，没有旗帜，只有一个躺姿；大事件从来不只由将领和日期构成，它最后总要落到一个具体的人身上——这里，连他叫什么都没留下。
 
 看这张照片先找军装与装备：躺姿的内战士兵没有战斗，只有疲惫——战争摄影最动人的往往不是冲锋，而是冲锋之间的间隙。
+
+## English
+
+Created around 1863 by the attributed maker, 躺着的士兵 belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the North America sequence, 躺着的士兵 (the attributed maker, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -68,8 +68,8 @@ note: '一张约 1870 年的摄影影像，题名《Three of Sri Tung Bahadur Fa
   & Shepherd，英国人，1868 年起活跃于印度）；来源为克利夫兰艺术博物馆（馆藏编号 2024.8），CC0 1.0 开放。
 
 
-  源站未提供画面著录，可确认的信息来自题名与工作室背景：鲍恩-谢泼德是 19 世纪下半叶印度最著名的摄影机构，在孟买、加尔各答等地设馆，为宫廷、商人、官员与旅客拍摄肖像与风景，客户名单里有王公显贵。这张照片即属于其人物档案：题中的
-  Sri Tung Bahadur 应为一位有头衔的委托人。
+  源站未提供画面著录，可确认的信息来自题名与工作室背景：鲍恩-谢泼德是 19 世纪下半叶印度最著名的摄影机构，在孟买、加尔各答等地设馆，为宫廷、商人、官员与旅客拍摄肖像与风景，客户名单里有王公显贵。这张照片即属于其人物档案：题中的 Sri Tung
+  Bahadur 应为一位有头衔的委托人。
 
 
   1870 年前后的印度，工作室影棚与宫廷肖像并行，家族合影是重要的社交记录形式。
@@ -78,6 +78,16 @@ note: '一张约 1870 年的摄影影像，题名《Three of Sri Tung Bahadur Fa
   看这张照片先看衣料、首饰与坐姿排位——人物关系与身份多半都写在细节里；再想这家工作室的镜头如何同时服务殖民时代与本地社会。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Three of Sri Tung Bahadur's Favorite Wives and His Youngest Son》，作者或署名为Bourne & Shepherd，年代著录为c.
+  1870。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1870 by Bourne & Shepherd, Three of Sri Tung Bahadur''s Favorite Wives and His Youngest Son
+  belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected
+  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
+  cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1870，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Three of Sri Tung Bahadur's Favorite Wives and His Youngest Son (Bourne
+  & Shepherd, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![Three of Sri Tung Bahadur's Favorite Wives and His Youngest Son](https://photo19c.chenhua.net/photos/1870s/cle-be4c5c6d-313de02e.jpg)
@@ -89,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1870 年前后的印度，工作室影棚与宫廷肖像并行，家族合影是重要的社交记录形式。
 
 看这张照片先看衣料、首饰与坐姿排位——人物关系与身份多半都写在细节里；再想这家工作室的镜头如何同时服务殖民时代与本地社会。
+
+## English
+
+Created around 1870 by Bourne & Shepherd, Three of Sri Tung Bahadur's Favorite Wives and His Youngest Son belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Three of Sri Tung Bahadur's Favorite Wives and His Youngest Son (Bourne & Shepherd, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

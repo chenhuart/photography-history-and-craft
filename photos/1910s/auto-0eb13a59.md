@@ -39,10 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T07:24:50'
   raw_license: No restrictions
   credit: Herbert Ponting
-  description: Midnight sun, over the Ross Sea, Antarctic, December 1910 | Midnight sun, over the Ross Sea, Antarctic,
-    December 1910, photograph album of the Scott expedition to Antarctica, 1910-1913, annotated by T. Griffith Taylor,
-    vintage gelatin-silver print, State Library of New South Wales, search.sl.nsw.gov.au/permalink/f/1cvjue2/ADLIB110339803
-    | State Library of New South Wales Scott's Last Expedition , Volume One, facing page 49 | 1910-12
+  description: Midnight sun, over the Ross Sea, Antarctic, December 1910 | Midnight sun, over the Ross Sea, Antarctic, December
+    1910, photograph album of the Scott expedition to Antarctica, 1910-1913, annotated by T. Griffith Taylor, vintage gelatin-silver
+    print, State Library of New South Wales, search.sl.nsw.gov.au/permalink/f/1cvjue2/ADLIB110339803 | State Library of New
+    South Wales Scott's Last Expedition , Volume One, facing page 49 | 1910-12
   date_original: '1910'
   source_ref: File:Midnight sun, over the Ross Sea, Antarctic, December 1910.jpg
   file_or_record: File:Midnight sun, over the Ross Sea, Antarctic, December 1910.jpg
@@ -76,8 +76,23 @@ image_processing: long-edge-1600-q82
 note: 一张 1910 年 12 月拍摄的纪实照片：南极罗斯海上空的午夜太阳，属于斯科特探险队 1910 至 1913 年南极远征的照片册，由 T. 格里菲思·泰勒注释，为明胶银盐印相，藏于新南威尔士州立图书馆。作者为赫伯特·庞廷，斯科特远征队的官方摄影师，来源为维基共享资源，声明为「无已知版权限制」。庞廷是当时少数携带电影摄影设备进入南极的摄影师之一，他的照片与影像后来被整理出版，成为南极探险史最重要的视觉档案。午夜太阳是南极夏季特有的现象：太阳在地平线附近不落下，天空持续明亮。看这张照片先找地平线与光线的关系——南极的「白天」没有明确的方向感，光从低角度扫过冰面；再看画面中是否有冰缝或雪屋的痕迹，那是远征队营地存在的证据。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于极地图像序列的纪实照片文献《Midnight sun, over the Ross Sea, Antarctic, December 1910》，作者或署名为Herbert Ponting，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Midnight sun, over the Ross Sea, Antarctic, December 1910 (Herbert Ponting, c. 1910) is a photographic print
+  work from transregional contexts, placed within regional visual tradition and centred on the theme of landscape. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为极地序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Midnight sun, over the Ross Sea, Antarctic, December 1910 (Herbert Ponting,
+  1910) serves as a photographic print example of landscape imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Midnight sun, over the Ross Sea, Antar](https://photo20c.chenhua.net/photos/1910s/auto-0eb13a59-20d7356b.jpg)
 
 一张 1910 年 12 月拍摄的纪实照片：南极罗斯海上空的午夜太阳，属于斯科特探险队 1910 至 1913 年南极远征的照片册，由 T. 格里菲思·泰勒注释，为明胶银盐印相，藏于新南威尔士州立图书馆。作者为赫伯特·庞廷，斯科特远征队的官方摄影师，来源为维基共享资源，声明为「无已知版权限制」。庞廷是当时少数携带电影摄影设备进入南极的摄影师之一，他的照片与影像后来被整理出版，成为南极探险史最重要的视觉档案。午夜太阳是南极夏季特有的现象：太阳在地平线附近不落下，天空持续明亮。看这张照片先找地平线与光线的关系——南极的「白天」没有明确的方向感，光从低角度扫过冰面；再看画面中是否有冰缝或雪屋的痕迹，那是远征队营地存在的证据。
+
+## English
+
+Midnight sun, over the Ross Sea, Antarctic, December 1910 (Herbert Ponting, c. 1910) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Midnight sun, over the Ross Sea, Antarctic, December 1910 (Herbert Ponting, 1910) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

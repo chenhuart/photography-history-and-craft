@@ -39,8 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T10:04:22'
   raw_license: Public domain
   credit: N/A studio
-  description: Rufe Davis Radio Rube press photo c.1940 | This was a press photo of actor Rufe Davis. This image
-    was meant for publicity and is believed to be in the public domain. | eBay archive | circa 1940 date QS:P,+1940-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Rufe Davis Radio Rube press photo c.1940 | This was a press photo of actor Rufe Davis. This image was meant
+    for publicity and is believed to be in the public domain. | eBay archive | circa 1940 date QS:P,+1940-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1940'
   source_ref: File:Rufe Davis Radio Rube press photo c.1940.jpg
   file_or_record: File:Rufe Davis Radio Rube press photo c.1940.jpg
@@ -81,6 +81,14 @@ note: '一张约 1940 年的艺人宣传照：美国演员鲁夫·戴维斯（Ru
   看这张照片先看布光与姿态：摄影室棚拍的典型打光、面对镜头的表情——一张 1940 年的明星照，就是一件为电台喇叭时代定制的视觉商品。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Rufe Davis Radio Rube press photo c.1940》，作者或署名为N/A studio，年代著录为1940。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1940 and attributed to N/A studio, Rufe Davis Radio Rube press photo c.1940 uses photographic
+  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1940，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Rufe Davis Radio Rube press photo c.1940 (N/A studio, 1940) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Rufe Davis Radio Rube press photo c.19](https://photo20c.chenhua.net/photos/1940s/auto-16a8c6bf-517e09d9.jpg)
@@ -90,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1940 年前后正是美国广播的黄金年代：电台捧红歌手、乐队与喜剧演员，明星与广播网互相成就，宣传照（publicity photo）因此成为行业标准品——摄影室布光、摆姿，交给电台节目单与报刊刊登，流程与后来的艺人宣传物料一脉相承。这张照片来自 eBay 档案的流转记录，原始摄影室已不可考，属于宣传照体系里来源模糊的一例——明星照的流通史，往往比照片本身更耐看。
 
 看这张照片先看布光与姿态：摄影室棚拍的典型打光、面对镜头的表情——一张 1940 年的明星照，就是一件为电台喇叭时代定制的视觉商品。
+
+## English
+
+Dated around 1940 and attributed to N/A studio, Rufe Davis Radio Rube press photo c.1940 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Rufe Davis Radio Rube press photo c.1940 (N/A studio, 1940) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

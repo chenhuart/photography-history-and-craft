@@ -81,6 +81,14 @@ note: '一张 1878 至 1880 年的蛋白印相照片，题名《The 44th Hill, L
   看这张照片先找远近山脊的层次与道路痕迹，再对照题名的方位——随军照片的编号系统，本身就是一份可视化的行军地图。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《The 44th Hill, Looking Towards Jugdalluck》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1878 by John Burke, The 44th Hill, Looking Towards Jugdalluck belongs to the visual tradition
+  of transregional contexts and is rendered in albumen print. It can be read as a selected themes image within regional visual
+  tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1878–80，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, The 44th Hill, Looking Towards Jugdalluck (John Burke, 1878) serves as
+  a albumen print example of selected themes imagery and a point of comparison with related works from the same region and
+  across regions.
 ---
 
 ![The 44th Hill, Looking Towards Jugdalluck](https://photo19c.chenhua.net/photos/1870s/cle-e8cfdb71-4a1de3e6.jpg)
@@ -94,3 +102,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 其价值在于：行军路线与地形关系被连续的图像记录下来。
 
 看这张照片先找远近山脊的层次与道路痕迹，再对照题名的方位——随军照片的编号系统，本身就是一份可视化的行军地图。
+
+## English
+
+Created around 1878 by John Burke, The 44th Hill, Looking Towards Jugdalluck belongs to the visual tradition of transregional contexts and is rendered in albumen print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, The 44th Hill, Looking Towards Jugdalluck (John Burke, 1878) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -39,10 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T11:41:51'
   raw_license: Public domain
   credit: Photochrom Print Collection
-  description: 'Bernese Alps, from Stanserhorn, Bernese Oberland, Switzerland | Forms part of: Views of Switzerland
-    in the Photochrom print collection.; Print no. "16989".; Title from the Detroit Publishing Co., Catalogue J-foreign
-    section, Detroit, Mich. : Detroit Publishing Company, 1905. | Library of Congress Catalog: http://lccn.loc.gov/2001701118
-    | between 1890 and 1900 date QS:P571,+1500-00-00T00:00:00Z/6,P1319,+1890-00-00T00:00:00Z/9,P1326,+1900-00-00T00:00:00Z/9'
+  description: 'Bernese Alps, from Stanserhorn, Bernese Oberland, Switzerland | Forms part of: Views of Switzerland in the
+    Photochrom print collection.; Print no. "16989".; Title from the Detroit Publishing Co., Catalogue J-foreign section,
+    Detroit, Mich. : Detroit Publishing Company, 1905. | Library of Congress Catalog: http://lccn.loc.gov/2001701118 | between
+    1890 and 1900 date QS:P571,+1500-00-00T00:00:00Z/6,P1319,+1890-00-00T00:00:00Z/9,P1326,+1900-00-00T00:00:00Z/9'
   date_original: '1890'
   source_ref: File:Bernese Alps, from Stanserhorn, Bernese Oberland, Switzerland-LCCN2001701118.jpg
   file_or_record: File:Bernese Alps, from Stanserhorn, Bernese Oberland, Switzerland-LCCN2001701118.jpg
@@ -83,6 +83,15 @@ note: '一幅约 1890 至 1900 年的 Photochrom（石印彩色）印刷品：�
   看这幅印刷品先找色彩的分层：Photochrom 的色由套印网点构成，近看有细密的纹理；再看雪线的高度——1900 年前后的冰川形态与今天不同，山脊的裸露岩石与冰川覆盖都是气候记录。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的彩色印刷文献《Bernese Alps, from Stanserhorn, Bernese Oberland, Switzerland》，作者或署名为Photochrom Print
+  Collection，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1890 and attributed to Photochrom Print Collection, Bernese Alps, from Stanserhorn, Bernese Oberland,
+  Switzerland uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part
+  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件彩色印刷样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Bernese Alps, from Stanserhorn, Bernese Oberland, Switzerland (Photochrom Print Collection,
+  1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Bernese Alps, from Stanserhorn, Bernes](https://photo19c.chenhua.net/photos/1890s/auto-06fb6b4c-e32cb190.jpg)
@@ -92,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Photochrom 是 1890 年代最轰动的彩色印刷工艺：以黑白底片分色制版，套印出接近水彩的风景图，成本远低于手绘彩色石印，一张能卖到几美分。瑞士是 Photochrom 最大的题材库——伯尔尼高地的雪峰、湖泊与牧舍被成批制成明信片与旅行纪念册，供「大旅行」的游客寄回家。此帧的编号与底特律目录说明它经由美国出版系统再版，即一件瑞士风景的「美国商品化」证据。
 
 看这幅印刷品先找色彩的分层：Photochrom 的色由套印网点构成，近看有细密的纹理；再看雪线的高度——1900 年前后的冰川形态与今天不同，山脊的裸露岩石与冰川覆盖都是气候记录。
+
+## English
+
+Dated around 1890 and attributed to Photochrom Print Collection, Bernese Alps, from Stanserhorn, Bernese Oberland, Switzerland uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, Bernese Alps, from Stanserhorn, Bernese Oberland, Switzerland (Photochrom Print Collection, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

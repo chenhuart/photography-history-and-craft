@@ -39,10 +39,9 @@ license_snapshot:
   fetched_at: '2026-11-09T09:29:04'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: First Street of Honmachi Keijo Korea 1930s | First Street of Honmachi in Keijo, Korea 1930s. While
-    Korea was under colonial rule (1910–1945) by the Empire of Japan, the city Seoul was called Keijo. | Researchmap.jp-
-    https://researchmap.jp/sujie , https://i.pinimg.com/originals/b0/61/91/b0619103a61dd51baaacf74492c0ff0b.jpg
-    | 1930s date QS:P,+1930-00-00T00:00:00Z/8
+  description: First Street of Honmachi Keijo Korea 1930s | First Street of Honmachi in Keijo, Korea 1930s. While Korea was
+    under colonial rule (1910–1945) by the Empire of Japan, the city Seoul was called Keijo. | Researchmap.jp- https://researchmap.jp/sujie
+    , https://i.pinimg.com/originals/b0/61/91/b0619103a61dd51baaacf74492c0ff0b.jpg | 1930s date QS:P,+1930-00-00T00:00:00Z/8
   date_original: '1930'
   source_ref: File:First Street of Honmachi Keijo Korea 1930s.png
   file_or_record: File:First Street of Honmachi Keijo Korea 1930s.png
@@ -85,6 +84,14 @@ note: '一张约 1930 年代的朝鲜街景照片：京城（Keijo）本町一�
   本町是京城（今首尔）的商业区，殖民时期的街景照片因此带有双重性——城市的现代化与殖民权力并存；观看时需意识到命名与视角的殖民语境，「Keijo」是当时的日治命名。看这张照片先看招牌文字与建筑风格——殖民街景的语言层次；一张照片里的街道，是城市史中需要谨慎阅读的段落。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《First Street of Honmachi Keijo Korea 1930s》，作者或署名为作者不详（源站未著录），年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: First Street of Honmachi Keijo Korea 1930s (the attributed maker, c. 1930) is a photographic print work from
+  East Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为东亚序列补充一件纪实照片样本，年代著录为1930，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the East Asia sequence, First Street of Honmachi Keijo Korea 1930s (the attributed maker, 1930) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![First Street of Honmachi Keijo Korea 1](https://photo20c.chenhua.net/photos/1930s/auto-af7abfca-ba15d59b.png)
@@ -96,3 +103,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1930–1940 年代的京城处于日本殖民统治下，本町是商业与近代化街区；这批街景照片是殖民城市史的档案，观看时需意识到命名与视角的殖民语境——「Keijo」是当时的日治命名。
 
 本町是京城（今首尔）的商业区，殖民时期的街景照片因此带有双重性——城市的现代化与殖民权力并存；观看时需意识到命名与视角的殖民语境，「Keijo」是当时的日治命名。看这张照片先看招牌文字与建筑风格——殖民街景的语言层次；一张照片里的街道，是城市史中需要谨慎阅读的段落。
+
+## English
+
+First Street of Honmachi Keijo Korea 1930s (the attributed maker, c. 1930) is a photographic print work from East Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the East Asia sequence, First Street of Honmachi Keijo Korea 1930s (the attributed maker, 1930) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

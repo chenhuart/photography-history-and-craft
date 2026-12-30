@@ -39,12 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-09T10:02:36'
   raw_license: Public domain
   credit: Thresher, George P.
-  description: Funeral procession of Vicente Arce, Mission San Juan Capistrano, California, 1900 (CHS-957) | Funeral
-    procession of Vicente Arce, Mission San Juan Capistrano, California, 1900 Photograph of funeral procession of
-    Vicente Arce, Mission San Juan Capistrano, California, 1900. The old Indian, Acu, is tolling the bells of the
-    campanario in the traditional manner in the background. Six pall-bearers carry the flower-covered casket followed
-    by a group of a dozen or more mourners attired principally in European-style dress. The mission is in the background.;
-    1. The leading pall bearer at the right is Li
+  description: Funeral procession of Vicente Arce, Mission San Juan Capistrano, California, 1900 (CHS-957) | Funeral procession
+    of Vicente Arce, Mission San Juan Capistrano, California, 1900 Photograph of funeral procession of Vicente Arce, Mission
+    San Juan Capistrano, California, 1900. The old Indian, Acu, is tolling the bells of the campanario in the traditional
+    manner in the background. Six pall-bearers carry the flower-covered casket followed by a group of a dozen or more mourners
+    attired principally in European-style dress. The mission is in the background.; 1. The leading pall bearer at the right
+    is Li
   date_original: '1900'
   source_ref: File:Funeral procession of Vicente Arce, Mission San Juan Capistrano, California, 1900 (CHS-957).jpg
   file_or_record: File:Funeral procession of Vicente Arce, Mission San Juan Capistrano, California, 1900 (CHS-957).jpg
@@ -75,8 +75,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: e37626db17262a291cce8bd10a26f7788039dfbca76d11062d08dc7fae560f51
 image_processing: long-edge-1600-q82
-note: '一张 1900 年的黑白纪实照片：加利福尼亚州圣胡安卡皮斯特拉诺传教站（Mission San Juan Capistrano）为 Vicente Arce 举行的送葬行列，编号 CHS-957，记录署名 George
-  P. Thresher，公有领域。源站著录写道：背景中一位名叫 Acu 的老人正以传统方式敲响钟楼的钟；六名抬棺人抬着棺木。
+note: '一张 1900 年的黑白纪实照片：加利福尼亚州圣胡安卡皮斯特拉诺传教站（Mission San Juan Capistrano）为 Vicente Arce 举行的送葬行列，编号 CHS-957，记录署名 George P. Thresher，公有领域。源站著录写道：背景中一位名叫
+  Acu 的老人正以传统方式敲响钟楼的钟；六名抬棺人抬着棺木。
 
 
   世纪之交的南加州，西班牙殖民时期的传教站仍是本地社群生活的中心：葬礼在传教站举行、钟声按传统敲响、抬棺行列穿过庭院——这是一套延续了一个多世纪的仪式，宗教与本地习俗在其中难分彼此。Thresher 是加州历史照片的收藏者，这张照片记录了加州原住民社群与殖民遗产并存的葬礼场景：老人在钟楼敲钟，说明仪式仍由社群自己主持。照片经维基共享资源开放，公有领域。
@@ -85,6 +85,16 @@ note: '一张 1900 年的黑白纪实照片：加利福尼亚州圣胡安卡皮�
   看这张照片先找敲钟的老人与抬棺的行列：一场葬礼里的两套传统——教堂的钟与本地的哀荣——同时在进行。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Funeral procession of Vicente Arce, Mission San Juan Capistrano, California, 190》，作者或署名为Thresher,
+  George P，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1900 and attributed to Thresher, George P, Funeral procession of Vicente Arce, Mission San Juan
+  Capistrano, California, 1900 (CHS-957 uses photographic print to address selected themes imagery in the visual culture of
+  North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from
+  the same region and period.
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Funeral procession of Vicente Arce, Mission San Juan Capistrano, California, 190
+  (Thresher, George P, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 ![Funeral procession of Vicente Arce, Mi](https://photo20c.chenhua.net/photos/1900s/auto-69c119ae-e37626db.jpg)
@@ -94,3 +104,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 世纪之交的南加州，西班牙殖民时期的传教站仍是本地社群生活的中心：葬礼在传教站举行、钟声按传统敲响、抬棺行列穿过庭院——这是一套延续了一个多世纪的仪式，宗教与本地习俗在其中难分彼此。Thresher 是加州历史照片的收藏者，这张照片记录了加州原住民社群与殖民遗产并存的葬礼场景：老人在钟楼敲钟，说明仪式仍由社群自己主持。照片经维基共享资源开放，公有领域。
 
 看这张照片先找敲钟的老人与抬棺的行列：一场葬礼里的两套传统——教堂的钟与本地的哀荣——同时在进行。
+
+## English
+
+Dated around 1900 and attributed to Thresher, George P, Funeral procession of Vicente Arce, Mission San Juan Capistrano, California, 1900 (CHS-957 uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the North America sequence, Funeral procession of Vicente Arce, Mission San Juan Capistrano, California, 190 (Thresher, George P, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -73,6 +73,14 @@ note: '一张约 1861 至 1865 年间拍摄的北美纪实照片：一名内战�
   看这张照片先找背景的笔触：绘制的营地与真实的人物并置，这种「假背景、真面孔」正是读这类照片的入口；再看士兵的装备与姿态——军装是身份，姿态是心情。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Civil War soldier with painted bivouac background》，作者或署名为作者不详（源站未著录），年代著录为c. 1861–65。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1861 and attributed to the attributed maker, Civil War soldier with painted bivouac background
+  uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part
+  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1861–65，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Civil War soldier with painted bivouac background (the attributed maker,
+  1861) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Civil War soldier with painted bivouac background](https://photo19c.chenhua.net/photos/1860s/cle-ee829b86-bb5c7cfc.jpg)
@@ -82,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 标题点出了这类照片的关键：绘制背景。1860 年代的美国，营地方圆与随军影棚里，摄影师常用画布背景——帐篷、树木或营地场景——为士兵拍摄肖像；背景是布景，人是真的。内战让摄影第一次大规模进入军营：士兵把照片寄回家，照片把战争变成可保存的私人记忆。这种「棚内战争」的照片与战地实景照片构成互补：一个记录前线，一个记录人。
 
 看这张照片先找背景的笔触：绘制的营地与真实的人物并置，这种「假背景、真面孔」正是读这类照片的入口；再看士兵的装备与姿态——军装是身份，姿态是心情。
+
+## English
+
+Dated around 1861 and attributed to the attributed maker, Civil War soldier with painted bivouac background uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Civil War soldier with painted bivouac background (the attributed maker, 1861) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

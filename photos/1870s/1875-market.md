@@ -77,6 +77,13 @@ note: '一张 1875 年的影像：危地马拉城墙外的集市日。记录出�
   看这张照片先找摊位的分布：沿墙的线性排列还是围合的广场格局；再看人——挑东西的、站着说话的，集市照片的价值就藏在这些不动声色的姿态里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中南美图像序列的纸品实物文献《城墙外的集市日》，作者或署名为作者不详（源站未著录），年代著录为1875。它来自史密森尼 美国艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1875 by the attributed maker, 城墙外的集市日 belongs to the visual tradition of transregional contexts
+  and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin
+  with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为中南美序列补充一件纸品实物样本，年代著录为1875，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, 城墙外的集市日 (the attributed maker, 1875) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![城墙外的集市日](https://photo19c.chenhua.net/photos/1870s/1875-market-ccd9e2c6.jpg)
@@ -86,3 +93,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录只给出题名，画面细节待核。1870 年代的中美洲，集市仍是地方社会最重要的公共场合：摊子沿墙摆开，货物、讨价还价与闲聊构成日常节奏；这类照片在 1870 年代并不常见，多数风土影像拍的是名胜与事件，普通集市被留下，说明拍摄者关注的是日常本身。这张照片的价值正在「无事件」——它记录的不是节日或暴动，而是普通的一天。把这种画面和战争、登月放在同一条轴上，人间的样子才算完整：绝大多数日子，本来就没有标题。
 
 看这张照片先找摊位的分布：沿墙的线性排列还是围合的广场格局；再看人——挑东西的、站着说话的，集市照片的价值就藏在这些不动声色的姿态里。
+
+## English
+
+Created around 1875 by the attributed maker, 城墙外的集市日 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, 城墙外的集市日 (the attributed maker, 1875) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

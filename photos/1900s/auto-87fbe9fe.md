@@ -37,12 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-09T10:07:20'
   raw_license: Public domain
   credit: Arnold Genthe
-  description: 'San Francisco Earthquake | Looking Down Sacramento St., 1906. [verso:] "San Francisco: April 18,
-    1906." From As I Remember by Arnold Genthe: This photograph shows "the results of the earth quake, the beginning
-    of the fire and the attitude of the people." It was taken the morning of the first day of the fire. Shows Sacramento
-    St. at Miles Place (now Miller Place) near Powell St. "Of the pictures I had made during the fire, there are
-    several, I believe, that will be of lasting interest. There is particularly the one scene that I recorded the
-    morning of the first day of the fire [along Sacramento'
+  description: 'San Francisco Earthquake | Looking Down Sacramento St., 1906. [verso:] "San Francisco: April 18, 1906." From
+    As I Remember by Arnold Genthe: This photograph shows "the results of the earth quake, the beginning of the fire and the
+    attitude of the people." It was taken the morning of the first day of the fire. Shows Sacramento St. at Miles Place (now
+    Miller Place) near Powell St. "Of the pictures I had made during the fire, there are several, I believe, that will be
+    of lasting interest. There is particularly the one scene that I recorded the morning of the first day of the fire [along
+    Sacramento'
   date_original: '1906'
   source_ref: File:San Francisco Earthquake.jpg
   file_or_record: File:San Francisco Earthquake.jpg
@@ -86,6 +86,13 @@ note: '一张 1906 年的纪实照片：旧金山地震灾后的 SACRAMENTO 街�
   看这张照片先找街道上的行人与远处的烟光，再想根特的自述——照片里最动人的不是灾难，而是灾难中照常行走的人。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《San Francisco Earthquake》，作者或署名为Arnold Genthe，年代著录为1906。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1906 by Arnold Genthe, San Francisco Earthquake belongs to the visual tradition of North America
+  and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin
+  with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1906，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, San Francisco Earthquake (Arnold Genthe, 1906) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![San Francisco Earthquake](https://photo20c.chenhua.net/photos/1900s/auto-87fbe9fe-c7f54b3b.jpg)
@@ -97,3 +104,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 根特的旧金山灾变照片后来广泛出版，成为灾难摄影史的里程碑。公有领域意味着可自由研究。
 
 看这张照片先找街道上的行人与远处的烟光，再想根特的自述——照片里最动人的不是灾难，而是灾难中照常行走的人。
+
+## English
+
+Created around 1906 by Arnold Genthe, San Francisco Earthquake belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the North America sequence, San Francisco Earthquake (Arnold Genthe, 1906) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

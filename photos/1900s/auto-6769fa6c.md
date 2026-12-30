@@ -37,12 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-09T09:37:42'
   raw_license: CC0
   credit: Rijksmuseum
-  description: 'Ingang van Hotel des Indes in Batavia, RP-F-F01149-FZ | Identificatie Titel(s): Ingang van Hotel
-    des Indes in Batavia Objecttype: foto albumblad Objectnummer: RP-F-F01149-FZ Omschrijving: Onderdeel van Reisalbum
-    met foto''s van bedrijvigheid en bezienswaardigheden op Sumatra en Java en van de reis naar en van Nederlands-Indië.
-    Vervaardiging Vervaardiger: fotograaf: anoniem Plaats vervaardiging: Batavia Datering: ca. 1900 - ca. 1920 Fysieke
-    kenmerken: ontwikkelgelatinezilverdruk Materiaal: papier fotopapier Techniek: ontwikkelgelatinezilverdruk Afmetingen:
-    foto: h 83 mm × b 136 mm Onderwerp Wat:'
+  description: 'Ingang van Hotel des Indes in Batavia, RP-F-F01149-FZ | Identificatie Titel(s): Ingang van Hotel des Indes
+    in Batavia Objecttype: foto albumblad Objectnummer: RP-F-F01149-FZ Omschrijving: Onderdeel van Reisalbum met foto''s van
+    bedrijvigheid en bezienswaardigheden op Sumatra en Java en van de reis naar en van Nederlands-Indië. Vervaardiging Vervaardiger:
+    fotograaf: anoniem Plaats vervaardiging: Batavia Datering: ca. 1900 - ca. 1920 Fysieke kenmerken: ontwikkelgelatinezilverdruk
+    Materiaal: papier fotopapier Techniek: ontwikkelgelatinezilverdruk Afmetingen: foto: h 83 mm × b 136 mm Onderwerp Wat:'
   date_original: '1900'
   source_ref: File:Ingang van Hotel des Indes in Batavia, RP-F-F01149-FZ.jpg
   file_or_record: File:Ingang van Hotel des Indes in Batavia, RP-F-F01149-FZ.jpg
@@ -75,17 +74,24 @@ image_original_sha256: 0f4e29523bd2d5371d34418441512cc04ab816c3585109717df4794a7
 image_processing: long-edge-1600-q82
 title_original: Ingang van Hotel des Indes in Batavia,
 title_note: 按源站描述补全题名
-note: '一张约 1900 年的黑白纪实照片：荷属东印度（今印度尼西亚）巴达维亚（Batavia，今雅加达）印度酒店（Hotel des Indes）的入口，编号 RP-F-F01149-FZ，作者不详（源站著录「fotograaf:
-  anoniem」），出自阿姆斯特丹国家图书馆收藏，CC0 开放。源站著录写明：这张照片属于一本旅行相册，收录苏门答腊与爪哇的活动与名胜，以及往返荷属东印度的行程。
+note: '一张约 1900 年的黑白纪实照片：荷属东印度（今印度尼西亚）巴达维亚（Batavia，今雅加达）印度酒店（Hotel des Indes）的入口，编号 RP-F-F01149-FZ，作者不详（源站著录「fotograaf: anoniem」），出自阿姆斯特丹国家图书馆收藏，CC0
+  开放。源站著录写明：这张照片属于一本旅行相册，收录苏门答腊与爪哇的活动与名胜，以及往返荷属东印度的行程。
 
 
-  巴达维亚的印度酒店是世纪之交荷属东印度最重要的欧洲风格酒店之一，接待往来爪哇的商人、官员与旅行者；酒店入口是殖民城市迎宾的第一景。这本旅行相册的收藏脉络提示了它的来源——一位荷兰旅行者的东印度之行记录。照片经维基共享资源开放，CC0
-  许可。
+  巴达维亚的印度酒店是世纪之交荷属东印度最重要的欧洲风格酒店之一，接待往来爪哇的商人、官员与旅行者；酒店入口是殖民城市迎宾的第一景。这本旅行相册的收藏脉络提示了它的来源——一位荷兰旅行者的东印度之行记录。照片经维基共享资源开放，CC0 许可。
 
 
   看这张照片先找入口的门廊与招牌：殖民城市的酒店门面，就是它接待谁、如何接待的全部声明。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Ingang van Hotel des Indes in Batavia, RP-F-F01149-FZ》，作者或署名为Rijksmuseum，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1900 by Rijksmuseum, Ingang van Hotel des Indes in Batavia, RP-F-F01149-FZ belongs to the
+  visual tradition of Southeast Asia and is rendered in photographic print. It can be read as a selected themes image within
+  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为东南亚序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Southeast Asia sequence, Ingang van Hotel des Indes in Batavia, RP-F-F01149-FZ (Rijksmuseum, 1900) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Ingang van Hotel des Indes in Batavia, RP-F-F01149-FZ](https://photo20c.chenhua.net/photos/1900s/auto-6769fa6c-0f4e2952.jpg)
@@ -95,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 巴达维亚的印度酒店是世纪之交荷属东印度最重要的欧洲风格酒店之一，接待往来爪哇的商人、官员与旅行者；酒店入口是殖民城市迎宾的第一景。这本旅行相册的收藏脉络提示了它的来源——一位荷兰旅行者的东印度之行记录。照片经维基共享资源开放，CC0 许可。
 
 看这张照片先找入口的门廊与招牌：殖民城市的酒店门面，就是它接待谁、如何接待的全部声明。
+
+## English
+
+Created around 1900 by Rijksmuseum, Ingang van Hotel des Indes in Batavia, RP-F-F01149-FZ belongs to the visual tradition of Southeast Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Southeast Asia sequence, Ingang van Hotel des Indes in Batavia, RP-F-F01149-FZ (Rijksmuseum, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

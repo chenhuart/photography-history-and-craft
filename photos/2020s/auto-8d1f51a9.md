@@ -37,12 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-08T22:00:00'
   raw_license: Public domain
   credit: NASA's James Webb Space Telescope. Image processing by Judy Schmidt.
-  description: Jupiter Showcases Auroras, Hazes (NIRCam Closeup) | Jupiter dominates the black background of space.
-    The image is a composite, and shows Jupiter in enhanced color, featuring the planet’s turbulent Great Red Spot,
-    which appears white here. The planet is striated with swirling horizontal stripes of neon turquoise, periwinkle,
-    light pink, and cream. The stripes interact and mix at their edges like cream in coffee. Along both of the poles,
-    the planet glows in turquoise. Bright orange auroras glow just above the planet’s surface at both poles. “We
-    hadn’t really expected it to be this good, to be ho
+  description: Jupiter Showcases Auroras, Hazes (NIRCam Closeup) | Jupiter dominates the black background of space. The image
+    is a composite, and shows Jupiter in enhanced color, featuring the planet’s turbulent Great Red Spot, which appears white
+    here. The planet is striated with swirling horizontal stripes of neon turquoise, periwinkle, light pink, and cream. The
+    stripes interact and mix at their edges like cream in coffee. Along both of the poles, the planet glows in turquoise.
+    Bright orange auroras glow just above the planet’s surface at both poles. “We hadn’t really expected it to be this good,
+    to be ho
   date_original: '2022'
   source_ref: File:Jupiter Showcases Auroras, Hazes (NIRCam Closeup).jpg
   file_or_record: File:Jupiter Showcases Auroras, Hazes (NIRCam Closeup).jpg
@@ -85,6 +85,14 @@ note: '一帧 2022 年的影像：韦布空间望远镜近红外相机拍摄的�
   看这帧影像先找条带的边缘：条带交汇处像奶油被搅动——木星的「天气」，在红外里是温度地图。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Jupiter Showcases Auroras, Hazes (NIRCam Closeup)》，作者或署名为NASA，年代著录为2022。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Jupiter Showcases Auroras, Hazes (NIRCam Closeup) by NASA (c. 2022) is a photographic print work in the regional
+  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
+  is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2022，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Jupiter Showcases Auroras, Hazes (NIRCam Closeup) (NASA, 2022) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Jupiter Showcases Auroras, Hazes (NIRCam Closeup)](https://photo21c.chenhua.net/photos/2020s/auto-8d1f51a9-976e449a.jpg)
@@ -96,3 +104,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 增强色不是随意上色：每个波段对应一种颜色，条带的温度差异被映射成色相差异，观众看到的「色彩」实际上是高度与成分的编码。
 
 看这帧影像先找条带的边缘：条带交汇处像奶油被搅动——木星的「天气」，在红外里是温度地图。
+
+## English
+
+Jupiter Showcases Auroras, Hazes (NIRCam Closeup) by NASA (c. 2022) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Jupiter Showcases Auroras, Hazes (NIRCam Closeup) (NASA, 2022) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

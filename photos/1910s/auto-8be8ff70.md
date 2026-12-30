@@ -39,11 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T07:25:05'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: 'Amundsen''s expedition at the South Pole - LOC 3b17882u | [Discovery and explorations of the South
-    Pole by Capt. Roald Amundsen and crew, 1910-11]: An Antarctic summit. | This image is available from the United
-    States Library of Congress ''s Prints and Photographs division under the digital ID cph.3b17882 . This tag does
-    not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing
-    . | 1912-05-23'
+  description: 'Amundsen''s expedition at the South Pole - LOC 3b17882u | [Discovery and explorations of the South Pole by
+    Capt. Roald Amundsen and crew, 1910-11]: An Antarctic summit. | This image is available from the United States Library
+    of Congress ''s Prints and Photographs division under the digital ID cph.3b17882 . This tag does not indicate the copyright
+    status of the attached work. A normal copyright tag is still required. See Commons:Licensing . | 1912-05-23'
   date_original: '1912'
   source_ref: File:Amundsen's expedition at the South Pole - LOC 3b17882u.jpg
   file_or_record: File:Amundsen's expedition at the South Pole - LOC 3b17882u.jpg
@@ -83,6 +82,14 @@ note: '一张约 1911 至 1912 年的纪实照片：阿蒙森南极探险队在�
   来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先找地平线与人物在雪原上的比例：极地摄影的构图往往把人放得极小——这不是技法选择，而是环境本身给出的尺度真相；注意犬队与拖橇的连接方式，那是极地行走的全部技术。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于极地图像序列的纪实照片文献《Amundsen's expedition at the South Pole》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Amundsen''s expedition at the South Pole by the attributed maker (c. 1912) is a photographic print work in
+  the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how
+  the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为极地序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Amundsen's expedition at the South Pole (the attributed maker, 1912)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Amundsen's expedition at the South Pol](https://photo20c.chenhua.net/photos/1910s/auto-8be8ff70-5e1e7ded.jpg)
@@ -92,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 阿蒙森探险队 1910 年离家、1911 年抵达南极点，是人类首次到达南极的记录保持者；其影像由随队人员与后续考察渠道留存，部分进入美国国会图书馆收藏。这批照片记录了极地探险中人与雪橇犬、帐篷与补给拖橇的日常关系——南极点不是终点线，而是一片需要反复补给与行走的荒原高点。
 
 来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先找地平线与人物在雪原上的比例：极地摄影的构图往往把人放得极小——这不是技法选择，而是环境本身给出的尺度真相；注意犬队与拖橇的连接方式，那是极地行走的全部技术。
+
+## English
+
+Amundsen's expedition at the South Pole by the attributed maker (c. 1912) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Amundsen's expedition at the South Pole (the attributed maker, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

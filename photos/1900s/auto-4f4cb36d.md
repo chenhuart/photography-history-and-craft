@@ -38,13 +38,13 @@ classification: heuristic（按检索词与题名推断，可校正）；provena
 license_snapshot:
   fetched_at: '2026-11-09T07:26:58'
   raw_license: Public domain
-  credit: Book edited and compiled by Alfred D. Bowen. Photo is not explicitly credited, but the initials or a monogram
-    at lower r
-  description: Port Blakeley - Hall Brothers' Shipyard - 1900 | "Hall Brothers' Shipyard, Port Blakeley" from brochure
-    Seattle and the Orient (1900). "Port Blakeley" on Bainbridge Island, Washington is now spelled as "Port Blakely".
-    | p. 62 of Seattle and the Orient (more properly, Seattle …and the… Orient ), a 1900 "souvenir" pamphlet edited
-    and compiled by Alfred D. Bowen and published by The Times Printing Company (that is, the Seattle Times ). Scanned
-    at 300 dpi; images cleaned up using Picture Publisher's "remove pattern" feature. | 1900
+  credit: Book edited and compiled by Alfred D. Bowen. Photo is not explicitly credited, but the initials or a monogram at
+    lower r
+  description: Port Blakeley - Hall Brothers' Shipyard - 1900 | "Hall Brothers' Shipyard, Port Blakeley" from brochure Seattle
+    and the Orient (1900). "Port Blakeley" on Bainbridge Island, Washington is now spelled as "Port Blakely". | p. 62 of Seattle
+    and the Orient (more properly, Seattle …and the… Orient ), a 1900 "souvenir" pamphlet edited and compiled by Alfred D.
+    Bowen and published by The Times Printing Company (that is, the Seattle Times ). Scanned at 300 dpi; images cleaned up
+    using Picture Publisher's "remove pattern" feature. | 1900
   date_original: '1900'
   source_ref: File:Port Blakeley - Hall Brothers' Shipyard - 1900.jpg
   file_or_record: File:Port Blakeley - Hall Brothers' Shipyard - 1900.jpg
@@ -75,8 +75,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: e7bcc8f9093454d421a9ec0e0b463bb65114ee702e5f4cb1d11f91e7ff526670
 image_processing: long-edge-1600-q82
-note: '一张 1900 年的黑白纪实照片：华盛顿州布莱克利港（Port Blakeley）的霍尔兄弟造船厂，作者不详，出自 1900 年纪念册《西雅图与东方》（Seattle and the Orient）。记录按 Alfred
-  D. Bowen 编辑的版本著录，照片未明确署名，公有领域。源站著录注明：布莱克利港位于华盛顿州班布里奇岛，今拼作 Port Blakely；照片刊于该册第 62 页。
+note: '一张 1900 年的黑白纪实照片：华盛顿州布莱克利港（Port Blakeley）的霍尔兄弟造船厂，作者不详，出自 1900 年纪念册《西雅图与东方》（Seattle and the Orient）。记录按 Alfred D. Bowen
+  编辑的版本著录，照片未明确署名，公有领域。源站著录注明：布莱克利港位于华盛顿州班布里奇岛，今拼作 Port Blakely；照片刊于该册第 62 页。
 
 
   霍尔兄弟船厂是普吉特海湾木材与航运时代的代表——世纪之交，西雅图周边以道格拉斯冷杉为材料，向远东与沿海各港输出木帆船，布莱克利港的船台因此是当时西海岸木材工业的窗口。这本纪念册是 1900 年西雅图工商界的自我展示，造船厂与报纸、港口并列为城市实力的证据。照片经维基共享资源开放，公有领域。
@@ -85,6 +85,15 @@ note: '一张 1900 年的黑白纪实照片：华盛顿州布莱克利港（Port
   看这张照片先找船台与岸线：一家造船厂的空间布局，就是它接单能力的平面图。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Port Blakeley - Hall Brothers' Shipyard - 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Port Blakeley - Hall Brothers' Shipyard - 1900 (the attributed maker, c. 1900) is a photographic print work
+  from transregional contexts, placed within regional visual tradition and centred on the theme of landscape. Look first at
+  the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Port Blakeley - Hall Brothers' Shipyard - 1900 (the attributed maker,
+  1900) serves as a photographic print example of landscape imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Port Blakeley - Hall Brothers' Shipyar](https://photo20c.chenhua.net/photos/1900s/auto-4f4cb36d-e7bcc8f9.jpg)
@@ -94,3 +103,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 霍尔兄弟船厂是普吉特海湾木材与航运时代的代表——世纪之交，西雅图周边以道格拉斯冷杉为材料，向远东与沿海各港输出木帆船，布莱克利港的船台因此是当时西海岸木材工业的窗口。这本纪念册是 1900 年西雅图工商界的自我展示，造船厂与报纸、港口并列为城市实力的证据。照片经维基共享资源开放，公有领域。
 
 看这张照片先找船台与岸线：一家造船厂的空间布局，就是它接单能力的平面图。
+
+## English
+
+Port Blakeley - Hall Brothers' Shipyard - 1900 (the attributed maker, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Port Blakeley - Hall Brothers' Shipyard - 1900 (the attributed maker, 1900) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

@@ -37,9 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T12:22:00'
   raw_license: Public domain
   credit: Anonymous Unknown author
-  description: 'The Delhi Darbar Thrones of 1911 | The Delhi Darbar Thrones of 1911 | Historical record of the Imperical
-    visit to India 1911 by John Murray Pub. Publication date: 1914 https://archive.org/details/dli.venugopal.747/
-    | 1914'
+  description: 'The Delhi Darbar Thrones of 1911 | The Delhi Darbar Thrones of 1911 | Historical record of the Imperical visit
+    to India 1911 by John Murray Pub. Publication date: 1914 https://archive.org/details/dli.venugopal.747/ | 1914'
   date_original: '1914'
   source_ref: File:The Delhi Darbar Thrones of 1911.jpg
   file_or_record: File:The Delhi Darbar Thrones of 1911.jpg
@@ -79,6 +78,13 @@ note: '一张约 1914 年的纪实照片：1911 年德里帝王典礼所用的�
   来源为 Internet Archive 数字扫描，公有领域，可自由使用。看这张照片先读装饰语言：宝座上的纹章、兽类与东方图案的混搭，正是英帝国把本土符号收编进自我叙事的方式——一件家具，就是一份帝国声明；留意它的体量与朝向，都服从于『被看见』这个唯一功能。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《The Delhi Darbar Thrones of 1911》，作者或署名为作者不详（源站未著录），年代著录为1914。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1914 by the attributed maker, The Delhi Darbar Thrones of 1911 belongs to the visual tradition
+  of South Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1914，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, The Delhi Darbar Thrones of 1911 (the attributed maker, 1914) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![The Delhi Darbar Thrones of 1911](https://photo20c.chenhua.net/photos/1910s/auto-749dd0a4-ca1be545.jpg)
@@ -88,3 +94,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1911 年 12 月的德里典礼上，乔治五世在特设的露天宝座上宣示对印度的统治，同时宣布迁都之事；典礼结束后，这些为场合专门制作的宝座作为仪式遗存被保留下来，成为英帝国统治记忆的物质注脚。这张照片记录的正是典礼宝座的实物——镀金、织物与纹饰堆叠出的权力道具，比典礼本身更沉默，也更持久：人群散去，物件留下。
 
 来源为 Internet Archive 数字扫描，公有领域，可自由使用。看这张照片先读装饰语言：宝座上的纹章、兽类与东方图案的混搭，正是英帝国把本土符号收编进自我叙事的方式——一件家具，就是一份帝国声明；留意它的体量与朝向，都服从于『被看见』这个唯一功能。
+
+## English
+
+Created around 1914 by the attributed maker, The Delhi Darbar Thrones of 1911 belongs to the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the South Asia sequence, The Delhi Darbar Thrones of 1911 (the attributed maker, 1914) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

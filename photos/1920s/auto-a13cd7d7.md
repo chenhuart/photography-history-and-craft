@@ -82,6 +82,13 @@ note: '一张 1921 年的影像：撒马尔罕的沙-伊-津达（Shah-i-Zinda�
   看这张影像先看蓝色瓷砖穹顶与拱券的几何秩序——那是帖木儿王朝以来中亚建筑的招牌语言，颜料与光影的配方至今仍是研究课题；照片里的建筑，比文字里的更沉默，也更完整。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中亚图像序列的纪实照片文献《Petrov-Vodkin. Shah-i-Zinda》，作者或署名为Kuzma Petrov-Vodkin，年代著录为1921。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Petrov-Vodkin. Shah-i-Zinda by Kuzma Petrov-Vodkin (c. 1921) is a photographic print work in the regional
+  visual tradition tradition of Central Asia. The image opens a selected themes theme: consider how the main subject is framed,
+  how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为中亚序列补充一件纪实照片样本，年代著录为1921，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Central Asia sequence, Petrov-Vodkin. Shah-i-Zinda (Kuzma Petrov-Vodkin, 1921) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Petrov-Vodkin. Shah-i-Zinda](https://photo20c.chenhua.net/photos/1920s/auto-a13cd7d7-73aabe97.jpg)
@@ -93,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1921 年正值苏俄早期，中亚的伊斯兰建筑群对俄国艺术家而言是「东方」的现成题材；这类影像也因此常出现在画家的文献集里，成为研究其行旅与创作的旁证。
 
 看这张影像先看蓝色瓷砖穹顶与拱券的几何秩序——那是帖木儿王朝以来中亚建筑的招牌语言，颜料与光影的配方至今仍是研究课题；照片里的建筑，比文字里的更沉默，也更完整。
+
+## English
+
+Petrov-Vodkin. Shah-i-Zinda by Kuzma Petrov-Vodkin (c. 1921) is a photographic print work in the regional visual tradition tradition of Central Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Central Asia sequence, Petrov-Vodkin. Shah-i-Zinda (Kuzma Petrov-Vodkin, 1921) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

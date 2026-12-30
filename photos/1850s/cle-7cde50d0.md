@@ -74,6 +74,15 @@ note: '一张 1850 年的照片：题名「阿布辛贝哈索尔岩凿神庙南�
   看这张照片先找砂岩的风化面：岩凿神庙的雕刻是「减法」艺术，减了千年——你能读出减痕，就读懂了时间。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel》，作者或署名为Maxime Du Camp，年代著录为1850。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1850 and attributed to Maxime Du Camp, Southern Portion of the Rock-cut Temple of Hathor, Abu
+  Simbel uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read
+  it as part of regional visual tradition, comparing its composition and surface with related works from the same region and
+  period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1850，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel (Maxime
+  Du Camp, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel](https://photo19c.chenhua.net/photos/1850s/cle-7cde50d0-9c20214c.jpg)
@@ -83,3 +92,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 迪康是摄影史上绕不开的名字：1850 年他与画家弗拉芒尼赴埃及、努比亚旅行，用火棉胶湿版拍摄数百帧，编成《埃及、努比亚与巴勒斯坦》——公认最早的摄影图集之一，比本批多数藏品都早。阿布辛贝的哈索尔神庙在 19 世纪中叶仍半埋于沙中，岩凿立面的色彩依稀可辨；文人的镜头带着浪漫主义，但底片的诚实超过了修辞。这批影像也是研究神庙保存状态的早期基线。
 
 看这张照片先找砂岩的风化面：岩凿神庙的雕刻是「减法」艺术，减了千年——你能读出减痕，就读懂了时间。
+
+## English
+
+Dated around 1850 and attributed to Maxime Du Camp, Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel (Maxime Du Camp, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

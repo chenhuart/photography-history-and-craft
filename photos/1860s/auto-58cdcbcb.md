@@ -38,9 +38,9 @@ license_snapshot:
   raw_license: Public domain
   credit: Anonymous Cajamarca (1860 - 1900)
   description: Indigenous Wedding / The Funeral / The Honeymoon / Corpus Christi Procession title QS:P1476,en:"Indigenous
-    Wedding / The Funeral / The Honeymoon / Corpus Christi Procession" label QS:Len,"Indigenous Wedding / The Funeral
-    / The Honeymoon / Corpus Christi Procession" | JAFDtHUo9_v1JQ at Google Cultural Institute maximum zoom level
-    | circa 1860 date QS:P571,+1860-00-00T00:00:00Z/9,P1480,Q5727902
+    Wedding / The Funeral / The Honeymoon / Corpus Christi Procession" label QS:Len,"Indigenous Wedding / The Funeral / The
+    Honeymoon / Corpus Christi Procession" | JAFDtHUo9_v1JQ at Google Cultural Institute maximum zoom level | circa 1860 date
+    QS:P571,+1860-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1860'
   source_ref: File:Corpus Christi Procession - Google Art Project.jpg
   file_or_record: File:Corpus Christi Procession - Google Art Project.jpg
@@ -71,8 +71,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: ac3a4f05cc45df682dc859a8ec43ec092ef5208dd2334ad53c5a9a0828d9c979
 image_processing: long-edge-1600-q82
-note: '一帧约 1860 年的纪实影像：《圣体升天游行》（Corpus Christi Procession），出自《原住民婚礼／葬礼／蜜月／圣体游行》一组题名。记录署名佚名，源站著录关联卡哈马卡（Cajamarca）摄影师群体（约
-  1860–1900 年），经维基共享资源开放，公有领域，图像由谷歌文化艺术项目（Google Art Project）扫描而来。
+note: '一帧约 1860 年的纪实影像：《圣体升天游行》（Corpus Christi Procession），出自《原住民婚礼／葬礼／蜜月／圣体游行》一组题名。记录署名佚名，源站著录关联卡哈马卡（Cajamarca）摄影师群体（约 1860–1900
+  年），经维基共享资源开放，公有领域，图像由谷歌文化艺术项目（Google Art Project）扫描而来。
 
   圣体降福与 Corpus Christi 游行是天主教最重要的公共节日之一：圣体柜被迎出教堂，教众沿街道列队随行。源站以谷歌艺术项目最大缩放级别数字化此件，题名中的婚礼、葬礼与蜜月提示它原属一组记录秘鲁北部生活的照片——游行只是其中一幕，而非孤立场景。
 
@@ -81,6 +81,14 @@ note: '一帧约 1860 年的纪实影像：《圣体升天游行》（Corpus Chr
   补充：画面为圣体升天游行的队列，人物与街道构成场景；观看时先找队列的走向，再看人物排布。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Corpus Christi Procession - Google Art》，作者或署名为作者不详（源站未著录），年代著录为1860。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Corpus Christi Procession - Google Art by the attributed maker (c. 1860) is a photographic print work in
+  the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how
+  the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1860，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Corpus Christi Procession - Google Art (the attributed maker, 1860) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Corpus Christi Procession - Google Art](https://photo19c.chenhua.net/photos/1860s/auto-58cdcbcb-ac3a4f05.jpg)
@@ -91,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这张照片先找队伍的方向与圣体的位置，再看街道两侧的人群：宗教仪式如何把一城人引上同一条路，是这帧影像的记录重点。
 补充：画面为圣体升天游行的队列，人物与街道构成场景；观看时先找队列的走向，再看人物排布。
+
+## English
+
+Corpus Christi Procession - Google Art by the attributed maker (c. 1860) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Corpus Christi Procession - Google Art (the attributed maker, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-11T21:40:14'
   raw_license: CC BY-SA 4.0
   credit: Private correspondence / Facebook message permission sent to Martin Ley
-  description: A close-up photograph of a vintage green phosphor computer monitor running the sound-sampling software
-    for the 1984 Greengate DS:3 system. The screen shows a low-resolution dot-matrix audio waveform l
+  description: A close-up photograph of a vintage green phosphor computer monitor running the sound-sampling software for
+    the 1984 Greengate DS:3 system. The screen shows a low-resolution dot-matrix audio waveform l
   date_original: '2026-10-15'
   source_ref: File:Greengate DS3 Apple II software audio waveform display.jpg
   file_or_record: File:Greengate DS3 Apple II software audio waveform display.jpg
@@ -60,8 +60,7 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Greengate_DS3_Apple_II_software_audio_waveform_display.jpg/1920px-Greengate_DS3_Apple_II_software_audio_waveform_display.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/78/Greengate_DS3_Apple_II_software_audio_waveform_display.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: '一张 2026 年 10 月 15 日上传的照片：绿色荧光屏上跑着音频采样软件的波形界面，Sébastien Pourcel 摄，CC BY-SA 4.0 授权；源站题名即「Greengate DS3 Apple
-  II 软件音频波形显示」。
+note: '一张 2026 年 10 月 15 日上传的照片：绿色荧光屏上跑着音频采样软件的波形界面，Sébastien Pourcel 摄，CC BY-SA 4.0 授权；源站题名即「Greengate DS3 Apple II 软件音频波形显示」。
 
   原注的读法是「预设解决重复劳动」：参数设定与输出预览的老派组合——预设解决的就是这种重复劳动。早期编辑机器把参数与流程固化成预设，今天的导出预设同理：把重复的调整存下来，下次一键调用。但预设是起点不是终点——每张光况不同，导出前仍要肉眼过一遍。
 
@@ -71,6 +70,15 @@ note: '一张 2026 年 10 月 15 日上传的照片：绿色荧光屏上跑着�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: f75a01f2210e04457612a09dc950873798508355ca6c4bd7106bbbc28cbfad5c
+description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《绿色荧光屏上的波形》，作者或署名为Sébastien Pourcel，年代著录为2026-10-15。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Greengate DS3 Apple II software audio waveform display.jpg (Sébastien Pourcel, c. 2026) is a photographic
+  print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2026-10-15，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Greengate DS3 Apple II software audio waveform display.jpg (Sébastien Pourcel, 2026)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 
@@ -83,3 +91,9 @@ image_sha256: f75a01f2210e04457612a09dc950873798508355ca6c4bd7106bbbc28cbfad5c
 早期编辑机器把参数与流程固化成预设，今天的导出预设同理：把重复的调整存下来，下次一键调用——但预设是起点不是终点。
 
 看这块绿屏先找「参数」与「预览」的分工：波形是设定的可视化，界面是流程的容器——预设的价值，就是把这两样从每次手动变成一次固化。
+
+## English
+
+Greengate DS3 Apple II software audio waveform display.jpg (Sébastien Pourcel, c. 2026) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Greengate DS3 Apple II software audio waveform display.jpg (Sébastien Pourcel, 2026) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

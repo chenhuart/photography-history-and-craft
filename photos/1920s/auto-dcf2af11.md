@@ -83,6 +83,16 @@ note: '一张约 1920 年的影像：《玩球的孩子们》，与芬兰艺术�
   看这张影像先看孩子的球与姿态——若为画作复制，笔触与色彩会告诉你它是画还是照片；这是阅读档案影像的第一步，也是档案混杂性的提醒。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Venny Soldan-Brofeldt - Children Playing with a Ball; Playing Children》，作者或署名为Venny
+  Soldan-Brofeldt，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Venny Soldan-Brofeldt - Children Playing with a Ball; Playing Children (Venny Soldan-Brofeldt, c. 1920) is
+  a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme
+  of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source
+  page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Venny Soldan-Brofeldt - Children Playing with a Ball; Playing Children
+  (Venny Soldan-Brofeldt, 1920) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![Venny Soldan-Brofeldt - Children Playi](https://photo20c.chenhua.net/photos/1920s/auto-dcf2af11-10a1399e.jpg)
@@ -94,3 +104,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 世纪二十十年代北欧的家庭题材艺术把儿童游戏当作核心场景；Soldan-Brofeldt 出身艺术世家，其作品多次进入拍卖与出版，是芬兰民族浪漫主义之后的代表，儿童与家庭是她反复描绘的主题。
 
 看这张影像先看孩子的球与姿态——若为画作复制，笔触与色彩会告诉你它是画还是照片；这是阅读档案影像的第一步，也是档案混杂性的提醒。
+
+## English
+
+Venny Soldan-Brofeldt - Children Playing with a Ball; Playing Children (Venny Soldan-Brofeldt, c. 1920) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Venny Soldan-Brofeldt - Children Playing with a Ball; Playing Children (Venny Soldan-Brofeldt, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -37,11 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-08T22:19:29'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: 'Salvador Toscano, 22-3-1872 - 14-4-1947 (~1900) | Anonymous photograph taken around the year 1900
-    of the engineer Salvador Toscano, Mexican filmmaker born in Guadalajara, Jalisco, known for being one of the
-    first filmmakers in the country''s history, who filmed various scenes in the early years of the 20th century,
-    including various episodes of the Mexican Revolution. Source of information of the image: https://mediateca.inah.gob.mx/islandora_74/islandora/object/fotografia%3A449787
-    | https://www.memoriadelmundo.org.mx/documento/archivo-salvador-toscano/ | circa 1900'
+  description: 'Salvador Toscano, 22-3-1872 - 14-4-1947 (~1900) | Anonymous photograph taken around the year 1900 of the engineer
+    Salvador Toscano, Mexican filmmaker born in Guadalajara, Jalisco, known for being one of the first filmmakers in the country''s
+    history, who filmed various scenes in the early years of the 20th century, including various episodes of the Mexican Revolution.
+    Source of information of the image: https://mediateca.inah.gob.mx/islandora_74/islandora/object/fotografia%3A449787 |
+    https://www.memoriadelmundo.org.mx/documento/archivo-salvador-toscano/ | circa 1900'
   date_original: '1900'
   source_ref: File:Salvador Toscano, 22-3-1872 - 14-4-1947 (~1900).jpg
   file_or_record: File:Salvador Toscano, 22-3-1872 - 14-4-1947 (~1900).jpg
@@ -78,10 +78,18 @@ note: '一张约 1900 年的纪实照片：工程师 Salvador Toscano 的肖像�
 
 
   源站著录交代了人物：Toscano（1872–1947）是墨西哥电影先驱，出生于哈利斯科州瓜达拉哈拉，20 世纪初拍摄了大量场景，包括墨西哥革命的多个片段。这张照片记录的是他事业早期阶段的形象。世纪之交的影像是新兴职业的自我记录：工程师、摄影师、电影人，他们的肖像往往带有职业身份的痕迹。看这张照片先注意人物的姿态与服饰——那是
-  1900 年代墨西哥知识精英的标准形象；再想他从工程师到电影人的转身，那是拉美早期电影史的重要一页。Toscano 从工程师转向电影，是拉美早期电影史的经典路径；他拍摄的革命片段如今是墨西哥革命影像的核心档案。这张约 1900
-  年的肖像正处在他人生转轨的前夜。'
+  1900 年代墨西哥知识精英的标准形象；再想他从工程师到电影人的转身，那是拉美早期电影史的重要一页。Toscano 从工程师转向电影，是拉美早期电影史的经典路径；他拍摄的革命片段如今是墨西哥革命影像的核心档案。这张约 1900 年的肖像正处在他人生转轨的前夜。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Salvador Toscano, 22-3-1872 - 14-4-1947 (~1900)》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Salvador Toscano, 22-3-1872 - 14-4-1947 (~1900) (the attributed maker, c. 1900) is a photographic print work
+  from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Salvador Toscano, 22-3-1872 - 14-4-1947 (~1900) (the attributed maker,
+  1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Salvador Toscano, 22-3-1872 - 14-4-1947 (~1900)](https://photo20c.chenhua.net/photos/1900s/auto-abbf756e-dfc9d2ce.jpg)
@@ -89,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张约 1900 年的纪实照片：工程师 Salvador Toscano 的肖像。记录署名作者不详，经维基共享资源开放，公有领域。
 
 源站著录交代了人物：Toscano（1872–1947）是墨西哥电影先驱，出生于哈利斯科州瓜达拉哈拉，20 世纪初拍摄了大量场景，包括墨西哥革命的多个片段。这张照片记录的是他事业早期阶段的形象。世纪之交的影像是新兴职业的自我记录：工程师、摄影师、电影人，他们的肖像往往带有职业身份的痕迹。看这张照片先注意人物的姿态与服饰——那是 1900 年代墨西哥知识精英的标准形象；再想他从工程师到电影人的转身，那是拉美早期电影史的重要一页。Toscano 从工程师转向电影，是拉美早期电影史的经典路径；他拍摄的革命片段如今是墨西哥革命影像的核心档案。这张约 1900 年的肖像正处在他人生转轨的前夜。
+
+## English
+
+Salvador Toscano, 22-3-1872 - 14-4-1947 (~1900) (the attributed maker, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Salvador Toscano, 22-3-1872 - 14-4-1947 (~1900) (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

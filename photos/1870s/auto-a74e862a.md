@@ -37,12 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-09T11:32:13'
   raw_license: CC0
   credit: Rijksmuseum
-  description: 'Gezicht op de Gouden Pagode vanaf een meer, Rangoon, Unie van Myanmar (vroeger Birma), RP-F-00-6672-6
-    | Identificatie Titel(s): Gezicht op de Schwedagonpagode vanaf een meer, Yangon, Myanmar Objecttype: foto albumblad
-    Objectnummer: RP-F-00-6672-6 Opschriften / Merken: onderschrift, recto, handgeschreven: ‘View of the Golden
-    Pagoda from the Lakes - Rangoon -’ Omschrijving: Gezicht op de Gouden Pagode vanaf een meer, Rangoon, Unie van
-    Myanmar (vroeger: Birma). Vervaardiging Vervaardiger: fotograaf: anoniem Plaats vervaardiging: Yangon Datering:
-    ca. 1870 - ca. 1900 Fysieke kenmerken: albuminedruk'
+  description: 'Gezicht op de Gouden Pagode vanaf een meer, Rangoon, Unie van Myanmar (vroeger Birma), RP-F-00-6672-6 | Identificatie
+    Titel(s): Gezicht op de Schwedagonpagode vanaf een meer, Yangon, Myanmar Objecttype: foto albumblad Objectnummer: RP-F-00-6672-6
+    Opschriften / Merken: onderschrift, recto, handgeschreven: ‘View of the Golden Pagoda from the Lakes - Rangoon -’ Omschrijving:
+    Gezicht op de Gouden Pagode vanaf een meer, Rangoon, Unie van Myanmar (vroeger: Birma). Vervaardiging Vervaardiger: fotograaf:
+    anoniem Plaats vervaardiging: Yangon Datering: ca. 1870 - ca. 1900 Fysieke kenmerken: albuminedruk'
   date_original: '1870'
   source_ref: File:Gezicht op de Gouden Pagode vanaf een meer, Rangoon, Unie van Myanmar (vroeger Birma), RP-F-00-6672-6.jpg
   file_or_record: File:Gezicht op de Gouden Pagode vanaf een meer, Rangoon, Unie van Myanmar (vroeger Birma), RP-F-00-6672-6.jpg
@@ -75,8 +74,8 @@ image_original_sha256: f4dedffa69cc64faa05e28665352532fbffcae6fae5aea94effcc7f8b
 image_processing: long-edge-1600-q82
 title_original: 'Gezicht op de Gouden Pagode vanaf een '
 title_note: 按源站描述补全题名
-note: '一张 1870 年的东南亚纪实照片：从湖上远眺仰光（Rangoon）金寺（Shwedagon Pagoda，即大金塔）。记录出自荷兰国家博物馆（编号 RP-F-00-6672-6），照片正面有手写题记「View
-  of the Golden Pagoda from the Lakes - Rangoon -」，以 CC0 开放。
+note: '一张 1870 年的东南亚纪实照片：从湖上远眺仰光（Rangoon）金寺（Shwedagon Pagoda，即大金塔）。记录出自荷兰国家博物馆（编号 RP-F-00-6672-6），照片正面有手写题记「View of the Golden
+  Pagoda from the Lakes - Rangoon -」，以 CC0 开放。
 
 
   源站著录写明：画面为从湖上远眺的金寺，手写题记说明视角；照片属荷兰国家博物馆相册收藏。大金塔是仰光的宗教地标，金色塔尖在城市与湖面上都清晰可见；「从湖上看金塔」是 19 世纪常见的视角——水面的反射与距离，让塔显得更远也更神圣，是游客与画家都爱的角度。这类照片的价值在「视角」：它记录的是城市与宗教地标在自然地形中的关系——塔在山上，湖在前，视线被自然抬高。
@@ -85,6 +84,15 @@ note: '一张 1870 年的东南亚纪实照片：从湖上远眺仰光（Rangoon
   看这张照片先找金塔与湖面的关系：塔的倒影、距离与前景；再看周围的地形——金塔为何建在山上，照片里的地形就是答案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Gezicht op de Gouden Pagode vanaf een meer, Rangoon, Unie van Myanmar (vroeger B》，作者或署名为Rijksmuseum，年代著录为1870。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1870 by Rijksmuseum, Gezicht op de Gouden Pagode vanaf een meer, Rangoon, Unie van Myanmar
+  (vroeger Birma), RP- belongs to the visual tradition of Southeast Asia and is rendered in photographic print. It can be
+  read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check
+  the source page for cataloguing and rights.'
+why_here_zh: 该条目为东南亚序列补充一件纪实照片样本，年代著录为1870，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Southeast Asia sequence, Gezicht op de Gouden Pagode vanaf een meer, Rangoon, Unie van Myanmar (vroeger
+  B (Rijksmuseum, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![Gezicht op de Gouden Pagode vanaf een meer, Rangoon, Unie van Myanmar (vroeger Birma), RP-F-00-6672-6](https://photo19c.chenhua.net/photos/1870s/auto-a74e862a-f4dedffa.jpg)
@@ -94,3 +102,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录写明：画面为从湖上远眺的金寺，手写题记说明视角；照片属荷兰国家博物馆相册收藏。大金塔是仰光的宗教地标，金色塔尖在城市与湖面上都清晰可见；「从湖上看金塔」是 19 世纪常见的视角——水面的反射与距离，让塔显得更远也更神圣，是游客与画家都爱的角度。这类照片的价值在「视角」：它记录的是城市与宗教地标在自然地形中的关系——塔在山上，湖在前，视线被自然抬高。
 
 看这张照片先找金塔与湖面的关系：塔的倒影、距离与前景；再看周围的地形——金塔为何建在山上，照片里的地形就是答案。
+
+## English
+
+Created around 1870 by Rijksmuseum, Gezicht op de Gouden Pagode vanaf een meer, Rangoon, Unie van Myanmar (vroeger Birma), RP- belongs to the visual tradition of Southeast Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Southeast Asia sequence, Gezicht op de Gouden Pagode vanaf een meer, Rangoon, Unie van Myanmar (vroeger B (Rijksmuseum, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -37,12 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-09T10:00:12'
   raw_license: CC0
   credit: Rijksmuseum
-  description: 'Interieur van de Wat Pra Keo-tempel (Tempel van de Smaragdgroene Boeddha) in Bangkok, RP-F-F01197-AA
-    | Identificatie Titel(s): Interieur van de Wat Pra Keo-tempel (Tempel van de Smaragdgroene Boeddha) in Bangkok
-    Objecttype: foto Objectnummer: RP-F-F01197-AA Opschriften / Merken: blindstempel, recto: ‘G.R. Lambert Singapore’
-    Omschrijving: Onderdeel van Album met 50 foto''s van een reis door Zuidoost-Azië. Vervaardiging Vervaardiger:
-    fotograaf: G.R. Lambert & Co. Plaats vervaardiging: Bangkok Datering: ca. 1870 - ca. 1900 Fysieke kenmerken:
-    albuminedruk Materiaal: papier fotopapier Techniek: albu'
+  description: 'Interieur van de Wat Pra Keo-tempel (Tempel van de Smaragdgroene Boeddha) in Bangkok, RP-F-F01197-AA | Identificatie
+    Titel(s): Interieur van de Wat Pra Keo-tempel (Tempel van de Smaragdgroene Boeddha) in Bangkok Objecttype: foto Objectnummer:
+    RP-F-F01197-AA Opschriften / Merken: blindstempel, recto: ‘G.R. Lambert Singapore’ Omschrijving: Onderdeel van Album met
+    50 foto''s van een reis door Zuidoost-Azië. Vervaardiging Vervaardiger: fotograaf: G.R. Lambert & Co. Plaats vervaardiging:
+    Bangkok Datering: ca. 1870 - ca. 1900 Fysieke kenmerken: albuminedruk Materiaal: papier fotopapier Techniek: albu'
   date_original: '1870'
   source_ref: File:Interieur van de Wat Pra Keo-tempel (Tempel van de Smaragdgroene Boeddha) in Bangkok, RP-F-F01197-AA.jpg
   file_or_record: File:Interieur van de Wat Pra Keo-tempel (Tempel van de Smaragdgroene Boeddha) in Bangkok, RP-F-F01197-AA.jpg
@@ -75,8 +74,8 @@ image_original_sha256: 6ba3de0723c1fc2b669de6523237e9a0431b1bcac626c1f5b46819efc
 image_processing: long-edge-1600-q82
 title_original: Interieur van de Wat Pra Keo-tempel (T
 title_note: 按源站描述补全题名
-note: '一张 1870 年的东南亚纪实照片：曼谷玉佛寺（Wat Pra Keo，翡翠佛寺）内部。记录出自荷兰国家博物馆（编号 RP-F-F01197-AA），属「东南亚旅行 50 帧」相册，压印标记为 G.R. Lambert
-  新加坡，以 CC0 开放。
+note: '一张 1870 年的东南亚纪实照片：曼谷玉佛寺（Wat Pra Keo，翡翠佛寺）内部。记录出自荷兰国家博物馆（编号 RP-F-F01197-AA），属「东南亚旅行 50 帧」相册，压印标记为 G.R. Lambert 新加坡，以
+  CC0 开放。
 
 
   源站著录写明：照片正面有 G.R. Lambert 新加坡压印，属一册 50 帧的东南亚旅行相册；画面为玉佛寺内部。玉佛寺主殿供奉玉佛，内部空间由立柱、佛龛与壁画构成；1870 年代的寺庙内部照片多由旅行摄影师拍摄，收入相册发行——这类影像既是宗教空间记录，也是海峡殖民地「东方图像」商品的一部分：内部比外部更难拍，也更稀缺，因此每一张内部照片都是额外的证据。
@@ -85,6 +84,15 @@ note: '一张 1870 年的东南亚纪实照片：曼谷玉佛寺（Wat Pra Keo�
   看这张照片先找光线的来源：殿内自然光如何照亮佛像与立柱；再看壁画与装饰的层次——寺庙内部照片的价值，正在于保存外部看不见的部分。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Interieur van de Wat Pra Keo-tempel (Tempel van de Smaragdgroene Boeddha) in Ban》，作者或署名为Rijksmuseum，年代著录为1870。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Interieur van de Wat Pra Keo-tempel (Tempel van de Smaragdgroene Boeddha) in Bangkok, RP-F (Rijksmuseum, c.
+  1870) is a photographic print work from Southeast Asia, placed within regional visual tradition and centred on the theme
+  of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source
+  page for title, medium and collection details.
+why_here_zh: 该条目为东南亚序列补充一件纪实照片样本，年代著录为1870，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Southeast Asia sequence, Interieur van de Wat Pra Keo-tempel (Tempel van de Smaragdgroene Boeddha) in
+  Ban (Rijksmuseum, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 ![Interieur van de Wat Pra Keo-tempel (Tempel van de Smaragdgroene Boeddha) in Bangkok, RP-F-F01197-AA](https://photo19c.chenhua.net/photos/1870s/auto-feb3ee79-6ba3de07.jpg)
@@ -94,3 +102,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录写明：照片正面有 G.R. Lambert 新加坡压印，属一册 50 帧的东南亚旅行相册；画面为玉佛寺内部。玉佛寺主殿供奉玉佛，内部空间由立柱、佛龛与壁画构成；1870 年代的寺庙内部照片多由旅行摄影师拍摄，收入相册发行——这类影像既是宗教空间记录，也是海峡殖民地「东方图像」商品的一部分：内部比外部更难拍，也更稀缺，因此每一张内部照片都是额外的证据。
 
 看这张照片先找光线的来源：殿内自然光如何照亮佛像与立柱；再看壁画与装饰的层次——寺庙内部照片的价值，正在于保存外部看不见的部分。
+
+## English
+
+Interieur van de Wat Pra Keo-tempel (Tempel van de Smaragdgroene Boeddha) in Bangkok, RP-F (Rijksmuseum, c. 1870) is a photographic print work from Southeast Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Southeast Asia sequence, Interieur van de Wat Pra Keo-tempel (Tempel van de Smaragdgroene Boeddha) in Ban (Rijksmuseum, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

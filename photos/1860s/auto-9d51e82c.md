@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T11:39:40'
   raw_license: Public domain
   credit: Mathew Benjamin Brady
-  description: 'Ambrose Burnside | "Portrait of Maj. Gen. Ambrose E. Burnside, officer of the Federal Army". Negative:
-    glass, wet collodion. | This image is available from the United States Library of Congress ''s Prints and Photographs
-    division under the digital ID cwpb.05368 . This tag does not indicate the copyright status of the attached work.
-    A normal copyright tag is still required. See Commons:Licensing . | between 1860 and 1865 date QS:P,+1860-00-00T00:00:00Z/8,P1319,+1860-00-00T00:00:00Z/9,P1326,+1865-00-00T00:00:00Z/9'
+  description: 'Ambrose Burnside | "Portrait of Maj. Gen. Ambrose E. Burnside, officer of the Federal Army". Negative: glass,
+    wet collodion. | This image is available from the United States Library of Congress ''s Prints and Photographs division
+    under the digital ID cwpb.05368 . This tag does not indicate the copyright status of the attached work. A normal copyright
+    tag is still required. See Commons:Licensing . | between 1860 and 1865 date QS:P,+1860-00-00T00:00:00Z/8,P1319,+1860-00-00T00:00:00Z/9,P1326,+1865-00-00T00:00:00Z/9'
   date_original: '1860'
   source_ref: File:Ambrose Burnside.jpg
   file_or_record: File:Ambrose Burnside.jpg
@@ -76,13 +76,20 @@ note: '一张 1860 年的纪实照片：《安布罗斯·伯恩赛德》肖像�
   cwpb.05368 开放。
 
 
-  伯恩赛德以内战早期的弗雷德里克斯堡与彼特斯堡战役及标志性的络腮胡「burnsides」著称；布雷迪工作室在战争初期系统拍摄将领，这批肖像是联邦军领导层的影像档案。湿版工艺要求底片未干前完成曝光，因此战地工作室多设流动暗房，影像多产自
-  camp 与驻地而非正式棚内。
+  伯恩赛德以内战早期的弗雷德里克斯堡与彼特斯堡战役及标志性的络腮胡「burnsides」著称；布雷迪工作室在战争初期系统拍摄将领，这批肖像是联邦军领导层的影像档案。湿版工艺要求底片未干前完成曝光，因此战地工作室多设流动暗房，影像多产自 camp
+  与驻地而非正式棚内。
 
 
   看这张照片先注意军装与佩剑的规整度：工作室肖像把军人塑造成仪容齐整的指挥官，与其后来战地形象（如战俘交换、狼狈撤退）之间的落差，正是内战影像研究的看点。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Ambrose Burnside》，作者或署名为Mathew Benjamin Brady，年代著录为1860。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Ambrose Burnside by Mathew Benjamin Brady (c. 1860) is a photographic print work in the regional visual tradition
+  tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how
+  space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1860，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Ambrose Burnside (Mathew Benjamin Brady, 1860) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Ambrose Burnside](https://photo19c.chenhua.net/photos/1860s/auto-9d51e82c-cc193013.jpg)
@@ -92,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 伯恩赛德以内战早期的弗雷德里克斯堡与彼特斯堡战役及标志性的络腮胡「burnsides」著称；布雷迪工作室在战争初期系统拍摄将领，这批肖像是联邦军领导层的影像档案。湿版工艺要求底片未干前完成曝光，因此战地工作室多设流动暗房，影像多产自 camp 与驻地而非正式棚内。
 
 看这张照片先注意军装与佩剑的规整度：工作室肖像把军人塑造成仪容齐整的指挥官，与其后来战地形象（如战俘交换、狼狈撤退）之间的落差，正是内战影像研究的看点。
+
+## English
+
+Ambrose Burnside by Mathew Benjamin Brady (c. 1860) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Ambrose Burnside (Mathew Benjamin Brady, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

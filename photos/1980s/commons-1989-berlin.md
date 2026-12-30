@@ -37,9 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-08T20:01:14'
   raw_license: cc-by-sa-3.0
   credit: Juggling_on_the_Berlin_Wall_1.jpg
-  description: Juggling on the Berlin Wall on 16. November 1989. The black, white and red graffitti banner on the
-    wall below the juggler depicts a pair of marching hammers, an allusion to the film Pink Floyd The Wall . The
-    text sprayed over the banner rea
+  description: Juggling on the Berlin Wall on 16. November 1989. The black, white and red graffitti banner on the wall below
+    the juggler depicts a pair of marching hammers, an allusion to the film Pink Floyd The Wall . The text sprayed over the
+    banner rea
   date_original: '1989-11-16'
   source_ref: null
   file_or_record: File:Juggling on the Berlin Wall 1a.jpg
@@ -79,6 +79,13 @@ note: '一张 1989 年 11 月的纪实照片：柏林墙尚未倒塌，有人已
   补充：画面中表演者立于墙顶，下方黑红三色涂鸦横幅绘有冲锋锤与喷绘文字；帧出自维基共享资源档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《有人在柏林墙上玩杂耍》，作者或署名为作者不详（源站未著录），年代著录为1989-11。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: '有人在柏林墙上玩杂耍 by the attributed maker (c. 1989) is a photographic print work in the regional visual tradition
+  tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour
+  are organised, and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1989-11，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 有人在柏林墙上玩杂耍 (the attributed maker, 1989) serves as a photographic print example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![有人在柏林墙上玩杂耍](https://photo20c.chenhua.net/photos/1980s/commons-1989-berlin-d5de7b51.jpg)
@@ -89,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这张照片先找墙上的涂鸦：杂耍者在上面，锤与标语在下面——一层墙的「内容」，比墙本身更响。
 补充：画面中表演者立于墙顶，下方黑红三色涂鸦横幅绘有冲锋锤与喷绘文字；帧出自维基共享资源档案影像。
+
+## English
+
+有人在柏林墙上玩杂耍 by the attributed maker (c. 1989) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, 有人在柏林墙上玩杂耍 (the attributed maker, 1989) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

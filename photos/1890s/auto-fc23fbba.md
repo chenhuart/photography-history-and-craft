@@ -39,12 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-09T12:23:40'
   raw_license: Public domain
   credit: Antoin Sevruguin (photographer)
-  description: Photograph of a young Armenian woman in Tehran by Antoin Sevruguin (1895 - 1900) | This photograph
-    of a young Armenian woman in Tehran is part of the C.R. Smith archive. This small archive consists of an album
-    of 60 mounted albumen prints (predominantly portraits and topographical views, taken in Iran and Iraq), a further
-    24 loose photographs, and a series of letters and memos. These document a correspondence between Charles R.
-    Smith (born 1866) and various colleagues made throughout 1901, when he was approached to join a new carpet enterprise
-    in Tabriz. He duly left Sultanabad where he had be
+  description: Photograph of a young Armenian woman in Tehran by Antoin Sevruguin (1895 - 1900) | This photograph of a young
+    Armenian woman in Tehran is part of the C.R. Smith archive. This small archive consists of an album of 60 mounted albumen
+    prints (predominantly portraits and topographical views, taken in Iran and Iraq), a further 24 loose photographs, and
+    a series of letters and memos. These document a correspondence between Charles R. Smith (born 1866) and various colleagues
+    made throughout 1901, when he was approached to join a new carpet enterprise in Tabriz. He duly left Sultanabad where
+    he had be
   date_original: '1895'
   source_ref: File:Photograph of a young Armenian woman in Tehran by Antoin Sevruguin (1895 - 1900).jpg
   file_or_record: File:Photograph of a young Armenian woman in Tehran by Antoin Sevruguin (1895 - 1900).jpg
@@ -75,8 +75,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: d309cdaab184a53859bddbc3bc7c82c600e11ea8b864347e18f42085edf1fecb
 image_processing: long-edge-1600-q82
-note: '一张约 1895 至 1900 年的照片：「Photograph of a young Armenian woman in Tehran」——德黑兰的一位年轻亚美尼亚女子。记录署名安托万·塞夫鲁金（Antoin
-  Sevruguin），经维基共享资源开放，公有领域。源站著录写明：照片出自 C.R. Smith 档案——一册约 60 张蛋白印相的贴册（多为伊朗与伊拉克的人像与风景照），另有 24 张散页与一批书信便签。
+note: '一张约 1895 至 1900 年的照片：「Photograph of a young Armenian woman in Tehran」——德黑兰的一位年轻亚美尼亚女子。记录署名安托万·塞夫鲁金（Antoin Sevruguin），经维基共享资源开放，公有领域。源站著录写明：照片出自
+  C.R. Smith 档案——一册约 60 张蛋白印相的贴册（多为伊朗与伊拉克的人像与风景照），另有 24 张散页与一批书信便签。
 
 
   塞夫鲁金是世纪末德黑兰最重要的摄影工作室主人，其影像记录了恺加王朝末期波斯的城市、人物与宫廷。蛋白印相是当时人像的主流工艺，画面呈银褐色调、层次细腻。亚美尼亚社群在波斯的商业与手工业中地位活跃，这张人像属于塞夫鲁金档案里的城市人物记录。
@@ -85,6 +85,16 @@ note: '一张约 1895 至 1900 年的照片：「Photograph of a young Armenian 
   看这张照片先注意衣饰与姿态的摆置：工作室人像的端坐是世纪末波斯的规约——服饰的纹样与头巾的裹法，都是身份的语言，这张照片因此也是一份城市民族志。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Photograph of a young Armenian woman in Tehran by Antoin Sevruguin (1895 - 1900)》，作者或署名为Antoin
+  Sevruguin (，年代著录为1895。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1895 and attributed to Antoin Sevruguin (, Photograph of a young Armenian woman in Tehran by
+  Antoin Sevruguin (1895 - 1900) uses photographic print to address selected themes imagery in the visual culture of West
+  Asia and North Africa. Read it as part of regional visual tradition, comparing its composition and surface with related
+  works from the same region and period.
+why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1895，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the West Asia and North Africa sequence, Photograph of a young Armenian woman in Tehran by Antoin Sevruguin
+  (1895 - 1900) (Antoin Sevruguin (, 1895) serves as a photographic print example of selected themes imagery and a point of
+  comparison with related works from the same region and across regions.
 ---
 
 ![Photograph of a young Armenian woman i](https://photo19c.chenhua.net/photos/1890s/auto-fc23fbba-d309cdaa.jpg)
@@ -94,3 +104,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 塞夫鲁金是世纪末德黑兰最重要的摄影工作室主人，其影像记录了恺加王朝末期波斯的城市、人物与宫廷。蛋白印相是当时人像的主流工艺，画面呈银褐色调、层次细腻。亚美尼亚社群在波斯的商业与手工业中地位活跃，这张人像属于塞夫鲁金档案里的城市人物记录。
 
 看这张照片先注意衣饰与姿态的摆置：工作室人像的端坐是世纪末波斯的规约——服饰的纹样与头巾的裹法，都是身份的语言，这张照片因此也是一份城市民族志。
+
+## English
+
+Dated around 1895 and attributed to Antoin Sevruguin (, Photograph of a young Armenian woman in Tehran by Antoin Sevruguin (1895 - 1900) uses photographic print to address selected themes imagery in the visual culture of West Asia and North Africa. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the West Asia and North Africa sequence, Photograph of a young Armenian woman in Tehran by Antoin Sevruguin (1895 - 1900) (Antoin Sevruguin (, 1895) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

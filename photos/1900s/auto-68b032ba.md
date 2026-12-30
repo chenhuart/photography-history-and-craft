@@ -37,12 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-09T10:22:37'
   raw_license: CC0
   credit: Rijksmuseum
-  description: 'Strand bij Colombo (Ceylon) met palmen en bank, RP-F-F01149-QL | Identificatie Titel(s): Strand
-    bij Colombo (Ceylon) met palmen en bank Objecttype: foto albumblad Objectnummer: RP-F-F01149-QL Opschriften
-    / Merken: naam, recto rechtsonder, gepreegd: ‘Plate Ltd. Ceylon copy right’ Omschrijving: Onderdeel van Reisalbum
-    met foto''s van bedrijvigheid en bezienswaardigheden op Sumatra en Java en van de reis naar en van Nederlands-Indië.
-    Vervaardiging Vervaardiger: fotograaf: A.W Plate & Co. (vermeld op object) Plaats vervaardiging: Colombo Datering:
-    ca. 1900 - ca. 1920 Fysieke kenmerken: platinadruk '
+  description: 'Strand bij Colombo (Ceylon) met palmen en bank, RP-F-F01149-QL | Identificatie Titel(s): Strand bij Colombo
+    (Ceylon) met palmen en bank Objecttype: foto albumblad Objectnummer: RP-F-F01149-QL Opschriften / Merken: naam, recto
+    rechtsonder, gepreegd: ‘Plate Ltd. Ceylon copy right’ Omschrijving: Onderdeel van Reisalbum met foto''s van bedrijvigheid
+    en bezienswaardigheden op Sumatra en Java en van de reis naar en van Nederlands-Indië. Vervaardiging Vervaardiger: fotograaf:
+    A.W Plate & Co. (vermeld op object) Plaats vervaardiging: Colombo Datering: ca. 1900 - ca. 1920 Fysieke kenmerken: platinadruk '
   date_original: '1900'
   source_ref: File:Strand bij Colombo (Ceylon) met palmen en bank, RP-F-F01149-QL.jpg
   file_or_record: File:Strand bij Colombo (Ceylon) met palmen en bank, RP-F-F01149-QL.jpg
@@ -84,6 +83,13 @@ note: '一张约 1900 年的黑白纪实照片：锡兰（今斯里兰卡）科�
   看这张照片先找海滩上的人与长椅的排布：殖民海滨的秩序，就摆在这几把长椅的位置上——谁坐哪里，是那个年代社交地图的一部分。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Strand bij Colombo (Ceylon) met palmen》，作者或署名为Rijksmuseum，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1900 and attributed to Rijksmuseum, Strand bij Colombo (Ceylon) met palmen uses photographic
+  print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition,
+  comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Strand bij Colombo (Ceylon) met palmen (Rijksmuseum, 1900) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Strand bij Colombo (Ceylon) met palmen](https://photo20c.chenhua.net/photos/1900s/auto-68b032ba-a8a02b29.jpg)
@@ -93,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 科伦坡是锡兰（今斯里兰卡）的主要港口与殖民城市，海滩是欧洲旅行者与殖民官员的休闲场所；棕榈与长椅的组合提示了殖民海滨浴场的标准配置——英国海滨度假文化在热带的移植。这本旅行相册的收藏脉络提示了它的来源——一位荷兰旅行者的行程记录。照片经维基共享资源开放，CC0 许可。
 
 看这张照片先找海滩上的人与长椅的排布：殖民海滨的秩序，就摆在这几把长椅的位置上——谁坐哪里，是那个年代社交地图的一部分。
+
+## English
+
+Dated around 1900 and attributed to Rijksmuseum, Strand bij Colombo (Ceylon) met palmen uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the South Asia sequence, Strand bij Colombo (Ceylon) met palmen (Rijksmuseum, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

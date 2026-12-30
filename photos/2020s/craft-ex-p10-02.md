@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-12-11T22:42:16'
   raw_license: CC BY-SA 4.0
   credit: Self-photographed
-  description: The image captures a striking juxtaposition of tranquility and impending turmoil. In the foreground,
-    a carefully stacked arrangement of smooth stones stands in delicate balance, their earthy hues harm
+  description: The image captures a striking juxtaposition of tranquility and impending turmoil. In the foreground, a carefully
+    stacked arrangement of smooth stones stands in delicate balance, their earthy hues harm
   date_original: Taken on 6 June 2025, 11:22:55 (according to Exif data)
   source_ref: File:Balancing Stones by the Stormy Shore.jpg
   file_or_record: File:Balancing Stones by the Stormy Shore.jpg
@@ -71,6 +71,13 @@ note: '一张 2025 年 6 月 6 日上午拍摄的照片（依 EXIF 数据著录�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 5f65deba114bdbbbf00cbc8a31ed449d7afe41e596af72693fdf8b4e94f9793a
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《风暴岸边的叠石》，作者或署名为Derk29，年代著录为Taken on 6 June 2025, 11:22:55 (accordin。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 2025 and attributed to Derk29, Balancing Stones by the Stormy Shore.jpg uses photographic print
+  to address landscape imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition,
+  comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为Taken on 6 June 2025, 11:22:55 (accordin，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Balancing Stones by the Stormy Shore.jpg (Derk29, 2025) serves as a photographic
+  print example of landscape imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -83,3 +90,9 @@ image_sha256: 5f65deba114bdbbbf00cbc8a31ed449d7afe41e596af72693fdf8b4e94f9793a
 叠石是前景中的主角，风暴的岸边是环境，海天是远景——三层都在框里，纵深才立得住；前景决定画面的纵深，没有前景的风光只有一半。
 
 看这张照片先数纵深：近景叠石、中景岸线、远景海天，三层都在框里——前景塌了，纵深就没了；低机位是排好这三层的前提。
+
+## English
+
+Dated around 2025 and attributed to Derk29, Balancing Stones by the Stormy Shore.jpg uses photographic print to address landscape imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Balancing Stones by the Stormy Shore.jpg (Derk29, 2025) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

@@ -4,8 +4,7 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: Daniel Breen (1894-1969) and Brigid Mary Malone (1900-1984) wedding on 12 June 1921 in County Tipperary,
-  Ireland
+title: Daniel Breen (1894-1969) and Brigid Mary Malone (1900-1984) wedding on 12 June 1921 in County Tipperary, Ireland
 title_original: Daniel Breen (1894-1969) and Brigid Ma
 title_note: 按源站题名补全
 year: 1921
@@ -40,20 +39,20 @@ license_snapshot:
   fetched_at: '2026-11-09T11:42:17'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: 'Daniel Breen (1894-1969) and Brigid Mary Malone (1900-1984) wedding on 12 June 1921 in County Tipperary,
-    Ireland | Daniel Breen (1894-1969) and Brigid Mary Malone (1900-1984) wedding on 12 June 1921 in County Tipperary,
-    Ireland. Seated: Brigid Malone (bride) & Dan Breen (groom). Standing: Sean Hogan (best man) & Aine Malone (Brigid''s
-    sister and maid-of-honor) | Unknown source Unknown source | 12 June 1921'
+  description: 'Daniel Breen (1894-1969) and Brigid Mary Malone (1900-1984) wedding on 12 June 1921 in County Tipperary, Ireland
+    | Daniel Breen (1894-1969) and Brigid Mary Malone (1900-1984) wedding on 12 June 1921 in County Tipperary, Ireland. Seated:
+    Brigid Malone (bride) & Dan Breen (groom). Standing: Sean Hogan (best man) & Aine Malone (Brigid''s sister and maid-of-honor)
+    | Unknown source Unknown source | 12 June 1921'
   date_original: '1921'
-  source_ref: File:Daniel Breen (1894-1969) and Brigid Mary Malone (1900-1984) wedding on 12 June 1921 in County
-    Tipperary, Ireland.jpg
-  file_or_record: File:Daniel Breen (1894-1969) and Brigid Mary Malone (1900-1984) wedding on 12 June 1921 in County
-    Tipperary, Ireland.jpg
+  source_ref: File:Daniel Breen (1894-1969) and Brigid Mary Malone (1900-1984) wedding on 12 June 1921 in County Tipperary,
+    Ireland.jpg
+  file_or_record: File:Daniel Breen (1894-1969) and Brigid Mary Malone (1900-1984) wedding on 12 June 1921 in County Tipperary,
+    Ireland.jpg
 evidence:
   claim: 1921 《Daniel Breen (1894-1969) and Brigid Ma》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Daniel Breen (1894-1969) and Brigid Mary Malone (1900-1984) wedding on 12 June 1921 in County
-    Tipperary, Ireland.jpg
+  catalog_id: File:Daniel Breen (1894-1969) and Brigid Mary Malone (1900-1984) wedding on 12 June 1921 in County Tipperary,
+    Ireland.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Daniel_Breen_(1894-1969)_and_Brigid_Mary_Malone_(1900-1984)_wedding_on_12_June_1921_in_County_Tipperary,_Ireland.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -77,8 +76,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 6781bf950553fe8e46b984be750b1143593eaa12197e6c2479c75420e814cb6d
 image_processing: long-edge-1600-q82
-note: '一张 1921 年 6 月 12 日的婚礼照片：爱尔兰蒂珀雷里郡，Daniel Breen（1894–1969）与 Brigid Mary Malone（1900–1984）的婚礼。记录未署作者，源站著录人物身份：坐者为新娘
-  Brigid 与新郎 Dan，立者为伴郎 Sean Hogan 与新娘的妹妹、伴娘 Aine Malone；来源标注为不详，经维基共享资源开放，公有领域。
+note: '一张 1921 年 6 月 12 日的婚礼照片：爱尔兰蒂珀雷里郡，Daniel Breen（1894–1969）与 Brigid Mary Malone（1900–1984）的婚礼。记录未署作者，源站著录人物身份：坐者为新娘 Brigid
+  与新郎 Dan，立者为伴郎 Sean Hogan 与新娘的妹妹、伴娘 Aine Malone；来源标注为不详，经维基共享资源开放，公有领域。
 
 
   1921 年的爱尔兰正处于独立战争与条约谈判的动荡期，蒂珀雷里郡的乡村婚礼却保留了完整的仪式秩序：伴郎、伴娘与正式合影，说明这场婚姻是社区生活中的重要事件。照片由家族或社区保存，成为私人记忆与公共档案的交界——动荡年代里，婚礼是生活延续的声明。
@@ -87,6 +86,15 @@ note: '一张 1921 年 6 月 12 日的婚礼照片：爱尔兰蒂珀雷里郡，
   来源为维基共享资源，公有领域。看这张照片先注意人物的排位：坐者与新人的中心位置、立者的对称排布，是乡村婚礼合影的标准格式——照片的秩序反映了社区对婚礼仪式的理解；注意服饰细节，那是 1921 年爱尔兰乡村的着装样本。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Daniel Breen (1894-1969) and Brigid Mary Malone (1900-1984) wedding on 12 June 1》，作者或署名为作者不详（源站未著录），年代著录为1921。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Daniel Breen (1894-1969) and Brigid Mary Malone (1900-1984) wedding on 12 June 1921 in Cou by the attributed
+  maker (c. 1921) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected
+  themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
+  the object.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1921，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Daniel Breen (1894-1969) and Brigid Mary Malone (1900-1984) wedding on 12 June 1 (the
+  attributed maker, 1921) serves as a photographic print example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 ![Daniel Breen (1894-1969) and Brigid Ma](https://photo20c.chenhua.net/photos/1920s/auto-2cec4a34-6781bf95.jpg)
@@ -96,3 +104,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1921 年的爱尔兰正处于独立战争与条约谈判的动荡期，蒂珀雷里郡的乡村婚礼却保留了完整的仪式秩序：伴郎、伴娘与正式合影，说明这场婚姻是社区生活中的重要事件。照片由家族或社区保存，成为私人记忆与公共档案的交界——动荡年代里，婚礼是生活延续的声明。
 
 来源为维基共享资源，公有领域。看这张照片先注意人物的排位：坐者与新人的中心位置、立者的对称排布，是乡村婚礼合影的标准格式——照片的秩序反映了社区对婚礼仪式的理解；注意服饰细节，那是 1921 年爱尔兰乡村的着装样本。
+
+## English
+
+Daniel Breen (1894-1969) and Brigid Mary Malone (1900-1984) wedding on 12 June 1921 in Cou by the attributed maker (c. 1921) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, Daniel Breen (1894-1969) and Brigid Mary Malone (1900-1984) wedding on 12 June 1 (the attributed maker, 1921) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

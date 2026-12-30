@@ -39,13 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-09T12:09:05'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Eerste Wereldoorlog Luchtoorlog Een Franse zeppelin, Frans luchtschip wordt door een Duits, SFA022802327
-    | First World War, aerial war. A French zeppelin/airship under attack from a German plane. 1915. | https://beeldbank.spaarnestadphoto.com/search.pp?flush=1&multikeyword=SFA022802327&searchtype=0#ctr-thumbnails
+  description: Eerste Wereldoorlog Luchtoorlog Een Franse zeppelin, Frans luchtschip wordt door een Duits, SFA022802327 |
+    First World War, aerial war. A French zeppelin/airship under attack from a German plane. 1915. | https://beeldbank.spaarnestadphoto.com/search.pp?flush=1&multikeyword=SFA022802327&searchtype=0#ctr-thumbnails
     | 1915
   date_original: '1915'
   source_ref: File:Eerste Wereldoorlog Luchtoorlog Een Franse zeppelin, Frans luchtschip wordt door een Duits, SFA022802327.jpg
-  file_or_record: File:Eerste Wereldoorlog Luchtoorlog Een Franse zeppelin, Frans luchtschip wordt door een Duits,
-    SFA022802327.jpg
+  file_or_record: File:Eerste Wereldoorlog Luchtoorlog Een Franse zeppelin, Frans luchtschip wordt door een Duits, SFA022802327.jpg
 evidence:
   claim: 1915 《Eerste Wereldoorlog Luchtoorlog Een Fr》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
@@ -83,6 +82,15 @@ note: '一张约 1915 年的照片：第一次世界大战空战——一艘法�
   来源为荷兰 Spaarnestad 图片收藏，公有领域。看这张照片先注意两机的高度差与姿态：飞机在飞艇附近的机动位置，说明拍摄发生在交战中或战后很近的距离——这类影像的诞生本身就需要运气，因为拍摄者也可能在攻击之下；画面里的烟迹或弹着点是判断交战状态的线索。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Eerste Wereldoorlog Luchtoorlog Een Franse zeppelin, Frans luchtschip wordt door》，作者或署名为作者不详（源站未著录），年代著录为1915。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1915 and attributed to the attributed maker, Eerste Wereldoorlog Luchtoorlog Een Franse zeppelin,
+  Frans luchtschip wordt door een Duits uses photographic print to address selected themes imagery in the visual culture of
+  transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related
+  works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1915，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Eerste Wereldoorlog Luchtoorlog Een Franse zeppelin, Frans luchtschip
+  wordt door (the attributed maker, 1915) serves as a photographic print example of selected themes imagery and a point of
+  comparison with related works from the same region and across regions.
 ---
 
 ![Eerste Wereldoorlog Luchtoorlog Een Fr](https://photo20c.chenhua.net/photos/1910s/auto-cd92d782-a7d03b22.jpg)
@@ -92,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1915 年，飞艇与飞机同属交战双方的空中力量：飞艇用于侦察与轰炸，战斗机开始承担拦截任务；这张照片记录了法国飞艇被德国飞机攻击的瞬间，是早期空战影像的稀有类型——空中追逐在 1915 年还只是传说，照片让它有了图像证据。源站著录以荷兰语标注为『空战』主题。
 
 来源为荷兰 Spaarnestad 图片收藏，公有领域。看这张照片先注意两机的高度差与姿态：飞机在飞艇附近的机动位置，说明拍摄发生在交战中或战后很近的距离——这类影像的诞生本身就需要运气，因为拍摄者也可能在攻击之下；画面里的烟迹或弹着点是判断交战状态的线索。
+
+## English
+
+Dated around 1915 and attributed to the attributed maker, Eerste Wereldoorlog Luchtoorlog Een Franse zeppelin, Frans luchtschip wordt door een Duits uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Eerste Wereldoorlog Luchtoorlog Een Franse zeppelin, Frans luchtschip wordt door (the attributed maker, 1915) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

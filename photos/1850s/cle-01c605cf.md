@@ -75,6 +75,13 @@ note: '一张 1856 年的照片，源站题名「Gioachino Antonio Rossini」—
   看这张照片先找人物的眼神与姿态：罗西尼晚年的肖像多带疲惫与沉静——一张照片里的作曲家，他的声音早已传遍欧洲，而他的脸第一次被光留住。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Gioachino Antonio Rossini》，作者或署名为Nadar，年代著录为1856。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1856 by Nadar, Gioachino Antonio Rossini belongs to the visual tradition of transregional
+  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1856，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Gioachino Antonio Rossini (Nadar, 1856) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Gioachino Antonio Rossini](https://photo19c.chenhua.net/photos/1850s/cle-01c605cf-16fce0ff.jpg)
@@ -84,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 罗西尼晚年隐居巴黎，是当时欧洲音乐界的传奇人物；Nadar 的肖像以人物心理刻画著称，他拍过无数文人、艺术家与政要，罗西尼这张属于其名人肖像序列。1850 年代巴黎的摄影室正处黄金期：达盖尔式银版已让位给火棉胶湿版与蛋白印相，肖像照开始成为「文化名流」的公共形象。Nadar 本人也是作家居于塞纳河畔，工作室兼有沙龙功能。
 
 看这张照片先找人物的眼神与姿态：罗西尼晚年的肖像多带疲惫与沉静——一张照片里的作曲家，他的声音早已传遍欧洲，而他的脸第一次被光留住。
+
+## English
+
+Created around 1856 by Nadar, Gioachino Antonio Rossini belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Gioachino Antonio Rossini (Nadar, 1856) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

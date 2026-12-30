@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-10T20:35:41'
   raw_license: CC BY-SA 3.0
   credit: Imported from 500px ( archived version ) by the Archive Team . ( detail page )
-  description: '500px provided description: Wide angle lenses make composition tough, but they also allow for creative
-    perspectives. I would have liked nicer bokeh transitions with this lens; but wide angle lenses w…'
+  description: '500px provided description: Wide angle lenses make composition tough, but they also allow for creative perspectives.
+    I would have liked nicer bokeh transitions with this lens; but wide angle lenses w…'
   date_original: 14 June 2018, 21:21:56 (UTC)
   source_ref: File:Odd Paraphernalia (262284947).jpeg
   file_or_record: File:Odd Paraphernalia (262284947).jpeg
@@ -70,6 +70,14 @@ note: '一张 2018 年 6 月 14 日夜间拍摄的器材杂项照片，Alex Star
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 01a97481b4f6014dd52e8c1a2626be5c63ce7c4393b21b0c5568266b3421ab6e
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《广角镜头器材杂项》，作者或署名为Alex Stargazer，年代著录为14 June 2018, 21:21:56 (UTC)。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2018 by Alex Stargazer, Odd Paraphernalia (262284947).jpeg belongs to the visual tradition
+  of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为14 June 2018, 21:21:56 (UTC)，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Odd Paraphernalia (262284947).jpeg (Alex Stargazer, 2018) serves as a
+  photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 
@@ -82,3 +90,9 @@ image_sha256: 01a97481b4f6014dd52e8c1a2626be5c63ce7c4393b21b0c5568266b3421ab6e
 看这堆杂项先找广角镜头：它的焦距与口径——广角的力量是包容，代价是边缘拉伸，收藏它的人显然两种都认。
 
 杂项收藏的物理布局被直接记录——广角镜头在其中的角色与体积可见，收藏者对视角多样性的偏好写在布局里。
+
+## English
+
+Created around 2018 by Alex Stargazer, Odd Paraphernalia (262284947).jpeg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Odd Paraphernalia (262284947).jpeg (Alex Stargazer, 2018) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

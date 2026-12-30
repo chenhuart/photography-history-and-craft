@@ -39,11 +39,11 @@ license_snapshot:
   fetched_at: '2026-11-09T07:24:02'
   raw_license: Public domain
   credit: Powerhouse Museum from Sydney, Australia
-  description: 'Electric trams, King Street, Sydney, 1900 | Format: Glass plate negative. Rights Info: No known
-    restrictions on publication. Repository: Tyrrell Photographic Collection, Powerhouse Museum www.powerhousemuseum.com/collection/database/collection=The_Tyrrell_Photographic
-    Part Of: Powerhouse Museum Collection General information about the Powerhouse Museum Collection is available
-    at www.powerhousemuseum.com/collection/database Persistent URL: [1] Acquisition credit line: Gift of Australian
-    Consolidated Press under the Taxation Incentives for the Arts Scheme, 1985 | Trams, King Street, Sydney | 190'
+  description: 'Electric trams, King Street, Sydney, 1900 | Format: Glass plate negative. Rights Info: No known restrictions
+    on publication. Repository: Tyrrell Photographic Collection, Powerhouse Museum www.powerhousemuseum.com/collection/database/collection=The_Tyrrell_Photographic
+    Part Of: Powerhouse Museum Collection General information about the Powerhouse Museum Collection is available at www.powerhousemuseum.com/collection/database
+    Persistent URL: [1] Acquisition credit line: Gift of Australian Consolidated Press under the Taxation Incentives for the
+    Arts Scheme, 1985 | Trams, King Street, Sydney | 190'
   date_original: '1900'
   source_ref: File:Electric trams, King Street, Sydney, 1900.jpg
   file_or_record: File:Electric trams, King Street, Sydney, 1900.jpg
@@ -87,6 +87,14 @@ note: '一张 1900 年的玻璃底片照片：澳大利亚悉尼国王街（King
   看这张照片先找电车与架空线的关系，再对比街道宽度与两侧建筑——电动交通改变街道，街道也塑造了电动交通。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《Electric trams, King Street, Sydney, 1900》，作者或署名为Powerhouse Museum from Sydney, Australia，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Electric trams, King Street, Sydney, 1900 by Powerhouse Museum from Sydney, Australia (c. 1900) is a photographic
+  print work in the regional visual tradition tradition of Oceania. The image opens a selected themes theme: consider how
+  the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为大洋洲序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Oceania sequence, Electric trams, King Street, Sydney, 1900 (Powerhouse Museum from Sydney, Australia,
+  1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Electric trams, King Street, Sydney, 1](https://photo20c.chenhua.net/photos/1900s/auto-7b03bedd-05820684.jpg)
@@ -98,3 +106,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Powerhouse Museum（-powerhouse 科技博物馆）的收藏以交通与工业影像见长，这批泰瑞尔收藏是研究悉尼城市史的重要图像库。公有领域意味着可自由复制与再利用。
 
 看这张照片先找电车与架空线的关系，再对比街道宽度与两侧建筑——电动交通改变街道，街道也塑造了电动交通。
+
+## English
+
+Electric trams, King Street, Sydney, 1900 by Powerhouse Museum from Sydney, Australia (c. 1900) is a photographic print work in the regional visual tradition tradition of Oceania. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Oceania sequence, Electric trams, King Street, Sydney, 1900 (Powerhouse Museum from Sydney, Australia, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-08T22:15:06'
   raw_license: Public domain
   credit: Lockeyear W T (Capt), Malindine E G (Capt), No 5 Army Film & Photographic Unit
-  description: Winston Churchill in Berlin, July 1945 BU8962 | Winston Churchill in Berlin, July 1945 Prime Minister
-    Winston Churchill leaves the ruins of Adolf Hitler's Chancellery in Berlin, Germany, on 16 July 1945. | http://media.iwm.org.uk/iwm/mediaLib//39/media-39534/large.jpg
+  description: Winston Churchill in Berlin, July 1945 BU8962 | Winston Churchill in Berlin, July 1945 Prime Minister Winston
+    Churchill leaves the ruins of Adolf Hitler's Chancellery in Berlin, Germany, on 16 July 1945. | http://media.iwm.org.uk/iwm/mediaLib//39/media-39534/large.jpg
     This photograph BU 8962 comes from the collections of the Imperial War Museums . | Taken on 16 July 1945
   date_original: '1945'
   source_ref: File:Winston Churchill in Berlin, July 1945 BU8962.jpg
@@ -71,8 +71,8 @@ image_repo: 20century
 image_original_sha256: dfcb922d2415320bc1c9d2775726cacb74167eba45931f445f4659ddec81c4be
 image_processing: long-edge-1600-q82
 topic_note: 人工按题名/画面复核校正
-note: '一张 1945 年 7 月 16 日的柏林纪实照片：英国首相温斯顿·丘吉尔走出阿道夫·希特勒的总理府（Chancellery）废墟。记录出自英国陆军第五军电影与摄影队，署名上尉 Lockeyear W T 与
-  Malindine E G，影像属帝国战争博物馆馆藏（编号 BU 8962），经维基共享资源开放，公有领域。
+note: '一张 1945 年 7 月 16 日的柏林纪实照片：英国首相温斯顿·丘吉尔走出阿道夫·希特勒的总理府（Chancellery）废墟。记录出自英国陆军第五军电影与摄影队，署名上尉 Lockeyear W T 与 Malindine
+  E G，影像属帝国战争博物馆馆藏（编号 BU 8962），经维基共享资源开放，公有领域。
 
 
   1945 年 7 月波茨坦会议召开前后，丘吉尔、杜鲁门与斯大林在柏林近郊会谈；丘吉尔此行走进希特勒总理府的废墟，胜利者的姿态被随军摄影队记录。第三帝国的权力中枢成为断壁残垣，照片的政治意义正在于此：废墟是胜利的证据，也是权力更替的舞台。
@@ -81,6 +81,13 @@ note: '一张 1945 年 7 月 16 日的柏林纪实照片：英国首相温斯顿
   看这张照片先看人物与废墟的关系：丘吉尔在希特勒总理府前的站位、断墙的高度——一个人站在独裁者的废墟前，构图本身就是历史——独裁者的权力中枢，成了胜利者拍照的背景板——废墟即胜利。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Winston Churchill in Berlin, July 1945》，作者或署名为作者不详（源站未著录），年代著录为1945。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1945 by the attributed maker, Winston Churchill in Berlin, July 1945 belongs to the visual
+  tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual
+  tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1945，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Winston Churchill in Berlin, July 1945 (the attributed maker, 1945) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Winston Churchill in Berlin, July 1945](https://photo20c.chenhua.net/photos/1940s/auto-9a76eac6-dfcb922d.jpg)
@@ -90,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1945 年 7 月波茨坦会议召开前后，丘吉尔、杜鲁门与斯大林在柏林近郊会谈；丘吉尔此行走进希特勒总理府的废墟，胜利者的姿态被随军摄影队记录。第三帝国的权力中枢成为断壁残垣，照片的政治意义正在于此：废墟是胜利的证据，也是权力更替的舞台。
 
 看这张照片先看人物与废墟的关系：丘吉尔在希特勒总理府前的站位、断墙的高度——一个人站在独裁者的废墟前，构图本身就是历史——独裁者的权力中枢，成了胜利者拍照的背景板——废墟即胜利。
+
+## English
+
+Created around 1945 by the attributed maker, Winston Churchill in Berlin, July 1945 belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, Winston Churchill in Berlin, July 1945 (the attributed maker, 1945) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

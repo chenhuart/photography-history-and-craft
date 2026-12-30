@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: f24b8aef2a29d538bfe90ecb5477ae912aab3ebef4d5e5ed809a70aee7dcedc4
 image_processing: long-edge-1600-q82
-note: '一张约 1866 年的蛋白印相照片：拿破仑三世的宫廷群像马赛克（拼版）作品。记录署名法国摄影家 André Adolphe-Eugène Disdéri（1819–1889），现藏克利夫兰艺术博物馆（编号 2019.69），以
-  CC0 开放。
+note: '一张约 1866 年的蛋白印相照片：拿破仑三世的宫廷群像马赛克（拼版）作品。记录署名法国摄影家 André Adolphe-Eugène Disdéri（1819–1889），现藏克利夫兰艺术博物馆（编号 2019.69），以 CC0
+  开放。
 
 
   Disdéri 是「名片照」的发明者：多镜头相机一次底片拍出八张同一人像，让肖像第一次大规模进入中产家庭；他也以宫廷委托著称。这件作品题为「马赛克」，应是把多帧影像拼排成一个整体画面的做法——单个宫廷人物各成一格，合起来构成一幅群像。蛋白印相是
@@ -75,6 +75,16 @@ note: '一张约 1866 年的蛋白印相照片：拿破仑三世的宫廷群像�
   看这张照片先数格子里的人数与排列方式，再看每一格的边框——拼版照的「整体」是排版出来的，单格的质感才是摄影本身。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: '本页是一件收录于跨地域图像序列的蛋白印相文献《Mosaique: The Imperial Court of Napoleon III》，作者或署名为André Adolphe-Eugène Disdéri，年代著录为c.
+  1866。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。'
+description_en: 'Mosaique: The Imperial Court of Napoleon III (André Adolphe-Eugène Disdéri, c. 1866) is a albumen print work
+  from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.'
+why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为c. 1866，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: 'In the transregional contexts sequence, Mosaique: The Imperial Court of Napoleon III (André Adolphe-Eugène Disdéri,
+  1866) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.'
 ---
 
 ![Mosaique: The Imperial Court of Napoleon III](https://photo19c.chenhua.net/photos/1860s/cle-cdf6856d-f24b8aef.jpg)
@@ -84,3 +94,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Disdéri 是「名片照」的发明者：多镜头相机一次底片拍出八张同一人像，让肖像第一次大规模进入中产家庭；他也以宫廷委托著称。这件作品题为「马赛克」，应是把多帧影像拼排成一个整体画面的做法——单个宫廷人物各成一格，合起来构成一幅群像。蛋白印相是 1850 至 80 年代的主流工艺：影像由蛋清与盐制成，影调细腻而偏暖，是那个年代相册与挂图的标准质地；拼版加印相，正是把「拍得到」变成「看得起」的两种技术叠在一起。
 
 看这张照片先数格子里的人数与排列方式，再看每一格的边框——拼版照的「整体」是排版出来的，单格的质感才是摄影本身。
+
+## English
+
+Mosaique: The Imperial Court of Napoleon III (André Adolphe-Eugène Disdéri, c. 1866) is a albumen print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Mosaique: The Imperial Court of Napoleon III (André Adolphe-Eugène Disdéri, 1866) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

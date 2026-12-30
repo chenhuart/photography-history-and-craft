@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T09:37:23'
   raw_license: Public domain
   credit: Boyer, Dwight
-  description: 'Miami and Erie Canal boat, Ohio (approximately 1900) - DPLA - f952cf2b98d21d51862c62a921c6024b |
-    A circa 1900 view of a man standing near the stern of a canal boat as it is pulled underneath a railroad bridge
-    on the Miami and Erie Canal. Terms associated with the photograph are: Canal-boats | Railroad bridges | Miami
-    and Erie Canal (Ohio) | File URL IIIF manifest Catalog record | 1900'
+  description: 'Miami and Erie Canal boat, Ohio (approximately 1900) - DPLA - f952cf2b98d21d51862c62a921c6024b | A circa 1900
+    view of a man standing near the stern of a canal boat as it is pulled underneath a railroad bridge on the Miami and Erie
+    Canal. Terms associated with the photograph are: Canal-boats | Railroad bridges | Miami and Erie Canal (Ohio) | File URL
+    IIIF manifest Catalog record | 1900'
   date_original: '1900'
   source_ref: File:Miami and Erie Canal boat, Ohio (approximately 1900) - DPLA - f952cf2b98d21d51862c62a921c6024b.jpg
   file_or_record: File:Miami and Erie Canal boat, Ohio (approximately 1900) - DPLA - f952cf2b98d21d51862c62a921c6024b.jpg
@@ -85,6 +85,16 @@ note: '一张约 1900 年的纪实照片：俄亥俄州迈阿密-伊利运河（
   看这张照片先找桥拱与船的空隙：船过桥的空间就是运河时代的尺度；再看船尾的人——牵引与操舵的分工。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Miami and Erie Canal boat, Ohio (approximately 1900) - DPLA - f952cf2b98d21d5186》，作者或署名为Boyer,
+  Dwight，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Miami and Erie Canal boat, Ohio (approximately 1900) - DPLA - f952cf2b98d21d51862c62a921c6 by Boyer, Dwight
+  (c. 1900) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected
+  themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
+  the object.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Miami and Erie Canal boat, Ohio (approximately 1900) - DPLA - f952cf2b98d21d5186
+  (Boyer, Dwight, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![Miami and Erie Canal boat, Ohio (approximately 1900) - DPLA - f952cf2b98d21d51862c62a921c6024b](https://photo20c.chenhua.net/photos/1900s/auto-fea1aa3d-2b42532c.jpg)
@@ -96,3 +106,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1900 年的迈阿密-伊利运河已近衰落期：1911 年后逐渐废弃；这张照片记录了运河时代与铁路时代交叠的瞬间。公有领域开放。
 
 看这张照片先找桥拱与船的空隙：船过桥的空间就是运河时代的尺度；再看船尾的人——牵引与操舵的分工。
+
+## English
+
+Miami and Erie Canal boat, Ohio (approximately 1900) - DPLA - f952cf2b98d21d51862c62a921c6 by Boyer, Dwight (c. 1900) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the North America sequence, Miami and Erie Canal boat, Ohio (approximately 1900) - DPLA - f952cf2b98d21d5186 (Boyer, Dwight, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

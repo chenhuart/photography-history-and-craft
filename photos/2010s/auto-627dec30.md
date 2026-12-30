@@ -37,10 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T09:58:39'
   raw_license: Public domain
   credit: NASA / JPL - Caltech / Malin Space Science Systems .
-  description: 'Photograph of Mars by NASA''s Curiosity rover using Mastcam Left - 20120809-04 | A photograph of
-    the surface of Mars by NASA rover Curiosity using Mastcam: Left (MAST_LEFT) on Mars solar day 3 (Sol 3; 2012-08-09
-    05:40:29 UTC). | http://mars.jpl.nasa.gov/msl/multimedia/raw/?rawid=0003ML0000095000I1_DXXX&s=3 . | 2012-08-09
-    05:40:29'
+  description: 'Photograph of Mars by NASA''s Curiosity rover using Mastcam Left - 20120809-04 | A photograph of the surface
+    of Mars by NASA rover Curiosity using Mastcam: Left (MAST_LEFT) on Mars solar day 3 (Sol 3; 2012-08-09 05:40:29 UTC).
+    | http://mars.jpl.nasa.gov/msl/multimedia/raw/?rawid=0003ML0000095000I1_DXXX&s=3 . | 2012-08-09 05:40:29'
   date_original: '2012'
   source_ref: File:Photograph of Mars by NASA's Curiosity rover using Mastcam Left - 20120809-04.jpg
   file_or_record: File:Photograph of Mars by NASA's Curiosity rover using Mastcam Left - 20120809-04.jpg
@@ -80,6 +79,13 @@ note: '一帧 2012 年 8 月的火星影像：好奇号火星车以桅杆相机�
   补充：画面为好奇号桅杆相机左机位拍摄的火星表面；观看时先找地平走向，再看岩石分布——与同任务另一帧互为补充，两机位构成最初的立体视角。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Photograph of Mars by NASA's Curiosity》，作者或署名为NASA，年代著录为2012。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2012 by NASA, Photograph of Mars by NASA''s Curiosity belongs to the visual tradition of transregional
+  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2012，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Photograph of Mars by NASA's Curiosity (NASA, 2012) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Photograph of Mars by NASA's Curiosity](https://photo21c.chenhua.net/photos/2010s/auto-627dec30-66751446.jpg)
@@ -90,3 +96,9 @@ Sol 3 的环拍序列继续进行：几分钟一帧，角度渐转，直到覆�
 
 看这帧影像先找远处地平线的坡度：好奇号停在一个缓坡上——着陆点的「地形」，就是从这类单帧里被读出来的。
 补充：画面为好奇号桅杆相机左机位拍摄的火星表面；观看时先找地平走向，再看岩石分布——与同任务另一帧互为补充，两机位构成最初的立体视角。
+
+## English
+
+Created around 2012 by NASA, Photograph of Mars by NASA's Curiosity belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Photograph of Mars by NASA's Curiosity (NASA, 2012) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

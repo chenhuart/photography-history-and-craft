@@ -64,17 +64,23 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 032226d985886035630c672e93225c34e610d5fcb1227b388947bf66db9bfa51
 image_processing: long-edge-1600-q82
-note: '一张约 1871 年的纪实照片：「View of the Great Wall, China」——中国长城景观。记录署名 John Thomson（苏格兰，1837–1921），来源克利夫兰艺术博物馆，馆藏编号
-  1996.248，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
+note: '一张约 1871 年的纪实照片：「View of the Great Wall, China」——中国长城景观。记录署名 John Thomson（苏格兰，1837–1921），来源克利夫兰艺术博物馆，馆藏编号 1996.248，CC0
+  1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
 
 
-  Thomson 是苏格兰摄影先驱，1871–77 年间受托系统拍摄中国，长城是他中国影像里被反复取景的地标——在西方观众的理解里，长城是「中国」最凝练的视觉符号；照片把它拍成风景，也就把它拍成了国家形象的一部分。1870
-  年代长城处于年久失修的状态，部分墙体已坍塌，影像因此兼有记录与存证的双重价值。当时的照片多为蛋白印相：银褐色调里，城墙沿山脊的走向与砖石的质感靠影调分层交代。
+  Thomson 是苏格兰摄影先驱，1871–77 年间受托系统拍摄中国，长城是他中国影像里被反复取景的地标——在西方观众的理解里，长城是「中国」最凝练的视觉符号；照片把它拍成风景，也就把它拍成了国家形象的一部分。1870 年代长城处于年久失修的状态，部分墙体已坍塌，影像因此兼有记录与存证的双重价值。当时的照片多为蛋白印相：银褐色调里，城墙沿山脊的走向与砖石的质感靠影调分层交代。
 
 
   看这张照片先读城墙与山的关系：墙体如何随山势起伏——长城影像的看点是「因地形而成形」：每一段墙都是山体的一部分；再看墙头的敌楼与残整对比，那是判断段落与年代的直接线索。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中国图像序列的纪实照片文献《View of the Great Wall, China》，作者或署名为John Thomson，年代著录为c. 1871。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'View of the Great Wall, China by John Thomson (c. 1871) is a photographic print work in the regional visual
+  tradition tradition of China. The image opens a landscape theme: consider how the main subject is framed, how space and
+  colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为c. 1871，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the China sequence, View of the Great Wall, China (John Thomson, 1871) serves as a photographic print example
+  of landscape imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![View of the Great Wall, China](https://photo19c.chenhua.net/photos/1870s/cle-7edb38bc-032226d9.jpg)
@@ -84,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Thomson 是苏格兰摄影先驱，1871–77 年间受托系统拍摄中国，长城是他中国影像里被反复取景的地标——在西方观众的理解里，长城是「中国」最凝练的视觉符号；照片把它拍成风景，也就把它拍成了国家形象的一部分。1870 年代长城处于年久失修的状态，部分墙体已坍塌，影像因此兼有记录与存证的双重价值。当时的照片多为蛋白印相：银褐色调里，城墙沿山脊的走向与砖石的质感靠影调分层交代。
 
 看这张照片先读城墙与山的关系：墙体如何随山势起伏——长城影像的看点是「因地形而成形」：每一段墙都是山体的一部分；再看墙头的敌楼与残整对比，那是判断段落与年代的直接线索。
+
+## English
+
+View of the Great Wall, China by John Thomson (c. 1871) is a photographic print work in the regional visual tradition tradition of China. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the China sequence, View of the Great Wall, China (John Thomson, 1871) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

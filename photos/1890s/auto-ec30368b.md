@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T11:31:58'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Seattle Daily Times newspaper office, ca. 1896 | Seattle Daily Times newspaper office, ca. 1886 |
-    Seattle Photographs | circa 1896 date QS:P571,+1896-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Seattle Daily Times newspaper office, ca. 1896 | Seattle Daily Times newspaper office, ca. 1886 | Seattle Photographs
+    | circa 1896 date QS:P571,+1896-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1896'
   source_ref: File:Seattle Daily Times newspaper office, ca 1896 (SEATTLE 3113).jpg
   file_or_record: File:Seattle Daily Times newspaper office, ca 1896 (SEATTLE 3113).jpg
@@ -80,6 +80,14 @@ note: '一张约 1896 年的纪实照片：「Seattle Daily Times newspaper offi
   看这张照片先找营业柜台、办公桌椅与铅字排字设备的痕迹——一座城市的舆论机器，在照片里是有具体房间和设备的。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Seattle Daily Times newspaper office, ca. 1896》，作者或署名为作者不详（源站未著录），年代著录为1896。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Seattle Daily Times newspaper office, ca. 1896 by the attributed maker (c. 1896) is a photographic print
+  work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how
+  the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1896，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Seattle Daily Times newspaper office, ca. 1896 (the attributed maker, 1896) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Seattle Daily Times newspaper office, ca. 1896](https://photo19c.chenhua.net/photos/1890s/auto-ec30368b-6fe341ae.jpg)
@@ -89,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 《每日时报》是西雅图最有影响的报纸之一；世纪末的美国西部城市正经历快速扩张，报纸既是城市的商业机构，也是公共生活的中枢——新闻、广告、市政争论都在报馆里成形。这类报馆照片属于城市记录影像：办公空间、排字房与营业柜台，构成一座城市发声的现场。十九世纪末的报馆照片多为干版底片印相，画面清晰、层次平实，适合档案保存；照片里的桌椅、柜台与铅字设备，就是新闻业的实体。
 
 看这张照片先找营业柜台、办公桌椅与铅字排字设备的痕迹——一座城市的舆论机器，在照片里是有具体房间和设备的。
+
+## English
+
+Seattle Daily Times newspaper office, ca. 1896 by the attributed maker (c. 1896) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the North America sequence, Seattle Daily Times newspaper office, ca. 1896 (the attributed maker, 1896) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

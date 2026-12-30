@@ -37,8 +37,7 @@ license_snapshot:
   fetched_at: '2026-11-09T09:56:00'
   raw_license: Public domain
   credit: 作者不详（源站未著录）
-  description: Sennaia-1900 | Sennaya Square in Saint Petersburg as photographed in 1900. | 作者不详（源站未著录） | Taken
-    in 1900
+  description: Sennaia-1900 | Sennaya Square in Saint Petersburg as photographed in 1900. | 作者不详（源站未著录） | Taken in 1900
   date_original: '1900'
   source_ref: File:Sennaia-1900.jpg
   file_or_record: File:Sennaia-1900.jpg
@@ -76,6 +75,13 @@ note: '一张 1900 年的纪实照片：圣彼得斯堡的 Sennaya 广场（Senn
   广场周边在 19 世纪末是干草市场与手工业区，人流混杂。世纪之交的圣彼得堡影像多由职业摄影师拍摄，用于相册与明信片发行，是研究帝国首都城市面貌的常用材料。圣彼得堡的中心广场在世纪之交是帝国权力的展示面：建筑立面、广场铺装与人流共同构成首都的形象。这类照片经相册与明信片发行，是研究沙俄末期城市面貌的常用图像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Sennaia-1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1900 by the attributed maker, Sennaia-1900 belongs to the visual tradition of transregional
+  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Sennaia-1900 (the attributed maker, 1900) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Sennaia-1900](https://photo20c.chenhua.net/photos/1900s/auto-c9fabf65-87a4b84d.jpg)
@@ -83,3 +89,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张 1900 年的纪实照片：圣彼得斯堡的 Sennaya 广场（Sennaya Square）。记录署名作者不详，经维基共享资源开放，公有领域；拍摄于 1900 年。
 
 源站著录很简短：1900 年拍摄的圣彼得斯堡 Sennaya 广场。Sennaya 广场是圣彼得堡的老城中心之一，周边在 19 世纪末是干草市场与人流密集区。世纪之交的俄国城市影像多由职业摄影师拍摄，用于相册出版与明信片发行。看这张照片先注意广场的开阔度与周围建筑，再找行人与马车的分布——帝国首都的中心广场在世纪之交的日常面貌。Sennaya 广场周边在 19 世纪末是干草市场与手工业区，人流混杂。世纪之交的圣彼得堡影像多由职业摄影师拍摄，用于相册与明信片发行，是研究帝国首都城市面貌的常用材料。圣彼得堡的中心广场在世纪之交是帝国权力的展示面：建筑立面、广场铺装与人流共同构成首都的形象。这类照片经相册与明信片发行，是研究沙俄末期城市面貌的常用图像。
+
+## English
+
+Created around 1900 by the attributed maker, Sennaia-1900 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Sennaia-1900 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

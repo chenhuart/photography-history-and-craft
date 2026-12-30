@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T09:58:22'
   raw_license: Public domain
   credit: Department of State. Agency for International Development. 1961-10/1/1979
-  description: 'Dunkirk] - [Marshall Plan Helps Revive Dunkirk | This file was contributed to Wikimedia Commons
-    by National Archives and Records Administration as part of a cooperation project. The donation was facilitated
-    by the Digital Public Library of America , via its partner Digital Public Library of America . Record in source
-    catalog DPLA identifier: 34dc23f017de2c166afb154380a4487b National Archives Identifier: 19974975 | 1948-01-01/1967-12-31'
+  description: 'Dunkirk] - [Marshall Plan Helps Revive Dunkirk | This file was contributed to Wikimedia Commons by National
+    Archives and Records Administration as part of a cooperation project. The donation was facilitated by the Digital Public
+    Library of America , via its partner Digital Public Library of America . Record in source catalog DPLA identifier: 34dc23f017de2c166afb154380a4487b
+    National Archives Identifier: 19974975 | 1948-01-01/1967-12-31'
   date_original: '1948'
   source_ref: File:Dunkirk) - (Marshall Plan Helps Revive Dunkirk - DPLA - 34dc23f017de2c166afb154380a4487b.jpg
   file_or_record: File:Dunkirk) - (Marshall Plan Helps Revive Dunkirk - DPLA - 34dc23f017de2c166afb154380a4487b.jpg
@@ -80,6 +80,14 @@ note: '一张 1948 年的纪实照片：马歇尔计划帮助敦刻尔克（Dunk
   看这张照片先看重建的迹象：港口的设施、作业的场面——一座城市的复兴，从码头开始装卸——援助的物资先上岸，生活才回到岸上——码头重启之日，就是城市重生之时。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的航天影像文献《Dunkirk) - (Marshall Plan Helps Revive》，作者或署名为U.S. Department of State，年代著录为1948。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1948 by U.S. Department of State, Dunkirk) - (Marshall Plan Helps Revive belongs to the visual
+  tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within
+  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件航天影像样本，年代著录为1948，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Dunkirk) - (Marshall Plan Helps Revive (U.S. Department of State, 1948)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Dunkirk) - (Marshall Plan Helps Revive](https://photo20c.chenhua.net/photos/1940s/auto-f8f928c6-373d8447.jpg)
@@ -89,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 敦刻尔克在二战中遭严重轰炸，城市与港口设施毁坏；1948 年，马歇尔计划的援助开始输入法国，敦刻尔克的港口重建与工业恢复是受援项目之一。这批照片出自国务院公共影像档案，与同系列照片一起，构成「马歇尔计划在西欧」的视觉记录——港口是援助的第一站：一座战争中被毁坏的港口城市，如何在援助下重新开始。
 
 看这张照片先看重建的迹象：港口的设施、作业的场面——一座城市的复兴，从码头开始装卸——援助的物资先上岸，生活才回到岸上——码头重启之日，就是城市重生之时。
+
+## English
+
+Created around 1948 by U.S. Department of State, Dunkirk) - (Marshall Plan Helps Revive belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Dunkirk) - (Marshall Plan Helps Revive (U.S. Department of State, 1948) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

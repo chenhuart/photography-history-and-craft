@@ -68,13 +68,19 @@ note: '一张 1863 至 1870 年间拍摄的南亚纪实照片：加尔各答（C
   2024.5.48），以 CC0 开放。
 
 
-  源站著录只给出题名，画面细节待核。加尔各答是英属印度最重要的港口城市，旧法院街是行政与商业中心：临街的银行、商栈与办公建筑，构成殖民城市的核心区：行政、商业与居住在此叠合。Bourne 这批印度城市影像记录了 1860
-  年代南亚都会的表象——街道、建筑、行人与车辆，是读殖民城市空间的一手材料：街道照片的价值，在于保存了城市运行的表面，以及表面之下的等级与秩序。
+  源站著录只给出题名，画面细节待核。加尔各答是英属印度最重要的港口城市，旧法院街是行政与商业中心：临街的银行、商栈与办公建筑，构成殖民城市的核心区：行政、商业与居住在此叠合。Bourne 这批印度城市影像记录了 1860 年代南亚都会的表象——街道、建筑、行人与车辆，是读殖民城市空间的一手材料：街道照片的价值，在于保存了城市运行的表面，以及表面之下的等级与秩序。
 
 
   看这张照片先找建筑的立面：柱廊、窗的节奏与招牌，是读商业街道的基本线索；再看街道上的车辆与行人——城市照片的价值，正在于保存了日常流动的样子。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Calcutta. Old Court House Street》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1863 and attributed to Samuel Bourne, Calcutta. Old Court House Street uses photographic print
+  to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing
+  its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Calcutta. Old Court House Street (Samuel Bourne, 1863) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Calcutta. Old Court House Street](https://photo19c.chenhua.net/photos/1860s/cle-fe8a5b75-e1bf5933.jpg)
@@ -84,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录只给出题名，画面细节待核。加尔各答是英属印度最重要的港口城市，旧法院街是行政与商业中心：临街的银行、商栈与办公建筑，构成殖民城市的核心区：行政、商业与居住在此叠合。Bourne 这批印度城市影像记录了 1860 年代南亚都会的表象——街道、建筑、行人与车辆，是读殖民城市空间的一手材料：街道照片的价值，在于保存了城市运行的表面，以及表面之下的等级与秩序。
 
 看这张照片先找建筑的立面：柱廊、窗的节奏与招牌，是读商业街道的基本线索；再看街道上的车辆与行人——城市照片的价值，正在于保存了日常流动的样子。
+
+## English
+
+Dated around 1863 and attributed to Samuel Bourne, Calcutta. Old Court House Street uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the South Asia sequence, Calcutta. Old Court House Street (Samuel Bourne, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

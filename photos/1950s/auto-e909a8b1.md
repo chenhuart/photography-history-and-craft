@@ -39,8 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T09:24:21'
   raw_license: Public domain
   credit: Gardiner & James Families
-  description: Priory Street School for boys, class of 1956 | Priory Street school in Monmouth , Monmouthshire.
-    Class photo for 1956. | Family Archive | 1956
+  description: Priory Street School for boys, class of 1956 | Priory Street school in Monmouth , Monmouthshire. Class photo
+    for 1956. | Family Archive | 1956
   date_original: '1956'
   source_ref: File:Priory Street School for boys, class of 1956.jpg
   file_or_record: File:Priory Street School for boys, class of 1956.jpg
@@ -81,6 +81,14 @@ note: '一张 1956 年的纪实照片：英国蒙矛斯（Monmouth）的 Priory 
   1956 年的合影成了地方档案，蒙矛斯的小学校史因此多了一页。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Priory Street School for boys, class of 1956》，作者或署名为Gardiner & James Families，年代著录为1956。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1956 and attributed to Gardiner & James Families, Priory Street School for boys, class of 1956
+  uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part
+  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1956，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Priory Street School for boys, class of 1956 (Gardiner & James Families,
+  1956) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Priory Street School for boys, class o](https://photo20c.chenhua.net/photos/1950s/auto-e909a8b1-157ca00d.jpg)
@@ -90,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1956 年的英国小镇学校，班级合影是学年标准记录：学生按身高排座、教师居中，背景多为校园建筑。这批照片由 Gardiner 与 James 家族保存并进入公共流通，属于家庭记忆与地方档案的交汇——一个班级合影里的孩子，就是小镇五十年后的一代人。
 
 看这张照片先看排座：前排坐姿、后排站位、教师的居中——一张 1956 年的班级合影，就是战后英国校园生活的标准切片；照片出自家族档案，说明它被保存了几代人，是家庭记忆与公共档案的交汇，照片因此有了双重身份，家族与档案馆各存一份记忆，班级合影因此进入公共流通，一张 1956 年的合影成了地方档案，蒙矛斯的小学校史因此多了一页。
+
+## English
+
+Dated around 1956 and attributed to Gardiner & James Families, Priory Street School for boys, class of 1956 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Priory Street School for boys, class of 1956 (Gardiner & James Families, 1956) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

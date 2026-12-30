@@ -74,6 +74,13 @@ note: '一张 1860 年代的照片：《卡尔纳克：荷鲁斯巨塔》（Karn
   补充：画面为卡尔纳克荷鲁斯巨塔，塔门与雕塑构成主体；观看时先找巨塔的体量，再看浮雕的分布。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Karnak, Les Pylônes d'Horus》，作者或署名为Henri Béchard，年代著录为1860s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Karnak, Les Pylônes d'Horus (Henri Béchard, c. 1860) is a photographic print work from West Asia and North
+  Africa, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1860s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the West Asia and North Africa sequence, Karnak, Les Pylônes d'Horus (Henri Béchard, 1860) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Karnak, Les Pylônes d'Horus](https://photo19c.chenhua.net/photos/1860s/cle-13fdccec-cfae8ef3.jpg)
@@ -84,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这张照片先量巨塔的体量：塔门前的广场、倒伏的柱与如今的尺度差——1860 年代的影集照片承担的是「为远方建档」的功能，塔上的雕刻细节在照片中仍可辨识。
 补充：画面为卡尔纳克荷鲁斯巨塔，塔门与雕塑构成主体；观看时先找巨塔的体量，再看浮雕的分布。
+
+## English
+
+Karnak, Les Pylônes d'Horus (Henri Béchard, c. 1860) is a photographic print work from West Asia and North Africa, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the West Asia and North Africa sequence, Karnak, Les Pylônes d'Horus (Henri Béchard, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

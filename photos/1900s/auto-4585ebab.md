@@ -39,12 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-09T11:31:37'
   raw_license: Public domain
   credit: Detroit Publishing Co
-  description: South Branch of the Chicago River at 14th Street 1900 photochrom | View north along the South Branch
-    of the Chicago River at 14th Street in 1900. The Iowa, Rock Island "A" and Rock Island "B" grain elevators are
-    visible. This section of the river was filled in as part of a river straightening project in 1927–9. | This
-    image is available from the United States Library of Congress 's Prints and Photographs division under the digital
-    ID ppmsca.18101 . This tag does not indicate the copyright status of the attached work. A normal copyright tag
-    is still required. See Commons:Licensing . | 1900
+  description: South Branch of the Chicago River at 14th Street 1900 photochrom | View north along the South Branch of the
+    Chicago River at 14th Street in 1900. The Iowa, Rock Island "A" and Rock Island "B" grain elevators are visible. This
+    section of the river was filled in as part of a river straightening project in 1927–9. | This image is available from
+    the United States Library of Congress 's Prints and Photographs division under the digital ID ppmsca.18101 . This tag
+    does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing
+    . | 1900
   date_original: '1900'
   source_ref: File:South Branch of the Chicago River at 14th Street 1900 photochrom.jpg
   file_or_record: File:South Branch of the Chicago River at 14th Street 1900 photochrom.jpg
@@ -75,9 +75,9 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 53c0fc703437c0289dc3eba1ab0e8dd53cf4c10402e24b76e9f61a39ded1e961
 image_processing: long-edge-1600-q82
-note: '一张 1900 年的彩色照相（photochrom）印刷影像：芝加哥河南支（South Branch of the Chicago River）第 14 街一带向北望去的景象。记录出自底特律出版公司（Detroit
-  Publishing Co.），属彩色印刷品类，藏于美国国会图书馆，经维基共享资源开放，公有领域。源站著录点出了画面要素：爱荷华号（Iowa）、 Rock Island A 与 Rock Island B 两座谷物升降机的塔楼可见；这一河段后来在
-  1927–29 年的河道 straightening 工程中被填平。
+note: '一张 1900 年的彩色照相（photochrom）印刷影像：芝加哥河南支（South Branch of the Chicago River）第 14 街一带向北望去的景象。记录出自底特律出版公司（Detroit Publishing
+  Co.），属彩色印刷品类，藏于美国国会图书馆，经维基共享资源开放，公有领域。源站著录点出了画面要素：爱荷华号（Iowa）、 Rock Island A 与 Rock Island B 两座谷物升降机的塔楼可见；这一河段后来在 1927–29
+  年的河道 straightening 工程中被填平。
 
 
   coloro chrom（photochrom）是世纪之交最精美的彩色印刷工艺：以石版分色再手工套印，色彩饱和而细腻，底特律出版公司用它可以批量发行「彩色美国」。芝加哥河段的谷物电梯是十九世纪末美国中西部农业的枢纽：谷物在此入湖船，电梯的高度就是商品粮的吞吐量。
@@ -86,6 +86,16 @@ note: '一张 1900 年的彩色照相（photochrom）印刷影像：芝加哥河
   看这张照片先找电梯群的轮廓与色彩——谷物贸易的天际线；再想河道的命运：1900 年的这一湾河水，二十七年后被填进城市骨架。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的彩色印刷文献《South Branch of the Chicago River at 14th Street 1900 photochrom》，作者或署名为Detroit Publishing
+  Co，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: South Branch of the Chicago River at 14th Street 1900 photochrom (Detroit Publishing Co, c. 1900) is a photographic
+  print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look
+  first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
+  and collection details.
+why_here_zh: 该条目为北美序列补充一件彩色印刷样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, South Branch of the Chicago River at 14th Street 1900 photochrom (Detroit Publishing
+  Co, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 ![South Branch of the Chicago River at 1](https://photo20c.chenhua.net/photos/1900s/auto-4585ebab-53c0fc70.jpg)
@@ -95,3 +105,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 coloro chrom（photochrom）是世纪之交最精美的彩色印刷工艺：以石版分色再手工套印，色彩饱和而细腻，底特律出版公司用它可以批量发行「彩色美国」。芝加哥河段的谷物电梯是十九世纪末美国中西部农业的枢纽：谷物在此入湖船，电梯的高度就是商品粮的吞吐量。
 
 看这张照片先找电梯群的轮廓与色彩——谷物贸易的天际线；再想河道的命运：1900 年的这一湾河水，二十七年后被填进城市骨架。
+
+## English
+
+South Branch of the Chicago River at 14th Street 1900 photochrom (Detroit Publishing Co, c. 1900) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the North America sequence, South Branch of the Chicago River at 14th Street 1900 photochrom (Detroit Publishing Co, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

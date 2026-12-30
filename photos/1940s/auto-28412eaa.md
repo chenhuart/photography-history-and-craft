@@ -39,8 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T10:20:07'
   raw_license: Public domain
   credit: Ishikawa Kōyō
-  description: Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-1 | Burnt-out ruins seen from a tower in Hachiōji, Tokyo
-    | 早乙女勝元監修『決定版 東京空襲写真集 アメリカ軍の無差別爆撃による被害記録』、2015年、勉誠出版、 ISBN 978-4585270195 、p.427. | 1945-08-04
+  description: Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-1 | Burnt-out ruins seen from a tower in Hachiōji, Tokyo | 早乙女勝元監修『決定版
+    東京空襲写真集 アメリカ軍の無差別爆撃による被害記録』、2015年、勉誠出版、 ISBN 978-4585270195 、p.427. | 1945-08-04
   date_original: '1945'
   source_ref: File:Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-1.png
   file_or_record: File:Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-1.png
@@ -81,6 +81,13 @@ note: '一张 1945 年 8 月 4 日的东京空袭纪实照片：从八王子（H
   看这张照片先看烧毁区的边界：黑与灰的连片程度、还完好的屋顶在哪里——一座城市的损毁范围，要这样从高处才看得全。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-1》，作者或署名为Ishikawa Kōyō，年代著录为1945。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-1 (Ishikawa Kōyō, c. 1945) is a photographic print work from East
+  Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为东亚序列补充一件纪实照片样本，年代著录为1945，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the East Asia sequence, Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-1 (Ishikawa Kōyō, 1945) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Photo-TokyoAirRaids-1945-8-2-Hachiōji-](https://photo20c.chenhua.net/photos/1940s/auto-28412eaa-53667caf.png)
@@ -90,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1945 年 3 月 10 日的东京大空袭以燃烧弹造成大面积烧毁区，数十万人无家可归；八王子位于东京西郊，同样被波及。这类「废墟远景」是空袭记录的标准视角：登高俯拍，把成片的烧毁区收进一帧——照片集以此证明无差别轰炸的范围。登塔取景的拍摄者，是灾难的记录员而非亲历市民，镜头与火场之间隔着一座塔的高度。
 
 看这张照片先看烧毁区的边界：黑与灰的连片程度、还完好的屋顶在哪里——一座城市的损毁范围，要这样从高处才看得全。
+
+## English
+
+Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-1 (Ishikawa Kōyō, c. 1945) is a photographic print work from East Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the East Asia sequence, Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-1 (Ishikawa Kōyō, 1945) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

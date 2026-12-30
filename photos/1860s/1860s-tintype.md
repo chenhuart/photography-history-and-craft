@@ -77,6 +77,13 @@ note: '一张 1860 年代的美国锡版照（tintype）：画面主体是一位
   看这张照片先找衣饰与姿态：一张锡版照里的普通人，如何借一块铁皮在档案里留下姓名——这是摄影民主化最朴素的一帧。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的锡版文献《安迪·威尔逊的锡版照》，作者或署名为作者不详（源站未著录），年代著录为1860s。它来自史密森尼 非裔美国人历史文化馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1865 by the attributed maker, 安迪·威尔逊的锡版照 belongs to the visual tradition of North America
+  and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin
+  with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为北美序列补充一件锡版样本，年代著录为1860s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, 安迪·威尔逊的锡版照 (the attributed maker, 1865) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![安迪·威尔逊的锡版照](https://photo19c.chenhua.net/photos/1860s/1860s-tintype-1b17a689.jpg)
@@ -86,3 +93,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 锡版照 1853 年获专利，以廉价铁板替代玻璃底片，是内战时期普通人负担得起的肖像：曝光短、可复制、不怕摔，士兵与 freedmen（获释黑人）大量拍摄。「contraband」是内战初期的特殊身份——1861 年联邦军接管逃入战线奴隶，称之为「违禁品」，他们由此获得自由身份。名字留下来了，人生只剩这一小块铁皮；这张像片是「大历史里被顺手写下的一个人」。
 
 看这张照片先找衣饰与姿态：一张锡版照里的普通人，如何借一块铁皮在档案里留下姓名——这是摄影民主化最朴素的一帧。
+
+## English
+
+Created around 1865 by the attributed maker, 安迪·威尔逊的锡版照 belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the North America sequence, 安迪·威尔逊的锡版照 (the attributed maker, 1865) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

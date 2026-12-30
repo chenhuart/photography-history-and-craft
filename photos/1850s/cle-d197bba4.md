@@ -74,6 +74,16 @@ note: '一张 1858 年的照片：题名「大寺（Brihadeshvara）维马纳墙
   看这张照片先找墙面分层的水平线：雕刻如何层层递进、墙角如何收束——测绘式构图里，建筑的秩序就是摄影师的秩序。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《West and South Sides of the Vimana Walls, Great Temple (Brihadeshvara)》，作者或署名为Captain
+  Linnaeus Tripe，年代著录为1858。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: West and South Sides of the Vimana Walls, Great Temple (Brihadeshvara) (Captain Linnaeus Tripe, c. 1858) is
+  a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme
+  of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source
+  page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1858，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, West and South Sides of the Vimana Walls, Great Temple (Brihadeshvara)
+  (Captain Linnaeus Tripe, 1858) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![West and South Sides of the Vimana Walls, Great Temple (Brihadeshvara)](https://photo19c.chenhua.net/photos/1850s/cle-d197bba4-99179830.jpg)
@@ -83,3 +93,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这座寺即朱罗王朝的布里哈迪什瓦拉寺（Jagadisha 大寺），主塔高约六十余米，是南印度最大的砖石结构寺庙之一，11 世纪初由罗阇罗阇一世兴建。Tripe 在 1850 年代末为英属印度政府做建筑记录，拍摄逻辑近乎测绘：题名精确到墙面方位，说明每张底片都有档案编号。寺庙雕刻层叠的墙面在镜头下成为「可读的文本」——每一层壁龛、每尊浮雕都是维护与信仰的记录。此类图志是殖民知识生产的一部分。
 
 看这张照片先找墙面分层的水平线：雕刻如何层层递进、墙角如何收束——测绘式构图里，建筑的秩序就是摄影师的秩序。
+
+## English
+
+West and South Sides of the Vimana Walls, Great Temple (Brihadeshvara) (Captain Linnaeus Tripe, c. 1858) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, West and South Sides of the Vimana Walls, Great Temple (Brihadeshvara) (Captain Linnaeus Tripe, 1858) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -41,8 +41,8 @@ note: '与「Flash Airlines Flight 604」相关的历史影像。来源：Wikime
 
   看这张图先想拼合的逻辑：一格一格的历史被收进同一张图——年度拼合的价值是「时间的横截面」，而检索的错位也提醒我们：图像与主题之间，未必有一条确证的线。
 
-  这是 2004 年 1 月 3 日「Flash Airlines Flight 604」主题的相关历史影像。图像本身并非单一照片，而是一张拼贴图：从文件名推断，它是 2004 年事件十六格拼图（2004 Events montage
-  16-grid version）——2004 年重大事件的网格拼合。记录作者见上述来源，来源维基共享资源，CC BY 4.0 开放。
+  这是 2004 年 1 月 3 日「Flash Airlines Flight 604」主题的相关历史影像。图像本身并非单一照片，而是一张拼贴图：从文件名推断，它是 2004 年事件十六格拼图（2004 Events montage 16-grid
+  version）——2004 年重大事件的网格拼合。记录作者见上述来源，来源维基共享资源，CC BY 4.0 开放。
 
   2004 年 1 月 3 日的 Flash 604 空难是当年事件之一；这张十六格拼图把 2004 年的多个事件并置——空难作为其中一格存在。图像与主题的关系在「同一年的事件」：主题锚记录 2004-01-03 的班机主题，图像是同年事件的汇总拼合——事件在年度脉络中的位置。
 
@@ -54,6 +54,14 @@ event_group_topic: Flash Airlines Flight 604
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: 4ddf3d2f99d044f4f0a8be3b9823852d2066d1c59369e066e779ec4c6b27f7ad
+description_zh: 本页是一件收录于世界图像序列的摄影文献《Flash Airlines Flight 604 · 影像 6》，作者或署名为From a variety of images credited above，年代著录为2004-01-03。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2004 by From a variety of images credited above, Flash Airlines Flight 604 · 影像 6 belongs
+  to the visual tradition of the world and is rendered in photography. It can be read as a selected themes image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为2004-01-03，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the the world sequence, Flash Airlines Flight 604 · 影像 6 (From a variety of images credited above, 2004) serves
+  as a photography example of selected themes imagery and a point of comparison with related works from the same region and
+  across regions.
 ---
 
 与「Flash Airlines Flight 604」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -69,3 +77,9 @@ image_sha256: 4ddf3d2f99d044f4f0a8be3b9823852d2066d1c59369e066e779ec4c6b27f7ad
 2004 年 1 月 3 日的 Flash 604 空难是当年事件之一；这张十六格拼图把 2004 年的多个事件并置——空难作为其中一格存在。图像与主题的关系在「同一年的事件」：主题锚记录 2004-01-03 的班机主题，图像是同年事件的汇总拼合——事件在年度脉络中的位置。
 
 看这张图先找 604 空难所在的那一格：与其他事件并置的构图；再想拼图逻辑：一张网格里，不同事件的体量被压成同等的格子。
+
+## English
+
+Created around 2004 by From a variety of images credited above, Flash Airlines Flight 604 · 影像 6 belongs to the visual tradition of the world and is rendered in photography. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the the world sequence, Flash Airlines Flight 604 · 影像 6 (From a variety of images credited above, 2004) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

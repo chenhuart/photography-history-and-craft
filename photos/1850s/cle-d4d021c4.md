@@ -74,6 +74,15 @@ note: '一张约 1855 年的照片：题名「站在椅子上持花的孩子，�
   看这张照片先找椅子的边缘：孩子为什么要站上椅子——为了与镜头平视，也为了更像「大人」。摄影里的仰视与俯视，从来都是权力的语法。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Child Standing on a Chair Holding Flowers, with Mother》，作者或署名为作者不详（源站未著录），年代著录为c. 1855。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Child Standing on a Chair Holding Flowers, with Mother (the attributed maker, c. 1855) is a photographic print
+  work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look
+  first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
+  and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1855，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Child Standing on a Chair Holding Flowers, with Mother (the attributed
+  maker, 1855) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 ![Child Standing on a Chair Holding Flowers, with Mother](https://photo19c.chenhua.net/photos/1850s/cle-d4d021c4-f365ec30.jpg)
@@ -83,3 +92,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 家庭影像在 1850 年代进入摄影：湿版与蛋白印相让「留影」从画室走向客厅，母亲与孩子是最常见的组合——椅子、花朵与室内陈设构成「居家肖像」的标准布景。孩子站在椅子上，是摆拍的痕迹，也是那个年代对「庄重」的理解：身高不够，椅子来凑。照片佚名，但这类影像的价值恰在佚名：无数普通家庭通过摄影第一次留下可辨认的脸。
 
 看这张照片先找椅子的边缘：孩子为什么要站上椅子——为了与镜头平视，也为了更像「大人」。摄影里的仰视与俯视，从来都是权力的语法。
+
+## English
+
+Child Standing on a Chair Holding Flowers, with Mother (the attributed maker, c. 1855) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Child Standing on a Chair Holding Flowers, with Mother (the attributed maker, 1855) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

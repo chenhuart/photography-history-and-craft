@@ -81,6 +81,14 @@ note: '一幅约 1890 至 1900 年的 Photochrom（石印彩色）印刷品：�
   看这幅印刷品先找包厢的排列：歌剧院的包厢层级就是社交层级；再看吊灯与镜面的色彩——Photochrom 的金属色套印是否到位；最后找观众或空场——空场的剧院更考验画家的空间感，也说明这是为「建筑」而非「演出」拍的。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的彩色印刷文献《The theatre, interior, Monte Carlo, Riviera》，作者或署名为Photochrom Print Collection，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1890 and attributed to Photochrom Print Collection, The theatre, interior, Monte Carlo, Riviera
+  uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part
+  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件彩色印刷样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, The theatre, interior, Monte Carlo, Riviera (Photochrom Print Collection,
+  1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![The theatre, interior, Monte Carlo, Ri](https://photo19c.chenhua.net/photos/1890s/auto-68a7e90a-c25a2fbf.jpg)
@@ -90,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 蒙特卡洛在 1860 年代由卡罗三世亲王从博彩废城改造成南法里维埃拉的娱乐首都：歌剧院（加尼叶宫Salle Garnier，加尼叶设计，1878 年落成）1879 年开幕，歌剧院、赌场与酒店构成公国的财政支柱——以税收免税吸引欧洲贵族，娱乐业成了国家生意。Photochrom 在 1890 年代把蒙特卡洛的歌剧院内部以彩色印刷品行销，金色包厢、天鹅绒与吊灯正是套印工艺的拿手戏；此帧因此是「奢华旅游」的图像档案。
 
 看这幅印刷品先找包厢的排列：歌剧院的包厢层级就是社交层级；再看吊灯与镜面的色彩——Photochrom 的金属色套印是否到位；最后找观众或空场——空场的剧院更考验画家的空间感，也说明这是为「建筑」而非「演出」拍的。
+
+## English
+
+Dated around 1890 and attributed to Photochrom Print Collection, The theatre, interior, Monte Carlo, Riviera uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, The theatre, interior, Monte Carlo, Riviera (Photochrom Print Collection, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

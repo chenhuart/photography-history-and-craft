@@ -64,25 +64,19 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:TTT North -West Nigeria 2025, Group photography of participants.jpg；CC BY 4.0；数字复制件。
-description_zh: 《TTT North -West Nigeria 2025, Group photography of participants》是撒哈拉以南非洲的一件蛋白印相作品，来源页著录创作年代约为1900年，作者为Inyor4mr。本条目依据维基共享资源文件页及其许可元数据整理，作为撒哈拉以南非洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: TTT North -West Nigeria 2025, Groip photography of participants
-note: '《TTT North -West Nigeria 2025, Group photography of participants》是撒哈拉以南非洲的一件蛋白印相作品，来源页著录创作年代约为1900年，作者为Inyor4mr。本条目依据维基共享资源文件页及其许可元数据整理，作为撒哈拉以南非洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  撒哈拉以南非洲的图像历史跨越多种媒介、语言与政治共同体。蛋白印相作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  撒哈拉以南非洲图像史包括撒哈拉与南部非洲岩画、努比亚与埃塞俄比亚基督教壁画和手抄本、西非与中非宫廷/仪式图像、殖民时期风景与肖像，以及20世纪以来的现代和当代艺术。观看时既要避免把非洲当成单一整体，也要追问收藏、传教、殖民记录与本地创作者之间的权力关系。
-
-
-  本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入撒哈拉以南非洲的蛋白印相样本，用于完成区域配额并扩展该地区在1900年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
-purpose_zh: 补入撒哈拉以南非洲的蛋白印相样本，用于完成区域配额并扩展该地区在1900年前后图像脉络中的覆盖。
-purpose_en: Adds a albumen print sample from Sub-Saharan Africa to complete the regional quota and broaden coverage
-  around 1900.
-why_here_zh: 《TTT North -West Nigeria 2025, Group photography of participants》（Inyor4mr，约1900年）补入撒哈拉以南非洲序列，以蛋白印相题材扩展该区域在1900年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: TTT North -West Nigeria 2025, Group photography of participants (Inyor4mr, c. 1900) joins the Sub-Saharan
-  Africa sequence as a albumen print, broadening the region's coverage around 1900 and providing a verifiable visual
-  record for comparison with neighbouring and cross-regional entries.
+description_zh: 《TTT North -West Nigeria 2025, Group photography of participants》（Inyor4mr，约1900年）以蛋白印相创作，属于撒哈拉以南非洲的日常题材。它可作为理解撒哈拉以南非洲历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+description_en: 'Created around 1900 by Inyor4mr, TTT North -West Nigeria 2025, Group photography of participants belongs
+  to the visual tradition of Sub-Saharan Africa and is rendered in Albumen print. It can be read as a everyday life image
+  within Historical photography of Sub-Saharan Africa: begin with composition, light and surface, then check the source page
+  for cataloguing and rights.'
+note: 《TTT North -West Nigeria 2025, Group photography of participants》（Inyor4mr，约1900年）以蛋白印相创作，属于撒哈拉以南非洲的日常题材。它可作为理解撒哈拉以南非洲历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+purpose_zh: 为撒哈拉以南非洲序列补充一件蛋白印相样本，扩展该地区在1900年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Albumen print sample to the Sub-Saharan Africa sequence, broadening the region's visual record around 1900
+  and supporting comparison with related works.
+why_here_zh: 《TTT North -West Nigeria 2025, Group photography of participa》（Inyor4mr，约1900年）纳入撒哈拉以南非洲图像序列，作为蛋白印相与日常题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察撒哈拉以南非洲历史摄影在不同年代与媒介条件下的延续与变化。
+why_here_en: In the Sub-Saharan Africa sequence, TTT North -West Nigeria 2025, Group photography of participants (Inyor4mr,
+  1900) serves as a Albumen print example of everyday life imagery and a point of comparison with related works from the same
+  region and across regions.
 story_routes:
 - landscape-empire-survey
 - social-documentary
@@ -130,8 +124,8 @@ license_snapshot:
   source_ref: File:TTT North -West Nigeria 2025, Group photography of participants.jpg
   file_or_record: File:TTT North -West Nigeria 2025, Group photography of participants.jpg
 evidence:
-  claim: 'TTT North -West Nigeria 2025, Group photography of participants (1900), Inyor4mr; Source collection (see
-    Wikimedia Commons file page); source: Wikimedia Commons file page and license metadata.'
+  claim: 'TTT North -West Nigeria 2025, Group photography of participants (1900), Inyor4mr; Source collection (see Wikimedia
+    Commons file page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:TTT North -West Nigeria 2025, Group photography of participants.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:TTT_North_-West_Nigeria_2025,_Group_photography_of_participants.jpg
@@ -153,19 +147,19 @@ audit:
 
 ![《TTT North -West Nigeria 2025, Group photography of participants》](https://photo20c.chenhua.net/photos/1900s/curated-ssa-1900-ttt-north-west-nigeria-2025-grou-857b7b-cf52f752.jpg)
 
-《TTT North -West Nigeria 2025, Group photography of participants》是撒哈拉以南非洲的一件蛋白印相作品，来源页著录创作年代约为1900年，作者为Inyor4mr。本条目依据维基共享资源文件页及其许可元数据整理，作为撒哈拉以南非洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+《TTT North -West Nigeria 2025, Group photography of participants》（Inyor4mr，约1900年）以蛋白印相创作，属于撒哈拉以南非洲的日常题材。它可作为理解撒哈拉以南非洲历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
 
 撒哈拉以南非洲的图像历史跨越多种媒介、语言与政治共同体。蛋白印相作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 撒哈拉以南非洲图像史包括撒哈拉与南部非洲岩画、努比亚与埃塞俄比亚基督教壁画和手抄本、西非与中非宫廷/仪式图像、殖民时期风景与肖像，以及20世纪以来的现代和当代艺术。观看时既要避免把非洲当成单一整体，也要追问收藏、传教、殖民记录与本地创作者之间的权力关系。
 
-本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入撒哈拉以南非洲的蛋白印相样本，用于完成区域配额并扩展该地区在1900年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入撒哈拉以南非洲的蛋白印相样本，用于扩展该地区在1900年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
 ![TTT North -West Nigeria 2025, Group photography of participants](https://photo20c.chenhua.net/photos/1900s/curated-ssa-1900-ttt-north-west-nigeria-2025-grou-857b7b-cf52f752.jpg)
 
-TTT North -West Nigeria 2025, Groip photography of participants
+Created around 1900 by Inyor4mr, TTT North -West Nigeria 2025, Group photography of participants belongs to the visual tradition of Sub-Saharan Africa and is rendered in Albumen print. It can be read as a everyday life image within Historical photography of Sub-Saharan Africa: begin with composition, light and surface, then check the source page for cataloguing and rights.
 
 The visual history of Sub-Saharan Africa spans many media, languages and political communities. Albumen print works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

@@ -76,6 +76,16 @@ note: '一张 1864 至 1866 年间拍摄的巴黎纪实照片： Cité 街一家
   看这张照片先找招牌与店面的细节：店名、货品、门面的装饰，都是读一个行业与一条街的具体入口；再看脚手架或破损的墙面——拆除进行到哪一步，照片就是哪一步。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: '本页是一件收录于欧洲图像序列的纪实照片文献《La Belle Jardinère: le magasin de la rue de la Cité pendant sa demolition, Paris》，作者或署名为Charles
+  Marville，年代著录为1864–66。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。'
+description_en: 'La Belle Jardinère: le magasin de la rue de la Cité pendant sa demolition, Paris (Charles Marville, c. 1864)
+  is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes.
+  Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
+  and collection details.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1864–66，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: 'In the Europe sequence, La Belle Jardinère: le magasin de la rue de la Cité pendant sa demolition, Paris (Charles
+  Marville, 1864) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.'
 ---
 
 ![La Belle Jardinère: le magasin de la rue de la Cité pendant sa demolit](https://photo19c.chenhua.net/photos/1860s/cle-cfd1a70d-d5369fb2.jpg)
@@ -85,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Marville 是奥斯曼改造巴黎期间最重要的记录者：从 1860 年代起，他受市政委托系统拍摄那些即将消失的老街巷，这张照片正是这场大规模拆除的档案之一。画面主体是花商的店面——招牌、门面、可能还有花卉的残余，被拍进拆迁的前一刻。这种照片的价值不在构图而在时间：它拍的不是「美」，而是「正在消失」——一张照片同时记录了店铺的存在与它的终结。
 
 看这张照片先找招牌与店面的细节：店名、货品、门面的装饰，都是读一个行业与一条街的具体入口；再看脚手架或破损的墙面——拆除进行到哪一步，照片就是哪一步。
+
+## English
+
+La Belle Jardinère: le magasin de la rue de la Cité pendant sa demolition, Paris (Charles Marville, c. 1864) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, La Belle Jardinère: le magasin de la rue de la Cité pendant sa demolition, Paris (Charles Marville, 1864) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

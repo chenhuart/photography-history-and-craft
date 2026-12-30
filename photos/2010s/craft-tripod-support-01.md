@@ -69,6 +69,13 @@ note: '一张 2018 年 4 月 25 日（依 EXIF 数据著录）拍摄的器材照
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 6620ff7e6bbe55776cd4555563f278d585b6f3876785960aeb189c58056bee73
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《相机与三脚架》，作者或署名为Bert_Niehaus，年代著录为25 April 2018 (according to Exif data)。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2018 by Bert_Niehaus, Tripod with Camera.jpg belongs to the visual tradition of transregional
+  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为25 April 2018 (according to Exif data)，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Tripod with Camera.jpg (Bert_Niehaus, 2018) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -81,3 +88,9 @@ image_sha256: 6620ff7e6bbe55776cd4555563f278d585b6f3876785960aeb189c58056bee73
 看这张照片先查锁定：云台阻尼、中轴锁定、脚管角度——支撑不稳，长曝光就是模糊曝光，三脚架的每个锁扣都是画面的保险。
 
 相机与三脚架的组合形态被直接记录——支撑系统的地基属性在这张器材照里一目了然，锁定结构的细节可见。
+
+## English
+
+Created around 2018 by Bert_Niehaus, Tripod with Camera.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Tripod with Camera.jpg (Bert_Niehaus, 2018) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

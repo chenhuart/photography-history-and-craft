@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T11:44:32'
   raw_license: Public domain
   credit: Unknown
-  description: Farnum Fish in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11708 | Photograph of aviator
-    Farnum Fish in a Wright biplane at the Dominguez Hills Air Meet, 1912 (1916?). The biplane is airborne at center
-    and is climbing to the left. It has a wooden frame with canvas covered control surfaces. Two skis and four wheels
-    compose the landing gear. Fish is visible as he sits in the middle of the plane at the controls. | https://digitallibrary.usc.edu/CS.aspx?VP3=CMS3&VF=Home
+  description: Farnum Fish in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11708 | Photograph of aviator Farnum
+    Fish in a Wright biplane at the Dominguez Hills Air Meet, 1912 (1916?). The biplane is airborne at center and is climbing
+    to the left. It has a wooden frame with canvas covered control surfaces. Two skis and four wheels compose the landing
+    gear. Fish is visible as he sits in the middle of the plane at the controls. | https://digitallibrary.usc.edu/CS.aspx?VP3=CMS3&VF=Home
     | 1912
   date_original: '1912'
   source_ref: File:Farnum Fish in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11708.jpg
@@ -83,6 +83,15 @@ note: '一张约 1912 年的照片：飞行员 Farnum Fish 驾驶莱特双翼机
   来源为维基共享资源，公有领域。看这张照片先找飞机与人群的上下关系：机体在空中、人群在下方的看台，画面把『飞行』这个新事件拍成了垂直方向的商品展示——观众抬头看什么，照片就记录什么。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Farnum Fish in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11708》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Farnum Fish in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11708 by the attributed maker (c.
+  1912) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens
+  a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source
+  record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Farnum Fish in a Wright biplane at the Dominguez Hills Air Meet 1912
+  CHS-11708 (the attributed maker, 1912) serves as a photographic print example of selected themes imagery and a point of
+  comparison with related works from the same region and across regions.
 ---
 
 ![Farnum Fish in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11708](https://photo20c.chenhua.net/photos/1910s/auto-9ace3ee6-92d7d78a.jpg)
@@ -92,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1910 年代加州的多明格斯飞行集会是美国早期航空业的年度事件，莱特系双翼机是当时的主流机型之一：木制框架、蒙布包覆、前后双桨。这张照片记录了 Fish 在空中爬升的瞬间——在 1912 年，能从地面仰拍飞行中的双翼机已是相当专业的摄影位置。
 
 来源为维基共享资源，公有领域。看这张照片先找飞机与人群的上下关系：机体在空中、人群在下方的看台，画面把『飞行』这个新事件拍成了垂直方向的商品展示——观众抬头看什么，照片就记录什么。
+
+## English
+
+Farnum Fish in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11708 by the attributed maker (c. 1912) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Farnum Fish in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11708 (the attributed maker, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

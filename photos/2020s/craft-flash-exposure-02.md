@@ -69,6 +69,14 @@ note: '一张 2026 年 2 月 26 日拍摄的影室照片：影室里的产品摄
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: a264d27808e01f65e88dda45c6e85b1af1af58b70122429da700585d6de09b7f
+description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《影室产品布光》，作者或署名为Klaus Ohlenschläger，年代著录为26.Februar 2026。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Professionelle Produktfotografie im Fotostudio.jpg by Klaus Ohlenschläger (c. 2026) is a photographic print
+  work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main
+  subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为26.Februar 2026，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Professionelle Produktfotografie im Fotostudio.jpg (Klaus Ohlenschläger, 2026) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 
@@ -81,3 +89,9 @@ image_sha256: a264d27808e01f65e88dda45c6e85b1af1af58b70122429da700585d6de09b7f
 产品摄影里，「光域」就是柔光箱与反光板共同围出的可控空间——输出与光圈的配合，决定产品表面的明暗分布；闪光曝光不靠估计靠测量。
 
 看这个影室先找光域的边界：柔光箱与反光板各在哪一侧、产品落在光域的哪个位置——输出与光圈的配合，决定产品表面的明暗分布。
+
+## English
+
+Professionelle Produktfotografie im Fotostudio.jpg by Klaus Ohlenschläger (c. 2026) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, Professionelle Produktfotografie im Fotostudio.jpg (Klaus Ohlenschläger, 2026) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

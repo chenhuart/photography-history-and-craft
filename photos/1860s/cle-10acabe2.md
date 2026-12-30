@@ -66,8 +66,7 @@ image_original_sha256: f4b8bfd76040f6c62acd307f17606c892adde07a48929569dbe0783cd
 image_processing: long-edge-1600-q82
 title_original: Shimla. View of the Church from Mount Jakko Looking West with Part of…
 title_note: 按 Cleveland 对象页补全
-note: '一张 1863–70 年间的照片：《希姆拉：自贾科山西望教堂，前景为部分围场（冬季）》。记录署名塞缪尔·博恩（Samuel Bourne，1834–1912），藏克利夫兰艺术博物馆（编号 2024.5.10），CC0
-  开放。源站未附著录描述，画面以题名为准。
+note: '一张 1863–70 年间的照片：《希姆拉：自贾科山西望教堂，前景为部分围场（冬季）》。记录署名塞缪尔·博恩（Samuel Bourne，1834–1912），藏克利夫兰艺术博物馆（编号 2024.5.10），CC0 开放。源站未附著录描述，画面以题名为准。
 
   希姆拉作为英属印度的山地夏都，教堂、俱乐部与围场（Mall）构成殖民城镇的核心；这张照片的看点在季节——题名标明冬季（Winter），喜马拉雅山地的冬景与夏季避暑图景完全不同，树林疏落、屋顶覆雪的可能性高。博恩的山景影集让同一地点在季节间反复出现。
 
@@ -76,6 +75,16 @@ note: '一张 1863–70 年间的照片：《希姆拉：自贾科山西望教�
   补充：画面为希姆拉冬季教堂与围场，雪景与教堂构成主体；观看时先找教堂的位置，再看围场的排布。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Shimla. View of the Church from Mount Jakko Looking West with Part of the Mall i》，作者或署名为Samuel
+  Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1863 and attributed to Samuel Bourne, Shimla. View of the Church from Mount Jakko Looking West
+  with Part of the Mall in Winter uses photographic print to address selected themes imagery in the visual culture of South
+  Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same
+  region and period.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Shimla. View of the Church from Mount Jakko Looking West with Part of the Mall i
+  (Samuel Bourne, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![Shimla. View of the Church from Mount Jakko Looking West with Part of the Mall in Winter](https://photo19c.chenhua.net/photos/1860s/cle-10acabe2-f4b8bfd7.jpg)
@@ -86,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这张照片先找地形与植被的冬态：同一条视线（西望教堂）在季节差异里呈现两种希姆拉——19 世纪风景摄影的「连续记录」价值正在于此。
 补充：画面为希姆拉冬季教堂与围场，雪景与教堂构成主体；观看时先找教堂的位置，再看围场的排布。
+
+## English
+
+Dated around 1863 and attributed to Samuel Bourne, Shimla. View of the Church from Mount Jakko Looking West with Part of the Mall in Winter uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the South Asia sequence, Shimla. View of the Church from Mount Jakko Looking West with Part of the Mall i (Samuel Bourne, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

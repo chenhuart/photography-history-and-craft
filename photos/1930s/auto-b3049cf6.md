@@ -37,9 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T10:07:32'
   raw_license: Public domain
   credit: International News Soundphoto
-  description: Flaming Hindenburg wreckage 1937 | Photo of the flaming wreckage of the airship Hindenburg on the
-    ground at Lakehurst, New Jersey, May 6, 1937. The men in white hats seen at lower left appear to be sailors
-    from the Navy operation at Lakehurst. | eBay front back | 1937-05-07
+  description: Flaming Hindenburg wreckage 1937 | Photo of the flaming wreckage of the airship Hindenburg on the ground at
+    Lakehurst, New Jersey, May 6, 1937. The men in white hats seen at lower left appear to be sailors from the Navy operation
+    at Lakehurst. | eBay front back | 1937-05-07
   date_original: '1937'
   source_ref: File:Flaming Hindenburg wreckage 1937.jpg
   file_or_record: File:Flaming Hindenburg wreckage 1937.jpg
@@ -82,6 +82,15 @@ note: '一张 1937 年 5 月 6 日（拍摄于 5 月 7 日归档）的新闻照�
   看这张照片先找戴白帽的人员——灾难现场的角色分布；一张照片里的火与人群，是飞艇时代终点的完整叙事。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Flaming Hindenburg wreckage 1937》，作者或署名为International News Soundphoto，年代著录为1937。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Flaming Hindenburg wreckage 1937 (International News Soundphoto, c. 1937) is a photographic print work from
+  transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1937，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Flaming Hindenburg wreckage 1937 (International News Soundphoto, 1937)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Flaming Hindenburg wreckage 1937](https://photo20c.chenhua.net/photos/1930s/auto-b3049cf6-f28bc071.jpg)
@@ -93,3 +102,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1937 年 5 月 6 日兴登堡号焚毁后，海军部队参与现场处置；International News Soundphoto 的图片社体系使这张照片进入全球报刊；与同批其他灾难题材照片互为版本，构成完整的影像记录。
 
 看这张照片先找戴白帽的人员——灾难现场的角色分布；一张照片里的火与人群，是飞艇时代终点的完整叙事。
+
+## English
+
+Flaming Hindenburg wreckage 1937 (International News Soundphoto, c. 1937) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Flaming Hindenburg wreckage 1937 (International News Soundphoto, 1937) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

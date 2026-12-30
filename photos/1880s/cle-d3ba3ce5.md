@@ -64,14 +64,21 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: f30b7a13364899254a69169d7e8e343fbbf0e7c5d4970737fd097257725b2034
 image_processing: long-edge-1600-q82
-note: '一张约 1882 至 1887 年间的多帧拼页相片：莫恩的克里格少校宅邸，位于相片背面。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.3.3），CC0
-  开放。
+note: '一张约 1882 至 1887 年间的多帧拼页相片：莫恩的克里格少校宅邸，位于相片背面。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.3.3），CC0 开放。
 
 
-  与同页正面的卡彭代尔上校（Col. Carpendale）一家、福克纳上尉（Captain Falkner）的居所并置，这帧宅邸影像属 Deen Dayal 的驻地建筑产品线：为军官顾客拍摄宅邸外观，与肖像同册流通；这类影像在
-  1880 年代印度留存有限，是重建驻地城镇面貌的少数材料——三户军官的住宅同页，等于一页纸上放了一张驻地地图。这类影像在 1880 年代印度留存有限，是重建驻地城镇面貌的少数材料——三户军官的住宅同页，等于一页纸上放了一张驻地地图。看这张照片先看建筑的外廊与门窗比例：居所建筑的形制差异里藏着军官的级别与预算——建筑也是身份的注脚。'
+  与同页正面的卡彭代尔上校（Col. Carpendale）一家、福克纳上尉（Captain Falkner）的居所并置，这帧宅邸影像属 Deen Dayal 的驻地建筑产品线：为军官顾客拍摄宅邸外观，与肖像同册流通；这类影像在 1880 年代印度留存有限，是重建驻地城镇面貌的少数材料——三户军官的住宅同页，等于一页纸上放了一张驻地地图。这类影像在
+  1880 年代印度留存有限，是重建驻地城镇面貌的少数材料——三户军官的住宅同页，等于一页纸上放了一张驻地地图。看这张照片先看建筑的外廊与门窗比例：居所建筑的形制差异里藏着军官的级别与预算——建筑也是身份的注脚。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Major Creagh's home, Mhon (verso)》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1882 and attributed to Raja Deen Dayal, Major Creagh's home, Mhon (verso) uses photographic print
+  to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition,
+  comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Major Creagh's home, Mhon (verso) (Raja Deen Dayal, 1882) serves as a
+  photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Major Creagh's home, Mhon (verso)](https://photo19c.chenhua.net/photos/1880s/cle-d3ba3ce5-f30b7a13.jpg)
@@ -79,3 +86,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张约 1882 至 1887 年间的多帧拼页相片：莫恩的克里格少校宅邸，位于相片背面。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.3.3），CC0 开放。
 
 与同页正面的卡彭代尔上校（Col. Carpendale）一家、福克纳上尉（Captain Falkner）的居所并置，这帧宅邸影像属 Deen Dayal 的驻地建筑产品线：为军官顾客拍摄宅邸外观，与肖像同册流通；这类影像在 1880 年代印度留存有限，是重建驻地城镇面貌的少数材料——三户军官的住宅同页，等于一页纸上放了一张驻地地图。这类影像在 1880 年代印度留存有限，是重建驻地城镇面貌的少数材料——三户军官的住宅同页，等于一页纸上放了一张驻地地图。看这张照片先看建筑的外廊与门窗比例：居所建筑的形制差异里藏着军官的级别与预算——建筑也是身份的注脚。
+
+## English
+
+Dated around 1882 and attributed to Raja Deen Dayal, Major Creagh's home, Mhon (verso) uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Major Creagh's home, Mhon (verso) (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

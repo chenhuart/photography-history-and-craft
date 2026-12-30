@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T07:23:31'
   raw_license: Public domain
   credit: Reis, Manoel Pereira
-  description: 'Planta da cidade do Rio de Janeiro LOC 2012593122 | Relief shown by contours. Oriented with north
-    to lower right. On verso in manuscript ink: Brazil (City of Rio Janeiro) 1900. Excellent for date. Sheets joined
-    to form 1 map, mounted on cloth. Available also through the Library of Congress Web site as a raster image.
-    | https://www.loc.gov/item/2012593122/ | 1900'
+  description: 'Planta da cidade do Rio de Janeiro LOC 2012593122 | Relief shown by contours. Oriented with north to lower
+    right. On verso in manuscript ink: Brazil (City of Rio Janeiro) 1900. Excellent for date. Sheets joined to form 1 map,
+    mounted on cloth. Available also through the Library of Congress Web site as a raster image. | https://www.loc.gov/item/2012593122/
+    | 1900'
   date_original: '1900'
   source_ref: File:Planta da cidade do Rio de Janeiro LOC 2012593122.jpg
   file_or_record: File:Planta da cidade do Rio de Janeiro LOC 2012593122.jpg
@@ -75,8 +75,8 @@ note: '一张 1900 年的里约热内卢城市地图（Planta da cidade do Rio d
   (City of Rio Janeiro) 1900」，为年代提供了可靠依据；地图分幅拼合为一张并裱于布面；国会图书馆同时提供栅格图像。
 
 
-  1900 年的里约是巴西首都，也是南美最大的城市之一；这张地图以等高线呈现城市地形，说明绘制者关注的是地貌与城市的关系——里约的山丘、海湾与城区布局在图上同时可见。分幅拼合与布面裱褙说明这是一张用于展示或长期保存的实用地图。作者
-  Reis 的署名使其成为可追溯的测绘记录。
+  1900 年的里约是巴西首都，也是南美最大的城市之一；这张地图以等高线呈现城市地形，说明绘制者关注的是地貌与城市的关系——里约的山丘、海湾与城区布局在图上同时可见。分幅拼合与布面裱褙说明这是一张用于展示或长期保存的实用地图。作者 Reis
+  的署名使其成为可追溯的测绘记录。
 
 
   国会图书馆的收藏使其成为全球可检索的巴西史料。需要说明：此件为地图而非摄影影像，记录于照片站属分类上的边缘案例，但地图的绘制年代与城市面貌信息具有同等价值。
@@ -85,6 +85,14 @@ note: '一张 1900 年的里约热内卢城市地图（Planta da cidade do Rio d
   看这张图先找海岸线与山丘等高线的关系，再对照背面手写的年代——一张地图上的 1900 年，比照片更精确地框定了城市的边界。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Planta da cidade do Rio de Janeiro LOC》，作者或署名为Reis, Manoel Pereira，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Planta da cidade do Rio de Janeiro LOC (Reis, Manoel Pereira, c. 1900) is a photographic print work from transregional
+  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Planta da cidade do Rio de Janeiro LOC (Reis, Manoel Pereira, 1900) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Planta da cidade do Rio de Janeiro LOC](https://photo20c.chenhua.net/photos/1900s/auto-85ab45fc-2973414d.jpg)
@@ -96,3 +104,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 国会图书馆的收藏使其成为全球可检索的巴西史料。需要说明：此件为地图而非摄影影像，记录于照片站属分类上的边缘案例，但地图的绘制年代与城市面貌信息具有同等价值。
 
 看这张图先找海岸线与山丘等高线的关系，再对照背面手写的年代——一张地图上的 1900 年，比照片更精确地框定了城市的边界。
+
+## English
+
+Planta da cidade do Rio de Janeiro LOC (Reis, Manoel Pereira, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Planta da cidade do Rio de Janeiro LOC (Reis, Manoel Pereira, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

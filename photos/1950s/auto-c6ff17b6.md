@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T09:30:03'
   raw_license: Public domain
   credit: Unknown author
-  description: Havana - Willie's Club | Photographic print (postcard) Divided back 21 and N Streets, Vedado, Havana,
-    Cuba | Digital scan of postcard | circa 1950
+  description: Havana - Willie's Club | Photographic print (postcard) Divided back 21 and N Streets, Vedado, Havana, Cuba
+    | Digital scan of postcard | circa 1950
   date_original: '1950'
   source_ref: File:Havana - Willie's Club.jpg
   file_or_record: File:Havana - Willie's Club.jpg
@@ -69,8 +69,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: bb1bcc00155232c81de2a266a03c35d8158037280f11e10f8c7e1a3fe5f449da
 image_processing: long-edge-1600-q82
-note: '一张约 1950 年的哈瓦那明信片：威利俱乐部（Willie’s Club），采用摄影印刷（photographic print），背面分隔（divided back）。源站著录写明其位置：古巴哈瓦那维达多区
-  21 街与 N 街交界处（21 and N Streets, Vedado, Havana, Cuba）。记录作者不详（源站未著录），影像为明信片数字扫描，经维基共享资源开放，公有领域。
+note: '一张约 1950 年的哈瓦那明信片：威利俱乐部（Willie’s Club），采用摄影印刷（photographic print），背面分隔（divided back）。源站著录写明其位置：古巴哈瓦那维达多区 21 街与 N 街交界处（21
+  and N Streets, Vedado, Havana, Cuba）。记录作者不详（源站未著录），影像为明信片数字扫描，经维基共享资源开放，公有领域。
 
 
   1950 年的哈瓦那维达多区是娱乐与夜生活集中地，俱乐部是其中一类场所；明信片把夜生活场景印成可携带的纪念品，21 街与 N 街的路口位置说明其临街属性。摄影印刷（photographic print）与网点彩色印刷不同，更接近照片质感，是明信片工艺里较讲究的一种。
@@ -79,6 +79,13 @@ note: '一张约 1950 年的哈瓦那明信片：威利俱乐部（Willie’s Cl
   看这张明信片先看正面图：俱乐部门面与招牌、街道位置——一张 1950 年的哈瓦那俱乐部明信片，就是城市夜生活的印刷证词，维达多的街角在它背后亮着灯，1950 年的夜生活被印成卡片，俱乐部的名字就是街角的招牌。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中南美图像序列的明信片文献《Havana - Willie's Club》，作者或署名为作者不详（源站未著录），年代著录为1950。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Havana - Willie's Club (the attributed maker, c. 1950) is a photographic print work from transregional contexts,
+  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
+  picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为中南美序列补充一件明信片样本，年代著录为1950，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Havana - Willie's Club (the attributed maker, 1950) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Havana - Willie's Club](https://photo20c.chenhua.net/photos/1950s/auto-c6ff17b6-bb1bcc00.jpg)
@@ -88,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1950 年的哈瓦那维达多区是娱乐与夜生活集中地，俱乐部是其中一类场所；明信片把夜生活场景印成可携带的纪念品，21 街与 N 街的路口位置说明其临街属性。摄影印刷（photographic print）与网点彩色印刷不同，更接近照片质感，是明信片工艺里较讲究的一种。
 
 看这张明信片先看正面图：俱乐部门面与招牌、街道位置——一张 1950 年的哈瓦那俱乐部明信片，就是城市夜生活的印刷证词，维达多的街角在它背后亮着灯，1950 年的夜生活被印成卡片，俱乐部的名字就是街角的招牌。
+
+## English
+
+Havana - Willie's Club (the attributed maker, c. 1950) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Havana - Willie's Club (the attributed maker, 1950) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

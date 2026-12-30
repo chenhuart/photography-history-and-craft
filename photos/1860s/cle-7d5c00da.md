@@ -77,6 +77,14 @@ note: '一帧摄于 1863 至 1870 年间的印度建筑照片：法特普尔西�
   看这张照片先找门洞的进深：入口的黑暗与外部光线如何对比；再看墙面的斑驳与修补痕迹——遗址照片的价值，正在于记录那一刻的时间层。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Futheypoor Sikre Guard Gate of the Fort》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Futheypoor Sikre Guard Gate of the Fort by Samuel Bourne (c. 1863) is a photographic print work in the regional
+  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
+  is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Futheypoor Sikre Guard Gate of the Fort (Samuel Bourne, 1863) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Futheypoor Sikre Guard Gate of the Fort](https://photo19c.chenhua.net/photos/1860s/cle-7d5c00da-c640c51e.jpg)
@@ -88,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代的西克里遗址是「莫卧儿帝国余晖」的象征：英国观察者通过照片解释帝国的兴衰，伯恩的影集让废墟成为可读的历史文本。CC0 许可下，这张照片可自由使用。
 
 看这张照片先找门洞的进深：入口的黑暗与外部光线如何对比；再看墙面的斑驳与修补痕迹——遗址照片的价值，正在于记录那一刻的时间层。
+
+## English
+
+Futheypoor Sikre Guard Gate of the Fort by Samuel Bourne (c. 1863) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Futheypoor Sikre Guard Gate of the Fort (Samuel Bourne, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

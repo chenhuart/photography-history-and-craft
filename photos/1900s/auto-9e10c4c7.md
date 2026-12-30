@@ -38,11 +38,11 @@ license_snapshot:
   raw_license: Public domain
   credit: File URL IIIF manifest Catalog record
   description: Stevens Blacksmith Shop, Grand Rapids, Ohio (approximately 1900) - DPLA - aa32d418c7bcecb3896536232a5e6c86
-    | A horse if being shoed at the Stevens Blacksmith Shop. The blacksmith, wearing a dark shirt, lighter colored
-    trousers, and an apron, is working on the horses left hind hoof. He is holding the horse's hoof in his left
-    hand and a blacksmith's tool in his right hand. A second man, dressed in dark clothes and a hat, is standing
-    at the horse's head and holding its reins. The men and horse are standing in front of the blacksmith shop's
-    open door. The shop is a wooden building with a multipane
+    | A horse if being shoed at the Stevens Blacksmith Shop. The blacksmith, wearing a dark shirt, lighter colored trousers,
+    and an apron, is working on the horses left hind hoof. He is holding the horse's hoof in his left hand and a blacksmith's
+    tool in his right hand. A second man, dressed in dark clothes and a hat, is standing at the horse's head and holding its
+    reins. The men and horse are standing in front of the blacksmith shop's open door. The shop is a wooden building with
+    a multipane
   date_original: '1900'
   source_ref: File:Stevens Blacksmith Shop, Grand Rapids, Ohio (approximately 1900) - DPLA - aa32d418c7bcecb3896536232a5e6c86.jpg
   file_or_record: File:Stevens Blacksmith Shop, Grand Rapids, Ohio (approximately 1900) - DPLA - aa32d418c7bcecb3896536232a5e6c86.jpg
@@ -87,6 +87,16 @@ note: '一张约 1900 年的纪实照片：俄亥俄州大急流城（Grand Rapi
   看这张照片先找铁匠的手部动作与马的状态，再想一个细节：照片里没有人看镜头——这才是真正的作业现场，不是摆拍的手艺展示。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Stevens Blacksmith Shop, Grand Rapids, Ohio (approximately 1900) - DPLA - aa32d4》，作者或署名为File
+  URL IIIF manifest Catalog record，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Stevens Blacksmith Shop, Grand Rapids, Ohio (approximately 1900) - DPLA - aa32d418c7bcecb3 (File URL IIIF
+  manifest Catalog record, c. 1900) is a photographic print work from North America, placed within regional visual tradition
+  and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials,
+  then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Stevens Blacksmith Shop, Grand Rapids, Ohio (approximately 1900) - DPLA - aa32d4
+  (File URL IIIF manifest Catalog record, 1900) serves as a photographic print example of selected themes imagery and a point
+  of comparison with related works from the same region and across regions.
 ---
 
 ![Stevens Blacksmith Shop, Grand Rapids, Ohio (approximately 1900) - DPLA - aa32d418c7bcecb3896536232a5e6c86](https://photo20c.chenhua.net/photos/1900s/auto-9e10c4c7-8963c215.jpg)
@@ -98,3 +108,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 DPLA 的收藏来自各地图书馆与档案馆的数字化。公有领域意味着可自由研究。
 
 看这张照片先找铁匠的手部动作与马的状态，再想一个细节：照片里没有人看镜头——这才是真正的作业现场，不是摆拍的手艺展示。
+
+## English
+
+Stevens Blacksmith Shop, Grand Rapids, Ohio (approximately 1900) - DPLA - aa32d418c7bcecb3 (File URL IIIF manifest Catalog record, c. 1900) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the North America sequence, Stevens Blacksmith Shop, Grand Rapids, Ohio (approximately 1900) - DPLA - aa32d4 (File URL IIIF manifest Catalog record, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

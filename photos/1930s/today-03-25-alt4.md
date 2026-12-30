@@ -32,8 +32,8 @@ evidence:
   file_page: https://commons.wikimedia.org/wiki/File:TriangleFire_25March1911_BodiesOnSidewalk.jpg
 audit:
   checked: '2026-11-16'
-note: '这是1934年3月25日「纽约三角内衣工厂火灾」主题的相关历史影像。从文件名推断，它拍的是1911年3月25日三角火灾后遗体制于人行道上的场景（Triangle Fire 25March1911 Bodies
-  On Sidewalk）；记录署名Brown Brothers（布朗兄弟图库），来源维基共享资源，公有领域。
+note: '这是1934年3月25日「纽约三角内衣工厂火灾」主题的相关历史影像。从文件名推断，它拍的是1911年3月25日三角火灾后遗体制于人行道上的场景（Triangle Fire 25March1911 Bodies On Sidewalk）；记录署名Brown
+  Brothers（布朗兄弟图库），来源维基共享资源，公有领域。
 
 
   图像与主题直接相关且同日：这张照片记录的正是1911年3月25日火灾后，遇难者遗体被安置在人行道上的场景——这是三角火灾最著名的影像之一，也是美国劳工史上最具冲击力的照片之一；它与主题锚同日，是整组记录里最「正片」的一张。
@@ -47,6 +47,13 @@ event_group_topic: 纽约三角内衣工厂火灾
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: df5e31bab631d29923594cfcbb15b780c03aaf214cd9d86aff4407b9e54c058e
+description_zh: 本页是一件收录于世界图像序列的摄影文献《纽约三角内衣工厂火灾 · 影像 4》，作者或署名为Brown Brothers，年代著录为1934-03-25。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: '纽约三角内衣工厂火灾 · 影像 4 by Brown Brothers (c. 1934) is a photography work in the regional visual tradition tradition
+  of the world. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are
+  organised, and how the source record documents the object.'
+why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为1934-03-25，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the the world sequence, 纽约三角内衣工厂火灾 · 影像 4 (Brown Brothers, 1934) serves as a photography example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 与「纽约三角内衣工厂火灾」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -68,3 +75,9 @@ image_sha256: df5e31bab631d29923594cfcbb15b780c03aaf214cd9d86aff4407b9e54c058e
 图像与主题直接相关且同日：这张照片记录的正是1911年3月25日火灾后，遇难者遗体被安置在人行道上的场景——这是三角火灾最著名的影像之一，也是美国劳工史上最具冲击力的照片之一；它与主题锚同日，是整组记录里最「正片」的一张。
 
 看照片先找遗体的排列与围观人群：这张照片的历史价值在于它迫使公众直面灾难的后果——正是这类影像推动了后来美国劳工安全法的改革；观看时注意它的沉重，但也不要回避它——这张照片在1911年 published 时引起了巨大震动，直接推动了劳工改革；它的历史作用正在于「不忍卒视」的真相被公众看见。
+
+## English
+
+纽约三角内衣工厂火灾 · 影像 4 by Brown Brothers (c. 1934) is a photography work in the regional visual tradition tradition of the world. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the the world sequence, 纽约三角内衣工厂火灾 · 影像 4 (Brown Brothers, 1934) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

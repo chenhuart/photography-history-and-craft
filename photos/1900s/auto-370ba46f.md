@@ -37,12 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-08T22:22:27'
   raw_license: No restrictions
   credit: State Library of Queensland, Australia
-  description: 'Portrait of Mrs. Gertrude Steindl and baby, ca.1900 (4585009947) | Creator: Photograph taken by
-    Olesen and Strong of Maryborough. Description: Portrait of Mrs. Gertrude Steindl (nee Brennan), wife of Lee
-    Steindl, and baby. Mrs. Steindl is wearing an embroidered blouse and a hat swathed in fabric. Baby is wearing
-    a dress and bonnet. Photograph taken by Olesen and Strong of Maryborough. View this image at the State Library
-    of Queensland: http://hdl.handle.net/10462/deriv/140066 Information about State Library of Queensland’s collection:
-    http://www.slq.qld.gov.au/resources/picture-queensland You '
+  description: 'Portrait of Mrs. Gertrude Steindl and baby, ca.1900 (4585009947) | Creator: Photograph taken by Olesen and
+    Strong of Maryborough. Description: Portrait of Mrs. Gertrude Steindl (nee Brennan), wife of Lee Steindl, and baby. Mrs.
+    Steindl is wearing an embroidered blouse and a hat swathed in fabric. Baby is wearing a dress and bonnet. Photograph taken
+    by Olesen and Strong of Maryborough. View this image at the State Library of Queensland: http://hdl.handle.net/10462/deriv/140066
+    Information about State Library of Queensland’s collection: http://www.slq.qld.gov.au/resources/picture-queensland You '
   date_original: '1900'
   source_ref: File:Portrait of Mrs. Gertrude Steindl and baby, ca.1900 (4585009947).jpg
   file_or_record: File:Portrait of Mrs. Gertrude Steindl and baby, ca.1900 (4585009947).jpg
@@ -86,6 +85,16 @@ note: '一张约 1900 年的纪实照片：格特鲁德·施泰德尔夫人（Mr
   看这张照片先读衣料的纹样与帽子的结构——摄影棚的布景如何衬托人物；再看婴儿的姿态：世纪之交为幼童拍照仍需谨慎摆布，画面里的静止就是曝光时间的痕迹。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Portrait of Mrs. Gertrude Steindl and baby, ca.1900 (4585009947)》，作者或署名为State Library
+  of Queensland, Australia，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1900 and attributed to State Library of Queensland, Australia, Portrait of Mrs. Gertrude Steindl
+  and baby, ca.1900 (4585009947) uses photographic print to address selected themes imagery in the visual culture of transregional
+  contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
+  same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Portrait of Mrs. Gertrude Steindl and baby, ca.1900 (4585009947) (State
+  Library of Queensland, Australia, 1900) serves as a photographic print example of selected themes imagery and a point of
+  comparison with related works from the same region and across regions.
 ---
 
 ![Portrait of Mrs. Gertrude Steindl and baby, ca.1900 (4585009947)](https://photo20c.chenhua.net/photos/1900s/auto-370ba46f-1094ae4b.jpg)
@@ -95,3 +104,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 母子肖像是世纪之交照相馆的标准品类之一：新生命值得被记录，母亲与孩子同框既是家庭叙事，也是商业产品。马里巴勒是昆士兰本地的城镇，Olesen and Strong 这类地方照相馆的档案往往保留大量家族影像——它们是地方史最细密的切片。照片没有留下姓名之外的故事，但服饰细节是可靠的年代锚：刺绣罩衫与布帽的样式，正是 1900 年前后中产家庭女性的日常盛装。
 
 看这张照片先读衣料的纹样与帽子的结构——摄影棚的布景如何衬托人物；再看婴儿的姿态：世纪之交为幼童拍照仍需谨慎摆布，画面里的静止就是曝光时间的痕迹。
+
+## English
+
+Dated around 1900 and attributed to State Library of Queensland, Australia, Portrait of Mrs. Gertrude Steindl and baby, ca.1900 (4585009947) uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Portrait of Mrs. Gertrude Steindl and baby, ca.1900 (4585009947) (State Library of Queensland, Australia, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

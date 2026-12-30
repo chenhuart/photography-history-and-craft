@@ -74,6 +74,13 @@ note: '一张 1852 年的照片：题名「让-奥古斯特-多米尼克·安格
   看这张照片先找眼神：画家用画笔定义了古典的「静」，镜头却记录了一个老人的「动」——皱纹、微表情、目光的方向，绘画里从不容许的东西，照片全给了。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Jean Auguste Dominique Ingres》，作者或署名为Victor Laisné，年代著录为1852。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1852 by Victor Laisné, Jean Auguste Dominique Ingres belongs to the visual tradition of transregional
+  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1852，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Jean Auguste Dominique Ingres (Victor Laisné, 1852) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Jean Auguste Dominique Ingres](https://photo19c.chenhua.net/photos/1850s/cle-d3fcf7df-532e76e7.jpg)
@@ -83,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 给安格尔拍照是 1850 年代巴黎的一件文化事件：这位画了半生「永恒轮廓」的老人，第一次被机械镜头捕捉——摄影与绘画在世纪中叶的相互借势，在这张底片上达到微妙的平衡。Laisné 是法国第二帝国时期活跃的肖像摄影师，客户覆盖文艺界；此时湿版已取代达盖尔，影室的清晰度足以呈现晚年安格尔脸上的每一道纹路。
 
 看这张照片先找眼神：画家用画笔定义了古典的「静」，镜头却记录了一个老人的「动」——皱纹、微表情、目光的方向，绘画里从不容许的东西，照片全给了。
+
+## English
+
+Created around 1852 by Victor Laisné, Jean Auguste Dominique Ingres belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Jean Auguste Dominique Ingres (Victor Laisné, 1852) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

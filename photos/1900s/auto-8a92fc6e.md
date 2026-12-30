@@ -39,12 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-09T10:11:56'
   raw_license: Public domain
   credit: Jardim Botânico do Rio de Janeiro; Rodrigues, J. Barbosa (João Barbosa), 1842-1909
-  description: 'Contributions du Jardin botanique de Rio de Janeiro (1901) (20686134675) | Title : Contributions
-    du Jardin botanique de Rio de Janeiro Identifier : contributionsduj14jard ( find matches ) Year : 1901 ( 1900s
-    ) Authors : Jardim Botânico do Rio de Janeiro ; Rodrigues, J. Barbosa (João Barbosa), 1842-1909 Subjects : Botany
-    Publisher : Rio de Janeiro : L''Etoile du Sud Contributing Library : Harvard Botany Libraries Digitizing Sponsor
-    : BHL-SIL-FEDLINK View Book Page : Book Viewer About This Book : Catalog Entry View All Images : All Images
-    From Book Click here to view book online to see this illus'
+  description: 'Contributions du Jardin botanique de Rio de Janeiro (1901) (20686134675) | Title : Contributions du Jardin
+    botanique de Rio de Janeiro Identifier : contributionsduj14jard ( find matches ) Year : 1901 ( 1900s ) Authors : Jardim
+    Botânico do Rio de Janeiro ; Rodrigues, J. Barbosa (João Barbosa), 1842-1909 Subjects : Botany Publisher : Rio de Janeiro
+    : L''Etoile du Sud Contributing Library : Harvard Botany Libraries Digitizing Sponsor : BHL-SIL-FEDLINK View Book Page
+    : Book Viewer About This Book : Catalog Entry View All Images : All Images From Book Click here to view book online to
+    see this illus'
   date_original: '1901'
   source_ref: File:Contributions du Jardin botanique de Rio de Janeiro (1901) (20686134675).jpg
   file_or_record: File:Contributions du Jardin botanique de Rio de Janeiro (1901) (20686134675).jpg
@@ -75,8 +75,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 14859714df06fe3aaa5b9019c59c7d65d43097b54502566be476ff83b8b20083
 image_processing: long-edge-1600-q82
-note: '一张 1901 年出版的里约热内卢植物园丛刊（Contributions du Jardin botanique de Rio de Janeiro）影像，作者为里约热内卢植物园（Jardim Botânico
-  do Rio de Janeiro）与植物园研究员 J. Barbosa Rodrigues（若昂·巴尔博萨·罗德里格斯，1842—1909），出版方为 L’Étoile du Sud（南之星），哈佛图书馆贡献数字化，经维基共享资源开放。
+note: '一张 1901 年出版的里约热内卢植物园丛刊（Contributions du Jardin botanique de Rio de Janeiro）影像，作者为里约热内卢植物园（Jardim Botânico do Rio de
+  Janeiro）与植物园研究员 J. Barbosa Rodrigues（若昂·巴尔博萨·罗德里格斯，1842—1909），出版方为 L’Étoile du Sud（南之星），哈佛图书馆贡献数字化，经维基共享资源开放。
 
 
   里约热内卢植物园建于 1808 年，是南半球最重要的植物园之一，罗德里格斯是其长期主持者，巴西植物学的奠基人物。这部丛刊以法文出版，反映世纪之交巴西科学界与欧洲学术网络的连接——用法文出版、面向国际读者，是当时南美科学界的常见做法。源站主题标注为植物学（Botany），图像内容为植物园的研究出版物，而非街景照片。
@@ -88,6 +88,16 @@ note: '一张 1901 年出版的里约热内卢植物园丛刊（Contributions du
   看这张记录先找出版信息与植物园题名，再想一本法文丛刊背后的巴西植物学网络——热带的实验室，用的是欧洲的语言。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Contributions du Jardin botanique de Rio de Janeiro (1901)》，作者或署名为Jardim Botânico do
+  Rio de Janeiro，年代著录为1901。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1901 and attributed to Jardim Botânico do Rio de Janeiro, Contributions du Jardin botanique de
+  Rio de Janeiro (1901) uses photographic print to address selected themes imagery in the visual culture of transregional
+  contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
+  same region and period.
+why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1901，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Contributions du Jardin botanique de Rio de Janeiro (1901) (Jardim Botânico
+  do Rio de Janeiro, 1901) serves as a photographic print example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 ![Contributions du Jardin botanique de R](https://photo20c.chenhua.net/photos/1900s/auto-8a92fc6e-14859714.jpg)
@@ -99,3 +109,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 哈佛图书馆的数字化使其成为全球可检索的科学史文献。需要说明：此件为出版物的摄影复制记录，其价值在于植物学出版史而非影像本身。公有领域意味着可自由利用。
 
 看这张记录先找出版信息与植物园题名，再想一本法文丛刊背后的巴西植物学网络——热带的实验室，用的是欧洲的语言。
+
+## English
+
+Dated around 1901 and attributed to Jardim Botânico do Rio de Janeiro, Contributions du Jardin botanique de Rio de Janeiro (1901) uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Contributions du Jardin botanique de Rio de Janeiro (1901) (Jardim Botânico do Rio de Janeiro, 1901) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

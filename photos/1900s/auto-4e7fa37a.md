@@ -37,12 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-09T07:28:05'
   raw_license: Public domain
   credit: John T. Daniels
-  description: 'First flight3 | First successful flight of the Wright Flyer , by the Wright brothers . The machine
-    traveled 120 ft (36.6 m) in 12 seconds at 10:35 a.m. at Kitty Hawk , North Carolina . Orville Wright was at
-    the controls of the machine, lying prone on the lower wing with his hips in the cradle which operated the wing-warping
-    mechanism. Wilbur Wright ran alongside to balance the machine, and just released his hold on the forward upright
-    of the right wing in the photo. The starting rail, the wing-rest, a coil box, and other items needed for flight
-    preparation are visible behind the machine. This '
+  description: 'First flight3 | First successful flight of the Wright Flyer , by the Wright brothers . The machine traveled
+    120 ft (36.6 m) in 12 seconds at 10:35 a.m. at Kitty Hawk , North Carolina . Orville Wright was at the controls of the
+    machine, lying prone on the lower wing with his hips in the cradle which operated the wing-warping mechanism. Wilbur Wright
+    ran alongside to balance the machine, and just released his hold on the forward upright of the right wing in the photo.
+    The starting rail, the wing-rest, a coil box, and other items needed for flight preparation are visible behind the machine.
+    This '
   date_original: '1903'
   source_ref: File:First flight3.jpg
   file_or_record: File:First flight3.jpg
@@ -73,8 +73,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: e81bc93b1c9cde14863d6b86a6161d2b46ea23e637635fc9cb85f86603f131f4
 image_processing: long-edge-1600-q82
-note: '一张 1903 年的黑白纪实照片：莱特兄弟「飞行者号」（Wright Flyer）在基蒂霍克（Kitty Hawk）的首次成功飞行，记录署名 John T. Daniels，公有领域。源站著录给出了那次飞行的全部数字：1903
-  年 12 月 17 日上午 10 时 35 分，机器在 12 秒内飞行了 120 英尺（36.6 米）；奥维尔·莱特俯卧在下机翼上操纵翼翘机构，威尔伯·莱特在旁奔跑保持平衡。
+note: '一张 1903 年的黑白纪实照片：莱特兄弟「飞行者号」（Wright Flyer）在基蒂霍克（Kitty Hawk）的首次成功飞行，记录署名 John T. Daniels，公有领域。源站著录给出了那次飞行的全部数字：1903 年
+  12 月 17 日上午 10 时 35 分，机器在 12 秒内飞行了 120 英尺（36.6 米）；奥维尔·莱特俯卧在下机翼上操纵翼翘机构，威尔伯·莱特在旁奔跑保持平衡。
 
 
   这是人类历史上第一次有动力、持续、操纵的飞行——120 英尺的距离，后来成为航空史的起点单位。世纪之交的航空探索由少数实验者完成，记录方式以摄影与笔记为主；这张照片（及同系列）因而在技术史与影像史上都是原点文献。照片经维基共享资源开放，公有领域。
@@ -83,6 +83,13 @@ note: '一张 1903 年的黑白纪实照片：莱特兄弟「飞行者号」（W
   看这张照片先找两个人：一个俯卧操纵、一个奔跑平衡——第一次飞行不是坐在机器里，而是人用身体去配平它。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《First flight3》，作者或署名为John T. Daniels，年代著录为1903。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1903 and attributed to John T. Daniels, First flight3 uses photographic print to address selected
+  themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
+  its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1903，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, First flight3 (John T. Daniels, 1903) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![First flight3](https://photo20c.chenhua.net/photos/1900s/auto-4e7fa37a-e81bc93b.jpg)
@@ -92,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这是人类历史上第一次有动力、持续、操纵的飞行——120 英尺的距离，后来成为航空史的起点单位。世纪之交的航空探索由少数实验者完成，记录方式以摄影与笔记为主；这张照片（及同系列）因而在技术史与影像史上都是原点文献。照片经维基共享资源开放，公有领域。
 
 看这张照片先找两个人：一个俯卧操纵、一个奔跑平衡——第一次飞行不是坐在机器里，而是人用身体去配平它。
+
+## English
+
+Dated around 1903 and attributed to John T. Daniels, First flight3 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, First flight3 (John T. Daniels, 1903) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

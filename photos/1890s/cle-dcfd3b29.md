@@ -73,6 +73,13 @@ note: '一张 1899 年的照片：「Rue du Regard」——观察街，巴黎。
   看这张照片先注意街道的宽度与立面：阿特杰拍的不是名胜，是普通人每天路过的街——照片把「日常」变成了档案；这张图里的街，名字都还带着「注视」的意思。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Rue du Regard》，作者或署名为Eugène Atget，年代著录为1899。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1899 by Eugène Atget, Rue du Regard belongs to the visual tradition of transregional contexts
+  and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin
+  with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1899，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Rue du Regard (Eugène Atget, 1899) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Rue du Regard](https://photo19c.chenhua.net/photos/1890s/cle-dcfd3b29-07b499eb.jpg)
@@ -82,3 +89,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 「Regard」在法语里意为「目光、注视」；这条街名在今天的巴黎街路档案中已不易对应，阿特杰的照片以路名存档，街本身反而成了地名学的注脚。阿特杰自 1898 年起为巴黎历史图书馆系统拍摄街道与建筑，这批照片的价值在于「无名街道的完整面貌」——墙面、铺地、招牌与光，都是城市记忆的一部分；巴黎的世纪末，就是这样被一条街一条街存下来的。
 
 看这张照片先注意街道的宽度与立面：阿特杰拍的不是名胜，是普通人每天路过的街——照片把「日常」变成了档案；这张图里的街，名字都还带着「注视」的意思。
+
+## English
+
+Created around 1899 by Eugène Atget, Rue du Regard belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Rue du Regard (Eugène Atget, 1899) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

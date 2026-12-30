@@ -37,10 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T10:14:00'
   raw_license: Public domain
   credit: Joseph de Baye
-  description: 'Bazar of Tiflis - A ''lavash'' bakery (de Baye) | Bazar of Tiflis - A ''lavash'' bakery | Joseph
-    Berthelot, Baron de Baye (1853-1931). Tiflis : Souvenirs d''une mission / Par le baron de Baye ; extrait de
-    la Revue deGeographie (Livraisons d''Aout, Septembre et Octobre), dirigee par M. L. Drapeyron. Nilsson, 1900.
-    (Russian State Library) | 1900'
+  description: 'Bazar of Tiflis - A ''lavash'' bakery (de Baye) | Bazar of Tiflis - A ''lavash'' bakery | Joseph Berthelot,
+    Baron de Baye (1853-1931). Tiflis : Souvenirs d''une mission / Par le baron de Baye ; extrait de la Revue deGeographie
+    (Livraisons d''Aout, Septembre et Octobre), dirigee par M. L. Drapeyron. Nilsson, 1900. (Russian State Library) | 1900'
   date_original: '1900'
   source_ref: File:Bazar of Tiflis - A 'lavash' bakery (de Baye).JPG
   file_or_record: File:Bazar of Tiflis - A 'lavash' bakery (de Baye).JPG
@@ -73,9 +72,8 @@ image_original_sha256: ad2f73f9c018253b771c410b88212c41735a72dc5da0baa4727a44155
 image_processing: long-edge-1600-q82
 title_original: Bazar of Tiflis - A 'lavash' bakery (d
 title_note: 按源站描述补全题名
-note: '一张约 1900 年的纪实照片：第比利斯（Tiflis，今格鲁吉亚第比利斯）集市上的一家「拉瓦什」（lavash，一种贴炉壁烤制的面饼）烤饼铺。记录出自约瑟夫·德·贝（Joseph Berthelot, Baron
-  de Baye，1853–1931）——法国军官与探险家，影像刊于其著作《第比利斯：一次使团的回忆》（Tiflis : Souvenirs d’une mission），收入《地理评论》（Revue de Géographie）1900
-  年 8 至 10 月号，藏于俄罗斯国立图书馆，经维基共享资源开放，公有领域。
+note: '一张约 1900 年的纪实照片：第比利斯（Tiflis，今格鲁吉亚第比利斯）集市上的一家「拉瓦什」（lavash，一种贴炉壁烤制的面饼）烤饼铺。记录出自约瑟夫·德·贝（Joseph Berthelot, Baron de Baye，1853–1931）——法国军官与探险家，影像刊于其著作《第比利斯：一次使团的回忆》（Tiflis
+  : Souvenirs d’une mission），收入《地理评论》（Revue de Géographie）1900 年 8 至 10 月号，藏于俄罗斯国立图书馆，经维基共享资源开放，公有领域。
 
 
   de Baye 的第比利斯是沙俄高加索督抚区的枢纽，他的影像带着使团与地理考察的双重视角：集市、街道、手工艺人都是「被观察的帝国边地」。lavash 是高加索与西亚日常的主食，烤炉与饼是当地饮食的视觉符号；这张照片把一种日常食物当作「地方志」的条目记录下来。
@@ -84,6 +82,14 @@ note: '一张约 1900 年的纪实照片：第比利斯（Tiflis，今格鲁吉�
   看这张照片先看烤炉的形制与饼的贴法——lavash 要贴在炉壁上烤熟；再看铺面的简朴与人流：一家集市烤饼铺，就是城市食物链的最底层，也是最稳定的一环。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Bazar of Tiflis - A 'lavash' bakery (de Baye)》，作者或署名为Joseph de Baye，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Bazar of Tiflis - A ''lavash'' bakery (de Baye) by Joseph de Baye (c. 1900) is a photographic print work
+  in the regional visual tradition tradition of West Asia and North Africa. The image opens a selected themes theme: consider
+  how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the West Asia and North Africa sequence, Bazar of Tiflis - A 'lavash' bakery (de Baye) (Joseph de Baye, 1900)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Bazar of Tiflis - A 'lavash' bakery (de Baye)](https://photo20c.chenhua.net/photos/1900s/auto-20a84c8b-ad2f73f9.jpg)
@@ -93,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 de Baye 的第比利斯是沙俄高加索督抚区的枢纽，他的影像带着使团与地理考察的双重视角：集市、街道、手工艺人都是「被观察的帝国边地」。lavash 是高加索与西亚日常的主食，烤炉与饼是当地饮食的视觉符号；这张照片把一种日常食物当作「地方志」的条目记录下来。
 
 看这张照片先看烤炉的形制与饼的贴法——lavash 要贴在炉壁上烤熟；再看铺面的简朴与人流：一家集市烤饼铺，就是城市食物链的最底层，也是最稳定的一环。
+
+## English
+
+Bazar of Tiflis - A 'lavash' bakery (de Baye) by Joseph de Baye (c. 1900) is a photographic print work in the regional visual tradition tradition of West Asia and North Africa. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the West Asia and North Africa sequence, Bazar of Tiflis - A 'lavash' bakery (de Baye) (Joseph de Baye, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

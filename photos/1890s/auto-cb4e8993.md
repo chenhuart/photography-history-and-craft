@@ -71,17 +71,25 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: fc5690db0cd1d46352a0b367d183ac70cc9437cb2d901e565e072cee779ccb25
 image_processing: long-edge-1600-q82
-note: '一幅约 1890 至 1900 年间的 Photochrom 彩色印刷：「Roman theatre, interior, Orange, Provence, France」——法国普罗旺斯奥兰治的罗马剧场内部。出自
-  Photochrom Print Collection，藏美国国会图书馆，经维基共享资源开放，公有领域。
+note: '一幅约 1890 至 1900 年间的 Photochrom 彩色印刷：「Roman theatre, interior, Orange, Provence, France」——法国普罗旺斯奥兰治的罗马剧场内部。出自 Photochrom
+  Print Collection，藏美国国会图书馆，经维基共享资源开放，公有领域。
 
 
-  奥兰治的罗马剧场是高卢地区保存最完好的古罗马建筑之一，留存着宏伟的舞台墙与半圆形观众席，舞台墙的拱券层叠至今可读；十九世纪以来，它一直是艺术家与旅行者的取景地，「罗马遗构」在法国南部的风景传统里占有一席。Photochrom
-  工艺把考古遗址转译成彩色印刷品：石料的暖色、天空的蓝色分版套印，是那个年代彩色风景复制的主流样态——遗址因此进入了普通家庭的墙面。
+  奥兰治的罗马剧场是高卢地区保存最完好的古罗马建筑之一，留存着宏伟的舞台墙与半圆形观众席，舞台墙的拱券层叠至今可读；十九世纪以来，它一直是艺术家与旅行者的取景地，「罗马遗构」在法国南部的风景传统里占有一席。Photochrom 工艺把考古遗址转译成彩色印刷品：石料的暖色、天空的蓝色分版套印，是那个年代彩色风景复制的主流样态——遗址因此进入了普通家庭的墙面。
 
 
   看这张印刷先找舞台墙的残段与拱券的层数，再看观众席的弧线还剩多少——遗址照片的价值，一半在记录现存的样子，一半在让人想象它完整时的尺度。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的彩色印刷文献《Roman theatre, interior, Orange, Provence, France》，作者或署名为Photochrom Print Collection，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Roman theatre, interior, Orange, Provence, France (Photochrom Print Collection, c. 1890) is a photographic
+  print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为欧洲序列补充一件彩色印刷样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Roman theatre, interior, Orange, Provence, France (Photochrom Print Collection, 1890)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Roman theatre, interior, Orange, Prove](https://photo19c.chenhua.net/photos/1890s/auto-cb4e8993-fc5690db.jpg)
@@ -91,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 奥兰治的罗马剧场是高卢地区保存最完好的古罗马建筑之一，留存着宏伟的舞台墙与半圆形观众席，舞台墙的拱券层叠至今可读；十九世纪以来，它一直是艺术家与旅行者的取景地，「罗马遗构」在法国南部的风景传统里占有一席。Photochrom 工艺把考古遗址转译成彩色印刷品：石料的暖色、天空的蓝色分版套印，是那个年代彩色风景复制的主流样态——遗址因此进入了普通家庭的墙面。
 
 看这张印刷先找舞台墙的残段与拱券的层数，再看观众席的弧线还剩多少——遗址照片的价值，一半在记录现存的样子，一半在让人想象它完整时的尺度。
+
+## English
+
+Roman theatre, interior, Orange, Provence, France (Photochrom Print Collection, c. 1890) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Roman theatre, interior, Orange, Provence, France (Photochrom Print Collection, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

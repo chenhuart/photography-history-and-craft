@@ -37,12 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-09T12:05:31'
   raw_license: Public domain
   credit: U.S. Coast Guard USCGHQ by [null Courtesy]
-  description: 'Landing Craft Infantry ship (6414576) | LCI-93 sits stripped and abandoned aground on Omaha Beach
-    well after the D-Day landings. (navsource.org) | This image was released by the United States Coast Guard with
-    the ID 201105-G-G0000-1008 (next) . This tag does not indicate the copyright status of the attached work. A
-    normal copyright tag is still required. See Commons:Licensing . العربية ∙ বাংলা ∙ Bahasa Indonesia ∙ Bahaso
-    Jambi ∙ Deutsch ∙ Deutsch (Sie-Form) ∙ English ∙ español ∙ euskara ∙ فارسی ∙ français ∙ italiano ∙ 日本語 ∙ 한국어
-    ∙ македонски ∙ മലയാളം ∙ Plattdüütsch ∙ Nederlands ∙ polski ∙ پښتو '
+  description: 'Landing Craft Infantry ship (6414576) | LCI-93 sits stripped and abandoned aground on Omaha Beach well after
+    the D-Day landings. (navsource.org) | This image was released by the United States Coast Guard with the ID 201105-G-G0000-1008
+    (next) . This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required.
+    See Commons:Licensing . العربية ∙ বাংলা ∙ Bahasa Indonesia ∙ Bahaso Jambi ∙ Deutsch ∙ Deutsch (Sie-Form) ∙ English ∙ español
+    ∙ euskara ∙ فارسی ∙ français ∙ italiano ∙ 日本語 ∙ 한국어 ∙ македонски ∙ മലയാളം ∙ Plattdüütsch ∙ Nederlands ∙ polski ∙ پښتو '
   date_original: '1944'
   source_ref: File:Landing Craft Infantry ship (6414576).jpg
   file_or_record: File:Landing Craft Infantry ship (6414576).jpg
@@ -82,6 +81,14 @@ note: '一张 1944 年的诺曼底纪实照片：步兵登陆艇 LCI-93 在 D �
   看这张照片先找剥蚀的痕迹：船体缺失了什么设备、搁浅的姿态如何——一艘被剥光的登陆艇，就是一堂两栖战的成本课。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Landing Craft Infantry ship (6414576)》，作者或署名为U.S. Coast Guard，年代著录为1944。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1944 and attributed to U.S. Coast Guard, Landing Craft Infantry ship (6414576) uses photographic
+  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1944，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Landing Craft Infantry ship (6414576) (U.S. Coast Guard, 1944) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Landing Craft Infantry ship (6414576)](https://photo20c.chenhua.net/photos/1940s/auto-1bd31b96-9088b975.jpg)
@@ -91,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 登陆艇是一次性消耗品：抢滩、搁浅、退潮时往往被弃于滩头，LCI-93 就是其中一例——艇体被剥去设备、搁浅成废墟，战后成为海滩上最常见的「纪念碑」。这张照片的拍摄时间点很重要：著录写明「D 日之后很久」，即登陆艇热潮退去、海滩开始清理的阶段，废弃的船壳与滩头残骸一起，标记出战役的时间层——胜利的海滩，最先记住的是消耗——这些船壳也是滩头清理阶段的一部分。
 
 看这张照片先找剥蚀的痕迹：船体缺失了什么设备、搁浅的姿态如何——一艘被剥光的登陆艇，就是一堂两栖战的成本课。
+
+## English
+
+Dated around 1944 and attributed to U.S. Coast Guard, Landing Craft Infantry ship (6414576) uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Landing Craft Infantry ship (6414576) (U.S. Coast Guard, 1944) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

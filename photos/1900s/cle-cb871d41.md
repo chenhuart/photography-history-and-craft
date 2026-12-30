@@ -68,8 +68,21 @@ note: 一张 1904 年拍摄的纪实照片：法国凡尔赛的「凯旋法国�
   1985.114，以 CC0 开放。阿杰特的工作方法是把古迹当作研究对象逐件记录——正面、细节、不同角度——这些照片后来成为 20 世纪摄影艺术的重要源头，被许多现代摄影师奉为先驱。凡尔赛喷泉是宫殿轴线上的雕塑景观，承载着路易十四时代的王权象征。看这张照片先看喷泉雕塑与花园几何秩序的关系——凡尔赛的园林是人工秩序的舞台，雕塑立在轴线与对称之中，阿杰特记录的正是这种被精心安排过的景观。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Versailles, Fountain of Triumphant France》，作者或署名为Eugène Atget，年代著录为1904。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Versailles, Fountain of Triumphant France by Eugène Atget (c. 1904) is a photographic print work in the regional
+  visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed,
+  how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1904，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Versailles, Fountain of Triumphant France (Eugène Atget, 1904) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Versailles, Fountain of Triumphant France](https://photo20c.chenhua.net/photos/1900s/cle-cb871d41-9812fcc1.jpg)
 
 一张 1904 年拍摄的纪实照片：法国凡尔赛的「凯旋法国喷泉」，记录的是这座宫殿花园中的一处雕塑景观。作者为欧仁·阿杰特，法国纪实摄影的先驱，从 1898 年起系统拍摄巴黎及周边地区的建筑、花园与雕塑，为艺术家与机构提供图像档案；这张照片现藏克利夫兰艺术博物馆，馆藏编号 1985.114，以 CC0 开放。阿杰特的工作方法是把古迹当作研究对象逐件记录——正面、细节、不同角度——这些照片后来成为 20 世纪摄影艺术的重要源头，被许多现代摄影师奉为先驱。凡尔赛喷泉是宫殿轴线上的雕塑景观，承载着路易十四时代的王权象征。看这张照片先看喷泉雕塑与花园几何秩序的关系——凡尔赛的园林是人工秩序的舞台，雕塑立在轴线与对称之中，阿杰特记录的正是这种被精心安排过的景观。
+
+## English
+
+Versailles, Fountain of Triumphant France by Eugène Atget (c. 1904) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, Versailles, Fountain of Triumphant France (Eugène Atget, 1904) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

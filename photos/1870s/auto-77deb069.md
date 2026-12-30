@@ -39,12 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-09T10:11:51'
   raw_license: CC0
   credit: Rijksmuseum
-  description: 'HMS Boadicea, under repair in the graving dock, Table Bay, Cape of Good Hope, NG-2005-26 | Identificatie
-    Titel(s): HMS Boadicea, under repair in the graving dock, Table Bay, Cape of Good Hope Objecttype: foto Objectnummer:
-    NG-2005-26 Opschriften / Merken: opschrift, onder foto: ‘H.M.S. BOADICEA, 16 GUNS IRON S, CORVETTE 4140 TONS
-    UNDER REPAIR IN THE GRAVING DOCK, TABLE BAY, CAPE OF GOOD HOPE. DIMENSIONS OF THE DOCK. Length on floor 500
-    feet Width of Entrance 68 feet Depth over Cill 26 feet - at high water of Spring tides Do. 21 feet - at low
-    water of Spring tides The graving Dock forms a part '
+  description: 'HMS Boadicea, under repair in the graving dock, Table Bay, Cape of Good Hope, NG-2005-26 | Identificatie Titel(s):
+    HMS Boadicea, under repair in the graving dock, Table Bay, Cape of Good Hope Objecttype: foto Objectnummer: NG-2005-26
+    Opschriften / Merken: opschrift, onder foto: ‘H.M.S. BOADICEA, 16 GUNS IRON S, CORVETTE 4140 TONS UNDER REPAIR IN THE
+    GRAVING DOCK, TABLE BAY, CAPE OF GOOD HOPE. DIMENSIONS OF THE DOCK. Length on floor 500 feet Width of Entrance 68 feet
+    Depth over Cill 26 feet - at high water of Spring tides Do. 21 feet - at low water of Spring tides The graving Dock forms
+    a part '
   date_original: '1875'
   source_ref: File:HMS Boadicea, under repair in the graving dock, Table Bay, Cape of Good Hope, NG-2005-26.jpg
   file_or_record: File:HMS Boadicea, under repair in the graving dock, Table Bay, Cape of Good Hope, NG-2005-26.jpg
@@ -85,6 +85,15 @@ note: '一张 1875 年的影像：好望角桌湾（Table Bay）干船坞中维�
   看这张照片先找干船坞的结构：坞墙、闸门与舰体的关系；再读题记——16 门炮、4140 吨，数字是读一艘战舰的入口。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于撒哈拉以南非洲图像序列的纪实照片文献《HMS Boadicea, under repair in the graving dock, Table Bay, Cape of Good Hope, NG》，作者或署名为Rijksmuseum，年代著录为1875。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1875 and attributed to Rijksmuseum, HMS Boadicea, under repair in the graving dock, Table Bay,
+  Cape of Good Hope, NG-2005-26 uses photographic print to address selected themes imagery in the visual culture of Sub-Saharan
+  Africa. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
+  same region and period.
+why_here_zh: 该条目为撒哈拉以南非洲序列补充一件纪实照片样本，年代著录为1875，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Sub-Saharan Africa sequence, HMS Boadicea, under repair in the graving dock, Table Bay, Cape of Good Hope,
+  NG (Rijksmuseum, 1875) serves as a photographic print example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 ![HMS Boadicea, under repair in the grav](https://photo19c.chenhua.net/photos/1870s/auto-77deb069-97e035d2.jpg)
@@ -94,3 +103,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录写明：照片下方手写题记——「H.M.S. BOADICEA，16 门后装炮铁壳巡防舰，4140 吨，正在好望角桌湾干船坞维修」。Boadicea 是英国海军的巡防舰，1870 年代在好望角接受维修——桌湾是绕航航线的重要补给点，战舰在此检修是帝国海军的日常——补给、维修与换员，决定一支舰队能走多远。这类照片的价值在「工业细节」：干船坞的结构、舰体的高度与题记的规格说明，共同构成 19 世纪海军后勤的图像档案——一张照片同时记录了船、坞与文字，是海军史与摄影史的交汇点。
 
 看这张照片先找干船坞的结构：坞墙、闸门与舰体的关系；再读题记——16 门炮、4140 吨，数字是读一艘战舰的入口。
+
+## English
+
+Dated around 1875 and attributed to Rijksmuseum, HMS Boadicea, under repair in the graving dock, Table Bay, Cape of Good Hope, NG-2005-26 uses photographic print to address selected themes imagery in the visual culture of Sub-Saharan Africa. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Sub-Saharan Africa sequence, HMS Boadicea, under repair in the graving dock, Table Bay, Cape of Good Hope, NG (Rijksmuseum, 1875) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

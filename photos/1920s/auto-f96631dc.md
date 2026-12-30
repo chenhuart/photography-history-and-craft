@@ -37,12 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-09T09:34:49'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Bill Wambsganss in Cleveland Uniform, 1920 p4014coll27 117 full | Title Bill Wambsganss in Cleveland
-    Uniform, 1920 Subject Baseball--Portraits Baseball--Photographs Mears, Charles Willard, 1874-1942 Description
-    William Adolf Wambsganss (1894-1985) played for the Cleveland Indians from 1915-1923. This photograph was taken
-    during the season that he completed an unassisted triple play against the Brooklyn Dodgers during the World
-    Series. Conservation treatment, NEDCC, 2008. Date 1920 Type Still Image Original Format Photographs Format Note
-    Silver gelatin developed-out print, 10in H x 8in W Digita
+  description: Bill Wambsganss in Cleveland Uniform, 1920 p4014coll27 117 full | Title Bill Wambsganss in Cleveland Uniform,
+    1920 Subject Baseball--Portraits Baseball--Photographs Mears, Charles Willard, 1874-1942 Description William Adolf Wambsganss
+    (1894-1985) played for the Cleveland Indians from 1915-1923. This photograph was taken during the season that he completed
+    an unassisted triple play against the Brooklyn Dodgers during the World Series. Conservation treatment, NEDCC, 2008. Date
+    1920 Type Still Image Original Format Photographs Format Note Silver gelatin developed-out print, 10in H x 8in W Digita
   date_original: '1920'
   source_ref: File:Bill Wambsganss in Cleveland Uniform, 1920 p4014coll27 117 full.jpg
   file_or_record: File:Bill Wambsganss in Cleveland Uniform, 1920 p4014coll27 117 full.jpg
@@ -76,8 +75,7 @@ image_processing: long-edge-1600-q82
 title_original: 'Bill Wambsganss in Cleveland Uniform, '
 title_note: 按源站描述补全题名
 topic_note: 人工按题名/画面复核校正
-note: '一张 1920 年的棒球肖像照片：克利夫兰队球员 Bill Wambsganss（1894–1985）身着队服。源站著录：此照摄于他完成无助攻三杀守备的那个赛季（对手为布鲁克林队）；影像出自 Charles Willard
-  Mears（1874–1942）相关收藏。记录未详署名，经维基共享资源开放，公有领域。
+note: '一张 1920 年的棒球肖像照片：克利夫兰队球员 Bill Wambsganss（1894–1985）身着队服。源站著录：此照摄于他完成无助攻三杀守备的那个赛季（对手为布鲁克林队）；影像出自 Charles Willard Mears（1874–1942）相关收藏。记录未详署名，经维基共享资源开放，公有领域。
 
 
   画面是球员肖像：队服、姿态与面部构成主体；肖像的拍摄者是收藏著录中的人物，照片因体育档案系统而进入公共流通，属于球员卡与报刊影像的生产链。
@@ -89,6 +87,15 @@ note: '一张 1920 年的棒球肖像照片：克利夫兰队球员 Bill Wambsga
   看这张照片先看队服与姿态——球员肖像的定型姿势（手置背后、下颌微收），是二十年代体育摄影的通用语法；一张肖像里的冠军，是商业体育的起点。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Bill Wambsganss in Cleveland Uniform, 1920 p4014coll27 117 full》，作者或署名为作者不详（源站未著录），年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1920 by the attributed maker, Bill Wambsganss in Cleveland Uniform, 1920 p4014coll27 117 full
+  belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes
+  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
+  and rights.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Bill Wambsganss in Cleveland Uniform, 1920 p4014coll27 117 full (the attributed
+  maker, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 ![Bill Wambsganss in Cleveland Uniform, 1920 p4014coll27 117 full](https://photo20c.chenhua.net/photos/1920s/auto-f96631dc-de3726cb.jpg)
@@ -100,3 +107,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Wambsganss 在 1920 年世界大赛上完成棒球史上唯一的无助攻三杀，这张照片正摄于该赛季；名人肖像多由摄影社批量拍摄供卡片与报刊使用，是体育明星工业的早期形态——照片与棒球卡共同塑造了第一个体育明星体系。
 
 看这张照片先看队服与姿态——球员肖像的定型姿势（手置背后、下颌微收），是二十年代体育摄影的通用语法；一张肖像里的冠军，是商业体育的起点。
+
+## English
+
+Created around 1920 by the attributed maker, Bill Wambsganss in Cleveland Uniform, 1920 p4014coll27 117 full belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the North America sequence, Bill Wambsganss in Cleveland Uniform, 1920 p4014coll27 117 full (the attributed maker, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

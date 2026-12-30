@@ -75,6 +75,13 @@ note: '一张约 1885 至 95 年的照片：题名「从圣彼得大教堂穹顶
   看这张照片先找地平线上的地标：圣天使堡、古罗马遗迹与广场穹顶的排列，是辨认全景方向的路标；再看画面边缘有没有拼接缝或畸变——那会泄露它是接片还是单次广角。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Panorama dalla Cupola di S. Pietro, Rome》，作者或署名为作者不详（源站未著录），年代著录为1885–95。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Panorama dalla Cupola di S. Pietro, Rome by the attributed maker (c. 1885) is a photographic print work in
+  the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject
+  is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1885–95，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Panorama dalla Cupola di S. Pietro, Rome (the attributed maker, 1885) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Panorama dalla Cupola di S. Pietro, Rome](https://photo19c.chenhua.net/photos/1880s/cle-fcbab09e-6a7134f1.jpg)
@@ -84,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 圣彼得大教堂的穹顶由米开朗基罗设计，1590 年落成；登顶俯瞰罗马，自 17 世纪起就是「大旅行」保留节目——游客在穹顶回廊上辨认可辨认的城市轮廓，教皇国时代更以穹顶为城邦的制高点。19 世纪后半叶，这类全景被摄影术接棒：从穹顶拍摄的罗马全景，既是风景照，也是「视角的权力」展示——站得越高，城越像一座模型。此帧年代标 1885–95，正处湿版向干版过渡、便携相机普及的阶段，全景拼接或广角接片皆有可能。
 
 看这张照片先找地平线上的地标：圣天使堡、古罗马遗迹与广场穹顶的排列，是辨认全景方向的路标；再看画面边缘有没有拼接缝或畸变——那会泄露它是接片还是单次广角。
+
+## English
+
+Panorama dalla Cupola di S. Pietro, Rome by the attributed maker (c. 1885) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, Panorama dalla Cupola di S. Pietro, Rome (the attributed maker, 1885) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

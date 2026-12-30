@@ -74,6 +74,13 @@ note: '一张约 1858 年的照片：题名「孔孟布」（Kom Ombo），画�
   Frith 后来把尼罗河影像做成商业出版，「看见埃及」从此成为一门生意。看这张照片先找神庙立面的双份结构：孔孟布是「一庙两神」，柱廊与壁龛的对称里藏着两套崇拜——镜头替你把这重秩序收进一帧。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Kom Ombo》，作者或署名为Francis Frith，年代著录为c. 1858。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1858 by Francis Frith, Kom Ombo belongs to the visual tradition of transregional contexts
+  and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin
+  with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1858，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Kom Ombo (Francis Frith, 1858) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Kom Ombo](https://photo19c.chenhua.net/photos/1850s/cle-d7f53ee6-0e92e563.jpg)
@@ -83,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 孔孟布是托勒密时代遗存的双神庙，供奉鳄鱼之神索贝克与鹰神荷鲁斯，位于阿斯旺与卢克索之间的尼罗河畔。Frith 的尼罗河摄影图志是 19 世纪最重要的影像出版之一：他多次远征努比亚与埃及，照片经蛋白印相成册发行，让欧洲客厅「看见」上游文明。神庙在镜头下常与河流、椰枣树同框——自然与古迹的拼贴，正是维多利亚埃及学的标准表情。
 
 Frith 后来把尼罗河影像做成商业出版，「看见埃及」从此成为一门生意。看这张照片先找神庙立面的双份结构：孔孟布是「一庙两神」，柱廊与壁龛的对称里藏着两套崇拜——镜头替你把这重秩序收进一帧。
+
+## English
+
+Created around 1858 by Francis Frith, Kom Ombo belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Kom Ombo (Francis Frith, 1858) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

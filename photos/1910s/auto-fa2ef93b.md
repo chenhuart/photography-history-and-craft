@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-08T22:21:46'
   raw_license: Public domain
   credit: George Grantham Bain Collection
-  description: Johnny Evers 1910 FINAL2sh | Johnny Evers (1881 – 1947), Major League Baseball player and manager
-    | This image is available from the United States Library of Congress 's Prints and Photographs division under
-    the digital ID cph.3c09114 . This tag does not indicate the copyright status of the attached work. A normal
-    copyright tag is still required. See Commons:Licensing . | 1910
+  description: Johnny Evers 1910 FINAL2sh | Johnny Evers (1881 – 1947), Major League Baseball player and manager | This image
+    is available from the United States Library of Congress 's Prints and Photographs division under the digital ID cph.3c09114
+    . This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See
+    Commons:Licensing . | 1910
   date_original: '1910'
   source_ref: File:Johnny Evers 1910 FINAL2sh.jpg
   file_or_record: File:Johnny Evers 1910 FINAL2sh.jpg
@@ -81,6 +81,14 @@ note: '一张 1910 年的新闻照片：棒球手 Johnny Evers（1881–1947）�
   来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先注意球员的着装与姿态：棒球制服的早期形制与站姿的正式感，说明这是肖像照而非比赛照——明星照片的功能是把运动员变成可辨认的公众符号；注意手套与球帽的细节，那是球员身份的道具语言，也是年代判断的依据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Johnny Evers 1910 FINAL2sh》，作者或署名为George Grantham Bain Collection，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Johnny Evers 1910 FINAL2sh by George Grantham Bain Collection (c. 1910) is a photographic print work in the
+  regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the
+  main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Johnny Evers 1910 FINAL2sh (George Grantham Bain Collection, 1910) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Johnny Evers 1910 FINAL2sh](https://photo20c.chenhua.net/photos/1910s/auto-fa2ef93b-334b4fc9.jpg)
@@ -90,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Johnny Evers 是 1910 年代大联盟最著名的二垒手之一，效力芝加哥小熊队期间以防守技巧与球场智慧著称，也是著名的『Tinker to Evers to Chance』双杀组合成员，后来入选棒球名人堂；贝因图片社为其拍摄肖像，记录了棒球明星在世纪之交的公众形象——明星脸孔是体育新闻的硬通货，照片是明星制度的基础材料。
 
 来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先注意球员的着装与姿态：棒球制服的早期形制与站姿的正式感，说明这是肖像照而非比赛照——明星照片的功能是把运动员变成可辨认的公众符号；注意手套与球帽的细节，那是球员身份的道具语言，也是年代判断的依据。
+
+## English
+
+Johnny Evers 1910 FINAL2sh by George Grantham Bain Collection (c. 1910) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Johnny Evers 1910 FINAL2sh (George Grantham Bain Collection, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -39,8 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T12:09:53'
   raw_license: Public domain
   credit: Orientalist
-  description: 'Entry - Great Mosque of Kairouan - Postcard 1900 | Tunisia : Entry of the Great Mosque of Kairouan
-    : Postcard from 1900 | Old Postcard | 1900'
+  description: 'Entry - Great Mosque of Kairouan - Postcard 1900 | Tunisia : Entry of the Great Mosque of Kairouan : Postcard
+    from 1900 | Old Postcard | 1900'
   date_original: '1900'
   source_ref: File:Entry - Great Mosque of Kairouan - Postcard 1900.jpg
   file_or_record: File:Entry - Great Mosque of Kairouan - Postcard 1900.jpg
@@ -80,6 +80,14 @@ note: '一张 1900 年的明信片影像：突尼斯凯鲁万大清真寺（Grea
   看这张明信片先读门的形制：拱券、雕刻与门板的材质；再想明信片的媒介：一张卡片的尺寸里，一座千年清真寺被压缩成旅游纪念品。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的明信片文献《Entry - Great Mosque of Kairouan - Postcard 1900》，作者或署名为Orientalist，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Entry - Great Mosque of Kairouan - Postcard 1900 by Orientalist (c. 1900) is a photographic print work in
+  the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how
+  the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件明信片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Entry - Great Mosque of Kairouan - Postcard 1900 (Orientalist, 1900)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Entry - Great Mosque of Kairouan - Pos](https://photo20c.chenhua.net/photos/1900s/auto-36a75eb9-df9715f1.jpg)
@@ -89,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 凯鲁万是伊斯兰世界最古老的城邑之一，建于公元六世纪末；其大清真寺是北非马格里布地区最重要的伊斯兰建筑，庭院、宣礼塔与拱门构成标准范例。1900 年的突尼斯是法国保护国（1881 年起），欧洲视角的「东方主义」影像大量流通：清真寺、集市、庭院被拍成明信片，寄给殖民地的亲友或作为旅行的纪念。这帧「入口」影像的价值在门：清真寺的入口本身就是一部建筑等级史——门槛、门框、门扇的尺度决定进入者的身体经验。
 
 看这张明信片先读门的形制：拱券、雕刻与门板的材质；再想明信片的媒介：一张卡片的尺寸里，一座千年清真寺被压缩成旅游纪念品。
+
+## English
+
+Entry - Great Mosque of Kairouan - Postcard 1900 by Orientalist (c. 1900) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Entry - Great Mosque of Kairouan - Postcard 1900 (Orientalist, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

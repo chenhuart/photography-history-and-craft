@@ -77,6 +77,13 @@ note: '一帧 2012 年 3 月 3 日在近地轨道拍摄的航天影像：画面�
   补充：画面中没有国界线与地名，只有云系与海面的色阶；观看时先找云系的走向，再看海面深浅的分布。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《从国际空间站看下去》，作者或署名为NASA，年代著录为2012-03-03。它来自NASA，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 2012 and attributed to NASA, 从国际空间站看下去 uses photographic print to address selected themes imagery
+  in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition
+  and surface with related works from the same region and period.
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2012-03-03，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, 从国际空间站看下去 (NASA, 2012) serves as a photographic print example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![从国际空间站看下去](https://photo21c.chenhua.net/photos/2010s/2012-earth-9fa9235f.jpg)
@@ -87,3 +94,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧影像先别找地名——找不到；看云系的走向与海面的色阶，「天气」才是画面真正的主角。
 补充：画面中没有国界线与地名，只有云系与海面的色阶；观看时先找云系的走向，再看海面深浅的分布。
+
+## English
+
+Dated around 2012 and attributed to NASA, 从国际空间站看下去 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, 从国际空间站看下去 (NASA, 2012) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

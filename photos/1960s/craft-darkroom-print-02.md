@@ -59,14 +59,23 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/a/a1/Photographic_darkroom%2C_probably_Geoff_Charles%27s_darkroom%2C_Bangor_%281532104%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/a1/Photographic_darkroom%2C_probably_Geoff_Charles%27s_darkroom%2C_Bangor_%281532104%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: '一张 1969 年 12 月 1 日英国班戈（Bangor）摄影暗房的照片：记录署名杰夫·查尔斯（Geoff Charles，1923–2005），藏于大不列颠图库（编号 1532104），来源维基共享资源，授权
-  CC BY-SA 4.0。画面呈现暗房的标准配置：放大机、显影盘与安全灯各司其位——查尔斯是地质学家兼业余摄影家，他的暗房是战后业余摄影的缩影；业余暗房的标准配置不豪华，但放大机的光路、药液的次序、安全灯的波长一样都不能错。暗房是摄影的另一半：显影、停显、定影、水洗，每一步的温度与时间决定影调；从报纸照片到个人暗房，暗房既是技术也是仪式——照片在药水里慢慢浮现的过程，是数字时代稀缺的「等待」。
+note: '一张 1969 年 12 月 1 日英国班戈（Bangor）摄影暗房的照片：记录署名杰夫·查尔斯（Geoff Charles，1923–2005），藏于大不列颠图库（编号 1532104），来源维基共享资源，授权 CC BY-SA
+  4.0。画面呈现暗房的标准配置：放大机、显影盘与安全灯各司其位——查尔斯是地质学家兼业余摄影家，他的暗房是战后业余摄影的缩影；业余暗房的标准配置不豪华，但放大机的光路、药液的次序、安全灯的波长一样都不能错。暗房是摄影的另一半：显影、停显、定影、水洗，每一步的温度与时间决定影调；从报纸照片到个人暗房，暗房既是技术也是仪式——照片在药水里慢慢浮现的过程，是数字时代稀缺的「等待」。
 
 
   这张照片先找安全灯：红灯下的显影盘——暗房的光学纪律；再看放大机的光路——从底片到相纸的一条直线。安全灯的波长选择也有讲究：相纸用的橙红灯与胶片用的暗红灯不同，暗房里每种光都有自己的「禁区」。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: dbf43748c01dd664681abd84ab50e9380c925dadd652b722e2c09c4e9de0c7b9
+description_zh: 本页是一件收录于欧洲图像序列的摄影文献《班戈的摄影暗房》，作者或署名为Geoff Charles，年代著录为1 December 1969 date QS:P571,+1969-12-01。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Photographic darkroom, probably Geoff Charles's darkroom, Bangor (1532104).jpg (Geoff Charles, c. 1969) is
+  a photography work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look
+  first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
+  and collection details.
+why_here_zh: 该条目为欧洲序列补充一件摄影样本，年代著录为1 December 1969 date QS:P571,+1969-12-01，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Photographic darkroom, probably Geoff Charles's darkroom, Bangor (1532104).jpg (Geoff
+  Charles, 1969) serves as a photography example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 
@@ -75,3 +84,9 @@ image_sha256: dbf43748c01dd664681abd84ab50e9380c925dadd652b722e2c09c4e9de0c7b9
 一张 1969 年 12 月 1 日英国班戈（Bangor）摄影暗房的照片：记录署名杰夫·查尔斯（Geoff Charles，1923–2005），藏于大不列颠图库（编号 1532104），来源维基共享资源，授权 CC BY-SA 4.0。画面呈现暗房的标准配置：放大机、显影盘与安全灯各司其位——查尔斯是地质学家兼业余摄影家，他的暗房是战后业余摄影的缩影；业余暗房的标准配置不豪华，但放大机的光路、药液的次序、安全灯的波长一样都不能错。暗房是摄影的另一半：显影、停显、定影、水洗，每一步的温度与时间决定影调；从报纸照片到个人暗房，暗房既是技术也是仪式——照片在药水里慢慢浮现的过程，是数字时代稀缺的「等待」。
 
 这张照片先找安全灯：红灯下的显影盘——暗房的光学纪律；再看放大机的光路——从底片到相纸的一条直线。安全灯的波长选择也有讲究：相纸用的橙红灯与胶片用的暗红灯不同，暗房里每种光都有自己的「禁区」。
+
+## English
+
+Photographic darkroom, probably Geoff Charles's darkroom, Bangor (1532104).jpg (Geoff Charles, c. 1969) is a photography work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Photographic darkroom, probably Geoff Charles's darkroom, Bangor (1532104).jpg (Geoff Charles, 1969) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

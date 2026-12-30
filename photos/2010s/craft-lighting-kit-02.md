@@ -71,6 +71,15 @@ note: '一张 2012 年 5 月 12 日拍摄的影室灯光设备照片，Christoph
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: b2bb21428957dc5eae9d7134465f91bc714963974fda88cea41950514d75b876
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《影室灯光设备（WMDE）》，作者或署名为Christoph Braun，年代著录为2012-05-12。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Studio Lighting Equipment WMDE IMG 3227 edit.jpg (Christoph Braun, c. 2012) is a photographic print work from
+  transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2012-05-12，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Studio Lighting Equipment WMDE IMG 3227 edit.jpg (Christoph Braun, 2012)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 
@@ -85,3 +94,9 @@ image_sha256: b2bb21428957dc5eae9d7134465f91bc714963974fda88cea41950514d75b876
 看这张设备照先查完好的归位：灯架锁紧、引闪配对、附件齐全——布光效率藏在器材纪律里。
 
 灯架与附件在画面里成排陈列，场馆空间把它们的高矮与疏密直接呈现出来——展会场景让「齐不齐」成为一眼可见的检验。
+
+## English
+
+Studio Lighting Equipment WMDE IMG 3227 edit.jpg (Christoph Braun, c. 2012) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Studio Lighting Equipment WMDE IMG 3227 edit.jpg (Christoph Braun, 2012) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

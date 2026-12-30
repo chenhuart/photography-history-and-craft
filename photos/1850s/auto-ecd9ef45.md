@@ -39,22 +39,19 @@ license_snapshot:
   fetched_at: '2026-11-09T07:21:38'
   raw_license: CC0
   credit: Rijksmuseum
-  description: 'Basis van Shwedagon stoepa in Yangon Rangoon-Shway-Dagon Pagoda-Part of Base (titel op object),
-    RP-F-F02367 | Identificatie Titel(s): Basis van Shwedagon stoepa in Yangon. Rangoon-Shway-Dagon Pagoda-Part
-    of Base (titel op object) Objecttype: foto Objectnummer: RP-F-F02367 Vervaardiging Vervaardiger: fotograaf:
-    anoniem Plaats vervaardiging: onbekend Datering: 1850 - 1900 Fysieke kenmerken: albuminedruk Materiaal: papier
-    karton Techniek: albuminedruk Afmetingen: foto: h 214 mm × b 282 mm, blad: h 236 mm × b 318 mm Onderwerp Waar:
-    Myanmar Verwerving en rechten Verwerving: overdracht van beheer 19'
+  description: 'Basis van Shwedagon stoepa in Yangon Rangoon-Shway-Dagon Pagoda-Part of Base (titel op object), RP-F-F02367
+    | Identificatie Titel(s): Basis van Shwedagon stoepa in Yangon. Rangoon-Shway-Dagon Pagoda-Part of Base (titel op object)
+    Objecttype: foto Objectnummer: RP-F-F02367 Vervaardiging Vervaardiger: fotograaf: anoniem Plaats vervaardiging: onbekend
+    Datering: 1850 - 1900 Fysieke kenmerken: albuminedruk Materiaal: papier karton Techniek: albuminedruk Afmetingen: foto:
+    h 214 mm × b 282 mm, blad: h 236 mm × b 318 mm Onderwerp Waar: Myanmar Verwerving en rechten Verwerving: overdracht van
+    beheer 19'
   date_original: '1850'
-  source_ref: File:Basis van Shwedagon stoepa in Yangon Rangoon-Shway-Dagon Pagoda-Part of Base (titel op object),
-    RP-F-F02367.jpg
-  file_or_record: File:Basis van Shwedagon stoepa in Yangon Rangoon-Shway-Dagon Pagoda-Part of Base (titel op object),
-    RP-F-F02367.jpg
+  source_ref: File:Basis van Shwedagon stoepa in Yangon Rangoon-Shway-Dagon Pagoda-Part of Base (titel op object), RP-F-F02367.jpg
+  file_or_record: File:Basis van Shwedagon stoepa in Yangon Rangoon-Shway-Dagon Pagoda-Part of Base (titel op object), RP-F-F02367.jpg
 evidence:
   claim: 1850 《Basis van Shwedagon stoepa in Yangon R》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Basis van Shwedagon stoepa in Yangon Rangoon-Shway-Dagon Pagoda-Part of Base (titel op object),
-    RP-F-F02367.jpg
+  catalog_id: File:Basis van Shwedagon stoepa in Yangon Rangoon-Shway-Dagon Pagoda-Part of Base (titel op object), RP-F-F02367.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Basis_van_Shwedagon_stoepa_in_Yangon_Rangoon-Shway-Dagon_Pagoda-Part_of_Base_(titel_op_object),_RP-F-F02367.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -88,6 +85,15 @@ note: '一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名
   看这张照片先看基座的体量与金箔的质感：一张照片拍的是「底座」，但大金塔的完整形象在它之上——这张局部照提醒我们，19 世纪的镜头更爱拍「可进入的部分」，而不是全貌。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Basis van Shwedagon stoepa in Yangon Rangoon-Shway-Dagon Pagoda-Part of Base》，作者或署名为Rijksmuseum，年代著录为1850。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1850 by Rijksmuseum, Basis van Shwedagon stoepa in Yangon Rangoon-Shway-Dagon Pagoda-Part
+  of Base belongs to the visual tradition of Southeast Asia and is rendered in photographic print. It can be read as a selected
+  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
+  cataloguing and rights.'
+why_here_zh: 该条目为东南亚序列补充一件纪实照片样本，年代著录为1850，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Southeast Asia sequence, Basis van Shwedagon stoepa in Yangon Rangoon-Shway-Dagon Pagoda-Part of Base
+  (Rijksmuseum, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![Basis van Shwedagon stoepa in Yangon R](https://photo19c.chenhua.net/photos/1850s/auto-ecd9ef45-3bc43dd6.jpg)
@@ -97,3 +103,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 大金塔是缅甸最重要的佛教圣地，传说建塔历史可上溯到两千多年前；19 世纪中后期，英国殖民势力进入缅甸后，这座金塔开始被欧洲摄影师记录。荷兰国家博物馆的这批东南亚影像多属殖民时期的档案，作者佚名——大金塔从「圣地」变成「被拍摄的景观」，正是那个时代观看方式转移的例证。
 
 看这张照片先看基座的体量与金箔的质感：一张照片拍的是「底座」，但大金塔的完整形象在它之上——这张局部照提醒我们，19 世纪的镜头更爱拍「可进入的部分」，而不是全貌。
+
+## English
+
+Created around 1850 by Rijksmuseum, Basis van Shwedagon stoepa in Yangon Rangoon-Shway-Dagon Pagoda-Part of Base belongs to the visual tradition of Southeast Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Southeast Asia sequence, Basis van Shwedagon stoepa in Yangon Rangoon-Shway-Dagon Pagoda-Part of Base (Rijksmuseum, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

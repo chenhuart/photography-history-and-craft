@@ -67,6 +67,14 @@ note: '一张 1915 年的鸡蛋包装玻璃底片照片：记录署名哈里斯-
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: e264ea791e5184d226bf5b482c8e6aa58872cd89d886be1ca881e262924c5bee
+description_zh: 本页是一件收录于北美图像序列的摄影文献《鸡蛋包装玻璃底片》，作者或署名为Harris & Ewing, photographer，年代著录为1915。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'EGG PACKAGING LCCN2016865122.jpg by Harris & Ewing, photographer (c. 1915) is a photography work in the regional
+  visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed,
+  how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为1915，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, EGG PACKAGING LCCN2016865122.jpg (Harris & Ewing, photographer, 1915) serves as
+  a photography example of selected themes imagery and a point of comparison with related works from the same region and across
+  regions.
 ---
 
 
@@ -75,3 +83,9 @@ image_sha256: e264ea791e5184d226bf5b482c8e6aa58872cd89d886be1ca881e262924c5bee
 一张 1915 年的鸡蛋包装玻璃底片照片：记录署名哈里斯-尤因摄影室，藏于美国国会图书馆（编号 LCCN2016865122），公有领域。画面呈现鸡蛋包装的作业场景——易碎品的包装与寄送是交付环节最操心的事：蛋托、木箱与缓冲层保护每一枚蛋穿越运输；蛋托的凹槽把每枚蛋独立隔开，冲击被分散到整个结构——1915 年的包装工程已经懂得「结构抗冲击」的原理。玻璃底片时代的工业摄影把这种日常流程变成档案，也是印刷品广告与商品史的一手材料：包装怎么改、运输怎么省，都在照片里可见。交付环节常被忽视：包装、寄送、签收，每一步都决定作品能否完好到达——易碎品的包装讲究缓冲与固定，玻璃底片更是怕震怕潮；交付不是拍摄后的琐事，是作品生命的一部分。
 
 这张照片先看蛋的排列：蛋托如何把冲击力分散——包装工程的直觉版；再看装箱与封箱流程——交付的质量藏在每道工序里。
+
+## English
+
+EGG PACKAGING LCCN2016865122.jpg by Harris & Ewing, photographer (c. 1915) is a photography work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the North America sequence, EGG PACKAGING LCCN2016865122.jpg (Harris & Ewing, photographer, 1915) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -37,12 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-09T10:23:24'
   raw_license: Public domain
   credit: Walter Spencer-Stanhope Tyrwhitt (W.S.S Tyrwhitt R.B.A.) 1859-1932
-  description: 'Cairo, Jerusalem, and Damascus- (1912) (14596431419) | Identifier : cairojerusalemda01marg ( find
-    matches ) Title : Cairo, Jerusalem, and Damascus: Year : 1912 ( 1910s ) Authors : Margoliouth, David Samuel,
-    1858-1940. (from old catalog) Tyrwhitt, Walter Spencer-Stanhope, 1859-1932, (from old catalog) illus Subjects
-    : Publisher : New York, Dodd, Mead and company Contributing Library : The Library of Congress Digitizing Sponsor
-    : The Library of Congress View Book Page : Book Viewer About This Book : Catalog Entry View All Images : All
-    Images From Book Click here to view book online to see this i'
+  description: 'Cairo, Jerusalem, and Damascus- (1912) (14596431419) | Identifier : cairojerusalemda01marg ( find matches
+    ) Title : Cairo, Jerusalem, and Damascus: Year : 1912 ( 1910s ) Authors : Margoliouth, David Samuel, 1858-1940. (from
+    old catalog) Tyrwhitt, Walter Spencer-Stanhope, 1859-1932, (from old catalog) illus Subjects : Publisher : New York, Dodd,
+    Mead and company Contributing Library : The Library of Congress Digitizing Sponsor : The Library of Congress View Book
+    Page : Book Viewer About This Book : Catalog Entry View All Images : All Images From Book Click here to view book online
+    to see this i'
   date_original: '1912'
   source_ref: File:Cairo, Jerusalem, and Damascus- (1912) (14596431419).jpg
   file_or_record: File:Cairo, Jerusalem, and Damascus- (1912) (14596431419).jpg
@@ -73,8 +73,7 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 3ab12b1e5b729a0ef87c8e8a1c7020dc0f6d44c3f8938ad4c2e798c7e35a2f59
 image_processing: long-edge-1600-q82
-note: '一张约 1912 年的照片：开罗、耶路撒冷与大马士革旅行图籍中的一帧。记录署名 W. S. S. Tyrwhitt（插图作者），文字作者 D. S. Margoliouth，1912 年纽约 Dodd, Mead
-  出版社刊行，经维基共享资源开放，公有领域。
+note: '一张约 1912 年的照片：开罗、耶路撒冷与大马士革旅行图籍中的一帧。记录署名 W. S. S. Tyrwhitt（插图作者），文字作者 D. S. Margoliouth，1912 年纽约 Dodd, Mead 出版社刊行，经维基共享资源开放，公有领域。
 
 
   与同书名下的其他插图一样，这一帧出自图籍的图像序列——作者以考据文字配合旅行观察，插图则把城市景观转化为大众可读的图像。图籍中的每一帧都不是孤立的风景，而是被编排进『开罗—耶路撒冷—大马士革』的旅行叙事：图像的顺序就是旅行的路线。
@@ -83,6 +82,14 @@ note: '一张约 1912 年的照片：开罗、耶路撒冷与大马士革旅行�
   来源为 Internet Archive 图书扫描影像，公有领域。看这张照片先注意插图的构图与制版：网点灰阶是铜版印刷的特征，图像细节被压缩——提醒我们图书插图是再生产的影像，观看时要考虑印刷工艺的中介；插图的裁切方式往往暗示了出版方的编辑意图。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Cairo, Jerusalem, and Damascus- (1912)》，作者或署名为Walter Spencer-Stanhope Tyrwhitt 1859-19，年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Cairo, Jerusalem, and Damascus- (1912) by Walter Spencer-Stanhope Tyrwhitt 1859-1932 (c. 1912) is a photographic
+  print work in the regional visual tradition tradition of West Asia and North Africa. The image opens a selected themes theme:
+  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the West Asia and North Africa sequence, Cairo, Jerusalem, and Damascus- (1912) (Walter Spencer-Stanhope Tyrwhitt
+  1859-19, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![Cairo, Jerusalem, and Damascus- (1912)](https://photo20c.chenhua.net/photos/1910s/auto-fc8d9c3d-3ab12b1e.jpg)
@@ -92,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 与同书名下的其他插图一样，这一帧出自图籍的图像序列——作者以考据文字配合旅行观察，插图则把城市景观转化为大众可读的图像。图籍中的每一帧都不是孤立的风景，而是被编排进『开罗—耶路撒冷—大马士革』的旅行叙事：图像的顺序就是旅行的路线。
 
 来源为 Internet Archive 图书扫描影像，公有领域。看这张照片先注意插图的构图与制版：网点灰阶是铜版印刷的特征，图像细节被压缩——提醒我们图书插图是再生产的影像，观看时要考虑印刷工艺的中介；插图的裁切方式往往暗示了出版方的编辑意图。
+
+## English
+
+Cairo, Jerusalem, and Damascus- (1912) by Walter Spencer-Stanhope Tyrwhitt 1859-1932 (c. 1912) is a photographic print work in the regional visual tradition tradition of West Asia and North Africa. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the West Asia and North Africa sequence, Cairo, Jerusalem, and Damascus- (1912) (Walter Spencer-Stanhope Tyrwhitt 1859-19, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

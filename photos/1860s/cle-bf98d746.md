@@ -77,6 +77,13 @@ note: '一帧摄于 1865 年的山站照片：《西姆拉》（Shimla）。记�
   看这张照片先找建筑与自然的比例：山站的房屋如何嵌进山谷；再看道路与空地的规划痕迹——1865 年的西姆拉，照片里能读出「正在形成」的状态。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Shimla》，作者或署名为Dr. John Murray，年代著录为1865。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1865 and attributed to Dr. John Murray, Shimla uses photographic print to address selected themes
+  imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its composition and
+  surface with related works from the same region and period.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1865，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Shimla (Dr. John Murray, 1865) serves as a photographic print example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Shimla](https://photo19c.chenhua.net/photos/1860s/cle-bf98d746-2bf15535.jpg)
@@ -88,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代西姆拉的建设与铁路、道路的推进同步，影像既是旅游纪念也是开发的见证；默里博士的拍摄属于山站影像的业余收藏脉络——摄影在 19 世纪也是绅士的爱好。CC0 许可下，这张照片可自由使用。
 
 看这张照片先找建筑与自然的比例：山站的房屋如何嵌进山谷；再看道路与空地的规划痕迹——1865 年的西姆拉，照片里能读出「正在形成」的状态。
+
+## English
+
+Dated around 1865 and attributed to Dr. John Murray, Shimla uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the South Asia sequence, Shimla (Dr. John Murray, 1865) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

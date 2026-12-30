@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-12-11T13:53:22'
   raw_license: CC BY 2.0
   credit: “烏溪沙 Wu Kai Sha” / 寧 Serenity (6-sec ND400 LE) / SML.20130416.6D.00721.SQ Uploaded by ComputerHotlin
-  description: 6-second long exposure with H&Y ND2-ND400 set to max. So far I am not very happy with this filter—but
-    it is the only one I can find in Hong Kong. On some lighting condition it would create this really
+  description: 6-second long exposure with H&Y ND2-ND400 set to max. So far I am not very happy with this filter—but it is
+    the only one I can find in Hong Kong. On some lighting condition it would create this really
   date_original: 2013-04-16 15:11
   source_ref: File:Wu Kai Sha Serenity (6-sec ND400 LE) - SML.20130416.6D.00721.SQ (8653839299).jpg
   file_or_record: File:Wu Kai Sha Serenity (6-sec ND400 LE) - SML.20130416.6D.00721.SQ (8653839299).jpg
@@ -71,6 +71,15 @@ note: '一张 2013 年 4 月 16 日拍摄的长曝光照片：ND400 减 13 档�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: be7f7be34674383cde24f31a5789d377fbe497ac77ac1a6899082349602c4df4
+description_zh: 本页是一件收录于东亚图像序列的彩色照片文献《ND400 六秒长曝》，作者或署名为See-ming Lee from Hong Kong SAR, China，年代著录为2013-04-16 15:11。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2013 by See-ming Lee from Hong Kong SAR, China, Wu Kai Sha Serenity (6-sec ND400 LE) - SML.20130416.6D.00721.SQ
+  (8653839299).jpg belongs to the visual tradition of East Asia and is rendered in photographic print. It can be read as a
+  landscape image within regional visual tradition: begin with composition, light and surface, then check the source page
+  for cataloguing and rights.'
+why_here_zh: 该条目为东亚序列补充一件彩色照片样本，年代著录为2013-04-16 15:11，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the East Asia sequence, Wu Kai Sha Serenity (6-sec ND400 LE) - SML.20130416.6D.00721.SQ (8653839299).jpg (See-ming
+  Lee from Hong Kong SAR, China, 2013) serves as a photographic print example of landscape imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 
@@ -83,3 +92,9 @@ image_sha256: be7f7be34674383cde24f31a5789d377fbe497ac77ac1a6899082349602c4df4
 ND400 约减 13 档曝光，正午的海面也能曝出丝滑的雾面——没有 ND 镜，同样的白昼只能曝成一团白；ND 减光镜让白昼长曝成为可能。
 
 看这张照片先找水面的雾化程度：波纹被六秒曝光抹平成雾面——没有 ND 镜，同样的白昼只能曝成一团白。
+
+## English
+
+Created around 2013 by See-ming Lee from Hong Kong SAR, China, Wu Kai Sha Serenity (6-sec ND400 LE) - SML.20130416.6D.00721.SQ (8653839299).jpg belongs to the visual tradition of East Asia and is rendered in photographic print. It can be read as a landscape image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the East Asia sequence, Wu Kai Sha Serenity (6-sec ND400 LE) - SML.20130416.6D.00721.SQ (8653839299).jpg (See-ming Lee from Hong Kong SAR, China, 2013) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

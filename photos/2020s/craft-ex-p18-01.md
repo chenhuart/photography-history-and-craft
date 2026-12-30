@@ -70,6 +70,14 @@ note: '一张 2021 年 4 月 16 日下午拍摄的照片：杜尔门田野的黑
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 141f2f12ae78b59341573da8fd530dd9ab64df72af561b14d6f0882d6b93dfd1
+description_zh: 本页是一件收录于欧洲图像序列的摄影文献《田野的黑白影调》，作者或署名为Dietmar Rabich，年代著录为Taken on 16 April 2021, 16:47。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dülmen, Kirchspiel, Felder und Wiesen -- 2021 -- 7415 (bw).jpg (Dietmar Rabich, c. 2021) is a photography
+  work from Europe, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件摄影样本，年代著录为Taken on 16 April 2021, 16:47，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Dülmen, Kirchspiel, Felder und Wiesen -- 2021 -- 7415 (bw).jpg (Dietmar Rabich, 2021)
+  serves as a photography example of landscape imagery and a point of comparison with related works from the same region and
+  across regions.
 ---
 
 
@@ -82,3 +90,9 @@ image_sha256: 141f2f12ae78b59341573da8fd530dd9ab64df72af561b14d6f0882d6b93dfd1
 田野的黑白版里，天空压暗让云层的层次更突出，前景提亮让田野的纹理更清楚——同一张底片，两种权力分配，这就是加减光的暗房手艺。
 
 看这张黑白先找「手」的痕迹：天空与田野的明暗分配是否自然——加减光做得好，看不出加过减过，只看到更对的层次。
+
+## English
+
+Dülmen, Kirchspiel, Felder und Wiesen -- 2021 -- 7415 (bw).jpg (Dietmar Rabich, c. 2021) is a photography work from Europe, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Dülmen, Kirchspiel, Felder und Wiesen -- 2021 -- 7415 (bw).jpg (Dietmar Rabich, 2021) serves as a photography example of landscape imagery and a point of comparison with related works from the same region and across regions.

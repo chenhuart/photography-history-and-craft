@@ -4,8 +4,7 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: Colonie française d'Askabad (Turkestan) / H[enri] Duval ; [photogr. reprod. par A. Cintract pour la] Société
-  de géographie
+title: Colonie française d'Askabad (Turkestan) / H[enri] Duval ; [photogr. reprod. par A. Cintract pour la] Société de géographie
 year: 1900
 date_label: '1900'
 era: 20世纪
@@ -37,22 +36,22 @@ classification: heuristic（按检索词与题名推断，可校正）
 license_snapshot:
   fetched_at: '2026-11-09T10:01:10'
   raw_license: Public domain
-  credit: Cintract, Albert (1872-1954). Photographe Duval, Henri (18..-19.. ; photographe). Photographe de l'oeuvre
-    reproduite. Do
-  description: 'Colonie française d''Askabad (Turkestan) / H[enri] Duval ; [photogr. reprod. par A. Cintract pour
-    la] Société de géographie | Sujet : Français -- Achkhabad (Turkménistan) Turkestan Russe Ashgabat Appartient
-    à l’ensemble documentaire : PhoVerre2 Couverture : Turkménistan Langue : français | Bibliothèque nationale de
-    France | between 1900 and 1920 date QS:P571,+1950-00-00T00:00:00Z/7,P1319,+1900-00-00T00:00:00Z/9,P1326,+1920-00-00T00:00:00Z/9'
+  credit: Cintract, Albert (1872-1954). Photographe Duval, Henri (18..-19.. ; photographe). Photographe de l'oeuvre reproduite.
+    Do
+  description: 'Colonie française d''Askabad (Turkestan) / H[enri] Duval ; [photogr. reprod. par A. Cintract pour la] Société
+    de géographie | Sujet : Français -- Achkhabad (Turkménistan) Turkestan Russe Ashgabat Appartient à l’ensemble documentaire
+    : PhoVerre2 Couverture : Turkménistan Langue : français | Bibliothèque nationale de France | between 1900 and 1920 date
+    QS:P571,+1950-00-00T00:00:00Z/7,P1319,+1900-00-00T00:00:00Z/9,P1326,+1920-00-00T00:00:00Z/9'
   date_original: '1900'
-  source_ref: File:Colonie française d'Askabad (Turkestan) - H(enri) Duval ; (photogr. reprod. par A. Cintract pour
-    la) Société de géographie - btv1b53028426m.jpg
-  file_or_record: File:Colonie française d'Askabad (Turkestan) - H(enri) Duval ; (photogr. reprod. par A. Cintract
-    pour la) Société de géographie - btv1b53028426m.jpg
+  source_ref: File:Colonie française d'Askabad (Turkestan) - H(enri) Duval ; (photogr. reprod. par A. Cintract pour la) Société
+    de géographie - btv1b53028426m.jpg
+  file_or_record: File:Colonie française d'Askabad (Turkestan) - H(enri) Duval ; (photogr. reprod. par A. Cintract pour la)
+    Société de géographie - btv1b53028426m.jpg
 evidence:
   claim: 1900 《Colonie française d'Askabad (Turkestan》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Colonie française d'Askabad (Turkestan) - H(enri) Duval ; (photogr. reprod. par A. Cintract pour
-    la) Société de géographie - btv1b53028426m.jpg
+  catalog_id: File:Colonie française d'Askabad (Turkestan) - H(enri) Duval ; (photogr. reprod. par A. Cintract pour la) Société
+    de géographie - btv1b53028426m.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Colonie_fran%C3%A7aise_d%27Askabad_(Turkestan)_-_H(enri)_Duval_;_(photogr._reprod._par_A._Cintract_pour_la)_Soci%C3%A9t%C3%A9_de_g%C3%A9ographie_-_btv1b53028426m.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -78,8 +77,7 @@ image_original_sha256: a0723574b04a2ddf2891286defbb71ae0e005850dea19f19966ee470f
 image_processing: long-edge-1600-q82
 title_original: Colonie française d'Askabad (Turkestan
 title_note: 按源站描述补全题名
-note: '一张 1900 至 1920 年间的纪实照片：阿什哈巴德（Achkhabad，今土库曼斯坦首都）的法国殖民地社群，记录署名 Henri Duval，制版由 Albert Cintract 为法国地理学会（Société
-  de géographie）完成，藏于法国国家图书馆，来源维基共享资源，公有领域。
+note: '一张 1900 至 1920 年间的纪实照片：阿什哈巴德（Achkhabad，今土库曼斯坦首都）的法国殖民地社群，记录署名 Henri Duval，制版由 Albert Cintract 为法国地理学会（Société de géographie）完成，藏于法国国家图书馆，来源维基共享资源，公有领域。
 
 
   源站著录注明主题：在俄属土耳其斯坦的阿什哈巴德，法国人社群。世纪之交的中亚正被沙俄扩张重塑：1881 年俄军攻占阿什哈巴德，城市成为俄属中亚的军事与行政中心；法国地理学会的摄影计划（PhoVerre2）则记录了帝俄边疆的各类场景，供学会会员与出版物使用。看这张照片先找画面里的建筑与人物：殖民语境下的社群影像，往往带着拍摄者整理异域的视角。
@@ -91,6 +89,16 @@ note: '一张 1900 至 1920 年间的纪实照片：阿什哈巴德（Achkhabad�
   看这张照片先找建筑形制：俄式与本地建筑的并存是中亚城市的时代特征；再看人物的服饰——不同族群的衣着在画面里可辨。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中亚图像序列的纪实照片文献《Colonie française d'Askabad (Turkestan) / H[enri] Duval ; [photogr. reprod. par 》，作者或署名为Cintract,
+  Albert，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1900 and attributed to Cintract, Albert, Colonie française d'Askabad (Turkestan) / H[enri] Duval
+  ; [photogr. reprod. par A. Cintrac uses photographic print to address selected themes imagery in the visual culture of Central
+  Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same
+  region and period.
+why_here_zh: 该条目为中亚序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Central Asia sequence, Colonie française d'Askabad (Turkestan) / H[enri] Duval ; [photogr. reprod. par  (Cintract,
+  Albert, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 ![Colonie française d'Askabad (Turkestan) / H\[enri\] Duval ; \[photogr. reprod. par A. Cintract pour la\] Société de géographie](https://photo20c.chenhua.net/photos/1900s/auto-db90a8cc-a0723574.jpg)
@@ -102,3 +110,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这张照片经 Cintract 制版、法国国家图书馆编目，公有领域开放；它是理解俄属中亚时期城市社群的影像之一。
 
 看这张照片先找建筑形制：俄式与本地建筑的并存是中亚城市的时代特征；再看人物的服饰——不同族群的衣着在画面里可辨。
+
+## English
+
+Dated around 1900 and attributed to Cintract, Albert, Colonie française d'Askabad (Turkestan) / H[enri] Duval ; [photogr. reprod. par A. Cintrac uses photographic print to address selected themes imagery in the visual culture of Central Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Central Asia sequence, Colonie française d'Askabad (Turkestan) / H[enri] Duval ; [photogr. reprod. par  (Cintract, Albert, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

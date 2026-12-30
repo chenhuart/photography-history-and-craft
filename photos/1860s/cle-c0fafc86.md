@@ -66,8 +66,8 @@ image_original_sha256: 26bbdd092948ba2df8b634b2d50aea3a33ad55014d7975195f369ab06
 image_processing: long-edge-1600-q82
 title_original: 'Futtypore Sikri—Two of the Marbled Screens in the Tomb of Sheik Selim '
 title_note: 去除题名尾随空格
-note: '一帧摄于 1866 年的印度建筑照片：《法特普尔西克里——谢赫·塞利姆陵墓中的两块大理石屏风》（Futtypore Sikri—Two of the Marbled Screens in the Tomb of
-  Sheik Selim）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.79，以 CC0 开放。
+note: '一帧摄于 1866 年的印度建筑照片：《法特普尔西克里——谢赫·塞利姆陵墓中的两块大理石屏风》（Futtypore Sikri—Two of the Marbled Screens in the Tomb of Sheik Selim）。记录署名塞缪尔·伯恩（Samuel
+  Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.79，以 CC0 开放。
 
 
   源站未另附画面著录；从题名可知画面是陵墓内部的两块大理石屏风：镂空石屏（jali）的纹样与透光构成印度建筑的精致工艺。谢赫·塞利姆陵位于法特普尔西克里，以大理石与屏风著称。就年代推断，这张多为蛋白印相。屏风特写让照片从建筑记录进入工艺研究的领域。
@@ -79,6 +79,15 @@ note: '一帧摄于 1866 年的印度建筑照片：《法特普尔西克里—�
   看这张照片先找屏风的镂空纹样：几何与花卉的交织如何在光下显形；再看大理石的表面——特写照片的价值，在于让石材的纹理与雕工的深度可见。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Futtypore Sikri—Two of the Marbled Screens in the Tomb of Sheik Selim》，作者或署名为Samuel
+  Bourne，年代著录为1866。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Futtypore Sikri—Two of the Marbled Screens in the Tomb of Sheik Selim by Samuel Bourne (c. 1866) is a photographic
+  print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme:
+  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1866，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Futtypore Sikri—Two of the Marbled Screens in the Tomb of Sheik Selim
+  (Samuel Bourne, 1866) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![Futtypore Sikri—Two of the Marbled Screens in the Tomb of Sheik Selim](https://photo19c.chenhua.net/photos/1860s/cle-c0fafc86-26bbdd09.jpg)
@@ -90,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代的西克里遗址群是莫卧儿工艺博物馆：石屏、穹顶与书法装饰被摄影师逐一记录，照片成为建筑细部的档案。CC0 许可下，这张照片可自由使用。
 
 看这张照片先找屏风的镂空纹样：几何与花卉的交织如何在光下显形；再看大理石的表面——特写照片的价值，在于让石材的纹理与雕工的深度可见。
+
+## English
+
+Futtypore Sikri—Two of the Marbled Screens in the Tomb of Sheik Selim by Samuel Bourne (c. 1866) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Futtypore Sikri—Two of the Marbled Screens in the Tomb of Sheik Selim (Samuel Bourne, 1866) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

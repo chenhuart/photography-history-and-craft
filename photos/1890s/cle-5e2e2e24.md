@@ -76,6 +76,15 @@ note: '一张约 1890 至 1910 年的照片：「India. Calcutta. Upper Chitpore
   看这张照片先注意街道的进深与两侧立面：殖民城市的街景照常用一点透视交代道路，照片的价值在于让这条已经消失或改名的路重新可走——这张图就是它曾经存在的证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《India. Calcutta. Upper Chitpore Road (A), after photo by Dr. Kurt Boeck》，作者或署名为Photoglob
+  Co，年代著录为c. 1890–1910。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1890 and attributed to Photoglob Co, India. Calcutta. Upper Chitpore Road (A), after photo by
+  Dr. Kurt Boeck uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as
+  part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为c. 1890–1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, India. Calcutta. Upper Chitpore Road (A), after photo by Dr. Kurt Boeck (Photoglob
+  Co, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 ![India. Calcutta. Upper Chitpore Road (A), after photo by Dr. Kurt Boec](https://photo19c.chenhua.net/photos/1890s/cle-5e2e2e24-dbf7e08b.jpg)
@@ -85,3 +94,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Photoglob 以光刻彩色工艺把世界城市的街景做成出版画片，这批「依原照制作」的照片注明原照出自博克博士，说明 Photoglob 扮演的是出版方而非拍摄者。奇特波尔路一带是世纪末加尔各答的商业与居住区，街道影像属于殖民城市档案的常见品类——道路、店铺、行人与车马，构成一座英属印度首府的日常切面。
 
 看这张照片先注意街道的进深与两侧立面：殖民城市的街景照常用一点透视交代道路，照片的价值在于让这条已经消失或改名的路重新可走——这张图就是它曾经存在的证据。
+
+## English
+
+Dated around 1890 and attributed to Photoglob Co, India. Calcutta. Upper Chitpore Road (A), after photo by Dr. Kurt Boeck uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the South Asia sequence, India. Calcutta. Upper Chitpore Road (A), after photo by Dr. Kurt Boeck (Photoglob Co, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

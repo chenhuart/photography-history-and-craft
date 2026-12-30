@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T10:07:31'
   raw_license: Public domain
   credit: Wide World Photos
-  description: Hindenburg wreckage 1937 | Aerial photo of the wreckage of the Hindenburg taken on May 7, 1937, the
-    morning after the crash. | eBay front back | Taken on 7 May 1937
+  description: Hindenburg wreckage 1937 | Aerial photo of the wreckage of the Hindenburg taken on May 7, 1937, the morning
+    after the crash. | eBay front back | Taken on 7 May 1937
   date_original: '1937'
   source_ref: File:Hindenburg wreckage 1937.jpg
   file_or_record: File:Hindenburg wreckage 1937.jpg
@@ -81,6 +81,13 @@ note: '一张 1937 年 5 月 7 日的新闻照片：兴登堡号残骸的航拍�
   1937 年 5 月 6 日焚毁后，残骸记录持续到次日；航拍提供地面照片没有的全局信息，Wide World Photos 的图片社体系使这张照片进入全球报刊，是灾难影像序列的收尾章节。看这张照片先找残骸的分布——航拍视角下的灾难现场全貌；一张照片里的残骸，是飞艇时代的终点站。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Hindenburg wreckage 1937》，作者或署名为Wide World Photos，年代著录为1937。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1937 and attributed to Wide World Photos, Hindenburg wreckage 1937 uses photographic print to
+  address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition,
+  comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1937，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Hindenburg wreckage 1937 (Wide World Photos, 1937) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Hindenburg wreckage 1937](https://photo20c.chenhua.net/photos/1930s/auto-a15ccda9-e45b05fa.jpg)
@@ -92,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1937 年 5 月 6 日兴登堡号焚毁后，残骸记录持续到次日；Wide World Photos 的图片社体系使航拍进入全球报刊；这张照片是灾难影像序列的收尾章节——从燃烧到残骸，从现场到调查。
 
 1937 年 5 月 6 日焚毁后，残骸记录持续到次日；航拍提供地面照片没有的全局信息，Wide World Photos 的图片社体系使这张照片进入全球报刊，是灾难影像序列的收尾章节。看这张照片先找残骸的分布——航拍视角下的灾难现场全貌；一张照片里的残骸，是飞艇时代的终点站。
+
+## English
+
+Dated around 1937 and attributed to Wide World Photos, Hindenburg wreckage 1937 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Hindenburg wreckage 1937 (Wide World Photos, 1937) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -80,6 +80,13 @@ note: '一张 1930 年代上海南京路的街景照片：招牌、电车与行�
   看这张照片先读招牌——字体、语言与行业；一张照片里的街，比很多大事记都更接近当时，这是城市影像的民主性。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中国图像序列的纪实照片文献《南京路，1930 年代》，作者或署名为作者不详（源站未著录），年代著录为1930s。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 南京路，1930 年代 (the attributed maker, c. 1930) is a photographic print work from China, placed within regional
+  visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling
+  of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为1930s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the China sequence, 南京路，1930 年代 (the attributed maker, 1930) serves as a photographic print example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![南京路，1930 年代](https://photo20c.chenhua.net/photos/1930s/commons-1930-shanghai-c11273b3.jpg)
@@ -91,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1930 年代的上海是远东最大城市，南京路集中了百货公司、影院与金融机构；这张无名街景照片的价值正在于它的无名——它不著名，却让「时代」这个词落到具体的街上：谁在走，店里卖什么，招牌用什么字体。
 
 看这张照片先读招牌——字体、语言与行业；一张照片里的街，比很多大事记都更接近当时，这是城市影像的民主性。
+
+## English
+
+南京路，1930 年代 (the attributed maker, c. 1930) is a photographic print work from China, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the China sequence, 南京路，1930 年代 (the attributed maker, 1930) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

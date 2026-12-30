@@ -66,8 +66,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: ce4347b1c69e22a8ee0edca7676d7b165d57d7e722df838eadc403f2fd342815
 image_processing: long-edge-1600-q82
-note: '一帧摄于 1863 至 1870 年间的喜马拉雅风景照片：曼加谷（Manga Valley）的远景，远处可见 Srikanta 峰。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）——1860
-  年代在印度与喜马拉雅山旅行拍摄的英国摄影师，其影集是西方世界认识雪山的第一批影像。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.23，以 CC0 开放。
+note: '一帧摄于 1863 至 1870 年间的喜马拉雅风景照片：曼加谷（Manga Valley）的远景，远处可见 Srikanta 峰。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）——1860 年代在印度与喜马拉雅山旅行拍摄的英国摄影师，其影集是西方世界认识雪山的第一批影像。现藏克利夫兰艺术博物馆，馆藏编号
+  2024.5.23，以 CC0 开放。
 
 
   源站未另附画面著录；从题名可知画面是高山谷地：谷底、岩坡与远处的雪峰构成层层推进的纵深。伯恩团队携带湿版器材翻越山口，在极端条件下完成曝光，这类影像证明了工艺可以跟随旅行走多远。就年代推断，这张多为蛋白印相。
@@ -79,6 +79,16 @@ note: '一帧摄于 1863 至 1870 年间的喜马拉雅风景照片：曼加谷�
   看这张照片先分三层：谷底、山脊、雪线——远景里哪一层最亮；再找峰顶的轮廓：早期的空气透视让远山发白，那是山的高度在照片里的样子。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《The Upper Himmalayahs. View of Valley from Fallaldasa with Srikanta Peaks in the》，作者或署名为Samuel
+  Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1863 and attributed to Samuel Bourne, The Upper Himmalayahs. View of Valley from Fallaldasa with
+  Srikanta Peaks in the Distance uses photographic print to address landscape imagery in the visual culture of transregional
+  contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
+  same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, The Upper Himmalayahs. View of Valley from Fallaldasa with Srikanta Peaks
+  in the (Samuel Bourne, 1863) serves as a photographic print example of landscape imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 ![The Upper Himmalayahs. View of Valley from Fallaldasa with Srikanta Pe](https://photo19c.chenhua.net/photos/1860s/cle-677bec28-ce4347b1.jpg)
@@ -90,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代喜马拉雅尚未成为常规旅行地，伯恩的系列照片却把「上喜马拉雅」变成了可想象的风景——影集出版后，雪山进入欧洲大众的相册。CC0 意味着这张照片可自由下载与再利用。
 
 看这张照片先分三层：谷底、山脊、雪线——远景里哪一层最亮；再找峰顶的轮廓：早期的空气透视让远山发白，那是山的高度在照片里的样子。
+
+## English
+
+Dated around 1863 and attributed to Samuel Bourne, The Upper Himmalayahs. View of Valley from Fallaldasa with Srikanta Peaks in the Distance uses photographic print to address landscape imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, The Upper Himmalayahs. View of Valley from Fallaldasa with Srikanta Peaks in the (Samuel Bourne, 1863) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

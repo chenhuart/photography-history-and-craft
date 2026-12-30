@@ -37,9 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T10:13:32'
   raw_license: Public domain
   credit: Matson Collection
-  description: 'Zionist colonies on Sharon. Ben Shemen, Kindergarten. Children at play LOC matpc.15197 | Title:
-    Zionist colonies on Sharon. Ben Shemen, Kindergarten. Children at play Abstract/medium: G. Eric and Edith Matson
-    Photograph Collection Physical description: 1 negative : | Library of Congress Catalog: https://www.loc.gov/pictures/collection/matpc/item/mpc2010000696/PP
+  description: 'Zionist colonies on Sharon. Ben Shemen, Kindergarten. Children at play LOC matpc.15197 | Title: Zionist colonies
+    on Sharon. Ben Shemen, Kindergarten. Children at play Abstract/medium: G. Eric and Edith Matson Photograph Collection
+    Physical description: 1 negative : | Library of Congress Catalog: https://www.loc.gov/pictures/collection/matpc/item/mpc2010000696/PP
     Original url: https://hdl.loc.gov/loc.pnp/matpc.15197 | 1920'
   date_original: '1920'
   source_ref: File:Zionist colonies on Sharon. Ben Shemen, Kindergarten. Children at play LOC matpc.15197.jpg
@@ -71,8 +71,7 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 23f4a5996165ed47af329e425289e24413a8a0997859fc565015359e694f5c8e
 image_processing: long-edge-1600-q82
-note: '一张约 1920 年的纪实照片：沙龙平原（Sharon）犹太复国主义农业移民点 Ben Shemen 的幼儿园，儿童在其中玩耍。摄影出自 G. Eric 与 Edith Matson 夫妇的马特森摄影收藏（美国国会图书馆，编号
-  matpc.15197，底片规格为玻璃干版），经维基共享资源开放，公有领域。
+note: '一张约 1920 年的纪实照片：沙龙平原（Sharon）犹太复国主义农业移民点 Ben Shemen 的幼儿园，儿童在其中玩耍。摄影出自 G. Eric 与 Edith Matson 夫妇的马特森摄影收藏（美国国会图书馆，编号 matpc.15197，底片规格为玻璃干版），经维基共享资源开放，公有领域。
 
 
   画面记录幼儿园的儿童游戏场景：孩子们在设施中玩耍，场地与设施构成背景；照片出版于美国国会图书馆的馆藏目录，是二十年代中东系统影像档案的组成部分。
@@ -84,6 +83,14 @@ note: '一张约 1920 年的纪实照片：沙龙平原（Sharon）犹太复国�
   看这张照片先看孩子们的游戏与场地：游戏的日常性与移民事业的历史性在同一画面里叠加，照片的朴素，恰是档案的价值所在。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Zionist colonies on Sharon. Ben Shemen》，作者或署名为Matson Collection，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Zionist colonies on Sharon. Ben Shemen by Matson Collection (c. 1920) is a photographic print work in the
+  regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the
+  main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Zionist colonies on Sharon. Ben Shemen (Matson Collection, 1920) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Zionist colonies on Sharon. Ben Shemen](https://photo20c.chenhua.net/photos/1920s/auto-aac4aae9-23f4a599.jpg)
@@ -95,3 +102,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 马特森收藏是二十年代中东影像的重要档案，系统记录犹太社区在巴勒斯坦的建设场景；Ben Shemen 是早期农业移民社区，其幼儿园是移民社会再生产的组成部分——移民叙事的大词，最后都落在具体的院落与童年上。
 
 看这张照片先看孩子们的游戏与场地：游戏的日常性与移民事业的历史性在同一画面里叠加，照片的朴素，恰是档案的价值所在。
+
+## English
+
+Zionist colonies on Sharon. Ben Shemen by Matson Collection (c. 1920) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Zionist colonies on Sharon. Ben Shemen (Matson Collection, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

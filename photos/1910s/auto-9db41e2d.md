@@ -39,12 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-08T22:20:10'
   raw_license: Public domain
   credit: Bowers, H. R. (Henry Robertson), 1883-1912
-  description: 'Captain Robert F. Scott''s party "at the south pole", 1911 (exbt-iceberg-46) | Captain Robert F.
-    Scott''s party "at the south pole", 1911 Captain Robert F. Scott''s party "at the south pole", 1911. Left to
-    right -- Captain Oates, Lieutenant Bowers, Captain Scott, Dr. Wilson, P.O. Evans. From p. 280 in the book: Herbert
-    G. Pontin. The great white south; or, With Scott in the Antarctic, being an account of experiences with Captain
-    Scott''s South Pole Expedition and of the nature life of the Antarctic. New York: R.M. McBride & Company, 1923.
-    Geographic Subject (Continent) : Antarctica Photographer : '
+  description: 'Captain Robert F. Scott''s party "at the south pole", 1911 (exbt-iceberg-46) | Captain Robert F. Scott''s
+    party "at the south pole", 1911 Captain Robert F. Scott''s party "at the south pole", 1911. Left to right -- Captain Oates,
+    Lieutenant Bowers, Captain Scott, Dr. Wilson, P.O. Evans. From p. 280 in the book: Herbert G. Pontin. The great white
+    south; or, With Scott in the Antarctic, being an account of experiences with Captain Scott''s South Pole Expedition and
+    of the nature life of the Antarctic. New York: R.M. McBride & Company, 1923. Geographic Subject (Continent) : Antarctica
+    Photographer : '
   date_original: '1911'
   source_ref: File:Captain Robert F. Scott's party "at the south pole", 1911 (exbt-iceberg-46).jpg
   file_or_record: File:Captain Robert F. Scott's party "at the south pole", 1911 (exbt-iceberg-46).jpg
@@ -75,8 +75,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: a1b55fe23194bd10619c4af682b285f6e6a059faf5b3bfa37e689d638af2fb60
 image_processing: long-edge-1600-q82
-note: '一张约 1911 至 1912 年的照片：Scott 船长的南极点队伍，自左至右为 Oates、Bowers、Scott、Wilson 医生与 Evans。记录关联 H. R. Bowers（1883–1912）与
-  Herbert Ponting 的南极影像出版，刊于 Ponting《The Great White South》第 280 页，经维基共享资源开放，公有领域。
+note: '一张约 1911 至 1912 年的照片：Scott 船长的南极点队伍，自左至右为 Oates、Bowers、Scott、Wilson 医生与 Evans。记录关联 H. R. Bowers（1883–1912）与 Herbert
+  Ponting 的南极影像出版，刊于 Ponting《The Great White South》第 280 页，经维基共享资源开放，公有领域。
 
 
   Scott 探险队 1912 年 1 月抵达南极点，发现阿蒙森旗帜后返程，全员在补给耗尽中遇难；这批由 Bowers、Ponting 等人拍摄的影像随著作出版，成为公众认识这次探险的主要视觉来源。照片中五人并立的姿态，是探险影像中最著名的集体构图之一：它被反复刊行，成为那次未竟之旅的官方形象。
@@ -85,6 +85,16 @@ note: '一张约 1911 至 1912 年的照片：Scott 船长的南极点队伍，�
   来源为维基共享资源，公有领域。看这张照片先注意五人的站位与风雪中的衣着：毛皮与护目镜的包裹方式说明了极地的严酷，而旗帜与标语的缺席让画面显得克制——这是一张关于『人』而非『风景』的照片；注意每个人的面部，五张脸之后是五种不同的死亡方式。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于极地图像序列的纪实照片文献《Captain Robert F. Scott's party "at the south pole", 1911 (exbt-iceberg-46)》，作者或署名为Bowers,
+  H. R. , 1883-1912，年代著录为1911。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1911 and attributed to Bowers, H. R. , 1883-1912, Captain Robert F. Scott's party "at the south
+  pole", 1911 (exbt-iceberg-46) uses photographic print to address selected themes imagery in the visual culture of transregional
+  contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
+  same region and period.
+why_here_zh: 该条目为极地序列补充一件纪实照片样本，年代著录为1911，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Captain Robert F. Scott's party "at the south pole", 1911 (exbt-iceberg-46)
+  (Bowers, H. R. , 1883-1912, 1911) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![Captain Robert F. Scott's party "at th](https://photo20c.chenhua.net/photos/1910s/auto-9db41e2d-a1b55fe2.jpg)
@@ -94,3 +104,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Scott 探险队 1912 年 1 月抵达南极点，发现阿蒙森旗帜后返程，全员在补给耗尽中遇难；这批由 Bowers、Ponting 等人拍摄的影像随著作出版，成为公众认识这次探险的主要视觉来源。照片中五人并立的姿态，是探险影像中最著名的集体构图之一：它被反复刊行，成为那次未竟之旅的官方形象。
 
 来源为维基共享资源，公有领域。看这张照片先注意五人的站位与风雪中的衣着：毛皮与护目镜的包裹方式说明了极地的严酷，而旗帜与标语的缺席让画面显得克制——这是一张关于『人』而非『风景』的照片；注意每个人的面部，五张脸之后是五种不同的死亡方式。
+
+## English
+
+Dated around 1911 and attributed to Bowers, H. R. , 1883-1912, Captain Robert F. Scott's party "at the south pole", 1911 (exbt-iceberg-46) uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Captain Robert F. Scott's party "at the south pole", 1911 (exbt-iceberg-46) (Bowers, H. R. , 1883-1912, 1911) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

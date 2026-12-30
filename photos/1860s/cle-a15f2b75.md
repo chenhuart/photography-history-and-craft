@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 4dc7d9914b00862ef67bb37a8b058e591d0c9f9a26fa0a20f87985f65eb73854
 image_processing: long-edge-1600-q82
-note: '一帧摄于 1863 至 1870 年间的山站照片：西姆拉，Rabq 别墅附近的 The Mall 林荫道。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号
-  2024.5.6，以 CC0 开放。
+note: '一帧摄于 1863 至 1870 年间的山站照片：西姆拉，Rabq 别墅附近的 The Mall 林荫道。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.6，以
+  CC0 开放。
 
 
   源站未另附画面著录；从题名可知画面是西姆拉 The Mall 主干道的一个路段：道路两侧散布别墅与林木，远处是山峦。The Mall 是英属印度夏都的公共舞台，别墅沿道路展开，构成山站社会的空间图。就年代推断，这张多为蛋白印相。
@@ -77,6 +77,13 @@ note: '一帧摄于 1863 至 1870 年间的山站照片：西姆拉，Rabq 别�
   看这张照片先找道路两旁的建筑：别墅的样式与间距揭示山站社会的密度；再看远山的轮廓——人工道路与自然山景的并置，是山站照片的固定主题。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Shimla. The Mall near Rabq Lodge》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1863 and attributed to Samuel Bourne, Shimla. The Mall near Rabq Lodge uses photographic print
+  to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing
+  its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Shimla. The Mall near Rabq Lodge (Samuel Bourne, 1863) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Shimla. The Mall near Rabq Lodge](https://photo19c.chenhua.net/photos/1860s/cle-a15f2b75-4dc7d991.jpg)
@@ -88,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代西姆拉从军营小镇发展为避暑城市，林荫道旁的别墅记录着殖民社会的扩张；伯恩的系列照片让山站的日常与风景同时留档。CC0 意味着这张照片可自由下载与再利用。
 
 看这张照片先找道路两旁的建筑：别墅的样式与间距揭示山站社会的密度；再看远山的轮廓——人工道路与自然山景的并置，是山站照片的固定主题。
+
+## English
+
+Dated around 1863 and attributed to Samuel Bourne, Shimla. The Mall near Rabq Lodge uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the South Asia sequence, Shimla. The Mall near Rabq Lodge (Samuel Bourne, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

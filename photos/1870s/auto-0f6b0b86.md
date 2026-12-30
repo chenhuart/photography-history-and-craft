@@ -37,9 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T10:00:40'
   raw_license: Public domain
   credit: Alfred "Abel" Saint-Ange Briquet (1833-1926)
-  description: Tizoc Stone on Display in Mexico City Stereo Card | Stereo card of Aztec sculpture on display at
-    the old museum in Mexico City in the late 19th century. | Stereo card by Alfred "Abel" Saint-Ange Briquet (1833-1926).
-    Via [1] | between circa 1877 and circa 1900 date QS:P,+1500-00-00T00:00:00Z/6,P1319,+1877-00-00T00:00:00Z/9,P1326,+1900-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Tizoc Stone on Display in Mexico City Stereo Card | Stereo card of Aztec sculpture on display at the old museum
+    in Mexico City in the late 19th century. | Stereo card by Alfred "Abel" Saint-Ange Briquet (1833-1926). Via [1] | between
+    circa 1877 and circa 1900 date QS:P,+1500-00-00T00:00:00Z/6,P1319,+1877-00-00T00:00:00Z/9,P1326,+1900-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1877'
   source_ref: File:Tizoc Stone on Display in Mexico City Stereo Card.jpg
   file_or_record: File:Tizoc Stone on Display in Mexico City Stereo Card.jpg
@@ -81,6 +81,15 @@ note: '一张 1877 至 1900 年间制作的立体照片卡：墨西哥城展出�
   看这张照片先找雕塑的轮廓：巨石的体量与雕刻纹样；再看立体卡的双影像结构——左右两帧略有偏移，正是深度感的来源。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Tizoc Stone on Display in Mexico City Stereo Card》，作者或署名为Alfred "Abel" Saint-Ange Briquet，年代著录为1877。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1877 and attributed to Alfred "Abel" Saint-Ange Briquet, Tizoc Stone on Display in Mexico City
+  Stereo Card uses photographic print to address selected themes imagery in the visual culture of transregional contexts.
+  Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region
+  and period.
+why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1877，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Tizoc Stone on Display in Mexico City Stereo Card (Alfred "Abel" Saint-Ange
+  Briquet, 1877) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![Tizoc Stone on Display in Mexico City Stereo Card](https://photo19c.chenhua.net/photos/1870s/auto-0f6b0b86-3c4d831e.jpg)
@@ -90,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录写明：这是阿兹特克雕塑在墨西哥城旧博物馆展出的立体照片卡，由 Briquet 拍摄。立体照片卡是 19 世纪最流行的居家观图形式：双影像经立体镜观看，大脑合成深度——那张年代，「3D」不靠眼镜，靠光学与大脑。提索克巨石是阿兹特克最重要的雕塑之一，被陈列于博物馆即成为「民族遗产」的见证；这类立体卡把远方的文物搬进客厅，是那个年代「纸上博物馆」的一部分，也是家庭娱乐的工业产品。
 
 看这张照片先找雕塑的轮廓：巨石的体量与雕刻纹样；再看立体卡的双影像结构——左右两帧略有偏移，正是深度感的来源。
+
+## English
+
+Dated around 1877 and attributed to Alfred "Abel" Saint-Ange Briquet, Tizoc Stone on Display in Mexico City Stereo Card uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Tizoc Stone on Display in Mexico City Stereo Card (Alfred "Abel" Saint-Ange Briquet, 1877) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

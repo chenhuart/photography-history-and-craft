@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T10:24:45'
   raw_license: Public domain
   credit: И. П. Ювачёв
-  description: Pilgrimage to Palestine Chapter 4 (19) | Smyrna. Photo vor 1900. | Паломничество в Палестину | before
-    1900 date QS:P,+1900-00-00T00:00:00Z/7,P1326,+1900-00-00T00:00:00Z/9
+  description: Pilgrimage to Palestine Chapter 4 (19) | Smyrna. Photo vor 1900. | Паломничество в Палестину | before 1900
+    date QS:P,+1900-00-00T00:00:00Z/7,P1326,+1900-00-00T00:00:00Z/9
   date_original: '1900'
   source_ref: File:Pilgrimage to Palestine Chapter 4 (19).jpeg
   file_or_record: File:Pilgrimage to Palestine Chapter 4 (19).jpeg
@@ -69,8 +69,7 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 3df3bf58160f09848bd05172337b806035d2fc2dbad94c6a668d7025e662ae59
 image_processing: long-edge-1600-q82
-note: '一张约 1900 年前拍摄的照片：「Pilgrimage to Palestine Chapter 4 (19)」——巴勒斯坦朝圣之旅第四章第 19 幅，画面题注为士麦那（Smyrna，今伊兹密尔）。记录署名
-  И. П. Ювачёв（尤瓦乔夫），经维基共享资源开放，公有领域。
+note: '一张约 1900 年前拍摄的照片：「Pilgrimage to Palestine Chapter 4 (19)」——巴勒斯坦朝圣之旅第四章第 19 幅，画面题注为士麦那（Smyrna，今伊兹密尔）。记录署名 И. П. Ювачёв（尤瓦乔夫），经维基共享资源开放，公有领域。
 
 
   「巴勒斯坦朝圣」是十九世纪末东正教世界的重要旅行题材：俄国的朝圣者经君士坦丁堡与小亚细亚港口前往圣地，沿途的城镇、教堂与风景被画师与摄影师记录成册。这类图像属于朝圣文献：一套作品按章节推进，照片是其中的插图，把「圣地之旅」变成可读的视觉叙事；士麦那是这段路线上的重要港口。
@@ -79,6 +78,15 @@ note: '一张约 1900 年前拍摄的照片：「Pilgrimage to Palestine Chapter
   看这张照片先注意画面里的港口或街景元素：船、码头、街道与人物——一套朝圣相册的第 19 幅，记录的是一段漫长旅程的中间站；照片的价值在于把路线可视化。 船、码头、街道与人物——一套朝圣相册的第 19 幅，记录的是一段漫长旅程的中间站；照片的价值在于把路线可视化，让读者「走在」路上。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Pilgrimage to Palestine Chapter 4 (19)》，作者或署名为И. П. Ювачёв，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Pilgrimage to Palestine Chapter 4 (19) (И. П. Ювачёв, c. 1900) is a photographic print work from West Asia
+  and North Africa, placed within regional visual tradition and centred on the theme of selected themes. Look first at the
+  organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the West Asia and North Africa sequence, Pilgrimage to Palestine Chapter 4 (19) (И. П. Ювачёв, 1900) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Pilgrimage to Palestine Chapter 4 (19)](https://photo20c.chenhua.net/photos/1900s/auto-0fa1ed75-3df3bf58.jpg)
@@ -88,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 「巴勒斯坦朝圣」是十九世纪末东正教世界的重要旅行题材：俄国的朝圣者经君士坦丁堡与小亚细亚港口前往圣地，沿途的城镇、教堂与风景被画师与摄影师记录成册。这类图像属于朝圣文献：一套作品按章节推进，照片是其中的插图，把「圣地之旅」变成可读的视觉叙事；士麦那是这段路线上的重要港口。
 
 看这张照片先注意画面里的港口或街景元素：船、码头、街道与人物——一套朝圣相册的第 19 幅，记录的是一段漫长旅程的中间站；照片的价值在于把路线可视化。 船、码头、街道与人物——一套朝圣相册的第 19 幅，记录的是一段漫长旅程的中间站；照片的价值在于把路线可视化，让读者「走在」路上。
+
+## English
+
+Pilgrimage to Palestine Chapter 4 (19) (И. П. Ювачёв, c. 1900) is a photographic print work from West Asia and North Africa, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the West Asia and North Africa sequence, Pilgrimage to Palestine Chapter 4 (19) (И. П. Ювачёв, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

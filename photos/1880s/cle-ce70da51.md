@@ -71,6 +71,13 @@ note: '一张约 1882 至 1887 年间的多帧拼页相片：布朗上校（Capt
   布朗上校与贝沃德上尉（Captain Bailward）的马匹影像同册拼页——一册之内并列两位军官的坐骑——布朗上校与贝沃德上尉的订单同页，规格与军衔成正比，是工作室为驻军顾客成批拍摄马匹的实例；马匹影像在 1880 年代占西的需求量极大——军官家庭几乎都会订购，几乎每个军官家庭都会订购，坐骑的影像是驻地社交的硬通货。看这张照片先比较马匹的毛色与鞍具：同一页上的两匹马各有身份标识——布朗上校与贝沃德上尉的订单同页，规格与军衔成正比，马匹影像的「重复」里藏着顾客的需求清单——坐骑是主人身份的延伸，规格与军衔成正比。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Captain Brown's horses, Jhansi (recto, top)》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1882 by Raja Deen Dayal, Captain Brown''s horses, Jhansi (recto, top) belongs to the visual
+  tradition of South Asia and is rendered in photographic print. It can be read as a selected themes image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Captain Brown's horses, Jhansi (recto, top) (Raja Deen Dayal, 1882) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Captain Brown's horses, Jhansi (recto, top)](https://photo19c.chenhua.net/photos/1880s/cle-ce70da51-e44a36c0.jpg)
@@ -78,3 +85,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张约 1882 至 1887 年间的多帧拼页相片：布朗上校（Captain Brown）在占西（Jhansi）的马匹，位于相片正面上部，为多帧拼页的一格。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.13.1），CC0 开放。
 
 布朗上校与贝沃德上尉（Captain Bailward）的马匹影像同册拼页——一册之内并列两位军官的坐骑——布朗上校与贝沃德上尉的订单同页，规格与军衔成正比，是工作室为驻军顾客成批拍摄马匹的实例；马匹影像在 1880 年代占西的需求量极大——军官家庭几乎都会订购，几乎每个军官家庭都会订购，坐骑的影像是驻地社交的硬通货。看这张照片先比较马匹的毛色与鞍具：同一页上的两匹马各有身份标识——布朗上校与贝沃德上尉的订单同页，规格与军衔成正比，马匹影像的「重复」里藏着顾客的需求清单——坐骑是主人身份的延伸，规格与军衔成正比。
+
+## English
+
+Created around 1882 by Raja Deen Dayal, Captain Brown's horses, Jhansi (recto, top) belongs to the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the South Asia sequence, Captain Brown's horses, Jhansi (recto, top) (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

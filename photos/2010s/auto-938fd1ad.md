@@ -39,11 +39,11 @@ license_snapshot:
   fetched_at: '2026-11-08T21:59:56'
   raw_license: Public domain
   credit: semeion.photo
-  description: 'Curiosity rover selfie at Namib Dune Sol 1128 (53678107023) | Selfie image of the Curiosity Mars
-    rover standing on the surface of Mars at an active sand dune called Namib Dune. In the background to the right
-    rises the prominent slope of Mount Sharp. The MAHLI source images were color processed to approximately match
-    what the human eye would see. The sky was extended in Photoshop. Credit: NASA/JPL-Caltech/MSSS/Simeon Schmauß
-    | Curiosity rover selfie at Namib Dune Sol 1128 | Taken on 19 January 2016, 20:43:26'
+  description: 'Curiosity rover selfie at Namib Dune Sol 1128 (53678107023) | Selfie image of the Curiosity Mars rover standing
+    on the surface of Mars at an active sand dune called Namib Dune. In the background to the right rises the prominent slope
+    of Mount Sharp. The MAHLI source images were color processed to approximately match what the human eye would see. The
+    sky was extended in Photoshop. Credit: NASA/JPL-Caltech/MSSS/Simeon Schmauß | Curiosity rover selfie at Namib Dune Sol
+    1128 | Taken on 19 January 2016, 20:43:26'
   date_original: '2016'
   source_ref: File:Curiosity rover selfie at Namib Dune Sol 1128 (53678107023).jpg
   file_or_record: File:Curiosity rover selfie at Namib Dune Sol 1128 (53678107023).jpg
@@ -74,8 +74,8 @@ image_century: 21century
 image_repo: 21century
 image_original_sha256: 8c0b2c7aa48d1e7a3a228ceba2553f6a0aebca3c1f936fa0cf0abd4b396d7dd6
 image_processing: long-edge-1600-q82
-note: '一帧 2016 年的影像：好奇号火星车在「纳米布沙丘」（Namib Dune）的自拍，源站著录写明背景右侧是夏普山（Mount Sharp）的显著坡面；MAHLI 源图像经色彩处理以接近人眼所见，天空在 Photoshop
-  中延伸，记录署名 NASA/JPL-加州理工/马尔文空间科学系统，公有领域。
+note: '一帧 2016 年的影像：好奇号火星车在「纳米布沙丘」（Namib Dune）的自拍，源站著录写明背景右侧是夏普山（Mount Sharp）的显著坡面；MAHLI 源图像经色彩处理以接近人眼所见，天空在 Photoshop 中延伸，记录署名
+  NASA/JPL-加州理工/马尔文空间科学系统，公有领域。
 
   自拍是火星车的常规操作：机械臂末端的 MAHLI 相机分帧拍摄、拼接成一张「自己」的照片——用途包括状态检查与位置记录。这帧影像的「天空延伸」是后期处理：多帧拼接时画面边缘不完整， Photoshop 把天空补全——科学影像与图像处理的边界，在这里被公开标注。
 
@@ -84,6 +84,14 @@ note: '一帧 2016 年的影像：好奇号火星车在「纳米布沙丘」（N
   看这帧影像先找自拍里的机械臂：一台机器人给自己拍照——这张照片的「作者」是一台相机与一条手臂。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Curiosity rover selfie at Namib Dune Sol 1128》，作者或署名为semeion.photo，年代著录为2016。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Curiosity rover selfie at Namib Dune Sol 1128 (semeion.photo, c. 2016) is a photographic print work from transregional
+  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2016，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Curiosity rover selfie at Namib Dune Sol 1128 (semeion.photo, 2016) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Curiosity rover selfie at Namib Dune S](https://photo21c.chenhua.net/photos/2010s/auto-938fd1ad-8c0b2c7a.jpg)
@@ -95,3 +103,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 纳米布沙丘是夏普山脚下一座活跃的沙丘，好奇号在此处的自拍同时记录了沙丘的纹理与车身在沙地上的轨迹——两种地质过程的交叉点。
 
 看这帧影像先找自拍里的机械臂：一台机器人给自己拍照——这张照片的「作者」是一台相机与一条手臂。
+
+## English
+
+Curiosity rover selfie at Namib Dune Sol 1128 (semeion.photo, c. 2016) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Curiosity rover selfie at Namib Dune Sol 1128 (semeion.photo, 2016) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -66,14 +66,24 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 6bd644847558a7e2b80c101b4e83c806b9f1b606785bdaba121264f6707ac23c
 image_processing: long-edge-1600-q82
-note: '一张约 1882 至 1887 年间的多帧拼页相片：正面顶部为雷瓦（Rewa）的兰基肖尔·辛格（Ramkishore Singh），底部为 Mowhri Rahman Alli Khan 家庭。记录署名 Raja
-  Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.2），CC0 开放。
+note: '一张约 1882 至 1887 年间的多帧拼页相片：正面顶部为雷瓦（Rewa）的兰基肖尔·辛格（Ramkishore Singh），底部为 Mowhri Rahman Alli Khan 家庭。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号
+  2023.121.2），CC0 开放。
 
 
   同一帧页正面上下载着雷瓦两名不同顾客的影像——个人肖像与家庭合影并置，直观呈现工作室在土邦城镇的客户构成：既有单帧订拍，也有整套家庭档案。看这张照片先比较两帧的排场：单人像的背景处理更简洁，家庭合影则动用更多座位与道具——预算与人数决定影像的规格，这条法则在
   19 世纪的工作室里普遍适用；而不同社群的影像同页并存，也让这册页成为土邦社会构成的直观标本。一页纸上是小镇的社会结构——不同社群同框的瞬间，被工作室随手记下。一页纸上拼出小镇的社会结构——拼页的深意尽在其中。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Ramkishore Singh, Rewa (recto, top); Mowhri Rahman Alli Khan family, Rewa (recto》，作者或署名为Raja
+  Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1882 and attributed to Raja Deen Dayal, Ramkishore Singh, Rewa (recto, top); Mowhri Rahman Alli
+  Khan family, Rewa (recto, bottom) uses photographic print to address selected themes imagery in the visual culture of transregional
+  contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
+  same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Ramkishore Singh, Rewa (recto, top); Mowhri Rahman Alli Khan family,
+  Rewa (recto (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![Ramkishore Singh, Rewa (recto, top); Mowhri Rahman Alli Khan family, R](https://photo19c.chenhua.net/photos/1880s/cle-6c314e4b-6bd64484.jpg)
@@ -81,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张约 1882 至 1887 年间的多帧拼页相片：正面顶部为雷瓦（Rewa）的兰基肖尔·辛格（Ramkishore Singh），底部为 Mowhri Rahman Alli Khan 家庭。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.2），CC0 开放。
 
 同一帧页正面上下载着雷瓦两名不同顾客的影像——个人肖像与家庭合影并置，直观呈现工作室在土邦城镇的客户构成：既有单帧订拍，也有整套家庭档案。看这张照片先比较两帧的排场：单人像的背景处理更简洁，家庭合影则动用更多座位与道具——预算与人数决定影像的规格，这条法则在 19 世纪的工作室里普遍适用；而不同社群的影像同页并存，也让这册页成为土邦社会构成的直观标本。一页纸上是小镇的社会结构——不同社群同框的瞬间，被工作室随手记下。一页纸上拼出小镇的社会结构——拼页的深意尽在其中。
+
+## English
+
+Dated around 1882 and attributed to Raja Deen Dayal, Ramkishore Singh, Rewa (recto, top); Mowhri Rahman Alli Khan family, Rewa (recto, bottom) uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Ramkishore Singh, Rewa (recto, top); Mowhri Rahman Alli Khan family, Rewa (recto (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

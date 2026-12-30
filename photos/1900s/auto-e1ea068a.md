@@ -39,8 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T10:02:46'
   raw_license: Public domain
   credit: George R. Lawrence
-  description: Fire damage after San Francisco earthquake 1906 | Fire in San Francisco following the great earthquake
-    of 1906. View if from Gold Gate Park, Marin County, California. (USGS) | USGS via The Atlantic https://www.theatlantic.com/photo/2016/04/photos-of-the-1906-san-francisco-earthquake/477750/
+  description: Fire damage after San Francisco earthquake 1906 | Fire in San Francisco following the great earthquake of 1906.
+    View if from Gold Gate Park, Marin County, California. (USGS) | USGS via The Atlantic https://www.theatlantic.com/photo/2016/04/photos-of-the-1906-san-francisco-earthquake/477750/
     | 1906
   date_original: '1906'
   source_ref: File:Fire damage after San Francisco earthquake 1906.jpg
@@ -84,6 +84,14 @@ note: '一张 1906 年的纪实照片：旧金山大地震后的火灾景象。�
   看这张照片先找火光的方位：从马林县看旧金山，烟柱的位置对应城市不同街区的燃烧状态；再看金门大桥的缺席——它 1937 年才建成，1906 年的金门海峡只有渡轮。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Fire damage after San Francisco earthquake 1906》，作者或署名为George R. Lawrence，年代著录为1906。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Fire damage after San Francisco earthquake 1906 by George R. Lawrence (c. 1906) is a photographic print work
+  in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main
+  subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1906，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Fire damage after San Francisco earthquake 1906 (George R. Lawrence, 1906) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Fire damage after San Francisco earthq](https://photo20c.chenhua.net/photos/1900s/auto-e1ea068a-1f6b41bb.jpg)
@@ -95,3 +103,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Lawrence 的照片经 USGS 档案流传，后由《大西洋月刊》等出版物引用；这张照片是理解 1906 年灾难规模的关键影像之一：地震与火灾的复合破坏，让「城市消失」成为字面意义的事实。公有领域开放。
 
 看这张照片先找火光的方位：从马林县看旧金山，烟柱的位置对应城市不同街区的燃烧状态；再看金门大桥的缺席——它 1937 年才建成，1906 年的金门海峡只有渡轮。
+
+## English
+
+Fire damage after San Francisco earthquake 1906 by George R. Lawrence (c. 1906) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the North America sequence, Fire damage after San Francisco earthquake 1906 (George R. Lawrence, 1906) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

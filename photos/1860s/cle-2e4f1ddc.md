@@ -67,8 +67,7 @@ image_processing: long-edge-1600-q82
 title_original: Hyree Lake. Hill Station in the Himmalayahs. View of the Taj Lake with…
 title_note: 按 Cleveland 对象页补全
 topic_note: 人工按题名/画面复核校正
-note: '一张 1863–70 年间的照片：《希里湖：喜马拉雅山地疗养地，泰姬湖与集会厅景观》。记录署名塞缪尔·博恩（Samuel Bourne，1834–1912），藏克利夫兰艺术博物馆（编号 2024.5.14），CC0
-  开放。源站未附著录描述，画面以题名为准。
+note: '一张 1863–70 年间的照片：《希里湖：喜马拉雅山地疗养地，泰姬湖与集会厅景观》。记录署名塞缪尔·博恩（Samuel Bourne，1834–1912），藏克利夫兰艺术博物馆（编号 2024.5.14），CC0 开放。源站未附著录描述，画面以题名为准。
 
   希里湖（Hyree Lake）是喜马拉雅山地英属疗养地之一，「泰姬湖」（Taj Lake）为其水面称谓；「集会厅」（Assembly Rooms）是山地城镇的社交建筑——舞会、会议与避暑社交在此举行。博恩的山景影集记录了英国殖民社会在印度的「第二故乡」：湖水、林线与集会建筑共同构成夏都生活图。
 
@@ -77,6 +76,16 @@ note: '一张 1863–70 年间的照片：《希里湖：喜马拉雅山地疗�
   补充：画面为希里湖泰姬湖与集会厅，湖泊与建筑构成主体；观看时先找湖泊的走向，再看集会厅的位置。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Hyree Lake. Hill Station in the Himmalayahs. View of the Taj Lake with Assembly 》，作者或署名为Samuel
+  Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1863 and attributed to Samuel Bourne, Hyree Lake. Hill Station in the Himmalayahs. View of the
+  Taj Lake with Assembly Rooms, Lhu uses photographic print to address landscape imagery in the visual culture of transregional
+  contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
+  same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Hyree Lake. Hill Station in the Himmalayahs. View of the Taj Lake with
+  Assembly  (Samuel Bourne, 1863) serves as a photographic print example of landscape imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 ![Hyree Lake. Hill Station in the Himmalayahs. View of the Taj Lake with Assembly Rooms, Lhutse](https://photo19c.chenhua.net/photos/1860s/cle-2e4f1ddc-5492b0ce.jpg)
@@ -87,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这张照片先找水面与建筑的关系：集会厅的体量被湖岸线托出，风景照片在此兼任社会史——谁在何处避暑社交，本身就是殖民地等级空间的呈现。
 补充：画面为希里湖泰姬湖与集会厅，湖泊与建筑构成主体；观看时先找湖泊的走向，再看集会厅的位置。
+
+## English
+
+Dated around 1863 and attributed to Samuel Bourne, Hyree Lake. Hill Station in the Himmalayahs. View of the Taj Lake with Assembly Rooms, Lhu uses photographic print to address landscape imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Hyree Lake. Hill Station in the Himmalayahs. View of the Taj Lake with Assembly  (Samuel Bourne, 1863) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

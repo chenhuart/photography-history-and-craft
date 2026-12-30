@@ -70,6 +70,13 @@ note: '一张俄罗斯摄政皇太后玛丽亚·费奥多罗夫娜的肖像照�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: d685637f550701fed0aa9ba494b7414a5026e915020b871a063c80331d6c9aed
+description_zh: 本页是一件收录于欧洲图像序列的摄影文献《Maria Fyodorovna 皇太后肖像》，作者或署名为A. Pasetti, St. Petersburg，年代著录为circa 1898 date QS:P571,+1898-00-00T00:0。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dowager Empress Maria Fyodorovna.jpg (A. Pasetti, St. Petersburg, c. 1898) is a photography work from Europe,
+  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
+  picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件摄影样本，年代著录为circa 1898 date QS:P571,+1898-00-00T00:0，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Dowager Empress Maria Fyodorovna.jpg (A. Pasetti, St. Petersburg, 1898) serves as a photography
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -78,3 +85,9 @@ image_sha256: d685637f550701fed0aa9ba494b7414a5026e915020b871a063c80331d6c9aed
 一张俄罗斯摄政皇太后玛丽亚·费奥多罗夫娜的肖像照片，约 1898 年由圣彼得堡摄影师 A. Pasetti 拍摄：记录来源维基共享资源，公有领域。画面中皇太后身着华服、佩戴饰件，仪态端正——宫廷肖像是沙俄时代最正式的图像类型：服饰、珠宝与姿态都是身份的编码，工作室里的肖像必须「像」一个头衔而不只是一个人；这类照片流入民间，就是帝国的「形象工程」。19 世纪末的肖像风尚同样影响宫廷摄影：柔边晕影让边缘自然变暗，把视线引向中心——面孔成为画面里唯一清晰的存在，圣卡洛斯 Apache 女性和林肯的 CDV 都受此影响，柔边是当时所有阶层的共同语法。
 
 这张肖像先看边缘处理：柔退晕如何让华服消失在暗部；再看饰件的细节——宫廷肖像的珠宝与刺绣就是微缩的权力地图。
+
+## English
+
+Dowager Empress Maria Fyodorovna.jpg (A. Pasetti, St. Petersburg, c. 1898) is a photography work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Dowager Empress Maria Fyodorovna.jpg (A. Pasetti, St. Petersburg, 1898) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -37,12 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-09T11:34:30'
   raw_license: CC0
   credit: Rijksmuseum
-  description: 'Portret van een jongeman in uniform, RP-F-F00724-13-3 | Identificatie Titel(s): Portret van een
-    jongeman in uniform Objecttype: foto carte-de-visite albumblad Objectnummer: RP-F-F00724-13-3 Omschrijving:
-    Deze foto maakt deel uit van een album. Vervaardiging Vervaardiger: fotograaf: Dirk Pander (vermeld op object)
-    Datering: 1880 - 1920 Materiaal en Techniek Materiaal: karton fotodrager Techniek: daglichtcollodiumzilverdruk
-    Afmetingen: secundaire drager: hoogte 103 mm × breedte 62 mm Onderwerp Wat: historical persons, youth, adolescent,
-    (military) uniforms Verwerving en rechten: Verwerving: over'
+  description: 'Portret van een jongeman in uniform, RP-F-F00724-13-3 | Identificatie Titel(s): Portret van een jongeman in
+    uniform Objecttype: foto carte-de-visite albumblad Objectnummer: RP-F-F00724-13-3 Omschrijving: Deze foto maakt deel uit
+    van een album. Vervaardiging Vervaardiger: fotograaf: Dirk Pander (vermeld op object) Datering: 1880 - 1920 Materiaal
+    en Techniek Materiaal: karton fotodrager Techniek: daglichtcollodiumzilverdruk Afmetingen: secundaire drager: hoogte 103
+    mm × breedte 62 mm Onderwerp Wat: historical persons, youth, adolescent, (military) uniforms Verwerving en rechten: Verwerving:
+    over'
   date_original: '1880'
   source_ref: File:Portret van een jongeman in uniform, RP-F-F00724-13-3.jpg
   file_or_record: File:Portret van een jongeman in uniform, RP-F-F00724-13-3.jpg
@@ -73,8 +73,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: e32430e886a9f36c2cda542574a13b105c5bb84fb8cf79b7e06e72f4850fa2de
 image_processing: long-edge-1600-q82
-note: '一张约 1880 至 1920 年间的 carte-de-visite 肖像照片：一位穿制服的年轻人，出自荷兰国家档案馆（Rijksmuseum，编号 RP-F-F00724-13-3），底片署名摄影师 Dirk
-  Pander；来源维基共享资源，CC0 开放。
+note: '一张约 1880 至 1920 年间的 carte-de-visite 肖像照片：一位穿制服的年轻人，出自荷兰国家档案馆（Rijksmuseum，编号 RP-F-F00724-13-3），底片署名摄影师 Dirk Pander；来源维基共享资源，CC0
+  开放。
 
 
   源站著录说明：这张照片属于一册相册（album）的组成页，载体为硬纸卡基（foto carte-de-visite albumblad）——carte-de-visite 即「名片照」，1860 至 1900 年代流行的小尺寸肖像格式，常成册收藏，贴在
@@ -87,6 +87,14 @@ note: '一张约 1880 至 1920 年间的 carte-de-visite 肖像照片：一位�
   看这张照片先看制服的样式、肩章与领口细节——格式越小，衣饰的信息越密；再想 album 的收藏语境：这张照片曾是谁的亲友册页里的一页。album 页的收藏语境，让一张小小的名片照成为家族记忆的载体。制服、肩章与领口的细节，是身份判断的全部线索。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Portret van een jongeman in uniform, R》，作者或署名为Rijksmuseum，年代著录为1880。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Portret van een jongeman in uniform, R (Rijksmuseum, c. 1880) is a photographic print work from transregional
+  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1880，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Portret van een jongeman in uniform, R (Rijksmuseum, 1880) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Portret van een jongeman in uniform, R](https://photo19c.chenhua.net/photos/1880s/auto-3a9da375-e32430e8.jpg)
@@ -98,3 +106,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 19 世纪末的 album 肖像多由商业照相馆制作，收藏者把亲友与名人照贴进册页，形成家族与社交的图像档案。
 
 看这张照片先看制服的样式、肩章与领口细节——格式越小，衣饰的信息越密；再想 album 的收藏语境：这张照片曾是谁的亲友册页里的一页。album 页的收藏语境，让一张小小的名片照成为家族记忆的载体。制服、肩章与领口的细节，是身份判断的全部线索。
+
+## English
+
+Portret van een jongeman in uniform, R (Rijksmuseum, c. 1880) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Portret van een jongeman in uniform, R (Rijksmuseum, 1880) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

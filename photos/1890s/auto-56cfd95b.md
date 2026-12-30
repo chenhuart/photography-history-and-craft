@@ -37,12 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-08T22:13:32'
   raw_license: Public domain
   credit: Aussie~mobs
-  description: 'The Haytian Building - Chicago World''s Fair 1893 | Published in January 1894 by The Historical
-    Publishing Company, author J. W. Buel, this book contains 300 photographs of every aspect of the fair. The World''s
-    Fair: Columbian Exposition (also known as the Chicago World''s Fair) was a world''s fair held in Chicago in
-    1893 to celebrate the 400th anniversary of Christopher Columbus'' arrival in the New World in 1492. At the core
-    of the fair was an area that quickly became known as the White City for its buildings with white stucco siding
-    and its streets illuminated by electric lights. | https://www.'
+  description: 'The Haytian Building - Chicago World''s Fair 1893 | Published in January 1894 by The Historical Publishing
+    Company, author J. W. Buel, this book contains 300 photographs of every aspect of the fair. The World''s Fair: Columbian
+    Exposition (also known as the Chicago World''s Fair) was a world''s fair held in Chicago in 1893 to celebrate the 400th
+    anniversary of Christopher Columbus'' arrival in the New World in 1492. At the core of the fair was an area that quickly
+    became known as the White City for its buildings with white stucco siding and its streets illuminated by electric lights.
+    | https://www.'
   date_original: '1893'
   source_ref: File:The Haytian Building - Chicago World's Fair 1893.jpg
   file_or_record: File:The Haytian Building - Chicago World's Fair 1893.jpg
@@ -73,8 +73,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: d6e8acd09ee71f4baa724632d058ccc93340ed8c371e7bb5750d259d364c8720
 image_processing: long-edge-1600-q82
-note: '一张 1893 年的照片：芝加哥世博会的海地馆（The Haytian Building）。记录作者不详（源站未著录），经维基共享资源开放，公有领域；藏系出自一本 1894 年 1 月由历史出版公司出版、J.
-  W. Buel 著的书——书中收录三百幅世博会照片；此图由一位朋友借阅后经 Flickr 上传共享，现署名 Aussie~mobs。
+note: '一张 1893 年的照片：芝加哥世博会的海地馆（The Haytian Building）。记录作者不详（源站未著录），经维基共享资源开放，公有领域；藏系出自一本 1894 年 1 月由历史出版公司出版、J. W. Buel 著的书——书中收录三百幅世博会照片；此图由一位朋友借阅后经
+  Flickr 上传共享，现署名 Aussie~mobs。
 
 
   1893 年的哥伦比亚博览会里，海地馆是「中间地带」（Midway Plaisance）旁的民族展示建筑之一——海地作为西半球最早的黑色共和国，在白人主导的世博会叙事中被安置在边缘展位，以「异国情调」供参观者消费。这类场馆的照片既是建筑记录，也是殖民时代国际秩序的图像：谁在中心、谁在边缘，位置本身就是话语权。Buel
@@ -84,6 +84,13 @@ note: '一张 1893 年的照片：芝加哥世博会的海地馆（The Haytian B
   看这张照片先找建筑的形制与位置：它离白城主轴多远，就是离「文明叙事」多远；再看门前的参观者——他们的好奇与距离 是世博会观看政治的一部分；最后找招牌与旗帜，那是展馆身份的标识。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《The Haytian Building - Chicago World's》，作者或署名为Aussie~mobs，年代著录为1893。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'The Haytian Building - Chicago World''s by Aussie~mobs (c. 1893) is a photographic print work in the regional
+  visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed,
+  how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1893，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, The Haytian Building - Chicago World's (Aussie~mobs, 1893) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![The Haytian Building - Chicago World's](https://photo19c.chenhua.net/photos/1890s/auto-56cfd95b-d6e8acd0.jpg)
@@ -93,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1893 年的哥伦比亚博览会里，海地馆是「中间地带」（Midway Plaisance）旁的民族展示建筑之一——海地作为西半球最早的黑色共和国，在白人主导的世博会叙事中被安置在边缘展位，以「异国情调」供参观者消费。这类场馆的照片既是建筑记录，也是殖民时代国际秩序的图像：谁在中心、谁在边缘，位置本身就是话语权。Buel 的书以三百幅照片覆盖世博会全貌，海地馆即其中一页。
 
 看这张照片先找建筑的形制与位置：它离白城主轴多远，就是离「文明叙事」多远；再看门前的参观者——他们的好奇与距离 是世博会观看政治的一部分；最后找招牌与旗帜，那是展馆身份的标识。
+
+## English
+
+The Haytian Building - Chicago World's by Aussie~mobs (c. 1893) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the North America sequence, The Haytian Building - Chicago World's (Aussie~mobs, 1893) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

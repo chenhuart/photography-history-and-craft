@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-11T13:53:22'
   raw_license: Public domain
   credit: tate Library of New South Wales, PXD 1595/Box 6
-  description: Annotated contact prints Bendemere house, New South Wales, by Marcia AM Clark, 1939, vintage gelatin
-    silver prints and negatives in Photograph album, State Library of New South Wales, PXD 1595/Box 6
+  description: Annotated contact prints Bendemere house, New South Wales, by Marcia AM Clark, 1939, vintage gelatin silver
+    prints and negatives in Photograph album, State Library of New South Wales, PXD 1595/Box 6
   date_original: circa 1939 date QS:P,+1939-00-00T00:00:00Z/9,P1480,Q5727902
   source_ref: File:Contact prints Marcia AM Clark slnsw.jpg
   file_or_record: File:Contact prints Marcia AM Clark slnsw.jpg
@@ -67,6 +67,13 @@ note: '一张约 1939 年由 Marcia AM Clark 拍摄的接触印相样本册照�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: bc3bcf7380cc4734ee96c39f0c9f66023459ed09bd579efc14cba710eb29aa19
+description_zh: 本页是一件收录于大洋洲图像序列的摄影文献《接触印相样本册》，作者或署名为Marcia AM Clark，年代著录为circa 1939 date QS:P,+1939-00-00T00:00:0。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1939 and attributed to Marcia AM Clark, Contact prints Marcia AM Clark slnsw.jpg uses photography
+  to address selected themes imagery in the visual culture of Oceania. Read it as part of regional visual tradition, comparing
+  its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为大洋洲序列补充一件摄影样本，年代著录为circa 1939 date QS:P,+1939-00-00T00:00:0，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Oceania sequence, Contact prints Marcia AM Clark slnsw.jpg (Marcia AM Clark, 1939) serves as a photography
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -75,3 +82,9 @@ image_sha256: bc3bcf7380cc4734ee96c39f0c9f66023459ed09bd579efc14cba710eb29aa19
 一张约 1939 年由 Marcia AM Clark 拍摄的接触印相样本册照片：藏于澳大利亚州图书馆（编号 slnsw），来源维基共享资源，公有领域。画面呈现职业摄影师的接触印相册：底片按序接触印放、编页归档——接触印相是把底片直接贴在相纸上曝光，得到与实际底片等大或缩小的正像，一版多帧的网格让摄影师快速浏览全部画面；前数码时代，这正是照片目录化的标准做法。编目的纪律体现在编号与排序上：机构藏品的接触印相册按序装订、编页归档，找帧靠编号不靠记忆；数码时代我们有了缩略图与关键词，但「一版网格、一眼扫过」的直觉没有变。
 
 这页接触印相先练三秒扫视：整版网格一眼扫过，先被抓住的那帧就是候选——选片练的就是这种直觉速度；再看页码与编号——编目的骨架。
+
+## English
+
+Dated around 1939 and attributed to Marcia AM Clark, Contact prints Marcia AM Clark slnsw.jpg uses photography to address selected themes imagery in the visual culture of Oceania. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Oceania sequence, Contact prints Marcia AM Clark slnsw.jpg (Marcia AM Clark, 1939) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

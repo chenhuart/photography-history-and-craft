@@ -39,10 +39,9 @@ license_snapshot:
   fetched_at: '2026-11-09T11:33:37'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: 'Moloen med kranpram, Vadsø - fo30141512010030 | Bildet er hentet fra Arkivverket. Moloen med kranpram,
-    Vadsø Arkivinstitusjon : Riksarkivet Arkivnavn : Havnedirektoratet Sted : Norge, Finnmark, Vadsø, Vadsø Emneord:
-    Kyst, Havneutbygging, Kran, Båter Avbildet: | National Archives of Norway (Riksarkivet) | between 1900 and 1910
-    date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1900-00-00T00:00:00Z/9,P1326,+1910-00-00T00:00:00Z/9'
+  description: 'Moloen med kranpram, Vadsø - fo30141512010030 | Bildet er hentet fra Arkivverket. Moloen med kranpram, Vadsø
+    Arkivinstitusjon : Riksarkivet Arkivnavn : Havnedirektoratet Sted : Norge, Finnmark, Vadsø, Vadsø Emneord: Kyst, Havneutbygging,
+    Kran, Båter Avbildet: | National Archives of Norway (Riksarkivet) | between 1900 and 1910 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1900-00-00T00:00:00Z/9,P1326,+1910-00-00T00:00:00Z/9'
   date_original: '1900'
   source_ref: File:Moloen med kranpram, Vadsø - fo30141512010030.jpg
   file_or_record: File:Moloen med kranpram, Vadsø - fo30141512010030.jpg
@@ -79,6 +78,15 @@ note: '一张 1900 至 1910 年间的纪实照片：挪威瓦德瑟（Vadsø）�
   源站著录交代了背景：图像来自挪威国家档案馆的港务局档案，关键词包括海岸、港口建设、起重机、船只。瓦德瑟位于芬兰马克（Finnmark）地区，是挪威北极圈内的港口小镇；港务档案照片记录的是北极港口建设的历史。看这张照片先注意码头结构与起重机的形制，再想北极港口的作业环境——极夜、冰封与有限的施工窗口。港务局档案的影像以工程记录为目的：码头、起重机与驳船的尺寸、位置与用途都被如实存档。这类照片是北欧北极港口建设史的第一手材料，也记录了极地作业的季节性。北极港口的建设照片带着一种时间压力感：施工窗口短暂，每一张照片都是抢出来的记录。起重机驳船与码头的组合显示了当时港口工程的典型方案——用浮动设施对抗冰封与潮汐。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Moloen med kranpram, Vadsø - fo30141512010030》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Moloen med kranpram, Vadsø - fo30141512010030 (the attributed maker, c. 1900) is a photographic print work
+  from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Moloen med kranpram, Vadsø - fo30141512010030 (the attributed maker,
+  1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Moloen med kranpram, Vadsø - fo3014151](https://photo20c.chenhua.net/photos/1900s/auto-bf887eeb-fbfac3c2.jpg)
@@ -86,3 +94,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张 1900 至 1910 年间的纪实照片：挪威瓦德瑟（Vadsø）的码头与起重机驳船（kranpram）。记录出自挪威国家档案馆（Riksarkivet），来源为 Havnedirektoratet（港务局）档案，经维基共享资源开放，公有领域。
 
 源站著录交代了背景：图像来自挪威国家档案馆的港务局档案，关键词包括海岸、港口建设、起重机、船只。瓦德瑟位于芬兰马克（Finnmark）地区，是挪威北极圈内的港口小镇；港务档案照片记录的是北极港口建设的历史。看这张照片先注意码头结构与起重机的形制，再想北极港口的作业环境——极夜、冰封与有限的施工窗口。港务局档案的影像以工程记录为目的：码头、起重机与驳船的尺寸、位置与用途都被如实存档。这类照片是北欧北极港口建设史的第一手材料，也记录了极地作业的季节性。北极港口的建设照片带着一种时间压力感：施工窗口短暂，每一张照片都是抢出来的记录。起重机驳船与码头的组合显示了当时港口工程的典型方案——用浮动设施对抗冰封与潮汐。
+
+## English
+
+Moloen med kranpram, Vadsø - fo30141512010030 (the attributed maker, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Moloen med kranpram, Vadsø - fo30141512010030 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -75,6 +75,13 @@ note: '一张 1878–80 年间的蛋白印相照片：「Major Cavagnari C.S.I. 
   看这张照片先排座次：卡瓦纳里与西尔达尔斯的位置关系如何安排——外交群像的看点是「距离的政治」；再看服饰的对照：军装与地方首领的装束并置，是两种身份的图像语法。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Major Cavagnari C.S.I. and Sirdars》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Major Cavagnari C.S.I. and Sirdars by John Burke (c. 1878) is a albumen print work in the regional visual
+  tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is
+  framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1878–80，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Major Cavagnari C.S.I. and Sirdars (John Burke, 1878) serves as a albumen
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Major Cavagnari C.S.I. and Sirdars](https://photo19c.chenhua.net/photos/1870s/cle-79a74e5d-bfca6cba.jpg)
@@ -84,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这批照片多为 1878–80 年间英属印度军队在西北 frontier 的行军记录：卡瓦纳里是英国驻喀布尔使团的负责人，Sirdars 是南亚语境对首领、领队的通称——照片记录的是使团与地方头人的会面群像：英方军官与地方首领的并置，是十九世纪「外交摄影」的常见形制，位置与距离的安排在无声地陈述双方关系。C.S.I. 是印度之星勋衔的缩写，题名的细节说明照片连荣誉标识都一并著录。蛋白印相是当时照片复制的主流工艺，画面呈温润的银褐色调。
 
 看这张照片先排座次：卡瓦纳里与西尔达尔斯的位置关系如何安排——外交群像的看点是「距离的政治」；再看服饰的对照：军装与地方首领的装束并置，是两种身份的图像语法。
+
+## English
+
+Major Cavagnari C.S.I. and Sirdars by John Burke (c. 1878) is a albumen print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Major Cavagnari C.S.I. and Sirdars (John Burke, 1878) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -39,8 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T09:30:50'
   raw_license: Public domain
   credit: 'FOTO:Fortepan — ID 14314 : Adományozó/Donor: Unknown.'
-  description: 'Swimming pool, competition, boat, bathing suit, men Fortepan 14314 | Tags: swimming pool, competition,
-    boat, bathing suit, men | http://www.fortepan.hu/_photo/download/fortepan_20614.jpg | 1930'
+  description: 'Swimming pool, competition, boat, bathing suit, men Fortepan 14314 | Tags: swimming pool, competition, boat,
+    bathing suit, men | http://www.fortepan.hu/_photo/download/fortepan_20614.jpg | 1930'
   date_original: '1930'
   source_ref: File:Swimming pool, competition, boat, bathing suit, men Fortepan 14314.jpg
   file_or_record: File:Swimming pool, competition, boat, bathing suit, men Fortepan 14314.jpg
@@ -83,6 +83,15 @@ note: '一张约 1930 年的布达佩斯纪实照片：游泳池、比赛、小�
   看这张照片先找泳池与比赛的位置关系——公共体育的空间组织；一张照片里的泳池，是城市夏季生活的基础设施。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Swimming pool, competition, boat, bathing suit, men Fortepan 14314》，作者或署名为作者不详（源站未著录），年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Swimming pool, competition, boat, bathing suit, men Fortepan 14314 (the attributed maker, c. 1930) is a photographic
+  print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes.
+  Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
+  and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1930，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Swimming pool, competition, boat, bathing suit, men Fortepan 14314 (the
+  attributed maker, 1930) serves as a photographic print example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 ![Swimming pool, competition, boat, bath](https://photo20c.chenhua.net/photos/1930s/auto-318de5bf-57e4f12d.jpg)
@@ -94,3 +103,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1930 年布达佩斯的公共泳池与游泳比赛是城市生活的一部分，Fortepan 系统收录这类日常影像；照片的价值在于记录普通人的夏季组织方式——比赛、小船与泳装构成的休闲图谱。
 
 看这张照片先找泳池与比赛的位置关系——公共体育的空间组织；一张照片里的泳池，是城市夏季生活的基础设施。
+
+## English
+
+Swimming pool, competition, boat, bathing suit, men Fortepan 14314 (the attributed maker, c. 1930) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Swimming pool, competition, boat, bathing suit, men Fortepan 14314 (the attributed maker, 1930) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

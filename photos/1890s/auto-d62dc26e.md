@@ -80,6 +80,15 @@ note: '一张 1895 年 6 月的工程纪实照片：图上题注为「Lock 3, Fo
   看这张照片先找基坑与垫层的层次，再看闸室轮廓的放线痕迹——基础照片的看点不在「壮观」，而在每一层都经得起回头看。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Photograph with caption "Lock 3, Foundation. June (18)95." - NARA - 282353》，作者或署名为作者不详（源站未著录），年代著录为1895。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1895 and attributed to the attributed maker, Photograph with caption "Lock 3, Foundation. June
+  (18)95." - NARA - 282353 uses photographic print to address selected themes imagery in the visual culture of transregional
+  contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
+  same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1895，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Photograph with caption "Lock 3, Foundation. June (18)95." - NARA - 282353
+  (the attributed maker, 1895) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![Photograph with caption "Lock 3, Found](https://photo19c.chenhua.net/photos/1890s/auto-d62dc26e-9f3039a9.jpg)
@@ -89,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 船闸的地基是整座工程最不能出错的部位：闸室要在含水的地层里承重，基础开挖、垫层与砌筑的每一步都留了影像为证。这类照片与同组编号（第二、第五号闸墙等）构成一套按部位编号的工程档案，是十九世纪末运河与航道建设的标准记录方式——工地照片不是艺术，是管理的痕迹；每一张都对应一个可验收的部位。工程所在具体地望以档案原始记录为准。
 
 看这张照片先找基坑与垫层的层次，再看闸室轮廓的放线痕迹——基础照片的看点不在「壮观」，而在每一层都经得起回头看。
+
+## English
+
+Dated around 1895 and attributed to the attributed maker, Photograph with caption "Lock 3, Foundation. June (18)95." - NARA - 282353 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Photograph with caption "Lock 3, Foundation. June (18)95." - NARA - 282353 (the attributed maker, 1895) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

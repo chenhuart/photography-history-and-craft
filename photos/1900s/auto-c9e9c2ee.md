@@ -40,9 +40,9 @@ license_snapshot:
   raw_license: Public domain
   credit: File URL IIIF manifest Catalog record
   description: 'Portrait of workers on the Miami and Erie Canal, Ohio (approximately 1900) - DPLA - 289e0758f6244191df3ca643e129bc46
-    | A circa 1900 group portrait of three men posing on their canal boat while another stands on the shore with
-    his mule team. The boat was on the Miami and Erie Canal. Terms associated with the photograph are: Canal-boats
-    | Miami and Erie Canal (Ohio) | Mules | File URL IIIF manifest Catalog record | 1900'
+    | A circa 1900 group portrait of three men posing on their canal boat while another stands on the shore with his mule
+    team. The boat was on the Miami and Erie Canal. Terms associated with the photograph are: Canal-boats | Miami and Erie
+    Canal (Ohio) | Mules | File URL IIIF manifest Catalog record | 1900'
   date_original: '1900'
   source_ref: File:Portrait of workers on the Miami and Erie Canal, Ohio (approximately 1900) - DPLA - 289e0758f6244191df3ca643e129bc46.jpg
   file_or_record: File:Portrait of workers on the Miami and Erie Canal, Ohio (approximately 1900) - DPLA - 289e0758f6244191df3ca643e129bc46.jpg
@@ -80,6 +80,16 @@ note: '一张约 1900 年的纪实照片：俄亥俄州迈阿密与伊利运河�
   1830 年代通航，连接辛辛那提与托莱多，是俄亥俄早期的运输干线。骡队与运河船的组合同时出现，正好记录了运河时代动力与运输的完整链条。运河船运的影像在俄亥俄历史里是运输史的基层材料：船、骡队与运河水面的关系，记录了人力与畜力如何配合完成长距离运输。迈阿密与伊利运河的废弃史也让这类照片更显珍贵。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Portrait of workers on the Miami and Erie Canal, Ohio (approximately 1900) - DPL》，作者或署名为File
+  URL IIIF manifest Catalog record，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Portrait of workers on the Miami and Erie Canal, Ohio (approximately 1900) - DPLA - 289e07 (File URL IIIF
+  manifest Catalog record, c. 1900) is a photographic print work from North America, placed within regional visual tradition
+  and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials,
+  then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Portrait of workers on the Miami and Erie Canal, Ohio (approximately 1900) - DPL
+  (File URL IIIF manifest Catalog record, 1900) serves as a photographic print example of selected themes imagery and a point
+  of comparison with related works from the same region and across regions.
 ---
 
 ![Portrait of workers on the Miami and E](https://photo20c.chenhua.net/photos/1900s/auto-c9e9c2ee-e4b5908b.jpg)
@@ -87,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张约 1900 年的纪实照片：俄亥俄州迈阿密与伊利运河（Miami and Erie Canal）上工人的群像。记录署名作者不详，出自 DPLA 数字馆藏，经维基共享资源开放，公有领域。
 
 源站著录交代了画面：三名男子摆姿势站在他们的运河船上，另一人站在岸上带着他的骡队；船正停在迈阿密与伊利运河上。运河船运是伊利湖与俄亥俄河之间的重要运输方式，骡队是运河时代的标准动力。看这张照片先注意船上三人与岸上骡队的分工，再找运河水面的痕迹——运河航运的完整生态就在这一帧里。迈阿密与伊利运河在 1830 年代通航，连接辛辛那提与托莱多，是俄亥俄早期的运输干线。骡队与运河船的组合同时出现，正好记录了运河时代动力与运输的完整链条。运河船运的影像在俄亥俄历史里是运输史的基层材料：船、骡队与运河水面的关系，记录了人力与畜力如何配合完成长距离运输。迈阿密与伊利运河的废弃史也让这类照片更显珍贵。
+
+## English
+
+Portrait of workers on the Miami and Erie Canal, Ohio (approximately 1900) - DPLA - 289e07 (File URL IIIF manifest Catalog record, c. 1900) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the North America sequence, Portrait of workers on the Miami and Erie Canal, Ohio (approximately 1900) - DPL (File URL IIIF manifest Catalog record, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

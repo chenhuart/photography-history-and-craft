@@ -64,28 +64,17 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Prokudin-Gorskii-19-v2.png；Public domain；数字复制件。
-description_zh: 《Prokudin-Gorskii-19-v2》是中亚的一件彩色摄影作品，来源页著录创作年代约为1911年，作者为Sergei Prokudin-Gorskii。本条目依据维基共享资源文件页及其许可元数据整理，作为中亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: A picture of Alim Khan (1880-1944), Emir of Bukhara , taken in 1911. This is one of the earliest
-  color photographs in existence and was originally taken by Sergei Mikhailovich Prokudin-Gorskii as part of his
-  work to document the Russian Empire. It was taken using three black-and-white exposures, with red, green and blue
-  filters respectively, long before color photographic printing existed. The thr
-note: '《Prokudin-Gorskii-19-v2》是中亚的一件彩色摄影作品，来源页著录创作年代约为1911年，作者为Sergei Prokudin-Gorskii。本条目依据维基共享资源文件页及其许可元数据整理，作为中亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  中亚的图像历史跨越多种媒介、语言与政治共同体。彩色摄影作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  中亚图像史交织着粟特壁画、佛教石窟、帖木儿与布哈拉/希瓦/浩罕手稿、波斯—突厥宫廷细密画与近代俄国帝国扩张。绿洲城市、丝绸之路、伊斯兰书法与诗歌传统共同塑造了图像的形式和流通；现代民族国家建立后，绘画又进入新的学院与展览体系。
-
-
-  本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入中亚的彩色摄影样本，用于完成区域配额并扩展该地区在1911年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
-purpose_zh: 补入中亚的彩色摄影样本，用于完成区域配额并扩展该地区在1911年前后图像脉络中的覆盖。
-purpose_en: Adds a colour photography sample from Central Asia to complete the regional quota and broaden coverage
-  around 1911.
-why_here_zh: 《Prokudin-Gorskii-19-v2》（Sergei Prokudin-Gorskii，约1911年）补入中亚序列，以彩色摄影题材扩展该区域在1911年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: Prokudin-Gorskii-19-v2 (Sergei Prokudin-Gorskii, c. 1911) joins the Central Asia sequence as a colour
-  photography, broadening the region's coverage around 1911 and providing a verifiable visual record for comparison
-  with neighbouring and cross-regional entries.
+description_zh: 《Prokudin-Gorskii-19-v2》（Sergei Prokudin-Gorskii，约1911年）以彩色摄影创作，属于中亚的日常题材。它可作为理解中亚历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+description_en: 'Created around 1911 by Sergei Prokudin-Gorskii, Prokudin-Gorskii-19-v2 belongs to the visual tradition of
+  Central Asia and is rendered in Colour photography. It can be read as a everyday life image within Historical photography
+  of Central Asia: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+note: 《Prokudin-Gorskii-19-v2》（Sergei Prokudin-Gorskii，约1911年）以彩色摄影创作，属于中亚的日常题材。它可作为理解中亚历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+purpose_zh: 为中亚序列补充一件彩色摄影样本，扩展该地区在1911年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Colour photography sample to the Central Asia sequence, broadening the region's visual record around 1911
+  and supporting comparison with related works.
+why_here_zh: 《Prokudin-Gorskii-19-v2》（Sergei Prokudin-Gorskii，约1911年）纳入中亚图像序列，作为彩色摄影与日常题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察中亚历史摄影在不同年代与媒介条件下的延续与变化。
+why_here_en: In the Central Asia sequence, Prokudin-Gorskii-19-v2 (Sergei Prokudin-Gorskii, 1911) serves as a Colour photography
+  example of everyday life imagery and a point of comparison with related works from the same region and across regions.
 story_routes:
 - landscape-empire-survey
 - social-documentary
@@ -127,18 +116,18 @@ stage: Commons curated 2026-12-29
 license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
-  credit: "Taken from the Library of Congress' website and converted from TIFF to PNG. \n \n TIFF file from LOC\
-    \  (archived in 2006 by WayBack Machine)"
-  description: A picture of Alim Khan (1880-1944), Emir of Bukhara , taken in 1911. This is one of the earliest
-    color photographs in existence and was originally taken by Sergei Mikhailovich Prokudin-Gorskii as part of his
-    work to document the Russian Empire. It was taken using three black-and-white exposures, with red, green and
-    blue filters respectively, long before color photographic printing existed. The thr
+  credit: "Taken from the Library of Congress' website and converted from TIFF to PNG. \n \n TIFF file from LOC  (archived\
+    \ in 2006 by WayBack Machine)"
+  description: A picture of Alim Khan (1880-1944), Emir of Bukhara , taken in 1911. This is one of the earliest color photographs
+    in existence and was originally taken by Sergei Mikhailovich Prokudin-Gorskii as part of his work to document the Russian
+    Empire. It was taken using three black-and-white exposures, with red, green and blue filters respectively, long before
+    color photographic printing existed. The thr
   date_original: '1911'
   source_ref: File:Prokudin-Gorskii-19-v2.png
   file_or_record: File:Prokudin-Gorskii-19-v2.png
 evidence:
-  claim: 'Prokudin-Gorskii-19-v2 (1911), Sergei Prokudin-Gorskii; Source collection (see Wikimedia Commons file
-    page); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Prokudin-Gorskii-19-v2 (1911), Sergei Prokudin-Gorskii; Source collection (see Wikimedia Commons file page); source:
+    Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Prokudin-Gorskii-19-v2.png
   reference_url: https://commons.wikimedia.org/wiki/File:Prokudin-Gorskii-19-v2.png
@@ -160,19 +149,19 @@ audit:
 
 ![《Prokudin-Gorskii-19-v2》](https://photo20c.chenhua.net/photos/1910s/curated-ca-1911-prokudin-gorskii-19-v2-3114a5-47452e28.jpg)
 
-《Prokudin-Gorskii-19-v2》是中亚的一件彩色摄影作品，来源页著录创作年代约为1911年，作者为Sergei Prokudin-Gorskii。本条目依据维基共享资源文件页及其许可元数据整理，作为中亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+《Prokudin-Gorskii-19-v2》（Sergei Prokudin-Gorskii，约1911年）以彩色摄影创作，属于中亚的日常题材。它可作为理解中亚历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
 
 中亚的图像历史跨越多种媒介、语言与政治共同体。彩色摄影作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 中亚图像史交织着粟特壁画、佛教石窟、帖木儿与布哈拉/希瓦/浩罕手稿、波斯—突厥宫廷细密画与近代俄国帝国扩张。绿洲城市、丝绸之路、伊斯兰书法与诗歌传统共同塑造了图像的形式和流通；现代民族国家建立后，绘画又进入新的学院与展览体系。
 
-本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入中亚的彩色摄影样本，用于完成区域配额并扩展该地区在1911年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入中亚的彩色摄影样本，用于扩展该地区在1911年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
 ![Prokudin-Gorskii-19-v2](https://photo20c.chenhua.net/photos/1910s/curated-ca-1911-prokudin-gorskii-19-v2-3114a5-47452e28.jpg)
 
-A picture of Alim Khan (1880-1944), Emir of Bukhara , taken in 1911. This is one of the earliest color photographs in existence and was originally taken by Sergei Mikhailovich Prokudin-Gorskii as part of his work to document the Russian Empire. It was taken using three black-and-white exposures, with red, green and blue filters respectively, long before color photographic printing existed. The thr
+Created around 1911 by Sergei Prokudin-Gorskii, Prokudin-Gorskii-19-v2 belongs to the visual tradition of Central Asia and is rendered in Colour photography. It can be read as a everyday life image within Historical photography of Central Asia: begin with composition, light and surface, then check the source page for cataloguing and rights.
 
 The visual history of Central Asia spans many media, languages and political communities. Colour photography works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

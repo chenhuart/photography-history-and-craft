@@ -39,10 +39,9 @@ license_snapshot:
   fetched_at: '2026-11-09T12:05:42'
   raw_license: Public domain
   credit: NASA / Apollo 11
-  description: Earth, Moon and Lunar Module, AS11-44-6643 | Earth, Moon and Lunar Module, in lunar orbit after return
-    from the moon and before rendezvous with the Apollo 11 Command/Service Module . Mars is visible as the red dot
-    on the right-hand side of Earth. AS11-44-6643. | http://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=AS11&roll=44&frame=6643
-    | 1969-07-21
+  description: Earth, Moon and Lunar Module, AS11-44-6643 | Earth, Moon and Lunar Module, in lunar orbit after return from
+    the moon and before rendezvous with the Apollo 11 Command/Service Module . Mars is visible as the red dot on the right-hand
+    side of Earth. AS11-44-6643. | http://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=AS11&roll=44&frame=6643 | 1969-07-21
   date_original: '1969'
   source_ref: File:Earth, Moon and Lunar Module, AS11-44-6643.jpg
   file_or_record: File:Earth, Moon and Lunar Module, AS11-44-6643.jpg
@@ -73,8 +72,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 681bf38d47b7fbdde8ee4c04a6bff66ef795dce26ab7b4439309ca1bf3fe2f53
 image_processing: long-edge-1600-q82
-note: '一张 1969 年 7 月 21 日的航天影像：月球轨道上的地球、月球与登月舱——阿波罗 11 号从月面返回后、与指令/服务舱会合前拍摄的三合一同框；著录还写明，画面右侧地球旁可见火星，为一个红色小点。影像编号
-  AS11-44-6643，记录署名 NASA，经维基共享资源开放，公有领域。
+note: '一张 1969 年 7 月 21 日的航天影像：月球轨道上的地球、月球与登月舱——阿波罗 11 号从月面返回后、与指令/服务舱会合前拍摄的三合一同框；著录还写明，画面右侧地球旁可见火星，为一个红色小点。影像编号 AS11-44-6643，记录署名
+  NASA，经维基共享资源开放，公有领域。
 
 
   登月舱与指令舱在月球轨道分离后，登月舱作为航天器飞向指令舱会合；这帧照片拍下的正是这一阶段：地球在背景中，登月舱在前景，拍摄于 1969 年 7 月 21 日。火星的小点被著录点名——一张照片里，两个行星同时入镜，是阿波罗影像里罕见的细节。
@@ -83,6 +82,13 @@ note: '一张 1969 年 7 月 21 日的航天影像：月球轨道上的地球、
   看这张影像先找三个天体：地球的弧面、月球的边缘、登月舱的位置——一张照片装下地月与一间飞船，还有火星的一点红；著录点名的这颗红色小点，让这张照片成为行星同框的罕见记录。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Earth, Moon and Lunar Module, AS11-44-6643》，作者或署名为NASA，年代著录为1969。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1969 and attributed to NASA, Earth, Moon and Lunar Module, AS11-44-6643 uses photographic print
+  to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition,
+  comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1969，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Earth, Moon and Lunar Module, AS11-44-6643 (NASA, 1969) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Earth, Moon and Lunar Module, AS11-44-](https://photo20c.chenhua.net/photos/1960s/auto-a2c8bb38-681bf38d.jpg)
@@ -92,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 登月舱与指令舱在月球轨道分离后，登月舱作为航天器飞向指令舱会合；这帧照片拍下的正是这一阶段：地球在背景中，登月舱在前景，拍摄于 1969 年 7 月 21 日。火星的小点被著录点名——一张照片里，两个行星同时入镜，是阿波罗影像里罕见的细节。
 
 看这张影像先找三个天体：地球的弧面、月球的边缘、登月舱的位置——一张照片装下地月与一间飞船，还有火星的一点红；著录点名的这颗红色小点，让这张照片成为行星同框的罕见记录。
+
+## English
+
+Dated around 1969 and attributed to NASA, Earth, Moon and Lunar Module, AS11-44-6643 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Earth, Moon and Lunar Module, AS11-44-6643 (NASA, 1969) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

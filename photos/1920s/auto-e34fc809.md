@@ -39,9 +39,9 @@ license_snapshot:
   fetched_at: '2026-11-09T09:34:50'
   raw_license: Public domain
   credit: Harold Cazneaux
-  description: Norman Lindsay and Rose Lindsay ca. 1920 photographer Harold Cazneaux A4219096r | Rose and Norman
-    Lindsay, Springwood, Sydney, ca. 1920, by Harold Cazneaux, gelatin silver print, State Library of New South
-    Wales, P1/996 | State Library of New South Wales | circa 1920 date QS:P,+1920-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Norman Lindsay and Rose Lindsay ca. 1920 photographer Harold Cazneaux A4219096r | Rose and Norman Lindsay,
+    Springwood, Sydney, ca. 1920, by Harold Cazneaux, gelatin silver print, State Library of New South Wales, P1/996 | State
+    Library of New South Wales | circa 1920 date QS:P,+1920-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1920'
   source_ref: File:Norman Lindsay and Rose Lindsay ca. 1920 photographer Harold Cazneaux A4219096r.jpg
   file_or_record: File:Norman Lindsay and Rose Lindsay ca. 1920 photographer Harold Cazneaux A4219096r.jpg
@@ -85,6 +85,16 @@ note: '一张约 1920 年的银盐照片：澳大利亚艺术家 Norman Lindsay 
   看这张照片先看光线如何落在人物与植被上——澳洲阳光下的摄影，连阴影都带着湿度；合影的姿态，是文化夫妻的公共形象管理。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Norman Lindsay and Rose Lindsay ca. 1920 photographer Harold Cazneaux A4219096r》，作者或署名为Harold
+  Cazneaux，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Norman Lindsay and Rose Lindsay ca. 1920 photographer Harold Cazneaux A4219096r by Harold Cazneaux (c. 1920)
+  is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected
+  themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
+  the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Norman Lindsay and Rose Lindsay ca. 1920 photographer Harold Cazneaux
+  A4219096r (Harold Cazneaux, 1920) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![Norman Lindsay and Rose Lindsay ca. 19](https://photo20c.chenhua.net/photos/1920s/auto-e34fc809-bd20c352.jpg)
@@ -96,3 +106,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Cazneaux 以柔焦与光影的地方派（Australian impressionism）摄影著称，倡导澳大利亚自己的摄影语言；Lindsay 夫妇是悉尼文化圈名流，其居所 Springwood 是文人聚集地，这张合影因此兼有人物档案与文化地理价值——一张照片里的澳洲文艺圈。
 
 看这张照片先看光线如何落在人物与植被上——澳洲阳光下的摄影，连阴影都带着湿度；合影的姿态，是文化夫妻的公共形象管理。
+
+## English
+
+Norman Lindsay and Rose Lindsay ca. 1920 photographer Harold Cazneaux A4219096r by Harold Cazneaux (c. 1920) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Norman Lindsay and Rose Lindsay ca. 1920 photographer Harold Cazneaux A4219096r (Harold Cazneaux, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

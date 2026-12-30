@@ -39,11 +39,11 @@ license_snapshot:
   fetched_at: '2026-11-09T09:26:49'
   raw_license: Public domain
   credit: Banser
-  description: 'Maastricht, Ambachtsschool St Maartenslaan, autotechniek, 1930 | Leslokaal van de Ambachtsschool
-    aan de Sint Maartenslaan in Maastricht. Praktijklokaal afdeling autotechniek. Links directeur H.R. Bus en diens
-    opvolger I.P.H.S. Nijst. Fotocollectie RHCL Maastricht, GAM 284. | .mw-parser-output .smallcaps{font-variant:small-caps}
-    C.G. van der Grinten (1994): De Ambachtsschool , page 26-27. Maastrichts Silhouet #35. Stichting Historische
-    Reeks Maastricht, Maastricht. ISBN 90-70356-64-3 | 1930'
+  description: 'Maastricht, Ambachtsschool St Maartenslaan, autotechniek, 1930 | Leslokaal van de Ambachtsschool aan de Sint
+    Maartenslaan in Maastricht. Praktijklokaal afdeling autotechniek. Links directeur H.R. Bus en diens opvolger I.P.H.S.
+    Nijst. Fotocollectie RHCL Maastricht, GAM 284. | .mw-parser-output .smallcaps{font-variant:small-caps} C.G. van der Grinten
+    (1994): De Ambachtsschool , page 26-27. Maastrichts Silhouet #35. Stichting Historische Reeks Maastricht, Maastricht.
+    ISBN 90-70356-64-3 | 1930'
   date_original: '1930'
   source_ref: File:Maastricht, Ambachtsschool St Maartenslaan, autotechniek, 1930.jpg
   file_or_record: File:Maastricht, Ambachtsschool St Maartenslaan, autotechniek, 1930.jpg
@@ -87,6 +87,15 @@ note: '一张 1930 年的荷兰纪实照片：马斯特里赫特工艺学校（A
   看这张照片先找汽车设备与人物位置——教学空间的配置；一张照片里的教室，是汽车时代的职业教育起点，校长在场说明机构对记录的重视。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Maastricht, Ambachtsschool St Maartenslaan, autotechniek, 1930》，作者或署名为Banser，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Maastricht, Ambachtsschool St Maartenslaan, autotechniek, 1930 (Banser, c. 1930) is a photographic print work
+  from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1930，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Maastricht, Ambachtsschool St Maartenslaan, autotechniek, 1930 (Banser,
+  1930) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Maastricht, Ambachtsschool St Maartens](https://photo20c.chenhua.net/photos/1930s/auto-e6e1b642-f48d6133.jpg)
@@ -98,3 +107,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1930 年的汽车技术教育正兴起，工艺学校开设汽车专业反映产业需求；马斯特里赫特的 Ambachtsschool 系列教室照片（锻工、钳工、汽车技术）构成完整的职业教育档案，是研究地区教育史的常规材料。
 
 看这张照片先找汽车设备与人物位置——教学空间的配置；一张照片里的教室，是汽车时代的职业教育起点，校长在场说明机构对记录的重视。
+
+## English
+
+Maastricht, Ambachtsschool St Maartenslaan, autotechniek, 1930 (Banser, c. 1930) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Maastricht, Ambachtsschool St Maartenslaan, autotechniek, 1930 (Banser, 1930) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

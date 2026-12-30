@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 9b5a6d50c784e01215daabb054b406a56b1659f42baf6a78aa34efba8a10d4ce
 image_processing: long-edge-1600-q82
-note: '一张约 1855 至 1862 年的照片：题名「卡利洞穴：第 1 帧，入口」（Caves of Karlie: No. 1, The Approach），画面主体是印度卡利（Karli）佛教洞穴的入口景观。记录署名
-  William Johnson（英国摄影师，1852–1868 年在印度活动），现藏克利夫兰艺术博物馆，编号 2024.77，CC0 开放。
+note: '一张约 1855 至 1862 年的照片：题名「卡利洞穴：第 1 帧，入口」（Caves of Karlie: No. 1, The Approach），画面主体是印度卡利（Karli）佛教洞穴的入口景观。记录署名 William
+  Johnson（英国摄影师，1852–1868 年在印度活动），现藏克利夫兰艺术博物馆，编号 2024.77，CC0 开放。
 
 
   卡利洞穴即卡利石窟（Karla Caves），是马哈拉施特拉邦的早期佛教僧院与佛塔遗存，以支提堂（chaitya hall）闻名。19 世纪中叶，英国治下的印度兴起「古迹考古」风潮：洞穴、寺庙与雕刻被系统勘察与拍摄，影像既服务学术也服务猎奇。William
@@ -75,6 +75,14 @@ note: '一张约 1855 至 1862 年的照片：题名「卡利洞穴：第 1 帧�
   看这张照片先找岩壁的凿痕与入口的高差：洞穴建筑的内部空间在照片里几乎不可见，入口就是全部叙事——「接近」的过程被镜头保存为一次仪式。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: '本页是一件收录于跨地域图像序列的纪实照片文献《Caves of Karlie: No. 1, The Approach》，作者或署名为William Johnson，年代著录为1855–62。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。'
+description_en: 'Dated around 1855 and attributed to William Johnson, Caves of Karlie: No. 1, The Approach uses photographic
+  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1855–62，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: 'In the transregional contexts sequence, Caves of Karlie: No. 1, The Approach (William Johnson, 1855) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.'
 ---
 
 ![Caves of Karlie: No. 1, The Approach](https://photo19c.chenhua.net/photos/1850s/cle-ecbf28b9-9b5a6d50.jpg)
@@ -84,3 +92,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 卡利洞穴即卡利石窟（Karla Caves），是马哈拉施特拉邦的早期佛教僧院与佛塔遗存，以支提堂（chaitya hall）闻名。19 世纪中叶，英国治下的印度兴起「古迹考古」风潮：洞穴、寺庙与雕刻被系统勘察与拍摄，影像既服务学术也服务猎奇。William Johnson 是驻印的职业摄影师，其印度图志以编号系列流通——「第 1 帧」的题名说明这是一套成组记录中的开篇，观看方式也因此被设计：先看入口，再进洞穴。
 
 看这张照片先找岩壁的凿痕与入口的高差：洞穴建筑的内部空间在照片里几乎不可见，入口就是全部叙事——「接近」的过程被镜头保存为一次仪式。
+
+## English
+
+Dated around 1855 and attributed to William Johnson, Caves of Karlie: No. 1, The Approach uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Caves of Karlie: No. 1, The Approach (William Johnson, 1855) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

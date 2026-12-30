@@ -37,10 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T10:07:52'
   raw_license: Public domain
   credit: Bill Ingalls
-  description: Brightly lit STS-135 on launch pad 39a | The Space Shuttle Atlantis is seen shortly after the rotating
-    service structure (RSS) was rolled back at launch pad 39a, Thursday, July 7, 2011 at the NASA Kennedy Space
-    Center in Cape Canaveral, Fla. | https://www.flickr.com/photos/nasahqphoto/5914101671/in/photostream/ | Taken
-    on 7 July 2011
+  description: Brightly lit STS-135 on launch pad 39a | The Space Shuttle Atlantis is seen shortly after the rotating service
+    structure (RSS) was rolled back at launch pad 39a, Thursday, July 7, 2011 at the NASA Kennedy Space Center in Cape Canaveral,
+    Fla. | https://www.flickr.com/photos/nasahqphoto/5914101671/in/photostream/ | Taken on 7 July 2011
   date_original: '2011'
   source_ref: File:Brightly lit STS-135 on launch pad 39a.jpg
   file_or_record: File:Brightly lit STS-135 on launch pad 39a.jpg
@@ -81,6 +80,14 @@ note: '一帧 2011 年 7 月的航天影像：灯光照亮的 STS-135 任务「�
   看这帧影像先找被推回的服务结构：退场的是设备，留下的是「最后一次」的重量；最后一次的重量，靠照片来称。最后一次的重量靠照片来称，这帧影像就是秤。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Brightly lit STS-135 on launch pad 39a》，作者或署名为Bill Ingalls，年代著录为2011。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Brightly lit STS-135 on launch pad 39a by Bill Ingalls (c. 2011) is a photographic print work in the regional
+  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
+  is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2011，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Brightly lit STS-135 on launch pad 39a (Bill Ingalls, 2011) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Brightly lit STS-135 on launch pad 39a](https://photo21c.chenhua.net/photos/2010s/auto-acfa8d97-96379871.jpg)
@@ -90,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 STS-135 是航天飞机计划的最后一次飞行：亚特兰蒂斯号的任务不是部署什么，而是「把机会留给下一架」——如果空间站出问题，它可以是救援船。服务结构推回是发射前的最后一道仪式：机器让开，飞船独自站在夜里；「独自」不是修辞，是状态——从这一刻起，飞船不再依赖地面设备，一切靠自己的系统。这帧影像拍的就是那个瞬间：灯还亮着，结构已退。
 
 看这帧影像先找被推回的服务结构：退场的是设备，留下的是「最后一次」的重量；最后一次的重量，靠照片来称。最后一次的重量靠照片来称，这帧影像就是秤。
+
+## English
+
+Brightly lit STS-135 on launch pad 39a by Bill Ingalls (c. 2011) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Brightly lit STS-135 on launch pad 39a (Bill Ingalls, 2011) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

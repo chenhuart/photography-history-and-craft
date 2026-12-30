@@ -75,6 +75,14 @@ note: '一张约 1858 至 1862 年的照片：题名「泰姬陵，旅舍背面�
   看这张照片先找人物与建筑的尺度关系：旅舍的门窗、穹顶与小人物同框——背面的泰姬陵提醒我们，奇迹也是一处有人烟的日常场所。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Taj Mahal, Back View of the Rest-House, with Figure》，作者或署名为Dr. John Murray，年代著录为c. 1858–1862。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1858 and attributed to Dr. John Murray, Taj Mahal, Back View of the Rest-House, with Figure uses
+  photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为c. 1858–1862，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Taj Mahal, Back View of the Rest-House, with Figure (Dr. John Murray, 1858) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Taj Mahal, Back View of the Rest-House, with Figure](https://photo19c.chenhua.net/photos/1850s/cle-e9d84cf4-d175c397.jpg)
@@ -84,3 +92,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 泰姬陵建筑群除主陵外另有清真寺、旅舍（mihman khana）等配套，19 世纪中叶已是朝圣与游览并存的场所。 Murray 的这批影像取的是「背面」与「附属建筑」——与正面全景不同，背面的旅舍与人物提示：游客与守陵者仍在这里生活，奇迹并未被冻结。人物入镜提供尺度，也提供「谁在看」的答案：镜头的观看者是谁，照片里就有谁的影子。这类背面影像与正面全景互补，共同构成 19 世纪泰姬陵的完整视觉档案。
 
 看这张照片先找人物与建筑的尺度关系：旅舍的门窗、穹顶与小人物同框——背面的泰姬陵提醒我们，奇迹也是一处有人烟的日常场所。
+
+## English
+
+Dated around 1858 and attributed to Dr. John Murray, Taj Mahal, Back View of the Rest-House, with Figure uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the South Asia sequence, Taj Mahal, Back View of the Rest-House, with Figure (Dr. John Murray, 1858) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

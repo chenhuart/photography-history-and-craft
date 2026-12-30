@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: Chemin de fer de Toulouse à Bayonne. Pont de l'Aran (en trois arches de 17m d'ouverture chacune). Situation
-  des travaux au 21 juillet 1861
+title: Chemin de fer de Toulouse à Bayonne. Pont de l'Aran (en trois arches de 17m d'ouverture chacune). Situation des travaux
+  au 21 juillet 1861
 year: 1861
 date_label: '1861'
 era: 19世纪
@@ -67,9 +67,8 @@ image_original_sha256: fb0e7f55acf0f72d0ee043433a91d506521fe3511808bd53830075038
 image_processing: long-edge-1600-q82
 title_original: Chemin de fer de Toulouse à Bayonne. Pont de l'Aran (en trois arches d…
 title_note: 按 Cleveland 对象页补全
-note: '一帧摄于 1861 年的法国工程照片：《图卢兹至巴约铁路，阿朗桥（三孔各十七米跨度）。施工状况，1861 年 7 月 21 日》（Chemin de fer de Toulouse à Bayonne. 阿朗桥……
-  Situation des travaux au 21 juillet 1861）。记录署名爱德华·鲍尔多斯（Édouard Baldus，1813–1889，法国人）。现藏克利夫兰艺术博物馆，馆藏编号 2021.55，以
-  CC0 开放。
+note: '一帧摄于 1861 年的法国工程照片：《图卢兹至巴约铁路，阿朗桥（三孔各十七米跨度）。施工状况，1861 年 7 月 21 日》（Chemin de fer de Toulouse à Bayonne. 阿朗桥…… Situation
+  des travaux au 21 juillet 1861）。记录署名爱德华·鲍尔多斯（Édouard Baldus，1813–1889，法国人）。现藏克利夫兰艺术博物馆，馆藏编号 2021.55，以 CC0 开放。
 
 
   源站未另附画面著录；从题名可知画面是一座在建铁路桥：阿朗桥的三孔石拱各跨十七米，照片记录的是施工中的状态——脚手架、桥墩与河谷构成工程档案。鲍尔多斯自 1850 年代起受法国政府委托，系统记录国家工程：铁路、运河与古典建筑都在他的镜头下建档。就年代推断，这张多为蛋白印相。
@@ -81,6 +80,16 @@ note: '一帧摄于 1861 年的法国工程照片：《图卢兹至巴约铁路�
   看这张照片先找桥墩的浇筑状态：哪一部分已完成、哪一部分还在搭架；再看题名的日期——1861 年 7 月 21 日，一个工程瞬间被照片固定成档案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Chemin de fer de Toulouse à Bayonne. Pont de l'Aran (en trois arches de 17m d'ou》，作者或署名为Édouard
+  Baldus，年代著录为1861。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1861 and attributed to Édouard Baldus, Chemin de fer de Toulouse à Bayonne. Pont de l'Aran (en
+  trois arches de 17m d'ouverture ch uses photographic print to address selected themes imagery in the visual culture of Europe.
+  Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region
+  and period.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1861，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Chemin de fer de Toulouse à Bayonne. Pont de l'Aran (en trois arches de 17m d'ou (Édouard
+  Baldus, 1861) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 ![Chemin de fer de Toulouse à Bayonne. Pont de l'Aran (en trois arches de 17m d'ouverture chacune). Situation des travaux au 21 juillet 1861](https://photo19c.chenhua.net/photos/1860s/cle-b1b4813e-fb0e7f55.jpg)
@@ -92,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代的法国，铁路桥是 现代性的象征：这类带日期的施工照片，既是工程管理工具，也是「进步」的视觉证明。CC0 许可下，这张照片可自由使用。
 
 看这张照片先找桥墩的浇筑状态：哪一部分已完成、哪一部分还在搭架；再看题名的日期——1861 年 7 月 21 日，一个工程瞬间被照片固定成档案。
+
+## English
+
+Dated around 1861 and attributed to Édouard Baldus, Chemin de fer de Toulouse à Bayonne. Pont de l'Aran (en trois arches de 17m d'ouverture ch uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, Chemin de fer de Toulouse à Bayonne. Pont de l'Aran (en trois arches de 17m d'ou (Édouard Baldus, 1861) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

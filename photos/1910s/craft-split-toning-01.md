@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-12-10T21:55:10'
   raw_license: Public domain
   credit: Tuskegee University Archives/Museum
-  description: 'Botanist George Washington Carver . The image has been restored, with dust spots removed, and with
-    levels adjusted to better File:George_Washington_Carver,_ca._1902.jpg match his actual skin tone. It '
+  description: 'Botanist George Washington Carver . The image has been restored, with dust spots removed, and with levels
+    adjusted to better File:George_Washington_Carver,_ca._1902.jpg match his actual skin tone. It '
   date_original: circa 1910 date QS:P,+1910-00-00T00:00:00Z/9,P1480,Q5727902
   source_ref: File:George Washington Carver c1910 - Restoration.jpg
   file_or_record: File:George Washington Carver c1910 - Restoration.jpg
@@ -68,6 +68,14 @@ note: '一张乔治·华盛顿·卡弗肖像的棕调修复版照片，约 1910 
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: e039bde18e8ba7335c89304768292cc763bf4ec5f27dc2e421e233d84954f9b7
+description_zh: 本页是一件收录于北美图像序列的摄影文献《乔治·华盛顿·卡普弗（约1910）》，作者或署名为Adam Cuerden，年代著录为circa 1910 date QS:P,+1910-00-00T00:00:0。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: George Washington Carver c1910 - Restoration.jpg (Adam Cuerden, c. 1910) is a photography work from North
+  America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为circa 1910 date QS:P,+1910-00-00T00:00:0，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, George Washington Carver c1910 - Restoration.jpg (Adam Cuerden, 1910) serves as
+  a photography example of selected themes imagery and a point of comparison with related works from the same region and across
+  regions.
 ---
 
 
@@ -76,3 +84,9 @@ image_sha256: e039bde18e8ba7335c89304768292cc763bf4ec5f27dc2e421e233d84954f9b7
 一张乔治·华盛顿·卡弗肖像的棕调修复版照片，约 1910 年拍摄，记录署名 Adam Cuerden（修复者），来源维基共享资源，公有领域。画面中卡弗以正装、手杖与温和目光入镜——他是阿拉巴马理工的非裔农学教授，因花生与大豆研究闻名，是美国科学史与民权史上最具公众形象的研究者之一。修复版呈现暗部偏冷、亮部偏暖的双色调处理，是分离调色在历史影像上的直观样例：分离调色让暗部与亮部用不同色调——暗部偏冷、亮部偏暖，或反过来；棕调是银盐照片的经典气质。卡弗肖像的棕调修复版与卡尔雅为雨果拍的肖像，都在说同一件事：色调是情绪，不是装饰——修复者调什么色，就是在替历史决定它的情绪。
 
 这张修复版先看冷暖分区：暗部与亮部的色相差——分离调色的教科书样本；再看面部细节——修复版在补色与补全之间的取舍。
+
+## English
+
+George Washington Carver c1910 - Restoration.jpg (Adam Cuerden, c. 1910) is a photography work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the North America sequence, George Washington Carver c1910 - Restoration.jpg (Adam Cuerden, 1910) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

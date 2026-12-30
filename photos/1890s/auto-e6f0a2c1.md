@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T07:22:35'
   raw_license: Public domain
   credit: Detroit Publishing Co., under license from Photoglob Zürich
-  description: Taj Mahal, Agra, India, ca. 1900 | 20029 P.Z. Agra, Taj Mahal . | This image is available from the
-    United States Library of Congress 's Prints and Photographs division under the digital ID cph.3g03582 . This
-    tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See
-    Commons:Licensing . | between 1890 and 1900 date QS:P,+1500-00-00T00:00:00Z/6,P1319,+1890-00-00T00:00:00Z/9,P1326,+1900-00-00T00:00:00Z/9
+  description: Taj Mahal, Agra, India, ca. 1900 | 20029 P.Z. Agra, Taj Mahal . | This image is available from the United States
+    Library of Congress 's Prints and Photographs division under the digital ID cph.3g03582 . This tag does not indicate the
+    copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing . | between 1890
+    and 1900 date QS:P,+1500-00-00T00:00:00Z/6,P1319,+1890-00-00T00:00:00Z/9,P1326,+1900-00-00T00:00:00Z/9
   date_original: '1890'
   source_ref: File:Taj Mahal, Agra, India, ca. 1900.jpg
   file_or_record: File:Taj Mahal, Agra, India, ca. 1900.jpg
@@ -75,13 +75,22 @@ note: '一张约 1900 年的照片：「Taj Mahal, Agra, India」——印度阿
   cph.3g03582。
 
 
-  泰姬陵是莫卧儿皇帝沙贾汗为纪念亡姬所建的陵墓，白色大理石陵寝与四座宣礼塔构成对称的经典构图，十九世纪以来一直是英属印度最受拍摄的建筑之一。底特律出版公司与 Photoglob 的合作是世纪末美国最大的彩色照片出版计划：以
-  Photoglob 的光刻彩色工艺把世界名胜做成明信片与画片批量发行，这张泰姬陵就是该计划的产物——世界遗产的「早期全球形象」，很大程度上是这类出版品塑造的。
+  泰姬陵是莫卧儿皇帝沙贾汗为纪念亡姬所建的陵墓，白色大理石陵寝与四座宣礼塔构成对称的经典构图，十九世纪以来一直是英属印度最受拍摄的建筑之一。底特律出版公司与 Photoglob 的合作是世纪末美国最大的彩色照片出版计划：以 Photoglob
+  的光刻彩色工艺把世界名胜做成明信片与画片批量发行，这张泰姬陵就是该计划的产物——世界遗产的「早期全球形象」，很大程度上是这类出版品塑造的。
 
 
   看这张照片先找取景角度：正立面对称的构图是泰姬陵照片的规约姿势，再注意水面、步道与陵墓的比例——明信片时代的名胜，是被「摆好」的。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Taj Mahal, Agra, India, ca. 1900》，作者或署名为Detroit Publishing Co., under license fr，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1890 by Detroit Publishing Co., under license from Photogl, Taj Mahal, Agra, India, ca. 1900
+  belongs to the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected themes
+  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
+  and rights.'
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Taj Mahal, Agra, India, ca. 1900 (Detroit Publishing Co., under license fr, 1890)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Taj Mahal, Agra, India, ca. 1900](https://photo19c.chenhua.net/photos/1890s/auto-e6f0a2c1-3ca17813.jpg)
@@ -91,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 泰姬陵是莫卧儿皇帝沙贾汗为纪念亡姬所建的陵墓，白色大理石陵寝与四座宣礼塔构成对称的经典构图，十九世纪以来一直是英属印度最受拍摄的建筑之一。底特律出版公司与 Photoglob 的合作是世纪末美国最大的彩色照片出版计划：以 Photoglob 的光刻彩色工艺把世界名胜做成明信片与画片批量发行，这张泰姬陵就是该计划的产物——世界遗产的「早期全球形象」，很大程度上是这类出版品塑造的。
 
 看这张照片先找取景角度：正立面对称的构图是泰姬陵照片的规约姿势，再注意水面、步道与陵墓的比例——明信片时代的名胜，是被「摆好」的。
+
+## English
+
+Created around 1890 by Detroit Publishing Co., under license from Photogl, Taj Mahal, Agra, India, ca. 1900 belongs to the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the South Asia sequence, Taj Mahal, Agra, India, ca. 1900 (Detroit Publishing Co., under license fr, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

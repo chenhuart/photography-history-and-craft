@@ -71,6 +71,14 @@ note: '一张 2012 年 4 月 29 日拍摄的器材照片：Tiffen 55mm 圆偏振
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 670c7333d32c45feb4b011b4fe321366f149e5d1fe0aacf07e4d791a3dfb64c8
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《Tiffen 55mm 偏振镜》，作者或署名为teresatrimm from Olympia, USA，年代著录为2012-04-29 10:49。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: '55mm Tiffen Polarizing filter (6979503930).jpg by teresatrimm from Olympia, USA (c. 2012) is a photographic
+  print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme:
+  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2012-04-29 10:49，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, 55mm Tiffen Polarizing filter (6979503930).jpg (teresatrimm from Olympia,
+  USA, 2012) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 
@@ -85,3 +93,9 @@ image_sha256: 670c7333d32c45feb4b011b4fe321366f149e5d1fe0aacf07e4d791a3dfb64c8
 旋转前框改变偏振方向，反光被压下去、天空变蓝、饱和度上升——偏振镜是少数「效果必须亲手转一遍才知道」的滤镜，转与不转之间隔着整个饱和度。
 
 看这张器材照先注意口径与品牌标识，再想使用场景：同一块偏振镜，转与不转之间隔着整个饱和度——转一圈看变化，就是偏振镜的全部用法。
+
+## English
+
+55mm Tiffen Polarizing filter (6979503930).jpg by teresatrimm from Olympia, USA (c. 2012) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, 55mm Tiffen Polarizing filter (6979503930).jpg (teresatrimm from Olympia, USA, 2012) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

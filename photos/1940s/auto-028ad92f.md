@@ -37,9 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T11:39:00'
   raw_license: Public domain
   credit: Midgley (Sgt), No 5 Army Film & Photographic Unit
-  description: The Invasion of Normandy 1944 B5258 | The Invasion of Normandy 1944 A Sherman tank comes ashore from
-    a landing craft on Gold Beach, 7 June 1944. | http://media.iwm.org.uk/iwm/mediaLib//48/media-48814/large.jpg
-    This photograph B 5258 comes from the collections of the Imperial War Museums . | Taken on 7 June 1944
+  description: The Invasion of Normandy 1944 B5258 | The Invasion of Normandy 1944 A Sherman tank comes ashore from a landing
+    craft on Gold Beach, 7 June 1944. | http://media.iwm.org.uk/iwm/mediaLib//48/media-48814/large.jpg This photograph B 5258
+    comes from the collections of the Imperial War Museums . | Taken on 7 June 1944
   date_original: '1944'
   source_ref: File:The Invasion of Normandy 1944 B5258.jpg
   file_or_record: File:The Invasion of Normandy 1944 B5258.jpg
@@ -80,6 +80,15 @@ note: '一张 1944 年的诺曼底纪实照片：1944 年 6 月 7 日，一辆�
   看这张照片先看坦克与登陆艇的关系：车辆从艇内驶出的姿态、海滩的坡度与远景里的船只，都在说明两栖登陆的技术细节——一场战役，首先是一支船队的工程。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《The Invasion of Normandy 1944 B5258》，作者或署名为Midgley , No 5 Army Film & Photographic ，年代著录为1944。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: The Invasion of Normandy 1944 B5258 (Midgley , No 5 Army Film & Photographic Unit, c. 1944) is a photographic
+  print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1944，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, The Invasion of Normandy 1944 B5258 (Midgley , No 5 Army Film & Photographic , 1944)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![The Invasion of Normandy 1944 B5258](https://photo20c.chenhua.net/photos/1940s/auto-028ad92f-8cab3cfb.jpg)
@@ -89,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 诺曼底登陆是二战西线最重大的转折点：6 月 6 日盟军在法国北部五处海滩发起大规模两栖登陆，次日增援与装备持续上陆。源站著录写明，这辆谢尔曼来自登陆艇、在黄金海滩换乘登陆。这类战地影像多为随军摄影队在现场抢拍的新闻底片：坦克破水而出、舱门放下的瞬间，是战地摄影最经典的画面之一，影像同时承担战地记录与对内宣传的双重职能。
 
 看这张照片先看坦克与登陆艇的关系：车辆从艇内驶出的姿态、海滩的坡度与远景里的船只，都在说明两栖登陆的技术细节——一场战役，首先是一支船队的工程。
+
+## English
+
+The Invasion of Normandy 1944 B5258 (Midgley , No 5 Army Film & Photographic Unit, c. 1944) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, The Invasion of Normandy 1944 B5258 (Midgley , No 5 Army Film & Photographic , 1944) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

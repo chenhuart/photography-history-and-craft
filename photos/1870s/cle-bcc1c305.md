@@ -80,6 +80,13 @@ note: '一张约 1870 年的摄影影像，题名《Heavenly Peace Street in Gua
   看这张照片先找街面上的招牌、幌子与行人衣着，再留意建筑样式——华人摄影师镜头下的同城街景，是当时城市生活最直接的图像证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Heavenly Peace Street in Guanzhou》，作者或署名为A Chan，年代著录为c. 1870。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Heavenly Peace Street in Guanzhou (A Chan, c. 1870) is a photographic print work from China, placed within
+  regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and
+  the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为c. 1870，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the China sequence, Heavenly Peace Street in Guanzhou (A Chan, 1870) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Heavenly Peace Street in Guanzhou](https://photo19c.chenhua.net/photos/1870s/cle-bcc1c305-c7a83287.jpg)
@@ -93,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 该馆同批入藏多张 1870 年代的中国照片，可互为参照。
 
 看这张照片先找街面上的招牌、幌子与行人衣着，再留意建筑样式——华人摄影师镜头下的同城街景，是当时城市生活最直接的图像证据。
+
+## English
+
+Heavenly Peace Street in Guanzhou (A Chan, c. 1870) is a photographic print work from China, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the China sequence, Heavenly Peace Street in Guanzhou (A Chan, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

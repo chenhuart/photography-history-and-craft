@@ -64,8 +64,7 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 99f17ebbf969ba081f4b0a034e254e2064c75eff76e5854427d9169af4ffd6db
 image_processing: long-edge-1600-q82
-note: '一张 1863–70 年间的照片：《德里：皇帝宫殿，私厅（Dewani）内部》。记录署名塞缪尔·博恩（Samuel Bourne，1834–1912），藏克利夫兰艺术博物馆（编号 2024.5.28），CC0
-  开放。源站未附著录描述，画面以题名为准。
+note: '一张 1863–70 年间的照片：《德里：皇帝宫殿，私厅（Dewani）内部》。记录署名塞缪尔·博恩（Samuel Bourne，1834–1912），藏克利夫兰艺术博物馆（编号 2024.5.28），CC0 开放。源站未附著录描述，画面以题名为准。
 
   德里红堡的皇帝宫殿在 1857 年兵变后被英军占据与改造， palace 内部成为「征服的展览空间」；「Dewani」即帝王的公共接见厅（Diwan-i-Khas/Aam 一类），私厅题名说明取景进入宫殿深处。博恩的内景影像让莫卧儿宫廷空间第一次被摄影记录——空间本身即权力的陈列。
 
@@ -74,6 +73,15 @@ note: '一张 1863–70 年间的照片：《德里：皇帝宫殿，私厅（De
   补充：画面为德里皇帝宫殿私厅内部，厅堂与装饰构成主体；观看时先找厅堂的结构，再看装饰的分布。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Delhi. The Emperor's Palace. Interior of Dewani in Private Hall》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Delhi. The Emperor's Palace. Interior of Dewani in Private Hall (Samuel Bourne, c. 1863) is a photographic
+  print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Delhi. The Emperor's Palace. Interior of Dewani in Private Hall (Samuel Bourne, 1863)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Delhi. The Emperor's Palace. Interior of Dewani in Private Hall](https://photo19c.chenhua.net/photos/1860s/cle-4704e9ef-99f17ebb.jpg)
@@ -84,3 +92,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这张照片先读厅内的柱列与光从何处进入：宫殿内景照片的核心是「光与纵深」——博恩以窗洞光强调轴线，观看位置即仪式位置，这是宫廷影像的隐形语法。
 补充：画面为德里皇帝宫殿私厅内部，厅堂与装饰构成主体；观看时先找厅堂的结构，再看装饰的分布。
+
+## English
+
+Delhi. The Emperor's Palace. Interior of Dewani in Private Hall (Samuel Bourne, c. 1863) is a photographic print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the South Asia sequence, Delhi. The Emperor's Palace. Interior of Dewani in Private Hall (Samuel Bourne, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

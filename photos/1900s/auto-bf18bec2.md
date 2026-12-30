@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T10:14:01'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Paternion Ort 1900 | Paternion around 1900 district Villach-Land in Carinthia / Austria / EU . Postcard.
-    View towards south. | uploaded by Joadl | 1900
+  description: Paternion Ort 1900 | Paternion around 1900 district Villach-Land in Carinthia / Austria / EU . Postcard. View
+    towards south. | uploaded by Joadl | 1900
   date_original: '1900'
   source_ref: File:Paternion Ort 1900.JPG
   file_or_record: File:Paternion Ort 1900.JPG
@@ -75,6 +75,13 @@ note: '一张约 1900 年的明信片：奥地利克恩顿州（Carinthia）Vill
   源站著录交代了地点与方向：Paternion 约 1900 年的景观，朝南拍摄。明信片在世纪之交是标准化的旅游媒介：小镇风景印在卡纸上，从阿尔卑斯山区寄往各地。看这张卡先注意村落的布局与周围山势，再想明信片的流通——一张卡纸把阿尔卑斯小镇的日常寄给远方的亲友。克恩顿州的村落明信片多由本地印刷所制作，朝南的视角让阿尔卑斯山景成为背景板。明信片是小镇与外界通信的媒介，一张卡纸上的村庄，是它寄给远方的名片。克恩顿州在世纪之交以农业与林业为主，村落明信片因此记录了阿尔卑斯山麓的日常景观：木屋、干草与教堂尖顶。朝南的视角让远山成为背景，这是阿尔卑斯明信片的标准构图。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的明信片文献《Paternion Ort 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Paternion Ort 1900 by the attributed maker (c. 1900) is a photographic print work in the regional visual
+  tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is
+  framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件明信片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Paternion Ort 1900 (the attributed maker, 1900) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Paternion Ort 1900](https://photo20c.chenhua.net/photos/1900s/auto-bf18bec2-f2e29a53.jpg)
@@ -82,3 +89,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张约 1900 年的明信片：奥地利克恩顿州（Carinthia）Villach-Land 县 Paternion 小镇，朝南望去的景观。记录署名作者不详，经维基共享资源开放，公有领域。
 
 源站著录交代了地点与方向：Paternion 约 1900 年的景观，朝南拍摄。明信片在世纪之交是标准化的旅游媒介：小镇风景印在卡纸上，从阿尔卑斯山区寄往各地。看这张卡先注意村落的布局与周围山势，再想明信片的流通——一张卡纸把阿尔卑斯小镇的日常寄给远方的亲友。克恩顿州的村落明信片多由本地印刷所制作，朝南的视角让阿尔卑斯山景成为背景板。明信片是小镇与外界通信的媒介，一张卡纸上的村庄，是它寄给远方的名片。克恩顿州在世纪之交以农业与林业为主，村落明信片因此记录了阿尔卑斯山麓的日常景观：木屋、干草与教堂尖顶。朝南的视角让远山成为背景，这是阿尔卑斯明信片的标准构图。
+
+## English
+
+Paternion Ort 1900 by the attributed maker (c. 1900) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Paternion Ort 1900 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

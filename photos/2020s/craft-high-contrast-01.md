@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-10T21:55:10'
   raw_license: CC0
   credit: Own work
-  description: High-contrast black and white photograph of Sainte-Cécile Cathedral in Albi, France, seen in silhouette
-    with pedestrians in the foreground. The image emphasizes the monumental scale of the building ag
+  description: High-contrast black and white photograph of Sainte-Cécile Cathedral in Albi, France, seen in silhouette with
+    pedestrians in the foreground. The image emphasizes the monumental scale of the building ag
   date_original: '2025-08-23 17:49:46'
   source_ref: File:Albi-cathedral-silhouette-people-sun.jpg
   file_or_record: File:Albi-cathedral-silhouette-people-sun.jpg
@@ -70,6 +70,14 @@ note: '一张 2025 年 8 月 23 日傍晚拍摄的照片：阿尔比大教堂的
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: d6858c4dabaa1bc1a0195fd4a349e9ce8fdd2bb8795cc831e7c026485d25f11d
+description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《阿尔比大教堂剪影》，作者或署名为Marc-Julien-Photography，年代著录为2025-08-23 17:49:46。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 2025 and attributed to Marc-Julien-Photography, Albi-cathedral-silhouette-people-sun.jpg uses
+  photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2025-08-23 17:49:46，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Albi-cathedral-silhouette-people-sun.jpg (Marc-Julien-Photography, 2025) serves as a
+  photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 
@@ -82,3 +90,9 @@ image_sha256: d6858c4dabaa1bc1a0195fd4a349e9ce8fdd2bb8795cc831e7c026485d25f11d
 看这张剪影先找轮廓的完整性：人物与教堂的剪影边缘是否干净——高反差场景里，形状就是全部内容，细节是多余的。
 
 画面里，阿尔比大教堂的砖塔沉成纯黑块面，人物立于画面一角同样只剩剪影，天空是唯一的高光区域——建筑与人物共享同一种减法，形状取代细节成为全部信息。
+
+## English
+
+Dated around 2025 and attributed to Marc-Julien-Photography, Albi-cathedral-silhouette-people-sun.jpg uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, Albi-cathedral-silhouette-people-sun.jpg (Marc-Julien-Photography, 2025) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

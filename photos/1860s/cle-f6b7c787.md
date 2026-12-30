@@ -74,6 +74,13 @@ note: '一张约 1865 年的北美纪实照片：从马里波萨步道（Maripos
   看这张照片先找山谷的轮廓：峭壁、瀑布与云的关系；再看步道方向上的人或痕迹——「观看」本身，就是这类照片的主题。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Yosemite Valley from Mariposa Trail》，作者或署名为Charles Leander Weed，年代著录为c. 1865。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Yosemite Valley from Mariposa Trail by Charles Leander Weed (c. 1865) is a photographic print work in the
+  regional visual tradition tradition of North America. The image opens a landscape theme: consider how the main subject is
+  framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为c. 1865，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Yosemite Valley from Mariposa Trail (Charles Leander Weed, 1865) serves as a photographic
+  print example of landscape imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Yosemite Valley from Mariposa Trail](https://photo19c.chenhua.net/photos/1860s/cle-f6b7c787-7aff5074.jpg)
@@ -83,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Weed 是第一批进入约塞米蒂的摄影家之一：1860 年代他随西部探险与报道的浪潮进入加州，把约塞米蒂的瀑布、花岗岩峭壁与巨树拍进照片——这些影像与画家 Moran 的画作互相印证，共同把约塞米蒂推向「国家奇观」的位置，也推向世界遗产的名单。从马里波萨步道取景是当时的经典角度：步道是进入山谷的门户，照片因此既是风景，也是「到达」的记录——照片里往往还留着步道的痕迹，提醒观看者：这是一次有路线的抵达。
 
 看这张照片先找山谷的轮廓：峭壁、瀑布与云的关系；再看步道方向上的人或痕迹——「观看」本身，就是这类照片的主题。
+
+## English
+
+Yosemite Valley from Mariposa Trail by Charles Leander Weed (c. 1865) is a photographic print work in the regional visual tradition tradition of North America. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the North America sequence, Yosemite Valley from Mariposa Trail (Charles Leander Weed, 1865) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

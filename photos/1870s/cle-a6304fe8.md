@@ -68,14 +68,21 @@ note: '一张 1872 年的照片：「Canon of Kanab Wash, Looking South, Colorad
   2021.204，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
 
 
-  William H. Bell 与 John K. Hill 在 1871–72 年为联合太平洋铁路勘测队拍摄大峡谷一带影像，这批照片是最早系统记录该地区的影像之一，服务于铁路沿线的地理勘察与宣传；卡纳布谷（Kanab
-  Wash 一带）属大峡谷地区的支流谷地，峡谷影像的记录逻辑是地貌档案：崖层的走向、河道的切割深度与谷地的开口方向，都被当作可核对的测绘素材。当时的照片多为蛋白印相：银褐色调里，峡谷的纵深全靠崖壁影调的层层递减。Burke
+  William H. Bell 与 John K. Hill 在 1871–72 年为联合太平洋铁路勘测队拍摄大峡谷一带影像，这批照片是最早系统记录该地区的影像之一，服务于铁路沿线的地理勘察与宣传；卡纳布谷（Kanab Wash 一带）属大峡谷地区的支流谷地，峡谷影像的记录逻辑是地貌档案：崖层的走向、河道的切割深度与谷地的开口方向，都被当作可核对的测绘素材。当时的照片多为蛋白印相：银褐色调里，峡谷的纵深全靠崖壁影调的层层递减。Burke
   式的地貌帧与 Bell 的地质帧同属「为勘察而拍」的传统。
 
 
   看这张照片先找河：科罗拉多河的细线在峡谷里如何被崖壁夹住——这类影像的看点是「切割的深度」：河道与崖顶的高差就是地形的叙事；再看崖层的水平分界，那是拍摄角度交代地质的方式。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Canon of Kanab Wash, Looking South, Colorado River》，作者或署名为William H. Bell，年代著录为1872。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1872 by William H. Bell, Canon of Kanab Wash, Looking South, Colorado River belongs to the
+  visual tradition of North America and is rendered in photographic print. It can be read as a landscape image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1872，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Canon of Kanab Wash, Looking South, Colorado River (William H. Bell, 1872) serves
+  as a photographic print example of landscape imagery and a point of comparison with related works from the same region and
+  across regions.
 ---
 
 ![Canon of Kanab Wash, Looking South, Colorado River](https://photo19c.chenhua.net/photos/1870s/cle-a6304fe8-09367799.jpg)
@@ -85,3 +92,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 William H. Bell 与 John K. Hill 在 1871–72 年为联合太平洋铁路勘测队拍摄大峡谷一带影像，这批照片是最早系统记录该地区的影像之一，服务于铁路沿线的地理勘察与宣传；卡纳布谷（Kanab Wash 一带）属大峡谷地区的支流谷地，峡谷影像的记录逻辑是地貌档案：崖层的走向、河道的切割深度与谷地的开口方向，都被当作可核对的测绘素材。当时的照片多为蛋白印相：银褐色调里，峡谷的纵深全靠崖壁影调的层层递减。Burke 式的地貌帧与 Bell 的地质帧同属「为勘察而拍」的传统。
 
 看这张照片先找河：科罗拉多河的细线在峡谷里如何被崖壁夹住——这类影像的看点是「切割的深度」：河道与崖顶的高差就是地形的叙事；再看崖层的水平分界，那是拍摄角度交代地质的方式。
+
+## English
+
+Created around 1872 by William H. Bell, Canon of Kanab Wash, Looking South, Colorado River belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a landscape image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the North America sequence, Canon of Kanab Wash, Looking South, Colorado River (William H. Bell, 1872) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

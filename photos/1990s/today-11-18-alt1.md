@@ -40,8 +40,8 @@ note: '与「得克萨斯农工大学」相关的历史影像。来源：Wikimed
 
   看这张图先想档案的偶然：宇航员的官方肖像与一所农工大学的主题被归入同一天——机构档案的编排里，这样的并置提醒读者注意来源与语境，也提醒我们检索与归档都可能错位。
 
-  这是 1999 年 11 月 18 日「得克萨斯农工大学」主题的相关历史影像。图像本身并非 1999 年的校园照片，而是一张 NASA 档案照片：从文件名推断，它拍的是迈克尔·福萨姆（Michael E. Fossum）——NASA
-  宇航员，得州农工大学校友。记录署名 NASA，来源维基共享资源，公有领域。
+  这是 1999 年 11 月 18 日「得克萨斯农工大学」主题的相关历史影像。图像本身并非 1999 年的校园照片，而是一张 NASA 档案照片：从文件名推断，它拍的是迈克尔·福萨姆（Michael E. Fossum）——NASA 宇航员，得州农工大学校友。记录署名
+  NASA，来源维基共享资源，公有领域。
 
   福萨姆是农工大学校友出身的宇航员：这张 NASA 肖像记录了农工教育与太空任务的连接。图像与主题的关系在「同一所大学的校友」：主题锚记录 1999-11-18 的农工主题，图像是校友（宇航员）的档案影像——大学与航天事业的脉络。
 
@@ -53,6 +53,13 @@ event_group_topic: 得克萨斯农工大学
 event_group_size: 18
 event_audit_review_status: ai_heuristic
 image_sha256: de53a6e9ca2bc1acea310f9604bcb0a30a03de1ff54e49f25df057b3bf438844
+description_zh: 本页是一件收录于世界图像序列的摄影文献《得克萨斯农工大学 · 影像 1》，作者或署名为NASA，年代著录为1999-11-18。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: '得克萨斯农工大学 · 影像 1 by NASA (c. 1999) is a photography work in the regional visual tradition tradition of the
+  world. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised,
+  and how the source record documents the object.'
+why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为1999-11-18，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the the world sequence, 得克萨斯农工大学 · 影像 1 (NASA, 1999) serves as a photography example of selected themes imagery
+  and a point of comparison with related works from the same region and across regions.
 ---
 
 与「得克萨斯农工大学」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -68,3 +75,9 @@ image_sha256: de53a6e9ca2bc1acea310f9604bcb0a30a03de1ff54e49f25df057b3bf438844
 福萨姆是农工大学校友出身的宇航员：这张 NASA 肖像记录了农工教育与太空任务的连接。图像与主题的关系在「同一所大学的校友」：主题锚记录 1999-11-18 的农工主题，图像是校友（宇航员）的档案影像——大学与航天事业的脉络。
 
 看这张图先找宇航员肖像的构图：NASA 档案的标准风格；再想校友脉络：农工大学的工程教育与 NASA 选人传统的连接。
+
+## English
+
+得克萨斯农工大学 · 影像 1 by NASA (c. 1999) is a photography work in the regional visual tradition tradition of the world. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the the world sequence, 得克萨斯农工大学 · 影像 1 (NASA, 1999) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

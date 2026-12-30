@@ -39,9 +39,9 @@ license_snapshot:
   fetched_at: '2026-11-08T22:15:07'
   raw_license: Public domain
   credit: No 5 Army Film & Photographic Unit
-  description: Prime Minister Tours Ruins of Berlin BU8953 | Prime Minister Tours Ruins of Berlin Prime Minister
-    and party at the ruined Chancellery | http://media.iwm.org.uk/iwm/mediaLib//270/media-270606/large.jpg This
-    photograph BU 8953 comes from the collections of the Imperial War Museums . | Taken on 16 July 1945
+  description: Prime Minister Tours Ruins of Berlin BU8953 | Prime Minister Tours Ruins of Berlin Prime Minister and party
+    at the ruined Chancellery | http://media.iwm.org.uk/iwm/mediaLib//270/media-270606/large.jpg This photograph BU 8953 comes
+    from the collections of the Imperial War Museums . | Taken on 16 July 1945
   date_original: '1945'
   source_ref: File:Prime Minister Tours Ruins of Berlin BU8953.jpg
   file_or_record: File:Prime Minister Tours Ruins of Berlin BU8953.jpg
@@ -82,6 +82,14 @@ note: '一张 1945 年 7 月 16 日的柏林纪实照片：英国首相丘吉尔
   看这张照片先看人物与废墟的关系：丘吉尔一行人的站位、总理府残骸的规模——一场巡览，就是一次胜利者的宣示。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Prime Minister Tours Ruins of Berlin BU8953》，作者或署名为No 5 Army Film & Photographic Unit，年代著录为1945。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1945 and attributed to No 5 Army Film & Photographic Unit, Prime Minister Tours Ruins of Berlin
+  BU8953 uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional
+  visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1945，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Prime Minister Tours Ruins of Berlin BU8953 (No 5 Army Film & Photographic Unit, 1945)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Prime Minister Tours Ruins of Berlin B](https://photo20c.chenhua.net/photos/1940s/auto-fe19ea31-50fba83d.jpg)
@@ -91,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1945 年 7 月波茨坦会议期间，丘吉尔在柏林参观这座已化为废墟的纳粹权力中枢；同行的随军摄影队把「首相视察废墟」拍成系列照片。总理府的断壁残垣是第三帝国覆灭的最直观证据，胜利者的到访则把废墟转化为政治舞台——照片记录的不只是损毁，还有胜利对失败空间的接管——参观废墟，就是宣布一个时代的结束——首相走进废墟，胜利就有了具体的地址。
 
 看这张照片先看人物与废墟的关系：丘吉尔一行人的站位、总理府残骸的规模——一场巡览，就是一次胜利者的宣示。
+
+## English
+
+Dated around 1945 and attributed to No 5 Army Film & Photographic Unit, Prime Minister Tours Ruins of Berlin BU8953 uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, Prime Minister Tours Ruins of Berlin BU8953 (No 5 Army Film & Photographic Unit, 1945) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

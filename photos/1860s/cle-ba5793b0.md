@@ -64,9 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: d676448f5d144cdd78f452d25f8bfd998ffdc999a0d9cac1d53cb5627faa1b52
 image_processing: long-edge-1600-q82
-note: '一帧摄于 1865 至 1868 年间、并于 1869 至 1870 年出版的印度景观照片：《干涸的湖与岛上陵墓，Togluckabad》（The Driedup Lake and Island of the
-  Tomb, Togluckabad）。记录署名路易–泰奥菲尔·玛丽·卢梭（Louis-Théophile Marie Rousselet，1845–1929，法国人）。现藏克利夫兰艺术博物馆，馆藏编号 2022.58.25，以
-  CC0 开放。
+note: '一帧摄于 1865 至 1868 年间、并于 1869 至 1870 年出版的印度景观照片：《干涸的湖与岛上陵墓，Togluckabad》（The Driedup Lake and Island of the Tomb, Togluckabad）。记录署名路易–泰奥菲尔·玛丽·卢梭（Louis-Théophile
+  Marie Rousselet，1845–1929，法国人）。现藏克利夫兰艺术博物馆，馆藏编号 2022.58.25，以 CC0 开放。
 
 
   源站未另附画面著录；从题名可知画面是一处干涸的湖与湖心岛上的陵墓：湖床、岛与 tomb 建筑构成德里南郊 Togluckabad 的历史景观——图格鲁克王朝旧都的遗迹。就年代推断，这张多为蛋白印相。题名里的「干涸」提示水体萎缩，这本身即是环境史的记录。
@@ -78,6 +77,16 @@ note: '一帧摄于 1865 至 1868 年间、并于 1869 至 1870 年出版的印�
   看这张照片先找湖床的干涸痕迹：龟裂或盐渍的地面如何记录水位；再看岛上陵墓的体量——水退之后，建筑成为陆地上的孤岛，构图的力量正来自这种对比。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《The Driedup Lake and Island of the Tomb, Togluckabad》，作者或署名为Louis-Théophile Marie Rousselet，年代著录为1865–68,
+  published 1869–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1865 by Louis-Théophile Marie Rousselet, The Driedup Lake and Island of the Tomb, Togluckabad
+  belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected
+  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
+  cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1865–68, published 1869–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, The Driedup Lake and Island of the Tomb, Togluckabad (Louis-Théophile
+  Marie Rousselet, 1865) serves as a photographic print example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 ![The Driedup Lake and Island of the Tomb, Togluckabad](https://photo19c.chenhua.net/photos/1860s/cle-ba5793b0-d676448f.jpg)
@@ -89,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代，德里旧城遗址被当作「帝国的废墟」来拍摄：水与建筑的盛衰并存，照片兼具考古与浪漫的双重趣味。CC0 许可下，这张照片可自由使用。
 
 看这张照片先找湖床的干涸痕迹：龟裂或盐渍的地面如何记录水位；再看岛上陵墓的体量——水退之后，建筑成为陆地上的孤岛，构图的力量正来自这种对比。
+
+## English
+
+Created around 1865 by Louis-Théophile Marie Rousselet, The Driedup Lake and Island of the Tomb, Togluckabad belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, The Driedup Lake and Island of the Tomb, Togluckabad (Louis-Théophile Marie Rousselet, 1865) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-11T13:53:22'
   raw_license: CC BY-SA 2.0
   credit: Sony DSC S650 (2007)
-  description: The Sony Cyber-shot DSC-S650 produced quite a strange set of test photos. For once I was more impressed
-    by the indoor shots in poor light than with any of the other test photos I took. My biggest grip
+  description: The Sony Cyber-shot DSC-S650 produced quite a strange set of test photos. For once I was more impressed by
+    the indoor shots in poor light than with any of the other test photos I took. My biggest grip
   date_original: 2010-09-13 15:25
   source_ref: File:Sony Cyber-shot DSC-S650 face 2010-09-13.jpg
   file_or_record: File:Sony Cyber-shot DSC-S650 face 2010-09-13.jpg
@@ -60,8 +60,8 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Sony_Cyber-shot_DSC-S650_face_2010-09-13.jpg/1920px-Sony_Cyber-shot_DSC-S650_face_2010-09-13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/64/Sony_Cyber-shot_DSC-S650_face_2010-09-13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: '一张 2010 年 9 月 13 日拍摄的相机照片：索尼 Cyber-shot DSC-S650 正面，来自新西兰达尼丁的 Alistair Paterson 摄，CC BY-SA 2.0 授权；源站题名即「Sony
-  Cyber-shot DSC-S650 face」。
+note: '一张 2010 年 9 月 13 日拍摄的相机照片：索尼 Cyber-shot DSC-S650 正面，来自新西兰达尼丁的 Alistair Paterson 摄，CC BY-SA 2.0 授权；源站题名即「Sony Cyber-shot
+  DSC-S650 face」。
 
   原注把它读成元数据的可视化入口：相机屏幕上的拍摄参数就是元数据的可视化入口——EXIF 记录快门、光圈、ISO 与时间。元数据住在文件头里：拍摄参数、时间、地点、版权信息；没有元数据，照片的时间地点全靠猜。屏幕是读取它的第一现场，文件重命名、EXIF
   清洗都会让它丢失。
@@ -74,6 +74,16 @@ note: '一张 2010 年 9 月 13 日拍摄的相机照片：索尼 Cyber-shot DSC
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 83ba31040ada4cd4a5e71345d42b52e777587597bedcbbccd0a2aafedd549f7d
+description_zh: 本页是一件收录于东亚图像序列的彩色照片文献《索尼 Cyber-shot DSC-S650》，作者或署名为Alistair Paterson from Dunedin, New Zeal，年代著录为2010-09-13
+  15:25。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 2010 and attributed to Alistair Paterson from Dunedin, New Zealand, Sony Cyber-shot DSC-S650
+  face 2010-09-13.jpg uses photographic print to address selected themes imagery in the visual culture of East Asia. Read
+  it as part of regional visual tradition, comparing its composition and surface with related works from the same region and
+  period.
+why_here_zh: 该条目为东亚序列补充一件彩色照片样本，年代著录为2010-09-13 15:25，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the East Asia sequence, Sony Cyber-shot DSC-S650 face 2010-09-13.jpg (Alistair Paterson from Dunedin, New
+  Zeal, 2010) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 
@@ -88,3 +98,9 @@ image_sha256: 83ba31040ada4cd4a5e71345d42b52e777587597bedcbbccd0a2aafedd549f7d
 看这张正面照先找屏幕上的参数显示，再想文件头：拍摄参数、时间、版权——元数据是照片的身份档案，丢了它照片就成了无名氏。
 
 卡片机的正面构图让屏幕与按键布局尽收眼底——消费级相机的界面信息密集，正是普通人第一次接触 EXIF 读数的现场。
+
+## English
+
+Dated around 2010 and attributed to Alistair Paterson from Dunedin, New Zealand, Sony Cyber-shot DSC-S650 face 2010-09-13.jpg uses photographic print to address selected themes imagery in the visual culture of East Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the East Asia sequence, Sony Cyber-shot DSC-S650 face 2010-09-13.jpg (Alistair Paterson from Dunedin, New Zeal, 2010) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

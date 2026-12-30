@@ -73,8 +73,21 @@ note: 一张 1912 年 4 月 10 日拍摄的纪实照片：「泰坦尼克号」�
   4 月 14 日夜，这艘船撞上冰山，15 日凌晨沉没，船上两千二百余人只有约七百人获救——当天离港的影像因此成为她存在过的直接证明。看这张照片先找船体与码头、拖轮的比例关系——那是当时最大客轮的尺度感，再看烟囱冒烟的方向，那往往暗示着船的行动方向。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Titanic leaving Southampton》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1912 and attributed to the attributed maker, Titanic leaving Southampton uses photographic print
+  to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing
+  its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Titanic leaving Southampton (the attributed maker, 1912) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Titanic leaving Southampton](https://photo20c.chenhua.net/photos/1910s/auto-02eedc9b-c46cc78c.png)
 
 一张 1912 年 4 月 10 日拍摄的纪实照片：「泰坦尼克号」离开南安普敦港，记录这艘白星航运公司豪华邮轮的首航之日。作者不详，来源为维基共享资源，公有领域。五天后，这艘船在北大西洋撞上冰山沉没，成为那次灾难最著名的影像之一。这类码头照片多为岸上或邻近船只拍摄的银盐印相，属于当时新闻摄影的常见记录方式。泰坦尼克系列照片因为灾难发生，在一战后被大量翻印传播，今天能在维基共享资源上自由使用。四天后正是 4 月 14 日夜，这艘船撞上冰山，15 日凌晨沉没，船上两千二百余人只有约七百人获救——当天离港的影像因此成为她存在过的直接证明。看这张照片先找船体与码头、拖轮的比例关系——那是当时最大客轮的尺度感，再看烟囱冒烟的方向，那往往暗示着船的行动方向。
+
+## English
+
+Dated around 1912 and attributed to the attributed maker, Titanic leaving Southampton uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, Titanic leaving Southampton (the attributed maker, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

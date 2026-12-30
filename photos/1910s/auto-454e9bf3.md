@@ -39,12 +39,11 @@ license_snapshot:
   fetched_at: '2026-11-09T10:14:42'
   raw_license: Public domain
   credit: Sven Gustaf Hellström
-  description: '059 glass plate photograph by Sven Gustaf Hellström | Bilden tagen i familjen Pettersons sommarträdgård
-    Villa Viking, Linnégatan 141, Bellevue, Malmö. Påskrift på papperskopia: "115. Annandag pingst 28 maj 1917."
-    Personerna är från vänster: Gustaf Lindahl och hans fästmö Doris Petterson (dotter i familjen), Gösta Petterson
-    (hennes bror), Märta Bergvall (fästmö till kamerans ägare Sven Gustaf Hellström), okänd man, värdparet Gustaf
-    Adolf Pettersson och hans hustru Hedvig samt längst till höger en okänd kvinna. Fotografiet är en glasplåt i
-    format 9 x 12 cm. | Håkan Skogsjö | 1917-05-28'
+  description: '059 glass plate photograph by Sven Gustaf Hellström | Bilden tagen i familjen Pettersons sommarträdgård Villa
+    Viking, Linnégatan 141, Bellevue, Malmö. Påskrift på papperskopia: "115. Annandag pingst 28 maj 1917." Personerna är från
+    vänster: Gustaf Lindahl och hans fästmö Doris Petterson (dotter i familjen), Gösta Petterson (hennes bror), Märta Bergvall
+    (fästmö till kamerans ägare Sven Gustaf Hellström), okänd man, värdparet Gustaf Adolf Pettersson och hans hustru Hedvig
+    samt längst till höger en okänd kvinna. Fotografiet är en glasplåt i format 9 x 12 cm. | Håkan Skogsjö | 1917-05-28'
   date_original: '1917'
   source_ref: File:059 glass plate photograph by Sven Gustaf Hellström.jpg
   file_or_record: File:059 glass plate photograph by Sven Gustaf Hellström.jpg
@@ -75,13 +74,27 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: c1dade813410159cd86015e6934d291838095324d37e59ded9682267e6107db6
 image_processing: long-edge-1600-q82
-note: 一张 1917 年 5 月 28 日拍摄的照片，玻璃干版底片，编号 059，作者为瑞典摄影家斯文·古斯塔夫·赫尔斯特罗姆。画面拍摄于马尔默新贝莱维区林奈街 141 号「维京别墅」的佩特森家夏季花园，纸相上的题记写着「1917
-  年五旬节后第二天」。从左至右的人物为：古斯塔夫·林达尔与他的未婚妻多丽丝·佩特森、她的哥哥格斯塔·佩特森、玛尔塔·贝里瓦尔——她是相机主人赫尔斯特罗姆的未婚妻。这类家庭照片属于十九世纪末至二十世纪初北欧中产家庭的记录：花园聚会、合影、节令题记，照片既是记忆也是家族档案。玻璃干版尺寸较小，多为非正式拍摄，曝光与冲洗都在家庭条件下进行——照片的清晰度并不重要，重要的是在场。拍摄者赫尔斯特罗姆本人就在画面中，这张照片因此也是他私人档案的一部分，编号
+note: 一张 1917 年 5 月 28 日拍摄的照片，玻璃干版底片，编号 059，作者为瑞典摄影家斯文·古斯塔夫·赫尔斯特罗姆。画面拍摄于马尔默新贝莱维区林奈街 141 号「维京别墅」的佩特森家夏季花园，纸相上的题记写着「1917 年五旬节后第二天」。从左至右的人物为：古斯塔夫·林达尔与他的未婚妻多丽丝·佩特森、她的哥哥格斯塔·佩特森、玛尔塔·贝里瓦尔——她是相机主人赫尔斯特罗姆的未婚妻。这类家庭照片属于十九世纪末至二十世纪初北欧中产家庭的记录：花园聚会、合影、节令题记，照片既是记忆也是家族档案。玻璃干版尺寸较小，多为非正式拍摄，曝光与冲洗都在家庭条件下进行——照片的清晰度并不重要，重要的是在场。拍摄者赫尔斯特罗姆本人就在画面中，这张照片因此也是他私人档案的一部分，编号
   059 说明它出自一套连续编号的底片系列。看这张照片先找人物的排列顺序与姿态差异，再看花园背景中的植物与居所轮廓——那是家庭影像的自然状态，也是照片题记让后人认得每个人的关键。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《059 glass plate photograph by Sven Gustaf Hellström》，作者或署名为Sven Gustaf Hellström，年代著录为1917。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 059 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström, c. 1917) is a photographic print
+  work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look
+  first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
+  and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1917，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, 059 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström,
+  1917) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![059 glass plate photograph by Sven Gus](https://photo20c.chenhua.net/photos/1910s/auto-454e9bf3-c1dade81.jpg)
 
 一张 1917 年 5 月 28 日拍摄的照片，玻璃干版底片，编号 059，作者为瑞典摄影家斯文·古斯塔夫·赫尔斯特罗姆。画面拍摄于马尔默新贝莱维区林奈街 141 号「维京别墅」的佩特森家夏季花园，纸相上的题记写着「1917 年五旬节后第二天」。从左至右的人物为：古斯塔夫·林达尔与他的未婚妻多丽丝·佩特森、她的哥哥格斯塔·佩特森、玛尔塔·贝里瓦尔——她是相机主人赫尔斯特罗姆的未婚妻。这类家庭照片属于十九世纪末至二十世纪初北欧中产家庭的记录：花园聚会、合影、节令题记，照片既是记忆也是家族档案。玻璃干版尺寸较小，多为非正式拍摄，曝光与冲洗都在家庭条件下进行——照片的清晰度并不重要，重要的是在场。拍摄者赫尔斯特罗姆本人就在画面中，这张照片因此也是他私人档案的一部分，编号 059 说明它出自一套连续编号的底片系列。看这张照片先找人物的排列顺序与姿态差异，再看花园背景中的植物与居所轮廓——那是家庭影像的自然状态，也是照片题记让后人认得每个人的关键。
+
+## English
+
+059 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström, c. 1917) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, 059 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström, 1917) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

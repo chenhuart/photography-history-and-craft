@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T12:20:29'
   raw_license: Public domain
   credit: 投稿者がスキャン
-  description: Kuni-no-miya Family | 久邇宮邦彦王一家（於 久邇宮邸） 前列左から、 信子女王 、 香淳皇后 中列左から、 邦久王 、 邦英王 後列左から、 朝融王 、 俔子妃 、 久邇宮邦彦王
-    、 智子女王 | 『サンデー毎日』 追悼臨時増刊「皇太后さま」 | circa 1920 date QS:P,+1920-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Kuni-no-miya Family | 久邇宮邦彦王一家（於 久邇宮邸） 前列左から、 信子女王 、 香淳皇后 中列左から、 邦久王 、 邦英王 後列左から、 朝融王 、 俔子妃 、 久邇宮邦彦王 、 智子女王
+    | 『サンデー毎日』 追悼臨時増刊「皇太后さま」 | circa 1920 date QS:P,+1920-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1920'
   source_ref: File:Kuni-no-miya Family.jpg
   file_or_record: File:Kuni-no-miya Family.jpg
@@ -78,6 +78,13 @@ note: '一张约 1920 年的照片：久邇宮邦彦王一家在久邇宮邸的�
   来源为维基共享资源，公有领域。看这张照片先按著录顺序找人物位置：前排坐者、中后排立者的排布是皇室合影的标准格式，每个人的位次都有礼制含义——照片的秩序就是家族的秩序。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Kuni-no-miya Family》，作者或署名为投稿者がスキャン，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1920 by the attributed maker, Kuni-no-miya Family belongs to the visual tradition of East
+  Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为东亚序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the East Asia sequence, Kuni-no-miya Family (the attributed maker, 1920) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Kuni-no-miya Family](https://photo20c.chenhua.net/photos/1920s/auto-099e36ba-d3c8a4c3.jpg)
@@ -87,3 +94,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 久邇宮家是日本皇室的重要分支，香淳皇后（后来的昭和皇后）即出自此家；这张全家福刊于昭和年间的追悼增刊，是皇室影像的官方档案——列队排布的正式合影，记录了大正至昭和初期皇族的公共形象。
 
 来源为维基共享资源，公有领域。看这张照片先按著录顺序找人物位置：前排坐者、中后排立者的排布是皇室合影的标准格式，每个人的位次都有礼制含义——照片的秩序就是家族的秩序。
+
+## English
+
+Created around 1920 by the attributed maker, Kuni-no-miya Family belongs to the visual tradition of East Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the East Asia sequence, Kuni-no-miya Family (the attributed maker, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

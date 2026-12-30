@@ -64,8 +64,7 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 9ac5f581d4b809a0a2e1b485dad669f3ff59d1e342fb37deac75744cf6f9e974
 image_processing: long-edge-1600-q82
-note: '一张 1863–70 年间的照片：《希姆拉：透过树木望见的教堂，自贾科山取景》。记录署名塞缪尔·博恩（Samuel Bourne，1834–1912），藏克利夫兰艺术博物馆（编号 2024.5.11），CC0
-  开放。源站未附著录描述，画面以题名为准。
+note: '一张 1863–70 年间的照片：《希姆拉：透过树木望见的教堂，自贾科山取景》。记录署名塞缪尔·博恩（Samuel Bourne，1834–1912），藏克利夫兰艺术博物馆（编号 2024.5.11），CC0 开放。源站未附著录描述，画面以题名为准。
 
   希姆拉是英属印度在喜马拉雅的夏都，1860 年代起渐成气候；博恩在此留下大量山景与建筑影像。贾科山（Jakko）在希姆拉西侧，是俯瞰城镇的常用观景点；「透过树木取景」是 19 世纪风景摄影的常见构图法——以近景枝叶框住远景建筑，制造纵深感。
 
@@ -74,6 +73,14 @@ note: '一张 1863–70 年间的照片：《希姆拉：透过树木望见的�
   补充：画面为希姆拉教堂透过树木望见，树林与教堂构成主体；观看时先找教堂的位置，再看树木的遮挡。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Shimla. The Church Through the Trees, from Jakko》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1863 and attributed to Samuel Bourne, Shimla. The Church Through the Trees, from Jakko uses photographic
+  print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition,
+  comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Shimla. The Church Through the Trees, from Jakko (Samuel Bourne, 1863) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Shimla. The Church Through the Trees, from Jakko](https://photo19c.chenhua.net/photos/1860s/cle-0d92f1c7-9ac5f581.jpg)
@@ -84,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这张照片先找前景树影与远景教堂的叠合：树是取景框也是屏障，这种「偷看式」构图让风景照片带上画意——博恩这批喜马山景正是摄影画意化的早期样本。
 补充：画面为希姆拉教堂透过树木望见，树林与教堂构成主体；观看时先找教堂的位置，再看树木的遮挡。
+
+## English
+
+Dated around 1863 and attributed to Samuel Bourne, Shimla. The Church Through the Trees, from Jakko uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the South Asia sequence, Shimla. The Church Through the Trees, from Jakko (Samuel Bourne, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

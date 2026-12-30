@@ -37,9 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T11:34:53'
   raw_license: Public domain
   credit: File URL IIIF manifest Catalog record
-  description: Arcade-Interior, 1900, CP00411 - DPLA - fd192c89cad5dd63dca397cfd156e2bc | View is looking towards
-    Euclid Avenue end taken from the Superior Avenue side of the Arcade. | File URL IIIF manifest Catalog record
-    | circa 1900
+  description: Arcade-Interior, 1900, CP00411 - DPLA - fd192c89cad5dd63dca397cfd156e2bc | View is looking towards Euclid Avenue
+    end taken from the Superior Avenue side of the Arcade. | File URL IIIF manifest Catalog record | circa 1900
   date_original: '1900'
   source_ref: File:Arcade-Interior, 1900, CP00411 - DPLA - fd192c89cad5dd63dca397cfd156e2bc.jpg
   file_or_record: File:Arcade-Interior, 1900, CP00411 - DPLA - fd192c89cad5dd63dca397cfd156e2bc.jpg
@@ -72,8 +71,8 @@ image_original_sha256: 52a35e09000dcc8d171854c7b78f857d6ea712722c0fb81ff43391e31
 image_processing: long-edge-1600-q82
 title_original: 'Arcade-Interior, 1900, CP00411 - DPLA '
 title_note: 按源站描述补全题名
-note: '一张约 1900 年的纪实照片：「Arcade-Interior, 1900, CP00411」——拱廊商场内部。记录出自 DPLA（数字公共图书馆联盟）编目，经维基共享资源开放，公有领域。源站著录写明：视角是从
-  Superior Avenue 一侧望朝 Euclid Avenue 一端——美国俄亥俄州克利夫兰的 Arcade 是当时著名的商业拱廊建筑。
+note: '一张约 1900 年的纪实照片：「Arcade-Interior, 1900, CP00411」——拱廊商场内部。记录出自 DPLA（数字公共图书馆联盟）编目，经维基共享资源开放，公有领域。源站著录写明：视角是从 Superior
+  Avenue 一侧望朝 Euclid Avenue 一端——美国俄亥俄州克利夫兰的 Arcade 是当时著名的商业拱廊建筑。
 
 
   十九世纪末的拱廊商场（arcade）是玻璃顶棚的商业步行街：店铺沿廊排布，行人穿行其间，是世纪末城市商业建筑的先锋样态；克利夫兰的 Euclid Avenue 被称为「美国最华丽的街道」，拱廊正是其商业繁荣的一部分。这类室内照片记录的是商业空间的采光与动线——顶棚的玻璃把日光引进室内，购物成为白天的活动。
@@ -82,6 +81,16 @@ note: '一张约 1900 年的纪实照片：「Arcade-Interior, 1900, CP00411」�
   看这张照片先注意拱廊的透视与顶棚结构：玻璃、铁架与店铺的连续立面——一座世纪末商场的内部，就是这样被一张照片定住的。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Arcade-Interior, 1900, CP00411 - DPLA - fd192c89cad5dd63dca397cfd156e2bc》，作者或署名为File
+  URL IIIF manifest Catalog record，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Arcade-Interior, 1900, CP00411 - DPLA - fd192c89cad5dd63dca397cfd156e2bc by File URL IIIF manifest Catalog
+  record (c. 1900) is a photographic print work in the regional visual tradition tradition of transregional contexts. The
+  image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how
+  the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Arcade-Interior, 1900, CP00411 - DPLA - fd192c89cad5dd63dca397cfd156e2bc
+  (File URL IIIF manifest Catalog record, 1900) serves as a photographic print example of selected themes imagery and a point
+  of comparison with related works from the same region and across regions.
 ---
 
 ![Arcade-Interior, 1900, CP00411 - DPLA - fd192c89cad5dd63dca397cfd156e2bc](https://photo20c.chenhua.net/photos/1900s/auto-09be189a-52a35e09.jpg)
@@ -91,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 十九世纪末的拱廊商场（arcade）是玻璃顶棚的商业步行街：店铺沿廊排布，行人穿行其间，是世纪末城市商业建筑的先锋样态；克利夫兰的 Euclid Avenue 被称为「美国最华丽的街道」，拱廊正是其商业繁荣的一部分。这类室内照片记录的是商业空间的采光与动线——顶棚的玻璃把日光引进室内，购物成为白天的活动。
 
 看这张照片先注意拱廊的透视与顶棚结构：玻璃、铁架与店铺的连续立面——一座世纪末商场的内部，就是这样被一张照片定住的。
+
+## English
+
+Arcade-Interior, 1900, CP00411 - DPLA - fd192c89cad5dd63dca397cfd156e2bc by File URL IIIF manifest Catalog record (c. 1900) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Arcade-Interior, 1900, CP00411 - DPLA - fd192c89cad5dd63dca397cfd156e2bc (File URL IIIF manifest Catalog record, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

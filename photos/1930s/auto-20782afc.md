@@ -38,9 +38,8 @@ license_snapshot:
   raw_license: Public domain
   credit: Godber, Albert Percy, 1875-1949
   description: Steam locomotive with passenger train at Matamata ATLIB 338820 | Steam locomotive at Matamata. Photographed
-    by Albert Percy Godber circa 1930s. This is a film copy negative taken by Godber from an original print in his
-    album Vol 100, p 59 (PA1-o-194) | https://tiaki.natlib.govt.nz/#details=ecatalogue.338820 | circa 1930 date
-    QS:P,+1930-00-00T00:00:00Z/9,P1480,Q5727902
+    by Albert Percy Godber circa 1930s. This is a film copy negative taken by Godber from an original print in his album Vol
+    100, p 59 (PA1-o-194) | https://tiaki.natlib.govt.nz/#details=ecatalogue.338820 | circa 1930 date QS:P,+1930-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1930'
   source_ref: File:Steam locomotive with passenger train at Matamata ATLIB 338820.png
   file_or_record: File:Steam locomotive with passenger train at Matamata ATLIB 338820.png
@@ -86,6 +85,16 @@ note: '一张约 1930 年的新西兰纪实照片：马塔马塔（Matamata）�
   看这张照片先找机车的型号与车厢编组——蒸汽时代的铁路景观；一张照片里的机车，是一个世纪前新西兰的速度。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Steam locomotive with passenger train at Matamata ATLIB 338820》，作者或署名为Godber, Albert
+  Percy, 1875-1949，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Steam locomotive with passenger train at Matamata ATLIB 338820 (Godber, Albert Percy, 1875-1949, c. 1930)
+  is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme
+  of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source
+  page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1930，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Steam locomotive with passenger train at Matamata ATLIB 338820 (Godber,
+  Albert Percy, 1875-1949, 1930) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![Steam locomotive with passenger train at Matamata ATLIB 338820](https://photo20c.chenhua.net/photos/1930s/auto-20782afc-eaa25686.png)
@@ -97,3 +106,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 约 1930 年的新西兰，蒸汽机车是铁路交通的主力，马塔马塔位于怀卡托地区，是农业城镇；Godber 的拍摄覆盖全国，这张照片因此是交通史与地方史的双重档案。
 
 看这张照片先找机车的型号与车厢编组——蒸汽时代的铁路景观；一张照片里的机车，是一个世纪前新西兰的速度。
+
+## English
+
+Steam locomotive with passenger train at Matamata ATLIB 338820 (Godber, Albert Percy, 1875-1949, c. 1930) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Steam locomotive with passenger train at Matamata ATLIB 338820 (Godber, Albert Percy, 1875-1949, 1930) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

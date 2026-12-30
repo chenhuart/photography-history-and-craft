@@ -67,6 +67,14 @@ note: '一张 2011 年 4 月 23 日由 marsupium photography 拍摄的手持测�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: b2915e5cdde241cdfc36a1ba839de5a384a8ebccfe395a8136e0785e3317b3f4
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《手持测光表实拍》，作者或署名为marsupium photography，年代著录为2011-04-23 16:35:23。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 2011 and attributed to marsupium photography, Jack and the light meter (5659601382).jpg uses
+  photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of
+  regional visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2011-04-23 16:35:23，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Jack and the light meter (5659601382).jpg (marsupium photography, 2011)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 
@@ -75,3 +83,9 @@ image_sha256: b2915e5cdde241cdfc36a1ba839de5a384a8ebccfe395a8136e0785e3317b3f4
 一张 2011 年 4 月 23 日由 marsupium photography 拍摄的手持测光表实拍照片：记录来源维基共享资源，授权 CC BY-SA 2.0。画面呈现摄影师手持测光表读数为拍摄做曝光计划——向右曝光（ETTR）的核心就是先看测光与直方图，再决定整体曝光量；测光表读的是光量，直方图读的是分布，两者结合才能决定「往哪边曝」，测光表是计划的起点，直方图是计划的校对。向右曝光（ETTR，Expose To The Right）：在不过曝的前提下尽量让直方图靠右，最大化信噪比——暗部细节被更多光子记录，后期压暗时噪声最小；入射式测光表不反光测光，暗场景与逆光下比反射式更稳——它读的是照向被摄体的光，不是反射回来的光；「向右」不是「过曝」，红线是高光不溢出。
 
 这张照片先找测光表的读数窗口——曝光计划的起点；再想 ETTR 的逻辑：宁可右曝不可欠曝，直方图靠右是信噪比的最大化。
+
+## English
+
+Dated around 2011 and attributed to marsupium photography, Jack and the light meter (5659601382).jpg uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Jack and the light meter (5659601382).jpg (marsupium photography, 2011) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

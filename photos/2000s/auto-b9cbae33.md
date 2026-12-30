@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-16T19:58:09'
   raw_license: Public domain
   credit: https://images.nasa.gov/details/0006655
-  description: This image of the International Space Station (ISS) was taken when Space Shuttle Atlantis (STS-106
-    mission) approached the ISS for docking. At the top is the Russian Progress supply ship that is linked with
-    the Russian built Service Module or Zvezda. The Zvezda is cornected with the Russian built Functional Cargo
-    Block (FGB) or Zarya. The U.S. built Node 1 or Unity module is seen at the bottom.
+  description: This image of the International Space Station (ISS) was taken when Space Shuttle Atlantis (STS-106 mission)
+    approached the ISS for docking. At the top is the Russian Progress supply ship that is linked with the Russian built Service
+    Module or Zvezda. The Zvezda is cornected with the Russian built Functional Cargo Block (FGB) or Zarya. The U.S. built
+    Node 1 or Unity module is seen at the bottom.
   date_original: '2000-09-01'
   source_ref: File:Unity-Zarya-Zvezda STS-106 (2).jpg
   file_or_record: File:Unity-Zarya-Zvezda STS-106 (2).jpg
@@ -81,6 +81,13 @@ note: '一帧 2000 年 9 月的航天影像：STS-106 任务中「亚特兰蒂�
   看这帧影像先找四个舱段的名字：曙光、星辰、统一、进步——一张照片里挤着四个国家的航天史。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Unity-Zarya-Zvezda STS-106 (2)》，作者或署名为NASA，年代著录为2000-09-18。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2000 by NASA, Unity-Zarya-Zvezda STS-106 (2) belongs to the visual tradition of transregional
+  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2000-09-18，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Unity-Zarya-Zvezda STS-106 (2) (NASA, 2000) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Unity-Zarya-Zvezda STS-106 (2)](https://photo21c.chenhua.net/photos/2000s/auto-b9cbae33-75c130ed.jpg)
@@ -92,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 四个舱段在 2000 年已全部入轨对接，但后续还有多个舱段陆续发射——这帧影像记录的是空间站的「青少年期」：骨架已成，血肉未丰。
 
 看这帧影像先找四个舱段的名字：曙光、星辰、统一、进步——一张照片里挤着四个国家的航天史。
+
+## English
+
+Created around 2000 by NASA, Unity-Zarya-Zvezda STS-106 (2) belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Unity-Zarya-Zvezda STS-106 (2) (NASA, 2000) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -66,6 +66,13 @@ note: '一张 1905 至 1915 年间由谢尔盖·普罗库丁-戈尔斯基拍摄�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: dafc1178e6f2176b4c23cfc64cbcec58f80f0208965e77f30de2ced3d9264ee4
+description_zh: 本页是一件收录于欧洲图像序列的摄影文献《博尔若姆的包装车间》，作者或署名为Sergei Prokudin-Gorskii，年代著录为between 1905 and 1915 date QS:P,+1950-00。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Packaging department, Borzhom.jpg (Sergei Prokudin-Gorskii, c. 1905) is a photography work from Europe, placed
+  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
+  and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件摄影样本，年代著录为between 1905 and 1915 date QS:P,+1950-00，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Packaging department, Borzhom.jpg (Sergei Prokudin-Gorskii, 1905) serves as a photography
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -74,3 +81,9 @@ image_sha256: dafc1178e6f2176b4c23cfc64cbcec58f80f0208965e77f30de2ced3d9264ee4
 一张 1905 至 1915 年间由谢尔盖·普罗库丁-戈尔斯基拍摄的博尔若姆包装车间照片：记录来源维基共享资源，公有领域。画面呈现工人包装与打箱的劳动场景——博尔若姆是高加索地区的重要工业城镇，普罗库丁-戈尔斯基在俄国各地拍摄了数万张玻璃底片，记录帝国境内的工厂、市集与民族志场景；包装与发运是商品的最后一公里，车间里的每一箱都对应着运输与签收。交付环节常被忽视：包装、寄送、签收，每一步都决定作品能否完好到达——易碎品的包装讲究缓冲与固定，玻璃底片更是怕震怕潮；交付不是拍摄后的琐事，是作品生命的一部分。
 
 这张照片先看包装工序：装箱、封盖与标签的排列——工业流程的节奏就在队列里；再看工人的手部动作——交付的质量藏在每一双手里。
+
+## English
+
+Packaging department, Borzhom.jpg (Sergei Prokudin-Gorskii, c. 1905) is a photography work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Packaging department, Borzhom.jpg (Sergei Prokudin-Gorskii, 1905) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

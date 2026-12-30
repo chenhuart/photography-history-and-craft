@@ -39,10 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T07:26:49'
   raw_license: Public domain
   credit: Unknown photographer
-  description: 'Photograph of the Oat Meal Mill in Wroxeter, Ontario, Canada, ca.1900''s | Photograph of the Oat
-    Meal Mill in Wroxeter, Ontario, Canada, ca.1900''s. The old bridge made out of steel or iron on the right was
-    lost in a 1929 flood. Painted on side of building: "Toasted Wheat Flakes" URL(s): [1] | Facebook page ''All
-    Things Howick - Wroxeter, Gorrie, Fordwich & More'', via: [2] | ca.1900''s'
+  description: 'Photograph of the Oat Meal Mill in Wroxeter, Ontario, Canada, ca.1900''s | Photograph of the Oat Meal Mill
+    in Wroxeter, Ontario, Canada, ca.1900''s. The old bridge made out of steel or iron on the right was lost in a 1929 flood.
+    Painted on side of building: "Toasted Wheat Flakes" URL(s): [1] | Facebook page ''All Things Howick - Wroxeter, Gorrie,
+    Fordwich & More'', via: [2] | ca.1900''s'
   date_original: '1900'
   source_ref: File:Photograph of the Oat Meal Mill in Wroxeter, Ontario, Canada, ca.1900's.jpg
   file_or_record: File:Photograph of the Oat Meal Mill in Wroxeter, Ontario, Canada, ca.1900's.jpg
@@ -86,6 +86,15 @@ note: '一张约 1900 年代摄于加拿大安大略省的照片：罗克塞特�
   看这张照片先看墙上的漆字广告与桥的钢结构，再想 1929 年那场洪水的分水岭：桥前桥后，小镇交通史被一刀两断。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Photograph of the Oat Meal Mill in Wroxeter, Ontario, Canada, ca.1900's》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Photograph of the Oat Meal Mill in Wroxeter, Ontario, Canada, ca.1900''s by the attributed maker (c. 1900)
+  is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes
+  theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
+  the object.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Photograph of the Oat Meal Mill in Wroxeter, Ontario, Canada, ca.1900's (the attributed
+  maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 ![Photograph of the Oat Meal Mill in Wro](https://photo20c.chenhua.net/photos/1900s/auto-6e89a1eb-a1d411e3.jpg)
@@ -97,3 +106,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1929 年洪水毁桥之后，照片里的桥只剩影像可见——这类「建筑已逝、照片存形」的记录，正是地方档案的价值所在。此照经由地方史社群（All Things Howick）整理进入共享资源平台。
 
 看这张照片先看墙上的漆字广告与桥的钢结构，再想 1929 年那场洪水的分水岭：桥前桥后，小镇交通史被一刀两断。
+
+## English
+
+Photograph of the Oat Meal Mill in Wroxeter, Ontario, Canada, ca.1900's by the attributed maker (c. 1900) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the North America sequence, Photograph of the Oat Meal Mill in Wroxeter, Ontario, Canada, ca.1900's (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

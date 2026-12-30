@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait Gallery
-  - NPG-S-NPG 95 393 (cropped)
+title: Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait Gallery - NPG-S-NPG
+  95 393 (cropped)
 year: 1920
 date_label: '1920'
 era: 20世纪
@@ -38,20 +38,20 @@ license_snapshot:
   fetched_at: '2026-11-09T09:34:44'
   raw_license: Public domain
   credit: Alfred Stieglitz
-  description: Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait
-    Gallery - NPG-S-NPG 95 393 (cropped) | Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print,
-    from the National Portrait Gallery which has explicitly released this digital image under the CC0 license. (
-    https://npg.si.edu/object/npg_S_NPG.95.393 ) | National Portrait Gallery | circa 1920 date QS:P,+1920-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait Gallery -
+    NPG-S-NPG 95 393 (cropped) | Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait
+    Gallery which has explicitly released this digital image under the CC0 license. ( https://npg.si.edu/object/npg_S_NPG.95.393
+    ) | National Portrait Gallery | circa 1920 date QS:P,+1920-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1920'
-  source_ref: File:Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait
-    Gallery - NPG-S-NPG 95 393 (cropped).jpg
-  file_or_record: File:Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait
-    Gallery - NPG-S-NPG 95 393 (cropped).jpg
+  source_ref: File:Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait Gallery
+    - NPG-S-NPG 95 393 (cropped).jpg
+  file_or_record: File:Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait Gallery
+    - NPG-S-NPG 95 393 (cropped).jpg
 evidence:
   claim: 1920 《Waldo David Frank by Alfred Stieglitz,》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait
-    Gallery - NPG-S-NPG 95 393 (cropped).jpg
+  catalog_id: File:Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait Gallery
+    - NPG-S-NPG 95 393 (cropped).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Waldo_David_Frank_by_Alfred_Stieglitz,_c._1920,_gelatin_silver_print,_from_the_National_Portrait_Gallery_-_NPG-S-NPG_95_393_(cropped).jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -77,8 +77,8 @@ image_original_sha256: ff2d8aa789060aba0ec07538466bf9d8a6e090c7602dd9b30e728da08
 image_processing: long-edge-1600-q82
 title_original: Waldo David Frank by Alfred Stieglitz,
 title_note: 按源站描述补全题名
-note: '一张约 1920 年的银盐肖像照片：作家 Waldo David Frank 的半身像。摄影出自 Alfred Stieglitz——摄影分离派创始人、把摄影推入现代艺术核心的关键人物；画面经裁剪，藏于美国国家肖像画廊（编号
-  NPG-S-NPG 95 393），该馆以 CC0 释出此数字影像，经维基共享资源开放。
+note: '一张约 1920 年的银盐肖像照片：作家 Waldo David Frank 的半身像。摄影出自 Alfred Stieglitz——摄影分离派创始人、把摄影推入现代艺术核心的关键人物；画面经裁剪，藏于美国国家肖像画廊（编号 NPG-S-NPG
+  95 393），该馆以 CC0 释出此数字影像，经维基共享资源开放。
 
 
   画面是一幅典型的现代主义肖像：人物半身、面部受光明确、背景简洁；银盐照片的影调层次细腻，裁剪版把注意力完全压在被摄者脸上，画幅之外的环境被彻底放弃。
@@ -90,6 +90,16 @@ note: '一张约 1920 年的银盐肖像照片：作家 Waldo David Frank 的半
   看这张照片先看面部的光如何分配——那是现代主义肖像的招牌：不靠服饰与布景堆砌身份，靠光与角度塑造人。裁剪与全幅的差别，本身就是阅读照片的一堂课。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the N》，作者或署名为Alfred
+  Stieglitz，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Po (Alfred Stieglitz,
+  c. 1920) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on
+  the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to
+  the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print,
+  from the N (Alfred Stieglitz, 1920) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait Gallery - NPG-S-NPG 95 393 (cropped)](https://photo20c.chenhua.net/photos/1920s/auto-948a1c7e-ff2d8aa7.jpg)
@@ -101,3 +111,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Stieglitz 的肖像以光线与心理刻画著称，被摄者多为作家、艺术家等知识分子圈；这张裁剪版属画廊数字化的产物，完整画幅另见同批记录（auto-d8931f93），两个版本提供了现成的版本学对照。
 
 看这张照片先看面部的光如何分配——那是现代主义肖像的招牌：不靠服饰与布景堆砌身份，靠光与角度塑造人。裁剪与全幅的差别，本身就是阅读照片的一堂课。
+
+## English
+
+Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Po (Alfred Stieglitz, c. 1920) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the N (Alfred Stieglitz, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

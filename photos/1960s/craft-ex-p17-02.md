@@ -66,6 +66,14 @@ note: '一张约 1965 年的明信片相纸照片：相纸背面印有 Agfa（�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 74d1de47e2d99ff3246a85933827869e1feb339943d5e2f81c974c2e5182240d
+description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《明信片相纸上的厂标》，作者或署名为Unknown author Unknown author，年代著录为circa 1965 date QS:P,+1965-00-00T00:00:0。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Agfa, logo on photographic paper used for postcards.jpg by Unknown author Unknown author (c. 1965) is a photographic
+  print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the
+  main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为circa 1965 date QS:P,+1965-00-00T00:00:0，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Agfa, logo on photographic paper used for postcards.jpg (Unknown author Unknown author,
+  1965) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 
@@ -74,3 +82,9 @@ image_sha256: 74d1de47e2d99ff3246a85933827869e1feb339943d5e2f81c974c2e5182240d
 一张约 1965 年的明信片相纸照片：相纸背面印有 Agfa（阿克发）厂标，记录署名作者不详，来源维基共享资源，公有领域。画面呈现相纸的背面与标识——相纸的品牌与面名印在纸背，是制造商的出厂登记：品牌、面名（光面、绒面、亚光）与批次决定了印相的反差、色相与质感；选纸从认纸开始，暗房里每一盒相纸都有自己的脾气。试条练习是暗房的日常：用相纸小条测试曝光与显影时间，正式放大前先在试条上验证；明信片相纸上的厂标提醒你，相纸也是工业品，不同批次的反差可能不同——老相纸的乳剂会老化，新相纸的配方会调整。
 
 这张照片先看纸背的标识：品牌与面名——选纸的第一手资料；再看纸基的白度与纹理——相纸的「底色」决定印相的底色。相纸背面的厂标与批号是暗房里的「出厂证明」：同一品牌不同批次的反差可能漂移，老练的暗房师会留样比对。
+
+## English
+
+Agfa, logo on photographic paper used for postcards.jpg by Unknown author Unknown author (c. 1965) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, Agfa, logo on photographic paper used for postcards.jpg (Unknown author Unknown author, 1965) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

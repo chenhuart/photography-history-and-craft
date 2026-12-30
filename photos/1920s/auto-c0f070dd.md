@@ -39,10 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T10:23:57'
   raw_license: Public domain
   credit: Agence de presse Meurisse. Agence photographique (commanditaire)
-  description: 'Premiers essais avec l''auto laboratoire de l''hélicoptère parachute de Mr Damblanc : [photographie
-    de presse] / Agence Meurisse | Référence bibliographique : Meurisse, 85652 Appartient à l’ensemble documentaire
-    : Pho20Meu Image de presse Couverture : 10 décembre 1920 Langue : français Éditeur : diff. par l''Agence Meurisse
-    (Paris) | Bibliothèque nationale de France | 1920 date QS:P571,+1920-00-00T00:00:00Z/9'
+  description: 'Premiers essais avec l''auto laboratoire de l''hélicoptère parachute de Mr Damblanc : [photographie de presse]
+    / Agence Meurisse | Référence bibliographique : Meurisse, 85652 Appartient à l’ensemble documentaire : Pho20Meu Image
+    de presse Couverture : 10 décembre 1920 Langue : français Éditeur : diff. par l''Agence Meurisse (Paris) | Bibliothèque
+    nationale de France | 1920 date QS:P571,+1920-00-00T00:00:00Z/9'
   date_original: '1920'
   source_ref: File:Premiers essais avec l'auto laboratoire de l'hélicoptère parachute de Mr Damblanc - btv1b90378803.jpg
   file_or_record: File:Premiers essais avec l'auto laboratoire de l'hélicoptère parachute de Mr Damblanc - btv1b90378803.jpg
@@ -73,8 +73,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 71a357c38120ca4308ae2e609ae9cddb8e021428613fb7030418de13c4f9dad2
 image_processing: long-edge-1600-q82
-note: '一张 1920 年 12 月 10 日的法国新闻照片：Damblanc 先生的「直升机降落伞自动实验装置」首次试验。影像由法国 Mcurisse 通讯社（Agence Meurisse）拍摄，属法国国家图书馆新闻照片档案（编号
-  Meurisse 85652，属 Pho20Meu 文档集），经维基共享资源开放，公有领域。
+note: '一张 1920 年 12 月 10 日的法国新闻照片：Damblanc 先生的「直升机降落伞自动实验装置」首次试验。影像由法国 Mcurisse 通讯社（Agence Meurisse）拍摄，属法国国家图书馆新闻照片档案（编号 Meurisse
+  85652，属 Pho20Meu 文档集），经维基共享资源开放，公有领域。
 
 
   画面记录试验现场：装置主体与试验场地构成场景；标题本身即技术史——「自动实验装置」与「首次试验」两个短语，把一张照片的档案价值写全了。
@@ -86,6 +86,16 @@ note: '一张 1920 年 12 月 10 日的法国新闻照片：Damblanc 先生的�
   看这张照片先找装置主体与试验场地：早期航空史的质地，正由这些成败不明却记录完整的瞬间构成；一张照片里的装置，可能从未离开地面，却永远离开了那个年代。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Premiers essais avec l'auto laboratoire de l'hélicoptère parachute de Mr Damblan》，作者或署名为Agence
+  de presse Meurisse，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Premiers essais avec l''auto laboratoire de l''hélicoptère parachute de Mr Damblanc - btv1b9 by Agence de
+  presse Meurisse (c. 1920) is a photographic print work in the regional visual tradition tradition of transregional contexts.
+  The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and
+  how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Premiers essais avec l'auto laboratoire de l'hélicoptère parachute de
+  Mr Damblan (Agence de presse Meurisse, 1920) serves as a photographic print example of selected themes imagery and a point
+  of comparison with related works from the same region and across regions.
 ---
 
 ![Premiers essais avec l'auto laboratoir](https://photo20c.chenhua.net/photos/1920s/auto-c0f070dd-71a357c3.jpg)
@@ -97,3 +107,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 二十年代「直升机」一词尚新，自动旋翼降落装置是航空冒险家们的热门试验方向，通讯社以照片记录首试，失败的发明也留在新闻档案里——首试照片的意义，在于它为后续所有试验立了坐标。
 
 看这张照片先找装置主体与试验场地：早期航空史的质地，正由这些成败不明却记录完整的瞬间构成；一张照片里的装置，可能从未离开地面，却永远离开了那个年代。
+
+## English
+
+Premiers essais avec l'auto laboratoire de l'hélicoptère parachute de Mr Damblanc - btv1b9 by Agence de presse Meurisse (c. 1920) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Premiers essais avec l'auto laboratoire de l'hélicoptère parachute de Mr Damblan (Agence de presse Meurisse, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

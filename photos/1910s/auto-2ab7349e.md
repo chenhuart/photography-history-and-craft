@@ -39,10 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T09:38:21'
   raw_license: Public domain
   credit: unknown photographer, Detroit Publishing Co.
-  description: Street scene, Colón, Panama, ca. 1910-1920 | Street scene, Colón , Panama | This image is available
-    from the United States Library of Congress 's Prints and Photographs division under the digital ID det.4a24675
-    . This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required.
-    See Commons:Licensing . | between 1910 and 1920 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1910-00-00T00:00:00Z/9,P1326,+1920-00-00T00:00:00Z/9
+  description: Street scene, Colón, Panama, ca. 1910-1920 | Street scene, Colón , Panama | This image is available from the
+    United States Library of Congress 's Prints and Photographs division under the digital ID det.4a24675 . This tag does
+    not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing
+    . | between 1910 and 1920 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1910-00-00T00:00:00Z/9,P1326,+1920-00-00T00:00:00Z/9
   date_original: '1910'
   source_ref: File:Street scene, Colón, Panama, ca. 1910-1920.png
   file_or_record: File:Street scene, Colón, Panama, ca. 1910-1920.png
@@ -76,8 +76,22 @@ image_processing: long-edge-1600-q82
 note: 一张约 1910 至 1920 年间拍摄的纪实照片：巴拿马科隆的街景。作者不详，来源为美国国会图书馆，编号 det.4a24675，经维基共享资源开放，公有领域。科隆是巴拿马运河大西洋侧的门户城市，1904 年正式设市，运河的建设与管理带来了大量国际人口与商业活动，街景因此呈现多元文化交汇的形态——加勒比劳工、商人与本地居民在同一座城市生活，这座城市也因运河而成为西半球重要的转口与补给港。这类街景照片多为银盐印相，属于当时城市记录的常见形态，画面里常有临街的商铺、悬挂的招牌与热带地区特有的遮阳设施。看这张照片先找街道两侧的建筑类型——骑楼、招牌与遮阳设施的差异暗示着不同族群的商业形态；再看行人与车辆的布局，那是运河时代这座城市的日常节奏，也是多元文化在同一街面上留下的痕迹。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Street scene, Colón, Panama, ca. 1910-1920》，作者或署名为作者不详（源站未著录），年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1910 by the attributed maker, Street scene, Colón, Panama, ca. 1910-1920 belongs to the visual
+  tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within
+  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Street scene, Colón, Panama, ca. 1910-1920 (the attributed maker, 1910)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Street scene, Colón, Panama, ca. 1910-](https://photo20c.chenhua.net/photos/1910s/auto-2ab7349e-9c52e5b9.png)
 
 一张约 1910 至 1920 年间拍摄的纪实照片：巴拿马科隆的街景。作者不详，来源为美国国会图书馆，编号 det.4a24675，经维基共享资源开放，公有领域。科隆是巴拿马运河大西洋侧的门户城市，1904 年正式设市，运河的建设与管理带来了大量国际人口与商业活动，街景因此呈现多元文化交汇的形态——加勒比劳工、商人与本地居民在同一座城市生活，这座城市也因运河而成为西半球重要的转口与补给港。这类街景照片多为银盐印相，属于当时城市记录的常见形态，画面里常有临街的商铺、悬挂的招牌与热带地区特有的遮阳设施。看这张照片先找街道两侧的建筑类型——骑楼、招牌与遮阳设施的差异暗示着不同族群的商业形态；再看行人与车辆的布局，那是运河时代这座城市的日常节奏，也是多元文化在同一街面上留下的痕迹。
+
+## English
+
+Created around 1910 by the attributed maker, Street scene, Colón, Panama, ca. 1910-1920 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Street scene, Colón, Panama, ca. 1910-1920 (the attributed maker, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -69,6 +69,14 @@ note: '一张 2014 年 9 月 17 日上午拍摄的照片：携带相机与三脚
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 60454b17f92da011bc638b75d50ddfb17a147a0c283169cc86c2ed9da4cee20c
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《持相机与三脚架的摄影师》，作者或署名为ShenandoahNPS，年代著录为Taken on 17 September 2014, 11:59:22。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 2014 and attributed to ShenandoahNPS, Photographer with Camera and Tripod (51832409816).jpg uses
+  photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of
+  regional visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为Taken on 17 September 2014, 11:59:22，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Photographer with Camera and Tripod (51832409816).jpg (ShenandoahNPS,
+  2014) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 
@@ -81,3 +89,9 @@ image_sha256: 60454b17f92da011bc638b75d50ddfb17a147a0c283169cc86c2ed9da4cee20c
 看这张照片先注意三脚架的携带方式：挂在肩上还是握在手里——展开速度决定摄影师能不能赶上光线，重量决定他愿意走多远。
 
 摄影师携带相机与三脚架行进步道的姿态入镜——支撑系统被背负的状态被直接记录，重量与展开速度的讨论有了画面载体。
+
+## English
+
+Dated around 2014 and attributed to ShenandoahNPS, Photographer with Camera and Tripod (51832409816).jpg uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Photographer with Camera and Tripod (51832409816).jpg (ShenandoahNPS, 2014) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

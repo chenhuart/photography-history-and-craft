@@ -77,6 +77,13 @@ note: '一张约 1840 至 1850 年代法国的银版肖像：画面是一位神�
   看这张照片先侧过来找画面「显影」的角度——那是 19 世纪看银版的日常仪式：角度对了，五官才浮出来，错了就是一片灰亮的镜面。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的银版文献《一位神父的银版肖像》，作者或署名为作者不详（源站未著录），年代著录为1840s–50s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: '一位神父的银版肖像 by the attributed maker (c. 1845) is a photographic print work in the regional visual tradition
+  tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour
+  are organised, and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件银版样本，年代著录为1840s–50s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 一位神父的银版肖像 (the attributed maker, 1845) serves as a photographic print example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![一位神父的银版肖像](https://photo19c.chenhua.net/photos/1840s/1840s-priest-061ea286.jpg)
@@ -86,3 +93,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 银版法是 1839 年公布后第一种商业化的摄影工艺：每一张都是镀银铜板上唯一的正像，没有底片，洗不出第二张，画面还会随观看角度在正像与负像之间反转。1840 年代中期曝光要几十秒，被摄者必须把呼吸放轻，把眼神固定在一个并不存在的点上——这个年代的肖像普遍带着屏息的痕迹，这张神父像也不例外。没有战役也没有条约，只有一个人决定花钱把自己留下来；历史最厚的那一层，从来是这种没有名字的时刻。
 
 看这张照片先侧过来找画面「显影」的角度——那是 19 世纪看银版的日常仪式：角度对了，五官才浮出来，错了就是一片灰亮的镜面。
+
+## English
+
+一位神父的银版肖像 by the attributed maker (c. 1845) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, 一位神父的银版肖像 (the attributed maker, 1845) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

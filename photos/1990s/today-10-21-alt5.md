@@ -48,6 +48,13 @@ event_group_topic: 所羅門·古根漢美術館
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: 30523b6f08bcda8f8ed6b53787ddeafd44419285bb9c1f914c1484a365216580
+description_zh: 本页是一件收录于世界图像序列的摄影文献《所羅門·古根漢美術館 · 影像 5》，作者或署名为Pierre Bonnard，年代著录为1994-10-21。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 所羅門·古根漢美術館 · 影像 5 (Pierre Bonnard, c. 1994) is a photography work from the world, placed within regional visual
+  tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of
+  materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为1994-10-21，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the the world sequence, 所羅門·古根漢美術館 · 影像 5 (Pierre Bonnard, 1994) serves as a photography example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 与「所羅門·古根漢美術館」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -63,3 +70,9 @@ image_sha256: 30523b6f08bcda8f8ed6b53787ddeafd44419285bb9c1f914c1484a365216580
 博纳尔是纳比派代表，晚年以自家窗口与花园为题反复描绘室内与光线：餐厅、窗、花园在他手中变成色彩的游戏——画面被植物与光线填满，人退为背景。图像与主题的关系在「藏品」这一层：所罗门·古根汉美术馆收藏有现代艺术重要作品，博纳尔的内景与花园题材与它同属一条收藏脉络；主题锚记录 1994-10-21 当日事件，图像是更早年代的画作记录。
 
 看这幅图先找光：博纳尔用色彩堆叠出午后的室内光，花园的绿色从窗口涌进来——室内的暖与室外的凉，在画面上交界。
+
+## English
+
+所羅門·古根漢美術館 · 影像 5 (Pierre Bonnard, c. 1994) is a photography work from the world, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the the world sequence, 所羅門·古根漢美術館 · 影像 5 (Pierre Bonnard, 1994) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

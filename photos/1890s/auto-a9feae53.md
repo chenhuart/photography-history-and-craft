@@ -39,8 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-08T22:10:30'
   raw_license: Public domain
   credit: Unsigned
-  description: Elephant Hunting, Antique Glass Lantern Slide, c. 1890 | Elephant Hunting, Antique Glass Lantern
-    Slide, c. 1890 | Antique Glass Lantern Slide | Glass magic lantern slide dating from c. 1890
+  description: Elephant Hunting, Antique Glass Lantern Slide, c. 1890 | Elephant Hunting, Antique Glass Lantern Slide, c.
+    1890 | Antique Glass Lantern Slide | Glass magic lantern slide dating from c. 1890
   date_original: '1890'
   source_ref: File:Elephant Hunting, Antique Glass Lantern Slide, c. 1890.jpg
   file_or_record: File:Elephant Hunting, Antique Glass Lantern Slide, c. 1890.jpg
@@ -74,13 +74,22 @@ image_processing: long-edge-1600-q82
 note: '一张约 1890 年的玻璃幻灯正片：猎象场景（Elephant Hunting）。记录作者不详（源站未著录），经维基共享资源开放，公有领域；源站著录仅标「Antique Glass Lantern Slide」与年代，无拍摄地点与人物信息。
 
 
-  玻璃幻灯正片（glass lantern slide）是 19 世纪末家庭与公共演讲的媒介：一盏幻灯机把玻璃片投上白墙，故事、风景与「异邦奇观」在黑暗中放大。猎象题材在 19 世纪的影像语境里多指向南亚与东南亚的殖民狩猎——王室与贵族的
-  sport hunting 常由随行的职业摄影师记录，再制成幻灯供人「看」；此帧作者不详、地点不详，恰是这类流通幻灯的常态：影像被大量复制，名字却湮没。
+  玻璃幻灯正片（glass lantern slide）是 19 世纪末家庭与公共演讲的媒介：一盏幻灯机把玻璃片投上白墙，故事、风景与「异邦奇观」在黑暗中放大。猎象题材在 19 世纪的影像语境里多指向南亚与东南亚的殖民狩猎——王室与贵族的 sport
+  hunting 常由随行的职业摄影师记录，再制成幻灯供人「看」；此帧作者不详、地点不详，恰是这类流通幻灯的常态：影像被大量复制，名字却湮没。
 
 
   看这张幻灯先找画面中的象与人的关系：围猎、驱赶还是近距离射击，动作决定场景性质；再看地形与植被——热带丛林或草原的暗示；最后找玻璃板的边缘：卡纸框与编号是幻灯作为商品的身份证，也是它流通史的痕迹。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Elephant Hunting, Antique Glass Lantern Slide, c. 1890》，作者或署名为Unsigned，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Elephant Hunting, Antique Glass Lantern Slide, c. 1890 (Unsigned, c. 1890) is a photographic print work from
+  transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Elephant Hunting, Antique Glass Lantern Slide, c. 1890 (Unsigned, 1890)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Elephant Hunting, Antique Glass Lanter](https://photo19c.chenhua.net/photos/1890s/auto-a9feae53-00dd05a9.jpg)
@@ -90,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 玻璃幻灯正片（glass lantern slide）是 19 世纪末家庭与公共演讲的媒介：一盏幻灯机把玻璃片投上白墙，故事、风景与「异邦奇观」在黑暗中放大。猎象题材在 19 世纪的影像语境里多指向南亚与东南亚的殖民狩猎——王室与贵族的 sport hunting 常由随行的职业摄影师记录，再制成幻灯供人「看」；此帧作者不详、地点不详，恰是这类流通幻灯的常态：影像被大量复制，名字却湮没。
 
 看这张幻灯先找画面中的象与人的关系：围猎、驱赶还是近距离射击，动作决定场景性质；再看地形与植被——热带丛林或草原的暗示；最后找玻璃板的边缘：卡纸框与编号是幻灯作为商品的身份证，也是它流通史的痕迹。
+
+## English
+
+Elephant Hunting, Antique Glass Lantern Slide, c. 1890 (Unsigned, c. 1890) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Elephant Hunting, Antique Glass Lantern Slide, c. 1890 (Unsigned, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

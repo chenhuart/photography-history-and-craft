@@ -39,12 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-09T11:46:11'
   raw_license: CC0
   credit: Société Industrielle de Photographie ou S.I.P., agence de photographe
-  description: 'Exposition universelle de 1900. La fête de l''horticulture, PH24638 | Auteur(s): Société Industrielle
-    de Photographie ou S.I.P., agence de photographe Autre titre: 98. EXPON 1900. LA FETE DE L''HORTICULTURE (Titre
-    inscrit (lettre)) Date de production: En 1900 Type(s) d''objet(s): Photographie, Arts graphiques Dénomination(s):
-    Vue stéréoscopique Matériaux et techniques: Tirage au gélatino-bromure d’argent Dimensions - Oeuvre: Hauteur
-    : 6.9 cm Largeur : 7.1 cm Dimensions - Montage d''origine: Hauteur : 8.9 cm Largeur : 17.7 cm Description: Série
-    de vues stéréoscopiques sur l''exposition universelle d'
+  description: 'Exposition universelle de 1900. La fête de l''horticulture, PH24638 | Auteur(s): Société Industrielle de Photographie
+    ou S.I.P., agence de photographe Autre titre: 98. EXPON 1900. LA FETE DE L''HORTICULTURE (Titre inscrit (lettre)) Date
+    de production: En 1900 Type(s) d''objet(s): Photographie, Arts graphiques Dénomination(s): Vue stéréoscopique Matériaux
+    et techniques: Tirage au gélatino-bromure d’argent Dimensions - Oeuvre: Hauteur : 6.9 cm Largeur : 7.1 cm Dimensions -
+    Montage d''origine: Hauteur : 8.9 cm Largeur : 17.7 cm Description: Série de vues stéréoscopiques sur l''exposition universelle
+    d'
   date_original: '1900'
   source_ref: File:Exposition universelle de 1900. La fête de l'horticulture, PH24638.jpg
   file_or_record: File:Exposition universelle de 1900. La fête de l'horticulture, PH24638.jpg
@@ -89,6 +89,16 @@ note: '一张 1900 年的立体照片：巴黎万国博览会期间的园艺节�
   看这张照片先对准双影：两幅略异的画面就是立体感的来源；再看园艺节的布置——花坛、植物与参观者，博览会园艺的展示逻辑就在画面里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Exposition universelle de 1900. La fête de l'horticulture, PH24638》，作者或署名为Société Industrielle
+  de Photographie，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Exposition universelle de 1900. La fête de l'horticulture, PH24638 (Société Industrielle de Photographie,
+  c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on
+  the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to
+  the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Exposition universelle de 1900. La fête de l'horticulture, PH24638 (Société
+  Industrielle de Photographie, 1900) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![Exposition universelle de 1900. La fêt](https://photo20c.chenhua.net/photos/1900s/auto-e9fa9529-03999115.jpg)
@@ -100,3 +110,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 S.I.P. 的这批立体照片经博物馆与档案馆保存，以 CC0 开放，可自由使用。
 
 看这张照片先对准双影：两幅略异的画面就是立体感的来源；再看园艺节的布置——花坛、植物与参观者，博览会园艺的展示逻辑就在画面里。
+
+## English
+
+Exposition universelle de 1900. La fête de l'horticulture, PH24638 (Société Industrielle de Photographie, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Exposition universelle de 1900. La fête de l'horticulture, PH24638 (Société Industrielle de Photographie, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

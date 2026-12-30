@@ -69,6 +69,13 @@ note: '一张联邦军将领安布罗斯·伯恩赛德的湿版火棉胶肖像�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 88100cd561ea82f1fa23c308b8c989bc5cb9616f37306a8a13e509794a2c27dc
+description_zh: 本页是一件收录于北美图像序列的摄影文献《Burnside 将军湿版肖像》，作者或署名为Mathew Benjamin Brady，年代著录为between 1860 and 1865 date QS:P,+1860-00。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Ambrose Burnside.jpg by Mathew Benjamin Brady (c. 1860) is a photography work in the regional visual tradition
+  tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space
+  and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为between 1860 and 1865 date QS:P,+1860-00，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Ambrose Burnside.jpg (Mathew Benjamin Brady, 1860) serves as a photography example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -77,3 +84,9 @@ image_sha256: 88100cd561ea82f1fa23c308b8c989bc5cb9616f37306a8a13e509794a2c27dc
 一张联邦军将领安布罗斯·伯恩赛德的湿版火棉胶肖像，摄于 1860 至 1865 年间：记录署名马修·布雷迪（Brady 工作室负责人），来源维基共享资源，公有领域。画面中伯恩赛德以标志性的阔鬓须与军装入镜——他的发型后来甚至得了一种以他命名的称呼；布雷迪工作室是内战时期美国最大的摄影机构，为大批将领留下了标准像。湿版火棉胶是 1850–1900 年代的主流工艺：从在玻璃版上浇涂火棉胶与银盐、入银槽感光，到曝光、显影，全程必须在版干涸前完成（约十分钟），所以叫「湿版」；战地摄影师甚至把暗房帐篷支在前线。玻璃干版是湿版的改进版，可预先制备保存，但早期干版仍沿用了湿版时代的影调与表面特征。
 
 这张肖像先看布光：单侧主光塑造面部的立体感——布雷迪工作室的标准肖像语法；再看影调层次——湿版负片的灰阶厚重而温润，是那个年代的质感签名。
+
+## English
+
+Ambrose Burnside.jpg by Mathew Benjamin Brady (c. 1860) is a photography work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the North America sequence, Ambrose Burnside.jpg (Mathew Benjamin Brady, 1860) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

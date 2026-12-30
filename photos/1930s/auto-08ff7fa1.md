@@ -82,6 +82,13 @@ note: '一张 1931–1932 年的东京街景照片：神田神保町的铃兰通
   看这张照片先看招牌与建筑风格——复兴年代的街景比战前更规整；一张街道照片里的城市，是经历过灾难后重新组织的城市。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Lily Bell Street in Kanda Jinbocho 1931》，作者或署名为作者不详（源站未著录），年代著录为1931。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Lily Bell Street in Kanda Jinbocho 1931 by the attributed maker (c. 1931) is a photographic print work in
+  the regional visual tradition tradition of East Asia. The image opens a selected themes theme: consider how the main subject
+  is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为东亚序列补充一件纪实照片样本，年代著录为1931，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the East Asia sequence, Lily Bell Street in Kanda Jinbocho 1931 (the attributed maker, 1931) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Lily Bell Street in Kanda Jinbocho 1931](https://photo20c.chenhua.net/photos/1930s/auto-08ff7fa1-27867bb2.jpg)
@@ -93,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1923 年关东大震灾后，神田神保町一带经历系统复兴；铃兰通り作为书街与咖啡馆聚集地，是知识分子消费空间。这张照片出自东京写真集成类出版物，图像与出版史共同构成城市档案。
 
 看这张照片先看招牌与建筑风格——复兴年代的街景比战前更规整；一张街道照片里的城市，是经历过灾难后重新组织的城市。
+
+## English
+
+Lily Bell Street in Kanda Jinbocho 1931 by the attributed maker (c. 1931) is a photographic print work in the regional visual tradition tradition of East Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the East Asia sequence, Lily Bell Street in Kanda Jinbocho 1931 (the attributed maker, 1931) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

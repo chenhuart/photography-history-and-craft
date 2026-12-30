@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-12-10T21:55:10'
   raw_license: CC BY-SA 4.0
   credit: Own work
-  description: Kazakh ethnic studio portrait. A woman wearing traditional Kazakh clothing drinks kumys from a leather
-    vessel (torsyk), symbolizing nomadic culture and heritage.
+  description: Kazakh ethnic studio portrait. A woman wearing traditional Kazakh clothing drinks kumys from a leather vessel
+    (torsyk), symbolizing nomadic culture and heritage.
   date_original: '2026-01-24 00:18:11'
   source_ref: File:Kazakh ethnic portrait studio 1.jpg
   file_or_record: File:Kazakh ethnic portrait studio 1.jpg
@@ -71,6 +71,13 @@ note: '一张 2026 年 1 月 24 日凌晨拍摄的影室肖像照片：影室里
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 5e13c1d00da4c32cf70a1461a5c260b8be995af0027f06447d10fc7f4a791a40
+description_zh: 本页是一件收录于中亚图像序列的彩色照片文献《哈萨克族影室肖像》，作者或署名为Aktanbay，年代著录为2026-01-24 00:18:11。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Kazakh ethnic portrait studio 1.jpg by Aktanbay (c. 2026) is a photographic print work in the regional visual
+  tradition tradition of Central Asia. The image opens a selected themes theme: consider how the main subject is framed, how
+  space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为中亚序列补充一件彩色照片样本，年代著录为2026-01-24 00:18:11，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Central Asia sequence, Kazakh ethnic portrait studio 1.jpg (Aktanbay, 2026) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -83,3 +90,9 @@ image_sha256: 5e13c1d00da4c32cf70a1461a5c260b8be995af0027f06447d10fc7f4a791a40
 看这张肖像先找基准：色卡灰阶与标准色块是参照——柔光箱下的肤色最接近肉眼所见；正确肤色是一个合理范围，不是一个值。
 
 影室背景纯净，柔光箱的光效让肤色呈现均匀过渡——影室肖像的标准配置下，肤色还原的基准讨论有了具体的画面载体。
+
+## English
+
+Kazakh ethnic portrait studio 1.jpg by Aktanbay (c. 2026) is a photographic print work in the regional visual tradition tradition of Central Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Central Asia sequence, Kazakh ethnic portrait studio 1.jpg (Aktanbay, 2026) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -37,11 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-09T07:24:11'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: 'Auckland members of Fourth New Zealand Contingent | Caption reads: "The Auckland rough riders for
-    the Fourth New Zealand Contingent in camp at Potters Paddock" Auckland members of the Fourth New Zealand Contingent
-    (along with the Third Division known as the Rough Riders ) in camp in Auckland before deployment to South Africa
-    in the Second Boer War. | Sir George Grey Special Collections, Auckland Libraries, AWNS-19000223-9-1 Originally
-    from the Auckland Weekly News 23 February 1900 http://www.aucklandcity.govt.nz/dbtw-wpd/exec/dbtwpub.dll?BU=http%3A%2F%2Fwww.aucklandcity.govt.nz%2Fdbtw-wpd%2FHe'
+  description: 'Auckland members of Fourth New Zealand Contingent | Caption reads: "The Auckland rough riders for the Fourth
+    New Zealand Contingent in camp at Potters Paddock" Auckland members of the Fourth New Zealand Contingent (along with the
+    Third Division known as the Rough Riders ) in camp in Auckland before deployment to South Africa in the Second Boer War.
+    | Sir George Grey Special Collections, Auckland Libraries, AWNS-19000223-9-1 Originally from the Auckland Weekly News
+    23 February 1900 http://www.aucklandcity.govt.nz/dbtw-wpd/exec/dbtwpub.dll?BU=http%3A%2F%2Fwww.aucklandcity.govt.nz%2Fdbtw-wpd%2FHe'
   date_original: '1900'
   source_ref: File:Auckland members of Fourth New Zealand Contingent.jpg
   file_or_record: File:Auckland members of Fourth New Zealand Contingent.jpg
@@ -80,6 +80,13 @@ note: '一张 1900 年的纪实照片：奥克兰的第四新西兰 contingent �
   布尔战争（1899–1902）期间，新西兰等殖民地自发组织 contingent 赴南非助战，这类影像多随军或就地拍摄。这张照片的价值在于记录出发前的营地状态：驻营、集结与整装，是战争影像链条里常被忽略的一段。这类营地影像多由随军记者或本地摄影师拍摄，记录的是普通人面对战争时的集体时刻。看这张照片先数人数与马匹的分布——营地的组织程度往往就体现在这些细节里；再对照图注提到的营地名，确认拍摄地点与部队序列。战争影像的价值恰在它的非英雄时刻：没有冲锋与硝烟，只有一群普通人在营地里的等待与整装。这类照片在维基共享资源上多经图书馆与档案馆馆藏数字化而来，公有领域意味着可以随意引用、翻印与再编辑。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《Auckland members of Fourth New Zealand》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1900 by the attributed maker, Auckland members of Fourth New Zealand belongs to the visual
+  tradition of Oceania and is rendered in photographic print. It can be read as a selected themes image within regional visual
+  tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为大洋洲序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Oceania sequence, Auckland members of Fourth New Zealand (the attributed maker, 1900) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Auckland members of Fourth New Zealand](https://photo20c.chenhua.net/photos/1900s/auto-9f21e83e-9dd96490.jpg)
@@ -87,3 +94,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张 1900 年的纪实照片：奥克兰的第四新西兰 contingent 队员在营地里。源站著录保留了图注原文——「波特斯帕多克营地中的第四新西兰 contingent 奥克兰 rough riders」，画面记录的是这批志愿人员在开赴南非之前的驻营情形：他们所属的第四新西兰 contingent 与被称为 rough riders 的第三师，在奥克兰本地集结，随后参加第二次布尔战争。记录署名作者不详，来源维基共享资源，公有领域。
 
 布尔战争（1899–1902）期间，新西兰等殖民地自发组织 contingent 赴南非助战，这类影像多随军或就地拍摄。这张照片的价值在于记录出发前的营地状态：驻营、集结与整装，是战争影像链条里常被忽略的一段。这类营地影像多由随军记者或本地摄影师拍摄，记录的是普通人面对战争时的集体时刻。看这张照片先数人数与马匹的分布——营地的组织程度往往就体现在这些细节里；再对照图注提到的营地名，确认拍摄地点与部队序列。战争影像的价值恰在它的非英雄时刻：没有冲锋与硝烟，只有一群普通人在营地里的等待与整装。这类照片在维基共享资源上多经图书馆与档案馆馆藏数字化而来，公有领域意味着可以随意引用、翻印与再编辑。
+
+## English
+
+Created around 1900 by the attributed maker, Auckland members of Fourth New Zealand belongs to the visual tradition of Oceania and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Oceania sequence, Auckland members of Fourth New Zealand (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

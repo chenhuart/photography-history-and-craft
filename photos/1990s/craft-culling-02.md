@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-11T21:40:14'
   raw_license: CC BY-SA 4.0
   credit: Own work
-  description: Contact sheet from black & white film. Photos from my 1993 Central Europe trip taken on cheap Eastern
-    Block film. Views of Milan.
+  description: Contact sheet from black & white film. Photos from my 1993 Central Europe trip taken on cheap Eastern Block
+    film. Views of Milan.
   date_original: '1993'
   source_ref: File:Contact Sheet Autumn 1993 - Milan.jpg
   file_or_record: File:Contact Sheet Autumn 1993 - Milan.jpg
@@ -67,6 +67,13 @@ note: '一张 1993 年秋季米兰的接触印相照片：记录由 Infrogmation
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 2e820e84458970e3c09526bb9299cbd857ebb2e765de4eb2367ce365b7077ae4
+description_zh: 本页是一件收录于欧洲图像序列的摄影文献《米兰秋天接触印相》，作者或署名为Infrogmation，年代著录为1993。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Contact Sheet Autumn 1993 - Milan.jpg by Infrogmation (c. 1993) is a photography work in the regional visual
+  tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space
+  and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件摄影样本，年代著录为1993，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Contact Sheet Autumn 1993 - Milan.jpg (Infrogmation, 1993) serves as a photography example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -75,3 +82,9 @@ image_sha256: 2e820e84458970e3c09526bb9299cbd857ebb2e765de4eb2367ce365b7077ae4
 一张 1993 年秋季米兰的接触印相照片：记录由 Infrogmation 上传，来源维基共享资源，授权 CC BY-SA 4.0。画面呈现黑白小样的网格——1993 年中欧旅行时用廉价东欧胶片拍下的米兰街景，胶片颗粒粗、反差怪，但照样能选出好照片；黑白小样里挑出能放大的帧，烂胶片照样能出好照片——选片的眼光比胶片的品质更重要，器材的缺陷挡不住会选片的人。选片是摄影工作流里最被低估的环节：从几百帧里挑出能放大的十帧，靠的是接触印相的网格比较与果断放弃；烂胶片也值得印一版小样——废片里的构图教训比好片里的经验更直接；旅行的意义在「拍过」，选片的意义在「留下」。
 
 这张样张先练网格扫视：整版一眼扫过，先被抓住的那帧就是候选；再看颗粒——廉价胶片的粗糙感如何变成另一种质感。
+
+## English
+
+Contact Sheet Autumn 1993 - Milan.jpg by Infrogmation (c. 1993) is a photography work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, Contact Sheet Autumn 1993 - Milan.jpg (Infrogmation, 1993) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

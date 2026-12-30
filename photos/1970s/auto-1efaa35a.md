@@ -32,15 +32,14 @@ commercial_ok: true
 usage_code: U1
 fetched_at: '2026-11-08T22:15:57'
 upstream: commons
-classification: heuristic，postprocess 已按航天题材校正；region 由 regionfix v1.0 按整词词库校正；provenance v1.0 补齐 rights；reclass
-  v1.0 重判
+classification: heuristic，postprocess 已按航天题材校正；region 由 regionfix v1.0 按整词词库校正；provenance v1.0 补齐 rights；reclass v1.0 重判
 license_snapshot:
   fetched_at: '2026-11-08T22:15:57'
   raw_license: Public domain
   credit: NASA Ames Research Center
-  description: 'Photograph by Skylab 2 Solar eruption (flare) (ARC-1973-AC79-7110) | Photograph by Skylab 2 Solar
-    eruption (flare) | This image or video was catalogued by Ames Research Center of the United States National
-    Aeronautics and Space Administration (NASA) under Photo ID: ARC-1973-AC79-7110 . | Taken on 10 June 1973'
+  description: 'Photograph by Skylab 2 Solar eruption (flare) (ARC-1973-AC79-7110) | Photograph by Skylab 2 Solar eruption
+    (flare) | This image or video was catalogued by Ames Research Center of the United States National Aeronautics and Space
+    Administration (NASA) under Photo ID: ARC-1973-AC79-7110 . | Taken on 10 June 1973'
   date_original: '1973'
   source_ref: File:Photograph by Skylab 2 Solar eruption (flare) (ARC-1973-AC79-7110).jpg
   file_or_record: File:Photograph by Skylab 2 Solar eruption (flare) (ARC-1973-AC79-7110).jpg
@@ -73,8 +72,7 @@ image_original_sha256: 408a2103122220d51d9770e69240228d96c445c6faaf1a22fda223ea7
 image_processing: long-edge-1600-q82
 title_original: 'Photograph by Skylab 2 Solar eruption '
 title_note: 按源站描述补全题名
-note: '一帧 1973 年 6 月的航天影像：天空实验室 2 号乘组拍摄的太阳耀斑（flare），拍摄日源站著录为 1973 年 6 月 10 日，编号 ARC-1973-AC79-7110，由艾姆斯研究中心编目，NASA
-  作品，公有领域。
+note: '一帧 1973 年 6 月的航天影像：天空实验室 2 号乘组拍摄的太阳耀斑（flare），拍摄日源站著录为 1973 年 6 月 10 日，编号 ARC-1973-AC79-7110，由艾姆斯研究中心编目，NASA 作品，公有领域。
 
   耀斑是太阳磁场能量的一次突然释放，能向行星际空间抛射辐射与高能粒子；对近地轨道上的宇航员来说，耀斑不是风景而是风险——轨道上的防护屏蔽有限，太阳活动剧烈时需要回到舱内躲避。在轨拍摄耀斑，既是科学记录，也是「住在太空里」的日常：天气不在地面，在天上。
 
@@ -83,6 +81,15 @@ note: '一帧 1973 年 6 月的航天影像：天空实验室 2 号乘组拍摄�
   补充：画面中太阳表面亮核醒目，延伸结构呈丝状向外展开；帧出自艾姆斯研究中心编目影像，编号见记录字段，是乘组在轨记录。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Photograph by Skylab 2 Solar eruption (flare) (ARC-1973-AC79-7110)》，作者或署名为NASA，年代著录为1973。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Photograph by Skylab 2 Solar eruption (flare) (ARC-1973-AC79-7110) (NASA, c. 1973) is a photographic print
+  work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look
+  first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
+  and collection details.
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1973，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Photograph by Skylab 2 Solar eruption (flare) (ARC-1973-AC79-7110) (NASA,
+  1973) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Photograph by Skylab 2 Solar eruption (flare) (ARC-1973-AC79-7110)](https://photo20c.chenhua.net/photos/1970s/auto-1efaa35a-408a2103.jpg)
@@ -93,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧影像先找亮核与延伸结构：太阳大事件在照片里是明暗的分布，读懂它等于读懂空间天气。
 补充：画面中太阳表面亮核醒目，延伸结构呈丝状向外展开；帧出自艾姆斯研究中心编目影像，编号见记录字段，是乘组在轨记录。
+
+## English
+
+Photograph by Skylab 2 Solar eruption (flare) (ARC-1973-AC79-7110) (NASA, c. 1973) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Photograph by Skylab 2 Solar eruption (flare) (ARC-1973-AC79-7110) (NASA, 1973) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -67,6 +67,13 @@ note: '一张 2019 年 8 月 23 日由 Arriero Moran 拍摄的哥伦比亚骡夫
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 3cda2971934df85e5a0976c363a067ca28630f1d5f98060734dc18bf37ecb245
+description_zh: 本页是一件收录于北美图像序列的彩色照片文献《骡夫莫兰》，作者或署名为Arriero Moran，年代著录为2019-08-23。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Felipe Moran (Arriero Moran).jpg (Arriero Moran, c. 2019) is a photographic print work from North America,
+  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
+  picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为北美序列补充一件彩色照片样本，年代著录为2019-08-23，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Felipe Moran (Arriero Moran).jpg (Arriero Moran, 2019) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -75,3 +82,9 @@ image_sha256: 3cda2971934df85e5a0976c363a067ca28630f1d5f98060734dc18bf37ecb245
 一张 2019 年 8 月 23 日由 Arriero Moran 拍摄的哥伦比亚骡夫费利佩·莫兰照片：记录来源维基共享资源，授权 CC BY-SA 4.0。画面呈现哥伦比亚的骡夫费利佩·莫兰：一张纪实肖像背后是一条赶骡路——纪实序列里的人，各有来处；「Arriero」就是西班牙语「赶骡人」：莫兰的日常工作是赶骡队运输货物，肖像里的绳索、骡具与衣着都是职业的证据，一个人的职业史写在他的装备上。纪实序列练习：一张纪实肖像背后是一条赶骡路，一场婚礼有仪式、人群与细节各一个层次；纪实不是单张，是序列——人物各有来处，场景各有节奏；单张照片是「点」，序列才是「线」。
 
 纪实序列先看人物来处：骡夫背后是赶骡路，婚礼背后是仪式流程——单张照片是点，序列才是线；再看莫兰的神态——职业尊严在眼神里。纪实肖像的「来处」也存在于照片之外：莫兰的赶骡路、他的工具与他的日常，构成了这张肖像的完整语境。
+
+## English
+
+Felipe Moran (Arriero Moran).jpg (Arriero Moran, c. 2019) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the North America sequence, Felipe Moran (Arriero Moran).jpg (Arriero Moran, 2019) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

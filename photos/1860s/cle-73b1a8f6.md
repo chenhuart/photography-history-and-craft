@@ -77,6 +77,13 @@ note: '一帧摄于 1869 年的印度风景照片：《有树与三人的风景�
   看这张照片先找树的体量与人的比例：一棵树如何成为画面的锚；再看人物的姿态与朝向——他们是在劳作、歇息还是路过，姿态里藏着 1869 年印度的日常。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Landscape with Tree and Three Men, India》，作者或署名为John Edward Saché，年代著录为1869。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Landscape with Tree and Three Men, India (John Edward Saché, c. 1869) is a photographic print work from South
+  Asia, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the
+  picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1869，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Landscape with Tree and Three Men, India (John Edward Saché, 1869) serves as a photographic
+  print example of landscape imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Landscape with Tree and Three Men, India](https://photo19c.chenhua.net/photos/1860s/cle-73b1a8f6-565b21e6.jpg)
@@ -88,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代末的印度摄影，风景与人物往往难分彼此：树是遮荫与地标的双重存在，三个人物的出现让风景有了生活的尺度。CC0 意味着这张照片可自由下载与再利用。
 
 看这张照片先找树的体量与人的比例：一棵树如何成为画面的锚；再看人物的姿态与朝向——他们是在劳作、歇息还是路过，姿态里藏着 1869 年印度的日常。
+
+## English
+
+Landscape with Tree and Three Men, India (John Edward Saché, c. 1869) is a photographic print work from South Asia, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the South Asia sequence, Landscape with Tree and Three Men, India (John Edward Saché, 1869) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

@@ -69,6 +69,15 @@ note: '一张法国摄影师艾蒂安·卡尔雅约 1862 年拍摄的夏尔·波
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 1d5e46b7310cd1983ee901c121494548114f3110289c07e58054843658b02948
+description_zh: 本页是一件收录于欧洲图像序列的印刷品文献《波德莱尔 woodburytype 肖像》，作者或署名为Étienne Carjat，年代著录为circa 1862 date QS:P571,+1862-00-00T00:0。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Étienne Carjat, Portrait of Charles Baudelaire, circa 1862.jpg (Étienne Carjat, c. 1862) is a photographic
+  print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为欧洲序列补充一件印刷品样本，年代著录为circa 1862 date QS:P571,+1862-00-00T00:0，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Étienne Carjat, Portrait of Charles Baudelaire, circa 1862.jpg (Étienne Carjat, 1862)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![波德莱尔 woodburytype 肖像](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/%C3%89tienne_Carjat%2C_Portrait_of_Charles_Baudelaire%2C_circa_1862.jpg/1920px-%C3%89tienne_Carjat%2C_Portrait_of_Charles_Baudelaire%2C_circa_1862.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
@@ -76,3 +85,9 @@ image_sha256: 1d5e46b7310cd1983ee901c121494548114f3110289c07e58054843658b02948
 一张法国摄影师艾蒂安·卡尔雅约 1862 年拍摄的夏尔·波德莱尔肖像（woodburytype 版）：记录来源维基共享资源，公有领域。画面中波德莱尔侧身而坐、目光斜出，神情阴郁而敏锐——这张脸后来成为《恶之花》诗人的标准形象，是摄影史上最著名的文人肖像之一；卡尔雅是 19 世纪巴黎文坛的「造像师」，为他同时代的诗人与画家拍了大量肖像，摄影第一次成了文学圈的公共记忆机器。woodburytype（伍德伯里型）是 1860–1870 年代质量最高的照相制版印相工艺：以明胶浮雕版转印油墨，影调连续、没有网点，能忠实还原底片的每一级灰阶——用它印诗人肖像，等于用当时最精细的语言为文学留影。
 
 这张肖像先看光影分配：深色背景吞掉肩部以下，面孔与手是仅有的亮部——木刻版工艺的连续影调让这种明暗过渡毫无阶梯感；再看眼神——卡尔雅最擅长抓住文人身上的对峙感。
+
+## English
+
+Étienne Carjat, Portrait of Charles Baudelaire, circa 1862.jpg (Étienne Carjat, c. 1862) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Étienne Carjat, Portrait of Charles Baudelaire, circa 1862.jpg (Étienne Carjat, 1862) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

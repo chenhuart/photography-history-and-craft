@@ -74,6 +74,13 @@ note: '一张约 1853 年的照片：无题，馆藏题名「枫丹白露场景�
   看这张照片先找树与光：枫丹白露的看点是光穿过林木的方式——如果摄影师想拍「如画」的森林，他的构图一定借了绘画的力。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Untitled (Scene of Fontainebleau)》，作者或署名为André Giroux，年代著录为c. 1853。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Untitled (Scene of Fontainebleau) by André Giroux (c. 1853) is a photographic print work in the regional
+  visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed,
+  how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为c. 1853，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Untitled (Scene of Fontainebleau) (André Giroux, 1853) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Untitled (Scene of Fontainebleau)](https://photo19c.chenhua.net/photos/1850s/cle-c9473bec-37dfb412.jpg)
@@ -83,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 枫丹白露是法国王室森林与宫殿所在地，19 世纪中叶已是艺术家与巴黎市民的后花园：巴比松画派就在森林边缘作画，摄影与绘画共享同一片「现代风景」。吉鲁的摄影生涯横跨摄影术最初二十年——从达盖尔到湿版，他是法国最早一批职业摄影师之一。无题说明这张照片在当年可能是样片或未流通的习作，存档价值反而在「场景」本身：一片被反复观看的土地，第一次被机械复制。
 
 看这张照片先找树与光：枫丹白露的看点是光穿过林木的方式——如果摄影师想拍「如画」的森林，他的构图一定借了绘画的力。
+
+## English
+
+Untitled (Scene of Fontainebleau) by André Giroux (c. 1853) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, Untitled (Scene of Fontainebleau) (André Giroux, 1853) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

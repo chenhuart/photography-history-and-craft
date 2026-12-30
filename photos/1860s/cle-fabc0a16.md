@@ -66,17 +66,26 @@ image_original_sha256: 05d0dc243f067aa42f5ae2810598f92744c3289a668b86a6721593341
 image_processing: long-edge-1600-q82
 title_original: 'The City of Benares, on the Ganges, View of the Great Mosque of A (?) '
 title_note: 去除题名尾随空格
-note: '一张 1863 至 1870 年间拍摄的南亚纪实照片：恒河边的贝拿勒斯（Benares）城景，画面中有大清真寺的远景。记录署名英国摄影家 Samuel Bourne（1834–1912），现藏克利夫兰艺术博物馆（编号
-  2024.5.46），以 CC0 开放。
+note: '一张 1863 至 1870 年间拍摄的南亚纪实照片：恒河边的贝拿勒斯（Benares）城景，画面中有大清真寺的远景。记录署名英国摄影家 Samuel Bourne（1834–1912），现藏克利夫兰艺术博物馆（编号 2024.5.46），以
+  CC0 开放。
 
 
-  源站著录只给出题名，画面细节待核，题名中的问号也提示建筑身份存疑。贝拿勒斯是恒河边最古老的宗教城市，1860 年代的照片多从河坛或屋顶取景：城市的天际线由庙宇、清真寺与民居混合构成，恒河是画面的前景或背景。Bourne
-  这批印度城市影像记录了殖民时期南亚城市的表象——河、城、信仰空间同框，是那个年代「东方城市」照片的标准构图。
+  源站著录只给出题名，画面细节待核，题名中的问号也提示建筑身份存疑。贝拿勒斯是恒河边最古老的宗教城市，1860 年代的照片多从河坛或屋顶取景：城市的天际线由庙宇、清真寺与民居混合构成，恒河是画面的前景或背景。Bourne 这批印度城市影像记录了殖民时期南亚城市的表象——河、城、信仰空间同框，是那个年代「东方城市」照片的标准构图。
 
 
   看这张照片先找建筑群的层次：清真寺的穹顶与宣礼塔在画面里的位置；再看河坛与水面——城市与河的关系，是读贝拿勒斯的第一把钥匙。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《The City of Benares, on the Ganges, View of the Great Mosque of A (?)》，作者或署名为Samuel
+  Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1863 by Samuel Bourne, The City of Benares, on the Ganges, View of the Great Mosque of A (?)
+  belongs to the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected themes
+  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
+  and rights.'
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, The City of Benares, on the Ganges, View of the Great Mosque of A (?) (Samuel Bourne,
+  1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![The City of Benares, on the Ganges, View of the Great Mosque of A (?)](https://photo19c.chenhua.net/photos/1860s/cle-fabc0a16-05d0dc24.jpg)
@@ -86,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录只给出题名，画面细节待核，题名中的问号也提示建筑身份存疑。贝拿勒斯是恒河边最古老的宗教城市，1860 年代的照片多从河坛或屋顶取景：城市的天际线由庙宇、清真寺与民居混合构成，恒河是画面的前景或背景。Bourne 这批印度城市影像记录了殖民时期南亚城市的表象——河、城、信仰空间同框，是那个年代「东方城市」照片的标准构图。
 
 看这张照片先找建筑群的层次：清真寺的穹顶与宣礼塔在画面里的位置；再看河坛与水面——城市与河的关系，是读贝拿勒斯的第一把钥匙。
+
+## English
+
+Created around 1863 by Samuel Bourne, The City of Benares, on the Ganges, View of the Great Mosque of A (?) belongs to the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the South Asia sequence, The City of Benares, on the Ganges, View of the Great Mosque of A (?) (Samuel Bourne, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

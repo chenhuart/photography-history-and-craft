@@ -70,6 +70,14 @@ note: '一张 2025 年 8 月 24 日傍晚拍摄的照片：诺德奈海滨步道
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 84921614a5a48030934ec33dcdd39d9377afd4555f96ff83752ad5b2a3b1654c
+description_zh: 本页是一件收录于欧洲图像序列的摄影文献《夜航道的黑白灯带》，作者或署名为Dietmar Rabich，年代著录为Taken on 24 August 2025, 19:23。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Norderney, Promenade, Wegbeleuchtung -- 2025 -- 9013 (bw).jpg (Dietmar Rabich, c. 2025) is a photography work
+  from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件摄影样本，年代著录为Taken on 24 August 2025, 19:23，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Norderney, Promenade, Wegbeleuchtung -- 2025 -- 9013 (bw).jpg (Dietmar Rabich, 2025)
+  serves as a photography example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 
@@ -82,3 +90,9 @@ image_sha256: 84921614a5a48030934ec33dcdd39d9377afd4555f96ff83752ad5b2a3b1654c
 灯带提亮、暗部压深，黑白把层次让给影调——加减光的权力在这张夜景里用得最明显；灯带与暗部的分界是否自然，是成败关键。
 
 看这张夜景先找灯带与暗部的分界：灯的层次是否完整、暗部是否死黑——黑白夜景的成败，全在灰阶的分层上；灯带提亮、暗部压深，加减光的权力在这张夜景里用得最明显。
+
+## English
+
+Norderney, Promenade, Wegbeleuchtung -- 2025 -- 9013 (bw).jpg (Dietmar Rabich, c. 2025) is a photography work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Norderney, Promenade, Wegbeleuchtung -- 2025 -- 9013 (bw).jpg (Dietmar Rabich, 2025) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

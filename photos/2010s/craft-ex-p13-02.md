@@ -71,6 +71,14 @@ note: '一张 2013 年 12 月 8 日拍摄的蛾翅鳞片微距照片，Maximilia
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 31c9434b25eececcaf662d75af2c3e19c31c6739ad8629a9b98e697077a80f2e
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《蛾鳞微距》，作者或署名为Maximilian Schönherr，年代著录为2013-12-08。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2013 by Maximilian Schönherr, Scales of a moth - Macro photography.jpg belongs to the visual
+  tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within
+  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2013-12-08，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Scales of a moth - Macro photography.jpg (Maximilian Schönherr, 2013)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 
@@ -85,3 +93,9 @@ image_sha256: 31c9434b25eececcaf662d75af2c3e19c31c6739ad8629a9b98e697077a80f2e
 看这张照片先找鳞片的排列方向与重叠次序，再找焦平面落在哪一排——能数清每一片瓦的边缘，才算通过了微距的锐度考题。
 
 微距摄影的锐度以瓦片边缘可数为标准——这是检验镜头与对焦耐心的双重考题，也是器材之外最诚实的练习。
+
+## English
+
+Created around 2013 by Maximilian Schönherr, Scales of a moth - Macro photography.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Scales of a moth - Macro photography.jpg (Maximilian Schönherr, 2013) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

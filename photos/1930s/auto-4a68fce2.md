@@ -37,11 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-08T21:58:09'
   raw_license: Public domain
   credit: Associated Press
-  description: Some of the Hindenburg crew after the disaster 1937 | Some of the surviving Hindenburg officers and
-    crew gathered at Lakehurst Air Station three days after the disaster. Some of the men are wearing US Marine
-    uniforms because their belongings were destroyed in the fire; many had to shed their burning clothing when they
-    escaped from the airship. Unfortunately, the news story did not identify everyone shown in the photo; those
-    who were identified are marked with notations. | eBay front back | Taken on 9 May 1937
+  description: Some of the Hindenburg crew after the disaster 1937 | Some of the surviving Hindenburg officers and crew gathered
+    at Lakehurst Air Station three days after the disaster. Some of the men are wearing US Marine uniforms because their belongings
+    were destroyed in the fire; many had to shed their burning clothing when they escaped from the airship. Unfortunately,
+    the news story did not identify everyone shown in the photo; those who were identified are marked with notations. | eBay
+    front back | Taken on 9 May 1937
   date_original: '1937'
   source_ref: File:Some of the Hindenburg crew after the disaster 1937.jpg
   file_or_record: File:Some of the Hindenburg crew after the disaster 1937.jpg
@@ -86,6 +86,14 @@ note: '一张 1937 年的新闻照片：兴登堡号部分船员在灾难后聚�
   看这张照片先找船员制服的混杂——海军陆战队制服与原服装的并置，是逃生的物证；一张照片里的服装史，比文字更诚实。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Some of the Hindenburg crew after the disaster 1937》，作者或署名为Associated Press，年代著录为1937。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1937 and attributed to Associated Press, Some of the Hindenburg crew after the disaster 1937
+  uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part
+  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1937，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Some of the Hindenburg crew after the disaster 1937 (Associated Press,
+  1937) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Some of the Hindenburg crew after the disaster 1937](https://photo20c.chenhua.net/photos/1930s/auto-4a68fce2-c9aa68f8.jpg)
@@ -97,3 +105,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 兴登堡号灾难发生于 1937 年 5 月 6 日；三天后的船员集合照是灾难叙事的收尾章节：飞艇消失，人留下；美联社的系列照片因此构成从灾难到善后的完整档案。
 
 看这张照片先找船员制服的混杂——海军陆战队制服与原服装的并置，是逃生的物证；一张照片里的服装史，比文字更诚实。
+
+## English
+
+Dated around 1937 and attributed to Associated Press, Some of the Hindenburg crew after the disaster 1937 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Some of the Hindenburg crew after the disaster 1937 (Associated Press, 1937) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

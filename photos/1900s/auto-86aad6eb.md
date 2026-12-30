@@ -39,10 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T07:23:30'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: 'Rio de Janeiro city - Commercial Distric. LOC 2012593123 | Oriented with north toward the bottom
-    right. Imperfect: Mounted on cloth backing, handwritten information and title on verso obscured by cloth backing.
-    Includes indexed reference table to buildings. Available also through the Library of Congress Web site as a
-    raster image. | https://www.loc.gov/item/2012593123/ | 1900'
+  description: 'Rio de Janeiro city - Commercial Distric. LOC 2012593123 | Oriented with north toward the bottom right. Imperfect:
+    Mounted on cloth backing, handwritten information and title on verso obscured by cloth backing. Includes indexed reference
+    table to buildings. Available also through the Library of Congress Web site as a raster image. | https://www.loc.gov/item/2012593123/
+    | 1900'
   date_original: '1900'
   source_ref: File:Rio de Janeiro city - Commercial Distric. LOC 2012593123.jpg
   file_or_record: File:Rio de Janeiro city - Commercial Distric. LOC 2012593123.jpg
@@ -85,6 +85,14 @@ note: '一张 1900 年的里约热内卢商业区地图（Rio de Janeiro city - 
   看这张图先找索引表与图上编号的对应关系，再对照相邻的城市全图——同一座城，一张看轮廓，一张看生意。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Rio de Janeiro city - Commercial Distric.》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1900 by the attributed maker, Rio de Janeiro city - Commercial Distric. belongs to the visual
+  tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within
+  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Rio de Janeiro city - Commercial Distric. (the attributed maker, 1900)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Rio de Janeiro city - Commercial Distr](https://photo20c.chenhua.net/photos/1900s/auto-86aad6eb-6e22334b.jpg)
@@ -96,3 +104,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 作者不详但形制与年代清晰，布面裱褙说明它曾用于展示或长期查阅。公有领域意味着可自由研究。
 
 看这张图先找索引表与图上编号的对应关系，再对照相邻的城市全图——同一座城，一张看轮廓，一张看生意。
+
+## English
+
+Created around 1900 by the attributed maker, Rio de Janeiro city - Commercial Distric. belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Rio de Janeiro city - Commercial Distric. (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

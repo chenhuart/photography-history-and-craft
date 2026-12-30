@@ -39,12 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-08T22:24:29'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: 'Young olive orchard, San Fernando Valley, ca.1900 (CHS-2030) | Young olive orchard, northeastern
-    San Fernando Valley, ca.1900 View looking up the aisle between two rows of trees in a young Olive orchard (
-    Olea europaea ) — in the northeastern San Fernando Valley (rural Los Angeles), ca.1900. Call number : CHS-2030
-    Filename : CHS-2030 Coverage date : 1895/1905 Part of collection : California Historical Society Collection,
-    1860-1960 Format : glass plate negatives Type : images Part of subcollection : Title Insurance and Trust, and
-    C.C. Pierce Photography Collection, 1860-1960 Repository name : U'
+  description: 'Young olive orchard, San Fernando Valley, ca.1900 (CHS-2030) | Young olive orchard, northeastern San Fernando
+    Valley, ca.1900 View looking up the aisle between two rows of trees in a young Olive orchard ( Olea europaea ) — in the
+    northeastern San Fernando Valley (rural Los Angeles), ca.1900. Call number : CHS-2030 Filename : CHS-2030 Coverage date
+    : 1895/1905 Part of collection : California Historical Society Collection, 1860-1960 Format : glass plate negatives Type
+    : images Part of subcollection : Title Insurance and Trust, and C.C. Pierce Photography Collection, 1860-1960 Repository
+    name : U'
   date_original: '1895'
   source_ref: File:Young olive orchard, San Fernando Valley, ca.1900 (CHS-2030).jpg
   file_or_record: File:Young olive orchard, San Fernando Valley, ca.1900 (CHS-2030).jpg
@@ -85,6 +85,15 @@ note: '一张约 1895 至 1905 年的照片：圣费尔南多谷（San Fernando 
   看这张照片先找树行的间距与树干粗细：幼龄树的行列是规划种植的证据；再看地面的覆盖物与灌溉痕迹——橄榄园靠天吃饭还是人工浇水，从地表就能读出；最后找远山，那是谷地的边界。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Young olive orchard, San Fernando Valley, ca.1900 (CHS-2030)》，作者或署名为作者不详（源站未著录），年代著录为1895。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1895 by the attributed maker, Young olive orchard, San Fernando Valley, ca.1900 (CHS-2030)
+  belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a landscape
+  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
+  and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1895，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Young olive orchard, San Fernando Valley, ca.1900 (CHS-2030) (the attributed
+  maker, 1895) serves as a photographic print example of landscape imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Young olive orchard, San Fernando Vall](https://photo19c.chenhua.net/photos/1890s/auto-5aabd50c-c727e8df.jpg)
@@ -94,3 +103,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 19 世纪末的加州农业资本化浪潮把橄榄从引入试验变成产业：橄榄与葡萄、柑橘同属「地中海作物三件套」，圣费尔南多谷的冲积土与地中海气候让它们成活。照片记录的是幼年果园——树冠未合拢、行间空旷，正是新建果园的「婴儿期」；通道仰视的机位让两行树形成透视线，等于给果园拍了一张成长档案。它与同系列的葡萄园照片（CHS-2041）互为姊妹，合观即加州农业的图像目录。
 
 看这张照片先找树行的间距与树干粗细：幼龄树的行列是规划种植的证据；再看地面的覆盖物与灌溉痕迹——橄榄园靠天吃饭还是人工浇水，从地表就能读出；最后找远山，那是谷地的边界。
+
+## English
+
+Created around 1895 by the attributed maker, Young olive orchard, San Fernando Valley, ca.1900 (CHS-2030) belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a landscape image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Young olive orchard, San Fernando Valley, ca.1900 (CHS-2030) (the attributed maker, 1895) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

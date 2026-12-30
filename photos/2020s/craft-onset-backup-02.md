@@ -69,6 +69,14 @@ note: '一张 2022 年 3 月 26 日拍摄的照片：创见 256GB CFexpress Type
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 42cf4115a9c1908c4931e2e30dbf65e0d153c24e6b0bef0ae7f781706026f88c
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《CFexpress 存储卡》，作者或署名为D-Kuru，年代著录为Taken on 26 March 2022。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 2022 and attributed to D-Kuru, Transcend Information CFexpress card-top PNr°0910.jpg uses photographic
+  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为Taken on 26 March 2022，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Transcend Information CFexpress card-top PNr°0910.jpg (D-Kuru, 2022)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 
@@ -81,3 +89,9 @@ image_sha256: 42cf4115a9c1908c4931e2e30dbf65e0d153c24e6b0bef0ae7f781706026f88c
 看这张卡先认规格：CFexpress Type B 的金色触点与 256GB 容量——高速与大容量是现场同录的底气，备份纪律不因卡快而变；256GB 的容量让「整场拍摄双份存」成为可能——速度解决连拍，容量解决备份，现场同录的底气就是这两样。
 
 卡身标识与金色触点在画面里清晰可辨——Type B 的规格特征被直接记录，高速与大容量这两个关键词有了实物对应。
+
+## English
+
+Dated around 2022 and attributed to D-Kuru, Transcend Information CFexpress card-top PNr°0910.jpg uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Transcend Information CFexpress card-top PNr°0910.jpg (D-Kuru, 2022) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

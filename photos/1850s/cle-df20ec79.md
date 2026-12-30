@@ -74,6 +74,13 @@ note: '一张 1855 年的照片：题名「斯旺西港，威尔士」（Harbour
   Rosling 的存世作品不多，这张港口记录因此更显难得。看这张照片先找水面上的桅杆与岸上的建筑：港口的纵深如何被镜头组织——斯旺西的「工业感」在 1855 年还含蓄，但镜头已经在为它作证。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Harbour, Swansea, Wales》，作者或署名为Alfred Rosling，年代著录为1855。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Harbour, Swansea, Wales by Alfred Rosling (c. 1855) is a photographic print work in the regional visual tradition
+  tradition of Europe. The image opens a landscape theme: consider how the main subject is framed, how space and colour are
+  organised, and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1855，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Harbour, Swansea, Wales (Alfred Rosling, 1855) serves as a photographic print example
+  of landscape imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Harbour, Swansea, Wales](https://photo19c.chenhua.net/photos/1850s/cle-df20ec79-67f678f7.jpg)
@@ -83,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 斯旺西在 19 世纪中叶是英国铜与煤输出港，工业港口城市正快速扩张：码头、仓库、帆船与远处的工厂构成「新兴城镇」的典型图景。1850 年代的英国，地方影像多由本地或巡回摄影师制作，客户包括商人、船主与市政机构——照片是「进步」的证明，也是保险与商业档案。湿版工艺此时已在英国普及，港口影像的动态水面与静止船只对曝光技术是不小的考验。
 
 Rosling 的存世作品不多，这张港口记录因此更显难得。看这张照片先找水面上的桅杆与岸上的建筑：港口的纵深如何被镜头组织——斯旺西的「工业感」在 1855 年还含蓄，但镜头已经在为它作证。
+
+## English
+
+Harbour, Swansea, Wales by Alfred Rosling (c. 1855) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, Harbour, Swansea, Wales (Alfred Rosling, 1855) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

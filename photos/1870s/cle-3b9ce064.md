@@ -74,6 +74,13 @@ note: '一张约 1870 年代的照片：「Kenilworth Castle, Warwickshire, Engl
   看这张照片先读建筑的残存逻辑：哪些墙还立着、哪些只剩基址——古迹摄影的看点是「时间读出来的图」；再看取景的远近：Braun 一系的复制摄影偏爱正面、全景、无遮蔽的「档案式」构图。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Kenilworth Castle, Warwickshire, England》，作者或署名为Adolphe Braun，年代著录为c. 1870s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Kenilworth Castle, Warwickshire, England by Adolphe Braun (c. 1870) is a photographic print work in the regional
+  visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed,
+  how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为c. 1870s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Kenilworth Castle, Warwickshire, England (Adolphe Braun, 1870) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Kenilworth Castle, Warwickshire, England](https://photo19c.chenhua.net/photos/1870s/cle-3b9ce064-e5e76a4f.jpg)
@@ -83,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Adolphe Braun 是阿尔萨斯的摄影先驱与艺术复制大王：他组织摄影棚批量拍摄建筑、风景与艺术品，制成相册与版刻行销全欧——肯尼尔沃思城堡这类中世纪废墟，正是他「古迹摄影」目录里的标准品类。城堡遗址在维多利亚时代兼具浪漫与考据两副面孔：浪漫派看它的苍凉，考据派数它的拱与墙。当时的照片多为蛋白印相：银褐色调里，石墙的粗糙面与常春藤的暗调形成质感对照。
 
 看这张照片先读建筑的残存逻辑：哪些墙还立着、哪些只剩基址——古迹摄影的看点是「时间读出来的图」；再看取景的远近：Braun 一系的复制摄影偏爱正面、全景、无遮蔽的「档案式」构图。
+
+## English
+
+Kenilworth Castle, Warwickshire, England by Adolphe Braun (c. 1870) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, Kenilworth Castle, Warwickshire, England (Adolphe Braun, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

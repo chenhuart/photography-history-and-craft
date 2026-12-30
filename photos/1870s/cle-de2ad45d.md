@@ -80,6 +80,13 @@ note: '一张约 1870 至 1880 年代的摄影影像，题名《Baveno, Lake Mag
   看这张照片先找湖岸线与远山的关系，再看湖畔建筑与树影——马焦雷湖题材的味道，多半在水光、别墅与山坡的层次里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Baveno, Lake Maggiore, Italy》，作者或署名为作者不详（源站未著录），年代著录为c. 1870–80s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1870 and attributed to the attributed maker, Baveno, Lake Maggiore, Italy uses photographic print
+  to address landscape imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its
+  composition and surface with related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为c. 1870–80s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Baveno, Lake Maggiore, Italy (the attributed maker, 1870) serves as a photographic print
+  example of landscape imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Baveno, Lake Maggiore, Italy](https://photo19c.chenhua.net/photos/1870s/cle-de2ad45d-36bae387.jpg)
@@ -93,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 该馆同批入藏多张欧洲风景照片，可互为参照。
 
 看这张照片先找湖岸线与远山的关系，再看湖畔建筑与树影——马焦雷湖题材的味道，多半在水光、别墅与山坡的层次里。
+
+## English
+
+Dated around 1870 and attributed to the attributed maker, Baveno, Lake Maggiore, Italy uses photographic print to address landscape imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, Baveno, Lake Maggiore, Italy (the attributed maker, 1870) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

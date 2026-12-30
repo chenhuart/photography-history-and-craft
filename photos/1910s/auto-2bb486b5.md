@@ -39,8 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-08T21:58:52'
   raw_license: Public domain
   credit: Item is held by John Oxley Library, State Library of Queensland.
-  description: StateLibQld 2 240950 Hubmobile Red Cross ambulance with driver, ca. 1918 | Hubmobile Red Cross ambulance
-    with driver, ca. 1918. | Item is held by John Oxley Library, State Library of Queensland. | 1918
+  description: StateLibQld 2 240950 Hubmobile Red Cross ambulance with driver, ca. 1918 | Hubmobile Red Cross ambulance with
+    driver, ca. 1918. | Item is held by John Oxley Library, State Library of Queensland. | 1918
   date_original: '1918'
   source_ref: File:StateLibQld 2 240950 Hubmobile Red Cross ambulance with driver, ca. 1918.jpg
   file_or_record: File:StateLibQld 2 240950 Hubmobile Red Cross ambulance with driver, ca. 1918.jpg
@@ -74,8 +74,24 @@ image_processing: long-edge-1600-q82
 note: 一张约 1918 年的纪实照片：一辆哈伯福特牌红十字会救护车与司机。藏于昆士兰州立图书馆约翰·奥克斯利图书馆，编号 StateLibQld 2 240950，来源为维基共享资源，公有领域。第一次世界大战期间，红十字会救护车系统把汽车引入伤员后送：车辆被改装成可载员的救护平台，司机与志愿者构成运输网络；这张照片记录的正是这种救护车辆与司机的组合，属于当时车辆档案与救护系统记录的交叉影像。昆士兰州立图书馆的这批照片属于地方收藏数字化的部分，多为银盐印相。看这张照片先找车辆的品牌标识与车身涂装——红十字标志的位置与大小是当时救护车辆的识别方式；再看司机的坐姿与车辆的状态，那是这种救护工具的日常使用形态。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《StateLibQld 2 240950 Hubmobile Red Cross ambulance with driver, ca. 1918》，作者或署名为State
+  Library of Queensland，年代著录为1918。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1918 by State Library of Queensland, StateLibQld 2 240950 Hubmobile Red Cross ambulance with
+  driver, ca. 1918 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can
+  be read as a landscape image within regional visual tradition: begin with composition, light and surface, then check the
+  source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1918，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, StateLibQld 2 240950 Hubmobile Red Cross ambulance with driver, ca. 1918
+  (State Library of Queensland, 1918) serves as a photographic print example of landscape imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![StateLibQld 2 240950 Hubmobile Red Cro](https://photo20c.chenhua.net/photos/1910s/auto-2bb486b5-89a8bd7b.jpg)
 
 一张约 1918 年的纪实照片：一辆哈伯福特牌红十字会救护车与司机。藏于昆士兰州立图书馆约翰·奥克斯利图书馆，编号 StateLibQld 2 240950，来源为维基共享资源，公有领域。第一次世界大战期间，红十字会救护车系统把汽车引入伤员后送：车辆被改装成可载员的救护平台，司机与志愿者构成运输网络；这张照片记录的正是这种救护车辆与司机的组合，属于当时车辆档案与救护系统记录的交叉影像。昆士兰州立图书馆的这批照片属于地方收藏数字化的部分，多为银盐印相。看这张照片先找车辆的品牌标识与车身涂装——红十字标志的位置与大小是当时救护车辆的识别方式；再看司机的坐姿与车辆的状态，那是这种救护工具的日常使用形态。
+
+## English
+
+Created around 1918 by State Library of Queensland, StateLibQld 2 240950 Hubmobile Red Cross ambulance with driver, ca. 1918 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a landscape image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, StateLibQld 2 240950 Hubmobile Red Cross ambulance with driver, ca. 1918 (State Library of Queensland, 1918) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

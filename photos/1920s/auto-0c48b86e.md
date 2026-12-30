@@ -37,10 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T12:33:48'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Circular Quay and ferries 1920 | Circular Quay and ferries 1920. Circular Quay, the heart of Sydney's
-    tram and ferry traffic, 1920 (01/01/1920 - 31/12/1920), [A-00006734]. City of Sydney Archives, accessed 19 Nov
-    2020, https://archives.cityofsydney.nsw.gov.au/nodes/view/567379 | https://archives.cityofsydney.nsw.gov.au/nodes/view/567379
-    | 1920
+  description: Circular Quay and ferries 1920 | Circular Quay and ferries 1920. Circular Quay, the heart of Sydney's tram
+    and ferry traffic, 1920 (01/01/1920 - 31/12/1920), [A-00006734]. City of Sydney Archives, accessed 19 Nov 2020, https://archives.cityofsydney.nsw.gov.au/nodes/view/567379
+    | https://archives.cityofsydney.nsw.gov.au/nodes/view/567379 | 1920
   date_original: '1920'
   source_ref: File:Circular Quay and ferries 1920.jpg
   file_or_record: File:Circular Quay and ferries 1920.jpg
@@ -80,6 +79,14 @@ note: '一张 1920 年的纪实照片：悉尼环形码头（Circular Quay）与
   来源为悉尼市档案收藏，公有领域。看这张照片先注意渡轮与码头的密度：船、岸、电车轨道的层次，说明 1920 年悉尼的交通节奏——照片里的码头不是风景，而是一座城市每天要经过无数次的地方；注意船只的类型与班次痕迹，那是港湾生活的节拍器。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Circular Quay and ferries 1920》，作者或署名为作者不详（源站未著录），年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Circular Quay and ferries 1920 by the attributed maker (c. 1920) is a photographic print work in the regional
+  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
+  is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Circular Quay and ferries 1920 (the attributed maker, 1920) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Circular Quay and ferries 1920](https://photo20c.chenhua.net/photos/1920s/auto-0c48b86e-d9c94ceb.jpg)
@@ -89,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1920 年的环形码头是悉尼港最繁忙的水陆枢纽：渡轮往返港湾两岸，电车沿岸运行，这里是市民日常通勤的核心场景。这张照片出自市政档案，记录了城市交通基础设施的状态——港湾经济与现代都市生活的交汇点；照片的价值在于记录一座城市如何运转。
 
 来源为悉尼市档案收藏，公有领域。看这张照片先注意渡轮与码头的密度：船、岸、电车轨道的层次，说明 1920 年悉尼的交通节奏——照片里的码头不是风景，而是一座城市每天要经过无数次的地方；注意船只的类型与班次痕迹，那是港湾生活的节拍器。
+
+## English
+
+Circular Quay and ferries 1920 by the attributed maker (c. 1920) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Circular Quay and ferries 1920 (the attributed maker, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

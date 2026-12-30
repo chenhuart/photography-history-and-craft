@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-11T13:53:22'
   raw_license: Public domain
   credit: www.fondazionegramsci.org . Retrieved 12 May 2020.
-  description: 'Antonio Gramsci: Archive documents and photos. From left to right: Portrait of Antonio Gramsci -
-    Postcard "Moskva" - Portrait of Yulia Schucht (Julia Schucht-Gramsci), Gramsci''s Russian wife - Postcar'
+  description: 'Antonio Gramsci: Archive documents and photos. From left to right: Portrait of Antonio Gramsci - Postcard
+    "Moskva" - Portrait of Yulia Schucht (Julia Schucht-Gramsci), Gramsci''s Russian wife - Postcar'
   date_original: before 1938 date QS:P,+1938-00-00T00:00:00Z/7,P1326,+1938-00
   source_ref: File:Antonio Gramsci - Archive documents and photos.jpg
   file_or_record: File:Antonio Gramsci - Archive documents and photos.jpg
@@ -67,6 +67,15 @@ note: '一张安东尼奥·葛兰西档案文献与照片的混存现场照片�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: f2d11d5e85c2b5743c1dd48bc926e9ba71ee7e9dddf21d1bb7ffcc2101b39a95
+description_zh: 本页是一件收录于欧洲图像序列的摄影文献《档案文献与照片》，作者或署名为Unknown author Unknown author . Antonio ，年代著录为before 1938 date QS:P,+1938-00-00T00:00:。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1938 by Unknown author Unknown author . Antonio Gramsci, Antonio Gramsci - Archive documents
+  and photos.jpg belongs to the visual tradition of Europe and is rendered in photography. It can be read as a selected themes
+  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
+  and rights.'
+why_here_zh: 该条目为欧洲序列补充一件摄影样本，年代著录为before 1938 date QS:P,+1938-00-00T00:00:，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Antonio Gramsci - Archive documents and photos.jpg (Unknown author Unknown author . Antonio
+  , 1938) serves as a photography example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 
@@ -75,3 +84,9 @@ image_sha256: f2d11d5e85c2b5743c1dd48bc926e9ba71ee7e9dddf21d1bb7ffcc2101b39a95
 一张安东尼奥·葛兰西档案文献与照片的混存现场照片，1938 年前：记录署名作者不详，来源维基共享资源，公有领域。画面呈现文献与照片并置的档案状态——葛兰西是意大利共产党创始人，1926 年起被法西斯政权监禁，其手稿与照片在狱中与转移中散失，这批档案的存留本身就是历史的一部分；名人档案中的文献与照片混存，是机构档案的常态。档案保存讲究载体分类与环境控制，照片档案同样怕光、怕潮、怕酸；档案保存的核心是环境与制度：温度湿度受控的库房、避光防尘的盒柜、可检索的编号体系，三者缺一都会让载体慢慢坏掉。照片等银盐载体还怕酸与残留硫，现代档案多用无酸盒与聚酯套。
 
 这张照片先找成排的盒与标签——秩序本身就是保存的一部分；再看文献与照片的分区——混存的代价与必要。
+
+## English
+
+Created around 1938 by Unknown author Unknown author . Antonio Gramsci, Antonio Gramsci - Archive documents and photos.jpg belongs to the visual tradition of Europe and is rendered in photography. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, Antonio Gramsci - Archive documents and photos.jpg (Unknown author Unknown author . Antonio , 1938) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -74,6 +74,14 @@ note: '一张约 1882 至 87 年拍于南亚的照片：纳穆奇（Neemuch）�
   看这张照片先读碑面：铭文行款、装饰纹样与风化程度，是判断年代与工艺的关键；再看墓周植被与围墙——侨民墓地的选址往往透露社群的布局。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Grave of Dr. Falwasser, Neemuch (recto, left)》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Grave of Dr. Falwasser, Neemuch (recto, left) by Raja Deen Dayal (c. 1882) is a photographic print work in
+  the regional visual tradition tradition of South Asia. The image opens a selected themes theme: consider how the main subject
+  is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Grave of Dr. Falwasser, Neemuch (recto, left) (Raja Deen Dayal, 1882) serves as a
+  photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Grave of Dr. Falwasser, Neemuch (recto, left)](https://photo19c.chenhua.net/photos/1880s/cle-e5adc921-ddc3a212.jpg)
@@ -83,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 纳穆奇位于今中央印度邦（Madhya Pradesh）西部，19 世纪是英属印度中央印度厅的驻防与商贸小镇，欧洲侨民——官员、商人、传教士与医生——在此聚居。以姓氏推断，福尔瓦瑟医生很可能是侨民社群中的欧籍医者；墓碑影像是殖民地「墓葬摄影」的常见品类：墓碑既是私人纪念，也是社群档案。达亚尔把墓葬与教堂内景收进同一册页，等于为这座小镇立了一份影像地志。
 
 看这张照片先读碑面：铭文行款、装饰纹样与风化程度，是判断年代与工艺的关键；再看墓周植被与围墙——侨民墓地的选址往往透露社群的布局。
+
+## English
+
+Grave of Dr. Falwasser, Neemuch (recto, left) by Raja Deen Dayal (c. 1882) is a photographic print work in the regional visual tradition tradition of South Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the South Asia sequence, Grave of Dr. Falwasser, Neemuch (recto, left) (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

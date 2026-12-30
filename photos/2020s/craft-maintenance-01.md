@@ -69,6 +69,13 @@ note: '一张 2024 年 4 月 3 日下午拍摄于加纳阿克拉的照片：工�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 96e8d093685c3294a70085db41cc611fb204bca38dcd5c06c90a69f6d1bed915
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《相机技师》，作者或署名为Amuzujoe，年代著录为2024-04-03 17:13:01。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Camera technician.jpg by Amuzujoe (c. 2024) is a photographic print work in the regional visual tradition
+  tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how
+  space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2024-04-03 17:13:01，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Camera technician.jpg (Amuzujoe, 2024) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -81,3 +88,9 @@ image_sha256: 96e8d093685c3294a70085db41cc611fb204bca38dcd5c06c90a69f6d1bed915
 看技师工作台先找消耗件：快门组、反光板箱、密封圈——保养就是把更换频率高的零件挡在故障之前，这是摄影行业的另一半；阿克拉的工作台记录，正是这门「另一半行业」的实拍样本——每一台在役相机背后都有这样一张工作台。
 
 工作台上摊开工具与零件，技师在台前操作的姿态入镜——日常维护的真实场景，比任何说明书都更接近这门行业的另一半。
+
+## English
+
+Camera technician.jpg by Amuzujoe (c. 2024) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Camera technician.jpg (Amuzujoe, 2024) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

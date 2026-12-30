@@ -77,6 +77,13 @@ note: '一张 1851–52 年的盐纸照片，源站题名「帕拉尔达的桥�
   看这张照片先找桥的结构与两岸的地形：一座不出名的桥被拍下来，本身就是 19 世纪摄影的一个态度——凡是入镜的，都值得被留下来；这张照片因此是「无名之物」的档案，而不是名物的复制。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的盐纸文献《帕拉尔达的桥》，作者或署名为作者不详（源站未著录），年代著录为1851–52。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 帕拉尔达的桥 (the attributed maker, c. 1852) is a photographic print work from Europe, placed within regional visual
+  tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials,
+  then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件盐纸样本，年代著录为1851–52，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 帕拉尔达的桥 (the attributed maker, 1852) serves as a photographic print example of landscape
+  imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![帕拉尔达的桥](https://photo19c.chenhua.net/photos/1850s/1852-bridge-e036e7f7.jpg)
@@ -86,3 +93,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 盐纸印相与蜡纸负片是 1850 年代早期的常见组合：摄影师要在现场把纸涂敏、曝光、显影，一趟旅行下来只换得几张底片，所以每一次按快门都得先问一句值不值得——这张桥的照片给出了答案。当时能这样郑重拍下的，多是「今天随手可见、百年后已成档案」的东西：一座桥、一段街角、一条过河的路。照片的调子是棕褐的，纸基上颗粒清晰，这正是盐纸的签名。
 
 看这张照片先找桥的结构与两岸的地形：一座不出名的桥被拍下来，本身就是 19 世纪摄影的一个态度——凡是入镜的，都值得被留下来；这张照片因此是「无名之物」的档案，而不是名物的复制。
+
+## English
+
+帕拉尔达的桥 (the attributed maker, c. 1852) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, 帕拉尔达的桥 (the attributed maker, 1852) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

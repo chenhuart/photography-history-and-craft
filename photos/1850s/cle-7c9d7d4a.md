@@ -74,6 +74,14 @@ note: '一张约 1851 年的照片：题名「新温泉路峡谷」(Gorge de la 
   看这张照片先找路线：路的消失点在哪里，水声似乎就在画面里——风景照的纵深永远靠一条被引导的视线。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Gorge de la Nouvelle Route des Eaux-Chaudes》，作者或署名为John Stewart，年代著录为c. 1851。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1851 by John Stewart, Gorge de la Nouvelle Route des Eaux-Chaudes belongs to the visual tradition
+  of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1851，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Gorge de la Nouvelle Route des Eaux-Chaudes (John Stewart, 1851) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Gorge de la Nouvelle Route des Eaux-Chaudes](https://photo19c.chenhua.net/photos/1850s/cle-7c9d7d4a-48c3ed4f.jpg)
@@ -83,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 温泉镇（Eaux-Chaudes 等）是比利牛斯山疗养胜地在 19 世纪的雏形，山路与桥梁随之修建，「新路线」的题名本身就带着工程与旅游的双重气息。摄影诞生初期（1839 年起）山地即是热门题材：取景需要徒步与搬运器材，峡谷的陡峭既是拍摄限制也是构图资源。斯图尔特长年活跃于英国上流摄影圈，其山地图像兼具地形记录功能。湿版时代户外曝光以秒计，峡谷水面的处理尤其考验技术。
 
 看这张照片先找路线：路的消失点在哪里，水声似乎就在画面里——风景照的纵深永远靠一条被引导的视线。
+
+## English
+
+Created around 1851 by John Stewart, Gorge de la Nouvelle Route des Eaux-Chaudes belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Gorge de la Nouvelle Route des Eaux-Chaudes (John Stewart, 1851) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

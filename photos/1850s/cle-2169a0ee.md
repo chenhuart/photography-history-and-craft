@@ -64,17 +64,22 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 29aaa59de1d396b75468097951df41f8befee085f194536559aa7b34de33117d
 image_processing: long-edge-1600-q82
-note: '一张约 1857 年的照片，源站题名「Dark Landscape with Hills」——暗调丘陵风景。记录署名 Frank Chauvassaignes（法国），现藏克利夫兰艺术博物馆（编号 1999.196），CC0
-  开放。
+note: '一张约 1857 年的照片，源站题名「Dark Landscape with Hills」——暗调丘陵风景。记录署名 Frank Chauvassaignes（法国），现藏克利夫兰艺术博物馆（编号 1999.196），CC0 开放。
 
 
-  1850 年代的风景摄影里，「暗调」不是失败而是风格：早期印相工艺的宽容度有限，暗部容易堆叠成黑，摄影师顺势把「暗」做成调性——丘陵、暮色、逆光，都是「Dark Landscape」的常见配方。Chauvassaignes
-  是法国摄影师，作品多为风景；这张照片没有具体地标，只有光与地形，属于「为画面而拍」的类型。照片为纪实照片类别，具体印相工艺源站未著录。
+  1850 年代的风景摄影里，「暗调」不是失败而是风格：早期印相工艺的宽容度有限，暗部容易堆叠成黑，摄影师顺势把「暗」做成调性——丘陵、暮色、逆光，都是「Dark Landscape」的常见配方。Chauvassaignes 是法国摄影师，作品多为风景；这张照片没有具体地标，只有光与地形，属于「为画面而拍」的类型。照片为纪实照片类别，具体印相工艺源站未著录。
 
 
   看这张照片先找明暗交界：丘陵的剪影与天空的灰阶——一张「暗风景」考验的是曝光与印相的平衡，暗得有层次，才是技术；暗得发闷，就只是底片的问题——这张暗风景因此既考曝光，也考眼光。看这张照片先找明暗交界：丘陵的剪影与天空的灰阶——一张「暗风景」考验的是曝光与印相的平衡，暗得有层次，才是技术；暗得发闷，就只是底片的问题——这张暗风景因此既考曝光，也考眼光。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Dark Landscape with Hills》，作者或署名为Frank Chauvassaignes，年代著录为c. 1857。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Dark Landscape with Hills by Frank Chauvassaignes (c. 1857) is a photographic print work in the regional
+  visual tradition tradition of transregional contexts. The image opens a landscape theme: consider how the main subject is
+  framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1857，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Dark Landscape with Hills (Frank Chauvassaignes, 1857) serves as a photographic
+  print example of landscape imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Dark Landscape with Hills](https://photo19c.chenhua.net/photos/1850s/cle-2169a0ee-29aaa59d.jpg)
@@ -84,3 +89,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1850 年代的风景摄影里，「暗调」不是失败而是风格：早期印相工艺的宽容度有限，暗部容易堆叠成黑，摄影师顺势把「暗」做成调性——丘陵、暮色、逆光，都是「Dark Landscape」的常见配方。Chauvassaignes 是法国摄影师，作品多为风景；这张照片没有具体地标，只有光与地形，属于「为画面而拍」的类型。照片为纪实照片类别，具体印相工艺源站未著录。
 
 看这张照片先找明暗交界：丘陵的剪影与天空的灰阶——一张「暗风景」考验的是曝光与印相的平衡，暗得有层次，才是技术；暗得发闷，就只是底片的问题——这张暗风景因此既考曝光，也考眼光。看这张照片先找明暗交界：丘陵的剪影与天空的灰阶——一张「暗风景」考验的是曝光与印相的平衡，暗得有层次，才是技术；暗得发闷，就只是底片的问题——这张暗风景因此既考曝光，也考眼光。
+
+## English
+
+Dark Landscape with Hills by Frank Chauvassaignes (c. 1857) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Dark Landscape with Hills (Frank Chauvassaignes, 1857) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

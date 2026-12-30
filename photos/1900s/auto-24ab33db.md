@@ -37,12 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-09T10:17:57'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Nuthurst Primary School, West Sussex, England - 19th century | St Andrew's Primary School on Nuthurst
-    Street looking north in Nuthurst , West Sussex , England. The school was built as a National School in 1856
-    on the site of a previous school established in 1824. This new mixed school, shown here, was of one classroom
-    for 76 pupils, and a teacher's house. The school was extended at the rear in 1961. Despite its age, the school
-    is unlisted. The postcard photograph is from the second half of the 19th century, with no indication of photographer
-    or publisher. The edges of the card have been trimme
+  description: Nuthurst Primary School, West Sussex, England - 19th century | St Andrew's Primary School on Nuthurst Street
+    looking north in Nuthurst , West Sussex , England. The school was built as a National School in 1856 on the site of a
+    previous school established in 1824. This new mixed school, shown here, was of one classroom for 76 pupils, and a teacher's
+    house. The school was extended at the rear in 1961. Despite its age, the school is unlisted. The postcard photograph is
+    from the second half of the 19th century, with no indication of photographer or publisher. The edges of the card have
+    been trimme
   date_original: '1900'
   source_ref: File:Nuthurst Primary School, West Sussex, England - 19th century.jpg
   file_or_record: File:Nuthurst Primary School, West Sussex, England - 19th century.jpg
@@ -84,6 +84,14 @@ note: '一张约 1900 年的明信片影像：英格兰西萨塞克斯郡纳赫�
   看这张明信片先找教室的窗户与门——单教室学校如何采光与分隔空间；再想 76 名学生挤在一间教室里意味着什么：世纪之交乡村教育的真实规模。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的明信片文献《Nuthurst Primary School, West Sussex, England - 19th century》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Nuthurst Primary School, West Sussex, England - 19th century by the attributed maker (c. 1900) is a photographic
+  print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the
+  main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件明信片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Nuthurst Primary School, West Sussex, England - 19th century (the attributed maker, 1900)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Nuthurst Primary School, West Sussex, England - 19th century](https://photo20c.chenhua.net/photos/1900s/auto-24ab33db-8d098036.jpg)
@@ -93,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录交代了学校的身世：它最初作为国民学校（National School）建于 1856 年，址在更早一所 1824 年学校的旧址上；后来改建为一所单教室的混合学校，可容纳 76 名学生，另配教师住宅，其后又在后侧扩建。也就是说，这张明信片记录的是英国乡村教育体系里最标准的形态：一间教室、一位教师、一个教区——「国民学校」运动正是十九世纪英国普及初等教育的主力。明信片媒介又加了一层时代语境：世纪之交的乡村风景与建筑是旅游记忆的载体，学校这类「地方机构」也进入方寸卡面。
 
 看这张明信片先找教室的窗户与门——单教室学校如何采光与分隔空间；再想 76 名学生挤在一间教室里意味着什么：世纪之交乡村教育的真实规模。
+
+## English
+
+Nuthurst Primary School, West Sussex, England - 19th century by the attributed maker (c. 1900) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, Nuthurst Primary School, West Sussex, England - 19th century (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

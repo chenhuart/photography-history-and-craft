@@ -80,6 +80,13 @@ note: '一张约 1870 年代（1870s）的摄影影像，题名《Gorges Du Tarn
   看这张照片先找峡谷的深度与岩层的走向，再看河面在画面中的位置——峡谷题材的震撼，多半来自尺度对比。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Gorges Du Tarn Castelbouc》，作者或署名为Amédée Trantoul，年代著录为1870s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1870 by Amédée Trantoul, Gorges Du Tarn Castelbouc belongs to the visual tradition of transregional
+  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1870s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Gorges Du Tarn Castelbouc (Amédée Trantoul, 1870) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Gorges Du Tarn Castelbouc](https://photo19c.chenhua.net/photos/1870s/cle-caaaf355-f091fe41.jpg)
@@ -93,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这类照片的价值在于把地质景观转成可携带的记忆。
 
 看这张照片先找峡谷的深度与岩层的走向，再看河面在画面中的位置——峡谷题材的震撼，多半来自尺度对比。
+
+## English
+
+Created around 1870 by Amédée Trantoul, Gorges Du Tarn Castelbouc belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Gorges Du Tarn Castelbouc (Amédée Trantoul, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

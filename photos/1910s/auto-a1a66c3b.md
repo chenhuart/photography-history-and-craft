@@ -37,11 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T09:37:01'
   raw_license: Public domain
   credit: Bain News Service
-  description: Charles Albert Bender 1910 | Charles Albert (Chief) Bender , of the Philadelphia Athletics baseball
-    team, three-quarter length portrait | This image is available from the United States Library of Congress 's
-    Prints and Photographs division under the digital ID cph.3b43947 . This tag does not indicate the copyright
-    status of the attached work. A normal copyright tag is still required. See Commons:Licensing . | circa 1910
-    date QS:P,+1910-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Charles Albert Bender 1910 | Charles Albert (Chief) Bender , of the Philadelphia Athletics baseball team, three-quarter
+    length portrait | This image is available from the United States Library of Congress 's Prints and Photographs division
+    under the digital ID cph.3b43947 . This tag does not indicate the copyright status of the attached work. A normal copyright
+    tag is still required. See Commons:Licensing . | circa 1910 date QS:P,+1910-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1910'
   source_ref: File:Charles Albert Bender 1910.jpg
   file_or_record: File:Charles Albert Bender 1910.jpg
@@ -82,6 +81,13 @@ note: '一张 1910 年的新闻照片：费城运动家队棒球手 Charles Albe
   来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先注意姿势与装备：手套、球帽与站姿构成一个投手的自我呈现——1910 年的体育明星照还没有后来的商业包装，但已能看出『运动员作为公众人物』的雏形；三四分之一身的裁切，正是肖像的标准景别。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Charles Albert Bender 1910》，作者或署名为Bain News Service，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1910 by Bain News Service, Charles Albert Bender 1910 belongs to the visual tradition of transregional
+  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Charles Albert Bender 1910 (Bain News Service, 1910) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Charles Albert Bender 1910](https://photo20c.chenhua.net/photos/1910s/auto-a1a66c3b-d2f95fda.jpg)
@@ -91,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Bender 是 1910 年代美国职棒大联盟最著名的投手之一，效力费城运动家队期间以高速投球与左手技巧闻名，后来入选棒球名人堂；Bain 图片社作为纽约最早的新闻图片机构，为报纸与明星建立形象系统，球员肖像正是其体育摄影的主力产品——明星照片是那个年代体育商业化的初级形态。
 
 来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先注意姿势与装备：手套、球帽与站姿构成一个投手的自我呈现——1910 年的体育明星照还没有后来的商业包装，但已能看出『运动员作为公众人物』的雏形；三四分之一身的裁切，正是肖像的标准景别。
+
+## English
+
+Created around 1910 by Bain News Service, Charles Albert Bender 1910 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Charles Albert Bender 1910 (Bain News Service, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

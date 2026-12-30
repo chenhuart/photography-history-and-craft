@@ -74,6 +74,13 @@ note: '一张 1863 至 1870 年间拍摄的南亚纪实照片：西姆拉（Shim
   看这张照片先看建筑与山势的关系：别墅如何借坡就势、门窗朝哪个方向；再看花园与道路——住宅照片里的环境，往往比住宅本身更能说明时代。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Shimla. Sir Hugh Rose's Bungalow at Mahasso》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1863 and attributed to Samuel Bourne, Shimla. Sir Hugh Rose's Bungalow at Mahasso uses photographic
+  print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition,
+  comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Shimla. Sir Hugh Rose's Bungalow at Mahasso (Samuel Bourne, 1863) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Shimla. Sir Hugh Rose's Bungalow at Mahasso](https://photo19c.chenhua.net/photos/1860s/cle-e5939dd7-e541e681.jpg)
@@ -83,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Bourne 的西姆拉影像里，住宅照片占很大比重：避暑地的别墅是殖民社会的舞台，拍摄住宅等于记录一个阶层的起居方式。马哈苏是西姆拉附近的地名，休·罗斯是英国官员——照片拍的是他的别墅，也是英国山地社会的生活样本：房屋、花园、窗外的山。源站著录未详细节，但这类照片的价值正在「日常性」：它记录的不是大事件，而是日常如何被摆进山地，被镜头确认。
 
 看这张照片先看建筑与山势的关系：别墅如何借坡就势、门窗朝哪个方向；再看花园与道路——住宅照片里的环境，往往比住宅本身更能说明时代。
+
+## English
+
+Dated around 1863 and attributed to Samuel Bourne, Shimla. Sir Hugh Rose's Bungalow at Mahasso uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the South Asia sequence, Shimla. Sir Hugh Rose's Bungalow at Mahasso (Samuel Bourne, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T10:23:59'
   raw_license: Public domain
   credit: National Photo Company Collection
-  description: 'Parachute jumping LCCN2016827566 | Title: Parachute jumping Abstract/medium: 1 negative : glass
-    ; 4 x 5 in. or smaller | Library of Congress Catalog: https://lccn.loc.gov/2016827566 Image download: https://cdn.loc.gov/service/pnp/npcc/01200/01211v.jpg
+  description: 'Parachute jumping LCCN2016827566 | Title: Parachute jumping Abstract/medium: 1 negative : glass ; 4 x 5 in.
+    or smaller | Library of Congress Catalog: https://lccn.loc.gov/2016827566 Image download: https://cdn.loc.gov/service/pnp/npcc/01200/01211v.jpg
     Original url: https://www.loc.gov/pictures/item/2016827566/ | 1920'
   date_original: '1920'
   source_ref: File:Parachute jumping LCCN2016827566.jpg
@@ -82,6 +82,14 @@ note: '一张 1920 年的玻璃干版照片：降落伞跳跃（Parachute jumpin
   看这张照片先找伞衣张开的瞬间——玻璃干版快门有限，能留下空中姿态的照片，都是运气与技术的双重成果；一秒钟的成败，凝固在玻璃上百年。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Parachute jumping LCCN2016827566》，作者或署名为National Photo Company Collection，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1920 and attributed to National Photo Company Collection, Parachute jumping LCCN2016827566 uses
+  photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of
+  regional visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Parachute jumping LCCN2016827566 (National Photo Company Collection,
+  1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Parachute jumping LCCN2016827566](https://photo20c.chenhua.net/photos/1920s/auto-f6a148f5-91cd31e5.jpg)
@@ -93,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 与同批其他降落伞试验照同属二十年代航空技术档案：跳伞在当时兼有军事验证与马戏表演两副面孔，国家摄影公司的图库则把一切公共事件变成可售图像，供应报刊与剪贴——照片的生产与流通本身就是媒体史。
 
 看这张照片先找伞衣张开的瞬间——玻璃干版快门有限，能留下空中姿态的照片，都是运气与技术的双重成果；一秒钟的成败，凝固在玻璃上百年。
+
+## English
+
+Dated around 1920 and attributed to National Photo Company Collection, Parachute jumping LCCN2016827566 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Parachute jumping LCCN2016827566 (National Photo Company Collection, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

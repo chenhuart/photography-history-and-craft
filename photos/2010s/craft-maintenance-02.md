@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-11T13:53:22'
   raw_license: CC BY 4.0
   credit: LSST 2016 Camera Workshop Group Photo
-  description: The LSST Camera team held a workshop on June 13-15, 2016 at SLAC National Accelerator Laboratory
-    in Menlo Park, California.
+  description: The LSST Camera team held a workshop on June 13-15, 2016 at SLAC National Accelerator Laboratory in Menlo Park,
+    California.
   date_original: 8 May 2018 (upload date)
   source_ref: File:LSST 2016 Camera Workshop Group Photo (rubin-camera-team-2016).jpg
   file_or_record: File:LSST 2016 Camera Workshop Group Photo (rubin-camera-team-2016).jpg
@@ -70,6 +70,16 @@ note: '一张 2016 年上传的合影照片（记录日期著录为 2018 年 5 �
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: acb39a28e1ca8f90835ce6c52780af55092bbd4698b072a3356fccee36de563b
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《LSST 相机工作组》，作者或署名为NOIRLab/ Vera C. Rubin Observatory/ NSF/，年代著录为8 May 2018 (upload
+  date)。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2018 by NOIRLab/ Vera C. Rubin Observatory/ NSF/ AURA, LSST 2016 Camera Workshop Group Photo
+  (rubin-camera-team-2016).jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print.
+  It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then
+  check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为8 May 2018 (upload date)，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, LSST 2016 Camera Workshop Group Photo (rubin-camera-team-2016).jpg (NOIRLab/
+  Vera C. Rubin Observatory/ NSF/, 2018) serves as a photographic print example of selected themes imagery and a point of
+  comparison with related works from the same region and across regions.
 ---
 
 
@@ -82,3 +92,9 @@ image_sha256: acb39a28e1ca8f90835ce6c52780af55092bbd4698b072a3356fccee36de563b
 看这张合影先认「相机」：画面里那台巨大的数码相机就是巡天相机本体——再想它背后的保养流程：消耗件更换、校准记录，都是这台「人类最大相机」的日常。
 
 合影里团队成员围在巡天相机周边，这台巨型设备的体积与人形成直接对照——人类大型数码相机的工程尺度，在合影里一目了然。
+
+## English
+
+Created around 2018 by NOIRLab/ Vera C. Rubin Observatory/ NSF/ AURA, LSST 2016 Camera Workshop Group Photo (rubin-camera-team-2016).jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, LSST 2016 Camera Workshop Group Photo (rubin-camera-team-2016).jpg (NOIRLab/ Vera C. Rubin Observatory/ NSF/, 2018) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

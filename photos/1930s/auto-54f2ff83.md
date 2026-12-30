@@ -37,10 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T07:22:57'
   raw_license: Public domain
   credit: Matson Photo Service
-  description: '[Zanzibar. Banana stand in the market] | This image is available from the United States Library
-    of Congress ''s Prints and Photographs division under the digital ID matpc.07422 . This tag does not indicate
-    the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing .
-    | circa 1936 date QS:P571,+1936-00-00T00:00:00Z/9,P1480,Q5727902'
+  description: '[Zanzibar. Banana stand in the market] | This image is available from the United States Library of Congress
+    ''s Prints and Photographs division under the digital ID matpc.07422 . This tag does not indicate the copyright status
+    of the attached work. A normal copyright tag is still required. See Commons:Licensing . | circa 1936 date QS:P571,+1936-00-00T00:00:00Z/9,P1480,Q5727902'
   date_original: '1936'
   source_ref: File:Zanzibar 1900 to 1920.jpg
   file_or_record: File:Zanzibar 1900 to 1920.jpg
@@ -83,6 +82,13 @@ note: '一张约 1936 年的纪实照片：桑给巴尔市场中的香蕉摊。�
   看这张照片先找香蕉摊的陈设与人物——市集的经济学在照片里；一张照片里的市场，是印度洋贸易网络的末端节点。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于撒哈拉以南非洲图像序列的纪实照片文献《Zanzibar 1900 to 1920》，作者或署名为Matson Photo Service，年代著录为1936。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Zanzibar 1900 to 1920 (Matson Photo Service, c. 1936) is a photographic print work from Sub-Saharan Africa,
+  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
+  picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为撒哈拉以南非洲序列补充一件纪实照片样本，年代著录为1936，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Sub-Saharan Africa sequence, Zanzibar 1900 to 1920 (Matson Photo Service, 1936) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Zanzibar 1900 to 1920](https://photo20c.chenhua.net/photos/1930s/auto-54f2ff83-7824f20e.jpg)
@@ -94,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 约 1936 年的桑给巴尔是东非贸易港口，丁香与香蕉是主要出口物产；市场照片记录了印度洋贸易城市的日常经济；Matson Photo Service 的收藏覆盖亚非地区，这批照片是殖民时代东非社会史的重要图像档案。
 
 看这张照片先找香蕉摊的陈设与人物——市集的经济学在照片里；一张照片里的市场，是印度洋贸易网络的末端节点。
+
+## English
+
+Zanzibar 1900 to 1920 (Matson Photo Service, c. 1936) is a photographic print work from Sub-Saharan Africa, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Sub-Saharan Africa sequence, Zanzibar 1900 to 1920 (Matson Photo Service, 1936) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

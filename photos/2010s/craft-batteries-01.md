@@ -59,14 +59,22 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Sony_NP-FZ100_camera_battery_pack_with_BC-QZ1_battery_charger_%2834514009901%29.jpg/1920px-Sony_NP-FZ100_camera_battery_pack_with_BC-QZ1_battery_charger_%2834514009901%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/ce/Sony_NP-FZ100_camera_battery_pack_with_BC-QZ1_battery_charger_%2834514009901%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: '一张 2017 年 5 月 7 日由 Tinh tế Photo 拍摄的索尼 NP-FZ100 电池与 BC-QZ1 充电器照片：记录来源维基共享资源，CC0。画面呈现 NP-FZ100 电池与 BC-QZ1
-  充电器——无反相机耗电大，备电数量与充电排班是外拍的基本功；无反的光学取景器与连拍马达都是电老虎，一块电池的容量决定你一天能拍多久，电量管理从「出门前」就开始。电池是摄影系统的消耗件：低温掉电快、长期满电或空电都伤寿命；手柄的意义不止多装一块电池——竖拍快门、对焦拨盘与配重都按专业习惯设计；出门前满电备用、触点清洁，是最便宜的保养——电池的健康是「用出来」的，不是「省出来」的。
+note: '一张 2017 年 5 月 7 日由 Tinh tế Photo 拍摄的索尼 NP-FZ100 电池与 BC-QZ1 充电器照片：记录来源维基共享资源，CC0。画面呈现 NP-FZ100 电池与 BC-QZ1 充电器——无反相机耗电大，备电数量与充电排班是外拍的基本功；无反的光学取景器与连拍马达都是电老虎，一块电池的容量决定你一天能拍多久，电量管理从「出门前」就开始。电池是摄影系统的消耗件：低温掉电快、长期满电或空电都伤寿命；手柄的意义不止多装一块电池——竖拍快门、对焦拨盘与配重都按专业习惯设计；出门前满电备用、触点清洁，是最便宜的保养——电池的健康是「用出来」的，不是「省出来」的。
 
 
   这组电池与充电器先想备电排班：一块在用、一块在充、一块备用——外拍的电量管理就是排班表；再看触点——清洁的触点是最便宜的保养。充电器上的指示灯与排班逻辑看似小事，却是外拍纪律的起点：电量管理从「出门前」开始，而不是从「没电时」开始。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: f5afda857a02b370e6b92f8e27a2ad370b3873b4597e2efed892487871781ea6
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《索尼 NP-FZ100 电池与充电器》，作者或署名为Tinh tế Photo，年代著录为2017-05-07 19:09。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2017 by Tinh tế Photo, Sony NP-FZ100 camera battery pack with BC-QZ1 battery charger (34514009901).jpg
+  belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected
+  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
+  cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2017-05-07 19:09，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Sony NP-FZ100 camera battery pack with BC-QZ1 battery charger (34514009901).jpg
+  (Tinh tế Photo, 2017) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 
@@ -75,3 +83,9 @@ image_sha256: f5afda857a02b370e6b92f8e27a2ad370b3873b4597e2efed892487871781ea6
 一张 2017 年 5 月 7 日由 Tinh tế Photo 拍摄的索尼 NP-FZ100 电池与 BC-QZ1 充电器照片：记录来源维基共享资源，CC0。画面呈现 NP-FZ100 电池与 BC-QZ1 充电器——无反相机耗电大，备电数量与充电排班是外拍的基本功；无反的光学取景器与连拍马达都是电老虎，一块电池的容量决定你一天能拍多久，电量管理从「出门前」就开始。电池是摄影系统的消耗件：低温掉电快、长期满电或空电都伤寿命；手柄的意义不止多装一块电池——竖拍快门、对焦拨盘与配重都按专业习惯设计；出门前满电备用、触点清洁，是最便宜的保养——电池的健康是「用出来」的，不是「省出来」的。
 
 这组电池与充电器先想备电排班：一块在用、一块在充、一块备用——外拍的电量管理就是排班表；再看触点——清洁的触点是最便宜的保养。充电器上的指示灯与排班逻辑看似小事，却是外拍纪律的起点：电量管理从「出门前」开始，而不是从「没电时」开始。
+
+## English
+
+Created around 2017 by Tinh tế Photo, Sony NP-FZ100 camera battery pack with BC-QZ1 battery charger (34514009901).jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Sony NP-FZ100 camera battery pack with BC-QZ1 battery charger (34514009901).jpg (Tinh tế Photo, 2017) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

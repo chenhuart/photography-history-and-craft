@@ -40,9 +40,9 @@ license_snapshot:
   raw_license: Public domain
   credit: Melbourne Punch
   description: 'Disfranchised! Melbourne Punch comic 1866 | Melbourne Punch comic, 1 February 1866. Caption: DISFRANCHISED!
-    Indignant Ex-Electress — What! no votes? and yet you admit that thing (meaning small gentleman in centre) to
-    the privilege. | DISFRANCHISED! (1866, February 1). Melbourne Punch (Vic. : 1855 - 1900), p. 4. Newspapers Collection,
-    State Library Victoria | 1866-02-01'
+    Indignant Ex-Electress — What! no votes? and yet you admit that thing (meaning small gentleman in centre) to the privilege.
+    | DISFRANCHISED! (1866, February 1). Melbourne Punch (Vic. : 1855 - 1900), p. 4. Newspapers Collection, State Library
+    Victoria | 1866-02-01'
   date_original: '1866'
   source_ref: File:Disfranchised! Melbourne Punch comic 1866.jpg
   file_or_record: File:Disfranchised! Melbourne Punch comic 1866.jpg
@@ -82,6 +82,13 @@ note: '一帧 1866 年 2 月 1 日的漫画影像：《被剥夺选举权！》�
   补充：画面为被剥夺选举权漫画，人物与文字构成主体；观看时先找漫画人物，再看标题文字。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《Disfranchised! Melbourne Punch comic 1866》，作者或署名为Melbourne Punch，年代著录为1866。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Disfranchised! Melbourne Punch comic 1866 by Melbourne Punch (c. 1866) is a photographic print work in the
+  regional visual tradition tradition of Oceania. The image opens a selected themes theme: consider how the main subject is
+  framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为大洋洲序列补充一件纪实照片样本，年代著录为1866，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Oceania sequence, Disfranchised! Melbourne Punch comic 1866 (Melbourne Punch, 1866) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Disfranchised! Melbourne Punch comic 1](https://photo19c.chenhua.net/photos/1860s/auto-b25fd0c9-fa8306f4.jpg)
@@ -92,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧图先读中间人物与题词的关系：漫画把法律议题压缩成一个街景对话，图像与文字互相坐实——读 19 世纪漫画，题词就是图例。
 补充：画面为被剥夺选举权漫画，人物与文字构成主体；观看时先找漫画人物，再看标题文字。
+
+## English
+
+Disfranchised! Melbourne Punch comic 1866 by Melbourne Punch (c. 1866) is a photographic print work in the regional visual tradition tradition of Oceania. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Oceania sequence, Disfranchised! Melbourne Punch comic 1866 (Melbourne Punch, 1866) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

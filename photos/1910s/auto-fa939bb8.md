@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: Genuine jazz for the yankee wounded In the courtyard of a Paris hospital for the American wounded, an American
-  negro military band, led by L
+title: Genuine jazz for the yankee wounded In the courtyard of a Paris hospital for the American wounded, an American negro
+  military band, led by L
 year: 1918
 date_label: '1918'
 era: 20世纪
@@ -38,22 +38,21 @@ license_snapshot:
   fetched_at: '2026-11-09T11:34:00'
   raw_license: Public domain
   credit: United States. Army. Signal Corps, photographer
-  description: 'Genuine jazz for the yankee wounded In the courtyard of a Paris hospital for the American wounded,
-    an American negro military band, led by Lt. James R. Europe, entertains the patients with LCCN2016651602 | Title:
-    Genuine jazz for the yankee wounded In the courtyard of a Paris hospital for the American wounded, an American
-    negro military band, led by Lt. James R. Europe, entertains the patients with real American jazz. Abstract/medium:
-    1 photograph : print ; sheet 13 x 10 cm, on page 46 x 33 cm. | Library of Congress Catalog: https://lccn.loc.gov/2016651602
-    Image download: https://cdn.loc.gov/s'
+  description: 'Genuine jazz for the yankee wounded In the courtyard of a Paris hospital for the American wounded, an American
+    negro military band, led by Lt. James R. Europe, entertains the patients with LCCN2016651602 | Title: Genuine jazz for
+    the yankee wounded In the courtyard of a Paris hospital for the American wounded, an American negro military band, led
+    by Lt. James R. Europe, entertains the patients with real American jazz. Abstract/medium: 1 photograph : print ; sheet
+    13 x 10 cm, on page 46 x 33 cm. | Library of Congress Catalog: https://lccn.loc.gov/2016651602 Image download: https://cdn.loc.gov/s'
   date_original: '1918'
-  source_ref: File:Genuine jazz for the yankee wounded In the courtyard of a Paris hospital for the American wounded,
+  source_ref: File:Genuine jazz for the yankee wounded In the courtyard of a Paris hospital for the American wounded, an American
+    negro military band, led by Lt. James R. Europe, entertains the patients with LCCN2016651602.jpg
+  file_or_record: File:Genuine jazz for the yankee wounded In the courtyard of a Paris hospital for the American wounded,
     an American negro military band, led by Lt. James R. Europe, entertains the patients with LCCN2016651602.jpg
-  file_or_record: File:Genuine jazz for the yankee wounded In the courtyard of a Paris hospital for the American
-    wounded, an American negro military band, led by Lt. James R. Europe, entertains the patients with LCCN2016651602.jpg
 evidence:
   claim: 1918 《Genuine jazz for the yankee wounded In》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Genuine jazz for the yankee wounded In the courtyard of a Paris hospital for the American wounded,
-    an American negro military band, led by Lt. James R. Europe, entertains the patients with LCCN2016651602.jpg
+  catalog_id: File:Genuine jazz for the yankee wounded In the courtyard of a Paris hospital for the American wounded, an American
+    negro military band, led by Lt. James R. Europe, entertains the patients with LCCN2016651602.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Genuine_jazz_for_the_yankee_wounded_In_the_courtyard_of_a_Paris_hospital_for_the_American_wounded,_an_American_negro_military_band,_led_by_Lt._James_R._Europe,_entertains_the_patients_with_LCCN2016651602.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -89,6 +88,16 @@ note: '一张约 1918 年的新闻照片：巴黎一家伤兵医院的庭院里�
   来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先注意演奏者与听者的位置关系：乐队与病床、士兵与音乐的互动，说明照片记录的是战争后方的人性时刻——音乐在这里不是装饰，是疗法；注意乐器类型，那是爵士乐早期的编制形态。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Genuine jazz for the yankee wounded In the courtyard of a Paris hospital for the》，作者或署名为U.S.
+  Army Signal Corps，年代著录为1918。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1918 by U.S. Army Signal Corps, Genuine jazz for the yankee wounded In the courtyard of a
+  Paris hospital for the American  belongs to the visual tradition of North America and is rendered in photographic print.
+  It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then
+  check the source page for cataloguing and rights.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1918，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Genuine jazz for the yankee wounded In the courtyard of a Paris hospital for the
+  (U.S. Army Signal Corps, 1918) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![Genuine jazz for the yankee wounded In the courtyard of a Paris hospital for the American wounded, an American negro military band, led by L](https://photo20c.chenhua.net/photos/1910s/auto-fa939bb8-df6e07b8.jpg)
@@ -98,3 +107,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一战期间，美军在法国设立伤兵医院，乐队演奏是康复娱乐的一部分；这张照片记录了黑人军乐队为伤兵演奏的场景——题名中的『jazz』说明爵士乐已随军队传入欧洲，而种族与战争的双重语境让这张照片在 1918 年具有特殊分量：音乐在这里是疗法，也是种族关系的微观现场。
 
 来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先注意演奏者与听者的位置关系：乐队与病床、士兵与音乐的互动，说明照片记录的是战争后方的人性时刻——音乐在这里不是装饰，是疗法；注意乐器类型，那是爵士乐早期的编制形态。
+
+## English
+
+Created around 1918 by U.S. Army Signal Corps, Genuine jazz for the yankee wounded In the courtyard of a Paris hospital for the American  belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the North America sequence, Genuine jazz for the yankee wounded In the courtyard of a Paris hospital for the (U.S. Army Signal Corps, 1918) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

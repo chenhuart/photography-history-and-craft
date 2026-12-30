@@ -37,9 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T09:27:59'
   raw_license: Public domain
   credit: Yle Arkisto - Yle Archives
-  description: Prime Minister Risto Ryti speaking on the radio 18.8.1940. | Prime Minister Risto Ryti giving a radio
-    speech in the studio. | This file is shared by The Finnish Broadcasting Company Yle Archives . | 18 August 1940,
-    11:15:45
+  description: Prime Minister Risto Ryti speaking on the radio 18.8.1940. | Prime Minister Risto Ryti giving a radio speech
+    in the studio. | This file is shared by The Finnish Broadcasting Company Yle Archives . | 18 August 1940, 11:15:45
   date_original: '1940'
   source_ref: File:Prime Minister Risto Ryti speaking on the radio 18.8.1940..jpg
   file_or_record: File:Prime Minister Risto Ryti speaking on the radio 18.8.1940..jpg
@@ -81,6 +80,15 @@ note: '一张 1940 年 8 月 18 日的纪实照片：芬兰总理里斯托·吕�
   看这张照片先看播音室：吕蒂面前的麦克风、工作室的设备——一场国家讲话，由一间播音室完成——总理的声音通过电波，成为国民的共同记忆——播音室即国家的声音装置——麦克风前的讲话，就是战时政府的发声——声音即政策，播音室即讲台。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Prime Minister Risto Ryti speaking on the radio 18.8.1940.》，作者或署名为Yle Arkisto - Yle
+  Archives，年代著录为1940。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Prime Minister Risto Ryti speaking on the radio 18.8.1940. by Yle Arkisto - Yle Archives (c. 1940) is a photographic
+  print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme:
+  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1940，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Prime Minister Risto Ryti speaking on the radio 18.8.1940. (Yle Arkisto
+  - Yle Archives, 1940) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![Prime Minister Risto Ryti speaking on the radio 18.8.1940.](https://photo20c.chenhua.net/photos/1940s/auto-ba48dfb4-b09a40e5.jpg)
@@ -90,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1940 年 8 月，芬兰处于冬季战争结束后的重建期：3 月莫斯科和平条约签订后，国家面临领土割让与外交转向，总理的电台讲话是向国民说明政策的关键时刻。吕蒂此前以「不割地」立场领导冬季战争，战后继续执政；播音室里的广播，是国家领导人在电波时代与民众直接对话的形式。
 
 看这张照片先看播音室：吕蒂面前的麦克风、工作室的设备——一场国家讲话，由一间播音室完成——总理的声音通过电波，成为国民的共同记忆——播音室即国家的声音装置——麦克风前的讲话，就是战时政府的发声——声音即政策，播音室即讲台。
+
+## English
+
+Prime Minister Risto Ryti speaking on the radio 18.8.1940. by Yle Arkisto - Yle Archives (c. 1940) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Prime Minister Risto Ryti speaking on the radio 18.8.1940. (Yle Arkisto - Yle Archives, 1940) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

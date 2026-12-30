@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-10T21:55:10'
   raw_license: Public domain
   credit: Own work
-  description: Top View of the Canon EOS-1D Mark III Digital Single-Lens Reflex camera. In this image visible are,
-    from the left, the AF/Drive button, Metering/Flash Compensation button, Mode/BKT button, the E-TTL I
+  description: Top View of the Canon EOS-1D Mark III Digital Single-Lens Reflex camera. In this image visible are, from the
+    left, the AF/Drive button, Metering/Flash Compensation button, Mode/BKT button, the E-TTL I
   date_original: '2007-06-03'
   source_ref: File:Eos-1D Mark III Top View.jpg
   file_or_record: File:Eos-1D Mark III Top View.jpg
@@ -67,6 +67,13 @@ note: '一张 2007 年 6 月 3 日由 Nikonmadness 拍摄的佳能 EOS-1D Mark I
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 578d4d884eb159e8de656684c7e08cd054015a8b3d839bfee4f4d863dda46e13
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《EOS-1D Mark III 顶视图》，作者或署名为Nikonmadness，年代著录为2007-06-03。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Eos-1D Mark III Top View.jpg by Nikonmadness (c. 2007) is a photographic print work in the regional visual
+  tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is
+  framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2007-06-03，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Eos-1D Mark III Top View.jpg (Nikonmadness, 2007) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -75,3 +82,9 @@ image_sha256: 578d4d884eb159e8de656684c7e08cd054015a8b3d839bfee4f4d863dda46e13
 一张 2007 年 6 月 3 日由 Nikonmadness 拍摄的佳能 EOS-1D Mark III 顶视图照片：记录来源维基共享资源，公有领域。画面呈现专业机身顶视图：快门、光圈与曝光补偿转盘布局一目了然，曝光三要素的分工在机身上就能读出来；专业机身的顶盖是「操作地图」：快门速度盘、光圈盘、曝光补偿与模式选择各就各位，摄影师不必看菜单就能调整曝光，战场上的手速就是布局的速度。曝光三角：快门、光圈、感光度三者联动，动一个角另外两个替你付账；机身顶盖的转盘布局就是这三要素的物理映射——熟悉布局，等于把曝光逻辑长在手上。
 
 机身顶盖先找三要素转盘：快门、光圈、曝光补偿各占一个位置——布局就是逻辑，摸熟了闭眼也能调；再看手柄与按钮——专业机的人体工学。专业机身的转盘多有锁定与自定义键，布局的「稳定」是专业摄影的隐性资产：肌肉记忆越可靠，现场越不慌。
+
+## English
+
+Eos-1D Mark III Top View.jpg by Nikonmadness (c. 2007) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Eos-1D Mark III Top View.jpg (Nikonmadness, 2007) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-11T22:42:16'
   raw_license: CC BY-SA 4.0
   credit: Own work
-  description: This close-up photograph captures three delicate white flowers—likely from the same plant—with five
-    pristine petals each and subtle yellow centers.
+  description: This close-up photograph captures three delicate white flowers—likely from the same plant—with five pristine
+    petals each and subtle yellow centers.
   date_original: '2025-12-01 10:36:04'
   source_ref: File:Tranquil White Blossoms in Soft Focus.jpg
   file_or_record: File:Tranquil White Blossoms in Soft Focus.jpg
@@ -70,6 +70,14 @@ note: '一张 2025 年 12 月 1 日上午拍摄的柔焦花卉照片：柔焦里
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 07df866c2247bf8d5275833a97e4b143b92ef59ddee73210a845bfd2e0015409
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《柔焦中的白花》，作者或署名为Derk29，年代著录为2025-12-01 10:36:04。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Tranquil White Blossoms in Soft Focus.jpg by Derk29 (c. 2025) is a photographic print work in the regional
+  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
+  is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2025-12-01 10:36:04，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Tranquil White Blossoms in Soft Focus.jpg (Derk29, 2025) serves as a
+  photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 
@@ -82,3 +90,9 @@ image_sha256: 07df866c2247bf8d5275833a97e4b143b92ef59ddee73210a845bfd2e0015409
 这张全柔焦的白色花簇，正是「选择虚化」的极端样本：没有清晰主体，整帧都是氛围——景深控制练习的另一面就在这里：什么时候收小光圈，什么时候放开。
 
 看这张照片先找「虚化」的意图：整帧没有一处锐利——这是故意的选择，不是失手；同一支镜头收小光圈，花会全部站直。
+
+## English
+
+Tranquil White Blossoms in Soft Focus.jpg by Derk29 (c. 2025) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Tranquil White Blossoms in Soft Focus.jpg (Derk29, 2025) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

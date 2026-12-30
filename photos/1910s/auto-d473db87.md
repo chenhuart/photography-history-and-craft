@@ -80,6 +80,13 @@ note: '一张 1912 年的纪实照片：南安普敦港的泰坦尼克号邮轮�
   来源为维基共享资源，公有领域。看这张照片先注意船体与码头的关系：缆绳、吊臂与岸上人群的尺度对比，说明这张照片的记录重点是『船在港口中』而非出发仪式——这种平常视角在沉船后显得格外沉重：它拍下的正是灾难前最后的日常。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《RMS Titanic passenger liner in Southampton》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1912 by the attributed maker, RMS Titanic passenger liner in Southampton belongs to the visual
+  tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual
+  tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, RMS Titanic passenger liner in Southampton (the attributed maker, 1912) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![RMS Titanic passenger liner in Southam](https://photo20c.chenhua.net/photos/1910s/auto-d473db87-d414cdb8.jpg)
@@ -89,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 泰坦尼克号 1912 年 4 月 10 日自南安普敦启航，四天后沉没；这艘白星航运公司的邮轮是当时世界上最庞大的船舶之一。这批港口照片记录了船只停靠与出航的日常状态——在灾难成为历史符号之前，它首先是一艘在码头正常工作的船；日常与非日常之间，只隔了四天。
 
 来源为维基共享资源，公有领域。看这张照片先注意船体与码头的关系：缆绳、吊臂与岸上人群的尺度对比，说明这张照片的记录重点是『船在港口中』而非出发仪式——这种平常视角在沉船后显得格外沉重：它拍下的正是灾难前最后的日常。
+
+## English
+
+Created around 1912 by the attributed maker, RMS Titanic passenger liner in Southampton belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, RMS Titanic passenger liner in Southampton (the attributed maker, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

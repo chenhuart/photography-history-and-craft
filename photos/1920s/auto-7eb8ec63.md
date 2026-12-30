@@ -39,9 +39,9 @@ license_snapshot:
   fetched_at: '2026-11-09T10:24:02'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: 'Geschiedenis Luchtvaart Nederland, proef met een pop aan een parachute, SFA002001022 | Omschrijving:
-    Geschiedenis Luchtvaart Nederland, proef met een pop aan een parachute. De Heer Sablesac [de pop] na zijn geslaagde
-    parachutesprong, wordt opgeraapt en met een terreinauto van de KLM teruggebracht. | https://beeldbank.spaarnestadphoto.com/search.pp?flush=1&multikeyword=SFA002001022&searchtype=0#ctr-thumbnails
+  description: 'Geschiedenis Luchtvaart Nederland, proef met een pop aan een parachute, SFA002001022 | Omschrijving: Geschiedenis
+    Luchtvaart Nederland, proef met een pop aan een parachute. De Heer Sablesac [de pop] na zijn geslaagde parachutesprong,
+    wordt opgeraapt en met een terreinauto van de KLM teruggebracht. | https://beeldbank.spaarnestadphoto.com/search.pp?flush=1&multikeyword=SFA002001022&searchtype=0#ctr-thumbnails
     | between 1920 and 1940 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1920-00-00T00:00:00Z/9,P1326,+1940-00-00T00:00:00Z/9'
   date_original: '1920'
   source_ref: File:Geschiedenis Luchtvaart Nederland, proef met een pop aan een parachute, SFA002001022.jpg
@@ -86,6 +86,15 @@ note: '一张约 1920 年的荷兰航空史纪实照片：一次降落伞实验�
   看这张照片先找被回收的玩偶与地面车辆——一次「成功」的实验，在镜头里只是一次寻常的收尾，而这恰是技术史的本色：成功被记录，失败被遗忘，留下的都是照片。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Geschiedenis Luchtvaart Nederland, proef met een pop aan een parachute, SFA00200》，作者或署名为作者不详（源站未著录），年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1920 by the attributed maker, Geschiedenis Luchtvaart Nederland, proef met een pop aan een
+  parachute, SFA002001022 belongs to the visual tradition of transregional contexts and is rendered in photographic print.
+  It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then
+  check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Geschiedenis Luchtvaart Nederland, proef met een pop aan een parachute,
+  SFA00200 (the attributed maker, 1920) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![Geschiedenis Luchtvaart Nederland, pro](https://photo20c.chenhua.net/photos/1920s/auto-7eb8ec63-cc2ebd9a.jpg)
@@ -97,3 +106,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 第一次世界大战后，降落伞从军用装备转向民用与救生装置研究，以假人和重物试跳取得数据是当时的标准验证流程，这类影像正是技术链条的档案证据；照片不追求构图，只求记录，反而保留了实验现场的原始质地，也让我们看见早期航空安全的论证方式。
 
 看这张照片先找被回收的玩偶与地面车辆——一次「成功」的实验，在镜头里只是一次寻常的收尾，而这恰是技术史的本色：成功被记录，失败被遗忘，留下的都是照片。
+
+## English
+
+Created around 1920 by the attributed maker, Geschiedenis Luchtvaart Nederland, proef met een pop aan een parachute, SFA002001022 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Geschiedenis Luchtvaart Nederland, proef met een pop aan een parachute, SFA00200 (the attributed maker, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

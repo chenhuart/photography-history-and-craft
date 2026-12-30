@@ -66,6 +66,15 @@ note: '画面呈现博纳尔的肖像素描或版画肖像，标注为艺术家�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: ff69436f5100df25e00cddea7d6621fd162866213cd694ebcb57282cd8197f83
+description_zh: 本页是一件收录于欧洲图像序列的摄影文献《博纳尔肖像艺术版》，作者或署名为Odilon Redon，年代著录为1902 date QS:P571,+1902-00-00T00:00:00Z/。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Odilon Redon - Portrait of Bonnard (Artist's Proof) - Google Art Project.jpg (Odilon Redon, c. 1902) is a
+  photography work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look
+  first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
+  and collection details.
+why_here_zh: 该条目为欧洲序列补充一件摄影样本，年代著录为1902 date QS:P571,+1902-00-00T00:00:00Z/，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Odilon Redon - Portrait of Bonnard (Artist's Proof) - Google Art Project.jpg (Odilon
+  Redon, 1902) serves as a photography example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 
@@ -74,3 +83,9 @@ image_sha256: ff69436f5100df25e00cddea7d6621fd162866213cd694ebcb57282cd8197f83
 画面呈现博纳尔的肖像素描或版画肖像，标注为艺术家自留样张（艺术家试印，artist proof）——雷东是法国象征主义画家，博纳尔是他同时代的画家兼朋友；版画工坊里，艺术家自留的样张用于核对版本质量：试印与样张是正式印刷前的验证环节，工坊惯例是正式版之外的少量留样供艺术家比对与签署。校样是正式输出前的验证：印刷校样检查颜色与版式，艺术家的自留样张检查版本质量；试印就是出厂前的软打样——正式印之前，先让颜色落在纸上看一眼。
 
 这张印样先看线条：版画肖像的刀法与层次——雷东的炭笔与石版语言如何转成版画；再看样张标记——艺术家自留的那一版，往往是质量与情感的锚点。雷东的版画以石版与 lithograph 为主，他的自留样张常常只有个位数，是版画收藏里最被珍视的部分。
+
+## English
+
+Odilon Redon - Portrait of Bonnard (Artist's Proof) - Google Art Project.jpg (Odilon Redon, c. 1902) is a photography work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Odilon Redon - Portrait of Bonnard (Artist's Proof) - Google Art Project.jpg (Odilon Redon, 1902) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

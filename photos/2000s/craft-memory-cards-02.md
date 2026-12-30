@@ -67,6 +67,13 @@ note: '一张 2009 年 5 月 4 日由 Afrank99 拍摄的 CompactFlash 转 SD 适
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 5ec6b1a36ef9f228507c9888f405de7b5bab620eccfa74e9ce3aa25668f2f526
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《CF 转 SD 适配器》，作者或署名为Afrank99，年代著录为2009-05-04 16:02。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 2009 and attributed to Afrank99, CompactFlash SecureDigital Adapter.jpg uses photographic print
+  to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition,
+  comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2009-05-04 16:02，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, CompactFlash SecureDigital Adapter.jpg (Afrank99, 2009) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -75,3 +82,9 @@ image_sha256: 5ec6b1a36ef9f228507c9888f405de7b5bab620eccfa74e9ce3aa25668f2f526
 一张 2009 年 5 月 4 日由 Afrank99 拍摄的 CompactFlash 转 SD 适配器照片：记录来源维基共享资源，授权 CC BY-SA 3.0。画面呈现 CF 卡转 SD 卡的适配器——卡口规格的更替期，适配器是过渡期的桥：老机身用 CF 卡，新设备用 SD 卡，适配器让两种规格互相兼容，物理接口的统一总是慢于设备的更替，适配器就是慢出来的那段时间里的桥。存储卡是消耗件也是瓶颈：速度决定连拍与视频上限，容量决定带多少帧出门；从 8MB CF 卡到 CFexpress，卡口规格更替期适配器是过渡的桥——但别把适配器当常态，它多一个故障点；能直插就别转接。
 
 这张照片先想卡口更替史：CF 到 SD 再到 CFexpress——每一代适配器都是过渡的代价；再看适配器的触点——多一组触点就多一个故障点。适配器时代的经验是：能直插就直插，转接只用于应急——每多一个转接环节，数据安全就多一分不确定性。
+
+## English
+
+Dated around 2009 and attributed to Afrank99, CompactFlash SecureDigital Adapter.jpg uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, CompactFlash SecureDigital Adapter.jpg (Afrank99, 2009) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

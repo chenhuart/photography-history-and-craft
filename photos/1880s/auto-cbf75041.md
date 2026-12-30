@@ -37,12 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-09T07:27:40'
   raw_license: Public domain
   credit: File URL IIIF manifest Catalog record
-  description: Miami and Erie Canal Lock photographs - DPLA - 02d6f9c193ca64978e408b5e50a34a5d (page 2) | To navigate
-    the different elevations of the natural terrain, canals were built with locks. The structure consisted of two
-    gated areas in the canal. When a boat entered the lock, the gate would close behind it and the water level would
-    be raised, floating the boat to the higher elevation. When the water level inside the lock equaled that on the
-    other side of the gate, the boat would be released. This 6" x 4" (15.24 by 10.16 cm) photograph shows a boat
-    entering one of the locks near Grand Rapids, Ohio. A s
+  description: Miami and Erie Canal Lock photographs - DPLA - 02d6f9c193ca64978e408b5e50a34a5d (page 2) | To navigate the
+    different elevations of the natural terrain, canals were built with locks. The structure consisted of two gated areas
+    in the canal. When a boat entered the lock, the gate would close behind it and the water level would be raised, floating
+    the boat to the higher elevation. When the water level inside the lock equaled that on the other side of the gate, the
+    boat would be released. This 6" x 4" (15.24 by 10.16 cm) photograph shows a boat entering one of the locks near Grand
+    Rapids, Ohio. A s
   date_original: '1880'
   source_ref: File:Miami and Erie Canal Lock photographs - DPLA - 02d6f9c193ca64978e408b5e50a34a5d (page 2).jpg
   file_or_record: File:Miami and Erie Canal Lock photographs - DPLA - 02d6f9c193ca64978e408b5e50a34a5d (page 2).jpg
@@ -87,6 +87,16 @@ note: '一张约 1880 年的摄影影像：迈阿密-伊利运河船闸（Miami 
   看这张照片先找闸室的闸门与水位结构，再看两岸地形——船闸的工作原理，在照片里是看得见的阶梯。船闸影像记录的是基础设施黄金期的日常，也是运河时代的存档。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Miami and Erie Canal Lock photographs - DPLA - 02d6f9c193ca64978e408b5e50a34a5d 》，作者或署名为File
+  URL IIIF manifest Catalog record，年代著录为1880。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1880 and attributed to File URL IIIF manifest Catalog record, Miami and Erie Canal Lock photographs
+  - DPLA - 02d6f9c193ca64978e408b5e50a34a5d (page 2) uses photographic print to address selected themes imagery in the visual
+  culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related
+  works from the same region and period.
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1880，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Miami and Erie Canal Lock photographs - DPLA - 02d6f9c193ca64978e408b5e50a34a5d  (File
+  URL IIIF manifest Catalog record, 1880) serves as a photographic print example of selected themes imagery and a point of
+  comparison with related works from the same region and across regions.
 ---
 
 ![Miami and Erie Canal Lock photographs - DPLA - 02d6f9c193ca64978e408b5e50a34a5d (page 2)](https://photo19c.chenhua.net/photos/1880s/auto-cbf75041-05c70ab3.jpg)
@@ -98,3 +108,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1880 年代，运河运输正被铁路挤压，船闸影像因此带有「基础设施黄金期」的记录性质。
 
 看这张照片先找闸室的闸门与水位结构，再看两岸地形——船闸的工作原理，在照片里是看得见的阶梯。船闸影像记录的是基础设施黄金期的日常，也是运河时代的存档。
+
+## English
+
+Dated around 1880 and attributed to File URL IIIF manifest Catalog record, Miami and Erie Canal Lock photographs - DPLA - 02d6f9c193ca64978e408b5e50a34a5d (page 2) uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the North America sequence, Miami and Erie Canal Lock photographs - DPLA - 02d6f9c193ca64978e408b5e50a34a5d  (File URL IIIF manifest Catalog record, 1880) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

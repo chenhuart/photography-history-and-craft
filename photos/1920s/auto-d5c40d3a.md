@@ -39,13 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-09T11:45:34'
   raw_license: Public domain
   credit: 'FOTO:Fortepan — ID 18212 : Adományozó/Donor: Unknown. archive copy at the Wayback Machine'
-  description: 'Bathing suit, bathing, river, pier, deck chair, shore, lake, water surface, summer Fortepan 18212
-    | Tags: bathing suit, bathing, river, pier, deck chair, shore, lake, water surface, summer | http://www.fortepan.hu/_photo/download/fortepan_26055.jpg
+  description: 'Bathing suit, bathing, river, pier, deck chair, shore, lake, water surface, summer Fortepan 18212 | Tags:
+    bathing suit, bathing, river, pier, deck chair, shore, lake, water surface, summer | http://www.fortepan.hu/_photo/download/fortepan_26055.jpg
     archive copy at the Wayback Machine | 1920'
   date_original: '1920'
   source_ref: File:Bathing suit, bathing, river, pier, deck chair, shore, lake, water surface, summer Fortepan 18212.jpg
-  file_or_record: File:Bathing suit, bathing, river, pier, deck chair, shore, lake, water surface, summer Fortepan
-    18212.jpg
+  file_or_record: File:Bathing suit, bathing, river, pier, deck chair, shore, lake, water surface, summer Fortepan 18212.jpg
 evidence:
   claim: 1920 《Bathing suit, bathing, river, pier, de》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
@@ -86,6 +85,15 @@ note: '一张 1920 年的湖滨纪实照片：泳装、戏水、码头、躺椅�
   看这张照片先找码头与躺椅的位置——水的用法决定了岸的形状，也决定了度假的节奏；无名者的夏天，比名人的旅行更接近时代。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Bathing suit, bathing, river, pier, deck chair, shore, lake, water surface, summ》，作者或署名为作者不详（源站未著录），年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1920 by the attributed maker, Bathing suit, bathing, river, pier, deck chair, shore, lake,
+  water surface, summer Fortepa belongs to the visual tradition of transregional contexts and is rendered in photographic
+  print. It can be read as a landscape image within regional visual tradition: begin with composition, light and surface,
+  then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Bathing suit, bathing, river, pier, deck chair, shore, lake, water surface,
+  summ (the attributed maker, 1920) serves as a photographic print example of landscape imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![Bathing suit, bathing, river, pier, de](https://photo20c.chenhua.net/photos/1920s/auto-d5c40d3a-1eeada89.jpg)
@@ -97,3 +105,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 二十年代的湖滨度假以泳装、码头与躺椅为标配，照片多为业余或影室记录，不为发表而生；Fortepong 的价值正在这类无名的休闲影像——它们不著名，却让「过去怎么过夏天」有图可查，是社会史的常规材料。
 
 看这张照片先找码头与躺椅的位置——水的用法决定了岸的形状，也决定了度假的节奏；无名者的夏天，比名人的旅行更接近时代。
+
+## English
+
+Created around 1920 by the attributed maker, Bathing suit, bathing, river, pier, deck chair, shore, lake, water surface, summer Fortepa belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a landscape image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Bathing suit, bathing, river, pier, deck chair, shore, lake, water surface, summ (the attributed maker, 1920) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

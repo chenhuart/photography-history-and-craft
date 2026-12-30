@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-11T21:40:14'
   raw_license: CC BY 4.0
   credit: Own work
-  description: “Fine Art Print 1/3” is a limited-edition fine art print from the conceptual art project Light and
-    Relic by Sebastian Blume. The image shows a photographic documentation of the physical print as an ob
+  description: “Fine Art Print 1/3” is a limited-edition fine art print from the conceptual art project Light and Relic by
+    Sebastian Blume. The image shows a photographic documentation of the physical print as an ob
   date_original: '2025'
   source_ref: File:Fine Art Print 1-3 — Light and Relic.jpg
   file_or_record: File:Fine Art Print 1-3 — Light and Relic.jpg
@@ -60,8 +60,7 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/2/2d/Fine_Art_Print_1-3_%E2%80%94_Light_and_Relic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/2/2d/Fine_Art_Print_1-3_%E2%80%94_Light_and_Relic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: '一张 2025 年上传的限量微喷照片：概念艺术项目《光与遗物》的限量艺术微喷，SebastianBlumeArt 摄，CC BY 4.0 授权；源站题名即「Fine Art Print 1-3——Light and
-  Relic」。
+note: '一张 2025 年上传的限量微喷照片：概念艺术项目《光与遗物》的限量艺术微喷，SebastianBlumeArt 摄，CC BY 4.0 授权；源站题名即「Fine Art Print 1-3——Light and Relic」。
 
   原注的读法是「收藏品身份的三件套」：编号 1/3 的手写标记——版次、编号与签名。限量版画的意义在编号与签名：1/3 的手写标记承诺了稀缺性与作者责任；版数一旦卖完就不再加印，编号是藏品的身份，也是作者对作品流通的控制。数字微喷时代，限量靠的是承诺而非物理限制。
 
@@ -71,6 +70,13 @@ note: '一张 2025 年上传的限量微喷照片：概念艺术项目《光与�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: af839891e8ff73b76b4f20450ed693a8fb3d169b445acd1aa8ae27c95ac752eb
+description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《限量艺术微喷 1/3》，作者或署名为SebastianBlumeArt，年代著录为2025。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 2025 and attributed to SebastianBlumeArt, Fine Art Print 1-3 — Light and Relic.jpg uses photographic
+  print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition,
+  comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2025，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Fine Art Print 1-3 — Light and Relic.jpg (SebastianBlumeArt, 2025) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -83,3 +89,9 @@ image_sha256: af839891e8ff73b76b4f20450ed693a8fb3d169b445acd1aa8ae27c95ac752eb
 限量微喷的稀有性不在技术门槛，而在作者对版数的承诺——1/3 就是承诺的凭证；签名、版次、编号三件套齐了，作品才从「印刷品」变成「收藏品」。
 
 看这张微喷先找编号：1/3 的手写标记就是它的身份证——签名、版次、编号三件套齐了，作品才从「印刷品」变成「收藏品」；限量微喷的稀有性不在技术，而在作者对版数的承诺——这张 1/3 就是承诺的凭证。
+
+## English
+
+Dated around 2025 and attributed to SebastianBlumeArt, Fine Art Print 1-3 — Light and Relic.jpg uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, Fine Art Print 1-3 — Light and Relic.jpg (SebastianBlumeArt, 2025) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

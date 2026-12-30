@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T11:43:03'
   raw_license: Public domain
   credit: Detroit Photographic Company (publisher)
-  description: Havana - Palacio de Gobierno | Photomechanical print (postcard) Undivided back No. 5388 | Digital
-    scan of postcard | 1900
+  description: Havana - Palacio de Gobierno | Photomechanical print (postcard) Undivided back No. 5388 | Digital scan of postcard
+    | 1900
   date_original: '1900'
   source_ref: File:Havana - Palacio de Gobierno.jpg
   file_or_record: File:Havana - Palacio de Gobierno.jpg
@@ -79,6 +79,14 @@ note: '一张 1900 年的明信片：古巴哈瓦那的政府宫（Palacio de Go
   看这张明信片先找广场与立面：一座政府宫的姿态，是由它与广场的关系决定的——台阶、柱廊与广场的进深，就是权力的空间语法。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中南美图像序列的明信片文献《Havana - Palacio de Gobierno》，作者或署名为Detroit Photographic Company，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1900 by Detroit Photographic Company, Havana - Palacio de Gobierno belongs to the visual tradition
+  of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为中南美序列补充一件明信片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Havana - Palacio de Gobierno (Detroit Photographic Company, 1900) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Havana - Palacio de Gobierno](https://photo20c.chenhua.net/photos/1900s/auto-54fda4e8-9cf12837.jpg)
@@ -88,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 哈瓦那政府宫位于武器广场旁，是西班牙殖民时期哈瓦那行政权力的中枢；世纪之交的古巴在美西战争（1898）后进入美军占领与共和国筹备期，政府建筑的象征意义被放大——权力更迭的年代，宫殿与广场的影像就是政治地理的图解。底特律摄影公司是当时美国最大的风景明信片出版商之一，以彩色石印与照相铜版印制拉美风景，哈瓦那因其 proximity 与异域性是热门题材。照片经维基共享资源开放，公有领域。
 
 看这张明信片先找广场与立面：一座政府宫的姿态，是由它与广场的关系决定的——台阶、柱廊与广场的进深，就是权力的空间语法。
+
+## English
+
+Created around 1900 by Detroit Photographic Company, Havana - Palacio de Gobierno belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Havana - Palacio de Gobierno (Detroit Photographic Company, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

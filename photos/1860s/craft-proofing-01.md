@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-11T21:40:14'
   raw_license: Public domain
   credit: 'Library of Congress Catalog: http://lccn.loc.gov/2003654189 Image download: https://cdn.loc.gov/serv'
-  description: 'Title: Sheet no. 101 [proof sheet of trade cards for whiskey] Physical description: 1 print. Notes:
-    Associated name on shelflist card: Gibson; This record contains unverified data from PGA shelflist c'
+  description: 'Title: Sheet no. 101 [proof sheet of trade cards for whiskey] Physical description: 1 print. Notes: Associated
+    name on shelflist card: Gibson; This record contains unverified data from PGA shelflist c'
   date_original: '1864'
   source_ref: File:Sheet no. 101 (proof sheet of trade cards for whiskey) LCCN2003654189.jpg
   file_or_record: File:Sheet no. 101 (proof sheet of trade cards for whiskey) LCCN2003654189.jpg
@@ -60,14 +60,21 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Sheet_no._101_%28proof_sheet_of_trade_cards_for_whiskey%29_LCCN2003654189.jpg/1920px-Sheet_no._101_%28proof_sheet_of_trade_cards_for_whiskey%29_LCCN2003654189.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/d/db/Sheet_no._101_%28proof_sheet_of_trade_cards_for_whiskey%29_LCCN2003654189.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: '一张 1864 年威士忌贸易卡片校样版的照片：题为「第 101 号版张」，是一整版商业贸易卡片的校样，源自美国国会图书馆藏（编号 LCCN2003654189），公有领域。贸易卡片是随商品附送或贴在店头的宣传小卡，19
-  世纪是酒商常用的广告载体；校样版则是正式印刷前打出的验证版——查颜色、查对版、查版式，确认无误才上机量产。校样是正式输出前的验证：印刷校样检查颜色与版式，艺术家自留的样张检查版本质量；试印的逻辑相同——正式印之前，先让颜色落在纸上看一眼。这张纸的价值在「-before」：一张校样把缺陷挡在版上，万张量产之后损失就要乘以万倍。
+note: '一张 1864 年威士忌贸易卡片校样版的照片：题为「第 101 号版张」，是一整版商业贸易卡片的校样，源自美国国会图书馆藏（编号 LCCN2003654189），公有领域。贸易卡片是随商品附送或贴在店头的宣传小卡，19 世纪是酒商常用的广告载体；校样版则是正式印刷前打出的验证版——查颜色、查对版、查版式，确认无误才上机量产。校样是正式输出前的验证：印刷校样检查颜色与版式，艺术家自留的样张检查版本质量；试印的逻辑相同——正式印之前，先让颜色落在纸上看一眼。这张纸的价值在「-before」：一张校样把缺陷挡在版上，万张量产之后损失就要乘以万倍。
 
 
   这张校样先数网格：一版排几张卡、之间留多少出血位——19 世纪商业印刷的节约术全在版式里。校样版还有一层用途：寄给远处的客户或代理商确认，印刷时代的「远程审校」靠的就是它。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 89252bc0ef0470fe64c2a6a52824cf4a1a1ff0bbf220af03246cd91b141538c0
+description_zh: 本页是一件收录于北美图像序列的摄影文献《威士忌酒卡片校样版》，作者或署名为Popular Graphic Arts，年代著录为1864。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Sheet no. 101 (proof sheet of trade cards for whiskey) LCCN2003654189.jpg by Popular Graphic Arts (c. 1864)
+  is a photography work in the regional visual tradition tradition of North America. The image opens a selected themes theme:
+  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为1864，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Sheet no. 101 (proof sheet of trade cards for whiskey) LCCN2003654189.jpg (Popular
+  Graphic Arts, 1864) serves as a photography example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 
@@ -76,3 +83,9 @@ image_sha256: 89252bc0ef0470fe64c2a6a52824cf4a1a1ff0bbf220af03246cd91b141538c0
 一张 1864 年威士忌贸易卡片校样版的照片：题为「第 101 号版张」，是一整版商业贸易卡片的校样，源自美国国会图书馆藏（编号 LCCN2003654189），公有领域。贸易卡片是随商品附送或贴在店头的宣传小卡，19 世纪是酒商常用的广告载体；校样版则是正式印刷前打出的验证版——查颜色、查对版、查版式，确认无误才上机量产。校样是正式输出前的验证：印刷校样检查颜色与版式，艺术家自留的样张检查版本质量；试印的逻辑相同——正式印之前，先让颜色落在纸上看一眼。这张纸的价值在「-before」：一张校样把缺陷挡在版上，万张量产之后损失就要乘以万倍。
 
 这张校样先数网格：一版排几张卡、之间留多少出血位——19 世纪商业印刷的节约术全在版式里。校样版还有一层用途：寄给远处的客户或代理商确认，印刷时代的「远程审校」靠的就是它。
+
+## English
+
+Sheet no. 101 (proof sheet of trade cards for whiskey) LCCN2003654189.jpg by Popular Graphic Arts (c. 1864) is a photography work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the North America sequence, Sheet no. 101 (proof sheet of trade cards for whiskey) LCCN2003654189.jpg (Popular Graphic Arts, 1864) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -64,20 +64,26 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 3ca4068da8e441a2e86df35d8889a6acc3da333b971bf9d67c5a1966fb21be96
 image_processing: long-edge-1600-q82
-note: '一帧摄于 1866 至 1873 年间的中国风景照片：馆藏题名无题，括注指向跑马地（Happy Valley）墓园。记录署名威廉·普赖尔·弗洛伊德（William Pryor Floyd，1834 至 1900
-  年前后，英国人），来源克利夫兰艺术博物馆，馆藏编号 2020.232，以 CC0 开放。
+note: '一帧摄于 1866 至 1873 年间的中国风景照片：馆藏题名无题，括注指向跑马地（Happy Valley）墓园。记录署名威廉·普赖尔·弗洛伊德（William Pryor Floyd，1834 至 1900 年前后，英国人），来源克利夫兰艺术博物馆，馆藏编号
+  2020.232，以 CC0 开放。
 
 
   源站未另附画面著录，可参照的是：1860 年代在华南活动的外籍摄影师多为在华洋行、海关与旅华洋人的职业雇员，墓园、口岸街市与城郊是当时影像最常见的题材；这一年代的影像多为蛋白纸基印相，影调偏暖、质感柔和，早期印相尺寸普遍不大。具体画面布局须以原片为准。
 
 
-  1860 年代正是摄影从工艺实验走向旅行记录的时代：湿版玻璃负片自 1850 年代中期普及后，携带与复制都比火棉胶时代便利，风景与风土影像开始成系列出现。克利夫兰艺术博物馆近年陆续入藏一批 19 世纪影像档案，这批作品即其中一组。CC0
-  意味着图像可不受限制地下载与再利用，包括商业使用。
+  1860 年代正是摄影从工艺实验走向旅行记录的时代：湿版玻璃负片自 1850 年代中期普及后，携带与复制都比火棉胶时代便利，风景与风土影像开始成系列出现。克利夫兰艺术博物馆近年陆续入藏一批 19 世纪影像档案，这批作品即其中一组。CC0 意味着图像可不受限制地下载与再利用，包括商业使用。
 
 
   看这张照片先分辨墓园的空间层：碑石与围墙构成中景，华南的植被与天光垫出远景——那是 1860 年代通商口岸边缘的安静一角，再看影像的暖调与边角痕迹，判断印相的老化状态。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Untitled (Happy Valley Cemetery, Hong Kong)》，作者或署名为William Pryor Floyd，年代著录为1866–73。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1866 and attributed to William Pryor Floyd, Untitled (Happy Valley Cemetery, Hong Kong) uses
+  photographic print to address landscape imagery in the visual culture of China. Read it as part of regional visual tradition,
+  comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为1866–73，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the China sequence, Untitled (Happy Valley Cemetery, Hong Kong) (William Pryor Floyd, 1866) serves as a photographic
+  print example of landscape imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Untitled (Happy Valley Cemetery, Hong Kong)](https://photo19c.chenhua.net/photos/1860s/cle-5595cea5-3ca4068d.jpg)
@@ -89,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代正是摄影从工艺实验走向旅行记录的时代：湿版玻璃负片自 1850 年代中期普及后，携带与复制都比火棉胶时代便利，风景与风土影像开始成系列出现。克利夫兰艺术博物馆近年陆续入藏一批 19 世纪影像档案，这批作品即其中一组。CC0 意味着图像可不受限制地下载与再利用，包括商业使用。
 
 看这张照片先分辨墓园的空间层：碑石与围墙构成中景，华南的植被与天光垫出远景——那是 1860 年代通商口岸边缘的安静一角，再看影像的暖调与边角痕迹，判断印相的老化状态。
+
+## English
+
+Dated around 1866 and attributed to William Pryor Floyd, Untitled (Happy Valley Cemetery, Hong Kong) uses photographic print to address landscape imagery in the visual culture of China. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the China sequence, Untitled (Happy Valley Cemetery, Hong Kong) (William Pryor Floyd, 1866) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

@@ -64,8 +64,7 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 47353aeb575e640e27859090213902b9ae8025d677aa38c71bb897f7f8995db3
 image_processing: long-edge-1600-q82
-note: '一张 1863–70 年间的照片：《阿格拉，珍珠寺内的Moti Masjid：整个侧廊的视野》。记录署名塞缪尔·博恩（Samuel Bourne，1834–1912），藏克利夫兰艺术博物馆（编号 2024.5.42），CC0
-  开放。源站未附著录描述，画面以题名为准。
+note: '一张 1863–70 年间的照片：《阿格拉，珍珠寺内的Moti Masjid：整个侧廊的视野》。记录署名塞缪尔·博恩（Samuel Bourne，1834–1912），藏克利夫兰艺术博物馆（编号 2024.5.42），CC0 开放。源站未附著录描述，画面以题名为准。
 
   珍珠寺（Moti Masjid）是沙贾汗在阿格拉红堡内以白色大理石建成的宫殿清真寺，因墙面光泽如珠得名；1857 年印度兵变后英军收复阿格拉，红堡成为英属印度的权力象征，其建筑随即被系统拍摄。博恩与希尔的 1860 年代印度影集是这批影像的骨干。
 
@@ -74,6 +73,14 @@ note: '一张 1863–70 年间的照片：《阿格拉，珍珠寺内的Moti Mas
   补充：画面为阿格拉珍珠寺侧廊视野，寺廊与柱列构成主体；观看时先找侧廊的走向，再看柱列的排布。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle by Samuel Bourne (c. 1863) is a photographic
+  print work in the regional visual tradition tradition of South Asia. The image opens a selected themes theme: consider how
+  the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle (Samuel Bourne,
+  1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle](https://photo19c.chenhua.net/photos/1860s/cle-09ea3bc0-47353aeb.jpg)
@@ -84,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这张照片先找列柱与拱廊的重复节奏：「整个侧廊」的题名提示取景覆盖殿内一整排柱间——建筑摄影在 1860 年代的功能，是把异域建筑变成可测量的秩序。
 补充：画面为阿格拉珍珠寺侧廊视野，寺廊与柱列构成主体；观看时先找侧廊的走向，再看柱列的排布。
+
+## English
+
+Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle by Samuel Bourne (c. 1863) is a photographic print work in the regional visual tradition tradition of South Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the South Asia sequence, Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle (Samuel Bourne, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

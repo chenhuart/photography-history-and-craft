@@ -66,6 +66,16 @@ note: '一张 2008 年 12 月 10 日由 Tony Webster from Minneapolis 拍摄的�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 4e73b1dc41906922d426031b3ca068d2847ed99c29db036a6cda5d68436725a2
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《带束光筒的影室灯》，作者或署名为Tony Webster from Minneapolis, Minnesota，年代著录为Taken on 10 December
+  2008, 00:56。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Photography Studio with Lights, Barn Doors (16805857923).jpg by Tony Webster from Minneapolis, Minnesota,
+  United S (c. 2008) is a photographic print work in the regional visual tradition tradition of transregional contexts. The
+  image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how
+  the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为Taken on 10 December 2008, 00:56，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Photography Studio with Lights, Barn Doors (16805857923).jpg (Tony Webster
+  from Minneapolis, Minnesota, 2008) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 
@@ -74,3 +84,9 @@ image_sha256: 4e73b1dc41906922d426031b3ca068d2847ed99c29db036a6cda5d68436725a2
 一张 2008 年 12 月 10 日由 Tony Webster from Minneapolis 拍摄的带束光筒的影室灯组照片：记录来源维基共享资源，授权 CC BY 2.0。画面呈现装束光筒（barn doors）的影室灯：灯头前加装四片束光板，收出硬光斑——影室布光从控制光的边界开始：束光筒让光只打在需要的区域，不洒向背景与镜头，光的「形状」就是布光的语言。灯架、引闪、柔光箱、反光罩各就各位，每件附件都是一个「限制器」：限制光的方向、范围与软硬。器材的完好与归位是布光效率的前提——灯架不锁紧、引闪不配对，再好的光位也摆不出来；布光的失败大多不是创意问题，是器材纪律问题。
 
 影室设备先查完好的归位：灯架锁紧、引闪配对、附件齐全——布光效率藏在器材纪律里；再看束光板的角度——光斑的边界就是控光的边界。束光板的开合角度可以无级调整：光斑从窄条到全开，一盏灯的控光范围就能覆盖多种布光需求。
+
+## English
+
+Photography Studio with Lights, Barn Doors (16805857923).jpg by Tony Webster from Minneapolis, Minnesota, United S (c. 2008) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Photography Studio with Lights, Barn Doors (16805857923).jpg (Tony Webster from Minneapolis, Minnesota, 2008) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

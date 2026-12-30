@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 5101d71b9948d3326bcdb0e45a651fb081f3d5f01b3715259730eb589dfbebb3
 image_processing: long-edge-1600-q82
-note: '一张 1877 年的摄影影像，题名《Sufferers from the Floods》（受灾的灾民），作者为苏格兰摄影家约翰·汤姆逊（John Thomson，1837–1921）；来源为克利夫兰艺术博物馆（馆藏编号
-  2019.52），CC0 1.0 开放。
+note: '一张 1877 年的摄影影像，题名《Sufferers from the Floods》（受灾的灾民），作者为苏格兰摄影家约翰·汤姆逊（John Thomson，1837–1921）；来源为克利夫兰艺术博物馆（馆藏编号 2019.52），CC0
+  1.0 开放。
 
 
   源站未提供画面著录，可确认的信息来自题名与作者背景：汤姆逊是早期到访中国最重要的摄影家之一，足迹遍及中国沿海口岸与内陆，也拍摄东南亚与中东；他既做影像记录，也写游记，是那个年代「摄影作为田野方法」的代表。洪灾是传统农业社会最沉重的灾害之一，晚清沿河沿海地区水患频发，灾民影像因此成为
@@ -78,6 +78,13 @@ note: '一张 1877 年的摄影影像，题名《Sufferers from the Floods》（
   看这张照片先看人物群像的状态——衣着、庇护物与神情；再想汤姆逊的镜头立场：他把灾民当作严肃的记录对象，而非猎奇素材。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Sufferers from the Floods》，作者或署名为John Thomson，年代著录为1877。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1877 and attributed to John Thomson, Sufferers from the Floods uses photographic print to address
+  selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
+  its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1877，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Sufferers from the Floods (John Thomson, 1877) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Sufferers from the Floods](https://photo19c.chenhua.net/photos/1870s/cle-c694d5c2-5101d71b.jpg)
@@ -89,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1877 年前后中国北方的旱灾与华南的水患均见诸记录，这类照片兼具纪实与公共传播的功能。
 
 看这张照片先看人物群像的状态——衣着、庇护物与神情；再想汤姆逊的镜头立场：他把灾民当作严肃的记录对象，而非猎奇素材。
+
+## English
+
+Dated around 1877 and attributed to John Thomson, Sufferers from the Floods uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Sufferers from the Floods (John Thomson, 1877) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

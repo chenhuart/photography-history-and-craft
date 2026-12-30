@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 6ca93b76865c4fc653c24f227073466c2822d3022e285da5d5458918c35a1251
 image_processing: long-edge-1600-q82
-note: '一张约 1882 至 87 年拍于南亚的照片：占西（Jhansi）「威廉姆斯先生宅」（Mr. William’s House），为达亚尔 album 册页中的一幅，以背面（verso）编号 2023.121.9.1
-  存藏。记录署名拉贾·丁·达亚尔（Raja Deen Dayal，1844–1905），现藏克利夫兰艺术博物馆，以 CC0 开放；源站未附著录，画面内容以题名为据。
+note: '一张约 1882 至 87 年拍于南亚的照片：占西（Jhansi）「威廉姆斯先生宅」（Mr. William’s House），为达亚尔 album 册页中的一幅，以背面（verso）编号 2023.121.9.1 存藏。记录署名拉贾·丁·达亚尔（Raja
+  Deen Dayal，1844–1905），现藏克利夫兰艺术博物馆，以 CC0 开放；源站未附著录，画面内容以题名为据。
 
 
   占西是 1857 年印度兵变的标志性地点之一，英国人重占后重建城区，军官、工程师与商人的宅邸随之出现。以「先生」+姓氏为题的宅第照片，是达亚尔册页里的标准品类：建筑照片不只是风景，更是殖民城市产权与身份的记录——宅子属于谁、建到什么规格，一目了然。编号标「背面」说明这帧影像来自册页的
@@ -75,6 +75,13 @@ note: '一张约 1882 至 87 年拍于南亚的照片：占西（Jhansi）「威
   看这张照片先找建筑的细部：拱券、百叶、栏杆与屋顶线是判断风格与年代的入口；再看宅前有没有车马与仆役——那是殖民宅邸日常生活的痕迹。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Mr. William's House, Jhansi (verso)》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Mr. William's House, Jhansi (verso) (Raja Deen Dayal, c. 1882) is a photographic print work from South Asia,
+  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
+  picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Mr. William's House, Jhansi (verso) (Raja Deen Dayal, 1882) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Mr. William's House, Jhansi (verso)](https://photo19c.chenhua.net/photos/1880s/cle-e8ebaf33-6ca93b76.jpg)
@@ -84,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 占西是 1857 年印度兵变的标志性地点之一，英国人重占后重建城区，军官、工程师与商人的宅邸随之出现。以「先生」+姓氏为题的宅第照片，是达亚尔册页里的标准品类：建筑照片不只是风景，更是殖民城市产权与身份的记录——宅子属于谁、建到什么规格，一目了然。编号标「背面」说明这帧影像来自册页的 verso 位置，同一张纸的正反两面往往各载数幅，阅读时须两面并观。
 
 看这张照片先找建筑的细部：拱券、百叶、栏杆与屋顶线是判断风格与年代的入口；再看宅前有没有车马与仆役——那是殖民宅邸日常生活的痕迹。
+
+## English
+
+Mr. William's House, Jhansi (verso) (Raja Deen Dayal, c. 1882) is a photographic print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the South Asia sequence, Mr. William's House, Jhansi (verso) (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

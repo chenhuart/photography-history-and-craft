@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 759de45503709c8172ea431d4df8a5816f39ae02ebea47a8719d0eeadb30f59a
 image_processing: long-edge-1600-q82
-note: '一张 1850 年代中期的照片，源站题名「Mr. Leroux in the Role of Alceste in Le Misanthrope」——勒鲁先生在莫里哀《厌世者》中饰演阿尔塞斯特的剧照。记录署名
-  Julien Vallou de Villeneuve（法国，1795–1866），他是巴黎早期摄影与石印出身，1850 年代已从事摄影，现藏克利夫兰艺术博物馆（编号 1997.42），CC0 开放。
+note: '一张 1850 年代中期的照片，源站题名「Mr. Leroux in the Role of Alceste in Le Misanthrope」——勒鲁先生在莫里哀《厌世者》中饰演阿尔塞斯特的剧照。记录署名 Julien Vallou
+  de Villeneuve（法国，1795–1866），他是巴黎早期摄影与石印出身，1850 年代已从事摄影，现藏克利夫兰艺术博物馆（编号 1997.42），CC0 开放。
 
 
   戏剧剧照是 1850 年代摄影的新题材：舞台人物被灯光固定，摄影为戏剧留下「演出档案」——莫里哀经典剧目的角色照，兼具文献与纪念价值。Vallou de Villeneuve 早年以石印版画知名，后转向摄影，这张剧照正处他从版画思维转向影像思维的时期。照片为纪实照片类别，具体印相工艺源站未著录。
@@ -74,6 +74,14 @@ note: '一张 1850 年代中期的照片，源站题名「Mr. Leroux in the Role
   看这张照片先看戏装与姿态：演员在台上扮成角色，照片把角色再扮成「影像」——两层扮演叠加，一张剧照因此是戏剧史的切片——莫里哀的台词活在剧场里，阿尔塞斯特的姿态活在照片里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Mr. Leroux in the Role of Alceste in Le Misanthrope》，作者或署名为Julien Vallou de Villeneuve，年代著录为mid-1850s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Mr. Leroux in the Role of Alceste in Le Misanthrope by Julien Vallou de Villeneuve (c. 1850) is a photographic
+  print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme:
+  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为mid-1850s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Mr. Leroux in the Role of Alceste in Le Misanthrope (Julien Vallou de
+  Villeneuve, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![Mr. Leroux in the Role of Alceste in Le Misanthrope](https://photo19c.chenhua.net/photos/1850s/cle-0b506c6f-759de455.jpg)
@@ -83,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 戏剧剧照是 1850 年代摄影的新题材：舞台人物被灯光固定，摄影为戏剧留下「演出档案」——莫里哀经典剧目的角色照，兼具文献与纪念价值。Vallou de Villeneuve 早年以石印版画知名，后转向摄影，这张剧照正处他从版画思维转向影像思维的时期。照片为纪实照片类别，具体印相工艺源站未著录。
 
 看这张照片先看戏装与姿态：演员在台上扮成角色，照片把角色再扮成「影像」——两层扮演叠加，一张剧照因此是戏剧史的切片——莫里哀的台词活在剧场里，阿尔塞斯特的姿态活在照片里。
+
+## English
+
+Mr. Leroux in the Role of Alceste in Le Misanthrope by Julien Vallou de Villeneuve (c. 1850) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Mr. Leroux in the Role of Alceste in Le Misanthrope (Julien Vallou de Villeneuve, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

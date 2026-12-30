@@ -39,10 +39,9 @@ license_snapshot:
   fetched_at: '2026-11-09T11:38:37'
   raw_license: Public domain
   credit: Bruno Braquehais
-  description: Commune de Paris barricade boulevard Voltaire | Exposition La Commune de Paris à l'Hôtel de Ville
-    de Paris du 18 mars au 28 mai 2011. - Barricade à l'angle des boulevard Voltaire et Richard-Lenoir. Elle défendit
-    la mairie du 11e arrondissement où se replia la Commune le 25 mai - Bibliothèque historique de la Ville de Paris.
-    | Own work | 1871
+  description: Commune de Paris barricade boulevard Voltaire | Exposition La Commune de Paris à l'Hôtel de Ville de Paris
+    du 18 mars au 28 mai 2011. - Barricade à l'angle des boulevard Voltaire et Richard-Lenoir. Elle défendit la mairie du
+    11e arrondissement où se replia la Commune le 25 mai - Bibliothèque historique de la Ville de Paris. | Own work | 1871
   date_original: '1871'
   source_ref: File:Commune de Paris barricade boulevard Voltaire.jpg
   file_or_record: File:Commune de Paris barricade boulevard Voltaire.jpg
@@ -83,6 +82,13 @@ note: '一张 1871 年的欧洲纪实照片：巴黎公社期间伏尔泰大道�
   看这张照片先找街垒的转角位置：两条街的交汇如何被封锁；再看建筑——临街立面的窗户与门，是街垒战最常见的射击孔与观察点。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Commune de Paris barricade boulevard Voltaire》，作者或署名为Bruno Braquehais，年代著录为1871。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1871 and attributed to Bruno Braquehais, Commune de Paris barricade boulevard Voltaire uses photographic
+  print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition,
+  comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1871，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Commune de Paris barricade boulevard Voltaire (Bruno Braquehais, 1871) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Commune de Paris barricade boulevard V](https://photo19c.chenhua.net/photos/1870s/auto-81b9d04c-f922e18e.jpg)
@@ -92,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录写明：街垒位于伏尔泰大道与理查-勒努瓦街转角，防守第十一区区政府——5 月 25 日公社撤退至此；照片由 Braquehais 拍摄，出自巴黎市历史图书馆。Braquehais 是最早拍摄公社街垒的摄影家之一，这张照片拍于公社的最后几周：街垒从「起义」变成「防守」，位置从东部移向市中心边缘，防线在收缩，照片因此记录了公社最后阶段的地理。伏尔泰大道是东区主干道，街垒在此，说明公社的防线已退守。
 
 看这张照片先找街垒的转角位置：两条街的交汇如何被封锁；再看建筑——临街立面的窗户与门，是街垒战最常见的射击孔与观察点。
+
+## English
+
+Dated around 1871 and attributed to Bruno Braquehais, Commune de Paris barricade boulevard Voltaire uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, Commune de Paris barricade boulevard Voltaire (Bruno Braquehais, 1871) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

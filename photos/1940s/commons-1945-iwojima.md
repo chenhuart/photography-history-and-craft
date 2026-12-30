@@ -77,6 +77,13 @@ note: '一张 1945 年 2 月 23 日的硫磺岛纪实照片：海军陆战队士
   看这张照片先数人：六名升旗者的站位与姿态——一张被复制过千万次的照片，原始构图仍然有力——六个人抬着一面旗，山岩的颗粒感清晰可见——火山灰的坡面上，六个身影撑起一面旗。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《硫磺岛上的旗》，作者或署名为Joe Rosenthal，年代著录为1945-02-23。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: '硫磺岛上的旗 by Joe Rosenthal (c. 1945) is a photographic print work in the regional visual tradition tradition
+  of East Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are
+  organised, and how the source record documents the object.'
+why_here_zh: 该条目为东亚序列补充一件纪实照片样本，年代著录为1945-02-23，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the East Asia sequence, 硫磺岛上的旗 (Joe Rosenthal, 1945) serves as a photographic print example of selected themes
+  imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![硫磺岛上的旗](https://photo20c.chenhua.net/photos/1940s/commons-1945-iwojima-d73062cd.jpg)
@@ -86,3 +93,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 硫磺岛战役是太平洋战争最惨烈的战斗之一，升旗瞬间被美联社播发后成为二战最著名的影像，后来被印上邮票、铸成纪念铜像，复制无数次。照片怎样变成记忆、记忆又怎样反过来盖住照片，本身就是一段值得收进档案的历史——罗森塔尔的版本是六人升旗，而铜像塑造的是另一组合影。
 
 看这张照片先数人：六名升旗者的站位与姿态——一张被复制过千万次的照片，原始构图仍然有力——六个人抬着一面旗，山岩的颗粒感清晰可见——火山灰的坡面上，六个身影撑起一面旗。
+
+## English
+
+硫磺岛上的旗 by Joe Rosenthal (c. 1945) is a photographic print work in the regional visual tradition tradition of East Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the East Asia sequence, 硫磺岛上的旗 (Joe Rosenthal, 1945) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

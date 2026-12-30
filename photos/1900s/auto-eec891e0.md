@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T11:33:07'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Краузе Николай Иеронимович ! | Nikolay Hieronimovich Krause | Из личной коллекции фотографий | before
-    1900 date QS:P,+1900-00-00T00:00:00Z/7,P1326,+1900-00-00T00:00:00Z/9 года
+  description: Краузе Николай Иеронимович ! | Nikolay Hieronimovich Krause | Из личной коллекции фотографий | before 1900
+    date QS:P,+1900-00-00T00:00:00Z/7,P1326,+1900-00-00T00:00:00Z/9 года
   date_original: '1900'
   source_ref: File:Краузе Николай Иеронимович !.jpg
   file_or_record: File:Краузе Николай Иеронимович !.jpg
@@ -82,6 +82,13 @@ note: '一张 1900 年前的影像记录：题为「Краузе Николай 
   看这张照片先找肖像的姿态与服饰：姓名之外的信息全在画面里；再想收藏来源——一张来自私人收藏的照片，本身就是家庭记忆的实物。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中亚图像序列的纪实照片文献《Краузе Николай Иеронимович !》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Краузе Николай Иеронимович ! (the attributed maker, c. 1900) is a photographic print work from Central Asia,
+  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
+  picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为中亚序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Central Asia sequence, Краузе Николай Иеронимович ! (the attributed maker, 1900) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Краузе Николай Иеронимович !](https://photo20c.chenhua.net/photos/1900s/auto-eec891e0-b02c0030.jpg)
@@ -93,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1900 年前正是俄国的肖像摄影成熟期；这张照片经私人收藏流传，公有领域开放。
 
 看这张照片先找肖像的姿态与服饰：姓名之外的信息全在画面里；再想收藏来源——一张来自私人收藏的照片，本身就是家庭记忆的实物。
+
+## English
+
+Краузе Николай Иеронимович ! (the attributed maker, c. 1900) is a photographic print work from Central Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Central Asia sequence, Краузе Николай Иеронимович ! (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

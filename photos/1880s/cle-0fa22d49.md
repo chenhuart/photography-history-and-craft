@@ -71,6 +71,14 @@ note: '一张约 1882 至 1887 年间的多帧拼页相片：内穆奇（Neemuch
   内穆奇位于今中央邦，19 世纪是英属印度驻军点之一；军官携家眷驻防，摄影师应顾客之请拍摄全家合影，是当时通驻地的常态业务。这类家庭影像多以画室背景布完成，人物正襟危坐，但亲属间的站位与肢体距离仍泄露出真实关系——摄影术进入驻地家庭生活的证据，正在这类「不像合影的合影」里。看这张照片先找人物之间的视线与站位：谁被安排在中心、孩子的位置在哪里，家庭影像的价值恰在这些不经意的编排里，它们比任何族谱说明都更直观。家庭影像的珍贵恰在其松弛处：站位与视线里藏着文字族谱不会写的亲疏。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Col. Carpendale and family, Neemuch (recto, bottom)》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1882 and attributed to Raja Deen Dayal, Col. Carpendale and family, Neemuch (recto, bottom) uses
+  photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Col. Carpendale and family, Neemuch (recto, bottom) (Raja Deen Dayal, 1882) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Col. Carpendale and family, Neemuch (recto, bottom)](https://photo19c.chenhua.net/photos/1880s/cle-0fa22d49-aa77bab6.jpg)
@@ -78,3 +86,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张约 1882 至 1887 年间的多帧拼页相片：内穆奇（Neemuch）的卡彭代尔上校（Col. Carpendale）及其家人，此帧位于正面底部。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.3.2），CC0 开放。
 
 内穆奇位于今中央邦，19 世纪是英属印度驻军点之一；军官携家眷驻防，摄影师应顾客之请拍摄全家合影，是当时通驻地的常态业务。这类家庭影像多以画室背景布完成，人物正襟危坐，但亲属间的站位与肢体距离仍泄露出真实关系——摄影术进入驻地家庭生活的证据，正在这类「不像合影的合影」里。看这张照片先找人物之间的视线与站位：谁被安排在中心、孩子的位置在哪里，家庭影像的价值恰在这些不经意的编排里，它们比任何族谱说明都更直观。家庭影像的珍贵恰在其松弛处：站位与视线里藏着文字族谱不会写的亲疏。
+
+## English
+
+Dated around 1882 and attributed to Raja Deen Dayal, Col. Carpendale and family, Neemuch (recto, bottom) uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the South Asia sequence, Col. Carpendale and family, Neemuch (recto, bottom) (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

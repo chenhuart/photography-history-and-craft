@@ -77,6 +77,13 @@ note: '一张 1912 年 4 月 10 日的纪实照片：泰坦尼克号驶离南安
   来源为维基共享资源，公有领域。看这张照片先注意船与码头的比例：庞大船体在画面中的压迫感，是那个时代对『不可沉没之船』的集体想象；今天再看，这种平常反而成了最沉重的部分——注意画面里的每个人，他们都不知道四天后的结局。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《泰坦尼克号驶离南安普敦》，作者或署名为作者不详（源站未著录），年代著录为1912-04-10。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 泰坦尼克号驶离南安普敦 (the attributed maker, c. 1912) is a photographic print work from Europe, placed within regional
+  visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling
+  of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1912-04-10，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 泰坦尼克号驶离南安普敦 (the attributed maker, 1912) serves as a photographic print example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![泰坦尼克号驶离南安普敦](https://photo20c.chenhua.net/photos/1910s/commons-1912-titanic-b33c2b16.png)
@@ -86,3 +93,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这是泰坦尼克号处女航启航日的影像：照片里没有冰山，没有乐队，只有一艘船平平常常地离开码头。后来被讲了上百年的故事，全压在这张什么也没发生的出发照里——这是影像最不动声色的一次伏笔：出发是日常，沉没是传奇，而传奇的起点被拍得毫无传奇感。
 
 来源为维基共享资源，公有领域。看这张照片先注意船与码头的比例：庞大船体在画面中的压迫感，是那个时代对『不可沉没之船』的集体想象；今天再看，这种平常反而成了最沉重的部分——注意画面里的每个人，他们都不知道四天后的结局。
+
+## English
+
+泰坦尼克号驶离南安普敦 (the attributed maker, c. 1912) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, 泰坦尼克号驶离南安普敦 (the attributed maker, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

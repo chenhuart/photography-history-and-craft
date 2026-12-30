@@ -72,8 +72,21 @@ image_processing: long-edge-1600-q82
 note: 一张 1912 年 4 月 10 日拍摄的纪实照片：「泰坦尼克号」驶离南安普敦港，记录这艘邮轮离开港口的时刻。作者不详，来源为维基共享资源，公有领域。这张照片与同批次的码头照片拍摄于同一天——五天后这艘船在首航中撞上冰山沉没，因此这批影像成为她离开英国前最后的记录之一。泰坦尼克系列照片因为灾难发生，在一战后被大量翻印传播，今天能在维基共享资源上自由使用。这类码头照片多为岸上拍摄者、送行人群或邻近船只记录，画面里常有缆绳、跳板与聚集的人群，属于当时新闻摄影的常见形态。看这张照片先找船首的方向与码头的位置关系——离开港口的角度暗示着航线；再看烟囱冒烟的方向，那往往也暗示着船的行动状态。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Titanic coming out Southampton》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Titanic coming out Southampton (the attributed maker, c. 1912) is a photographic print work from Europe, placed
+  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
+  and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Titanic coming out Southampton (the attributed maker, 1912) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Titanic coming out Southampton](https://photo20c.chenhua.net/photos/1910s/auto-0d54bff2-0c7187a0.jpg)
 
 一张 1912 年 4 月 10 日拍摄的纪实照片：「泰坦尼克号」驶离南安普敦港，记录这艘邮轮离开港口的时刻。作者不详，来源为维基共享资源，公有领域。这张照片与同批次的码头照片拍摄于同一天——五天后这艘船在首航中撞上冰山沉没，因此这批影像成为她离开英国前最后的记录之一。泰坦尼克系列照片因为灾难发生，在一战后被大量翻印传播，今天能在维基共享资源上自由使用。这类码头照片多为岸上拍摄者、送行人群或邻近船只记录，画面里常有缆绳、跳板与聚集的人群，属于当时新闻摄影的常见形态。看这张照片先找船首的方向与码头的位置关系——离开港口的角度暗示着航线；再看烟囱冒烟的方向，那往往也暗示着船的行动状态。
+
+## English
+
+Titanic coming out Southampton (the attributed maker, c. 1912) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Titanic coming out Southampton (the attributed maker, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

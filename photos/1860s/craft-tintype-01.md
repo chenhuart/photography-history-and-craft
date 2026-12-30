@@ -38,8 +38,8 @@ license_snapshot:
   fetched_at: '2026-12-10T20:35:41'
   raw_license: Public domain
   credit: This image is available from the United States Library of Congress 's Prints and Photographs divisi…
-  description: Photograph showing soldier in uniform, wife in dress and hat, and two daughters wearing matching
-    coats and hats. In May 1863, U.S. Secretary of War Edwin Stanton issued General Order No. 143 creating…
+  description: Photograph showing soldier in uniform, wife in dress and hat, and two daughters wearing matching coats and
+    hats. In May 1863, U.S. Secretary of War Edwin Stanton issued General Order No. 143 creating…
   date_original: between 1863 and 1865 date QS:P571,+1863-00-00T00:00:00Z/8,P
   source_ref: File:Sgt. Samuel Smith, African American soldier in Union uniform with wife and two daughters.jpg
   file_or_record: File:Sgt. Samuel Smith, African American soldier in Union uniform with wife and two daughters.jpg
@@ -70,6 +70,15 @@ note: '一张 1863 至 1865 年间拍摄的联邦军非裔美国士兵塞缪尔�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 44eb8cf95c3d2cde68dcbf080d3d243d460260ce8bbbf56aa94d7acac91acc20
+description_zh: 本页是一件收录于北美图像序列的锡版文献《联邦军士兵塞缪尔·史密斯锡版照》，作者或署名为unattributed，年代著录为between 1863 and 1865 date QS:P571,+1863。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1863 and attributed to unattributed, Sgt. Samuel Smith, African American soldier in Union uniform
+  with wife and two daughters.j uses photographic print to address selected themes imagery in the visual culture of North
+  America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
+  same region and period.
+why_here_zh: 该条目为北美序列补充一件锡版样本，年代著录为between 1863 and 1865 date QS:P571,+1863，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Sgt. Samuel Smith, African American soldier in Union uniform with wife and two
+  d (unattributed, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 
@@ -78,3 +87,9 @@ image_sha256: 44eb8cf95c3d2cde68dcbf080d3d243d460260ce8bbbf56aa94d7acac91acc20
 一张 1863 至 1865 年间拍摄的联邦军非裔美国士兵塞缪尔·史密斯与妻女的锡版肖像：记录署名不详，来源维基共享资源，公有领域。画面中史密斯身着联邦军制服，与妻子和两个女儿一起入镜——内战时期，锡版照是士兵与家人留影的主要形式：便宜、耐用、便于携带。锡版工艺是在薄铁皮上涂湿版火棉胶、当场曝光显影，得到可直接观看的正像，无需底片；它是 1850–1900 年代的大众肖像工艺，被称为「平民的湿版」。对一名内战中的非裔士兵来说，在战火间隙留下一张与家人的正式合影，本身就是家庭身份与尊严的宣告。
 
 这张照片先看构图：一家人的站位与目光方向——锡版照的正面构图是那个年代的标准肖像语法；再看影面特有的金属光泽，那是铁皮基底的身份证。
+
+## English
+
+Dated around 1863 and attributed to unattributed, Sgt. Samuel Smith, African American soldier in Union uniform with wife and two daughters.j uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the North America sequence, Sgt. Samuel Smith, African American soldier in Union uniform with wife and two d (unattributed, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -71,6 +71,14 @@ note: '一张 2017 年 5 月 30 日发布的俯拍桌面工作区照片，Jeff S
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: d0b68faf83d82013232e613fac16acea1d656af397ca14c890d62f5eb84556ab
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《俯拍工作区》，作者或署名为Jeff Sheldon ugmonk，年代著录为2017-05-30。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2017 by Jeff Sheldon ugmonk, Overhead desktop workspace (Unsplash).jpg belongs to the visual
+  tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within
+  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2017-05-30，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Overhead desktop workspace (Unsplash).jpg (Jeff Sheldon ugmonk, 2017)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 
@@ -85,3 +93,9 @@ image_sha256: d0b68faf83d82013232e613fac16acea1d656af397ca14c890d62f5eb84556ab
 文件管理同理——固定位置、固定格式、可检索，找得到才谈得上管理；日期前缀加主题关键词是最小可行方案，混乱的命名等于没有命名。
 
 看这张俯拍图先找「分区」：电脑区、书写区、杂物区各在哪个位置——物理桌面的分区逻辑，就是数字文件库的目录逻辑。
+
+## English
+
+Created around 2017 by Jeff Sheldon ugmonk, Overhead desktop workspace (Unsplash).jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Overhead desktop workspace (Unsplash).jpg (Jeff Sheldon ugmonk, 2017) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

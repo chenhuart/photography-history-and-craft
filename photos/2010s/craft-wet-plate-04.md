@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-12-10T20:35:41'
   raw_license: CC BY 2.0
   credit: https://www.flickr.com/photos/whatsthatpicture/4984139462/
-  description: Stunning, stunning, stunning! I usually wait for other people's comments and opinions, but this has
-    to be my favourite discovery in a long long time. It came to me in a very mixed batch of glass plat…
+  description: Stunning, stunning, stunning! I usually wait for other people's comments and opinions, but this has to be my
+    favourite discovery in a long long time. It came to me in a very mixed batch of glass plat…
   date_original: '2010-09-10 21:17:17'
   source_ref: File:Beautiful early 1860s wet plate collodion portrait of lady 2.jpg
   file_or_record: File:Beautiful early 1860s wet plate collodion portrait of lady 2.jpg
@@ -61,8 +61,8 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/c/c0/Beautiful_early_1860s_wet_plate_collodion_portrait_of_lady_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/c0/Beautiful_early_1860s_wet_plate_collodion_portrait_of_lady_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: '一张 2010 年 9 月 10 日夜间上传的照片：现代对 1860 年代早期湿版火棉胶工艺的复刻——glass plate 肖像，记录署名 whatsthatpicture，CC BY 2.0 授权；源站题名即「1860
-  年代早期湿版火棉胶女士肖像 2」。
+note: '一张 2010 年 9 月 10 日夜间上传的照片：现代对 1860 年代早期湿版火棉胶工艺的复刻——glass plate 肖像，记录署名 whatsthatpicture，CC BY 2.0 授权；源站题名即「1860 年代早期湿版火棉胶女士肖像
+  2」。
 
   原注的读法是「质感的致敬」：湿版火棉胶（wet plate collodion）是 1850 至 1900 年代的主流工艺，从浇版、曝光到显影全程要在版干涸前完成（约十分钟），所以叫「湿版」。玻璃干版是湿版的改进版，但影调与表面特征仍带湿版的痕迹——现代复刻复刻的正是那个年代独有的影调与表面，是对早期摄影质感的致敬。
 
@@ -72,6 +72,15 @@ note: '一张 2010 年 9 月 10 日夜间上传的照片：现代对 1860 年代
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 3addbc5f48f7be28ab2bf1938a7464679d1f45724cc2c7fab10552b4d15d3670
+description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《现代复刻湿版玻璃干版》，作者或署名为whatsthatpicture，年代著录为2010-09-10 21:17:17。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Beautiful early 1860s wet plate collodion portrait of lady 2.jpg (whatsthatpicture, c. 2010) is a photographic
+  print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2010-09-10 21:17:17，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Beautiful early 1860s wet plate collodion portrait of lady 2.jpg (whatsthatpicture, 2010)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 
@@ -84,3 +93,9 @@ image_sha256: 3addbc5f48f7be28ab2bf1938a7464679d1f45724cc2c7fab10552b4d15d3670
 看这张肖像先找表面特征：银影的层次、版面的细微痕迹——现代复刻的辨识度，全在这些「湿版痕迹」里。
 
 肖像的银影层次与版面痕迹在画面里可辨——现代复刻对湿版质感的致敬被直接记录，表面特征的辨识度来自这些痕迹。
+
+## English
+
+Beautiful early 1860s wet plate collodion portrait of lady 2.jpg (whatsthatpicture, c. 2010) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Beautiful early 1860s wet plate collodion portrait of lady 2.jpg (whatsthatpicture, 2010) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

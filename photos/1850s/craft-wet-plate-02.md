@@ -69,6 +69,15 @@ note: '一张 1857 年拍摄的埃及卢克索拉美西姆寝庙倒伏巨像照�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 80c1ea1763d026e12bc6dae7f56a31af5d852a0d1ba47f10a94c1ff92247d0f7
+description_zh: 本页是一件收录于西亚·北非图像序列的蛋白印相文献《卢克索 fallen statue（1857）》，作者或署名为Francis Frith (British, 1822–1898); Will，年代著录为1857。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Fallen Statue at the Ramesseum, Thebes by Francis Frith (British, 1822–1898); William Macken (c. 1857) is
+  a albumen print work in the regional visual tradition tradition of West Asia and North Africa. The image opens a selected
+  themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
+  the object.'
+why_here_zh: 该条目为西亚·北非序列补充一件蛋白印相样本，年代著录为1857，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the West Asia and North Africa sequence, Fallen Statue at the Ramesseum, Thebes (Francis Frith (British, 1822–1898);
+  Will, 1857) serves as a albumen print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 
@@ -77,3 +86,9 @@ image_sha256: 80c1ea1763d026e12bc6dae7f56a31af5d852a0d1ba47f10a94c1ff92247d0f7
 一张 1857 年拍摄的埃及卢克索拉美西姆寝庙倒伏巨像照片：记录署名英国摄影家弗朗西斯·弗里思（1822–1898）与威廉·麦肯齐，湿版负片蛋白印相，克利夫兰艺术博物馆藏（编号 1992.236），经维基共享资源开放，CC0。巨像是庙门前倾颓的拉美西斯二世雕像，19 世纪中叶是到访埃及的摄影者争相记录的题材。湿版火棉胶是 1850–1900 年代的主流工艺：从浇版、感光到曝光、显影，全程必须在版干涸前完成（约十分钟），所以叫「湿版」；摄影师要在野外搭起暗帐篷，把整条工序就地完成。玻璃干版是湿版的改进版，但影调与表面特征仍带湿版的痕迹。
 
 这张照片先看巨像与配景的比例关系：巨像的尺度需要参照物；再看天空与沙地的影调——湿版负片的灰阶是那个年代的质感签名。湿版时代的埃及摄影多由随行的勘测队或商人摄影家完成，照片经船运回欧洲后才得以发表。
+
+## English
+
+Fallen Statue at the Ramesseum, Thebes by Francis Frith (British, 1822–1898); William Macken (c. 1857) is a albumen print work in the regional visual tradition tradition of West Asia and North Africa. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the West Asia and North Africa sequence, Fallen Statue at the Ramesseum, Thebes (Francis Frith (British, 1822–1898); Will, 1857) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

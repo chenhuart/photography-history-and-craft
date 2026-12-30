@@ -66,6 +66,14 @@ note: '一张 2016 年 11 月 17 日由 Kyle Murfin kwmurf 拍摄的洛杉矶车
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 98adec4b5e9d711f21d9de6075d5a226f53135d5ac1e29d51bd42864bb39905d
+description_zh: 本页是一件收录于北美图像序列的彩色照片文献《洛杉矶车灯轨迹》，作者或署名为Kyle Murfin kwmurf，年代著录为2016-11-17。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Traffic light trails in LA (Unsplash).jpg by Kyle Murfin kwmurf (c. 2016) is a photographic print work in
+  the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main
+  subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为北美序列补充一件彩色照片样本，年代著录为2016-11-17，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Traffic light trails in LA (Unsplash).jpg (Kyle Murfin kwmurf, 2016) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 
@@ -74,3 +82,9 @@ image_sha256: 98adec4b5e9d711f21d9de6075d5a226f53135d5ac1e29d51bd42864bb39905d
 一张 2016 年 11 月 17 日由 Kyle Murfin kwmurf 拍摄的洛杉矶车灯轨迹照片：记录来自 Unsplash，来源维基共享资源，CC0。画面呈现洛杉矶夜间的车灯轨迹：秒级快门把车流写成光的书法——静止的路面是骨骼，光带是笔迹；洛杉矶是车流摄影的经典现场：长曝光下，车灯拉成连续的光带，街道的几何与光的方向共同构成画面，城市在长曝光里变成一幅发光的抽象画。慢门运动练习：秒级快门把运动拉成光带，车架结构仍然清晰——运动与轨迹同框；夜骑者与洛杉矶车灯轨迹是两种形态：前者主体清晰背景成带，后者全画面成光的书法——同一技法，两种性格。
 
 慢门样张先分两层：静止的路面与建筑是凝固的点，光带是流动的线——点线同框，慢门才算拍对了；再看光带的颜色——车灯的红白就是夜的笔迹。
+
+## English
+
+Traffic light trails in LA (Unsplash).jpg by Kyle Murfin kwmurf (c. 2016) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the North America sequence, Traffic light trails in LA (Unsplash).jpg (Kyle Murfin kwmurf, 2016) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: Spinner in Vivian Cotton Mills. Been at it 2 years. Where will her good looks be in 10 years^ Cherryville,
-  N.C. - NARA - 523111
+title: Spinner in Vivian Cotton Mills. Been at it 2 years. Where will her good looks be in 10 years^ Cherryville, N.C. - NARA
+  - 523111
 title_original: Spinner in Vivian Cotton Mills. Been a
 title_note: 按源站题名补全
 year: 1908
@@ -43,15 +43,15 @@ license_snapshot:
   description: Spinner in Vivian Cotton Mills. Been at it 2 years. Where will her good looks be in 10 years? Cherryville,
     N.C. | U.S. National Archives and Records Administration | 10 November 1908 date QS:P571,+1908-11-10T00:00:00Z/11
   date_original: '1908'
-  source_ref: File:Spinner in Vivian Cotton Mills. Been at it 2 years. Where will her good looks be in 10 years^
-    Cherryville, N.C. - NARA - 523111.jpg
-  file_or_record: File:Spinner in Vivian Cotton Mills. Been at it 2 years. Where will her good looks be in 10 years^
-    Cherryville, N.C. - NARA - 523111.jpg
+  source_ref: File:Spinner in Vivian Cotton Mills. Been at it 2 years. Where will her good looks be in 10 years^ Cherryville,
+    N.C. - NARA - 523111.jpg
+  file_or_record: File:Spinner in Vivian Cotton Mills. Been at it 2 years. Where will her good looks be in 10 years^ Cherryville,
+    N.C. - NARA - 523111.jpg
 evidence:
   claim: 1908 《Spinner in Vivian Cotton Mills. Been a》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Spinner in Vivian Cotton Mills. Been at it 2 years. Where will her good looks be in 10 years^
-    Cherryville, N.C. - NARA - 523111.jpg
+  catalog_id: File:Spinner in Vivian Cotton Mills. Been at it 2 years. Where will her good looks be in 10 years^ Cherryville,
+    N.C. - NARA - 523111.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Spinner_in_Vivian_Cotton_Mills._Been_at_it_2_years._Where_will_her_good_looks_be_in_10_years%5E_Cherryville,_N.C._-_NARA_-_523111.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -85,6 +85,16 @@ note: '一张 1908 年 11 月 10 日拍摄的纪实照片：北卡罗来纳州�
   看这张照片先看人物的年纪与工位——纺机前的站姿、手上的活；再想标题那句反问：摄影在当时不是审美，是证词。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Spinner in Vivian Cotton Mills. Been at it 2 years. Where will her good looks be》，作者或署名为Lewis
+  Hine，年代著录为1908。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1908 and attributed to Lewis Hine, Spinner in Vivian Cotton Mills. Been at it 2 years. Where
+  will her good looks be in 10 yea uses photographic print to address selected themes imagery in the visual culture of transregional
+  contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
+  same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1908，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Spinner in Vivian Cotton Mills. Been at it 2 years. Where will her good
+  looks be (Lewis Hine, 1908) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![Spinner in Vivian Cotton Mills. Been a](https://photo20c.chenhua.net/photos/1900s/auto-1ee48dde-05a2144d.jpg)
@@ -94,3 +104,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录保留了 accompanying 的文字：「她已经干了两年。十年之后她的美貌会在哪里？」——海因为美国全国儿童劳动委员会拍摄工厂里的童工，让镜头替沉默的工人发问。世纪之交的南方棉纺厂大量雇用少年男女工，长时stands在机器旁是常态；海因的影像直接推动了相关立法。这张照片因此属于「证据摄影」：画面是手段，改变是目的。
 
 看这张照片先看人物的年纪与工位——纺机前的站姿、手上的活；再想标题那句反问：摄影在当时不是审美，是证词。
+
+## English
+
+Dated around 1908 and attributed to Lewis Hine, Spinner in Vivian Cotton Mills. Been at it 2 years. Where will her good looks be in 10 yea uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Spinner in Vivian Cotton Mills. Been at it 2 years. Where will her good looks be (Lewis Hine, 1908) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -37,10 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T09:58:37'
   raw_license: Public domain
   credit: NASA / JPL - Caltech / Malin Space Science Systems .
-  description: 'Photograph of Mars by NASA''s Curiosity rover using Mastcam Left - 20120809-06 | A photograph of
-    the surface of Mars by NASA rover Curiosity using Mastcam: Left (MAST_LEFT) on Mars solar day 3 (Sol 3; 2012-08-09
-    05:56:37 UTC). | http://mars.jpl.nasa.gov/msl/multimedia/raw/?rawid=0003ML0000128000I1_DXXX&s=3 . | 2012-08-09
-    05:56:37'
+  description: 'Photograph of Mars by NASA''s Curiosity rover using Mastcam Left - 20120809-06 | A photograph of the surface
+    of Mars by NASA rover Curiosity using Mastcam: Left (MAST_LEFT) on Mars solar day 3 (Sol 3; 2012-08-09 05:56:37 UTC).
+    | http://mars.jpl.nasa.gov/msl/multimedia/raw/?rawid=0003ML0000128000I1_DXXX&s=3 . | 2012-08-09 05:56:37'
   date_original: '2012'
   source_ref: File:Photograph of Mars by NASA's Curiosity rover using Mastcam Left - 20120809-06.jpg
   file_or_record: File:Photograph of Mars by NASA's Curiosity rover using Mastcam Left - 20120809-06.jpg
@@ -80,6 +79,13 @@ note: '一帧 2012 年 8 月的火星影像：好奇号火星车以桅杆相机�
   看这帧影像先找影子的长度：火星的日照角度与地球不同——影子也是行星的参数；影子长短里，藏着一天的长度。影子长短里藏着一天的长度，重新定义时间从相机开始。相机拍下的不只是画面还有现在的定义，Sol 因此诞生。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Photograph of Mars by NASA's Curiosity》，作者或署名为NASA，年代著录为2012。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2012 by NASA, Photograph of Mars by NASA''s Curiosity belongs to the visual tradition of transregional
+  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2012，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Photograph of Mars by NASA's Curiosity (NASA, 2012) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Photograph of Mars by NASA's Curiosity](https://photo21c.chenhua.net/photos/2010s/auto-72fe0e22-f715b314.jpg)
@@ -89,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 着陆后第三天，火星车已经在「习惯」一个新世界：每天定时开机、环拍、回传数据，把地球时间换算成 Sol（火星太阳日）。这批 Sol 3 影像是换算的第一批成果——从此「一天」不再是 24 小时，而是 24 小时 40 分钟；时间的重新定义，从相机开始：相机拍下的不只是画面，还有「现在」的定义。
 
 看这帧影像先找影子的长度：火星的日照角度与地球不同——影子也是行星的参数；影子长短里，藏着一天的长度。影子长短里藏着一天的长度，重新定义时间从相机开始。相机拍下的不只是画面还有现在的定义，Sol 因此诞生。
+
+## English
+
+Created around 2012 by NASA, Photograph of Mars by NASA's Curiosity belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Photograph of Mars by NASA's Curiosity (NASA, 2012) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

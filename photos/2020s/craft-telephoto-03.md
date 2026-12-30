@@ -61,8 +61,8 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Argus_Sandmar_10
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/8e/Argus_Sandmar_100mm_Telephoto_Lens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2023 年 10 月 3 日拍摄的镜头照片：Argus Sandmar 100mm 长焦镜头，记录署名 책읽는달팽，CC BY-SA 4.0 授权；源站题名即「Argus Sandmar 100mm 长焦镜头」。
 
-  原注的读法是「战后德国生产的见证」：二战后盟军占领时期在德国生产。长焦镜头压缩空间、夸张背景：同一距离，长焦把远处拉近、把前后景压扁；135mm、200mm 的人像长焦与体育长焦，核心都是「隔离」——把主体从杂乱背景里拎出来。这支
-  100mm 镜头的出身，正是战后德国光学工业的一段注脚。
+  原注的读法是「战后德国生产的见证」：二战后盟军占领时期在德国生产。长焦镜头压缩空间、夸张背景：同一距离，长焦把远处拉近、把前后景压扁；135mm、200mm 的人像长焦与体育长焦，核心都是「隔离」——把主体从杂乱背景里拎出来。这支 100mm
+  镜头的出身，正是战后德国光学工业的一段注脚。
 
   看这支镜头先认年代：盟军占领时期德国生产的 Sandmar 100mm——长焦的隔离魅力与战后的工业史，都在这支镜头里；100mm 是标准长焦的入门焦段，隔离感已经足够——战后德国占领期生产的 Sandmar，让这支镜头同时是光学器材与时代注脚。
 
@@ -70,6 +70,13 @@ note: '一张 2023 年 10 月 3 日拍摄的镜头照片：Argus Sandmar 100mm �
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 9c037a1e4e2361ad7021802a8b10784be50f26fc3b45250ac055b97578ea5265
+description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《Argus Sandmar 100mm 镜头》，作者或署名为책읽는달팽，年代著录为2023-10-03。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2023 by 책읽는달팽, Argus Sandmar 100mm Telephoto Lens.jpg belongs to the visual tradition of Europe
+  and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin
+  with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2023-10-03，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Argus Sandmar 100mm Telephoto Lens.jpg (책읽는달팽, 2023) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -82,3 +89,9 @@ image_sha256: 9c037a1e4e2361ad7021802a8b10784be50f26fc3b45250ac055b97578ea5265
 看这支镜头先认年代：盟军占领时期德国生产的 Sandmar 100mm——长焦的隔离魅力与战后的工业史，都在这支镜头里；100mm 是标准长焦的入门焦段，隔离感已经足够——战后德国占领期生产的 Sandmar，让这支镜头同时是光学器材与时代注脚。
 
 镜身与铭牌在画面里完整呈现——战后占领期德国生产的实物记录，这支镜头同时是光学器材与时代注脚的双重身份可见。
+
+## English
+
+Created around 2023 by 책읽는달팽, Argus Sandmar 100mm Telephoto Lens.jpg belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, Argus Sandmar 100mm Telephoto Lens.jpg (책읽는달팽, 2023) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

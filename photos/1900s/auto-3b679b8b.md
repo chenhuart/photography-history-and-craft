@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T11:43:02'
   raw_license: Public domain
   credit: Unknown author
-  description: Havana - The USS Maine and Kentucky in Havana harbor | Photomechanical print (postcard) Undivided
-    back No. 3 | Digital scan of postcard | circa 1905
+  description: Havana - The USS Maine and Kentucky in Havana harbor | Photomechanical print (postcard) Undivided back No.
+    3 | Digital scan of postcard | circa 1905
   date_original: '1905'
   source_ref: File:Havana - The USS Maine and Kentucky in Havana harbor.jpg
   file_or_record: File:Havana - The USS Maine and Kentucky in Havana harbor.jpg
@@ -71,8 +71,8 @@ image_original_sha256: 3b22243f573dcf02499c3683a0446462697ac2bf1e19f872fadb36957
 image_processing: long-edge-1600-q82
 title_original: Havana - The USS Maine and Kentucky in
 title_note: 按源站描述补全题名
-note: '一张约 1905 年的明信片影像：古巴哈瓦那港（Havana harbor）的美国军舰缅因号（USS Maine）与肯塔基号（Kentucky）。记录未著录拍摄者，为机械印刷明信片（照片印刷），无分隔背（Undivided
-  back），编号 No. 3，经维基共享资源开放，公有领域。
+note: '一张约 1905 年的明信片影像：古巴哈瓦那港（Havana harbor）的美国军舰缅因号（USS Maine）与肯塔基号（Kentucky）。记录未著录拍摄者，为机械印刷明信片（照片印刷），无分隔背（Undivided back），编号
+  No. 3，经维基共享资源开放，公有领域。
 
 
   缅因号 1898 年在哈瓦那港爆炸沉没，成为美西战争与「记住缅因号」口号的起源；到 1905 年，它已是历史记忆的一部分。这帧明信片记录的是港内的军舰同框：肯塔基号是印第安纳州级战列舰「缅因」号的姊妹舰之一，1900 年前后服役于大西洋舰队。明信片媒介说明这类军舰影像已商品化——港口、军舰与城市风光是世纪之交哈瓦那的旅游记忆产品。
@@ -81,6 +81,15 @@ note: '一张约 1905 年的明信片影像：古巴哈瓦那港（Havana harbor
   看这张明信片先读两艘军舰的轮廓：桅楼、烟囱与炮塔的布局——前无畏舰时代的标准像；再想港口的背景：哈瓦那湾的水面上，记忆与新舰并排停泊。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的明信片文献《Havana - The USS Maine and Kentucky in Havana harbor》，作者或署名为作者不详（源站未著录），年代著录为1905。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Havana - The USS Maine and Kentucky in Havana harbor (the attributed maker, c. 1905) is a photographic print
+  work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为北美序列补充一件明信片样本，年代著录为1905，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Havana - The USS Maine and Kentucky in Havana harbor (the attributed maker, 1905)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Havana - The USS Maine and Kentucky in Havana harbor](https://photo20c.chenhua.net/photos/1900s/auto-3b679b8b-3b22243f.jpg)
@@ -90,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 缅因号 1898 年在哈瓦那港爆炸沉没，成为美西战争与「记住缅因号」口号的起源；到 1905 年，它已是历史记忆的一部分。这帧明信片记录的是港内的军舰同框：肯塔基号是印第安纳州级战列舰「缅因」号的姊妹舰之一，1900 年前后服役于大西洋舰队。明信片媒介说明这类军舰影像已商品化——港口、军舰与城市风光是世纪之交哈瓦那的旅游记忆产品。
 
 看这张明信片先读两艘军舰的轮廓：桅楼、烟囱与炮塔的布局——前无畏舰时代的标准像；再想港口的背景：哈瓦那湾的水面上，记忆与新舰并排停泊。
+
+## English
+
+Havana - The USS Maine and Kentucky in Havana harbor (the attributed maker, c. 1905) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the North America sequence, Havana - The USS Maine and Kentucky in Havana harbor (the attributed maker, 1905) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -39,8 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T09:24:27'
   raw_license: Public domain
   credit: unknown postcard printer
-  description: 1965 - W T Grant - Parkway Shopping Center - Allentown PA | W T Grant - Parkway Shopping Center |
-    unknown postcard printer | 1965
+  description: 1965 - W T Grant - Parkway Shopping Center - Allentown PA | W T Grant - Parkway Shopping Center | unknown postcard
+    printer | 1965
   date_original: '1965'
   source_ref: File:1965 - W T Grant - Parkway Shopping Center - Allentown PA.jpg
   file_or_record: File:1965 - W T Grant - Parkway Shopping Center - Allentown PA.jpg
@@ -80,6 +80,15 @@ note: '一张 1965 年的明信片：宾夕法尼亚州阿伦敦（Allentown）�
   看这张明信片先看店面：招牌、入口与停车场的布局——一家 1965 年的购物中心百货店，就是美国郊区商业史的图卡；汽车时代把商店从街市搬到了停车场旁，购物中心即郊区生活的中心，1965 年的明信片记录了这个转变，汽车与商店互相塑造，停车场的规模决定商店的规模，郊区商业的几何学如此。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的明信片文献《1965 - W T Grant - Parkway Shopping Center - Allentown PA》，作者或署名为作者不详（源站未著录），年代著录为1965。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 1965 - W T Grant - Parkway Shopping Center - Allentown PA (the attributed maker, c. 1965) is a photographic
+  print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes.
+  Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
+  and collection details.
+why_here_zh: 该条目为跨地域序列补充一件明信片样本，年代著录为1965，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, 1965 - W T Grant - Parkway Shopping Center - Allentown PA (the attributed
+  maker, 1965) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 ![1965 - W T Grant - Parkway Shopping Ce](https://photo20c.chenhua.net/photos/1960s/auto-bb20fcc5-7d314131.jpg)
@@ -89,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1960 年代的美国，购物中心（shopping center）与连锁百货是郊区商业的标志：W T Grant 是美国南部的连锁五美分与百货店，入驻购物中心代表战后美国郊区消费的形态；明信片把商店外观印成纪念品，属于地方商业景观的记录，印刷厂不详。
 
 看这张明信片先看店面：招牌、入口与停车场的布局——一家 1965 年的购物中心百货店，就是美国郊区商业史的图卡；汽车时代把商店从街市搬到了停车场旁，购物中心即郊区生活的中心，1965 年的明信片记录了这个转变，汽车与商店互相塑造，停车场的规模决定商店的规模，郊区商业的几何学如此。
+
+## English
+
+1965 - W T Grant - Parkway Shopping Center - Allentown PA (the attributed maker, c. 1965) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, 1965 - W T Grant - Parkway Shopping Center - Allentown PA (the attributed maker, 1965) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

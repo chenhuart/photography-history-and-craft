@@ -75,6 +75,13 @@ note: '一张 1900 年的纪实照片：波多黎各阿瓜迪亚（Aguadilla）�
   源站著录很简短：阿瓜迪亚的送葬队伍，1900 年。葬礼是社区生活的重大仪式，队列影像是社会史的珍贵材料：参与者、服饰、路线，记录的是一个社区如何面对死亡。世纪之交的波多黎各正处在美国接管后的社会转型期，这类影像记录了地方传统的延续。看这张照片先注意队列的排布与人物服饰，再找街道与建筑的背景——葬礼的秩序本身就是一种文化记录。葬礼队列的影像在加勒比社会史里是社区凝聚力的记录：参与者的人数、服饰与路线，都反映着地方的宗教与社会结构。私人收藏的这帧照片让一个小镇的仪式留存至今。加勒比小镇的葬礼影像记录了地方宗教与社区的交织：送葬队伍经过的街道与建筑，是社区空间的仪式性使用。这类照片在私人收藏里保存至今，说明影像在家族记忆里的分量。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Aguadilla - Funeral Procession》，作者或署名为R.Y. Young，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1900 and attributed to R.Y. Young, Aguadilla - Funeral Procession uses photographic print to
+  address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition,
+  comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Aguadilla - Funeral Procession (R.Y. Young, 1900) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Aguadilla - Funeral Procession](https://photo20c.chenhua.net/photos/1900s/auto-cb425c25-af5cab9a.jpg)
@@ -82,3 +89,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张 1900 年的纪实照片：波多黎各阿瓜迪亚（Aguadilla）的葬礼队列。记录署名 R.Y. Young，出自私人收藏，经维基共享资源开放，公有领域。
 
 源站著录很简短：阿瓜迪亚的送葬队伍，1900 年。葬礼是社区生活的重大仪式，队列影像是社会史的珍贵材料：参与者、服饰、路线，记录的是一个社区如何面对死亡。世纪之交的波多黎各正处在美国接管后的社会转型期，这类影像记录了地方传统的延续。看这张照片先注意队列的排布与人物服饰，再找街道与建筑的背景——葬礼的秩序本身就是一种文化记录。葬礼队列的影像在加勒比社会史里是社区凝聚力的记录：参与者的人数、服饰与路线，都反映着地方的宗教与社会结构。私人收藏的这帧照片让一个小镇的仪式留存至今。加勒比小镇的葬礼影像记录了地方宗教与社区的交织：送葬队伍经过的街道与建筑，是社区空间的仪式性使用。这类照片在私人收藏里保存至今，说明影像在家族记忆里的分量。
+
+## English
+
+Dated around 1900 and attributed to R.Y. Young, Aguadilla - Funeral Procession uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Aguadilla - Funeral Procession (R.Y. Young, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

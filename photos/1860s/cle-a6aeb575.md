@@ -77,6 +77,13 @@ note: '一帧约 1860 年的罗马建筑照片：拉特朗的圣若望大殿（S
   看这张照片先找立面的双层结构与顶部雕像的排列：巴洛克立面的节奏感；再看广场的空旷与教堂的体量对比——城市广场如何放大一座教堂的威严。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《St. Jean de Lateran, Rome》，作者或署名为Tommaso Cuccioni，年代著录为c. 1860。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'St. Jean de Lateran, Rome by Tommaso Cuccioni (c. 1860) is a photographic print work in the regional visual
+  tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space
+  and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为c. 1860，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, St. Jean de Lateran, Rome (Tommaso Cuccioni, 1860) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![St. Jean de Lateran, Rome](https://photo19c.chenhua.net/photos/1860s/cle-a6aeb575-4b04c329.jpg)
@@ -88,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代的罗马仍是朝圣与大旅行的目的地，教堂影像兼具信仰纪念与旅游纪念功能；照片让拉特朗的立面成为可携带的城市记忆。CC0 许可下，这张照片可自由使用。
 
 看这张照片先找立面的双层结构与顶部雕像的排列：巴洛克立面的节奏感；再看广场的空旷与教堂的体量对比——城市广场如何放大一座教堂的威严。
+
+## English
+
+St. Jean de Lateran, Rome by Tommaso Cuccioni (c. 1860) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, St. Jean de Lateran, Rome (Tommaso Cuccioni, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

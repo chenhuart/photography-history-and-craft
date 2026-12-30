@@ -37,9 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-16T19:45:00'
   raw_license: Public domain
   credit: From the US National Aeronautics and Space Administration, Released under the Rodgers Commission
-  description: This is a frame showing space shuttle challenger during its final ascent on January 28, 1986 and
-    shows the plume coming out of the malfunctioning Solid rocket booster. The format used to take this photo was
-    celluloid 70mm 10 perf.
+  description: This is a frame showing space shuttle challenger during its final ascent on January 28, 1986 and shows the
+    plume coming out of the malfunctioning Solid rocket booster. The format used to take this photo was celluloid 70mm 10
+    perf.
   date_original: '1986-01-28'
   source_ref: File:70mm frame of Challenger during ascent.png
   file_or_record: File:70mm frame of Challenger during ascent.png
@@ -79,6 +79,14 @@ note: '一帧 1986 年 1 月 28 日的影像：挑战者号最后一次上升段
   补充：画面中烟羽自右侧固体火箭助推器排出，形态与常态不同；帧出自维基共享资源档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《70mm frame of Challenger during ascent》，作者或署名为作者不详（源站未著录），年代著录为1986-01-28。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 70mm frame of Challenger during ascent (the attributed maker, c. 1986) is a photographic print work from transregional
+  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1986-01-28，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, 70mm frame of Challenger during ascent (the attributed maker, 1986) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![70mm frame of Challenger during ascent](https://photo20c.chenhua.net/photos/1980s/auto-9c3e563a-cfd741fe.jpg)
@@ -89,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧影像先找烟羽：灾难的第一条线索，是一缕看起来「不太对」的白烟。
 补充：画面中烟羽自右侧固体火箭助推器排出，形态与常态不同；帧出自维基共享资源档案影像。
+
+## English
+
+70mm frame of Challenger during ascent (the attributed maker, c. 1986) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, 70mm frame of Challenger during ascent (the attributed maker, 1986) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -39,10 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T10:15:43'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Nastop cicibanov v vrtcu v Ribiški ulici - zaključna prireditev 1960 | Nastop cicibanov v vrtcu v
-    Ribiški ulici - zaključna prireditev. | This image is available from the Večer website under the reference number
-    155576 . This tag does not indicate the copyright status of the attached work. A normal copyright tag is still
-    required. See Commons:Licensing for more information. | 1960-06-29
+  description: Nastop cicibanov v vrtcu v Ribiški ulici - zaključna prireditev 1960 | Nastop cicibanov v vrtcu v Ribiški ulici
+    - zaključna prireditev. | This image is available from the Večer website under the reference number 155576 . This tag
+    does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing
+    for more information. | 1960-06-29
   date_original: '1960'
   source_ref: File:Nastop cicibanov v vrtcu v Ribiški ulici - zaključna prireditev 1960.jpg
   file_or_record: File:Nastop cicibanov v vrtcu v Ribiški ulici - zaključna prireditev 1960.jpg
@@ -73,8 +73,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: eb1da6dd69240f9a1896e5e4d40ba16d6ef41dc0020143b113ca8b1ba0b259dc
 image_processing: long-edge-1600-q82
-note: '一张 1960 年 6 月 29 日的纪实照片：斯洛文尼亚语「Ribiška 街幼儿园 children 演出——结业表演」（Nastop cicibanov v vrtcu v Ribiški ulici -
-  zaključna prireditev）的场景。记录作者不详（源站未著录），影像出自韦切尔（Večer）网站（编号 155576），经维基共享资源开放，公有领域。
+note: '一张 1960 年 6 月 29 日的纪实照片：斯洛文尼亚语「Ribiška 街幼儿园 children 演出——结业表演」（Nastop cicibanov v vrtcu v Ribiški ulici - zaključna
+  prireditev）的场景。记录作者不详（源站未著录），影像出自韦切尔（Večer）网站（编号 155576），经维基共享资源开放，公有领域。
 
 
   与同系列另一帧同题：1960 年 6 月 29 日，Ribiška 街幼儿园的结业演出——孩子表演节目、家长观看，属于社会主义年代公共教育的日常记录。同一场演出的多个编号说明报纸存档的连续性，照片共同构成小镇文化生活的记录；结业表演是幼儿园学年的收尾仪式。
@@ -83,6 +83,15 @@ note: '一张 1960 年 6 月 29 日的纪实照片：斯洛文尼亚语「Ribiš
   看这张照片先看演出：孩子的表演姿态、观众席的排布——一场 1960 年的幼儿园结业演出，与同场另一帧互为补充；两个编号的存档说明这场演出被完整记录，结业表演是学年的收尾仪式，孩子的节目是小镇的节目，结业演出是社区日历上的大事，照片编号连续说明存档完整。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Nastop cicibanov v vrtcu v Ribiški ulici - zaključna prireditev 1960》，作者或署名为作者不详（源站未著录），年代著录为1960。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1960 and attributed to the attributed maker, Nastop cicibanov v vrtcu v Ribiški ulici - zaključna
+  prireditev 1960 uses photographic print to address selected themes imagery in the visual culture of transregional contexts.
+  Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region
+  and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1960，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Nastop cicibanov v vrtcu v Ribiški ulici - zaključna prireditev 1960
+  (the attributed maker, 1960) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![Nastop cicibanov v vrtcu v Ribiški uli](https://photo20c.chenhua.net/photos/1960s/auto-e99378ce-eb1da6dd.jpg)
@@ -92,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 与同系列另一帧同题：1960 年 6 月 29 日，Ribiška 街幼儿园的结业演出——孩子表演节目、家长观看，属于社会主义年代公共教育的日常记录。同一场演出的多个编号说明报纸存档的连续性，照片共同构成小镇文化生活的记录；结业表演是幼儿园学年的收尾仪式。
 
 看这张照片先看演出：孩子的表演姿态、观众席的排布——一场 1960 年的幼儿园结业演出，与同场另一帧互为补充；两个编号的存档说明这场演出被完整记录，结业表演是学年的收尾仪式，孩子的节目是小镇的节目，结业演出是社区日历上的大事，照片编号连续说明存档完整。
+
+## English
+
+Dated around 1960 and attributed to the attributed maker, Nastop cicibanov v vrtcu v Ribiški ulici - zaključna prireditev 1960 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Nastop cicibanov v vrtcu v Ribiški ulici - zaključna prireditev 1960 (the attributed maker, 1960) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

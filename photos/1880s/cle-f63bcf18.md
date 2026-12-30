@@ -74,6 +74,13 @@ note: '一张约 1882 至 87 年拍于南亚的肖像照片：题名「诺埃尔
   看这张肖像先看衣着：热带的西装与披巾如何混搭，是夏都生活的直接证据；再看背景的山势与植被——西姆拉的松与橡，是这组影像的天然布景。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Mr. Nowell, Shimla (recto, bottom)》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Mr. Nowell, Shimla (recto, bottom) (Raja Deen Dayal, c. 1882) is a photographic print work from South Asia,
+  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
+  picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Mr. Nowell, Shimla (recto, bottom) (Raja Deen Dayal, 1882) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Mr. Nowell, Shimla (recto, bottom)](https://photo19c.chenhua.net/photos/1880s/cle-f63bcf18-c6d34e63.jpg)
@@ -83,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 希姆拉即今西姆拉（Shimla），喜马拉雅山南麓的英属印度夏都：每年炎夏，总督与官员迁上山地避暑，山间随即建起别墅、舞厅与板球场，形成一个「山中的伦敦」。达亚尔在册页中为夏都人物留影，说明他的镜头跟着季节走——平原上是占西与纳穆奇的军事驻地，山地上就是希姆拉的社交场。「诺埃尔先生」之名不见于公开史料，但这类「某人先生」的题名恰是殖民地影像档案的常态：身份由题名锁定，人却隐入历史。
 
 看这张肖像先看衣着：热带的西装与披巾如何混搭，是夏都生活的直接证据；再看背景的山势与植被——西姆拉的松与橡，是这组影像的天然布景。
+
+## English
+
+Mr. Nowell, Shimla (recto, bottom) (Raja Deen Dayal, c. 1882) is a photographic print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the South Asia sequence, Mr. Nowell, Shimla (recto, bottom) (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

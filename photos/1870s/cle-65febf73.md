@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: a138d7d5d2445eb00dd775cf61411ae710f6deea8cdd3bd40fca883151aeec4b
 image_processing: long-edge-1600-q82
-note: '一张约 1870 年的照片：「Dragon Boat Race」——龙舟竞渡。记录署名 A Chan（又作 Ya Zhen？，中国，活跃于 1870–80 年代），来源克利夫兰艺术博物馆，馆藏编号 2026.73，CC0
-  1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
+note: '一张约 1870 年的照片：「Dragon Boat Race」——龙舟竞渡。记录署名 A Chan（又作 Ya Zhen？，中国，活跃于 1870–80 年代），来源克利夫兰艺术博物馆，馆藏编号 2026.73，CC0 1.0
+  开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
 
 
   A Chan（阿陈）是十九世纪后期广州一带的华人摄影师，属最早一批以摄影为业的中国人；他与阿芳（Lai Fong）等同业的作品多经外销渠道流通，是「华人自己镜头下的中国」的早期代表。龙舟竞渡是珠江三角洲与华南水网的节令场景：舟、桨手、鼓旗与岸上的观看，构成一幅动态的民俗图。这类题材在
@@ -75,6 +75,13 @@ note: '一张约 1870 年的照片：「Dragon Boat Race」——龙舟竞渡。
   看这张照片先读动势：桨的倾斜方向与水花的形态如何交代「竞」——龙舟照的看点是速度的瞬间凝固；再看舟与岸的关系：观看的人群在画面里占多大位置，那决定了它是赛事记录还是节景。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Dragon Boat Race》，作者或署名为A Chan，年代著录为c. 1870。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Dragon Boat Race by A Chan (c. 1870) is a photographic print work in the regional visual tradition tradition
+  of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and
+  colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1870，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Dragon Boat Race (A Chan, 1870) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Dragon Boat Race](https://photo19c.chenhua.net/photos/1870s/cle-65febf73-a138d7d5.jpg)
@@ -84,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 A Chan（阿陈）是十九世纪后期广州一带的华人摄影师，属最早一批以摄影为业的中国人；他与阿芳（Lai Fong）等同业的作品多经外销渠道流通，是「华人自己镜头下的中国」的早期代表。龙舟竞渡是珠江三角洲与华南水网的节令场景：舟、桨手、鼓旗与岸上的观看，构成一幅动态的民俗图。这类题材在 1870 年代的影像里既供外销相册，也留存地方记录。当时的照片多为蛋白印相：银褐色调里，水花的飞白与桨手的动态靠较快的抓取与影调对比呈现。
 
 看这张照片先读动势：桨的倾斜方向与水花的形态如何交代「竞」——龙舟照的看点是速度的瞬间凝固；再看舟与岸的关系：观看的人群在画面里占多大位置，那决定了它是赛事记录还是节景。
+
+## English
+
+Dragon Boat Race by A Chan (c. 1870) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Dragon Boat Race (A Chan, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

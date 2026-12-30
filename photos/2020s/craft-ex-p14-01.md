@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 开放馆藏采集，来源页明确标注许可
 review_status: clean
-title: DFC 2247 A colorful pink-and-blue apartment building lines a quiet street at dusk as a motorcycle with a
-  sidecar rides past under glowing streetlights.jpg
+title: DFC 2247 A colorful pink-and-blue apartment building lines a quiet street at dusk as a motorcycle with a sidecar rides
+  past under glowing streetlights.jpg
 title_zh: 黄昏的粉蓝公寓
 year: 2025
 date_label: '2025-10-14 18:00:32'
@@ -37,18 +37,18 @@ license_snapshot:
   fetched_at: '2026-12-11T22:42:16'
   raw_license: CC BY-SA 4.0
   credit: Flickr
-  description: This photo shows an urban street scene at dusk or early evening. The road is relatively quiet with
-    just one vehicle visible, which appears to be a small motorized vehicle or possibly a motorcycle with
+  description: This photo shows an urban street scene at dusk or early evening. The road is relatively quiet with just one
+    vehicle visible, which appears to be a small motorized vehicle or possibly a motorcycle with
   date_original: '2025-10-14 18:00:32'
-  source_ref: File:DFC 2247 A colorful pink-and-blue apartment building lines a quiet street at dusk as a motorcycle
-    with a sidecar rides past under glowing streetlights.jpg
-  file_or_record: File:DFC 2247 A colorful pink-and-blue apartment building lines a quiet street at dusk as a motorcycle
-    with a sidecar rides past under glowing streetlights.jpg
+  source_ref: File:DFC 2247 A colorful pink-and-blue apartment building lines a quiet street at dusk as a motorcycle with
+    a sidecar rides past under glowing streetlights.jpg
+  file_or_record: File:DFC 2247 A colorful pink-and-blue apartment building lines a quiet street at dusk as a motorcycle with
+    a sidecar rides past under glowing streetlights.jpg
 evidence:
   claim: 2025 黄昏的粉蓝公寓
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:DFC 2247 A colorful pink-and-blue apartment building lines a quiet street at dusk as a motorcycle
-    with a sidecar rides past under glowing streetlights.jpg
+  catalog_id: File:DFC 2247 A colorful pink-and-blue apartment building lines a quiet street at dusk as a motorcycle with
+    a sidecar rides past under glowing streetlights.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:DFC_2247_A_colorful_pink-and-blue_apartment_building_lines_a_quiet_street_at_dusk_as_a_motorcycle_with_a_sidecar_rides_past_under_glowing_streetlights.jpg
   checked_at: '2026-12-11'
   status: 已核对源站著录
@@ -74,6 +74,15 @@ note: '一张 2025 年 10 月 14 日傍晚拍摄的照片：黄昏里的粉蓝�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 803c19fafc7353e8137bab5d80dd7c621d927b8c62253fcd3cc373f697dd94f4
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《黄昏的粉蓝公寓》，作者或署名为PattayaPatrol，年代著录为2025-10-14 18:00:32。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2025 by PattayaPatrol, DFC 2247 A colorful pink-and-blue apartment building lines a quiet
+  street at dusk as a mot belongs to the visual tradition of transregional contexts and is rendered in photographic print.
+  It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then
+  check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2025-10-14 18:00:32，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, DFC 2247 A colorful pink-and-blue apartment building lines a quiet street
+  at dus (PattayaPatrol, 2025) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![黄昏的粉蓝公寓](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/DFC_2247_A_colorful_pink-and-blue_apartment_building_lines_a_quiet_street_at_dusk_as_a_motorcycle_with_a_sidecar_rides_past_under_glowing_streetlights.jpg/1920px-DFC_2247_A_colorful_pink-and-blue_apartment_building_lines_a_quiet_street_at_dusk_as_a_motorcycle_with_a_sidecar_rides_past_under_glowing_streetlights.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
@@ -85,3 +94,9 @@ image_sha256: 803c19fafc7353e8137bab5d80dd7c621d927b8c62253fcd3cc373f697dd94f4
 街灯刚亮、车刚过，是黄昏时段的典型时刻——城市街景的色彩管理，在这里不是还原，是抓住时段赋予的光色。
 
 看这张照片先找冷暖分界：天空的蓝与墙面的粉在哪个位置交界——黄昏自带的冷暖对比，是这张照片的全部色彩张力。
+
+## English
+
+Created around 2025 by PattayaPatrol, DFC 2247 A colorful pink-and-blue apartment building lines a quiet street at dusk as a mot belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, DFC 2247 A colorful pink-and-blue apartment building lines a quiet street at dus (PattayaPatrol, 2025) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

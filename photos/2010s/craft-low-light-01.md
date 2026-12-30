@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-12-10T21:55:10'
   raw_license: Public domain
   credit: NASA JSC Flickr account
-  description: Star trail composite image created by International Space Station Expedition 30 crew member Don Pettit
-    using images ISS030E171842 through ISS030E171889. Expedition 30 and Expedition 31 Flight Engineer
+  description: Star trail composite image created by International Space Station Expedition 30 crew member Don Pettit using
+    images ISS030E171842 through ISS030E171889. Expedition 30 and Expedition 31 Flight Engineer
   date_original: '2012-04-05'
   source_ref: File:International Space Station star trails - JSC2012E039800.jpg
   file_or_record: File:International Space Station star trails - JSC2012E039800.jpg
@@ -73,6 +73,15 @@ note: '一张 2012 年 4 月 5 日从国际空间站拍摄的星轨照片，NASA
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 769e806f944a9c30c6c62b3becd03aa8cbfd3a1d43e47ebcb4d6b7a540904364
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《国际空间站星轨》，作者或署名为NASA/Don Pettit，年代著录为2012-04-05。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2012 by NASA/Don Pettit, International Space Station star trails - JSC2012E039800.jpg belongs
+  to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes
+  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
+  and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为2012-04-05，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, International Space Station star trails - JSC2012E039800.jpg (NASA/Don
+  Pettit, 2012) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 
@@ -87,3 +96,9 @@ image_sha256: 769e806f944a9c30c6c62b3becd03aa8cbfd3a1d43e47ebcb4d6b7a540904364
 看这张星轨先找圆心：所有弧线绕着天极转——圆心的位置决定曝光时长与跟踪方式，星轨是地球自转的签名。
 
 画面里星轨呈同心弧线展开，空间站结构一角入镜——轨道视角的星轨连地球反光的干扰都压得住，是暗光拍摄极限案例的最直接样本。
+
+## English
+
+Created around 2012 by NASA/Don Pettit, International Space Station star trails - JSC2012E039800.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, International Space Station star trails - JSC2012E039800.jpg (NASA/Don Pettit, 2012) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -39,11 +39,11 @@ license_snapshot:
   fetched_at: '2026-11-08T22:14:22'
   raw_license: Public domain
   credit: Arthur Rothstein
-  description: Heavy black clouds of dust rising over the Texas Panhandle, Texas | An unidentified car on a road
-    in the Texas Panhandle with heavy clouds of dust in the sky - a typical phenomenon of the Dust Bowl . | This
-    image is available from the United States Library of Congress 's Prints and Photographs division under the digital
-    ID fsa.8b27276 . This tag does not indicate the copyright status of the attached work. A normal copyright tag
-    is still required. See Commons:Licensing . | March 1936 date QS:P571,+1936-03-00T00:00:00Z/10
+  description: Heavy black clouds of dust rising over the Texas Panhandle, Texas | An unidentified car on a road in the Texas
+    Panhandle with heavy clouds of dust in the sky - a typical phenomenon of the Dust Bowl . | This image is available from
+    the United States Library of Congress 's Prints and Photographs division under the digital ID fsa.8b27276 . This tag does
+    not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing
+    . | March 1936 date QS:P571,+1936-03-00T00:00:00Z/10
   date_original: '1936'
   source_ref: File:Dust bowl, Texas Panhandle, TX fsa.8b27276 edit.jpg
   file_or_record: File:Dust bowl, Texas Panhandle, TX fsa.8b27276 edit.jpg
@@ -87,6 +87,14 @@ note: '一张 1936 年的纪实照片：得克萨斯狭地的尘暴中，一辆 
   看这张照片先找汽车与尘云的比例——孤车在尘暴里的尺度；一张照片里的车，是生态灾难中普通人的移动史。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Dust bowl, Texas Panhandle, TX fsa.8b27276 edit》，作者或署名为Arthur Rothstein，年代著录为1936。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1936 by Arthur Rothstein, Dust bowl, Texas Panhandle, TX fsa.8b27276 edit belongs to the visual
+  tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1936，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Dust bowl, Texas Panhandle, TX fsa.8b27276 edit (Arthur Rothstein, 1936) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Dust bowl, Texas Panhandle, TX fsa.8b2](https://photo20c.chenhua.net/photos/1930s/auto-5a69c32f-28729109.jpg)
@@ -98,3 +106,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1936 年得克萨斯狭地是大尘暴核心区；农业安全局系统拍摄灾情，Rothstein 的这张照片以「车与尘」的并置成为大萧条视觉档案的代表之一——尘暴不只是天气，是耕作方式与气候共同制造的灾难。
 
 看这张照片先找汽车与尘云的比例——孤车在尘暴里的尺度；一张照片里的车，是生态灾难中普通人的移动史。
+
+## English
+
+Created around 1936 by Arthur Rothstein, Dust bowl, Texas Panhandle, TX fsa.8b27276 edit belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the North America sequence, Dust bowl, Texas Panhandle, TX fsa.8b27276 edit (Arthur Rothstein, 1936) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

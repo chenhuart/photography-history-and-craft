@@ -39,10 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T09:58:17'
   raw_license: Public domain
   credit: Department of State. Agency for International Development. 1961-10/1/1979
-  description: 'Marshall Plan Wives Fund | This file was contributed to Wikimedia Commons by National Archives and
-    Records Administration as part of a cooperation project. The donation was facilitated by the Digital Public
-    Library of America , via its partner Digital Public Library of America . Record in source catalog DPLA identifier:
-    1e0c523e634ca471d71eb889fe68d7f0 National Archives Identifier: 20002056 | 1948-01-01/1967-12-31'
+  description: 'Marshall Plan Wives Fund | This file was contributed to Wikimedia Commons by National Archives and Records
+    Administration as part of a cooperation project. The donation was facilitated by the Digital Public Library of America
+    , via its partner Digital Public Library of America . Record in source catalog DPLA identifier: 1e0c523e634ca471d71eb889fe68d7f0
+    National Archives Identifier: 20002056 | 1948-01-01/1967-12-31'
   date_original: '1948'
   source_ref: File:Marshall Plan Wives Fund - DPLA - 1e0c523e634ca471d71eb889fe68d7f0.jpg
   file_or_record: File:Marshall Plan Wives Fund - DPLA - 1e0c523e634ca471d71eb889fe68d7f0.jpg
@@ -73,8 +73,7 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: fc240bc13f0f518db8f117de177bfaa13faa72e0c444521200f9aaf2a1a16724
 image_processing: long-edge-1600-q82
-note: '一张 1948 年的纪实照片：马歇尔计划妻子基金（Marshall Plan Wives Fund）相关场景。记录署名美国国务院，影像由美国国家档案馆转出（经数字公共图书馆 DPLA 合作项目数字化，馆藏编号
-  20002056），经维基共享资源开放，公有领域。
+note: '一张 1948 年的纪实照片：马歇尔计划妻子基金（Marshall Plan Wives Fund）相关场景。记录署名美国国务院，影像由美国国家档案馆转出（经数字公共图书馆 DPLA 合作项目数字化，馆藏编号 20002056），经维基共享资源开放，公有领域。
 
 
   1948 年的马歇尔计划不仅面向国家与机器，也面向人：驻欧外交与援助人员的家属福利、社群支持属于计划软性的一面，「妻子基金」这类名目反映了援助体系对随任家属的关注。这批照片出自国务院公共影像档案，记录的是经济援助计划里较少被展示的部分——人道的、社群的维度。
@@ -83,6 +82,16 @@ note: '一张 1948 年的纪实照片：马歇尔计划妻子基金（Marshall P
   看这张照片先找场景的细节：活动或人物的状态、背景的环境——一场经济计划的另一面，是人对人的照顾——援助的不只是物资，还有家属与社群——人道的维度藏在名目里——基金的名字比物资清单更软。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的航天影像文献《Marshall Plan Wives Fund - DPLA - 1e0c523e634ca471d71eb889fe68d7f0》，作者或署名为U.S. Department
+  of State，年代著录为1948。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Marshall Plan Wives Fund - DPLA - 1e0c523e634ca471d71eb889fe68d7f0 by U.S. Department of State (c. 1948)
+  is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected
+  themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
+  the object.'
+why_here_zh: 该条目为跨地域序列补充一件航天影像样本，年代著录为1948，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Marshall Plan Wives Fund - DPLA - 1e0c523e634ca471d71eb889fe68d7f0 (U.S.
+  Department of State, 1948) serves as a photographic print example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 ![Marshall Plan Wives Fund - DPLA - 1e0c](https://photo20c.chenhua.net/photos/1940s/auto-b6f673f5-fc240bc1.jpg)
@@ -92,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1948 年的马歇尔计划不仅面向国家与机器，也面向人：驻欧外交与援助人员的家属福利、社群支持属于计划软性的一面，「妻子基金」这类名目反映了援助体系对随任家属的关注。这批照片出自国务院公共影像档案，记录的是经济援助计划里较少被展示的部分——人道的、社群的维度。
 
 看这张照片先找场景的细节：活动或人物的状态、背景的环境——一场经济计划的另一面，是人对人的照顾——援助的不只是物资，还有家属与社群——人道的维度藏在名目里——基金的名字比物资清单更软。
+
+## English
+
+Marshall Plan Wives Fund - DPLA - 1e0c523e634ca471d71eb889fe68d7f0 by U.S. Department of State (c. 1948) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Marshall Plan Wives Fund - DPLA - 1e0c523e634ca471d71eb889fe68d7f0 (U.S. Department of State, 1948) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

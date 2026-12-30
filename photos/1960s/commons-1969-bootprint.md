@@ -36,11 +36,11 @@ classification: provenance v1.0 补齐 rights
 license_snapshot:
   fetched_at: '2026-11-08T20:01:14'
   raw_license: pd
-  credit: 'This image or video was catalogued by NASA Headquarters of the United States National Aeronautics and
-    Space Administration (NASA) under Photo ID: AS11-40-5877 .'
-  description: Apollo 11 Lunar Module Pilot Buzz Aldrin 's bootprint. Aldrin photographed this bootprint about an
-    hour into their lunar extra-vehicular activity on July 20, 1969, as part of investigations into the soil mechanics
-    of the lunar surface. This
+  credit: 'This image or video was catalogued by NASA Headquarters of the United States National Aeronautics and Space Administration
+    (NASA) under Photo ID: AS11-40-5877 .'
+  description: Apollo 11 Lunar Module Pilot Buzz Aldrin 's bootprint. Aldrin photographed this bootprint about an hour into
+    their lunar extra-vehicular activity on July 20, 1969, as part of investigations into the soil mechanics of the lunar
+    surface. This
   date_original: '1969-07-21'
   source_ref: null
   file_or_record: File:Apollo 11 bootprint.jpg
@@ -71,8 +71,7 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: d0bcc059b62c9f5a28ee9d17f8d4582942b869f8b4b9b6c85a530f1db01a2c25
 image_processing: long-edge-1600-q82
-note: '一帧 1969 年 7 月的航天影像：奥尔德林在月面留下的靴印。源站著录写明，拍摄于 1969 年 7 月 20 日登月舱外活动的头一小时左右，靴印本身与月壤力学调查有关——踩下去，看月壤承不承得住，顺手拍一张照。记录署名
-  NASA，来源维基共享资源，公有领域。
+note: '一帧 1969 年 7 月的航天影像：奥尔德林在月面留下的靴印。源站著录写明，拍摄于 1969 年 7 月 20 日登月舱外活动的头一小时左右，靴印本身与月壤力学调查有关——踩下去，看月壤承不承得住，顺手拍一张照。记录署名 NASA，来源维基共享资源，公有领域。
 
   月面没有风，没有流水，脚印不会被抹平：没有大气也就没有天气的雕刻，靴印大概会在那里停留很久，直到被后续任务或陨石撞击改变。登月这么大的事，留下的最安静的证物反倒是这个——大事件与小事件，本来就在同一条轴上。
 
@@ -81,6 +80,13 @@ note: '一帧 1969 年 7 月的航天影像：奥尔德林在月面留下的靴�
   补充：画面中靴印边缘清晰，月壤颗粒感可见，无风化痕迹；帧出自维基共享资源档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《一个脚印》，作者或署名为NASA，年代著录为1969-07-21。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1969 by NASA, 一个脚印 belongs to the visual tradition of transregional contexts and is rendered
+  in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition,
+  light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1969-07-21，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, 一个脚印 (NASA, 1969) serves as a photographic print example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![一个脚印](https://photo20c.chenhua.net/photos/1960s/commons-1969-bootprint-d0bcc059.jpg)
@@ -91,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧影像先数靴印的边缘：没有风化就没有模糊，越安静的世界，印记保存得越完整。
 补充：画面中靴印边缘清晰，月壤颗粒感可见，无风化痕迹；帧出自维基共享资源档案影像。
+
+## English
+
+Created around 1969 by NASA, 一个脚印 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, 一个脚印 (NASA, 1969) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

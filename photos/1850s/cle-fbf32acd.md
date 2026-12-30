@@ -66,8 +66,21 @@ image_original_sha256: 3f8624b7823899422157965abd5b823ddb7d93e705b14bf9e483240c0
 image_processing: long-edge-1600-q82
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Dead Child On a Sofa》，作者或署名为作者不详（源站未著录），年代著录为c. 1855。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dead Child On a Sofa (the attributed maker, c. 1855) is a photographic print work from transregional contexts,
+  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
+  picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1855，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Dead Child On a Sofa (the attributed maker, 1855) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Dead Child On a Sofa](https://photo19c.chenhua.net/photos/1850s/cle-fbf32acd-3f8624b7.jpg)
 
 c. 1855，跨地域。作者不详（源站未著录）；来源：克利夫兰艺术博物馆，馆藏编号 2002.35。这是一张摄影影像。
+
+## English
+
+Dead Child On a Sofa (the attributed maker, c. 1855) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Dead Child On a Sofa (the attributed maker, 1855) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

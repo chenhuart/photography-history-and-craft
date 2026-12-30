@@ -76,6 +76,16 @@ note: '一张约 1856 年拍摄、1862 年印制的照片：题名记录了图�
   看这张图版先找面部肌肉的收缩形态：迪尚纳的镜头不美，但诚实——疼痛与痉挛被凝固成编号 45 的医学事实，照片在这里是听诊器的延伸。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: '本页是一件收录于跨地域图像序列的纪实照片文献《Figure 45: Contraction électrique forte des triangulaires des lèvres et des sour》，作者或署名为Guillaume-Benjamin-Amand
+  Duchenne，年代著录为c. 1856, printed 1862。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。'
+description_en: 'Figure 45: Contraction électrique forte des triangulaires des lèvres et des sourciliers: d (Guillaume-Benjamin-Amand
+  Duchenne, c. 1856) is a photographic print work from transregional contexts, placed within regional visual tradition and
+  centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then
+  return to the source page for title, medium and collection details.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1856, printed 1862，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: 'In the transregional contexts sequence, Figure 45: Contraction électrique forte des triangulaires des lèvres
+  et des sour (Guillaume-Benjamin-Amand Duchenne, 1856) serves as a photographic print example of selected themes imagery
+  and a point of comparison with related works from the same region and across regions.'
 ---
 
 ![Figure 45: Contraction électrique forte des triangulaires des lèvres e](https://photo19c.chenhua.net/photos/1850s/cle-d7ffe70c-d778413f.jpg)
@@ -85,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 迪尚纳是神经病学史上绕不开的名字：他用电流刺激肌肉绘制面部表情图谱，并以此推动对面部神经疾病的诊断；这些「图版」既是医学档案也是摄影介入科学的最早证据之一。用照片代替手绘插图，等于让实验「可复现」——每一帧都是可以被引用的数据。这类图版多为蛋白印相，影调偏平，为的是细节可读而非美观。
 
 看这张图版先找面部肌肉的收缩形态：迪尚纳的镜头不美，但诚实——疼痛与痉挛被凝固成编号 45 的医学事实，照片在这里是听诊器的延伸。
+
+## English
+
+Figure 45: Contraction électrique forte des triangulaires des lèvres et des sourciliers: d (Guillaume-Benjamin-Amand Duchenne, c. 1856) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Figure 45: Contraction électrique forte des triangulaires des lèvres et des sour (Guillaume-Benjamin-Amand Duchenne, 1856) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -71,6 +71,16 @@ note: '一张约 1882 至 1887 年间的多帧拼页相片：正面为占西（J
   一正一背分别载着人物与建筑——文官群体与私人宅邸并置，恰好呈现驻地影像的两个维度：人是谁、住在哪。Deen Dayal 为欧裔居民拍摄宅邸外观，是面向顾客家庭留档的业务；这些建筑影像与城市街景一起，重建了 1880 年代占西的城镇面貌——建筑是社群的骨架，影像是骨架的图纸。看这张照片先比较正背两帧：人物帧的队列秩序与建筑帧的空间纵深，两种影像语言在一页纸上互补；文官与宅邸同页，暗示顾客的身份。文官与宅邸同页，暗示顾客的身份——建筑影像是社群的骨架图纸。建筑是社群的骨架，影像是骨架的图纸。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Civil officers at Jhansi (recto); Mr. William's House, Jhansi (verso)》，作者或署名为Raja Deen
+  Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Civil officers at Jhansi (recto); Mr. William's House, Jhansi (verso) (Raja Deen Dayal, c. 1882) is a photographic
+  print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Civil officers at Jhansi (recto); Mr. William's House, Jhansi (verso) (Raja Deen
+  Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 ![Civil officers at Jhansi (recto); Mr. William's House, Jhansi (verso)](https://photo19c.chenhua.net/photos/1880s/cle-a289b1f4-806cd6dd.jpg)
@@ -78,3 +88,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张约 1882 至 1887 年间的多帧拼页相片：正面为占西（Jhansi）的文官合影，背面为威廉姆斯先生的宅邸（Mr. William’s House）在占西。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.9），CC0 开放。
 
 一正一背分别载着人物与建筑——文官群体与私人宅邸并置，恰好呈现驻地影像的两个维度：人是谁、住在哪。Deen Dayal 为欧裔居民拍摄宅邸外观，是面向顾客家庭留档的业务；这些建筑影像与城市街景一起，重建了 1880 年代占西的城镇面貌——建筑是社群的骨架，影像是骨架的图纸。看这张照片先比较正背两帧：人物帧的队列秩序与建筑帧的空间纵深，两种影像语言在一页纸上互补；文官与宅邸同页，暗示顾客的身份。文官与宅邸同页，暗示顾客的身份——建筑影像是社群的骨架图纸。建筑是社群的骨架，影像是骨架的图纸。
+
+## English
+
+Civil officers at Jhansi (recto); Mr. William's House, Jhansi (verso) (Raja Deen Dayal, c. 1882) is a photographic print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the South Asia sequence, Civil officers at Jhansi (recto); Mr. William's House, Jhansi (verso) (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

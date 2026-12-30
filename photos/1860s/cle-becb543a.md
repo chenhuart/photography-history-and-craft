@@ -68,8 +68,7 @@ note: '一帧摄于 1863 至 1870 年间的印度建筑照片：《勒克瑙。�
   Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.36，以 CC0 开放。
 
 
-  源站未另附画面著录；从题名可知画面是勒克瑙的大伊玛目巴尔（Imambara，什叶派哀悼集会场所）与清真寺的建筑群：穹顶、尖顶与院落构成勒克瑙伊斯兰建筑的代表。就年代推断，这张多为蛋白印相。勒克瑙的 Imambara 与清真寺在
-  19 世纪是纳瓦布王朝的门面，也是兵变后重建的象征。
+  源站未另附画面著录；从题名可知画面是勒克瑙的大伊玛目巴尔（Imambara，什叶派哀悼集会场所）与清真寺的建筑群：穹顶、尖顶与院落构成勒克瑙伊斯兰建筑的代表。就年代推断，这张多为蛋白印相。勒克瑙的 Imambara 与清真寺在 19 世纪是纳瓦布王朝的门面，也是兵变后重建的象征。
 
 
   1860 年代的勒克瑙影像带着政治记忆：城市在 1857 年后被重新塑造，宗教建筑的修缮与拍照都是「恢复正常」的证明。CC0 许可下，这张照片可自由使用。
@@ -78,6 +77,14 @@ note: '一帧摄于 1863 至 1870 年间的印度建筑照片：《勒克瑙。�
   看这张照片先找穹顶与尖顶的轮廓：伊玛目巴尔的屋顶节奏如何与清真寺呼应；再看院落的开阔与人物点缀——宗教建筑的照片，空间的空旷本身就是仪式感。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Lucknow. The Great Emambara and Mosque》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1863 by Samuel Bourne, Lucknow. The Great Emambara and Mosque belongs to the visual tradition
+  of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Lucknow. The Great Emambara and Mosque (Samuel Bourne, 1863) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Lucknow. The Great Emambara and Mosque](https://photo19c.chenhua.net/photos/1860s/cle-becb543a-3dc36e81.jpg)
@@ -89,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代的勒克瑙影像带着政治记忆：城市在 1857 年后被重新塑造，宗教建筑的修缮与拍照都是「恢复正常」的证明。CC0 许可下，这张照片可自由使用。
 
 看这张照片先找穹顶与尖顶的轮廓：伊玛目巴尔的屋顶节奏如何与清真寺呼应；再看院落的开阔与人物点缀——宗教建筑的照片，空间的空旷本身就是仪式感。
+
+## English
+
+Created around 1863 by Samuel Bourne, Lucknow. The Great Emambara and Mosque belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Lucknow. The Great Emambara and Mosque (Samuel Bourne, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

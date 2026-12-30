@@ -37,9 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T12:03:20'
   raw_license: Public domain
   credit: Cecil Beaton
-  description: THE LONDON BLITZ, 1940 HU112275 | THE LONDON BLITZ, 1940 1940s Cecil Beaton print of bomb damage,
-    Bloomsbury Square, London, 1940. | http://media.iwm.org.uk/ciim5/521/847/large_000000.jpg This photograph HU
-    112275 comes from the collections of the Imperial War Museums . | 5 August 1941 (Second World War)
+  description: THE LONDON BLITZ, 1940 HU112275 | THE LONDON BLITZ, 1940 1940s Cecil Beaton print of bomb damage, Bloomsbury
+    Square, London, 1940. | http://media.iwm.org.uk/ciim5/521/847/large_000000.jpg This photograph HU 112275 comes from the
+    collections of the Imperial War Museums . | 5 August 1941 (Second World War)
   date_original: '1941'
   source_ref: File:THE LONDON BLITZ, 1940 HU112275.jpg
   file_or_record: File:THE LONDON BLITZ, 1940 HU112275.jpg
@@ -80,6 +80,13 @@ note: '一张 1940 年的伦敦纪实照片：塞西尔·比顿（Cecil Beaton�
   看这张照片先看损毁的层次：塌落的屋顶、烧焦的立面、还完好的部分——一处伦敦广场的伤口，就是整座城市战时处境的缩影，广场的砖石记得 1940 年的火，损毁是动员的证词——广场的砖石记得 1940 年的火。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《THE LONDON BLITZ, 1940 HU112275》，作者或署名为Cecil Beaton，年代著录为1941。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1941 by Cecil Beaton, THE LONDON BLITZ, 1940 HU112275 belongs to the visual tradition of Europe
+  and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin
+  with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1941，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, THE LONDON BLITZ, 1940 HU112275 (Cecil Beaton, 1941) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![THE LONDON BLITZ, 1940 HU112275](https://photo20c.chenhua.net/photos/1940s/auto-663eeeac-eda21995.jpg)
@@ -89,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 比顿是英国最重要的摄影家之一，二战期间受官方委托记录战争：轰炸损毁、疏散与后方生活都在他的镜头下，从时尚摄影转入战地纪实。布卢姆斯伯里广场是伦敦市中心的住宅区，1940 年不列颠轰炸期间遭到破坏；这类照片被官方保存与展览，用途是记录也是动员——家园被炸的样子，必须被看见。
 
 看这张照片先看损毁的层次：塌落的屋顶、烧焦的立面、还完好的部分——一处伦敦广场的伤口，就是整座城市战时处境的缩影，广场的砖石记得 1940 年的火，损毁是动员的证词——广场的砖石记得 1940 年的火。
+
+## English
+
+Created around 1941 by Cecil Beaton, THE LONDON BLITZ, 1940 HU112275 belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, THE LONDON BLITZ, 1940 HU112275 (Cecil Beaton, 1941) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

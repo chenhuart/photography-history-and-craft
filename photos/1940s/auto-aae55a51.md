@@ -39,12 +39,11 @@ license_snapshot:
   fetched_at: '2026-11-08T22:14:52'
   raw_license: Public domain
   credit: Jack Downey, U.S. Office of War Information
-  description: Crowds of French patriots line the Champs Elysees | Crowds of French patriots line the Champs Elysees
-    to view Free French tanks and half tracks of General Leclerc's 2nd Armored Division passes through the Arc du
-    Triomphe, after Paris was liberated on August 26, 1944. | This image is available from the United States Library
-    of Congress 's Prints and Photographs division under the digital ID fsac.1a55001 . This tag does not indicate
-    the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing .
-    | 1944-08-26
+  description: Crowds of French patriots line the Champs Elysees | Crowds of French patriots line the Champs Elysees to view
+    Free French tanks and half tracks of General Leclerc's 2nd Armored Division passes through the Arc du Triomphe, after
+    Paris was liberated on August 26, 1944. | This image is available from the United States Library of Congress 's Prints
+    and Photographs division under the digital ID fsac.1a55001 . This tag does not indicate the copyright status of the attached
+    work. A normal copyright tag is still required. See Commons:Licensing . | 1944-08-26
   date_original: '1944'
   source_ref: File:Crowds of French patriots line the Champs Elysees.jpg
   file_or_record: File:Crowds of French patriots line the Champs Elysees.jpg
@@ -85,6 +84,16 @@ note: '一张 1944 年 8 月 26 日的巴黎纪实照片：巴黎解放当天，
   看这张照片先看队伍与人群：坦克的行进方向、香榭丽舍两旁的密度——一条大街的欢呼，就是城市解放的高潮镜头——凯旋门到协和广场，一路都是人。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Crowds of French patriots line the Champs Elysees》，作者或署名为Jack Downey, U.S. Office of
+  War Informat，年代著录为1944。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1944 by Jack Downey, U.S. Office of War Information, Crowds of French patriots line the Champs
+  Elysees belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes
+  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
+  and rights.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1944，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Crowds of French patriots line the Champs Elysees (Jack Downey, U.S. Office of War Informat,
+  1944) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Crowds of French patriots line the Cha](https://photo20c.chenhua.net/photos/1940s/auto-aae55a51-a67e6455.jpg)
@@ -94,3 +103,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1944 年 8 月，巴黎起义与盟军推进呼应；勒克莱尔的第 2 装甲师从解放的南部抢先北上，于 26 日进入巴黎、通过凯旋门，香榭丽舍的游行与欢呼构成解放的公共仪式。美国战时新闻局摄影师的记录，既是对盟友的致意，也是面向全球战时受众的宣传影像。
 
 看这张照片先看队伍与人群：坦克的行进方向、香榭丽舍两旁的密度——一条大街的欢呼，就是城市解放的高潮镜头——凯旋门到协和广场，一路都是人。
+
+## English
+
+Created around 1944 by Jack Downey, U.S. Office of War Information, Crowds of French patriots line the Champs Elysees belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, Crowds of French patriots line the Champs Elysees (Jack Downey, U.S. Office of War Informat, 1944) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

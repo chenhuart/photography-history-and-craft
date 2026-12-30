@@ -37,12 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-08T21:57:23'
   raw_license: Public domain
   credit: Neurdein
-  description: Eiffel tower at Exposition Universelle, Paris, 1889 | View of the Eiffel tower and the grounds of
-    the Exposition Universelle on the Champs de Mars with Seine and the Pont d'Iena in the foreground, Paris, presumably
-    taken from a tethered balloon above the Trocadero, 1889. | This image is available from the United States Library
-    of Congress 's Prints and Photographs division under the digital ID cph.3a13663 . This tag does not indicate
-    the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing .
-    | 1889
+  description: Eiffel tower at Exposition Universelle, Paris, 1889 | View of the Eiffel tower and the grounds of the Exposition
+    Universelle on the Champs de Mars with Seine and the Pont d'Iena in the foreground, Paris, presumably taken from a tethered
+    balloon above the Trocadero, 1889. | This image is available from the United States Library of Congress 's Prints and
+    Photographs division under the digital ID cph.3a13663 . This tag does not indicate the copyright status of the attached
+    work. A normal copyright tag is still required. See Commons:Licensing . | 1889
   date_original: '1889'
   source_ref: File:Eiffel tower at Exposition Universelle, Paris, 1889.jpg
   file_or_record: File:Eiffel tower at Exposition Universelle, Paris, 1889.jpg
@@ -73,13 +72,20 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 3164202df3642201d54b0036bc27e0cffe0e9ed2dbffc492e7a3e86fee98ca90
 image_processing: long-edge-1600-q82
-note: '一张 1889 年的纪实照片「Eiffel tower at Exposition Universelle」：巴黎世界博览会会场的鸟瞰，前景塞纳河与耶纳桥横跨画面，远处新落成的埃菲尔铁塔与战神校场（Champ
-  de Mars）园区一览无余。记录署名 Neurdein，源站著录说明此照疑自特罗卡代罗上空一只系留气球上拍摄，现由美国国会图书馆摄影版画部门藏有同号数字影像，经维基共享资源开放，公有领域。
+note: '一张 1889 年的纪实照片「Eiffel tower at Exposition Universelle」：巴黎世界博览会会场的鸟瞰，前景塞纳河与耶纳桥横跨画面，远处新落成的埃菲尔铁塔与战神校场（Champ de Mars）园区一览无余。记录署名
+  Neurdein，源站著录说明此照疑自特罗卡代罗上空一只系留气球上拍摄，现由美国国会图书馆摄影版画部门藏有同号数字影像，经维基共享资源开放，公有领域。
 
 
   1889 年是巴黎世博会之年，埃菲尔铁塔为世博会而建造，落成之初毁誉参半，是当时最著名的争议建筑；从气球上俯拍会场，正是那个年代记录盛事的典型视角——系留气球是早期航空摄影的常用平台，这张照片把铁塔、会场与塞纳河收进同一帧，等于给世博会做了一张全景名片。看这张照片先找前景的桥与河——它们交代了俯瞰的方位，再顺着视线找铁塔塔身：施工刚结束不久的钢铁巨构，在照片里还带着脚手架时代的生涩，而它日后成了城市最知名的轮廓。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Eiffel tower at Exposition Universelle》，作者或署名为Neurdein，年代著录为1889。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1889 by Neurdein, Eiffel tower at Exposition Universelle belongs to the visual tradition of
+  Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1889，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Eiffel tower at Exposition Universelle (Neurdein, 1889) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Eiffel tower at Exposition Universelle](https://photo19c.chenhua.net/photos/1880s/auto-fd19f903-3164202d.jpg)
@@ -87,3 +93,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张 1889 年的纪实照片「Eiffel tower at Exposition Universelle」：巴黎世界博览会会场的鸟瞰，前景塞纳河与耶纳桥横跨画面，远处新落成的埃菲尔铁塔与战神校场（Champ de Mars）园区一览无余。记录署名 Neurdein，源站著录说明此照疑自特罗卡代罗上空一只系留气球上拍摄，现由美国国会图书馆摄影版画部门藏有同号数字影像，经维基共享资源开放，公有领域。
 
 1889 年是巴黎世博会之年，埃菲尔铁塔为世博会而建造，落成之初毁誉参半，是当时最著名的争议建筑；从气球上俯拍会场，正是那个年代记录盛事的典型视角——系留气球是早期航空摄影的常用平台，这张照片把铁塔、会场与塞纳河收进同一帧，等于给世博会做了一张全景名片。看这张照片先找前景的桥与河——它们交代了俯瞰的方位，再顺着视线找铁塔塔身：施工刚结束不久的钢铁巨构，在照片里还带着脚手架时代的生涩，而它日后成了城市最知名的轮廓。
+
+## English
+
+Created around 1889 by Neurdein, Eiffel tower at Exposition Universelle belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, Eiffel tower at Exposition Universelle (Neurdein, 1889) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

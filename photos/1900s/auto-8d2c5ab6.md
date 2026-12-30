@@ -39,12 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-09T07:21:20'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: 'Street scene in Manila, Philippines, ca.1900 (CHS-1578) | Street scene in Manila, Philippines, ca.1900
-    Photograph of a street scene in Manila, Philippines, ca.1900. Two-story buildings line both sides of the street.
-    About 10 horse- or ox-drawn vehicles are in the street. Awnings shade the sidewalk and pedestrians below on
-    many of the buildings. A domed tower is visible in the background. Call number : CHS-1578 Filename : CHS-1578
-    Coverage date : circa 1900 Part of collection : California Historical Society Collection, 1860-1960 Type : images
-    Part of subcollection : Title Insurance and Trust, a'
+  description: 'Street scene in Manila, Philippines, ca.1900 (CHS-1578) | Street scene in Manila, Philippines, ca.1900 Photograph
+    of a street scene in Manila, Philippines, ca.1900. Two-story buildings line both sides of the street. About 10 horse-
+    or ox-drawn vehicles are in the street. Awnings shade the sidewalk and pedestrians below on many of the buildings. A domed
+    tower is visible in the background. Call number : CHS-1578 Filename : CHS-1578 Coverage date : circa 1900 Part of collection
+    : California Historical Society Collection, 1860-1960 Type : images Part of subcollection : Title Insurance and Trust,
+    a'
   date_original: '1900'
   source_ref: File:Street scene in Manila, Philippines, ca.1900 (CHS-1578).jpg
   file_or_record: File:Street scene in Manila, Philippines, ca.1900 (CHS-1578).jpg
@@ -78,8 +78,8 @@ image_processing: long-edge-1600-q82
 note: '一张约 1900 年的纪实照片：菲律宾马尼拉的街景，编号 CHS-1578，作者不详，图像经维基共享资源开放，公有领域。源站著录描述：街道两侧是两层建筑，街上约有十辆马或牛拉的车，许多建筑外搭有遮阳篷遮蔽人行道与行人，背景可见一座圆顶塔楼。
 
 
-  世纪之交的马尼拉是西班牙殖民统治末期的东南亚重要港口：两层商铺建筑（bahay na bato 传统）沿街排列，马车与牛车并行，遮阳篷是适应热带气候的建筑特征。背景圆顶塔楼提示了宗教或公共建筑的存在。这张照片的价值在于它记录了马尼拉在
-  1898 年美西战争与 subsequently 美菲战争之前的城市面貌——一个即将经历剧烈变动的港口，在照片里还是旧样子。
+  世纪之交的马尼拉是西班牙殖民统治末期的东南亚重要港口：两层商铺建筑（bahay na bato 传统）沿街排列，马车与牛车并行，遮阳篷是适应热带气候的建筑特征。背景圆顶塔楼提示了宗教或公共建筑的存在。这张照片的价值在于它记录了马尼拉在 1898
+  年美西战争与 subsequently 美菲战争之前的城市面貌——一个即将经历剧烈变动的港口，在照片里还是旧样子。
 
 
   CHS 编号系列出自南加州历史档案系统，与同系列其他东南亚照片一同入藏。公有领域意味着可自由研究。
@@ -88,6 +88,14 @@ note: '一张约 1900 年的纪实照片：菲律宾马尼拉的街景，编号 
   看这张照片先数街道上的车辆与篷盖，再找背景那座圆顶塔楼——一条街上的交通工具，就能判断一座城市的年代。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Street scene in Manila, Philippines, ca.1900 (CHS-1578)》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1900 and attributed to the attributed maker, Street scene in Manila, Philippines, ca.1900 (CHS-1578)
+  uses photographic print to address selected themes imagery in the visual culture of Southeast Asia. Read it as part of regional
+  visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为东南亚序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Southeast Asia sequence, Street scene in Manila, Philippines, ca.1900 (CHS-1578) (the attributed maker,
+  1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Street scene in Manila, Philippines, c](https://photo20c.chenhua.net/photos/1900s/auto-8d2c5ab6-e6ed428b.jpg)
@@ -99,3 +107,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 CHS 编号系列出自南加州历史档案系统，与同系列其他东南亚照片一同入藏。公有领域意味着可自由研究。
 
 看这张照片先数街道上的车辆与篷盖，再找背景那座圆顶塔楼——一条街上的交通工具，就能判断一座城市的年代。
+
+## English
+
+Dated around 1900 and attributed to the attributed maker, Street scene in Manila, Philippines, ca.1900 (CHS-1578) uses photographic print to address selected themes imagery in the visual culture of Southeast Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Southeast Asia sequence, Street scene in Manila, Philippines, ca.1900 (CHS-1578) (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

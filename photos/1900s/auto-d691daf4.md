@@ -39,8 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T09:57:47'
   raw_license: Public domain
   credit: Henry Peabody
-  description: Nampeyo , Hopi pottery maker, seated, with examples of her work, 1900. | U.S. National Archives and
-    Records Administration | 1900 date QS:P571,+1900-00-00T00:00:00Z/9
+  description: Nampeyo , Hopi pottery maker, seated, with examples of her work, 1900. | U.S. National Archives and Records
+    Administration | 1900 date QS:P571,+1900-00-00T00:00:00Z/9
   date_original: '1900'
   source_ref: File:Nampeyo, Hopi pottery maker, seated, with examples of her work, 1900 - NARA - 520084.jpg
   file_or_record: File:Nampeyo, Hopi pottery maker, seated, with examples of her work, 1900 - NARA - 520084.jpg
@@ -84,6 +84,16 @@ note: '一张 1900 年的纪实照片：霍皮族（Hopi）陶艺家 Nampeyo 坐
   看这张照片先数陶器的数量与纹样——每件作品的图案都是霍皮传统的延续；再看人物的坐姿与手：手艺人的形象与作品一起完成了这张照片的叙事。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Nampeyo, Hopi pottery maker, seated, with examples of her work, 1900 - NARA - 52》，作者或署名为Henry
+  Peabody，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Nampeyo, Hopi pottery maker, seated, with examples of her work, 1900 - NARA - 520084 by Henry Peabody (c.
+  1900) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens
+  a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record
+  documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Nampeyo, Hopi pottery maker, seated, with examples of her work, 1900
+  - NARA - 52 (Henry Peabody, 1900) serves as a photographic print example of landscape imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![Nampeyo, Hopi pottery maker, seated, w](https://photo20c.chenhua.net/photos/1900s/auto-d691daf4-d4852305.jpg)
@@ -95,3 +105,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1900 年前后，美国原住民的手工艺被人类学家与摄影者大量记录，这些照片既是影像也是文化档案。这张照片公有领域开放。
 
 看这张照片先数陶器的数量与纹样——每件作品的图案都是霍皮传统的延续；再看人物的坐姿与手：手艺人的形象与作品一起完成了这张照片的叙事。
+
+## English
+
+Nampeyo, Hopi pottery maker, seated, with examples of her work, 1900 - NARA - 520084 by Henry Peabody (c. 1900) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Nampeyo, Hopi pottery maker, seated, with examples of her work, 1900 - NARA - 52 (Henry Peabody, 1900) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

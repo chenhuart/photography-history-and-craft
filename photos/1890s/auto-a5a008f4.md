@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: Thomas Edison by William Kennedy Laurie Dickson, 1890, cyanotype on paper, from the National Portrait Gallery
-  - NPG-NPG 2004 51Edison-000005
+title: Thomas Edison by William Kennedy Laurie Dickson, 1890, cyanotype on paper, from the National Portrait Gallery - NPG-NPG
+  2004 51Edison-000005
 title_original: Thomas Edison by William Kennedy Lauri
 title_note: 按源站题名补全
 year: 1890
@@ -40,20 +40,20 @@ license_snapshot:
   fetched_at: '2026-11-08T22:10:02'
   raw_license: Public domain
   credit: William Kennedy Dickson
-  description: Thomas Edison by William Kennedy Laurie Dickson, 1890, cyanotype on paper, from the National Portrait
-    Gallery - NPG-NPG 2004 51Edison-000005 | Thomas Edison by William Kennedy Laurie Dickson, 1890, cyanotype on
-    paper, from the National Portrait Gallery which has explicitly released this digital image under the CC0 license.
-    ( https://npg.si.edu/object/npg_NPG.2004.51 ) | National Portrait Gallery | 1890
+  description: Thomas Edison by William Kennedy Laurie Dickson, 1890, cyanotype on paper, from the National Portrait Gallery
+    - NPG-NPG 2004 51Edison-000005 | Thomas Edison by William Kennedy Laurie Dickson, 1890, cyanotype on paper, from the National
+    Portrait Gallery which has explicitly released this digital image under the CC0 license. ( https://npg.si.edu/object/npg_NPG.2004.51
+    ) | National Portrait Gallery | 1890
   date_original: '1890'
-  source_ref: File:Thomas Edison by William Kennedy Laurie Dickson, 1890, cyanotype on paper, from the National
-    Portrait Gallery - NPG-NPG 2004 51Edison-000005.jpg
-  file_or_record: File:Thomas Edison by William Kennedy Laurie Dickson, 1890, cyanotype on paper, from the National
-    Portrait Gallery - NPG-NPG 2004 51Edison-000005.jpg
+  source_ref: File:Thomas Edison by William Kennedy Laurie Dickson, 1890, cyanotype on paper, from the National Portrait Gallery
+    - NPG-NPG 2004 51Edison-000005.jpg
+  file_or_record: File:Thomas Edison by William Kennedy Laurie Dickson, 1890, cyanotype on paper, from the National Portrait
+    Gallery - NPG-NPG 2004 51Edison-000005.jpg
 evidence:
   claim: 1890 《Thomas Edison by William Kennedy Lauri》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Thomas Edison by William Kennedy Laurie Dickson, 1890, cyanotype on paper, from the National
-    Portrait Gallery - NPG-NPG 2004 51Edison-000005.jpg
+  catalog_id: File:Thomas Edison by William Kennedy Laurie Dickson, 1890, cyanotype on paper, from the National Portrait Gallery
+    - NPG-NPG 2004 51Edison-000005.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Thomas_Edison_by_William_Kennedy_Laurie_Dickson,_1890,_cyanotype_on_paper,_from_the_National_Portrait_Gallery_-_NPG-NPG_2004_51Edison-000005.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -88,6 +88,16 @@ note: '一张 1890 年的氰otype（blueprint /cyanotype）照片：托马斯·�
   看这张肖像先看蓝色调的层次：氰otype 的蓝不是油墨，而是曝光深浅——明暗全在单色里；再看人物的姿态与手：爱迪生的手常被镜头强调，那是发明家的身体语言；最后看背景：实验室还是影棚布景，会说明拍摄的场合。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Thomas Edison by William Kennedy Laurie Dickson, 1890, cyanotype on paper, from 》，作者或署名为William
+  Kennedy Dickson，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Thomas Edison by William Kennedy Laurie Dickson, 1890, cyanotype on paper, from the Nation (William Kennedy
+  Dickson, c. 1890) is a photographic print work from transregional contexts, placed within regional visual tradition and
+  centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then
+  return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Thomas Edison by William Kennedy Laurie Dickson, 1890, cyanotype on paper,
+  from  (William Kennedy Dickson, 1890) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![Thomas Edison by William Kennedy Lauri](https://photo19c.chenhua.net/photos/1890s/auto-a5a008f4-686628e4.jpg)
@@ -97,3 +107,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 威廉·迪克森是爱迪生的助手与电影摄影先驱：1891 年前后他在西橙（West Orange）实验室参与活动电影放映机（Kinetoscope）的开发，被视为电影史的关键人物。此帧以氰otype 工艺制作——普鲁士蓝的单色照片，曝光靠紫外线与铁盐反应，多用于复制图样与艺术摄影；为发明家爱迪生拍肖像，等于为「电气时代的普罗米修斯」留影。1890 年正是爱迪生的巅峰期：留声机、电灯与电影实验，肖像里的他正处于「发明大王」叙事的形成期。
 
 看这张肖像先看蓝色调的层次：氰otype 的蓝不是油墨，而是曝光深浅——明暗全在单色里；再看人物的姿态与手：爱迪生的手常被镜头强调，那是发明家的身体语言；最后看背景：实验室还是影棚布景，会说明拍摄的场合。
+
+## English
+
+Thomas Edison by William Kennedy Laurie Dickson, 1890, cyanotype on paper, from the Nation (William Kennedy Dickson, c. 1890) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Thomas Edison by William Kennedy Laurie Dickson, 1890, cyanotype on paper, from  (William Kennedy Dickson, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

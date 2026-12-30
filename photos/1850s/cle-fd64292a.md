@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 9a04aa8b881d6e01c96ed81200ddca2a0824f87bacfb05e0c1ca0327a5843b98
 image_processing: long-edge-1600-q82
-note: '一张约 1854 至 1855 年的照片：题名「德保利斯收藏的石膏模型」（Plaster Cast from the Depaulis Collection），画面主体是一件石膏雕塑模型。记录署名 Henri
-  Le Secq（1818–1882），法国摄影师，现藏克利夫兰艺术博物馆，编号 1999.7，CC0 开放。
+note: '一张约 1854 至 1855 年的照片：题名「德保利斯收藏的石膏模型」（Plaster Cast from the Depaulis Collection），画面主体是一件石膏雕塑模型。记录署名 Henri Le Secq（1818–1882），法国摄影师，现藏克利夫兰艺术博物馆，编号
+  1999.7，CC0 开放。
 
 
   勒 Secq 是 19 世纪「艺术摄影」的代表人物之一，与鲍尔多斯、马尔维尔同代：他们主张摄影可以像绘画一样经营光线与构图。石膏模型是 19 世纪美术教育的标准教具——博物馆与工作室以石膏复制古典雕塑，供学生学习；拍摄石膏模型本身即是一种「以摄影研究摄影前史」的自觉：如何在平面上表现三维的白，考验的是布光与影调的控制。德保利斯（Depaulis）为收藏者或机构名，具体待考。
@@ -74,6 +74,14 @@ note: '一张约 1854 至 1855 年的照片：题名「德保利斯收藏的石�
   看这张照片先找石膏表面的明暗过渡：如何在二维照片里表现三维的白——布光决定体积感，这是石膏静物给摄影的「考试」。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Plaster Cast from the Depaulis Collection》，作者或署名为Henri Le Secq，年代著录为c. 1854–55。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Plaster Cast from the Depaulis Collection (Henri Le Secq, c. 1854) is a photographic print work from transregional
+  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1854–55，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Plaster Cast from the Depaulis Collection (Henri Le Secq, 1854) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Plaster Cast from the Depaulis Collection](https://photo19c.chenhua.net/photos/1850s/cle-fd64292a-9a04aa8b.jpg)
@@ -83,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 勒 Secq 是 19 世纪「艺术摄影」的代表人物之一，与鲍尔多斯、马尔维尔同代：他们主张摄影可以像绘画一样经营光线与构图。石膏模型是 19 世纪美术教育的标准教具——博物馆与工作室以石膏复制古典雕塑，供学生学习；拍摄石膏模型本身即是一种「以摄影研究摄影前史」的自觉：如何在平面上表现三维的白，考验的是布光与影调的控制。德保利斯（Depaulis）为收藏者或机构名，具体待考。
 
 看这张照片先找石膏表面的明暗过渡：如何在二维照片里表现三维的白——布光决定体积感，这是石膏静物给摄影的「考试」。
+
+## English
+
+Plaster Cast from the Depaulis Collection (Henri Le Secq, c. 1854) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Plaster Cast from the Depaulis Collection (Henri Le Secq, 1854) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

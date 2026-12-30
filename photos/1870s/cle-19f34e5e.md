@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 2b50cb1b8992b3c3f7fb0a77c727c0d0a4aba7b0a565d6436aeb812bdd662ac7
 image_processing: long-edge-1600-q82
-note: '一张约 1870 年的纪实照片：「Portrait of a Man at Nanking Tombs/Stone Warriors; Stone Horses」——一名男子立于明孝陵的石人石马之间。记录署名
-  Lai Fong（阿芳工作室，中国，约 1839–1890），来源克利夫兰艺术博物馆，馆藏编号 2026.69，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
+note: '一张约 1870 年的纪实照片：「Portrait of a Man at Nanking Tombs/Stone Warriors; Stone Horses」——一名男子立于明孝陵的石人石马之间。记录署名 Lai Fong（阿芳工作室，中国，约
+  1839–1890），来源克利夫兰艺术博物馆，馆藏编号 2026.69，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
 
 
   Lai Fong 即广州「阿芳」（Afong）——十三行附近最早的华人摄影师之一，其工作室以风景、肖像与市井影像供外销相册而知名。这张照片把人物安置在南京明孝陵的神道石刻之间：翁仲（石人）与石马列队而立，是明代帝陵规制的遗存，也是十九世纪西方游客相册里「中国古迹」的经典类型。当时的照片多为蛋白印相：银褐色调里，石刻的风化面与衣料的暗调形成对照。
@@ -74,6 +74,15 @@ note: '一张约 1870 年的纪实照片：「Portrait of a Man at Nanking Tombs
   看这张照片先数石刻：人物身前身后的石人与石马如何排列，再看人物与石刻的尺度关系——这类影像的看点，是人被放进历史的队列里，而不是站在历史前面。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Portrait of a Man at Nanking Tombs/Stone Warriors; Stone Horses》，作者或署名为Lai Fong，年代著录为c.
+  1870。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1870 by Lai Fong, Portrait of a Man at Nanking Tombs/Stone Warriors; Stone Horses belongs
+  to the visual tradition of China and is rendered in photographic print. It can be read as a selected themes image within
+  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为c. 1870，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the China sequence, Portrait of a Man at Nanking Tombs/Stone Warriors; Stone Horses (Lai Fong, 1870) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Portrait of a Man at Nanking Tombs/Stone Warriors; Stone Horses](https://photo19c.chenhua.net/photos/1870s/cle-19f34e5e-2b50cb1b.jpg)
@@ -83,3 +92,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Lai Fong 即广州「阿芳」（Afong）——十三行附近最早的华人摄影师之一，其工作室以风景、肖像与市井影像供外销相册而知名。这张照片把人物安置在南京明孝陵的神道石刻之间：翁仲（石人）与石马列队而立，是明代帝陵规制的遗存，也是十九世纪西方游客相册里「中国古迹」的经典类型。当时的照片多为蛋白印相：银褐色调里，石刻的风化面与衣料的暗调形成对照。
 
 看这张照片先数石刻：人物身前身后的石人与石马如何排列，再看人物与石刻的尺度关系——这类影像的看点，是人被放进历史的队列里，而不是站在历史前面。
+
+## English
+
+Created around 1870 by Lai Fong, Portrait of a Man at Nanking Tombs/Stone Warriors; Stone Horses belongs to the visual tradition of China and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the China sequence, Portrait of a Man at Nanking Tombs/Stone Warriors; Stone Horses (Lai Fong, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -37,10 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T10:24:37'
   raw_license: Public domain
   credit: Bain News Service, publisher
-  description: 'Mr. & Mrs. S. Suffern Tailor LCCN2014687136 | Title: Mr. & Mrs. S. Suffern Tailor Abstract/medium:
-    1 negative : glass ; 5 x 7 in. or smaller. | Library of Congress Catalog: https://lccn.loc.gov/2014687136 Image
-    download: https://cdn.loc.gov/service/pnp/ggbain/07100/07144v.jpg Original url: https://www.loc.gov/pictures/item/2014687136/
-    | 1900'
+  description: 'Mr. & Mrs. S. Suffern Tailor LCCN2014687136 | Title: Mr. & Mrs. S. Suffern Tailor Abstract/medium: 1 negative
+    : glass ; 5 x 7 in. or smaller. | Library of Congress Catalog: https://lccn.loc.gov/2014687136 Image download: https://cdn.loc.gov/service/pnp/ggbain/07100/07144v.jpg
+    Original url: https://www.loc.gov/pictures/item/2014687136/ | 1900'
   date_original: '1900'
   source_ref: File:Mr. & Mrs. S. Suffern Tailor LCCN2014687136.jpg
   file_or_record: File:Mr. & Mrs. S. Suffern Tailor LCCN2014687136.jpg
@@ -85,6 +84,14 @@ note: '一帧约 1900 年的照片：标题为「Suffern 夫妇裁缝」（Mr. &
   看这张照片先看标题给出的职业信息——以裁缝为业的夫妇在画面中如何并置；再找底片编号 LCCN2014687136 所在的档案痕迹：这是它进入公共馆藏的凭证。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Mr. & Mrs. S. Suffern Tailor LCCN20146》，作者或署名为Bain News Service, publisher，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1900 and attributed to Bain News Service, publisher, Mr. & Mrs. S. Suffern Tailor LCCN20146 uses
+  photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of
+  regional visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Mr. & Mrs. S. Suffern Tailor LCCN20146 (Bain News Service, publisher,
+  1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Mr. & Mrs. S. Suffern Tailor LCCN20146](https://photo20c.chenhua.net/photos/1900s/auto-d148ae68-3f696ac4.jpg)
@@ -96,3 +103,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1900 年前后，美国城市职业群体的影像被照相馆与新闻机构大量记录，普通职业者的面孔因新闻流通而留存。这张底片经国会图书馆编号编目，公有领域开放。
 
 看这张照片先看标题给出的职业信息——以裁缝为业的夫妇在画面中如何并置；再找底片编号 LCCN2014687136 所在的档案痕迹：这是它进入公共馆藏的凭证。
+
+## English
+
+Dated around 1900 and attributed to Bain News Service, publisher, Mr. & Mrs. S. Suffern Tailor LCCN20146 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Mr. & Mrs. S. Suffern Tailor LCCN20146 (Bain News Service, publisher, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

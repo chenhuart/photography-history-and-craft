@@ -39,10 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T12:33:37'
   raw_license: Public domain
   credit: Fred Pansing (1854-1912)
-  description: Potsdam, steamship (1900) - LoC 4a20379u | Steamship „Potsdam“ (Ocean liner). | This image is available
-    from the United States Library of Congress 's Prints and Photographs division under the digital ID det.4a20379
-    . This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required.
-    See Commons:Licensing . | between 1900 and 1910 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1900-00-00T00:00:00Z/9,P1326,+1910-00-00T00:00:00Z/9
+  description: Potsdam, steamship (1900) - LoC 4a20379u | Steamship „Potsdam“ (Ocean liner). | This image is available from
+    the United States Library of Congress 's Prints and Photographs division under the digital ID det.4a20379 . This tag does
+    not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing
+    . | between 1900 and 1910 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1900-00-00T00:00:00Z/9,P1326,+1910-00-00T00:00:00Z/9
   date_original: '1900'
   source_ref: File:Potsdam, steamship (1900) - LoC 4a20379u.jpg
   file_or_record: File:Potsdam, steamship (1900) - LoC 4a20379u.jpg
@@ -86,6 +86,14 @@ note: '一张 1900 至 1910 年间的纪实照片：蒸汽船「Potsdam」号（
   看这张照片先找烟囱与桅杆的组合：蒸汽与帆索并存是 1900 年班轮的过渡形态；再看船体的尺度——远洋邮轮的体量在画面里的比例。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Potsdam, steamship (1900) - LoC 4a20379u》，作者或署名为Fred Pansing，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1900 and attributed to Fred Pansing, Potsdam, steamship (1900) - LoC 4a20379u uses photographic
+  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Potsdam, steamship (1900) - LoC 4a20379u (Fred Pansing, 1900) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Potsdam, steamship (1900) - LoC 4a2037](https://photo20c.chenhua.net/photos/1900s/auto-fc176e11-6c2e4229.jpg)
@@ -97,3 +105,9 @@ Fred Pansing 是世纪之交活跃于纽约的摄影师与出版者，以拍摄�
 1900 年前后正是跨大西洋航运的黄金期；Pansing 的照片经国会图书馆编目，公有领域开放。
 
 看这张照片先找烟囱与桅杆的组合：蒸汽与帆索并存是 1900 年班轮的过渡形态；再看船体的尺度——远洋邮轮的体量在画面里的比例。
+
+## English
+
+Dated around 1900 and attributed to Fred Pansing, Potsdam, steamship (1900) - LoC 4a20379u uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Potsdam, steamship (1900) - LoC 4a20379u (Fred Pansing, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

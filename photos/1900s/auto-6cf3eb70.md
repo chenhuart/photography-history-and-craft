@@ -37,12 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-09T12:33:49'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Sydney ferry KURRABA at former Milsons Point ferry train terminal circa circa 1900 to 1920 | Sydney
-    ferry KURRABA at former Milsons Point ferry train terminal circa circa 1900 to 1920. KIANDRA behind KURRABA.
-    Sydney Ferries Ltd, had, at one time, more than 50 operational ferries. They were often laid up during the day
-    for maintenance and re-fuelling. Graeme Andrews, Ferry KURRABA at Milsons Point ferry base. (//), [A-00075985].
-    City of Sydney Archives, accessed 29 Nov 2020, https://archives.cityofsydney.nsw.gov.au/nodes/view/713854 |
-    https://archives.cityofsydney.nsw.gov.au/nodes/view/713854 |
+  description: Sydney ferry KURRABA at former Milsons Point ferry train terminal circa circa 1900 to 1920 | Sydney ferry KURRABA
+    at former Milsons Point ferry train terminal circa circa 1900 to 1920. KIANDRA behind KURRABA. Sydney Ferries Ltd, had,
+    at one time, more than 50 operational ferries. They were often laid up during the day for maintenance and re-fuelling.
+    Graeme Andrews, Ferry KURRABA at Milsons Point ferry base. (//), [A-00075985]. City of Sydney Archives, accessed 29 Nov
+    2020, https://archives.cityofsydney.nsw.gov.au/nodes/view/713854 | https://archives.cityofsydney.nsw.gov.au/nodes/view/713854
+    |
   date_original: '1900'
   source_ref: File:Sydney ferry KURRABA at former Milsons Point ferry train terminal circa circa 1900 to 1920.jpg
   file_or_record: File:Sydney ferry KURRABA at former Milsons Point ferry train terminal circa circa 1900 to 1920.jpg
@@ -83,6 +83,13 @@ note: '一张约 1900 至 1920 年的黑白纪实照片：悉尼渡轮 KURRABA �
   看这张照片先找两艘渡轮的并排：船队停泊维护的场面，就是一座城市交通系统的休息姿势。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《Sydney ferry KURRABA at former Milsons》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1900 by the attributed maker, Sydney ferry KURRABA at former Milsons belongs to the visual
+  tradition of Oceania and is rendered in photographic print. It can be read as a selected themes image within regional visual
+  tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为大洋洲序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Oceania sequence, Sydney ferry KURRABA at former Milsons (the attributed maker, 1900) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Sydney ferry KURRABA at former Milsons](https://photo20c.chenhua.net/photos/1900s/auto-6cf3eb70-5dae4bcd.jpg)
@@ -92,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 世纪之交的悉尼，渡轮是悉尼港日常交通的骨干：火车与渡轮的接驳构成城市通勤的早期形态；米尔斯角位于海港北岸，是渡轮航线的重要节点，渡轮火车码头则让列车乘客直接登船过港。渡轮公司的船队记录属于城市交通史的档案类型，船名与停泊状态是最小的交通史单位。照片经维基共享资源开放，公有领域。
 
 看这张照片先找两艘渡轮的并排：船队停泊维护的场面，就是一座城市交通系统的休息姿势。
+
+## English
+
+Created around 1900 by the attributed maker, Sydney ferry KURRABA at former Milsons belongs to the visual tradition of Oceania and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Oceania sequence, Sydney ferry KURRABA at former Milsons (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

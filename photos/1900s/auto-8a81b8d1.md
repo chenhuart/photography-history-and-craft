@@ -39,10 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T12:08:44'
   raw_license: Public domain
   credit: Unknown photographer
-  description: 'Photograph of the Old Bridge of Wroxeter, Ontario, Canada, ca.1900''s | Photograph of the Old Bridge
-    of Wroxeter, Ontario, Canada, ca.1900''s. Note the mills on either side of the river. The old dam sat many yards
-    upstream from the old iron bridge. This iron/steel bridge was lost in the 1929 flood. URL(s): [1] | Facebook
-    page ''All Things Howick - Wroxeter, Gorrie, Fordwich & More'', via: [2] | ca.1900''s'
+  description: 'Photograph of the Old Bridge of Wroxeter, Ontario, Canada, ca.1900''s | Photograph of the Old Bridge of Wroxeter,
+    Ontario, Canada, ca.1900''s. Note the mills on either side of the river. The old dam sat many yards upstream from the
+    old iron bridge. This iron/steel bridge was lost in the 1929 flood. URL(s): [1] | Facebook page ''All Things Howick -
+    Wroxeter, Gorrie, Fordwich & More'', via: [2] | ca.1900''s'
   date_original: '1900'
   source_ref: File:Photograph of the Old Bridge of Wroxeter, Ontario, Canada, ca.1900's.jpg
   file_or_record: File:Photograph of the Old Bridge of Wroxeter, Ontario, Canada, ca.1900's.jpg
@@ -73,8 +73,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 0a4cfb83ed935bf9de247495eb9d5e1ade2d1876e180d61228ce4276e7bcb4ad
 image_processing: long-edge-1600-q82
-note: '一张约 1900 年代摄于加拿大安大略省的照片：罗克塞特（Wroxeter）的老桥，作者不详（源站未著录），图像经维基共享资源开放，公有领域。源站著录说明：注意河流两侧的磨坊；老水坝位于老铁桥上游许多码处；这座铁／钢桥在
-  1929 年的洪水中被冲毁。
+note: '一张约 1900 年代摄于加拿大安大略省的照片：罗克塞特（Wroxeter）的老桥，作者不详（源站未著录），图像经维基共享资源开放，公有领域。源站著录说明：注意河流两侧的磨坊；老水坝位于老铁桥上游许多码处；这座铁／钢桥在 1929
+  年的洪水中被冲毁。
 
 
   这张照片与磨坊那张（Oat Meal Mill）构成同一小镇的成对记录：河流、磨坊、水坝与桥共同构成 Wroxeter 的景观骨架——水磨坊依赖水坝引水，桥则连接两岸交通。源站著录特别提醒的「水坝在桥上游许多码」是一个工程细节：水坝抬高水位以驱动磨坊，桥跨越其下游河道，两者互为依存。1929
@@ -87,6 +87,15 @@ note: '一张约 1900 年代摄于加拿大安大略省的照片：罗克塞特�
   看这张照片先找桥、水坝与两侧磨坊的位置关系，再想一场洪水如何把一处工业景观变成纯粹的档案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Photograph of the Old Bridge of Wroxeter, Ontario, Canada, ca.1900's》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1900 by the attributed maker, Photograph of the Old Bridge of Wroxeter, Ontario, Canada, ca.1900''s
+  belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes
+  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
+  and rights.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Photograph of the Old Bridge of Wroxeter, Ontario, Canada, ca.1900's (the attributed
+  maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 ![Photograph of the Old Bridge of Wroxet](https://photo20c.chenhua.net/photos/1900s/auto-8a81b8d1-0a4cfb83.jpg)
@@ -98,3 +107,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 照片经由地方史社群整理进入共享资源平台。公有领域意味着可自由研究。
 
 看这张照片先找桥、水坝与两侧磨坊的位置关系，再想一场洪水如何把一处工业景观变成纯粹的档案。
+
+## English
+
+Created around 1900 by the attributed maker, Photograph of the Old Bridge of Wroxeter, Ontario, Canada, ca.1900's belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the North America sequence, Photograph of the Old Bridge of Wroxeter, Ontario, Canada, ca.1900's (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

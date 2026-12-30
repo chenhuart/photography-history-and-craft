@@ -37,11 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-08T21:58:22'
   raw_license: Public domain
   credit: Unknown photographer
-  description: Avro Tudor - The Berlin Airlift 1948 - 1949 HU98410 | The Berlin Airlift 1948 - 1949 A civil registered
-    Avro Tudor V, G-AKBY, of Airflight Ltd (owned by the wartime commander of No 8 Group RAF, Air Vice Marshal Donald
-    Bennett) refuels at Wunstorf aerodrome during the Berlin Airlift, November 1948. Tudor V aircraft were used
-    as fuel tankers during the Airlift. | http://media.iwm.org.uk/iwm/mediaLib//11/media-11817/large.jpg This photograph
-    HU 98410 comes from the collections of the Imperial War Museums . | Taken in November 1948
+  description: Avro Tudor - The Berlin Airlift 1948 - 1949 HU98410 | The Berlin Airlift 1948 - 1949 A civil registered Avro
+    Tudor V, G-AKBY, of Airflight Ltd (owned by the wartime commander of No 8 Group RAF, Air Vice Marshal Donald Bennett)
+    refuels at Wunstorf aerodrome during the Berlin Airlift, November 1948. Tudor V aircraft were used as fuel tankers during
+    the Airlift. | http://media.iwm.org.uk/iwm/mediaLib//11/media-11817/large.jpg This photograph HU 98410 comes from the
+    collections of the Imperial War Museums . | Taken in November 1948
   date_original: '1948'
   source_ref: File:Avro Tudor - The Berlin Airlift 1948 - 1949 HU98410.jpg
   file_or_record: File:Avro Tudor - The Berlin Airlift 1948 - 1949 HU98410.jpg
@@ -82,6 +82,13 @@ note: '一张 1948 年 11 月的柏林空运纪实照片：一架民航注册的
   看这张照片先认机型：图多尔的机身与机翼布局、加油的态势——一架民航客机，就这样成了空运的输油管——机身挂民航牌，肚子里装的是燃料。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Avro Tudor - The Berlin Airlift 1948 -》，作者或署名为作者不详（源站未著录），年代著录为1948。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Avro Tudor - The Berlin Airlift 1948 - by the attributed maker (c. 1948) is a photographic print work in
+  the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject
+  is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1948，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Avro Tudor - The Berlin Airlift 1948 - (the attributed maker, 1948) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Avro Tudor - The Berlin Airlift 1948 -](https://photo20c.chenhua.net/photos/1940s/auto-98b7d8e1-50e3c703.jpg)
@@ -91,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 柏林空运的运力缺口，靠征用民航填补：Airflight 这类由战时航空界人士组建的公司，把图多尔客机改作燃料货机，与军机共同构成输油网络。温斯多夫机场是中转节点，加油画面正是空运的「加油循环」——燃料进来，才能再运出去。
 
 看这张照片先认机型：图多尔的机身与机翼布局、加油的态势——一架民航客机，就这样成了空运的输油管——机身挂民航牌，肚子里装的是燃料。
+
+## English
+
+Avro Tudor - The Berlin Airlift 1948 - by the attributed maker (c. 1948) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, Avro Tudor - The Berlin Airlift 1948 - (the attributed maker, 1948) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -70,6 +70,13 @@ note: '一张 2022 年 10 月 5 日拍摄的肖像照片：一张只用环境光
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 4c355a5cc63e8b836a8e78b264511524294ab627a1540236cd1b7a7b3ce756b7
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《环境光肖像》，作者或署名为Danieljksn，年代著录为2022-10-05。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Available light portrait.jpg (Danieljksn, c. 2022) is a photographic print work from transregional contexts,
+  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
+  picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2022-10-05，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Available light portrait.jpg (Danieljksn, 2022) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -82,3 +89,9 @@ image_sha256: 4c355a5cc63e8b836a8e78b264511524294ab627a1540236cd1b7a7b3ce756b7
 环境光肖像是用现有光 sculpting 的最小样本：附件一个都不需要，光源的方向就是脸的立体图——侧光塑体积、顶光造眼窝、顺光平。
 
 看这张肖像先找光源方向：窗在左则右脸暗，顶光则眼窝深——光的方向就是脸的立体图，附件一个都不需要。环境光肖像的练习重点，就是先读懂现场的光，再决定站的位置——光先于灯，是这门练习的第一课。
+
+## English
+
+Available light portrait.jpg (Danieljksn, c. 2022) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Available light portrait.jpg (Danieljksn, 2022) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

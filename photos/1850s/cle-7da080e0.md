@@ -74,6 +74,14 @@ note: '一张约 1850 年代的照片：题名「音乐教师及其妻」（The 
   看这张合影先找两人的距离与手的位置：亲密是 19 世纪镜头里的稀缺表达——身体语言越克制，越说明那个年代对「自然」的定义与今天不同。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《The Music Teacher and His Wife》，作者或署名为作者不详（源站未著录），年代著录为c. 1850s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'The Music Teacher and His Wife by the attributed maker (c. 1850) is a photographic print work in the regional
+  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
+  is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1850s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, The Music Teacher and His Wife (the attributed maker, 1850) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![The Music Teacher and His Wife](https://photo19c.chenhua.net/photos/1850s/cle-7da080e0-3c3af185.jpg)
@@ -83,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 职业题名加家庭组合，是 19 世纪档案对「体面市民」的标准记法：音乐教师在当时是中产家庭的文化配置，一男一女同框更可能是夫妻合影而非同事。1850 年代摄影进入中产家庭，合影多由影室安排——摆姿势、控制曝光、让衣饰入镜，每张像片都是一次小型制作。早期照片多为蛋白印相，影调偏暖，家庭影集是它最常见的归宿。
 
 看这张合影先找两人的距离与手的位置：亲密是 19 世纪镜头里的稀缺表达——身体语言越克制，越说明那个年代对「自然」的定义与今天不同。
+
+## English
+
+The Music Teacher and His Wife by the attributed maker (c. 1850) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, The Music Teacher and His Wife (the attributed maker, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

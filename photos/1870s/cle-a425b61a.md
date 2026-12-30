@@ -74,6 +74,13 @@ note: '一张 1878–80 年间的蛋白印相照片：「未题名：一组男�
   看这张照片先读站位与姿态：人物的排列是刻意的队列还是偶然的聚集——无题群像的看点恰在「没有标题」：位置、衣着与视线是仅剩的线索；不要替他们编造身份，让画面自己说话。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Untitled (Group of Men)》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1878 by John Burke, Untitled (Group of Men) belongs to the visual tradition of transregional
+  contexts and is rendered in albumen print. It can be read as a selected themes image within regional visual tradition: begin
+  with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1878–80，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Untitled (Group of Men) (John Burke, 1878) serves as a albumen print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Untitled (Group of Men)](https://photo19c.chenhua.net/photos/1870s/cle-a425b61a-bad345c2.jpg)
@@ -83,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这批照片多为 1878–80 年间英属印度军队在西北 frontier 的行军记录，这帧「一组男子」没有更细的著录：从系列推断，画面可能是随军途中的士兵、役夫或当地人的群像——行军影像里的人物帧与地形帧并存：地形记录空间，人物记录在场。没有题名的帧提醒我们：不是每一张照片都有故事被写下，有时只剩「一群男人的并置」被收藏。蛋白印相是当时照片复制的主流工艺，画面呈温润的银褐色调。Burke 的署名说明这批照片多与随军摄影团队相关，具体拍摄者身份以馆藏著录为准。
 
 看这张照片先读站位与姿态：人物的排列是刻意的队列还是偶然的聚集——无题群像的看点恰在「没有标题」：位置、衣着与视线是仅剩的线索；不要替他们编造身份，让画面自己说话。
+
+## English
+
+Created around 1878 by John Burke, Untitled (Group of Men) belongs to the visual tradition of transregional contexts and is rendered in albumen print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Untitled (Group of Men) (John Burke, 1878) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

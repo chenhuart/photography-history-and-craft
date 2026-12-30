@@ -39,12 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-09T09:59:49'
   raw_license: Public domain
   credit: Title Insurance and Trust and C.C. Pierce Photography Collection 1860-1960
-  description: 'Brands of the California ranches, ca.1840-1900 | Photograph of a printed page of a table indicating
-    the early Southern California ranches and the brand symbols under which they registered their stock as follow
-    (ranchero, rancho, brand facsimile, date): Juan Avila, El Niguel, 1833; Maria Ygnacio Verdugo, Los Verdugos,
-    1836; John Roland, La Puente, 1852; Jose Sepulveda, San Joaquin, 1839; Diego Sepulveda, Palos Verdes, 1839;
-    Abel Stearns, Alamitos, 1839; Tomas Sanches, La Cienega, 1842; John Temple, Los Cerritos, 1844; Bernardo Yorba,
-    Santiago de Santa Ana, 1844; Ramon Yorba, Santiago de Santa A'
+  description: 'Brands of the California ranches, ca.1840-1900 | Photograph of a printed page of a table indicating the early
+    Southern California ranches and the brand symbols under which they registered their stock as follow (ranchero, rancho,
+    brand facsimile, date): Juan Avila, El Niguel, 1833; Maria Ygnacio Verdugo, Los Verdugos, 1836; John Roland, La Puente,
+    1852; Jose Sepulveda, San Joaquin, 1839; Diego Sepulveda, Palos Verdes, 1839; Abel Stearns, Alamitos, 1839; Tomas Sanches,
+    La Cienega, 1842; John Temple, Los Cerritos, 1844; Bernardo Yorba, Santiago de Santa Ana, 1844; Ramon Yorba, Santiago
+    de Santa A'
   date_original: '1900'
   source_ref: File:Brands of the California ranches, ca.1840-1900.jpg
   file_or_record: File:Brands of the California ranches, ca.1840-1900.jpg
@@ -78,8 +78,8 @@ image_processing: long-edge-1600-q82
 note: '一帧约 1900 年的纪实照片：一页表格的影像——加利福尼亚早期牧场及其注册的牲畜品牌符号。记录出自 Title Insurance and Trust 与 C.C. Pierce 摄影合集（1860–1960），来源维基共享资源，公有领域。
 
 
-  源站著录列出了表中的部分条目：Juan Avila 的 El Niguel 牧场（1833 年）、Maria Ygnacio Verdugo 的 Los Verdugos（1836 年）、John Roland 的 La
-  Puente（1852 年）、José Sepúlveda 的 San Joaquin（1839 年）等——牧场名、业主与注册年份按行排列，每一行对应一个品牌符号（brand facsimile）。品牌是牧场时代的身份识别：牲畜混群后，烙印归属即产权。
+  源站著录列出了表中的部分条目：Juan Avila 的 El Niguel 牧场（1833 年）、Maria Ygnacio Verdugo 的 Los Verdugos（1836 年）、John Roland 的 La Puente（1852
+  年）、José Sepúlveda 的 San Joaquin（1839 年）等——牧场名、业主与注册年份按行排列，每一行对应一个品牌符号（brand facsimile）。品牌是牧场时代的身份识别：牲畜混群后，烙印归属即产权。
 
 
   19 世纪中后期，加州牧场主以品牌符号登记牲畜，这套表格到 20 世纪初仍在被记录与整理；对产权保险机构而言，品牌档案就是产权档案的一部分。这帧照片的价值在于把一套文字档案转成了图像。
@@ -88,6 +88,14 @@ note: '一帧约 1900 年的纪实照片：一页表格的影像——加利福�
   看这张照片先找品牌符号那一列：每个牧场的标记各不相同——那是写在纸上的牲畜产权；再看年份列：1833、1836、1852——牧场时代的年代刻度。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Brands of the California ranches, ca.1840-1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Brands of the California ranches, ca.1840-1900 by the attributed maker (c. 1900) is a photographic print
+  work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how
+  the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Brands of the California ranches, ca.1840-1900 (the attributed maker, 1900) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Brands of the California ranches, ca.1](https://photo20c.chenhua.net/photos/1900s/auto-cff9bb90-7a46ff67.jpg)
@@ -99,3 +107,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 19 世纪中后期，加州牧场主以品牌符号登记牲畜，这套表格到 20 世纪初仍在被记录与整理；对产权保险机构而言，品牌档案就是产权档案的一部分。这帧照片的价值在于把一套文字档案转成了图像。
 
 看这张照片先找品牌符号那一列：每个牧场的标记各不相同——那是写在纸上的牲畜产权；再看年份列：1833、1836、1852——牧场时代的年代刻度。
+
+## English
+
+Brands of the California ranches, ca.1840-1900 by the attributed maker (c. 1900) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the North America sequence, Brands of the California ranches, ca.1840-1900 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

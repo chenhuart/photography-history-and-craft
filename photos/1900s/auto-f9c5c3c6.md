@@ -39,10 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T10:07:21'
   raw_license: Public domain
   credit: Edith Irvine
-  description: Chinatown after San Francisco Earthquake 1906 | There are bed frames and some columns of bricks standing
-    on the left and right of the photograph amidst debris and rubble from crumbled homes. There is a large, destroyed
-    building on the right. | Courtesy Edith Irvine Collection , L. Tom Perry Special Collections, Harold B. Lee
-    Library, Brigham Young University, Provo, UT, 84602 | 1906
+  description: Chinatown after San Francisco Earthquake 1906 | There are bed frames and some columns of bricks standing on
+    the left and right of the photograph amidst debris and rubble from crumbled homes. There is a large, destroyed building
+    on the right. | Courtesy Edith Irvine Collection , L. Tom Perry Special Collections, Harold B. Lee Library, Brigham Young
+    University, Provo, UT, 84602 | 1906
   date_original: '1906'
   source_ref: File:Chinatown after San Francisco Earthquake 1906.jpg
   file_or_record: File:Chinatown after San Francisco Earthquake 1906.jpg
@@ -85,6 +85,14 @@ note: '一张 1906 年的纪实照片：旧金山大地震后的唐人街。记�
   看这张照片先找砖柱与床架：居住空间的残骸就是灾难的证词；再看废墟的层次——瓦砾的厚度暗示建筑的高度。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Chinatown after San Francisco Earthquake 1906》，作者或署名为Edith Irvine，年代著录为1906。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Chinatown after San Francisco Earthquake 1906 by Edith Irvine (c. 1906) is a photographic print work in the
+  regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject
+  is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1906，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Chinatown after San Francisco Earthquake 1906 (Edith Irvine, 1906) serves as a
+  photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Chinatown after San Francisco Earthqua](https://photo20c.chenhua.net/photos/1900s/auto-f9c5c3c6-b47aa103.jpg)
@@ -96,3 +104,9 @@ Edith Irvine 是早期女性摄影实践者，这张照片是她记录的 1906 �
 1906 年 4 月 18 日的地震与三天大火摧毁了包括唐人街在内的旧金山市中心；唐人街作为华人社区在灾后经历了重建与争议。Irvine 的照片经杨百翰大学 L. Tom Perry 特别收藏保存，公有领域开放。
 
 看这张照片先找砖柱与床架：居住空间的残骸就是灾难的证词；再看废墟的层次——瓦砾的厚度暗示建筑的高度。
+
+## English
+
+Chinatown after San Francisco Earthquake 1906 by Edith Irvine (c. 1906) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the North America sequence, Chinatown after San Francisco Earthquake 1906 (Edith Irvine, 1906) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

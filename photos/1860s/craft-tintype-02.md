@@ -38,8 +38,8 @@ license_snapshot:
   fetched_at: '2026-12-10T20:35:41'
   raw_license: CC0
   credit: https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/portrait-de-sarah-bernhardt…
-  description: 'Auteur(s): Anonyme, photographe Date de production: Entre 1865 et 1870 Type(s) d''objet(s): Photographie
-    Dénomination(s): Photographie Matériaux et techniques: Ferrotype Dimensions - Oeuvre: Hauteur :…'
+  description: 'Auteur(s): Anonyme, photographe Date de production: Entre 1865 et 1870 Type(s) d''objet(s): Photographie Dénomination(s):
+    Photographie Matériaux et techniques: Ferrotype Dimensions - Oeuvre: Hauteur :…'
   date_original: Entre 1865 et 1870
   source_ref: File:Portrait de Sarah Bernhardt (1844-1923), PH9023.jpg
   file_or_record: File:Portrait de Sarah Bernhardt (1844-1923), PH9023.jpg
@@ -69,6 +69,14 @@ note: '一张法国女演员莎拉·伯恩哈特（1844–1923）的锡版肖像
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: b056dbcaae0ed8e68a6749a9ed51f3a73259eac6014abf7b2fec6be356c06b28
+description_zh: 本页是一件收录于欧洲图像序列的锡版文献《Sarah Bernhardt 锡版肖像》，作者或署名为Anonyme, photographe，年代著录为Entre 1865 et 1870。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1865 and attributed to Anonyme, photographe, Portrait de Sarah Bernhardt (1844-1923), PH9023.jpg
+  uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional
+  visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件锡版样本，年代著录为Entre 1865 et 1870，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Portrait de Sarah Bernhardt (1844-1923), PH9023.jpg (Anonyme, photographe, 1865) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 
@@ -77,3 +85,9 @@ image_sha256: b056dbcaae0ed8e68a6749a9ed51f3a73259eac6014abf7b2fec6be356c06b28
 一张法国女演员莎拉·伯恩哈特（1844–1923）的锡版肖像，摄于 1865 至 1870 年间：记录署名匿名摄影师，来源维基共享资源，CC0。伯恩哈特当时已是巴黎剧坛的新星，顶级演员的肖像以锡版与名片式肖像（CDV）两种形式大量流通，粉丝与戏迷集卡成风，演员肖像是「明星周边」的最早形态之一；她的肖像在当时的巴黎几乎人手一张，明星效应从印刷品开始。锡版是铁皮上的湿版火棉胶正像，便宜、耐用、可直接观看而无底片，是让肖像走进平民家庭的工艺——同一位演员的锡版像在沙龙与平民口袋里同时流通，这是摄影民主化的侧面。
 
 这张肖像先看面部布光与姿态：舞台训练过的演员，眼神与头的角度都带着职业痕迹——那是表演者面对镜头的自我管理；再看影面的银灰金属底——再想想这类肖像当年在多少家庭客厅里被传阅过。
+
+## English
+
+Dated around 1865 and attributed to Anonyme, photographe, Portrait de Sarah Bernhardt (1844-1923), PH9023.jpg uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, Portrait de Sarah Bernhardt (1844-1923), PH9023.jpg (Anonyme, photographe, 1865) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

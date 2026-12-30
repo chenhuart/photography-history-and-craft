@@ -81,6 +81,13 @@ note: '一张约 1900 年的纪实照片：印度加尔各答（Calcutta）的�
   看这张照片先找马与车厢的连接处——那是整张图的技术核心；再数轨道两侧的行人：城市交通的诞生总是先改变街道，再改变城市。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Horse tram calcutta》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1900 and attributed to the attributed maker, Horse tram calcutta uses photographic print to address
+  selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its
+  composition and surface with related works from the same region and period.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Horse tram calcutta (the attributed maker, 1900) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Horse tram calcutta](https://photo20c.chenhua.net/photos/1900s/auto-d327d0da-287c001f.jpg)
@@ -92,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1900 年前后的加尔各答是南亚最大的城市之一，电车、马车与街道人群构成殖民时期港口城市的日常图景。这张照片公有领域开放，可自由使用。
 
 看这张照片先找马与车厢的连接处——那是整张图的技术核心；再数轨道两侧的行人：城市交通的诞生总是先改变街道，再改变城市。
+
+## English
+
+Dated around 1900 and attributed to the attributed maker, Horse tram calcutta uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the South Asia sequence, Horse tram calcutta (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

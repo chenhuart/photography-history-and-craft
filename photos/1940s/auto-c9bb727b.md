@@ -39,11 +39,11 @@ license_snapshot:
   fetched_at: '2026-11-09T12:05:36'
   raw_license: Public domain
   credit: No 5 Army Film & Photographic Unit, Mapham J (Sgt)
-  description: D-day - British Forces during the Invasion of Normandy 6 June 1944 B5102 | D-day - British Forces
-    during the Invasion of Normandy 6 June 1944 Commandos of 1st Special Service Brigade approach Queen Red beach,
-    Sword area, c. 0840 hours, 6 June 1944. Sherman DD tanks of 13th/18th Royal Hussars and the specialised armour
-    of 79th Armoured Division can be seen crowding together on the beach ahead. | http://media.iwm.org.uk/iwm/mediaLib//44/media-44917/large.jpg
-    This photograph B 5102 comes from the collections of the Imperial War Museums . | Taken on 6 June 1944
+  description: D-day - British Forces during the Invasion of Normandy 6 June 1944 B5102 | D-day - British Forces during the
+    Invasion of Normandy 6 June 1944 Commandos of 1st Special Service Brigade approach Queen Red beach, Sword area, c. 0840
+    hours, 6 June 1944. Sherman DD tanks of 13th/18th Royal Hussars and the specialised armour of 79th Armoured Division can
+    be seen crowding together on the beach ahead. | http://media.iwm.org.uk/iwm/mediaLib//44/media-44917/large.jpg This photograph
+    B 5102 comes from the collections of the Imperial War Museums . | Taken on 6 June 1944
   date_original: '1944'
   source_ref: File:D-day - British Forces during the Invasion of Normandy 6 June 1944 B5102.jpg
   file_or_record: File:D-day - British Forces during the Invasion of Normandy 6 June 1944 B5102.jpg
@@ -75,8 +75,8 @@ image_repo: 20century
 image_original_sha256: 307487609dc24c0ed4852f91c01e872fdddf88d22588aab50943ef34c39d2d34
 image_processing: long-edge-1600-q82
 topic_note: 人工按题名/画面复核校正
-note: '一张 1944 年 6 月 6 日的诺曼底纪实照片：D 日凌晨约 0840 时，英国第 1 特别陆战旅的突击队逼近剑海滩（Sword area）的「Queen Red」海滩；前方滩头上，第 13/18 皇家骠骑兵团的谢尔曼
-  DD 坦克与第 79 装甲师的专用装甲车辆正在集结。记录署名马勒姆下士（Sgt Mapham J），隶属英国陆军第五军电影与摄影队，影像属帝国战争博物馆馆藏（编号 B 5102），经维基共享资源开放，公有领域。
+note: '一张 1944 年 6 月 6 日的诺曼底纪实照片：D 日凌晨约 0840 时，英国第 1 特别陆战旅的突击队逼近剑海滩（Sword area）的「Queen Red」海滩；前方滩头上，第 13/18 皇家骠骑兵团的谢尔曼 DD
+  坦克与第 79 装甲师的专用装甲车辆正在集结。记录署名马勒姆下士（Sgt Mapham J），隶属英国陆军第五军电影与摄影队，影像属帝国战争博物馆馆藏（编号 B 5102），经维基共享资源开放，公有领域。
 
 
   D 日凌晨，英加部队在剑滩与居诺滩方向登陆；DD（Duplex Drive）谢尔曼坦克是可浮渡的专门型号，由第 79 装甲师操作，用于抢滩时提供直瞄火力。这批照片出自随军摄影队，记录了登陆第一波滩头的装备密度——突击艇还没靠岸，坦克已经聚在滩头——装备先行的登陆就是这样。
@@ -85,6 +85,16 @@ note: '一张 1944 年 6 月 6 日的诺曼底纪实照片：D 日凌晨约 0840
   看这张照片先看滩头集结：DD 坦克与装甲车的排布、突击队的推进方向——登陆第一波的全部家当，都在镜头里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《D-day - British Forces during the Invasion of Normandy 6 June 1944 B5102》，作者或署名为No 5
+  Army Film & Photographic Unit, Maph，年代著录为1944。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1944 by No 5 Army Film & Photographic Unit, Mapham J, D-day - British Forces during the Invasion
+  of Normandy 6 June 1944 B5102 belongs to the visual tradition of Europe and is rendered in photographic print. It can be
+  read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check
+  the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1944，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, D-day - British Forces during the Invasion of Normandy 6 June 1944 B5102 (No 5 Army Film
+  & Photographic Unit, Maph, 1944) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![D-day - British Forces during the Inva](https://photo20c.chenhua.net/photos/1940s/auto-c9bb727b-30748760.jpg)
@@ -94,3 +104,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 D 日凌晨，英加部队在剑滩与居诺滩方向登陆；DD（Duplex Drive）谢尔曼坦克是可浮渡的专门型号，由第 79 装甲师操作，用于抢滩时提供直瞄火力。这批照片出自随军摄影队，记录了登陆第一波滩头的装备密度——突击艇还没靠岸，坦克已经聚在滩头——装备先行的登陆就是这样。
 
 看这张照片先看滩头集结：DD 坦克与装甲车的排布、突击队的推进方向——登陆第一波的全部家当，都在镜头里。
+
+## English
+
+Created around 1944 by No 5 Army Film & Photographic Unit, Mapham J, D-day - British Forces during the Invasion of Normandy 6 June 1944 B5102 belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, D-day - British Forces during the Invasion of Normandy 6 June 1944 B5102 (No 5 Army Film & Photographic Unit, Maph, 1944) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

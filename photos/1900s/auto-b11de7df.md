@@ -32,15 +32,14 @@ commercial_ok: true
 usage_code: U1
 fetched_at: '2026-11-08T22:19:41'
 upstream: commons
-classification: heuristic（按检索词与题名推断，可校正）；region 由 regionfix v1.0 按整词词库校正；provenance v1.0 补齐 rights；reclass v1.0
-  重判
+classification: heuristic（按检索词与题名推断，可校正）；region 由 regionfix v1.0 按整词词库校正；provenance v1.0 补齐 rights；reclass v1.0 重判
 license_snapshot:
   fetched_at: '2026-11-08T22:19:41'
   raw_license: Public domain
   credit: Unknown. John Holmes owned Crofton from 1895. The photograph is from the E. S. Holmes album.
-  description: 'Crofton, 21 Kenya Street, Ngaio (New Zealand) c. 1900 | View of Crofton, 21 Kenya Street, Ngaio
-    (New Zealand) from the north-east | Holmes, Stan (1979). " John Holmes ". The Onslow Historian 9 (2): 16. Onslow
-    Historical Society. ISSN 0110-4896 . | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902'
+  description: 'Crofton, 21 Kenya Street, Ngaio (New Zealand) c. 1900 | View of Crofton, 21 Kenya Street, Ngaio (New Zealand)
+    from the north-east | Holmes, Stan (1979). " John Holmes ". The Onslow Historian 9 (2): 16. Onslow Historical Society.
+    ISSN 0110-4896 . | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902'
   date_original: '1900'
   source_ref: File:Crofton, 21 Kenya Street, Ngaio (New Zealand) c. 1900.jpg
   file_or_record: File:Crofton, 21 Kenya Street, Ngaio (New Zealand) c. 1900.jpg
@@ -73,8 +72,8 @@ image_original_sha256: 68abd99cae4af8bfab1d27beed79024159a6f3a56069034aee359b79b
 image_processing: long-edge-1600-q82
 title_original: Crofton, 21 Kenya Street, Ngaio (New Z
 title_note: 按源站描述补全题名
-note: '一张约 1900 年的纪实照片：新西兰 Ngaio 的 Crofton 住宅（Kenya 街 21 号），从东北方向拍摄。记录署名作者不详，出自新西兰历史馆藏，经维基共享资源开放，公有领域；相关记录见《Onslow
-  Historian》1979 年刊的 John Holmes 传记文章。
+note: '一张约 1900 年的纪实照片：新西兰 Ngaio 的 Crofton 住宅（Kenya 街 21 号），从东北方向拍摄。记录署名作者不详，出自新西兰历史馆藏，经维基共享资源开放，公有领域；相关记录见《Onslow Historian》1979
+  年刊的 John Holmes 传记文章。
 
 
   源站著录只有一句地点说明：从东北方向看 Crofton 住宅。住宅影像是社区史的基础材料：房子、花园、街道，记录的是移民在异乡安家立业的起点。看这张照片先找住宅的形制与周边环境——Ngaio 在世纪之交还是惠灵顿近郊的乡村，住宅与土地的关系是解读这张照片的钥匙。Ngaio
@@ -82,6 +81,15 @@ note: '一张约 1900 年的纪实照片：新西兰 Ngaio 的 Crofton 住宅（
   这类近郊街区的照片在惠灵顿地方档案里数量可观。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《Crofton, 21 Kenya Street, Ngaio (New Zealand) c. 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Crofton, 21 Kenya Street, Ngaio (New Zealand) c. 1900 (the attributed maker, c. 1900) is a photographic print
+  work from Oceania, placed within regional visual tradition and centred on the theme of selected themes. Look first at the
+  organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为大洋洲序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Oceania sequence, Crofton, 21 Kenya Street, Ngaio (New Zealand) c. 1900 (the attributed maker, 1900) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Crofton, 21 Kenya Street, Ngaio (New Zealand) c. 1900](https://photo20c.chenhua.net/photos/1900s/auto-b11de7df-68abd99c.jpg)
@@ -89,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张约 1900 年的纪实照片：新西兰 Ngaio 的 Crofton 住宅（Kenya 街 21 号），从东北方向拍摄。记录署名作者不详，出自新西兰历史馆藏，经维基共享资源开放，公有领域；相关记录见《Onslow Historian》1979 年刊的 John Holmes 传记文章。
 
 源站著录只有一句地点说明：从东北方向看 Crofton 住宅。住宅影像是社区史的基础材料：房子、花园、街道，记录的是移民在异乡安家立业的起点。看这张照片先找住宅的形制与周边环境——Ngaio 在世纪之交还是惠灵顿近郊的乡村，住宅与土地的关系是解读这张照片的钥匙。Ngaio 在 1900 年代还是惠灵顿对岸的乡村街区，住宅影像是社区史的最小单位：房子、街道与邻居共同构成移民定居的起点。这类照片多经地方历史学会的整理进入公共档案。住宅照片的地方史价值在于可核对性：门牌、街道与邻居建筑可以在历史地图上逐一比对，一张照片因此能还原整个街区的年代层。Ngaio 这类近郊街区的照片在惠灵顿地方档案里数量可观。
+
+## English
+
+Crofton, 21 Kenya Street, Ngaio (New Zealand) c. 1900 (the attributed maker, c. 1900) is a photographic print work from Oceania, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Oceania sequence, Crofton, 21 Kenya Street, Ngaio (New Zealand) c. 1900 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

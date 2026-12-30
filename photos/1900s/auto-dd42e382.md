@@ -39,16 +39,14 @@ license_snapshot:
   fetched_at: '2026-11-08T22:11:06'
   raw_license: Public domain
   credit: Axtell
-  description: 'Loading logs at Hall and Bishop Logging Co. camp, Gettysburg, Washington, ca. 1900 | Caption on
-    image: Loading logs, Hall and Bishop camp, Gettysburg, Clallam Co., Wn. No. 106 Axtell Photo PH Coll 334.Axtell
-    1 Subjects (LCSH): Logging--Washington (State)--Gettysburg; Lumber; industry--Washington (State)--Gettysburg;
-    Logging; railroads--Washington (State)--Gettysburg; Steam; locomotives--Washington (State)--Gettysburg; Steam;
-    donkeys--Washington; (State)--Gettysburg; Loggers--Washington; (State)--Gettysburg | Industries and Occupations
-    Photographs Collection | circa 1900 date QS:P571,+1900-00-0'
+  description: 'Loading logs at Hall and Bishop Logging Co. camp, Gettysburg, Washington, ca. 1900 | Caption on image: Loading
+    logs, Hall and Bishop camp, Gettysburg, Clallam Co., Wn. No. 106 Axtell Photo PH Coll 334.Axtell 1 Subjects (LCSH): Logging--Washington
+    (State)--Gettysburg; Lumber; industry--Washington (State)--Gettysburg; Logging; railroads--Washington (State)--Gettysburg;
+    Steam; locomotives--Washington (State)--Gettysburg; Steam; donkeys--Washington; (State)--Gettysburg; Loggers--Washington;
+    (State)--Gettysburg | Industries and Occupations Photographs Collection | circa 1900 date QS:P571,+1900-00-0'
   date_original: '1900'
   source_ref: File:Loading logs at Hall and Bishop Logging Co camp, Gettysburg, Washington, ca 1900 (INDOCC 249).jpg
-  file_or_record: File:Loading logs at Hall and Bishop Logging Co camp, Gettysburg, Washington, ca 1900 (INDOCC
-    249).jpg
+  file_or_record: File:Loading logs at Hall and Bishop Logging Co camp, Gettysburg, Washington, ca 1900 (INDOCC 249).jpg
 evidence:
   claim: 1900 《Loading logs at Hall and Bishop Loggin》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
@@ -90,6 +88,15 @@ note: '一张约 1900 年的纪实照片：华盛顿州盖恩斯堡（Gettysburg
   看这张照片先量原木与人的比例——树的尺度就是这场开发运动的尺度；再找铁路与蒸汽机车：伐木营地的血液是轨道。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Loading logs at Hall and Bishop Logging Co camp, Gettysburg, Washington, ca 1900》，作者或署名为Axtell，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Loading logs at Hall and Bishop Logging Co camp, Gettysburg, Washington, ca 1900 (INDOCC 2 by Axtell (c.
+  1900) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected
+  themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
+  the object.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Loading logs at Hall and Bishop Logging Co camp, Gettysburg, Washington, ca 1900
+  (Axtell, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![Loading logs at Hall and Bishop Loggin](https://photo20c.chenhua.net/photos/1900s/auto-dd42e382-22d6aa9c.jpg)
@@ -101,3 +108,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Axtell 是当地摄影者，这批营地照片属于记录华盛顿州伐木业的早期影像；照片经图书馆数字化，公有领域开放。
 
 看这张照片先量原木与人的比例——树的尺度就是这场开发运动的尺度；再找铁路与蒸汽机车：伐木营地的血液是轨道。
+
+## English
+
+Loading logs at Hall and Bishop Logging Co camp, Gettysburg, Washington, ca 1900 (INDOCC 2 by Axtell (c. 1900) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the North America sequence, Loading logs at Hall and Bishop Logging Co camp, Gettysburg, Washington, ca 1900 (Axtell, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

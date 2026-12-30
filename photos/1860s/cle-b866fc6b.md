@@ -68,8 +68,7 @@ note: '一帧摄于 1863 至 1870 年间的喜马拉雅 湖泊照片：《Hyree 
   2024.5.15，以 CC0 开放。
 
 
-  源站未另附画面著录；从题名可知画面是高山湖泊的南端：湖面、岸线与周围山峦构成喜马拉雅 高原的水体景观。Hyree 湖为 19 世纪转写地名，位于伯恩喜马拉雅行程的高海拔路段；就年代推断，这张多为蛋白印相。高山湖泊在 1860
-  年代是「未命名地理」的代表——照片是最早的精确记录。
+  源站未另附画面著录；从题名可知画面是高山湖泊的南端：湖面、岸线与周围山峦构成喜马拉雅 高原的水体景观。Hyree 湖为 19 世纪转写地名，位于伯恩喜马拉雅行程的高海拔路段；就年代推断，这张多为蛋白印相。高山湖泊在 1860 年代是「未命名地理」的代表——照片是最早的精确记录。
 
 
   1860 年代的喜马拉雅摄影把水体当作风景的镜子：湖面倒映雪山，是旅行影像最受欢迎的构图。CC0 许可下，这张照片可自由使用。
@@ -78,6 +77,13 @@ note: '一帧摄于 1863 至 1870 年间的喜马拉雅 湖泊照片：《Hyree 
   看这张照片先找湖面与山脊的交界：倒影在哪里、岸线如何弯曲；再看湖的开阔感——高山湖泊的照片，天空与水的比例往往决定它的表情。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Hyree Lake. South End of the Lake》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1863 and attributed to Samuel Bourne, Hyree Lake. South End of the Lake uses photographic print
+  to address landscape imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition,
+  comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Hyree Lake. South End of the Lake (Samuel Bourne, 1863) serves as a photographic
+  print example of landscape imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Hyree Lake. South End of the Lake](https://photo19c.chenhua.net/photos/1860s/cle-b866fc6b-b98ca43f.jpg)
@@ -89,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代的喜马拉雅摄影把水体当作风景的镜子：湖面倒映雪山，是旅行影像最受欢迎的构图。CC0 许可下，这张照片可自由使用。
 
 看这张照片先找湖面与山脊的交界：倒影在哪里、岸线如何弯曲；再看湖的开阔感——高山湖泊的照片，天空与水的比例往往决定它的表情。
+
+## English
+
+Dated around 1863 and attributed to Samuel Bourne, Hyree Lake. South End of the Lake uses photographic print to address landscape imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Hyree Lake. South End of the Lake (Samuel Bourne, 1863) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

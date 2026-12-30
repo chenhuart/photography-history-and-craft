@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T07:32:56'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Glen Woollen Mills during spring flood. 1910 | A closer view of the Glen Woollen Mills during spring
-    flood, with the Barraclough house to the right, sporting its distinctive rooflines and chimneys. | https://lmmontgomerynorvalyears.files.wordpress.com/2014/03/gw-flood2.jpg
+  description: Glen Woollen Mills during spring flood. 1910 | A closer view of the Glen Woollen Mills during spring flood,
+    with the Barraclough house to the right, sporting its distinctive rooflines and chimneys. | https://lmmontgomerynorvalyears.files.wordpress.com/2014/03/gw-flood2.jpg
     | 1910-03-15
   date_original: '1910'
   source_ref: File:Glen Woollen Mills during spring flood. 1910.jpg
@@ -73,8 +73,22 @@ image_processing: long-edge-1600-q82
 note: 一张 1910 年 3 月 15 日拍摄的纪实照片：格伦毛纺厂在春汛期间的近景，画面右侧是巴拉尔德一家住宅，以其独特的屋顶轮廓线与烟囱著称。作者不详，来源为维基共享资源，公有领域，照片后由社区博客数字化。春汛是依靠水力驱动的毛纺厂面临的季节性威胁：春季融雪与降雨让河流水位上升，厂房与住宅都暴露在洪水中；这张照片记录的正是洪水中的工厂与住宅，属于当时地方新闻摄影的记录方式。这类照片多为银盐印相，画面朴素、没有布置。看这张照片先找水面与建筑底部的边界——洪水淹到哪一层；再看厂房与住宅的屋顶轮廓差异，那是工业建筑与居住建筑在同一场洪水中的不同姿态，也是水力时代小镇生活的季节性风险记录。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Glen Woollen Mills during spring flood》，作者或署名为作者不详（源站未著录），年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Glen Woollen Mills during spring flood by the attributed maker (c. 1910) is a photographic print work in
+  the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how
+  the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Glen Woollen Mills during spring flood (the attributed maker, 1910) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Glen Woollen Mills during spring flood](https://photo20c.chenhua.net/photos/1910s/auto-5ab573a9-2bc30bd7.jpg)
 
 一张 1910 年 3 月 15 日拍摄的纪实照片：格伦毛纺厂在春汛期间的近景，画面右侧是巴拉尔德一家住宅，以其独特的屋顶轮廓线与烟囱著称。作者不详，来源为维基共享资源，公有领域，照片后由社区博客数字化。春汛是依靠水力驱动的毛纺厂面临的季节性威胁：春季融雪与降雨让河流水位上升，厂房与住宅都暴露在洪水中；这张照片记录的正是洪水中的工厂与住宅，属于当时地方新闻摄影的记录方式。这类照片多为银盐印相，画面朴素、没有布置。看这张照片先找水面与建筑底部的边界——洪水淹到哪一层；再看厂房与住宅的屋顶轮廓差异，那是工业建筑与居住建筑在同一场洪水中的不同姿态，也是水力时代小镇生活的季节性风险记录。
+
+## English
+
+Glen Woollen Mills during spring flood by the attributed maker (c. 1910) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Glen Woollen Mills during spring flood (the attributed maker, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

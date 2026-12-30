@@ -39,20 +39,17 @@ license_snapshot:
   fetched_at: '2026-11-09T12:11:32'
   raw_license: Public domain
   credit: Ann Rosener
-  description: California shipyard workers. Workers on the day shift at the Richmond, California shipyards leaving
-    the ferry in San Francisco | This image is available from the United States Library of Congress 's Prints and
-    Photographs division under the digital ID fsa.8b08495 . This tag does not indicate the copyright status of the
-    attached work. A normal copyright tag is still required. See Commons:Licensing . | February 1943 date QS:P571,+1943-02-00T00:00:00Z/10
+  description: California shipyard workers. Workers on the day shift at the Richmond, California shipyards leaving the ferry
+    in San Francisco | This image is available from the United States Library of Congress 's Prints and Photographs division
+    under the digital ID fsa.8b08495 . This tag does not indicate the copyright status of the attached work. A normal copyright
+    tag is still required. See Commons:Licensing . | February 1943 date QS:P571,+1943-02-00T00:00:00Z/10
   date_original: '1943'
-  source_ref: File:Workers on the day shift at the Richmond, California shipyards leaving the ferry in San Francisco
-    fsa8b08495u.jpg
-  file_or_record: File:Workers on the day shift at the Richmond, California shipyards leaving the ferry in San Francisco
-    fsa8b08495u.jpg
+  source_ref: File:Workers on the day shift at the Richmond, California shipyards leaving the ferry in San Francisco fsa8b08495u.jpg
+  file_or_record: File:Workers on the day shift at the Richmond, California shipyards leaving the ferry in San Francisco fsa8b08495u.jpg
 evidence:
   claim: 1943 《Workers on the day shift at the Richmo》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Workers on the day shift at the Richmond, California shipyards leaving the ferry in San Francisco
-    fsa8b08495u.jpg
+  catalog_id: File:Workers on the day shift at the Richmond, California shipyards leaving the ferry in San Francisco fsa8b08495u.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Workers_on_the_day_shift_at_the_Richmond,_California_shipyards_leaving_the_ferry_in_San_Francisco_fsa8b08495u.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -76,8 +73,7 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: d230327c92faea584819f71d52e9f250638382fbfa46536fafafd63a08830994
 image_processing: long-edge-1600-q82
-note: '一张 1943 年的纪实照片：加州里士满船坞的日班工人走下旧金山的渡轮，前往对岸的船厂上班。记录署名安·罗森纳（Ann Rosener），属美国农场安全管理局（FSA）战时纪实项目，影像由美国国会图书馆藏（数字编号
-  fsa.8b08495），经维基共享资源开放，公有领域。
+note: '一张 1943 年的纪实照片：加州里士满船坞的日班工人走下旧金山的渡轮，前往对岸的船厂上班。记录署名安·罗森纳（Ann Rosener），属美国农场安全管理局（FSA）战时纪实项目，影像由美国国会图书馆藏（数字编号 fsa.8b08495），经维基共享资源开放，公有领域。
 
 
   里士满船坞位于旧金山湾对岸，工人需经渡轮通勤，湾区的渡轮系统因此承担了战时工业的摆渡任务——每天定时渡送大批工人，船坞的三班倒与渡轮的时刻表咬合在一起。罗森纳的这批照片记录的是湾区战时工业的完整生态：渡轮、船坞、班次、通勤者，构成旧金山湾北侧的战争图景。
@@ -86,6 +82,16 @@ note: '一张 1943 年的纪实照片：加州里士满船坞的日班工人走�
   看这张照片先看渡轮与人流：下船的人群、码头的方向感——一场战争工业，先要解决人怎么到厂里，渡轮班次就是生产的节拍器——渡轮的班次就是生产的节拍器。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Workers on the day shift at the Richmond, California shipyards leaving the ferry》，作者或署名为Ann
+  Rosener，年代著录为1943。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1943 by Ann Rosener, Workers on the day shift at the Richmond, California shipyards leaving
+  the ferry in San Fr belongs to the visual tradition of North America and is rendered in photographic print. It can be read
+  as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source
+  page for cataloguing and rights.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1943，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Workers on the day shift at the Richmond, California shipyards leaving the ferry
+  (Ann Rosener, 1943) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![Workers on the day shift at the Richmo](https://photo20c.chenhua.net/photos/1940s/auto-82aa47f0-d230327c.jpg)
@@ -95,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 里士满船坞位于旧金山湾对岸，工人需经渡轮通勤，湾区的渡轮系统因此承担了战时工业的摆渡任务——每天定时渡送大批工人，船坞的三班倒与渡轮的时刻表咬合在一起。罗森纳的这批照片记录的是湾区战时工业的完整生态：渡轮、船坞、班次、通勤者，构成旧金山湾北侧的战争图景。
 
 看这张照片先看渡轮与人流：下船的人群、码头的方向感——一场战争工业，先要解决人怎么到厂里，渡轮班次就是生产的节拍器——渡轮的班次就是生产的节拍器。
+
+## English
+
+Created around 1943 by Ann Rosener, Workers on the day shift at the Richmond, California shipyards leaving the ferry in San Fr belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the North America sequence, Workers on the day shift at the Richmond, California shipyards leaving the ferry (Ann Rosener, 1943) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

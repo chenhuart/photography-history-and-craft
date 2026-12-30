@@ -39,12 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-09T11:28:38'
   raw_license: Public domain
   credit: NASA
-  description: 'Apollo 17 Blue Marble original orientation (AS17-148-22727) | NASA original caption: View of the
-    Earth as seen by the Apollo 17 crew on December 7, 1972, traveling toward the moon. This translunar coast photograph
-    extends from the Mediterranean Sea area to the Antarctica south polar ice cap. This is the first time the Apollo
-    trajectory made it possible to photograph the south polar ice cap. Note the heavy cloud cover in the Southern
-    Hemisphere. Almost the entire coastline of Africa is clearly visible. The Arabian Peninsula can be seen at the
-    northeastern edge of Africa. The large island off th'
+  description: 'Apollo 17 Blue Marble original orientation (AS17-148-22727) | NASA original caption: View of the Earth as
+    seen by the Apollo 17 crew on December 7, 1972, traveling toward the moon. This translunar coast photograph extends from
+    the Mediterranean Sea area to the Antarctica south polar ice cap. This is the first time the Apollo trajectory made it
+    possible to photograph the south polar ice cap. Note the heavy cloud cover in the Southern Hemisphere. Almost the entire
+    coastline of Africa is clearly visible. The Arabian Peninsula can be seen at the northeastern edge of Africa. The large
+    island off th'
   date_original: '1972'
   source_ref: File:Apollo 17 Blue Marble original orientation (AS17-148-22727).jpg
   file_or_record: File:Apollo 17 Blue Marble original orientation (AS17-148-22727).jpg
@@ -85,6 +85,14 @@ note: '一帧 1972 年 12 月的航天影像：阿波罗 17 号「蓝色弹珠�
   补充：画面中南极白色极冠在上，地中海区域可见，为原始朝向版本；帧编号 AS17-148-22727，出自 NASA 档案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Apollo 17 Blue Marble original orientation (AS17-148-22727)》，作者或署名为NASA，年代著录为1972。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1972 by NASA, Apollo 17 Blue Marble original orientation (AS17-148-22727) belongs to the visual
+  tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within
+  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1972，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Apollo 17 Blue Marble original orientation (AS17-148-22727) (NASA, 1972)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Apollo 17 Blue Marble original orienta](https://photo20c.chenhua.net/photos/1970s/auto-d4c0bef5-cb56ebaf.jpg)
@@ -95,3 +103,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧影像先习惯方向：把南极转到下面再看一次，画面没变，认知变了——这正是这帧原始版的意义。
 补充：画面中南极白色极冠在上，地中海区域可见，为原始朝向版本；帧编号 AS17-148-22727，出自 NASA 档案。
+
+## English
+
+Created around 1972 by NASA, Apollo 17 Blue Marble original orientation (AS17-148-22727) belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Apollo 17 Blue Marble original orientation (AS17-148-22727) (NASA, 1972) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

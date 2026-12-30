@@ -73,6 +73,14 @@ note: '一张 1863–70 年间的照片：《德里：库特卜高塔与旧德�
   补充：画面为德里库特卜高塔与旧德里废城，高塔与废墟构成主体；观看时先找高塔的体量，再看废城的分布。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Delhi. The Kootub Minar or Tower in the Ruined City of Old Delhi》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1863 by Samuel Bourne, Delhi. The Kootub Minar or Tower in the Ruined City of Old Delhi belongs
+  to the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected themes image within
+  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Delhi. The Kootub Minar or Tower in the Ruined City of Old Delhi (Samuel Bourne,
+  1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Delhi. The Kootub Minar or Tower in the Ruined City of Old Delhi](https://photo19c.chenhua.net/photos/1860s/cle-30d7dd5e-797f96e5.jpg)
@@ -83,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这张照片先量塔与残垣的比例：高塔的细长与周围废城的低伏形成对比，「废城」是胜利者的命名——照片的取景框里也埋着叙述立场。
 补充：画面为德里库特卜高塔与旧德里废城，高塔与废墟构成主体；观看时先找高塔的体量，再看废城的分布。
+
+## English
+
+Created around 1863 by Samuel Bourne, Delhi. The Kootub Minar or Tower in the Ruined City of Old Delhi belongs to the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the South Asia sequence, Delhi. The Kootub Minar or Tower in the Ruined City of Old Delhi (Samuel Bourne, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

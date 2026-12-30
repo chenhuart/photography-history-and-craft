@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 84315bb014d1744e90680088d18e8431ab9dbd0c4404ac6b3f8f461ce7ea2865
 image_processing: long-edge-1600-q82
-note: '一帧摄于 1865 至 1868 年间、并于 1869 至 1870 年出版的印度建筑照片：德里贾马清真寺（Jummah Musjid）的立面。记录署名路易–泰奥菲尔·玛丽·卢梭（Louis-Théophile
-  Marie Rousselet，1845–1929，法国人）。现藏克利夫兰艺术博物馆，馆藏编号 2022.58.14，以 CC0 开放。
+note: '一帧摄于 1865 至 1868 年间、并于 1869 至 1870 年出版的印度建筑照片：德里贾马清真寺（Jummah Musjid）的立面。记录署名路易–泰奥菲尔·玛丽·卢梭（Louis-Théophile Marie Rousselet，1845–1929，法国人）。现藏克利夫兰艺术博物馆，馆藏编号
+  2022.58.14，以 CC0 开放。
 
 
   源站未另附画面著录；从题名可知画面是贾马清真寺的正面：巨大的拱门、庭院与立面构成德里最大的清真寺之一——即今日德里红堡旁的清真寺。卢梭在北印度的建筑影集以系统编号与说明著称，这张即其中一页。就年代推断，这张多为蛋白印相。
@@ -77,6 +77,15 @@ note: '一帧摄于 1865 至 1868 年间、并于 1869 至 1870 年出版的印�
   看这张照片先找立面的对称轴线：中央拱门与两侧开间的关系；再看庭院的地面与人物点缀——清真寺照片的尺度感，往往来自院中的人。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Facade of the Jummah Musjid, Delhi》，作者或署名为Louis-Théophile Marie Rousselet，年代著录为1865–68,
+  published 1869–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1865 and attributed to Louis-Théophile Marie Rousselet, Facade of the Jummah Musjid, Delhi uses
+  photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1865–68, published 1869–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Facade of the Jummah Musjid, Delhi (Louis-Théophile Marie Rousselet, 1865) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Facade of the Jummah Musjid, Delhi](https://photo19c.chenhua.net/photos/1860s/cle-78ca80a4-84315bb0.jpg)
@@ -88,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代，德里旧城的莫卧儿建筑正在殖民管理下被记录与修缮；照片既是旅行读物，也是「遗产意识」的早期证据。CC0 意味着这张照片可自由下载与再利用。
 
 看这张照片先找立面的对称轴线：中央拱门与两侧开间的关系；再看庭院的地面与人物点缀——清真寺照片的尺度感，往往来自院中的人。
+
+## English
+
+Dated around 1865 and attributed to Louis-Théophile Marie Rousselet, Facade of the Jummah Musjid, Delhi uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the South Asia sequence, Facade of the Jummah Musjid, Delhi (Louis-Théophile Marie Rousselet, 1865) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

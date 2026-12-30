@@ -77,6 +77,13 @@ note: '一张约 1843 年的银版照片：画面是一个人把自己留在画�
   看这张照片先找画面的正负反转：银版在斜光下才显出真容，这是 19 世纪看照片的固定动作，也是这块铜版至今还在做的事——把 1843 年一个人的在场，固定成不可复制的一块金属。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的银版文献《一个人把自己拍进了画室》，作者或署名为作者不详（源站未著录），年代著录为约 1843。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: '一个人把自己拍进了画室 by the attributed maker (c. 1843) is a photographic print work in the regional visual tradition
+  tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour
+  are organised, and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件银版样本，年代著录为约 1843，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 一个人把自己拍进了画室 (the attributed maker, 1843) serves as a photographic print example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![一个人把自己拍进了画室](https://photo19c.chenhua.net/photos/1840s/1843-daguerreotype-4b2a9b00.jpg)
@@ -86,3 +93,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1839 年达盖尔公布银版法，没几年就有人把镜头掉转过来对准自己：此前要留下「我在这里」，得靠画笔和别人的手；此后，光自己就能办到。银版没有底片，拍下的每一块铜版都是孤品，曝光要数十秒，被摄者得在镜头前保持极端的静止，所以这张「自拍」也带着那个年代特有的紧张感——不是不自然，而是一个人独自完成布光、曝光、显影的全部工序时，不得不有的郑重。画面随角度反转、镜像难辨左右，正是银版的公认特征。
 
 看这张照片先找画面的正负反转：银版在斜光下才显出真容，这是 19 世纪看照片的固定动作，也是这块铜版至今还在做的事——把 1843 年一个人的在场，固定成不可复制的一块金属。
+
+## English
+
+一个人把自己拍进了画室 by the attributed maker (c. 1843) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, 一个人把自己拍进了画室 (the attributed maker, 1843) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

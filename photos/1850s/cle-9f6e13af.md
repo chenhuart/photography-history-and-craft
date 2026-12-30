@@ -75,6 +75,13 @@ note: '一张 1857 年的照片：题名「丹尼尔·麦克利斯（1806–1870
   看这张照片先看画中人身边的暗示：背景与陈设是画家肖像的自传——画室里摆什么，往往比画本身更能说明他是谁。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Daniel Maclise (1806-1870)》，作者或署名为William Lake Price，年代著录为1857。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Daniel Maclise (1806-1870) (William Lake Price, c. 1857) is a photographic print work from transregional contexts,
+  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
+  picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1857，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Daniel Maclise (1806-1870) (William Lake Price, 1857) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Daniel Maclise (1806-1870)](https://photo19c.chenhua.net/photos/1850s/cle-9f6e13af-73d6e9f5.jpg)
@@ -84,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1850 年代的英国，画家为画家拍照是画坛的自发仪式：艺术家之间的相互记录构成一份「活的美术史」，与摄影术诞生前画家为彼此画速写的传统一脉相承。Lake Price 本人绘画与摄影双修，他的镜头对准画坛同侪，等于用新技术延续老习惯。此时摄影在英国已有二十余年历史，湿版（1851 年问世）正逐步取代火棉胶达盖尔工艺，肖像的清晰度与复制性大幅提升。
 
 看这张照片先看画中人身边的暗示：背景与陈设是画家肖像的自传——画室里摆什么，往往比画本身更能说明他是谁。
+
+## English
+
+Daniel Maclise (1806-1870) (William Lake Price, c. 1857) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Daniel Maclise (1806-1870) (William Lake Price, 1857) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

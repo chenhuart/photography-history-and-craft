@@ -72,6 +72,13 @@ note: '一张 1887 年的肖像照片「Miss Lyall, Shimla」：在西姆拉（S
   年代的女性肖像多以侧坐或半身构图完成，头饰与衣领的细节往往比面部更先被看清——那是身份与季节的双重注脚。头饰与衣领的细节先于面部被看清——那是身份与季节的双重注脚。那是身份与季节的双重注脚，也是驻地影像的常态。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Miss Lyall, Shimla》，作者或署名为Raja Deen Dayal，年代著录为1887。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Miss Lyall, Shimla by Raja Deen Dayal (c. 1887) is a photographic print work in the regional visual tradition
+  tradition of South Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and
+  colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1887，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Miss Lyall, Shimla (Raja Deen Dayal, 1887) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Miss Lyall, Shimla](https://photo19c.chenhua.net/photos/1880s/cle-4a89ed43-13c4a8b3.jpg)
@@ -79,3 +86,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张 1887 年的肖像照片「Miss Lyall, Shimla」：在西姆拉（Shimla）拍摄的莱尔小姐（Miss Lyall）肖像。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2016.266.5），CC0 开放。
 
 1887 年正值达夫林伯爵（Lord Dufferin）任副总督期间的西姆拉社交季，Deen Dayal 那一年为大量官员与侨民拍摄肖像，同年另有一帧莱尔夫人（Mrs. Lyall）与莱尔小姐的合影——母女或亲属的双帧记录，说明顾客按家庭为单位成批拍摄。西姆拉凉爽的气候让侨民得以在此长住，摄影棚随季节营业。看这张照片先看布光与姿态：1880 年代的女性肖像多以侧坐或半身构图完成，头饰与衣领的细节往往比面部更先被看清——那是身份与季节的双重注脚。头饰与衣领的细节先于面部被看清——那是身份与季节的双重注脚。那是身份与季节的双重注脚，也是驻地影像的常态。
+
+## English
+
+Miss Lyall, Shimla by Raja Deen Dayal (c. 1887) is a photographic print work in the regional visual tradition tradition of South Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the South Asia sequence, Miss Lyall, Shimla (Raja Deen Dayal, 1887) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -71,6 +71,15 @@ note: '一张 2018 年 7 月 25 日合成的耧斗菜照片：23 帧焦点堆栈
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 8836547808e5e0e4d7231eed87efe725132c1e28318a7095e0b9043c54be526d
+description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《耧斗菜 23 帧焦点堆栈》，作者或署名为Franz van Duns，年代著录为2018-07-25 12:30:28。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Aquilegia vulgaris - 2018-07-25 composite of 23 images via focus stacking.jpg (Franz van Duns, c. 2018) is
+  a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes.
+  Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
+  and collection details.
+why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2018-07-25 12:30:28，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Aquilegia vulgaris - 2018-07-25 composite of 23 images via focus stacking.jpg (Franz
+  van Duns, 2018) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 
@@ -85,3 +94,9 @@ image_sha256: 8836547808e5e0e4d7231eed87efe725132c1e28318a7095e0b9043c54be526d
 堆栈拍 23 张不同焦点的照片，每一层都对上焦再合并，才能得到全程清晰——微距摄影里单张最大光圈也换不来的全景深，靠的是逐层清晰、后期合成。
 
 看这张样张先找全景深：从花苞到枯荚每一层都清晰——单张做不到，堆栈做得到，这就是多帧合成的意义。
+
+## English
+
+Aquilegia vulgaris - 2018-07-25 composite of 23 images via focus stacking.jpg (Franz van Duns, c. 2018) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Aquilegia vulgaris - 2018-07-25 composite of 23 images via focus stacking.jpg (Franz van Duns, 2018) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

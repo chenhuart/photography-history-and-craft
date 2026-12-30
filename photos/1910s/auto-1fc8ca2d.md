@@ -39,12 +39,11 @@ license_snapshot:
   fetched_at: '2026-11-09T07:28:12'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Biplane at Dominguez Field 1912 CHS-11717 | Photograph of aviator Hillery Beachey, brother of Lincoln
-    Beachey, in the air at the Dominguez Hills Air Meet, 1912. His biplane is climbing to the right at center. It
-    is a wood-framed planed with canvas-covered wing and tail surfaces. The plane is flying over a smooth dirt runway.
-    A crowd is gathered on the far side of the runway, and several early-model automobiles are visible. In front
-    of the crowd at center is a Wright Brothers biplane. | https://digitallibrary.usc.edu/asset-management/2A3BF19GBAR?FR_=1&W=1526&H=710
-    | 1912
+  description: Biplane at Dominguez Field 1912 CHS-11717 | Photograph of aviator Hillery Beachey, brother of Lincoln Beachey,
+    in the air at the Dominguez Hills Air Meet, 1912. His biplane is climbing to the right at center. It is a wood-framed
+    planed with canvas-covered wing and tail surfaces. The plane is flying over a smooth dirt runway. A crowd is gathered
+    on the far side of the runway, and several early-model automobiles are visible. In front of the crowd at center is a Wright
+    Brothers biplane. | https://digitallibrary.usc.edu/asset-management/2A3BF19GBAR?FR_=1&W=1526&H=710 | 1912
   date_original: '1912'
   source_ref: File:Biplane at Dominguez Field 1912 CHS-11717.jpg
   file_or_record: File:Biplane at Dominguez Field 1912 CHS-11717.jpg
@@ -79,8 +78,22 @@ note: 一张 1912 年拍摄的纪实照片：飞行员希拉里·比奇在多米
   年的飞行表演是新兴运动的大众展示：多米格斯山飞行场是加州早期航空活动的重要场地，这类照片既是新闻记录也是航空史的档案。照片属于当时常见的档案摄影，多为银盐印相，画面动感强但曝光时间较长，因此飞机与人群的清晰度是衡量技术的关键。看这张照片先找飞机的爬升角度与跑道的方向，再看远处人群的聚集方式——那是观众观看飞行表演的标准距离，也是这项新运动与公众的距离。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Biplane at Dominguez Field 1912 CHS-11717》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1912 and attributed to the attributed maker, Biplane at Dominguez Field 1912 CHS-11717 uses photographic
+  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Biplane at Dominguez Field 1912 CHS-11717 (the attributed maker, 1912)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Biplane at Dominguez Field 1912 CHS-11](https://photo20c.chenhua.net/photos/1910s/auto-1fc8ca2d-8bdc29ec.jpg)
 
 一张 1912 年拍摄的纪实照片：飞行员希拉里·比奇在多米格斯山飞行场上空驾驶双翼机，他是林肯·比奇的兄弟。飞机为木结构、蒙布机翼与尾面，正在向右爬升，下方是平整的土跑道，远处聚集着人群与早期的车辆。作者不详，来源为南加州历史学会收藏，经维基共享资源开放，公有领域。1912 年的飞行表演是新兴运动的大众展示：多米格斯山飞行场是加州早期航空活动的重要场地，这类照片既是新闻记录也是航空史的档案。照片属于当时常见的档案摄影，多为银盐印相，画面动感强但曝光时间较长，因此飞机与人群的清晰度是衡量技术的关键。看这张照片先找飞机的爬升角度与跑道的方向，再看远处人群的聚集方式——那是观众观看飞行表演的标准距离，也是这项新运动与公众的距离。
+
+## English
+
+Dated around 1912 and attributed to the attributed maker, Biplane at Dominguez Field 1912 CHS-11717 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Biplane at Dominguez Field 1912 CHS-11717 (the attributed maker, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

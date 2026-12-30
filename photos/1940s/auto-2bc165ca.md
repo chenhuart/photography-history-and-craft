@@ -39,10 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T12:03:42'
   raw_license: Public domain
   credit: Marjory Collins
-  description: Factory workers going home at 4 p.m.8d45280v | Oswego, New York. Factory workers going home at 4
-    p.m. | This image is available from the United States Library of Congress 's Prints and Photographs division
-    under the digital ID fsa.8d45280 . This tag does not indicate the copyright status of the attached work. A normal
-    copyright tag is still required. See Commons:Licensing . | June 1943 date QS:P571,+1943-06-00T00:00:00Z/10
+  description: Factory workers going home at 4 p.m.8d45280v | Oswego, New York. Factory workers going home at 4 p.m. | This
+    image is available from the United States Library of Congress 's Prints and Photographs division under the digital ID
+    fsa.8d45280 . This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required.
+    See Commons:Licensing . | June 1943 date QS:P571,+1943-06-00T00:00:00Z/10
   date_original: '1943'
   source_ref: File:Factory workers going home at 4 p.m.8d45280v.jpg
   file_or_record: File:Factory workers going home at 4 p.m.8d45280v.jpg
@@ -83,6 +83,15 @@ note: '一张 1943 年 6 月的纪实照片：纽约州奥斯威戈（Oswego）�
   看这张照片先看人流的方向：下班的人群往哪里去、穿着什么——战时工业城市的时钟，写在工人的脚步上。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Factory workers going home at 4 p.m.8d45280v》，作者或署名为Marjory Collins，年代著录为1943。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Factory workers going home at 4 p.m.8d45280v (Marjory Collins, c. 1943) is a photographic print work from
+  transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1943，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Factory workers going home at 4 p.m.8d45280v (Marjory Collins, 1943)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Factory workers going home at 4 p.m.8d](https://photo20c.chenhua.net/photos/1940s/auto-2bc165ca-c8c55fb8.jpg)
@@ -92,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1943 年的美国战时工厂多为轮班制，下午四点下班意味着白班与夜班的交接——奥斯威戈这座安大略湖畔的工业城市，因战时订单而人口稠密。柯林斯这批照片记录的是战时劳动的日常节奏：工厂、换班、回家的路，与纽约的女工弥撒、船坞夜班属于同一组「战时后方」影像序列，共同构成美国战时社会的视觉档案。
 
 看这张照片先看人流的方向：下班的人群往哪里去、穿着什么——战时工业城市的时钟，写在工人的脚步上。
+
+## English
+
+Factory workers going home at 4 p.m.8d45280v (Marjory Collins, c. 1943) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Factory workers going home at 4 p.m.8d45280v (Marjory Collins, 1943) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

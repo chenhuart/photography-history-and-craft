@@ -71,6 +71,15 @@ note: '一张 2010 年 10 月 31 日拍摄的显示器校准现场照片，Ra Bo
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: a726187b1115865194f5fff7e61856152ee79e2403dcbd1e7a787d201fb82aa9
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《显示器校准现场》，作者或署名为© Ra Boe / Wikipedia Create the proper a，年代著录为2010-10-31。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2010 by © Ra Boe / Wikipedia Create the proper attribution, Monitor Calibration 2010-by-RaBoe-20.jpg
+  belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected
+  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
+  cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2010-10-31，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Monitor Calibration 2010-by-RaBoe-20.jpg (© Ra Boe / Wikipedia Create
+  the proper a, 2010) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![显示器校准现场](https://upload.wikimedia.org/wikipedia/commons/c/cb/Monitor_Calibration_2010-by-RaBoe-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
@@ -84,3 +93,9 @@ image_sha256: a726187b1115865194f5fff7e61856152ee79e2403dcbd1e7a787d201fb82aa9
 看这张现场照先找校色仪吸附的位置与屏幕上的校准软件界面——链条起点的工作状态，就是一切色彩工作的第一道质检。
 
 现场照里校色仪与屏幕、软件界面同框——校准工作的完整状态被记录，链条起点的工作方式看得见的。
+
+## English
+
+Created around 2010 by © Ra Boe / Wikipedia Create the proper attribution, Monitor Calibration 2010-by-RaBoe-20.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Monitor Calibration 2010-by-RaBoe-20.jpg (© Ra Boe / Wikipedia Create the proper a, 2010) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

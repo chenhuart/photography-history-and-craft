@@ -39,9 +39,9 @@ license_snapshot:
   fetched_at: '2026-11-09T11:38:58'
   raw_license: Public domain
   credit: Official U.S. Navy photograph
-  description: 80-G-285176- Normandy Invasion, Mulberries, June 1944 | Normandy Invasion, Mulberries, June 1944.
-    USS LST-543 is the first landing ship to unload at Loebnitz pier off Normandy coast, France. The pier is a unit
-    of the U.S. Mulberry, a man-made harbor. | https://www.history.navy.mil/content/history/museums/nmusn/explore/photography/wwii/wwii-europe/operation-overlord/mulberries/80-g-285176.html
+  description: 80-G-285176- Normandy Invasion, Mulberries, June 1944 | Normandy Invasion, Mulberries, June 1944. USS LST-543
+    is the first landing ship to unload at Loebnitz pier off Normandy coast, France. The pier is a unit of the U.S. Mulberry,
+    a man-made harbor. | https://www.history.navy.mil/content/history/museums/nmusn/explore/photography/wwii/wwii-europe/operation-overlord/mulberries/80-g-285176.html
     | Taken in June 1944
   date_original: '1944'
   source_ref: File:80-G-285176- Normandy Invasion, Mulberries, June 1944.png
@@ -73,8 +73,7 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 032a894888560c038d117271072f2b804d7015a8331109d1e92ee2244d1ab1f6
 image_processing: long-edge-1600-q82
-note: '一张 1944 年 6 月的诺曼底纪实照片： USS LST-543 成为第一艘在诺曼底海岸 Loebnitz 码头卸载的登陆舰，码头属于美国「桑树」（Mulberry）人工港的构件。记录出自美国海军官方摄影（编号
-  80-G-285176），经维基共享资源开放，公有领域。
+note: '一张 1944 年 6 月的诺曼底纪实照片： USS LST-543 成为第一艘在诺曼底海岸 Loebnitz 码头卸载的登陆舰，码头属于美国「桑树」（Mulberry）人工港的构件。记录出自美国海军官方摄影（编号 80-G-285176），经维基共享资源开放，公有领域。
 
 
   诺曼底没有大型港口可直接使用，盟军因此建造了两座「桑树」人工港：由混凝土防波堤与浮箱码头（Phoenix 构件）在海底组装而成，让船只直接靠上预制码头卸货。Loebnitz 码头正是其中一单元。这张照片的记录意义在于「第一艘」：从抢滩作战到码头卸载，盟军的后勤链条在
@@ -84,6 +83,13 @@ note: '一张 1944 年 6 月的诺曼底纪实照片： USS LST-543 成为第一
   看这张照片先找码头结构：浮箱码头如何拼在海上、LST 靠泊的姿态——一座人造港口的诞生，就在这张照片里——没有码头，登陆再多兵也得堆在滩头。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《80-G-285176- Normandy Invasion, Mulberries, June 1944》，作者或署名为U.S. Navy，年代著录为1944。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1944 and attributed to U.S. Navy, 80-G-285176- Normandy Invasion, Mulberries, June 1944 uses
+  photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1944，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 80-G-285176- Normandy Invasion, Mulberries, June 1944 (U.S. Navy, 1944) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![80-G-285176- Normandy Invasion, Mulber](https://photo20c.chenhua.net/photos/1940s/auto-41669dcf-032a8948.png)
@@ -93,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 诺曼底没有大型港口可直接使用，盟军因此建造了两座「桑树」人工港：由混凝土防波堤与浮箱码头（Phoenix 构件）在海底组装而成，让船只直接靠上预制码头卸货。Loebnitz 码头正是其中一单元。这张照片的记录意义在于「第一艘」：从抢滩作战到码头卸载，盟军的后勤链条在 D 日后几天内就延伸到了人工港上，而浮箱码头还要在潮汐间不断拼接延伸。
 
 看这张照片先找码头结构：浮箱码头如何拼在海上、LST 靠泊的姿态——一座人造港口的诞生，就在这张照片里——没有码头，登陆再多兵也得堆在滩头。
+
+## English
+
+Dated around 1944 and attributed to U.S. Navy, 80-G-285176- Normandy Invasion, Mulberries, June 1944 uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, 80-G-285176- Normandy Invasion, Mulberries, June 1944 (U.S. Navy, 1944) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

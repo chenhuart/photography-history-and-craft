@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: dabee405cfef477447a94d08d8a71de024017ed999a9e8620faec59d4f6b8cb3
 image_processing: long-edge-1600-q82
-note: '一张 1858 年的照片，源站题名「Avenue of the Banian Trees, Seringham, India」——锡里厄姆（Seringham）的榕树大道。记录署名 Captain Linnaeus
-  Tripe（英国，1822–1902），现藏克利夫兰艺术博物馆（编号 1994.18），CC0 开放。
+note: '一张 1858 年的照片，源站题名「Avenue of the Banian Trees, Seringham, India」——锡里厄姆（Seringham）的榕树大道。记录署名 Captain Linnaeus Tripe（英国，1822–1902），现藏克利夫兰艺术博物馆（编号
+  1994.18），CC0 开放。
 
 
   锡里厄姆（今室利兰加姆）是南印度坦贾武尔附近的宗教中心，庙宇群与榕树（banian）共生：巨大的榕树枝干垂地成柱，形成天然的「林荫大道」。Tripe 作为官方摄影师在南印度拍摄了大量寺庙与自然题材，这张「树的大道」是他把建筑记录扩展到自然的名作之一。照片为纪实照片类别，具体印相工艺源站未著录。
@@ -75,6 +75,15 @@ note: '一张 1858 年的照片，源站题名「Avenue of the Banian Trees, Ser
   1858 年只有官方摄影师才有条件拍到——树与庙同框，正是南印度影像的独特视角。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Avenue of the Banian Trees, Seringham, India》，作者或署名为Captain Linnaeus Tripe，年代著录为1858。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Avenue of the Banian Trees, Seringham, India (Captain Linnaeus Tripe, c. 1858) is a photographic print work
+  from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the
+  organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1858，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Avenue of the Banian Trees, Seringham, India (Captain Linnaeus Tripe, 1858) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Avenue of the Banian Trees, Seringham, India](https://photo19c.chenhua.net/photos/1850s/cle-2a2fe772-dabee405.jpg)
@@ -84,3 +93,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 锡里厄姆（今室利兰加姆）是南印度坦贾武尔附近的宗教中心，庙宇群与榕树（banian）共生：巨大的榕树枝干垂地成柱，形成天然的「林荫大道」。Tripe 作为官方摄影师在南印度拍摄了大量寺庙与自然题材，这张「树的大道」是他把建筑记录扩展到自然的名作之一。照片为纪实照片类别，具体印相工艺源站未著录。
 
 看这张照片先看树冠的覆盖与光从叶隙落下的路径：榕树大道是「天然的拱廊」——一张照片里的自然与信仰空间重叠，这种题材在 1858 年只有官方摄影师才有条件拍到——树与庙同框，正是南印度影像的独特视角。看这张照片先看树冠的覆盖与光从叶隙落下的路径：榕树大道是「天然的拱廊」——一张照片里的自然与信仰空间重叠，这种题材在 1858 年只有官方摄影师才有条件拍到——树与庙同框，正是南印度影像的独特视角。
+
+## English
+
+Avenue of the Banian Trees, Seringham, India (Captain Linnaeus Tripe, c. 1858) is a photographic print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the South Asia sequence, Avenue of the Banian Trees, Seringham, India (Captain Linnaeus Tripe, 1858) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

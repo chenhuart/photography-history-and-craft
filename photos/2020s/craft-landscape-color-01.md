@@ -37,18 +37,15 @@ license_snapshot:
   fetched_at: '2026-12-10T21:55:10'
   raw_license: CC BY-SA 4.0
   credit: Own work
-  description: Karst mountains, colorful clouds and mist at sunrise, South view from the top of Mount Nam Xay, during
-    the monsoon , in Vang Vieng , Vientiane Province , Laos .
+  description: Karst mountains, colorful clouds and mist at sunrise, South view from the top of Mount Nam Xay, during the
+    monsoon , in Vang Vieng , Vientiane Province , Laos .
   date_original: '2020-06-22 05:57:38'
-  source_ref: File:Karst mountains colorful clouds and mist at sunrise from the top of Mount Nam Xay Vang Vieng
-    Laos.jpg
-  file_or_record: File:Karst mountains colorful clouds and mist at sunrise from the top of Mount Nam Xay Vang Vieng
-    Laos.jpg
+  source_ref: File:Karst mountains colorful clouds and mist at sunrise from the top of Mount Nam Xay Vang Vieng Laos.jpg
+  file_or_record: File:Karst mountains colorful clouds and mist at sunrise from the top of Mount Nam Xay Vang Vieng Laos.jpg
 evidence:
   claim: 2020 琅勃拉邦喀斯特日出
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Karst mountains colorful clouds and mist at sunrise from the top of Mount Nam Xay Vang Vieng
-    Laos.jpg
+  catalog_id: File:Karst mountains colorful clouds and mist at sunrise from the top of Mount Nam Xay Vang Vieng Laos.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Karst_mountains_colorful_clouds_and_mist_at_sunrise_from_the_top_of_Mount_Nam_Xay_Vang_Vieng_Laos.jpg
   checked_at: '2026-12-10'
   status: 已核对源站著录
@@ -74,6 +71,15 @@ note: '一张 2020 年 6 月 22 日清晨 5 时 57 分拍摄的照片：老挝�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 48847628207cb0722f11a7a816e9c933a62e9977542789a74e6030e580b4c3c9
+description_zh: 本页是一件收录于东亚图像序列的彩色照片文献《琅勃拉邦喀斯特日出》，作者或署名为Basile Morin，年代著录为2020-06-22 05:57:38。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Karst mountains colorful clouds and mist at sunrise from the top of Mount Nam Xay Vang Vie by Basile Morin
+  (c. 2020) is a photographic print work in the regional visual tradition tradition of East Asia. The image opens a landscape
+  theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
+  the object.'
+why_here_zh: 该条目为东亚序列补充一件彩色照片样本，年代著录为2020-06-22 05:57:38，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the East Asia sequence, Karst mountains colorful clouds and mist at sunrise from the top of Mount Nam Xa (Basile
+  Morin, 2020) serves as a photographic print example of landscape imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 
@@ -86,3 +92,9 @@ image_sha256: 48847628207cb0722f11a7a816e9c933a62e9977542789a74e6030e580b4c3c9
 看这张日出先找色彩时段：彩云与晨雾的层次是否丰沛——风景色彩最丰沛的时刻往往只有日出后半小时，这张照片正是等来的。
 
 画面里，楠辛旺山下的喀斯特群峰浮在晨雾之上，云层被日出染成橙红与青紫两层——雾气温和了岩壁的硬度，色彩层次在时段里自行展开，无须后期制造。
+
+## English
+
+Karst mountains colorful clouds and mist at sunrise from the top of Mount Nam Xay Vang Vie by Basile Morin (c. 2020) is a photographic print work in the regional visual tradition tradition of East Asia. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the East Asia sequence, Karst mountains colorful clouds and mist at sunrise from the top of Mount Nam Xa (Basile Morin, 2020) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

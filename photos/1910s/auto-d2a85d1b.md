@@ -39,10 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T10:21:53'
   raw_license: Public domain
   credit: Bain News Service, publisher
-  description: 'Prince William - Crown Prince, King Sweden at Olympic games LCCN2014692780 | Title: Prince William
-    - Crown Prince, King Sweden at Olympic games Abstract/medium: 1 negative : glass ; 5 x 7 in. or smaller. | Library
-    of Congress Catalog: https://lccn.loc.gov/2014692780 Image download: https://cdn.loc.gov/service/pnp/ggbain/12700/12764v.jpg
-    Original url: https://www.loc.gov/pictures/item/2014692780/ | 1912'
+  description: 'Prince William - Crown Prince, King Sweden at Olympic games LCCN2014692780 | Title: Prince William - Crown
+    Prince, King Sweden at Olympic games Abstract/medium: 1 negative : glass ; 5 x 7 in. or smaller. | Library of Congress
+    Catalog: https://lccn.loc.gov/2014692780 Image download: https://cdn.loc.gov/service/pnp/ggbain/12700/12764v.jpg Original
+    url: https://www.loc.gov/pictures/item/2014692780/ | 1912'
   date_original: '1912'
   source_ref: File:Prince William - Crown Prince, King Sweden at Olympic games LCCN2014692780.jpg
   file_or_record: File:Prince William - Crown Prince, King Sweden at Olympic games LCCN2014692780.jpg
@@ -73,8 +73,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: a0ce438d0e636fa06a4d4fd4b14b4ba85cc2ddb44ccbf95a01849004851920e7
 image_processing: long-edge-1600-q82
-note: '一张 1912 年的新闻照片：瑞典王室成员出席斯德哥尔摩奥运会。记录署名 Bain News Service，藏美国国会图书馆，玻璃底片 5×7 英寸，公有领域；源站题名中的『Prince William -
-  Crown Prince, King Sweden』指当时的瑞典王储（后来的古斯塔夫六世·阿道夫）。
+note: '一张 1912 年的新闻照片：瑞典王室成员出席斯德哥尔摩奥运会。记录署名 Bain News Service，藏美国国会图书馆，玻璃底片 5×7 英寸，公有领域；源站题名中的『Prince William - Crown Prince,
+  King Sweden』指当时的瑞典王储（后来的古斯塔夫六世·阿道夫）。
 
 
   1912 年斯德哥尔摩奥运会是现代奥运史上第一次由北欧国家承办的重要赛事，瑞典王室全程参与；贝因图片社为美国报纸供应奥运现场照片，王室的出席让这届运动会获得更高的国际曝光——体育与国家形象的结合在 1912 年已经成型，奥运会从邀请赛变成了国家舞台。
@@ -83,6 +83,16 @@ note: '一张 1912 年的新闻照片：瑞典王室成员出席斯德哥尔摩�
   来源为美国国会图书馆贝因新闻社收藏，公有领域。看这张照片先注意王室成员的着装与场合布置：奥运会开幕式上的正式礼服说明这场赛事从起点就被赋予了国家仪式感——照片记录的是体育与王权的合影；留意背景中的观众席，那是奥运观众的第一代影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Prince William - Crown Prince, King Sweden at Olympic games》，作者或署名为Bain News Service,
+  publisher，年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1912 by Bain News Service, publisher, Prince William - Crown Prince, King Sweden at Olympic
+  games belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes
+  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
+  and rights.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Prince William - Crown Prince, King Sweden at Olympic games (Bain News Service, publisher,
+  1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Prince William - Crown Prince, King Sw](https://photo20c.chenhua.net/photos/1910s/auto-d2a85d1b-a0ce438d.jpg)
@@ -92,3 +102,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1912 年斯德哥尔摩奥运会是现代奥运史上第一次由北欧国家承办的重要赛事，瑞典王室全程参与；贝因图片社为美国报纸供应奥运现场照片，王室的出席让这届运动会获得更高的国际曝光——体育与国家形象的结合在 1912 年已经成型，奥运会从邀请赛变成了国家舞台。
 
 来源为美国国会图书馆贝因新闻社收藏，公有领域。看这张照片先注意王室成员的着装与场合布置：奥运会开幕式上的正式礼服说明这场赛事从起点就被赋予了国家仪式感——照片记录的是体育与王权的合影；留意背景中的观众席，那是奥运观众的第一代影像。
+
+## English
+
+Created around 1912 by Bain News Service, publisher, Prince William - Crown Prince, King Sweden at Olympic games belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, Prince William - Crown Prince, King Sweden at Olympic games (Bain News Service, publisher, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

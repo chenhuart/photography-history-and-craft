@@ -68,14 +68,19 @@ note: '一张约 1858 至 1862 年的照片：题名「泰姬陵」（The Taj Ma
   2022.10，CC0 开放。
 
 
-  泰姬陵是莫卧儿皇帝沙贾汗为纪念亡妻 Mumtaz Mahal 所建的陵墓，17 世纪中叶完工，19 世纪已是「世界奇迹」的通用代称。英国统治印度后，泰姬陵进入殖民者的视觉消费：旅行图志、相册与纪念品市场都需要它的影像，
-  Murray 一类的业余与职业摄影师各取所需。这类照片以正面全景为主，对称构图呼应建筑本身的秩序；影像也承担「战利品展示」的功能——帝国收藏印度的美。
+  泰姬陵是莫卧儿皇帝沙贾汗为纪念亡妻 Mumtaz Mahal 所建的陵墓，17 世纪中叶完工，19 世纪已是「世界奇迹」的通用代称。英国统治印度后，泰姬陵进入殖民者的视觉消费：旅行图志、相册与纪念品市场都需要它的影像， Murray 一类的业余与职业摄影师各取所需。这类照片以正面全景为主，对称构图呼应建筑本身的秩序；影像也承担「战利品展示」的功能——帝国收藏印度的美。
 
 
-  这类影像经维基共享资源等渠道流通，许可多为公有领域，被无数书籍与论文反复征用——它早已不只是照片，而是一种被全球观看的「姿势」。看这张照片先找倒影与对称：泰姬陵的经典视角是水面加正面对称——你看到的「东方奇迹」，其实是
-  19 世纪摄影反复定制的姿势。'
+  这类影像经维基共享资源等渠道流通，许可多为公有领域，被无数书籍与论文反复征用——它早已不只是照片，而是一种被全球观看的「姿势」。看这张照片先找倒影与对称：泰姬陵的经典视角是水面加正面对称——你看到的「东方奇迹」，其实是 19 世纪摄影反复定制的姿势。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《The Taj Mahal》，作者或署名为Dr. John Murray，年代著录为c. 1858–62。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'The Taj Mahal by Dr. John Murray (c. 1858) is a photographic print work in the regional visual tradition
+  tradition of South Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and
+  colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为c. 1858–62，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, The Taj Mahal (Dr. John Murray, 1858) serves as a photographic print example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![The Taj Mahal](https://photo19c.chenhua.net/photos/1850s/cle-cef046bc-47b95dc0.jpg)
@@ -85,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 泰姬陵是莫卧儿皇帝沙贾汗为纪念亡妻 Mumtaz Mahal 所建的陵墓，17 世纪中叶完工，19 世纪已是「世界奇迹」的通用代称。英国统治印度后，泰姬陵进入殖民者的视觉消费：旅行图志、相册与纪念品市场都需要它的影像， Murray 一类的业余与职业摄影师各取所需。这类照片以正面全景为主，对称构图呼应建筑本身的秩序；影像也承担「战利品展示」的功能——帝国收藏印度的美。
 
 这类影像经维基共享资源等渠道流通，许可多为公有领域，被无数书籍与论文反复征用——它早已不只是照片，而是一种被全球观看的「姿势」。看这张照片先找倒影与对称：泰姬陵的经典视角是水面加正面对称——你看到的「东方奇迹」，其实是 19 世纪摄影反复定制的姿势。
+
+## English
+
+The Taj Mahal by Dr. John Murray (c. 1858) is a photographic print work in the regional visual tradition tradition of South Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the South Asia sequence, The Taj Mahal (Dr. John Murray, 1858) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

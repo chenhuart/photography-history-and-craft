@@ -77,6 +77,16 @@ note: '一张 1858 年的照片：题名「马杜赖米纳克希·孙德什瓦�
   看这张照片先数列柱的间距与柱顶雕刻：帕杜·曼达帕的看点是「柱厅的节奏」——Tripe 的测绘式构图让雕刻细节可数可读。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Pudhu Mandapa of Tirumal Nayak (r. 1623–59), Minakshi Sundareshvara Temple, Madu》，作者或署名为Captain
+  Linnaeus Tripe，年代著录为1858。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1858 by Captain Linnaeus Tripe, Pudhu Mandapa of Tirumal Nayak (r. 1623–59), Minakshi Sundareshvara
+  Temple, Madurai belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can
+  be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check
+  the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1858，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Pudhu Mandapa of Tirumal Nayak (r. 1623–59), Minakshi Sundareshvara Temple,
+  Madu (Captain Linnaeus Tripe, 1858) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![Pudhu Mandapa of Tirumal Nayak (r. 1623–59), Minakshi Sundareshvara Te](https://photo19c.chenhua.net/photos/1850s/cle-ebf0564f-07cf2709.jpg)
@@ -86,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 米纳克希·孙德什瓦拉寺是马杜赖的城市中心，历朝扩建，蒂鲁马莱·奈克（Tirumal Nayak）是 17 世纪马杜赖纳亚克王朝的君主，为其扩建的殿宇即「新殿」。Tripe 的印度建筑记录以「一寺多帧」为标准，题名精确到建造者与殿名——这是殖民时代知识生产的典型：建筑被逐帧登记，名字被逐一核对。曼达帕（mandapa）是寺庙中的柱厅，用于集会与仪式，柱头与梁架的雕刻密度往往最高；题名里精确到建造者，正是 Tripe 图志的体例。
 
 看这张照片先数列柱的间距与柱顶雕刻：帕杜·曼达帕的看点是「柱厅的节奏」——Tripe 的测绘式构图让雕刻细节可数可读。
+
+## English
+
+Created around 1858 by Captain Linnaeus Tripe, Pudhu Mandapa of Tirumal Nayak (r. 1623–59), Minakshi Sundareshvara Temple, Madurai belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Pudhu Mandapa of Tirumal Nayak (r. 1623–59), Minakshi Sundareshvara Temple, Madu (Captain Linnaeus Tripe, 1858) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

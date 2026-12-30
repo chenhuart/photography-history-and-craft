@@ -39,8 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-08T21:59:25'
   raw_license: Public domain
   credit: NASA/JPL
-  description: Voyager-golden-record-lamination-bonding-8-31-1977 30812615156 o | Voyager golden record lamination
-    bonding | https://voyager.jpl.nasa.gov/golden-record/making-of-the-golden-record/ | circa 1977 date QS:P,+1977-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Voyager-golden-record-lamination-bonding-8-31-1977 30812615156 o | Voyager golden record lamination bonding
+    | https://voyager.jpl.nasa.gov/golden-record/making-of-the-golden-record/ | circa 1977 date QS:P,+1977-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1977'
   source_ref: File:Voyager-golden-record-lamination-bonding-8-31-1977 30812615156 o.jpg
   file_or_record: File:Voyager-golden-record-lamination-bonding-8-31-1977 30812615156 o.jpg
@@ -80,6 +80,14 @@ note: '一张 1977 年的纪实照片：旅行者号金唱片的层压粘合工�
   补充：画面中工序台面与设备环绕，双手正在压合唱片与保护结构；帧出自 JPL 金唱片制作档案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的纪实照片文献《Voyager-golden-record-lamination-bonding-8-31-1977 30812615156 o》，作者或署名为NASA，年代著录为1977。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Voyager-golden-record-lamination-bonding-8-31-1977 30812615156 o by NASA (c. 1977) is a photographic print
+  work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider
+  how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为太空序列补充一件纪实照片样本，年代著录为1977，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Voyager-golden-record-lamination-bonding-8-31-1977 30812615156 o (NASA,
+  1977) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Voyager-golden-record-lamination-bondi](https://photo20c.chenhua.net/photos/1970s/auto-6cf249e6-75fbeff7.jpg)
@@ -90,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这张照片先看工序里的双手与设备：人类最远的信物，起点是一间车间里的一次粘合。
 补充：画面中工序台面与设备环绕，双手正在压合唱片与保护结构；帧出自 JPL 金唱片制作档案。
+
+## English
+
+Voyager-golden-record-lamination-bonding-8-31-1977 30812615156 o by NASA (c. 1977) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Voyager-golden-record-lamination-bonding-8-31-1977 30812615156 o (NASA, 1977) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

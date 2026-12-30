@@ -75,6 +75,14 @@ note: '一张 1872 年的照片：「Valley of the Yosemite, from Rocky Ford」�
   看这张照片先找瀑布：它在崖壁上的位置与落差如何被交代——优胜美地影像的看点是「垂直的尺度」：用树与人的缺失反衬崖壁的高度；再看谷底的雾与光，那是这类风景摄影的时间感。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Valley of the Yosemite, from Rocky Ford》，作者或署名为Eadweard J. Muybridge，年代著录为1872。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1872 and attributed to Eadweard J. Muybridge, Valley of the Yosemite, from Rocky Ford uses photographic
+  print to address landscape imagery in the visual culture of North America. Read it as part of regional visual tradition,
+  comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1872，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Valley of the Yosemite, from Rocky Ford (Eadweard J. Muybridge, 1872) serves as
+  a photographic print example of landscape imagery and a point of comparison with related works from the same region and
+  across regions.
 ---
 
 ![Valley of the Yosemite, from Rocky Ford](https://photo19c.chenhua.net/photos/1870s/cle-63f85dd7-6ec535f4.jpg)
@@ -84,3 +92,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Eadweard Muybridge 是摄影史上的奇人：以连续摄影分析运动（马奔跑四蹄离地）闻名，而他在 1870 年代初期正是加州优胜美地的职业风景摄影家——这批峡谷与瀑布影像经版刻复制，行销全国，是美国「风光影像产业」的开端之一。优胜美地谷的取景有经典的机位传统：Rocky Ford 一带的角度把花岗岩峭壁、瀑布与谷底的树林收进同一纵深。当时的照片多为蛋白印相：银褐色调里，峭壁的立面与阴影的对比是画面的骨架。
 
 看这张照片先找瀑布：它在崖壁上的位置与落差如何被交代——优胜美地影像的看点是「垂直的尺度」：用树与人的缺失反衬崖壁的高度；再看谷底的雾与光，那是这类风景摄影的时间感。
+
+## English
+
+Dated around 1872 and attributed to Eadweard J. Muybridge, Valley of the Yosemite, from Rocky Ford uses photographic print to address landscape imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the North America sequence, Valley of the Yosemite, from Rocky Ford (Eadweard J. Muybridge, 1872) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

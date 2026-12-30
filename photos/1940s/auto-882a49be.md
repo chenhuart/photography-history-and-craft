@@ -39,8 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T10:20:05'
   raw_license: Public domain
   credit: Yamahata Yōsuke
-  description: View of Ibinokuchi-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke | 1945年8月10日、長崎市井樋ノ口町の光景
-    | 『日本の写真家 23 山端庸介』岩波書店、1998年7月28日、 ISBN 4-00-008363-5 | 1945-08-10
+  description: View of Ibinokuchi-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke | 1945年8月10日、長崎市井樋ノ口町の光景 | 『日本の写真家
+    23 山端庸介』岩波書店、1998年7月28日、 ISBN 4-00-008363-5 | 1945-08-10
   date_original: '1945'
   source_ref: File:View of Ibinokuchi-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke.png
   file_or_record: File:View of Ibinokuchi-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke.png
@@ -71,8 +71,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 9cfb32d03a459e8d1bb2a85138e030fec86351fe29f6d3471f9559b7debace52
 image_processing: long-edge-1600-q82
-note: '一张 1945 年 8 月 10 日的长崎纪实照片：长崎市井樋之口町（Ibinokuchi-machi）的街景，灾后的街区状态被逐处记录。记录署名山端庸介（Yamahata Yōsuke），源站著录引自岩波书店《日本の写真家
-  23 山端庸介》（1998 年 7 月 28 日，ISBN 4-00-008363-5），影像经维基共享资源开放，公有领域。
+note: '一张 1945 年 8 月 10 日的长崎纪实照片：长崎市井樋之口町（Ibinokuchi-machi）的街景，灾后的街区状态被逐处记录。记录署名山端庸介（Yamahata Yōsuke），源站著录引自岩波书店《日本の写真家 23
+  山端庸介》（1998 年 7 月 28 日，ISBN 4-00-008363-5），影像经维基共享资源开放，公有领域。
 
 
   8 月 9 日长崎遭原子弹轰炸后，山端庸介是少数留在市区记录灾况的本地摄影师之一；这帧井樋之口町摄于轰炸次日，属于他长崎记录的一组。本地摄影师的镜头记录的不是宏观损毁评估，而是街道与房屋的具体状态——废墟里的门牌、倒下的围墙，让灾难有了可触摸的尺度——街道的名字与房屋的残骸，是比统计更深的记忆，也是本地视角的证据。
@@ -81,6 +81,16 @@ note: '一张 1945 年 8 月 10 日的长崎纪实照片：长崎市井樋之口
   看这张照片先找街区的细节：房屋倒塌的形态、还立着的结构与瓦砾的分布——一条街的受损程度，比统计数字更直观。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《View of Ibinokuchi-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke》，作者或署名为Yamahata
+  Yōsuke，年代著录为1945。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: View of Ibinokuchi-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke (Yamahata Yōsuke, c. 1945) is a
+  photographic print work from East Asia, placed within regional visual tradition and centred on the theme of selected themes.
+  Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
+  and collection details.
+why_here_zh: 该条目为东亚序列补充一件纪实照片样本，年代著录为1945，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the East Asia sequence, View of Ibinokuchi-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke (Yamahata
+  Yōsuke, 1945) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 ![View of Ibinokuchi-machi, Nagasaki Cit](https://photo20c.chenhua.net/photos/1940s/auto-882a49be-9cfb32d0.png)
@@ -90,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 8 月 9 日长崎遭原子弹轰炸后，山端庸介是少数留在市区记录灾况的本地摄影师之一；这帧井樋之口町摄于轰炸次日，属于他长崎记录的一组。本地摄影师的镜头记录的不是宏观损毁评估，而是街道与房屋的具体状态——废墟里的门牌、倒下的围墙，让灾难有了可触摸的尺度——街道的名字与房屋的残骸，是比统计更深的记忆，也是本地视角的证据。
 
 看这张照片先找街区的细节：房屋倒塌的形态、还立着的结构与瓦砾的分布——一条街的受损程度，比统计数字更直观。
+
+## English
+
+View of Ibinokuchi-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke (Yamahata Yōsuke, c. 1945) is a photographic print work from East Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the East Asia sequence, View of Ibinokuchi-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke (Yamahata Yōsuke, 1945) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

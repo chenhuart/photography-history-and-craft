@@ -74,6 +74,13 @@ note: '一张 1864 年的影像：阿拉伯乐师（Arab Musicians）。记录�
   看这张照片先找乐器：形制、持握方式与演奏姿态；再看人的排列——合奏的位置关系，往往藏着音乐的社会结构。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Arab Musicians》，作者或署名为Ludovico Wolfgang Hart，年代著录为1864。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Arab Musicians (Ludovico Wolfgang Hart, c. 1864) is a photographic print work from transregional contexts,
+  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
+  picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1864，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Arab Musicians (Ludovico Wolfgang Hart, 1864) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Arab Musicians](https://photo19c.chenhua.net/photos/1860s/cle-fe0afa4f-9134a2fb.jpg)
@@ -83,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录只给出题名，画面细节待核。1860 年代的中东与北非是欧洲旅行者与摄影师的新题材区，人物与风俗照片是图集的常见内容：乐师、市集、服饰，构成「东方日常」的图像目录——这些照片多面向欧洲市场发行，是当时「东方学」趣味的一部分。这类照片的价值在「在场」：摄影术让远方的声音第一次有了可视的记录——乐器、姿态与合奏的关系，都是读一段地方音乐史的入口；1864 年的留声时代尚未到来，照片是唯一的现场，也是最接近现场的东西。
 
 看这张照片先找乐器：形制、持握方式与演奏姿态；再看人的排列——合奏的位置关系，往往藏着音乐的社会结构。
+
+## English
+
+Arab Musicians (Ludovico Wolfgang Hart, c. 1864) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Arab Musicians (Ludovico Wolfgang Hart, 1864) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

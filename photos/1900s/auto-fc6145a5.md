@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T07:34:17'
   raw_license: Public domain
   credit: 'FOTO:Fortepan — ID 21997 : Adományozó/Donor: Lakatos Mária.'
-  description: Family tableau in photo studio (1900). Fortepan 21997 | Black-and-white family photo, studio tableau
-    photo, 1900 | http://fortepan.hu/_photo/display/21997.jpg | 1900
+  description: Family tableau in photo studio (1900). Fortepan 21997 | Black-and-white family photo, studio tableau photo,
+    1900 | http://fortepan.hu/_photo/display/21997.jpg | 1900
   date_original: '1900'
   source_ref: File:Family tableau in photo studio (1900). Fortepan 21997.jpg
   file_or_record: File:Family tableau in photo studio (1900). Fortepan 21997.jpg
@@ -81,6 +81,14 @@ note: '一张 1900 年的黑白照片：照相馆里的全家福摆拍（studio 
   看这张照片先数代际与位置：长辈与晚辈的关系在排布里；再看照相馆布景——画布背景与道具的摆拍语法，是照片时代家庭仪式的证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Family tableau in photo studio (1900).》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Family tableau in photo studio (1900). (the attributed maker, c. 1900) is a photographic print work from transregional
+  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Family tableau in photo studio (1900). (the attributed maker, 1900) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Family tableau in photo studio (1900).](https://photo20c.chenhua.net/photos/1900s/auto-fc6145a5-4204b6ca.jpg)
@@ -92,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1900 年前后，照相馆是中欧城市与城镇的家庭记忆基础设施；Fortepan 档案以捐赠方式保存了这批照片，公有领域开放。
 
 看这张照片先数代际与位置：长辈与晚辈的关系在排布里；再看照相馆布景——画布背景与道具的摆拍语法，是照片时代家庭仪式的证据。
+
+## English
+
+Family tableau in photo studio (1900). (the attributed maker, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Family tableau in photo studio (1900). (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

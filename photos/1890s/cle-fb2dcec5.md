@@ -73,6 +73,13 @@ note: '一张约 1890 年代末的照片：「Fish Porters」——鱼贩搬运�
   看这张照片先注意人与货物的关系：搬运的姿态、担子与筐的位置——劳动照片的看点不在人物表情，而在动作的结构；这张照片记录的是一个行业最重的那一段。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Fish Porters》，作者或署名为Paul Géniaux，年代著录为late 1890s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1890 by Paul Géniaux, Fish Porters belongs to the visual tradition of transregional contexts
+  and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin
+  with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为late 1890s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Fish Porters (Paul Géniaux, 1890) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Fish Porters](https://photo19c.chenhua.net/photos/1890s/cle-fb2dcec5-e690ef65.jpg)
@@ -82,3 +89,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 热尼亚是法国摄影师，世纪末以布列塔尼的渔村与港口影像著称，被视为法国社会纪实摄影的先声之一；他的鱼市题材照片记录了装卸、交易与体力劳动的日常。鱼贩搬运工是港口经济的最末端环节：鱼获上岸、分拣、装车，每一步都靠人手完成——这类照片在世纪末出现，说明摄影的目光正从「风景」转向「劳动」；劳动者第一次成了主角。
 
 看这张照片先注意人与货物的关系：搬运的姿态、担子与筐的位置——劳动照片的看点不在人物表情，而在动作的结构；这张照片记录的是一个行业最重的那一段。
+
+## English
+
+Created around 1890 by Paul Géniaux, Fish Porters belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Fish Porters (Paul Géniaux, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

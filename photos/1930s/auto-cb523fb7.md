@@ -37,12 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-09T12:08:00'
   raw_license: Public domain
   credit: Horacio Coppola
-  description: 'Horacio Coppola - Buenos Aires 1936 - Florida 2 | Marquesinas sobre la calle Florida, Buenos Aires,
-    en 1936. Nota : Según el nombre original del archivo, la imagen es de Corrientes al 900, lo que resulta improbable
-    porque las obras de ensanche ya habían sido realizadas en ese tramo para 1936. A la izquierda, anteojos y reloj
-    de la casa Lutz Ferrando en Florida 240. | CÓPPOLA, H., PREBISCH, A. y ANZOÁTEGUI, I.: Buenos Aires 1936: visión
-    fotográfica por Horacio Coppola , Buenos Aires, Municipalidad de la Ciudad de Buenos Aires, 1936 (editado en
-    ocasión del cuarto centenario de la fundación de la'
+  description: 'Horacio Coppola - Buenos Aires 1936 - Florida 2 | Marquesinas sobre la calle Florida, Buenos Aires, en 1936.
+    Nota : Según el nombre original del archivo, la imagen es de Corrientes al 900, lo que resulta improbable porque las obras
+    de ensanche ya habían sido realizadas en ese tramo para 1936. A la izquierda, anteojos y reloj de la casa Lutz Ferrando
+    en Florida 240. | CÓPPOLA, H., PREBISCH, A. y ANZOÁTEGUI, I.: Buenos Aires 1936: visión fotográfica por Horacio Coppola
+    , Buenos Aires, Municipalidad de la Ciudad de Buenos Aires, 1936 (editado en ocasión del cuarto centenario de la fundación
+    de la'
   date_original: '1936'
   source_ref: File:Horacio Coppola - Buenos Aires 1936 - Florida 2.jpg
   file_or_record: File:Horacio Coppola - Buenos Aires 1936 - Florida 2.jpg
@@ -75,8 +75,8 @@ image_original_sha256: 7f9a9ad14d6d3dcade021613c48656e6c663724aa054c5230fff10725
 image_processing: long-edge-1600-q82
 title_original: 'Horacio Coppola - Buenos Aires 1936 - '
 title_note: 按源站描述补全题名
-note: '一张 1936 年的布宜诺斯艾利斯街景照片：Florida 街的遮阳篷（Marquesinas sobre la calle Florida）。摄影出自 Horacio Coppola；源站说明：按原始档案名称，影像应为
-  Corrientes 街 900 号段，但该路段的拓宽工程在 1936 年前已完成，故存疑；画面左侧为 Florida 240 号 Lutz Ferrando 钟表眼镜店。影像出自《Buenos Aires 1936》摄影集。经维基共享资源开放，公有领域。
+note: '一张 1936 年的布宜诺斯艾利斯街景照片：Florida 街的遮阳篷（Marquesinas sobre la calle Florida）。摄影出自 Horacio Coppola；源站说明：按原始档案名称，影像应为 Corrientes
+  街 900 号段，但该路段的拓宽工程在 1936 年前已完成，故存疑；画面左侧为 Florida 240 号 Lutz Ferrando 钟表眼镜店。影像出自《Buenos Aires 1936》摄影集。经维基共享资源开放，公有领域。
 
 
   画面以 Florida 街为主体：连续的遮阳篷、店面与行人构成场景；源站著录的档案名称矛盾（Florida 与 Corrientes）本身是档案研究的细节——影像的断代与定位常需多源比对。
@@ -88,6 +88,14 @@ note: '一张 1936 年的布宜诺斯艾利斯街景照片：Florida 街的遮�
   看这张照片先找连续的遮阳篷与店面——商业步行街的景观；一张照片里的街，是南美城市商业史的切片，连档案的矛盾都诚实保留。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Horacio Coppola - Buenos Aires 1936 - Florida 2》，作者或署名为Horacio Coppola，年代著录为1936。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1936 and attributed to Horacio Coppola, Horacio Coppola - Buenos Aires 1936 - Florida 2 uses
+  photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of
+  regional visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1936，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Horacio Coppola - Buenos Aires 1936 - Florida 2 (Horacio Coppola, 1936)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Horacio Coppola - Buenos Aires 1936 - Florida 2](https://photo20c.chenhua.net/photos/1930s/auto-cb523fb7-7f9a9ad1.jpg)
@@ -99,3 +107,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1936 年布宜诺斯艾利斯的 Florida 街是主要商业步行街；Lutz Ferrando 是知名钟表珠宝店；Coppola 的摄影集记录城市商业景观，这张照片因此是商业史与摄影史的双重档案，档案名称的存疑也是城市影像研究的常态。
 
 看这张照片先找连续的遮阳篷与店面——商业步行街的景观；一张照片里的街，是南美城市商业史的切片，连档案的矛盾都诚实保留。
+
+## English
+
+Dated around 1936 and attributed to Horacio Coppola, Horacio Coppola - Buenos Aires 1936 - Florida 2 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Horacio Coppola - Buenos Aires 1936 - Florida 2 (Horacio Coppola, 1936) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

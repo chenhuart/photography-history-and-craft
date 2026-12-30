@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser, Neemuch (recto, left); Indian Lady 250
-  BC (verso, right)
+title: Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser, Neemuch (recto, left); Indian Lady 250 BC (verso,
+  right)
 title_original: Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser, Ne
 title_note: 按源站题名补全
 year: 1882
@@ -78,6 +78,16 @@ note: '一张约 1882 至 87 年拍于南亚的照片，出自 albumen（蛋白�
   看这张照片先看分幅线：同一张纸上的两个场景各自题名、各自构图，说明它从册页中裁出；再看教堂内景的光源来自何处——那是判断拍摄时间与技术条件的线索。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser, Neemuch (rec》，作者或署名为Raja
+  Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1882 by Raja Deen Dayal, Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser,
+  Neemuch (recto, left); belongs to the visual tradition of South Asia and is rendered in photographic print. It can be read
+  as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source
+  page for cataloguing and rights.'
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser, Neemuch (rec
+  (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 ![Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser, Ne](https://photo19c.chenhua.net/photos/1880s/cle-dcf9dc74-da66ed89.jpg)
@@ -87,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 达亚尔是 19 世纪后半叶英属印度最多产的本土摄影师，海得拉巴宫廷出身，作品以蛋白印相册页成系列流布各地博物馆。此类册页常一纸多幅，以手写或印刷题名逐一标注，既是摄影也是殖民地的「图像档案」。印度中部的纳穆奇在 19 世纪属中央印度厅（Central Provinces）辖境，教堂与墓葬多为欧洲侨民遗存——画面记录的正是一处侨民社群的信仰与纪念空间。
 
 看这张照片先看分幅线：同一张纸上的两个场景各自题名、各自构图，说明它从册页中裁出；再看教堂内景的光源来自何处——那是判断拍摄时间与技术条件的线索。
+
+## English
+
+Created around 1882 by Raja Deen Dayal, Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser, Neemuch (recto, left); belongs to the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the South Asia sequence, Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser, Neemuch (rec (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

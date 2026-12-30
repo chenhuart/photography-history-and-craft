@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-11T22:42:16'
   raw_license: CC BY-SA 4.0
   credit: Own work
-  description: 'Still life with freshly picked local strawberries in a crystal bowl on a striped tablecloth in Tuntorp,
-    Brastad, Lysekil Municipality, Sweden. Photographed in natural evening light from a window. The '
+  description: 'Still life with freshly picked local strawberries in a crystal bowl on a striped tablecloth in Tuntorp, Brastad,
+    Lysekil Municipality, Sweden. Photographed in natural evening light from a window. The '
   date_original: '2021-06-15 18:13:04'
   source_ref: File:Still life with strawberries in a crystal bowl.jpg
   file_or_record: File:Still life with strawberries in a crystal bowl.jpg
@@ -70,6 +70,14 @@ note: '一张 2021 年 6 月 15 日傍晚拍摄的静物照片：玻璃碗盛草
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 4801a6951e876ac7c434148d51beed3d678e2c3eef42dc2593a2aeaf7056b8a1
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《玻璃碗里的草莓》，作者或署名为W.carter，年代著录为2021-06-15 18:13:04。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2021 by W.carter, Still life with strawberries in a crystal bowl.jpg belongs to the visual
+  tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within
+  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2021-06-15 18:13:04，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Still life with strawberries in a crystal bowl.jpg (W.carter, 2021) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 
@@ -82,3 +90,9 @@ image_sha256: 4801a6951e876ac7c434148d51beed3d678e2c3eef42dc2593a2aeaf7056b8a1
 水晶碗的透明与反光、桌面杂物的主次关系，都是布光要回答的问题——单灯侧上、反光板补暗是静物最小布光。
 
 看这张静物先找碗的高光与透光：单灯侧上的光如何在透明碗上留下高光、又如何穿透碗壁——水晶碗的布光，全在这些细节里。
+
+## English
+
+Created around 2021 by W.carter, Still life with strawberries in a crystal bowl.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Still life with strawberries in a crystal bowl.jpg (W.carter, 2021) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

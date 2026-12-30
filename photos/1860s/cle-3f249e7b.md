@@ -66,8 +66,7 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: ba7a29643df65ea0a119b1e82d5ec9b1fcb5878736086a5159476e8a908583b1
 image_processing: long-edge-1600-q82
-note: '一张 1863–70 年间的照片：《德里：库特卜高塔旁的大拱门与铁柱，旧德里废址》。记录署名塞缪尔·博恩（Samuel Bourne，1834–1912），藏克利夫兰艺术博物馆（编号 2024.5.32），CC0
-  开放。源站未附著录描述，画面以题名为准。
+note: '一张 1863–70 年间的照片：《德里：库特卜高塔旁的大拱门与铁柱，旧德里废址》。记录署名塞缪尔·博恩（Samuel Bourne，1834–1912），藏克利夫兰艺术博物馆（编号 2024.5.32），CC0 开放。源站未附著录描述，画面以题名为准。
 
   库特卜高塔旁的「大拱门」属旧德里（Qila Rai Pithora）遗址群的凯旋门式构造，「铁柱」（Lava iron pillar）以抗锈闻名，柱体铸造工艺至今是材料史课题；博恩把这组遗迹同框拍摄，等于把德里的多层历史压缩进一个画面：苏丹国拱门、铁柱与高塔同属「废城」叙事的不同年代。
 
@@ -76,6 +75,16 @@ note: '一张 1863–70 年间的照片：《德里：库特卜高塔旁的大�
   补充：画面为库特卜高塔旁大拱门与铁柱，高塔与遗迹构成主体；观看时先找高塔的体量，再看铁柱的形态。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Delhi. Great Arch and Iron Pillar Near the Kootub Minar, Ruin of Old Delhi》，作者或署名为Samuel
+  Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1863 by Samuel Bourne, Delhi. Great Arch and Iron Pillar Near the Kootub Minar, Ruin of Old
+  Delhi belongs to the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected
+  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
+  cataloguing and rights.'
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Delhi. Great Arch and Iron Pillar Near the Kootub Minar, Ruin of Old Delhi (Samuel
+  Bourne, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 ![Delhi. Great Arch and Iron Pillar Near the Kootub Minar, Ruin of Old D](https://photo19c.chenhua.net/photos/1860s/cle-3f249e7b-ba7a2964.jpg)
@@ -86,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这张照片先找拱门、铁柱与高塔的三点关系：三个时代的地标被一个镜头收编，影像成为德里层积史的目录页——读旧德里照片，先认建筑再断代。
 补充：画面为库特卜高塔旁大拱门与铁柱，高塔与遗迹构成主体；观看时先找高塔的体量，再看铁柱的形态。
+
+## English
+
+Created around 1863 by Samuel Bourne, Delhi. Great Arch and Iron Pillar Near the Kootub Minar, Ruin of Old Delhi belongs to the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the South Asia sequence, Delhi. Great Arch and Iron Pillar Near the Kootub Minar, Ruin of Old Delhi (Samuel Bourne, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

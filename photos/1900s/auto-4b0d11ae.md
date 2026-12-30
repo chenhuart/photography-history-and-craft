@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T09:25:08'
   raw_license: Public domain
   credit: Lewis Wickes Hine (1874-1940)
-  description: Child coal miners (1908) crop | Child coal miners - drivers and mules, Gary, W. Va., mine. | Library
-    of Congress Prints and Photographs Division, Records of the National Child Labor Committee, http://hdl.loc.gov/loc.pnp/nclc.01052
+  description: Child coal miners (1908) crop | Child coal miners - drivers and mules, Gary, W. Va., mine. | Library of Congress
+    Prints and Photographs Division, Records of the National Child Labor Committee, http://hdl.loc.gov/loc.pnp/nclc.01052
     | 1908-09
   date_original: '1908'
   source_ref: File:Child coal miners (1908) crop.jpg
@@ -80,6 +80,13 @@ note: '一张 1908 年的黑白纪实照片：西弗吉尼亚州加里（Gary, W
   看这张照片先找矿车、绞盘与孩子的站位：童工不是背景，他们是这台机器的零件——这就是海因要说的全部。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Child coal miners (1908) crop》，作者或署名为Lewis Wickes Hine，年代著录为1908。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Child coal miners (1908) crop by Lewis Wickes Hine (c. 1908) is a photographic print work in the regional
+  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
+  is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1908，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Child coal miners (1908) crop (Lewis Wickes Hine, 1908) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Child coal miners (1908) crop](https://photo20c.chenhua.net/photos/1900s/auto-4b0d11ae-9fa7dfd3.jpg)
@@ -89,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 海因是纪实摄影史与进步时代改革史交汇点上的名字：他是社会学家出身，为美国全国童工委员会拍摄了大量童工影像——用照片证明童工的存在，以推动童工立法。1908 年他深入阿巴拉契亚矿区，这批底片是国会议程的证据，也是摄影作为社会工具的最早典范之一；矿上童工因体型小而能钻进低矮坑道、操作狭小设备，这个细节正是制度批判的核心——不是孩子要工作，是机器需要孩子。照片经维基共享资源开放，公有领域。
 
 看这张照片先找矿车、绞盘与孩子的站位：童工不是背景，他们是这台机器的零件——这就是海因要说的全部。
+
+## English
+
+Child coal miners (1908) crop by Lewis Wickes Hine (c. 1908) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Child coal miners (1908) crop (Lewis Wickes Hine, 1908) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

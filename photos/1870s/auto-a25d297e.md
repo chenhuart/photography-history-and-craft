@@ -39,8 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T10:02:59'
   raw_license: Public domain
   credit: Charles Reutlinger
-  description: Mac Guckin de Slane, William. Ch.Reutlinger. BNF Gallica | William Mac Guckin de Slane (1801 - 1878),
-    french orientalist and arabic translator, of Irish descent. | Bibliothèque nationale de France | 1873
+  description: Mac Guckin de Slane, William. Ch.Reutlinger. BNF Gallica | William Mac Guckin de Slane (1801 - 1878), french
+    orientalist and arabic translator, of Irish descent. | Bibliothèque nationale de France | 1873
   date_original: '1873'
   source_ref: File:Mac Guckin de Slane, William. Ch.Reutlinger. BNF Gallica.jpg
   file_or_record: File:Mac Guckin de Slane, William. Ch.Reutlinger. BNF Gallica.jpg
@@ -81,6 +81,14 @@ note: '一张 1873 年的肖像照片：法国东方学家与阿拉伯语翻译�
   看这张照片先看面部与姿态：1873 年的 de Slane 已年逾七旬，照片记录的是学者的晚年；再看服装与背景——东方学家肖像常见的书斋元素，是身份布置的一部分；Reutlinger 的肖像，因此也是学术史与出版史的注脚。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Mac Guckin de Slane, William. Ch.Reutlinger. BNF Gallica》，作者或署名为Charles Reutlinger，年代著录为1873。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Mac Guckin de Slane, William. Ch.Reutlinger. BNF Gallica by Charles Reutlinger (c. 1873) is a photographic
+  print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme:
+  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1873，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Mac Guckin de Slane, William. Ch.Reutlinger. BNF Gallica (Charles Reutlinger,
+  1873) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Mac Guckin de Slane, William. Ch.Reutl](https://photo19c.chenhua.net/photos/1870s/auto-a25d297e-1ce02d32.jpg)
@@ -90,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录写明：Mac Guckin de Slane 是法国东方学家与阿拉伯语翻译家，爱尔兰裔，照片由 Reutlinger 工作室拍摄，属法国国家图书馆影像库。1870 年代的巴黎是东方学的重镇：阿拉伯语手稿、翻译与收藏构成学术生态，东方学家是共和国知识界的重要角色，学者的肖像因此进入公共档案——Reutlinger 的布光与姿态，让这张照片成为「学者标准像」的典型样本。
 
 看这张照片先看面部与姿态：1873 年的 de Slane 已年逾七旬，照片记录的是学者的晚年；再看服装与背景——东方学家肖像常见的书斋元素，是身份布置的一部分；Reutlinger 的肖像，因此也是学术史与出版史的注脚。
+
+## English
+
+Mac Guckin de Slane, William. Ch.Reutlinger. BNF Gallica by Charles Reutlinger (c. 1873) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Mac Guckin de Slane, William. Ch.Reutlinger. BNF Gallica (Charles Reutlinger, 1873) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

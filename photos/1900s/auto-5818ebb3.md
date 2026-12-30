@@ -39,12 +39,11 @@ license_snapshot:
   fetched_at: '2026-11-09T11:38:19'
   raw_license: Public domain
   credit: Uncredited photographer.
-  description: Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 03 | A photograph showcasing the society
-    of the French protectorate of Tonkin during the 1900's. | Những bức ảnh độc về Hà Nội năm 1900. - Quán bar của
-    người Pháp, Nhà máy rượu đầu tiên của Hà Nội, chân dung một ông quan... là những hình ảnh đặc sắc về Hà Nội
-    trong ấn phẩm "Bắc Kỳ năm 1900" xuất bản ở Pháp hơn một thế kỷ trước. , www.pinterest.com ( Ecosia search /
-    Source image ). Le Tonkin vers 1900. - tháng 11 17, 2013 , Kiến Trúc Việt-Vietnam Architecture ( Ecosia search
-    / Source image ). | 1900s date QS:P,+1900-00-00T00:00:00Z/8
+  description: Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 03 | A photograph showcasing the society of the French
+    protectorate of Tonkin during the 1900's. | Những bức ảnh độc về Hà Nội năm 1900. - Quán bar của người Pháp, Nhà máy rượu
+    đầu tiên của Hà Nội, chân dung một ông quan... là những hình ảnh đặc sắc về Hà Nội trong ấn phẩm "Bắc Kỳ năm 1900" xuất
+    bản ở Pháp hơn một thế kỷ trước. , www.pinterest.com ( Ecosia search / Source image ). Le Tonkin vers 1900. - tháng 11
+    17, 2013 , Kiến Trúc Việt-Vietnam Architecture ( Ecosia search / Source image ). | 1900s date QS:P,+1900-00-00T00:00:00Z/8
   date_original: '1900'
   source_ref: File:Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 03.jpg
   file_or_record: File:Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 03.jpg
@@ -84,6 +83,15 @@ note: '一张约 1900 年的黑白纪实照片：法属东京（Tonkin，今越�
   看这张照片先找街道两侧的铺面与招牌：一条殖民城市的街，就是两种商业文明的对账单。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 03》，作者或署名为Uncredited，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1900 by Uncredited, Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 03 belongs to
+  the visual tradition of Southeast Asia and is rendered in photographic print. It can be read as a selected themes image
+  within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
+  and rights.'
+why_here_zh: 该条目为东南亚序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Southeast Asia sequence, Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 03 (Uncredited, 1900)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Le Tonkin vers 1900 - Kiến Trúc Việt-V](https://photo20c.chenhua.net/photos/1900s/auto-5818ebb3-b35daca2.jpg)
@@ -93,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 河内在世纪之交是法属印度支那的政治与商业中心：总督府、银行、商行与本地市集并存，法式林荫道与中式店铺交错，教堂与庙宇共享同一条天际线。这类影像集既面向法国本土读者，也服务于殖民治理的档案需要——城市被分类、记录、展示，每一帧都是「文明使命」的视觉论证，也是城市史的一手材料。照片经维基共享资源开放，公有领域。
 
 看这张照片先找街道两侧的铺面与招牌：一条殖民城市的街，就是两种商业文明的对账单。
+
+## English
+
+Created around 1900 by Uncredited, Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 03 belongs to the visual tradition of Southeast Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Southeast Asia sequence, Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 03 (Uncredited, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

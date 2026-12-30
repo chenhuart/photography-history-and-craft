@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-11T22:42:16'
   raw_license: CC0
   credit: Own work
-  description: The effect of "dragging the shutter" for a flash photograph, where flash is used to stabilize the
-    subject while long shutter time and camera movement "drags" the ambient light not captured by the flas
+  description: The effect of "dragging the shutter" for a flash photograph, where flash is used to stabilize the subject while
+    long shutter time and camera movement "drags" the ambient light not captured by the flas
   date_original: '2026-08-27 15:14:48'
   source_ref: File:Flash shutter dragging with a tortoiseshell cat.jpg
   file_or_record: File:Flash shutter dragging with a tortoiseshell cat.jpg
@@ -70,6 +70,14 @@ note: '一张 2026 年 8 月 27 日下午拍摄的照片：闪灯加慢门拖影
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: f792507de3b72ebeebd3fadf0f4d70c28d7a197da6fe3c238d592e97fb69a2de
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《闪灯慢门的玳瑁猫》，作者或署名为Yoshyoshyoshyosh，年代著录为2026-08-27 15:14:48。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Flash shutter dragging with a tortoiseshell cat.jpg by Yoshyoshyoshyosh (c. 2026) is a photographic print
+  work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider
+  how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2026-08-27 15:14:48，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Flash shutter dragging with a tortoiseshell cat.jpg (Yoshyoshyoshyosh,
+  2026) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 
@@ -82,3 +90,9 @@ image_sha256: f792507de3b72ebeebd3fadf0f4d70c28d7a197da6fe3c238d592e97fb69a2de
 玳瑁猫是这种技法的常见测试对象：它的好动让凝固与拖影的对比格外明显——主体被闪光凝固、环境被慢门拉成光带，两种曝光叠在同一帧里。
 
 看这张照片先找「凝固」与「拖影」的分界：猫的边缘清晰（闪光凝固），背景有光带（慢门记录）——两种曝光叠在同一帧里。
+
+## English
+
+Flash shutter dragging with a tortoiseshell cat.jpg by Yoshyoshyoshyosh (c. 2026) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Flash shutter dragging with a tortoiseshell cat.jpg (Yoshyoshyoshyosh, 2026) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

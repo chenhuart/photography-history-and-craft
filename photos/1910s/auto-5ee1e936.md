@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T10:21:45'
   raw_license: Public domain
   credit: Bain News Service, publisher
-  description: '110 metre race - Olympic Games - 1912 LCCN2014691330 | Title: 110 metre race - Olympic Games - 1912
-    Abstract/medium: 1 negative : glass ; 5 x 7 in. or smaller. | Library of Congress Catalog: https://lccn.loc.gov/2014691330
-    Image download: https://cdn.loc.gov/service/pnp/ggbain/11200/11243v.jpg Original url: https://www.loc.gov/pictures/item/2014691330/
-    | 1912'
+  description: '110 metre race - Olympic Games - 1912 LCCN2014691330 | Title: 110 metre race - Olympic Games - 1912 Abstract/medium:
+    1 negative : glass ; 5 x 7 in. or smaller. | Library of Congress Catalog: https://lccn.loc.gov/2014691330 Image download:
+    https://cdn.loc.gov/service/pnp/ggbain/11200/11243v.jpg Original url: https://www.loc.gov/pictures/item/2014691330/ |
+    1912'
   date_original: '1912'
   source_ref: File:110 metre race - Olympic Games - 1912 LCCN2014691330.jpg
   file_or_record: File:110 metre race - Olympic Games - 1912 LCCN2014691330.jpg
@@ -73,12 +73,26 @@ image_original_sha256: 016608e6c4525e34ebd4a53186f61e9955273d35542bcec0ecf0db6fa
 image_processing: long-edge-1600-q82
 title_original: '110 metre race - Olympic Games - 1912 '
 title_note: 按源站描述补全题名
-note: 一张 1912 年拍摄的新闻照片：1912 年奥运会的一百十米跨栏比赛，玻璃干版底片，尺寸 5×7 英寸或更小，出版者为贝恩新闻社，来源为美国国会图书馆，编号 LCCN2014691330，经维基共享资源开放，公有领域。1912
-  年斯德哥尔摩奥运会是第五届现代奥运会，田径是其中的核心项目；一百十米跨栏是当时的短跑跨栏项目。贝恩新闻社是二十世纪初主要的新闻图片社，为各国报纸供应新闻照片；奥运会这类国际赛事正是新闻图片社的重点采集对象，这类照片通过电报与胶版快速传向各地。看这张照片先找赛道与栏架的布局，再看选手的奔跑姿态——那是二十世纪初田径技术形态的记录，也是这项运动被新闻摄影记录的早期时刻之一；玻璃底片的颗粒感反而强化了现场的动感。
+note: 一张 1912 年拍摄的新闻照片：1912 年奥运会的一百十米跨栏比赛，玻璃干版底片，尺寸 5×7 英寸或更小，出版者为贝恩新闻社，来源为美国国会图书馆，编号 LCCN2014691330，经维基共享资源开放，公有领域。1912 年斯德哥尔摩奥运会是第五届现代奥运会，田径是其中的核心项目；一百十米跨栏是当时的短跑跨栏项目。贝恩新闻社是二十世纪初主要的新闻图片社，为各国报纸供应新闻照片；奥运会这类国际赛事正是新闻图片社的重点采集对象，这类照片通过电报与胶版快速传向各地。看这张照片先找赛道与栏架的布局，再看选手的奔跑姿态——那是二十世纪初田径技术形态的记录，也是这项运动被新闻摄影记录的早期时刻之一；玻璃底片的颗粒感反而强化了现场的动感。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《110 metre race - Olympic Games - 1912 LCCN2014691330》，作者或署名为Bain News Service, publisher，年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1912 by Bain News Service, publisher, 110 metre race - Olympic Games - 1912 LCCN2014691330
+  belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected
+  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
+  cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, 110 metre race - Olympic Games - 1912 LCCN2014691330 (Bain News Service,
+  publisher, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![110 metre race - Olympic Games - 1912 LCCN2014691330](https://photo20c.chenhua.net/photos/1910s/auto-5ee1e936-016608e6.jpg)
 
 一张 1912 年拍摄的新闻照片：1912 年奥运会的一百十米跨栏比赛，玻璃干版底片，尺寸 5×7 英寸或更小，出版者为贝恩新闻社，来源为美国国会图书馆，编号 LCCN2014691330，经维基共享资源开放，公有领域。1912 年斯德哥尔摩奥运会是第五届现代奥运会，田径是其中的核心项目；一百十米跨栏是当时的短跑跨栏项目。贝恩新闻社是二十世纪初主要的新闻图片社，为各国报纸供应新闻照片；奥运会这类国际赛事正是新闻图片社的重点采集对象，这类照片通过电报与胶版快速传向各地。看这张照片先找赛道与栏架的布局，再看选手的奔跑姿态——那是二十世纪初田径技术形态的记录，也是这项运动被新闻摄影记录的早期时刻之一；玻璃底片的颗粒感反而强化了现场的动感。
+
+## English
+
+Created around 1912 by Bain News Service, publisher, 110 metre race - Olympic Games - 1912 LCCN2014691330 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, 110 metre race - Olympic Games - 1912 LCCN2014691330 (Bain News Service, publisher, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

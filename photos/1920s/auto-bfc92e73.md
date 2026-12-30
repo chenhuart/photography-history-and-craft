@@ -38,10 +38,10 @@ license_snapshot:
   raw_license: Public domain
   credit: Kadel & Herbert
   description: British radio station 5XX, 1925 photo by Kadel & Herbert | Caption text says "England's New Super-Broadcaster
-    Now On The Air. At Daventry, England, which is approximately the geographical centre of the island, is located
-    station 5XX, rated at 25 kilowatts. The station is 600 feet above sea level and from the two masts, themselves
-    500 feet high, John Bull plans to exchange entertainment with Uncle Sam this Winter. The wavelength is 1,600
-    meters." | The New York Times, August 30, 1925 | 1925-08-30
+    Now On The Air. At Daventry, England, which is approximately the geographical centre of the island, is located station
+    5XX, rated at 25 kilowatts. The station is 600 feet above sea level and from the two masts, themselves 500 feet high,
+    John Bull plans to exchange entertainment with Uncle Sam this Winter. The wavelength is 1,600 meters." | The New York
+    Times, August 30, 1925 | 1925-08-30
   date_original: '1925'
   source_ref: File:British radio station 5XX, 1925 photo by Kadel & Herbert.jpg
   file_or_record: File:British radio station 5XX, 1925 photo by Kadel & Herbert.jpg
@@ -74,8 +74,7 @@ image_original_sha256: 384ad4edd5519d83ab5501dabf5f828c1d9dd4e253ea392e7068210d9
 image_processing: long-edge-1600-q82
 title_original: 'British radio station 5XX, 1925 photo '
 title_note: 按源站描述补全题名
-note: '一张 1925 年的新闻照片：英国戴维特里（Daventry）的 5XX 广播电台。摄影出自 Kadel & Herbert 图片社；源站引图注：该台功率 25 千瓦，位于海拔约 600 英尺处，两座 500
-  英尺高的桅杆天线即将让「约翰牛」与「山姆大叔」互相放送娱乐节目。经维基共享资源开放，公有领域。
+note: '一张 1925 年的新闻照片：英国戴维特里（Daventry）的 5XX 广播电台。摄影出自 Kadel & Herbert 图片社；源站引图注：该台功率 25 千瓦，位于海拔约 600 英尺处，两座 500 英尺高的桅杆天线即将让「约翰牛」与「山姆大叔」互相放送娱乐节目。经维基共享资源开放，公有领域。
 
 
   画面主体是电台设施：两座高耸的桅杆天线与机房建筑；图片社的图注把技术参数与拟人化叙事（约翰牛与山姆大叔）写在一起，技术报道因此带着时代的情绪。
@@ -87,6 +86,15 @@ note: '一张 1925 年的新闻照片：英国戴维特里（Daventry）的 5XX 
   看这张照片先找双桅天线与机房——两根杆子撑起的不只是信号，还有跨大西洋媒体竞争的开局；照片里的天线高度，就是那个年代的传播野心。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《British radio station 5XX, 1925 photo by Kadel & Herbert》，作者或署名为Kadel & Herbert，年代著录为1925。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: British radio station 5XX, 1925 photo by Kadel & Herbert (Kadel & Herbert, c. 1925) is a photographic print
+  work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the
+  organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1925，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, British radio station 5XX, 1925 photo by Kadel & Herbert (Kadel & Herbert, 1925) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![British radio station 5XX, 1925 photo by Kadel & Herbert](https://photo20c.chenhua.net/photos/1920s/auto-bfc92e73-384ad4ed.jpg)
@@ -98,3 +106,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 二十年代中期正是英国广播公司（BBC）前身时代，大功率中波台是跨国广播试验的前线；图片社跟拍电台设施，供报刊图文并茂地报道「无线电奇观」，这张照片就是行业报道的配图样本，也是早期跨国广播竞争的图像证据。
 
 看这张照片先找双桅天线与机房——两根杆子撑起的不只是信号，还有跨大西洋媒体竞争的开局；照片里的天线高度，就是那个年代的传播野心。
+
+## English
+
+British radio station 5XX, 1925 photo by Kadel & Herbert (Kadel & Herbert, c. 1925) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, British radio station 5XX, 1925 photo by Kadel & Herbert (Kadel & Herbert, 1925) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

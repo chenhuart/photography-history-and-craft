@@ -72,6 +72,15 @@ note: '一张 2015 年 8 月 13 日傍晚拍摄于挪威卑尔根的黑白街头
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 96075a4638e222b45b33e6a9176488aaa35149b9418f37270511fc2c3b5ce0dc
+description_zh: 本页是一件收录于欧洲图像序列的摄影文献《卑尔根的朋友》，作者或署名为Giuseppe Milo from Lisbon, Portugal，年代著录为2015-08-13 19:35。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 2015 and attributed to Giuseppe Milo from Lisbon, Portugal, Friends - Bergen, Norway - Black
+  and white street photography (21278482230).jpg uses photography to address selected themes imagery in the visual culture
+  of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
+  same region and period.
+why_here_zh: 该条目为欧洲序列补充一件摄影样本，年代著录为2015-08-13 19:35，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Friends - Bergen, Norway - Black and white street photography (21278482230).jpg (Giuseppe
+  Milo from Lisbon, Portugal, 2015) serves as a photography example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 
@@ -86,3 +95,9 @@ image_sha256: 96075a4638e222b45b33e6a9176488aaa35149b9418f37270511fc2c3b5ce0dc
 黑白不是去掉颜色，是重新分配影调：彩色世界里靠色相区分的东西，在黑白里全靠明度分层——雾把远景压成灰、人物压成黑。
 
 看这张照片先找影调分层：雾把远景压成灰、人物压成黑——黑白摄影比的就是灰阶的层次，颜色退场后影调独奏。
+
+## English
+
+Dated around 2015 and attributed to Giuseppe Milo from Lisbon, Portugal, Friends - Bergen, Norway - Black and white street photography (21278482230).jpg uses photography to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, Friends - Bergen, Norway - Black and white street photography (21278482230).jpg (Giuseppe Milo from Lisbon, Portugal, 2015) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

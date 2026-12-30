@@ -39,9 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T10:03:05'
   raw_license: Public domain
   credit: Charles Reutlinger
-  description: Darimon, Alfred, Reutlinger, BNF Gallica | Alfred Darimon (1819 - 1902), homme politique et journaliste
-    français. | Bibliothèque nationale de France | circa 1860 date QS:P,+1860-00-00T00:00:00Z/9,P1480,Q5727902 .
-    31/01/2017 for upload
+  description: Darimon, Alfred, Reutlinger, BNF Gallica | Alfred Darimon (1819 - 1902), homme politique et journaliste français.
+    | Bibliothèque nationale de France | circa 1860 date QS:P,+1860-00-00T00:00:00Z/9,P1480,Q5727902 . 31/01/2017 for upload
   date_original: '1860'
   source_ref: File:Darimon, Alfred, Reutlinger, BNF Gallica.jpg
   file_or_record: File:Darimon, Alfred, Reutlinger, BNF Gallica.jpg
@@ -81,6 +80,14 @@ note: '一张约 1860 年的照片：《阿尔弗雷德·达里蒙》肖像。�
   补充：画面为阿尔弗雷德·达里蒙肖像，照片的服装与姿态构成主体；观看时先找面部刻画，再看服饰细节。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Darimon, Alfred, Reutlinger, BNF Gallica》，作者或署名为Charles Reutlinger，年代著录为1860。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1860 by Charles Reutlinger, Darimon, Alfred, Reutlinger, BNF Gallica belongs to the visual
+  tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within
+  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1860，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Darimon, Alfred, Reutlinger, BNF Gallica (Charles Reutlinger, 1860) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Darimon, Alfred, Reutlinger, BNF Galli](https://photo19c.chenhua.net/photos/1860s/auto-e0d4eca0-b93ab950.jpg)
@@ -91,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这张照片先注意姿势与背景：1860 年代巴黎肖像的惯用程式是四分之三侧身、手扶扶手或文件、深色幕布——程式越标准，越说明摄影已进入公共身份的塑造环节。
 补充：画面为阿尔弗雷德·达里蒙肖像，照片的服装与姿态构成主体；观看时先找面部刻画，再看服饰细节。
+
+## English
+
+Created around 1860 by Charles Reutlinger, Darimon, Alfred, Reutlinger, BNF Gallica belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Darimon, Alfred, Reutlinger, BNF Gallica (Charles Reutlinger, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

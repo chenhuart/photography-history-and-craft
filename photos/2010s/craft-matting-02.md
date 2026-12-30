@@ -71,6 +71,13 @@ note: '一张 2013 年 7 月 11 日夜间拍摄的卡纸装裱照片，作者未
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 8a706a1269a704f1fc154c6b77ec2586ed9dd72c4a9ce8eed6f40e8cebb48711
+description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《摄影师的卡纸装裱》，作者或署名为na，年代著录为2013-07-11 22:31:42。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2013 by na, Lev Matusovsky’s passe-partout (cropped).jpg belongs to the visual tradition of
+  Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2013-07-11 22:31:42，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Lev Matusovsky’s passe-partout (cropped).jpg (na, 2013) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -85,3 +92,9 @@ image_sha256: 8a706a1269a704f1fc154c6b77ec2586ed9dd72c4a9ce8eed6f40e8cebb48711
 看这幅装裱先量窗口：卡纸留多宽、窗口压住画边多少——观看距离与姿态，就藏在这两个尺寸里。
 
 裁切版让画面集中于卡纸与作品的叠层本身——装裱的细节被放大呈现，观看距离与姿态的讨论有了最直接的物证。
+
+## English
+
+Created around 2013 by na, Lev Matusovsky’s passe-partout (cropped).jpg belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, Lev Matusovsky’s passe-partout (cropped).jpg (na, 2013) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

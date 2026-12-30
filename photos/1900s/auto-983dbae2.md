@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T11:32:00'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Photograph of Timothy Dwight (1900) | Photograph of Timothy Dwight from The Courier-Journal on January
-    14, 1900 | https://www.newspapers.com/clip/102956898/yale-university-old-and-new-14-jan/ | 1900-01-14
+  description: Photograph of Timothy Dwight (1900) | Photograph of Timothy Dwight from The Courier-Journal on January 14,
+    1900 | https://www.newspapers.com/clip/102956898/yale-university-old-and-new-14-jan/ | 1900-01-14
   date_original: '1900'
   source_ref: File:Photograph of Timothy Dwight (1900).png
   file_or_record: File:Photograph of Timothy Dwight (1900).png
@@ -82,6 +82,14 @@ note: '一张 1900 年的新闻照片：蒂莫西·德怀特（Timothy Dwight）
   看这张照片先找报纸版式与肖像的制版痕迹，再想 1900 年的新闻摄影——一张肖像从相机到报馆，中间隔着制版与印刷两道工序。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Photograph of Timothy Dwight (1900)》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Photograph of Timothy Dwight (1900) by the attributed maker (c. 1900) is a photographic print work in the
+  regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the
+  main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Photograph of Timothy Dwight (1900) (the attributed maker, 1900) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Photograph of Timothy Dwight (1900)](https://photo20c.chenhua.net/photos/1900s/auto-983dbae2-5ccfeeec.png)
@@ -93,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 报纸剪报的数字化使其成为可检索的新闻史料。需要说明：此件为报纸印刷的网点影像，分辨率与底片印相不同，属新闻摄影的流通形态。公有领域意味着可自由利用。
 
 看这张照片先找报纸版式与肖像的制版痕迹，再想 1900 年的新闻摄影——一张肖像从相机到报馆，中间隔着制版与印刷两道工序。
+
+## English
+
+Photograph of Timothy Dwight (1900) by the attributed maker (c. 1900) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Photograph of Timothy Dwight (1900) (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

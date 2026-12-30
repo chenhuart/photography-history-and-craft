@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 88d757fa177446c0e40d414685314f23154198d13bc44cc08a4bdb4babb48483
 image_processing: long-edge-1600-q82
-note: '一张约 1855 年的照片：题名「通往温泉镇之路，比利牛斯山（正面）」（Road to Eaux-Chaudes, Pyrenees, recto），画面主体是比利牛斯山通往温泉镇的道路。记录署名 Farnham
-  Maxwell Lyte（1828–1906），英国摄影师，现藏克利夫兰艺术博物馆，编号 1995.180.a，CC0 开放；题名中的 recto（正面）提示这可能是一张双面照片或 albumen 卡片的正面，背面或另有记录。
+note: '一张约 1855 年的照片：题名「通往温泉镇之路，比利牛斯山（正面）」（Road to Eaux-Chaudes, Pyrenees, recto），画面主体是比利牛斯山通往温泉镇的道路。记录署名 Farnham Maxwell
+  Lyte（1828–1906），英国摄影师，现藏克利夫兰艺术博物馆，编号 1995.180.a，CC0 开放；题名中的 recto（正面）提示这可能是一张双面照片或 albumen 卡片的正面，背面或另有记录。
 
 
   Lyte 是长期在法国南部活动的英国摄影师，比利牛斯山区的路线与温泉镇疗养地都在其镜头下；1850 年代山地摄影多需徒步携带器材，取景本身即是一种体力叙事。
@@ -74,6 +74,14 @@ note: '一张约 1855 年的照片：题名「通往温泉镇之路，比利牛�
   看这张照片先找路的消失点：道路如何被引向山口与远景——山路的构图永远在「路」与「目的地」之间做文章，recto 与 verso 的对照更是难得的观看游戏。温泉镇在 19 世纪中叶是比利牛斯山麓的疗养地，山路影像因此兼有地理记录与社交风景的双重心境。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Road to Eaux-Chaudes, Pyrenees (recto)》，作者或署名为Farnham Maxwell Lyte，年代著录为c. 1855。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1855 and attributed to Farnham Maxwell Lyte, Road to Eaux-Chaudes, Pyrenees (recto) uses photographic
+  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1855，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Road to Eaux-Chaudes, Pyrenees (recto) (Farnham Maxwell Lyte, 1855) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Road to Eaux-Chaudes, Pyrenees (recto)](https://photo19c.chenhua.net/photos/1850s/cle-eca4adf6-88d757fa.jpg)
@@ -83,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Lyte 是长期在法国南部活动的英国摄影师，比利牛斯山区的路线与温泉镇疗养地都在其镜头下；1850 年代山地摄影多需徒步携带器材，取景本身即是一种体力叙事。
 
 看这张照片先找路的消失点：道路如何被引向山口与远景——山路的构图永远在「路」与「目的地」之间做文章，recto 与 verso 的对照更是难得的观看游戏。温泉镇在 19 世纪中叶是比利牛斯山麓的疗养地，山路影像因此兼有地理记录与社交风景的双重心境。
+
+## English
+
+Dated around 1855 and attributed to Farnham Maxwell Lyte, Road to Eaux-Chaudes, Pyrenees (recto) uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Road to Eaux-Chaudes, Pyrenees (recto) (Farnham Maxwell Lyte, 1855) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

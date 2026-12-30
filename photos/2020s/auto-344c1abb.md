@@ -39,12 +39,11 @@ license_snapshot:
   fetched_at: '2026-11-09T11:28:54'
   raw_license: Public domain
   credit: Bill Ingalls
-  description: James Webb Space Telescope Second Primary Mirror Deployment (NHQ202201080010) | NASA James Webb Space
-    Telescope Ground Systems Engineer Carl Reis at NASA’s James Webb Space Telescope Mission Operations Center at
-    the Space Telescope Science Institute in Baltimore monitors the progress as the observatory’s second primary
-    mirror wing rotates into position, Saturday, Jan. 8, 2022. Webb, an infrared telescope with a 21.3-foot (6.5-meter)
-    primary mirror, was folded up for launch and underwent an unprecedented deployment process to unfold in space.
-    As NASA's next flagship observatory, Webb will study
+  description: James Webb Space Telescope Second Primary Mirror Deployment (NHQ202201080010) | NASA James Webb Space Telescope
+    Ground Systems Engineer Carl Reis at NASA’s James Webb Space Telescope Mission Operations Center at the Space Telescope
+    Science Institute in Baltimore monitors the progress as the observatory’s second primary mirror wing rotates into position,
+    Saturday, Jan. 8, 2022. Webb, an infrared telescope with a 21.3-foot (6.5-meter) primary mirror, was folded up for launch
+    and underwent an unprecedented deployment process to unfold in space. As NASA's next flagship observatory, Webb will study
   date_original: '2022'
   source_ref: File:James Webb Space Telescope Second Primary Mirror Deployment (NHQ202201080010).jpg
   file_or_record: File:James Webb Space Telescope Second Primary Mirror Deployment (NHQ202201080010).jpg
@@ -85,6 +84,16 @@ note: '一帧 2022 年 1 月的影像：韦布空间望远镜第二主镜翼展�
   看这帧影像先找监控屏：一块屏幕连着 150 万公里外的一面镜子——工程的「手感」，是数据给的；手感，是工程师的「第六感」，数据是它的介质。手感是工程师的第六感，数据是它的介质与证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《James Webb Space Telescope Second Primary Mirror Deployment (NHQ202201080010)》，作者或署名为Bill
+  Ingalls，年代著录为2022。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2022 by Bill Ingalls, James Webb Space Telescope Second Primary Mirror Deployment (NHQ202201080010)
+  belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected
+  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
+  cataloguing and rights.'
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2022，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, James Webb Space Telescope Second Primary Mirror Deployment (NHQ202201080010)
+  (Bill Ingalls, 2022) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![James Webb Space Telescope Second Prim](https://photo21c.chenhua.net/photos/2020s/auto-344c1abb-c0272527.jpg)
@@ -94,3 +103,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 机构摄影的名单价值在这里体现：工程师的名字被记录在影像档案里——部署链条上每个岗位的人，都以这种方式「在场」；在场，是档案对个人的承认。韦布的主镜翼展开由地面工程师远程监控，他们是望远镜在地球上的「手」：屏幕上的遥测数据，就是镜翼的位置反馈；反馈的快慢，决定控制的精度。
 
 看这帧影像先找监控屏：一块屏幕连着 150 万公里外的一面镜子——工程的「手感」，是数据给的；手感，是工程师的「第六感」，数据是它的介质。手感是工程师的第六感，数据是它的介质与证据。
+
+## English
+
+Created around 2022 by Bill Ingalls, James Webb Space Telescope Second Primary Mirror Deployment (NHQ202201080010) belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, James Webb Space Telescope Second Primary Mirror Deployment (NHQ202201080010) (Bill Ingalls, 2022) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -75,6 +75,13 @@ note: '一张约 1880 年代的照片：题名「帕特农神庙景观」（View
   看这张照片先找柱列的残损与脚手架：19 世纪的帕特农尚未经过 20 世纪的大规模修复，断柱与墙体缺口是它「废墟浪漫」的核心；再看天空与山丘的留白—— Braun 的构图总带着风景画的呼吸。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《View of the Parthenon》，作者或署名为Adolphe Braun & Co，年代著录为c. 1880s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: View of the Parthenon (Adolphe Braun & Co, c. 1880) is a photographic print work from Europe, placed within
+  regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling
+  of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为c. 1880s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, View of the Parthenon (Adolphe Braun & Co, 1880) serves as a photographic print example
+  of landscape imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![View of the Parthenon](https://photo19c.chenhua.net/photos/1880s/cle-fa8c5952-2bd4571a.jpg)
@@ -84,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Braun 是 19 世纪下半叶法国最大的摄影出版企业：阿尔卑斯山、希腊、埃及与近东的遗迹都被它拍成 albumen 印相，成册贩卖给「大旅行」（Grand Tour）的欧洲游客与学者。帕特农神庙是这条产业链上最经久不衰的主角——它既是古典文明的圣殿，也是奥斯曼统治下雅典的废墟，1687 年威尼斯炮火曾炸毁其中部，19 世纪的影像记录的是它作为「残迹」的浪漫形态。 Braun 的照片多以湿版底片印成 albumen 相，影调细腻，专供相册与画框。
 
 看这张照片先找柱列的残损与脚手架：19 世纪的帕特农尚未经过 20 世纪的大规模修复，断柱与墙体缺口是它「废墟浪漫」的核心；再看天空与山丘的留白—— Braun 的构图总带着风景画的呼吸。
+
+## English
+
+View of the Parthenon (Adolphe Braun & Co, c. 1880) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, View of the Parthenon (Adolphe Braun & Co, 1880) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

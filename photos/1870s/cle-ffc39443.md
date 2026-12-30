@@ -80,6 +80,13 @@ note: '一张约 1870 年代的摄影影像，题名《Portrait of a Naval Offic
   看这张照片先看军服的剪裁、肩章与佩剑的位置，再看背景与坐姿——华人影楼镜头下的西方军官，服饰细节就是跨文化身份的注脚。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Portrait of a Naval Officer》，作者或署名为Lai Fong，年代著录为1870s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Portrait of a Naval Officer (Lai Fong, c. 1870) is a photographic print work from transregional contexts,
+  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
+  picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1870s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Portrait of a Naval Officer (Lai Fong, 1870) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Portrait of a Naval Officer](https://photo19c.chenhua.net/photos/1870s/cle-ffc39443-3b5ba95b.jpg)
@@ -93,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这张照片因此记录了中西交汇处的一次影像合作。
 
 看这张照片先看军服的剪裁、肩章与佩剑的位置，再看背景与坐姿——华人影楼镜头下的西方军官，服饰细节就是跨文化身份的注脚。
+
+## English
+
+Portrait of a Naval Officer (Lai Fong, c. 1870) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Portrait of a Naval Officer (Lai Fong, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

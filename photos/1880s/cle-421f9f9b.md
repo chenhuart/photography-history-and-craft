@@ -68,10 +68,16 @@ note: '一张 1886 年的纪实照片「Maharaja of Rewa and Classmates」：雷
   2016.266.19），CC0 开放。
 
 
-  19 世纪末的印度王公阶层流行接受西式教育，雷瓦王公亦有留学与西式学校的经历；「王公与同窗」的合影因此是那个年代王公现代化的视觉记录——与传统朝臣合影构成两个侧面，一个面向过去，一个面向未来。1886 年 Deen Dayal
-  为雷瓦宫廷的成组拍摄里，这帧与同学合影同册并存。看这张照片先比较王公与同学的服装：西式教育与本土王权身份同框，衣装的差异就是两条时间线的并置；再看队列中谁的位置被让了出来——同学之间的平等与王权的等级并存。衣装的差异就是两条时间线的并置——王权的等级与同学间的平等同框共存。'
+  19 世纪末的印度王公阶层流行接受西式教育，雷瓦王公亦有留学与西式学校的经历；「王公与同窗」的合影因此是那个年代王公现代化的视觉记录——与传统朝臣合影构成两个侧面，一个面向过去，一个面向未来。1886 年 Deen Dayal 为雷瓦宫廷的成组拍摄里，这帧与同学合影同册并存。看这张照片先比较王公与同学的服装：西式教育与本土王权身份同框，衣装的差异就是两条时间线的并置；再看队列中谁的位置被让了出来——同学之间的平等与王权的等级并存。衣装的差异就是两条时间线的并置——王权的等级与同学间的平等同框共存。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Maharaja of Rewa and Classmates》，作者或署名为Raja Deen Dayal，年代著录为1886。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1886 by Raja Deen Dayal, Maharaja of Rewa and Classmates belongs to the visual tradition of
+  transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1886，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Maharaja of Rewa and Classmates (Raja Deen Dayal, 1886) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Maharaja of Rewa and Classmates](https://photo19c.chenhua.net/photos/1880s/cle-421f9f9b-3955aa69.jpg)
@@ -79,3 +85,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张 1886 年的纪实照片「Maharaja of Rewa and Classmates」：雷瓦（Rewa）土邦王公与同学（同窗）的合影。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2016.266.19），CC0 开放。
 
 19 世纪末的印度王公阶层流行接受西式教育，雷瓦王公亦有留学与西式学校的经历；「王公与同窗」的合影因此是那个年代王公现代化的视觉记录——与传统朝臣合影构成两个侧面，一个面向过去，一个面向未来。1886 年 Deen Dayal 为雷瓦宫廷的成组拍摄里，这帧与同学合影同册并存。看这张照片先比较王公与同学的服装：西式教育与本土王权身份同框，衣装的差异就是两条时间线的并置；再看队列中谁的位置被让了出来——同学之间的平等与王权的等级并存。衣装的差异就是两条时间线的并置——王权的等级与同学间的平等同框共存。
+
+## English
+
+Created around 1886 by Raja Deen Dayal, Maharaja of Rewa and Classmates belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Maharaja of Rewa and Classmates (Raja Deen Dayal, 1886) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

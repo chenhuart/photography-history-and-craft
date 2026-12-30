@@ -66,6 +66,15 @@ note: '一张 2017 年 4 月 26 日由 Alexander Andrews 拍摄的摄影师背�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 9bbf54573c25a804ec1b52bcb964359ceca6ed5b928523c43961dcb138d3effd
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《摄影师背包》，作者或署名为Alexander Andrews alex_andrews，年代著录为2017-04-26。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2017 by Alexander Andrews alex_andrews, The Photographers Backpack (Unsplash).jpg belongs
+  to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes
+  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
+  and rights.'
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2017-04-26，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, The Photographers Backpack (Unsplash).jpg (Alexander Andrews alex_andrews,
+  2017) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 
@@ -74,3 +83,9 @@ image_sha256: 9bbf54573c25a804ec1b52bcb964359ceca6ed5b928523c43961dcb138d3effd
 一张 2017 年 4 月 26 日由 Alexander Andrews 拍摄的摄影师背包照片：记录来自 Unsplash，来源维基共享资源，CC0。画面呈现一只装满器材的摄影背包——双机双镜加灯加电脑的家：背负系统的重心与取放顺序，决定一天拍摄的手感；包不只是容器，是「移动的暗房入口」：器材的取放顺序决定了你抓拍时会不会错过那半秒。摄影包的背负系统决定一天拍摄的手感：重心贴背、取放顺手、隔层缓冲，双机双镜加灯加电脑的重量全压在肩带上，好的分配让重量落在胯而不是肩——肩带是装饰，腰带才是承重结构。内胆包是包中之包，把机身与镜头分隔缓冲，大包里的秩序靠它维持。
 
 这只包先想背负：肩带、腰带与重心的分配——重量落在哪里决定一天的体力；再看隔层——器材的秩序就是取放的效率。 手感是练出来的。
+
+## English
+
+Created around 2017 by Alexander Andrews alex_andrews, The Photographers Backpack (Unsplash).jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, The Photographers Backpack (Unsplash).jpg (Alexander Andrews alex_andrews, 2017) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

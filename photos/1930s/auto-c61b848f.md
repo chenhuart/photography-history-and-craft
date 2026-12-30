@@ -37,9 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T09:57:45'
   raw_license: Public domain
   credit: Unknown author Unknown author or not provided
-  description: 'Photograph of Quinaielt Indian Johnnie Saux | Scope and content: Original caption: Johnnie Saux,
-    a Quinaielt, holding a dog salmon, Taholah, Washington. | U.S. National Archives and Records Administration
-    | 1936 date QS:P571,+1936-00-00T00:00:00Z/9'
+  description: 'Photograph of Quinaielt Indian Johnnie Saux | Scope and content: Original caption: Johnnie Saux, a Quinaielt,
+    holding a dog salmon, Taholah, Washington. | U.S. National Archives and Records Administration | 1936 date QS:P571,+1936-00-00T00:00:00Z/9'
   date_original: '1936'
   source_ref: File:Photograph of Quinaielt Indian Johnnie Saux, 1936 - NARA - 519172.jpg
   file_or_record: File:Photograph of Quinaielt Indian Johnnie Saux, 1936 - NARA - 519172.jpg
@@ -74,8 +73,7 @@ note: '一张 1936 年的纪实照片：Quinaielt 原住民 Johnnie Saux 手持�
   Saux, a Quinaielt, holding a dog salmon, Taholah, Washington。记录未详署名，经维基共享资源开放，公有领域。
 
 
-  画面以人物与鱼构成主体：Johnnie Saux 手持狗鲑的形象；照片出自美国原住民事务相关档案（与 George LaVatta 档案同体系），记录了太平洋西北海岸原住民的渔业生活——狗鲑（ryindicynchus
-  keta）是当地重要渔获。
+  画面以人物与鱼构成主体：Johnnie Saux 手持狗鲑的形象；照片出自美国原住民事务相关档案（与 George LaVatta 档案同体系），记录了太平洋西北海岸原住民的渔业生活——狗鲑（ryindicynchus keta）是当地重要渔获。
 
 
   1936 年华盛顿州 Taholah 是 Quinaielt（Quinault）原住民聚居地；这批照片出自联邦机构的档案体系，记录了原住民社群的经济生活；档案的命名方式（以个人姓名记录）在今天是伦理讨论的对象，观看时需意识到其语境。
@@ -84,6 +82,13 @@ note: '一张 1936 年的纪实照片：Quinaielt 原住民 Johnnie Saux 手持�
   看这张照片先找人物与鱼的关系——渔获的尺度与姿态；一张照片里的原住民，是联邦档案视线下的他者，也是自己生活的主人。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Photograph of Quinaielt Indian Johnnie》，作者或署名为作者不详（源站未著录），年代著录为1936。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1936 by the attributed maker, Photograph of Quinaielt Indian Johnnie belongs to the visual
+  tradition of South Asia and is rendered in photographic print. It can be read as a selected themes image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1936，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Photograph of Quinaielt Indian Johnnie (the attributed maker, 1936) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Photograph of Quinaielt Indian Johnnie](https://photo20c.chenhua.net/photos/1930s/auto-c61b848f-ba8247fb.jpg)
@@ -95,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1936 年华盛顿州 Taholah 是 Quinaielt（Quinault）原住民聚居地；这批照片出自联邦机构的档案体系，记录了原住民社群的经济生活；档案的命名方式（以个人姓名记录）在今天是伦理讨论的对象，观看时需意识到其语境。
 
 看这张照片先找人物与鱼的关系——渔获的尺度与姿态；一张照片里的原住民，是联邦档案视线下的他者，也是自己生活的主人。
+
+## English
+
+Created around 1936 by the attributed maker, Photograph of Quinaielt Indian Johnnie belongs to the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the South Asia sequence, Photograph of Quinaielt Indian Johnnie (the attributed maker, 1936) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

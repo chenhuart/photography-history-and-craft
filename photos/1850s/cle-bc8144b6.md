@@ -74,6 +74,14 @@ note: '一张 1858 年的照片：题名「萨卡拉金字塔，自东北方向�
   看这张照片先找沙丘与塔尖的斜线：构图里有多少「地理」，多少「浪漫」——Frith 的作品两边都要，这正是维多利亚埃及学的表情。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《The Pyramids of Saqqara, from the Northeast》，作者或署名为Francis Frith，年代著录为1858。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1858 by Francis Frith, The Pyramids of Saqqara, from the Northeast belongs to the visual tradition
+  of West Asia and North Africa and is rendered in photographic print. It can be read as a selected themes image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1858，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the West Asia and North Africa sequence, The Pyramids of Saqqara, from the Northeast (Francis Frith, 1858)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![The Pyramids of Saqqara, from the Northeast](https://photo19c.chenhua.net/photos/1850s/cle-bc8144b6-3615a5cd.jpg)
@@ -83,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 萨卡拉是古王国时期的金字塔墓地群——阶梯金字塔（左塞尔金字塔）所在地，开罗以北约三十公里。1850 年代尼罗河旅行已成欧洲上流的固定路线，Frith 与博恩、比顿等同行竞逐埃及影像市场：金字塔既是考古现场也是终极「景点」。他的镜头语言偏全景与测绘感——沙漠、金字塔、棕榈的几何构成「永恒」的视觉修辞。湿版户外曝光以分钟计，金字塔的静止恰好配合了摄影师的耐心。
 
 看这张照片先找沙丘与塔尖的斜线：构图里有多少「地理」，多少「浪漫」——Frith 的作品两边都要，这正是维多利亚埃及学的表情。
+
+## English
+
+Created around 1858 by Francis Frith, The Pyramids of Saqqara, from the Northeast belongs to the visual tradition of West Asia and North Africa and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the West Asia and North Africa sequence, The Pyramids of Saqqara, from the Northeast (Francis Frith, 1858) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

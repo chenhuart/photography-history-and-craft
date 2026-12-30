@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-16T20:21:45'
   raw_license: Public domain
   credit: U.S. National Archives and Records Administration
-  description: 'Scope and content: Photograph from Volume Two of a series of photo albums documenting the construction
-    of Hoover Dam, Boulder City, Nevada.'
+  description: 'Scope and content: Photograph from Volume Two of a series of photo albums documenting the construction of
+    Hoover Dam, Boulder City, Nevada.'
   date_original: 6 June 1933 date QS:P571,+1933-06-06T00:00:00Z/11
   source_ref: File:First 8-cubic yard batch of concrete being placed in Boulder Dam - NARA - 293883.jpg
   file_or_record: File:First 8-cubic yard batch of concrete being placed in Boulder Dam - NARA - 293883.jpg
@@ -69,8 +69,7 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 2f9d3b9a29e8d9c2f177e7ea40ce18bd93f75b873aa34a68df4f44401f773d44
 image_processing: long-edge-1600-q82
-note: '一张 1933 年的纪实照片：胡佛水坝（当时称 Boulder Dam）浇筑的第一批八立方码混凝土。影像出自美国国家档案馆（编号 NARA 293883），属记录水坝建设相册系列的第二卷，地点为内华达州 Boulder
-  City。记录未详署名，经维基共享资源开放，公有领域。
+note: '一张 1933 年的纪实照片：胡佛水坝（当时称 Boulder Dam）浇筑的第一批八立方码混凝土。影像出自美国国家档案馆（编号 NARA 293883），属记录水坝建设相册系列的第二卷，地点为内华达州 Boulder City。记录未详署名，经维基共享资源开放，公有领域。
 
 
   画面记录浇筑瞬间：混凝土设备与工地构成场景；「第一批八立方码」的题名说明照片的纪念性质——工程里程碑的仪式性记录，是大型公共工程的档案惯例。
@@ -82,6 +81,15 @@ note: '一张 1933 年的纪实照片：胡佛水坝（当时称 Boulder Dam）�
   看这张照片先找浇筑设备与首批混凝土的位置——一张里程碑照片的记录方式；第一批混凝土，是那个年代国家能力的物证。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《First 8-cubic yard batch of concrete being placed in Boulder Dam - NARA - 293883》，作者或署名为作者不详（源站未著录），年代著录为1933。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: First 8-cubic yard batch of concrete being placed in Boulder Dam - NARA - 293883 (the attributed maker, c.
+  1933) is a photographic print work from North America, placed within regional visual tradition and centred on the theme
+  of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source
+  page for title, medium and collection details.
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1933，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, First 8-cubic yard batch of concrete being placed in Boulder Dam - NARA - 293883
+  (the attributed maker, 1933) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![First 8-cubic yard batch of concrete being placed in Boulder Dam - NARA - 293883](https://photo20c.chenhua.net/photos/1930s/auto-2aca5425-2f9d3b9a.jpg)
@@ -93,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1933 年胡佛水坝开工，是大萧条时期最大的公共工程之一；国家档案馆的相册体系系统记录施工全程，这批照片既是工程档案也是新政（New Deal）视觉史——以工代赈的规模，在混凝土立方数里可见。
 
 看这张照片先找浇筑设备与首批混凝土的位置——一张里程碑照片的记录方式；第一批混凝土，是那个年代国家能力的物证。
+
+## English
+
+First 8-cubic yard batch of concrete being placed in Boulder Dam - NARA - 293883 (the attributed maker, c. 1933) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the North America sequence, First 8-cubic yard batch of concrete being placed in Boulder Dam - NARA - 293883 (the attributed maker, 1933) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

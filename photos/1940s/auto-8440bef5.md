@@ -37,9 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T09:56:28'
   raw_license: Public domain
   credit: Conrad Poirier
-  description: News. V.E. Day | The crowd celebrates the Victory Day in Europe on St. Catherine Street in Montreal.
-    This popular event highlights the German capitulation and the imminent end of the Second World War in Europe.
-    | .mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-progressive,#6485d1);background-color:var(--background-color-neutral-subtle,#fbfcff);color:var(--color-base,#202122);box-sizing:border-box;border-inline-start-width:8px}.mw-parser-output
+  description: News. V.E. Day | The crowd celebrates the Victory Day in Europe on St. Catherine Street in Montreal. This popular
+    event highlights the German capitulation and the imminent end of the Second World War in Europe. | .mw-parser-output .messagebox{margin:4px
+    0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-progressive,#6485d1);background-color:var(--background-color-neutral-subtle,#fbfcff);color:var(--color-base,#202122);box-sizing:border-box;border-inline-start-width:8px}.mw-parser-output
     .messagebox.mbox-small{font-size:88%;line-height:1.25em}.mw-parser-output .mbox-warni
   date_original: '1945'
   source_ref: File:News. V.E. Day BAnQ P48S1P12271.jpg
@@ -82,6 +82,13 @@ note: '一张 1945 年的纪实照片：魁北克省蒙特利尔的圣凯瑟琳�
   看这张照片先看夜色与灯火：街上的庆祝如何布置、建筑的照明状态——一场庆典，就是城市情绪的直播——灯火管制结束后的夜晚，灯光本身就是庆典的一部分。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《News. V.E. Day BAnQ P48S1P12271》，作者或署名为Conrad Poirier，年代著录为1945。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1945 by Conrad Poirier, News. V.E. Day BAnQ P48S1P12271 belongs to the visual tradition of
+  transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1945，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, News. V.E. Day BAnQ P48S1P12271 (Conrad Poirier, 1945) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![News. V.E. Day BAnQ P48S1P12271](https://photo20c.chenhua.net/photos/1940s/auto-8440bef5-cfde394a.jpg)
@@ -91,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1945 年 5 月 8 日德国签署投降书，盟军与加拿大城市的街道上立即涌出庆祝人群；蒙特利尔的圣凯瑟琳街是城市商业主轴，战时灯火管制下的街道在胜利日之夜重新亮起来。这类照片多为报社摄影记者拍摄，记录的是加拿大参与欧洲战场的社会回响——北美城市里的胜利日，与欧洲同刻。
 
 看这张照片先看夜色与灯火：街上的庆祝如何布置、建筑的照明状态——一场庆典，就是城市情绪的直播——灯火管制结束后的夜晚，灯光本身就是庆典的一部分。
+
+## English
+
+Created around 1945 by Conrad Poirier, News. V.E. Day BAnQ P48S1P12271 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, News. V.E. Day BAnQ P48S1P12271 (Conrad Poirier, 1945) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

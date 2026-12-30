@@ -36,14 +36,13 @@ classification: heuristic（按检索词与题名推断，可校正）；provena
 license_snapshot:
   fetched_at: '2026-11-08T22:16:23'
   raw_license: Public domain
-  credit: NASA/JPL-Caltech/Malin Space Science Systems Derivative work including grading, distortion correction,
-    minor local adjus
-  description: PIA16239 High-Resolution Self-Portrait by Curiosity Rover Arm Camera | On Sol 84 (Oct. 31, 2012),
-    NASA 's Curiosity rover used the Mars Hand Lens Imager (MAHLI) to capture this set of 55 high-resolution images,
-    which were stitched together to create this full-color self-portrait. The mosaic shows the rover at "Rocknest,"
-    the spot in Gale Crater where the mission's first scoop sampling took place. Four scoop scars can be seen in
-    the regolith in front of the rover. The base of Gale Crater's 3-mile-high (5-kilometer) sedimentary mountain,
-    Mount Sharp, rises on the right side of the frame. Mountai
+  credit: NASA/JPL-Caltech/Malin Space Science Systems Derivative work including grading, distortion correction, minor local
+    adjus
+  description: PIA16239 High-Resolution Self-Portrait by Curiosity Rover Arm Camera | On Sol 84 (Oct. 31, 2012), NASA 's Curiosity
+    rover used the Mars Hand Lens Imager (MAHLI) to capture this set of 55 high-resolution images, which were stitched together
+    to create this full-color self-portrait. The mosaic shows the rover at "Rocknest," the spot in Gale Crater where the mission's
+    first scoop sampling took place. Four scoop scars can be seen in the regolith in front of the rover. The base of Gale
+    Crater's 3-mile-high (5-kilometer) sedimentary mountain, Mount Sharp, rises on the right side of the frame. Mountai
   date_original: '2012'
   source_ref: File:PIA16239 High-Resolution Self-Portrait by Curiosity Rover Arm Camera.jpg
   file_or_record: File:PIA16239 High-Resolution Self-Portrait by Curiosity Rover Arm Camera.jpg
@@ -84,6 +83,13 @@ note: '一帧 2012 年 10 月的影像：好奇号火星车以火星手持透镜
   看这帧自拍先找机械臂与刷子的位置：一把刷子、一个铲子、一台相机——好奇号的「手」就是它的工具箱。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《PIA16239 High-Resolution Self-Portrait》，作者或署名为NASA，年代著录为2012。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'PIA16239 High-Resolution Self-Portrait by NASA (c. 2012) is a photographic print work in the regional visual
+  tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is
+  framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2012，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, PIA16239 High-Resolution Self-Portrait (NASA, 2012) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![PIA16239 High-Resolution Self-Portrait](https://photo21c.chenhua.net/photos/2010s/auto-e237a73d-b9fc1eab.jpg)
@@ -95,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Rocknest 采样是好奇号任务的首次土壤取样，自拍中的机械臂铲斗与刷子正是取样工具——这帧照片记录的不只是「到了哪里」，还有「带了什么工具」。
 
 看这帧自拍先找机械臂与刷子的位置：一把刷子、一个铲子、一台相机——好奇号的「手」就是它的工具箱。
+
+## English
+
+PIA16239 High-Resolution Self-Portrait by NASA (c. 2012) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, PIA16239 High-Resolution Self-Portrait (NASA, 2012) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

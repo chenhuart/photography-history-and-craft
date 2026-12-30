@@ -68,13 +68,21 @@ note: '一张约 1850 年的照片，源站题名「Medallion Portrait of a Woma
   Southworth & Hawes 是 1840–50 年代波士顿最知名的摄影工作室，现藏克利夫兰艺术博物馆（编号 2002.30），CC0 开放。
 
 
-  徽章式（medallion）肖像是 19 世纪中叶的流行形制：圆形或椭圆形构图，人物如浮雕般从暗背景中浮现——这种形制借用了素描与微型画的视觉传统。Southworth & Hawes 的银版肖像以修饰精细著称，常在铜版上手工补饰；约
-  1850 年的美国肖像正从银版向火棉胶湿版过渡。照片为纪实照片类别，具体印相工艺源站未著录。
+  徽章式（medallion）肖像是 19 世纪中叶的流行形制：圆形或椭圆形构图，人物如浮雕般从暗背景中浮现——这种形制借用了素描与微型画的视觉传统。Southworth & Hawes 的银版肖像以修饰精细著称，常在铜版上手工补饰；约 1850
+  年的美国肖像正从银版向火棉胶湿版过渡。照片为纪实照片类别，具体印相工艺源站未著录。
 
 
   看这张照片先找圆形边缘与暗背景的处理：一枚「照片徽章」在 1850 年的客厅里被挂在墙上——照片不只是影像，也是装饰；圆形的温柔，正是这个形制存在的全部理由——一枚照片徽章，是 1850 年客厅里最体面的装饰。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Medallion Portrait of a Woman》，作者或署名为Albert Sands Southworth，年代著录为c. 1850。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1850 and attributed to Albert Sands Southworth, Medallion Portrait of a Woman uses photographic
+  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1850，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Medallion Portrait of a Woman (Albert Sands Southworth, 1850) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Medallion Portrait of a Woman](https://photo19c.chenhua.net/photos/1850s/cle-2ce68c61-3fd15dde.jpg)
@@ -84,3 +92,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 徽章式（medallion）肖像是 19 世纪中叶的流行形制：圆形或椭圆形构图，人物如浮雕般从暗背景中浮现——这种形制借用了素描与微型画的视觉传统。Southworth & Hawes 的银版肖像以修饰精细著称，常在铜版上手工补饰；约 1850 年的美国肖像正从银版向火棉胶湿版过渡。照片为纪实照片类别，具体印相工艺源站未著录。
 
 看这张照片先找圆形边缘与暗背景的处理：一枚「照片徽章」在 1850 年的客厅里被挂在墙上——照片不只是影像，也是装饰；圆形的温柔，正是这个形制存在的全部理由——一枚照片徽章，是 1850 年客厅里最体面的装饰。
+
+## English
+
+Dated around 1850 and attributed to Albert Sands Southworth, Medallion Portrait of a Woman uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Medallion Portrait of a Woman (Albert Sands Southworth, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

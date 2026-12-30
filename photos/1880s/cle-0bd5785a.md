@@ -64,13 +64,23 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 9df883385e382f838fe327f44aec623070288cdce55ca2c0b47175a4dcbea4b1
 image_processing: long-edge-1600-q82
-note: '一张约 1882 至 1887 年间的多帧拼页相片：一纸两面各载多帧——正面上下分别为奥尔迪姆上校（Col. F. G. Oldham）与西姆拉的诺韦尔先生（Mr. Nowell）肖像。记录署名 Raja Deen
-  Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.19），CC0 开放。
+note: '一张约 1882 至 1887 年间的多帧拼页相片：一纸两面各载多帧——正面上下分别为奥尔迪姆上校（Col. F. G. Oldham）与西姆拉的诺韦尔先生（Mr. Nowell）肖像。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号
+  2023.121.19），CC0 开放。
 
 
   1880 年代西姆拉是英属印度官员的夏季度假地，摄影师为过往军官与文官拍摄单帧肖像，是工作室的主要业务之一；把多张肖像拼在一页纸上出售，既方便携带又压低单价，是那个年代影像商品化的直接证据——一张相纸卖出多份肖像。看这张照片先比较上下两帧的姿态与背景：都是正面端坐的正式肖像，但布景与服装的差异，透露出度假地与驻地的分别；同一页上的两个名字，也提示顾客可能互不相识——拼页是生产方式，不是社交关系。一纸两帧的拼页，把两位顾客的肖像钉在同一张纸上——商品时代影像的第一次批量流通。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Col. F. G. Oldham (recto, top); Mr. Nowell, Shimla (recto, bottom)》，作者或署名为Raja Deen
+  Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Col. F. G. Oldham (recto, top); Mr. Nowell, Shimla (recto, bottom) (Raja Deen Dayal, c. 1882) is a photographic
+  print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Col. F. G. Oldham (recto, top); Mr. Nowell, Shimla (recto, bottom) (Raja Deen Dayal,
+  1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Col. F. G. Oldham (recto, top); Mr. Nowell, Shimla (recto, bottom)](https://photo19c.chenhua.net/photos/1880s/cle-0bd5785a-9df88338.jpg)
@@ -78,3 +88,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张约 1882 至 1887 年间的多帧拼页相片：一纸两面各载多帧——正面上下分别为奥尔迪姆上校（Col. F. G. Oldham）与西姆拉的诺韦尔先生（Mr. Nowell）肖像。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.19），CC0 开放。
 
 1880 年代西姆拉是英属印度官员的夏季度假地，摄影师为过往军官与文官拍摄单帧肖像，是工作室的主要业务之一；把多张肖像拼在一页纸上出售，既方便携带又压低单价，是那个年代影像商品化的直接证据——一张相纸卖出多份肖像。看这张照片先比较上下两帧的姿态与背景：都是正面端坐的正式肖像，但布景与服装的差异，透露出度假地与驻地的分别；同一页上的两个名字，也提示顾客可能互不相识——拼页是生产方式，不是社交关系。一纸两帧的拼页，把两位顾客的肖像钉在同一张纸上——商品时代影像的第一次批量流通。
+
+## English
+
+Col. F. G. Oldham (recto, top); Mr. Nowell, Shimla (recto, bottom) (Raja Deen Dayal, c. 1882) is a photographic print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the South Asia sequence, Col. F. G. Oldham (recto, top); Mr. Nowell, Shimla (recto, bottom) (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

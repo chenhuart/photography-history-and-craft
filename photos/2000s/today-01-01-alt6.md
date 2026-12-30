@@ -37,13 +37,13 @@ note: '与「亞當航空574號班機空難」相关的历史影像。来源：W
   这是 2007 年 1 月 1 日「亚当航空 574 号班机空难」主题的直接相关影像：从文件名推断，它是一张题作「亚当航空 574 号班机残骸分布」的图——记录搜救行动中发现的飞机残骸位置。记录署名 ItalianAirForce，来源维基共享资源，CC
   BY-SA 4.0 授权。
 
-  2007 年 1 月 1 日中午，一架波音 737-400 从印尼泗水起飞飞往万鸦老，途中失去联络，机上载有 102 人；搜救行动随后在相关海域展开，寻找失联的航班。图像与主题的关系最直接：残骸分布图是空难调查的核心材料——主题锚
-  2007-01-01 记录这场空难，图像则是事故后果的直接记录，作为空难主题的当事影像呈现。
+  2007 年 1 月 1 日中午，一架波音 737-400 从印尼泗水起飞飞往万鸦老，途中失去联络，机上载有 102 人；搜救行动随后在相关海域展开，寻找失联的航班。图像与主题的关系最直接：残骸分布图是空难调查的核心材料——主题锚 2007-01-01
+  记录这场空难，图像则是事故后果的直接记录，作为空难主题的当事影像呈现。
 
   看这张图先找残骸点的分布：残骸散落的水域就是事故位置的线索——搜救与调查的每一步，都从这样的图上开始；找到残骸，才谈得上找到原因。残骸的排列方式，往往比任何叙述都更接近事实。
 
-  这是 2007 年 1 月 1 日「亞當航空574號班機空難」主题的相关历史影像。图像本身并非飞机照片，而是一张残骸分布图：从文件名推断，它拍的是亚当日班机残骸的部署图（Disposizione Detriti Volo
-  Adam Air 574）——空难调查用的残骸分布示意。记录署名 ItalianAirForce，来源维基共享资源，CC BY-SA 4.0 开放。
+  这是 2007 年 1 月 1 日「亞當航空574號班機空難」主题的相关历史影像。图像本身并非飞机照片，而是一张残骸分布图：从文件名推断，它拍的是亚当日班机残骸的部署图（Disposizione Detriti Volo Adam Air
+  574）——空难调查用的残骸分布示意。记录署名 ItalianAirForce，来源维基共享资源，CC BY-SA 4.0 开放。
 
   574 号班机 2007 年 1 月 1 日失联坠毁，残骸在爪哇海被发现；残骸分布图是空难调查的核心材料：每一块残骸的位置帮助调查者重建事故过程。图像与主题的关系在「同一空难的调查」：主题锚记录 2007-01-01 的空难主题，图像是残骸分布的示意图——事件与调查证据的连接。
 
@@ -55,6 +55,13 @@ event_group_topic: 亞當航空574號班機空難
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: 314320765e518c567a17f8dec89390e08c85a252568520691ade7a877150159f
+description_zh: 本页是一件收录于世界图像序列的摄影文献《亞當航空574號班機空難 · 影像 6》，作者或署名为ItalianAirForce，年代著录为2007-01-01。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: '亞當航空574號班機空難 · 影像 6 by ItalianAirForce (c. 2007) is a photography work in the regional visual tradition tradition
+  of the world. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are
+  organised, and how the source record documents the object.'
+why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为2007-01-01，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the the world sequence, 亞當航空574號班機空難 · 影像 6 (ItalianAirForce, 2007) serves as a photography example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 与「亞當航空574號班機空難」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -70,3 +77,9 @@ image_sha256: 314320765e518c567a17f8dec89390e08c85a252568520691ade7a877150159f
 574 号班机 2007 年 1 月 1 日失联坠毁，残骸在爪哇海被发现；残骸分布图是空难调查的核心材料：每一块残骸的位置帮助调查者重建事故过程。图像与主题的关系在「同一空难的调查」：主题锚记录 2007-01-01 的空难主题，图像是残骸分布的示意图——事件与调查证据的连接。
 
 看这张图先找残骸分布点：海上残骸的位置标记；再想调查逻辑：残骸的落点与漂移决定搜索范围。
+
+## English
+
+亞當航空574號班機空難 · 影像 6 by ItalianAirForce (c. 2007) is a photography work in the regional visual tradition tradition of the world. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the the world sequence, 亞當航空574號班機空難 · 影像 6 (ItalianAirForce, 2007) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

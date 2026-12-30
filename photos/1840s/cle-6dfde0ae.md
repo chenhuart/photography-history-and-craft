@@ -75,6 +75,13 @@ note: '一张 1846 年的照片：源站题名「Scots Guards at Edinburgh Castl
   看这张照片先数画面里的士兵与制服细节，再看城堡的石墙：一块版同时留下了人、建筑与 1846 年英国军队的一个日常瞬间——这种「日常」在当年并不比战役更常见，只是没有名字。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Scots Guards at Edinburgh Castle》，作者或署名为David Octavius Hill，年代著录为1846。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Scots Guards at Edinburgh Castle by David Octavius Hill (c. 1846) is a photographic print work in the regional
+  visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed,
+  how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1846，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Scots Guards at Edinburgh Castle (David Octavius Hill, 1846) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Scots Guards at Edinburgh Castle](https://photo19c.chenhua.net/photos/1840s/cle-6dfde0ae-de3d7b76.jpg)
@@ -84,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Hill 在 1840 年代不仅拍牧师群像，也为爱丁堡的公共生活留影——驻军与城堡是其中一类。1846 年的摄影曝光仍以数十秒计，站岗的士兵若要在镜头前保持清晰，就得练习某种「军事化的静止」：这比任何摆拍都更接近照片的本来动作，也解释了为什么早期影像里的人物普遍带着雕塑感。照片为纪实照片类别，Hill 此期多用达盖尔式银版与早期火棉胶湿版工艺。
 
 看这张照片先数画面里的士兵与制服细节，再看城堡的石墙：一块版同时留下了人、建筑与 1846 年英国军队的一个日常瞬间——这种「日常」在当年并不比战役更常见，只是没有名字。
+
+## English
+
+Scots Guards at Edinburgh Castle by David Octavius Hill (c. 1846) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, Scots Guards at Edinburgh Castle (David Octavius Hill, 1846) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

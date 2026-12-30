@@ -78,6 +78,13 @@ note: '一张 1878 至 1880 年的蛋白印相照片，题名《South Wall, Bala
   看这张照片先找城墙的走向与要塞的高差，再看 Residency 的位置——城墙上谁在内、谁在外，是 1879 年喀布尔政治局势的图像化呈现。城堡、城墙与使团驻地同框，本身就是政治关系的图像呈现。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《South Wall, Bala Hissar & Residency》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: South Wall, Bala Hissar & Residency (John Burke, c. 1878) is a albumen print work from transregional contexts,
+  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
+  picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1878–80，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, South Wall, Bala Hissar & Residency (John Burke, 1878) serves as a albumen
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![South Wall, Bala Hissar & Residency](https://photo19c.chenhua.net/photos/1870s/cle-ef7fdc4e-0163d424.jpg)
@@ -89,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 蛋白印相是当时随军记录的主流工艺，这类影像常与军事与外交档案互相印证。
 
 看这张照片先找城墙的走向与要塞的高差，再看 Residency 的位置——城墙上谁在内、谁在外，是 1879 年喀布尔政治局势的图像化呈现。城堡、城墙与使团驻地同框，本身就是政治关系的图像呈现。
+
+## English
+
+South Wall, Bala Hissar & Residency (John Burke, c. 1878) is a albumen print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, South Wall, Bala Hissar & Residency (John Burke, 1878) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

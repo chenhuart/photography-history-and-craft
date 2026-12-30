@@ -39,10 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T07:25:04'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Amundsen's expedition at the South Pole - LOC 3c01002u | Amundsen's favorite dogs, Fix and Lassesin.
-    | This image is available from the United States Library of Congress 's Prints and Photographs division under
-    the digital ID cph.3c01002 . This tag does not indicate the copyright status of the attached work. A normal
-    copyright tag is still required. See Commons:Licensing . | circa 1912 date QS:P,+1912-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Amundsen's expedition at the South Pole - LOC 3c01002u | Amundsen's favorite dogs, Fix and Lassesin. | This
+    image is available from the United States Library of Congress 's Prints and Photographs division under the digital ID
+    cph.3c01002 . This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required.
+    See Commons:Licensing . | circa 1912 date QS:P,+1912-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1912'
   source_ref: File:Amundsen's expedition at the South Pole - LOC 3c01002u.jpg
   file_or_record: File:Amundsen's expedition at the South Pole - LOC 3c01002u.jpg
@@ -76,8 +76,23 @@ image_processing: long-edge-1600-q82
 note: 一张约 1912 年拍摄的纪实照片：阿蒙森探险队的狗——菲克斯与拉塞辛，据著录是阿蒙森最喜欢的两只雪橇犬。来源为美国国会图书馆，编号 cph.3c01002，经维基共享资源开放，公有领域。阿蒙森远征队以狗拉雪橇与滑雪战术著称，这套后勤系统正是他在南极点竞赛中取胜的关键；雪橇犬的挑选与训练是远征准备的核心环节，这张照片记录的正是其中两只被点名的狗。这类照片多为银盐印相，属于远征队记录的常见形态——动物与人物并置，背景是极地营地。看这张照片先找两只狗的形态与姿态，再看背景中的营地设施与雪橇痕迹——那是南极远征中人与动物合作的实物形态，也是这次远征战术体系的组成部分；被远征者记名的狗，是这套系统中被记住的个体。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于极地图像序列的纪实照片文献《Amundsen's expedition at the South Pole》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Amundsen's expedition at the South Pole (the attributed maker, c. 1912) is a photographic print work from
+  transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为极地序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Amundsen's expedition at the South Pole (the attributed maker, 1912)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Amundsen's expedition at the South Pol](https://photo20c.chenhua.net/photos/1910s/auto-68bf8b96-f208a47d.jpg)
 
 一张约 1912 年拍摄的纪实照片：阿蒙森探险队的狗——菲克斯与拉塞辛，据著录是阿蒙森最喜欢的两只雪橇犬。来源为美国国会图书馆，编号 cph.3c01002，经维基共享资源开放，公有领域。阿蒙森远征队以狗拉雪橇与滑雪战术著称，这套后勤系统正是他在南极点竞赛中取胜的关键；雪橇犬的挑选与训练是远征准备的核心环节，这张照片记录的正是其中两只被点名的狗。这类照片多为银盐印相，属于远征队记录的常见形态——动物与人物并置，背景是极地营地。看这张照片先找两只狗的形态与姿态，再看背景中的营地设施与雪橇痕迹——那是南极远征中人与动物合作的实物形态，也是这次远征战术体系的组成部分；被远征者记名的狗，是这套系统中被记住的个体。
+
+## English
+
+Amundsen's expedition at the South Pole (the attributed maker, c. 1912) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Amundsen's expedition at the South Pole (the attributed maker, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

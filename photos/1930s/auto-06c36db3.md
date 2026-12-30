@@ -80,6 +80,14 @@ note: '一张 1933 年的纪实照片：金门大桥在 Fort Point 上空的早�
   画面还包含海湾水面与施工船位的细节：1933 年开工初期，桥塔基础与钢缆作业刚刚开始，照片因此记录了大桥最初始的形态。看这张照片先找 Fort Point 的拱顶与桥塔的对比——两种工程时代在同一画面里并置；一张照片里的时间差，是旧金山港最直观的层次。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Early construction of the Golden Gate Bridge over Fort Point》，作者或署名为US Army，年代著录为1933。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1933 by US Army, Early construction of the Golden Gate Bridge over Fort Point belongs to the
+  visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within
+  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1933，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Early construction of the Golden Gate Bridge over Fort Point (US Army, 1933) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Early construction of the Golden Gate Bridge over Fort Point](https://photo20c.chenhua.net/photos/1930s/auto-06c36db3-18a5138f.jpg)
@@ -91,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1933 年大桥开工初期，施工从两岸向海湾中心推进；Fort Point 是旧金山港的防塞堡垒，桥身跨过它时特意保留其完整性。军方与工程机构的记录体系，让这张照片兼具工程档案与地点史价值。
 
 画面还包含海湾水面与施工船位的细节：1933 年开工初期，桥塔基础与钢缆作业刚刚开始，照片因此记录了大桥最初始的形态。看这张照片先找 Fort Point 的拱顶与桥塔的对比——两种工程时代在同一画面里并置；一张照片里的时间差，是旧金山港最直观的层次。
+
+## English
+
+Created around 1933 by US Army, Early construction of the Golden Gate Bridge over Fort Point belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the North America sequence, Early construction of the Golden Gate Bridge over Fort Point (US Army, 1933) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

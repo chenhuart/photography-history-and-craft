@@ -39,12 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-08T21:57:52'
   raw_license: Public domain
   credit: Otis Historical Archives, National Museum of Health and Medicine
-  description: 'Emergency hospital during Influenza epidemic, Camp Funston, Kansas - NCP 1603 | Emergency hospital
-    during influenza epidemic, Camp Funston, Kansas. Emergency hospital during influenza epidemic (NCP 1603), National
-    Museum of Health and Medicine. Description: Beds with patients in an emergency hospital in Camp Funston, Kansas,
-    in the midst of the influenza epidemic. The flu struck while America was at war, and was transported across
-    the Atlantic on troop ships. Date: circa 1918 Photo ID: NCP 1603 Source Collection: OHA 250: New Contributed
-    Photographs Collection, Otis Historical Archives, Nation'
+  description: 'Emergency hospital during Influenza epidemic, Camp Funston, Kansas - NCP 1603 | Emergency hospital during
+    influenza epidemic, Camp Funston, Kansas. Emergency hospital during influenza epidemic (NCP 1603), National Museum of
+    Health and Medicine. Description: Beds with patients in an emergency hospital in Camp Funston, Kansas, in the midst of
+    the influenza epidemic. The flu struck while America was at war, and was transported across the Atlantic on troop ships.
+    Date: circa 1918 Photo ID: NCP 1603 Source Collection: OHA 250: New Contributed Photographs Collection, Otis Historical
+    Archives, Nation'
   date_original: '1918'
   source_ref: File:Emergency hospital during Influenza epidemic, Camp Funston, Kansas - NCP 1603.jpg
   file_or_record: File:Emergency hospital during Influenza epidemic, Camp Funston, Kansas - NCP 1603.jpg
@@ -79,8 +79,23 @@ note: 一张 1918 年拍摄的纪实照片：堪萨斯州方斯顿营在流感�
   年春，流感大流行在美国军事营地暴发，方斯顿营是早期疫情中心之一；美军营地的人员密集让病毒迅速扩散，应急医院就是在短时间内搭建的大规模救治场所。这类照片多为银盐印相，画面朴素、没有布置，是当时医院记录的常见形态。看这张照片先找病床的排列密度与间距，再看帐篷或简易建筑的结构——那是应急医院的空间形态，也是那场大流行中美军医疗系统压力的直接证据。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Emergency hospital during Influenza epidemic, Camp Funston, Kansas - NCP 1603》，作者或署名为作者不详（源站未著录），年代著录为1918。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1918 by the attributed maker, Emergency hospital during Influenza epidemic, Camp Funston,
+  Kansas - NCP 1603 belongs to the visual tradition of North America and is rendered in photographic print. It can be read
+  as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source
+  page for cataloguing and rights.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1918，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Emergency hospital during Influenza epidemic, Camp Funston, Kansas - NCP 1603
+  (the attributed maker, 1918) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![Emergency hospital during Influenza ep](https://photo20c.chenhua.net/photos/1910s/auto-5ebfc849-5813ea21.jpg)
 
 一张 1918 年拍摄的纪实照片：堪萨斯州方斯顿营在流感流行期间的应急医院，编号 NCP 1603，现藏国家医学与外科博物馆奥蒂斯历史档案，经维基共享资源开放，公有领域。源站著录记载：流感在美国参战期间袭击了军营，画面中的病床与患者位于应急医院内。1918 年春，流感大流行在美国军事营地暴发，方斯顿营是早期疫情中心之一；美军营地的人员密集让病毒迅速扩散，应急医院就是在短时间内搭建的大规模救治场所。这类照片多为银盐印相，画面朴素、没有布置，是当时医院记录的常见形态。看这张照片先找病床的排列密度与间距，再看帐篷或简易建筑的结构——那是应急医院的空间形态，也是那场大流行中美军医疗系统压力的直接证据。
+
+## English
+
+Created around 1918 by the attributed maker, Emergency hospital during Influenza epidemic, Camp Funston, Kansas - NCP 1603 belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the North America sequence, Emergency hospital during Influenza epidemic, Camp Funston, Kansas - NCP 1603 (the attributed maker, 1918) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

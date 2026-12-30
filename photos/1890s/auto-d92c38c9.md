@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T11:30:35'
   raw_license: Public domain
   credit: Miscellaneous Items in High Demand, PPOC, Library of Congress
-  description: 'Resting Bedouins and the Grand Pyramid, Cairo, Egypt LCCN2003653102 | Title: Resting Bedouins and
-    the Grand Pyramid, Cairo, Egypt Abstract/medium: 1 photomechanical print : photochrom, color. | Library of Congress
-    Catalog: https://lccn.loc.gov/2003653102 Image download: https://cdn.loc.gov/service/pnp/ppmsca/03000/03030v.jpg
-    Original url: https://www.loc.gov/pictures/item/2003653102/ | 1890'
+  description: 'Resting Bedouins and the Grand Pyramid, Cairo, Egypt LCCN2003653102 | Title: Resting Bedouins and the Grand
+    Pyramid, Cairo, Egypt Abstract/medium: 1 photomechanical print : photochrom, color. | Library of Congress Catalog: https://lccn.loc.gov/2003653102
+    Image download: https://cdn.loc.gov/service/pnp/ppmsca/03000/03030v.jpg Original url: https://www.loc.gov/pictures/item/2003653102/
+    | 1890'
   date_original: '1890'
   source_ref: File:Resting Bedouins and the Grand Pyramid, Cairo, Egypt LCCN2003653102.jpg
   file_or_record: File:Resting Bedouins and the Grand Pyramid, Cairo, Egypt LCCN2003653102.jpg
@@ -81,6 +81,15 @@ note: '一幅约 1890 年的 Photochrom 彩色印刷：「Resting Bedouins and t
   看这张印刷先注意金字塔与人物的大小关系：画面靠这个比例交代古迹的尺度；再看颜色——沙漠的暖色与人物衣料的色阶，是套印工艺最经不起细看的地方。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于西亚·北非图像序列的彩色印刷文献《Resting Bedouins and the Grand Pyramid》，作者或署名为Library of Congress，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1890 by Library of Congress, Resting Bedouins and the Grand Pyramid belongs to the visual
+  tradition of West Asia and North Africa and is rendered in photographic print. It can be read as a selected themes image
+  within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
+  and rights.'
+why_here_zh: 该条目为西亚·北非序列补充一件彩色印刷样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the West Asia and North Africa sequence, Resting Bedouins and the Grand Pyramid (Library of Congress, 1890)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Resting Bedouins and the Grand Pyramid](https://photo19c.chenhua.net/photos/1890s/auto-d92c38c9-edc0df57.jpg)
@@ -90,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Photochrom 工艺在黑白底片上分版刻版、逐色套印，是十九世纪末彩色风景复制的主流；大金字塔与贝都因人的组合，则是那个年代埃及影像的经典配方——古迹提供尺度，人物提供异域气息，旅行者买的就是这样的画面。十九世纪末的开罗是欧洲游客经苏伊士运河抵达埃及的第一站，金字塔旅游已相当成熟，旅游摄影业随之成形。
 
 看这张印刷先注意金字塔与人物的大小关系：画面靠这个比例交代古迹的尺度；再看颜色——沙漠的暖色与人物衣料的色阶，是套印工艺最经不起细看的地方。
+
+## English
+
+Created around 1890 by Library of Congress, Resting Bedouins and the Grand Pyramid belongs to the visual tradition of West Asia and North Africa and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the West Asia and North Africa sequence, Resting Bedouins and the Grand Pyramid (Library of Congress, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

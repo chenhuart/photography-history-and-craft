@@ -37,22 +37,19 @@ license_snapshot:
   fetched_at: '2026-11-09T10:00:15'
   raw_license: CC0
   credit: Rijksmuseum
-  description: 'Hoofdgebouw van het tempelcomplex van Wat Pra Keo (Tempel van de Smaragdgroene Boeddha) in Bangkok,
-    RP-F-F01197-AC | Identificatie Titel(s): Hoofdgebouw van het tempelcomplex van Wat Pra Keo (Tempel van de Smaragdgroene
-    Boeddha) in Bangkok Objecttype: foto Objectnummer: RP-F-F01197-AC Opschriften / Merken: blindstempel, recto:
-    ‘G.R. Lambert Singapore’ Omschrijving: Onderdeel van Album met 50 foto''s van een reis door Zuidoost-Azië. Vervaardiging
-    Vervaardiger: fotograaf: G.R. Lambert & Co. Plaats vervaardiging: Bangkok Datering: ca. 1870 - ca. 1900 Fysieke
-    kenmerken: albuminedruk Materiaal: papi'
+  description: 'Hoofdgebouw van het tempelcomplex van Wat Pra Keo (Tempel van de Smaragdgroene Boeddha) in Bangkok, RP-F-F01197-AC
+    | Identificatie Titel(s): Hoofdgebouw van het tempelcomplex van Wat Pra Keo (Tempel van de Smaragdgroene Boeddha) in Bangkok
+    Objecttype: foto Objectnummer: RP-F-F01197-AC Opschriften / Merken: blindstempel, recto: ‘G.R. Lambert Singapore’ Omschrijving:
+    Onderdeel van Album met 50 foto''s van een reis door Zuidoost-Azië. Vervaardiging Vervaardiger: fotograaf: G.R. Lambert
+    & Co. Plaats vervaardiging: Bangkok Datering: ca. 1870 - ca. 1900 Fysieke kenmerken: albuminedruk Materiaal: papi'
   date_original: '1870'
-  source_ref: File:Hoofdgebouw van het tempelcomplex van Wat Pra Keo (Tempel van de Smaragdgroene Boeddha) in Bangkok,
+  source_ref: File:Hoofdgebouw van het tempelcomplex van Wat Pra Keo (Tempel van de Smaragdgroene Boeddha) in Bangkok, RP-F-F01197-AC.jpg
+  file_or_record: File:Hoofdgebouw van het tempelcomplex van Wat Pra Keo (Tempel van de Smaragdgroene Boeddha) in Bangkok,
     RP-F-F01197-AC.jpg
-  file_or_record: File:Hoofdgebouw van het tempelcomplex van Wat Pra Keo (Tempel van de Smaragdgroene Boeddha) in
-    Bangkok, RP-F-F01197-AC.jpg
 evidence:
   claim: 1870 《Hoofdgebouw van het tempelcomplex van 》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Hoofdgebouw van het tempelcomplex van Wat Pra Keo (Tempel van de Smaragdgroene Boeddha) in Bangkok,
-    RP-F-F01197-AC.jpg
+  catalog_id: File:Hoofdgebouw van het tempelcomplex van Wat Pra Keo (Tempel van de Smaragdgroene Boeddha) in Bangkok, RP-F-F01197-AC.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Hoofdgebouw_van_het_tempelcomplex_van_Wat_Pra_Keo_(Tempel_van_de_Smaragdgroene_Boeddha)_in_Bangkok,_RP-F-F01197-AC.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -78,8 +75,8 @@ image_original_sha256: a24bf90219e0781745ce64cf5476020e9de2f1dcbd5bb4b3ecdb7f1c5
 image_processing: long-edge-1600-q82
 title_original: 'Hoofdgebouw van het tempelcomplex van '
 title_note: 按源站描述补全题名
-note: '一张 1870 年的东南亚纪实照片：曼谷玉佛寺（Wat Pra Keo，翡翠佛寺）建筑群的主殿。记录出自荷兰国家博物馆（编号 RP-F-F01197-AC），属「东南亚旅行 50 帧」相册，压印标记为 G.R.
-  Lambert 新加坡，以 CC0 开放。
+note: '一张 1870 年的东南亚纪实照片：曼谷玉佛寺（Wat Pra Keo，翡翠佛寺）建筑群的主殿。记录出自荷兰国家博物馆（编号 RP-F-F01197-AC），属「东南亚旅行 50 帧」相册，压印标记为 G.R. Lambert 新加坡，以
+  CC0 开放。
 
 
   源站著录写明：照片正面有 G.R. Lambert 新加坡压印，属一册 50 帧的东南亚旅行相册；画面为玉佛寺主殿。玉佛寺是曼谷最重要的寺庙，主殿供奉玉佛，建筑等级最高；1870 年代的寺庙照片多由旅行摄影师拍摄并收入相册，这类影像既是宗教建筑记录，也是海峡殖民地「东方图像」商品的一部分。主殿是玉佛寺等级最高的建筑，照片因此是读其建筑语言的一手材料。
@@ -88,6 +85,15 @@ note: '一张 1870 年的东南亚纪实照片：曼谷玉佛寺（Wat Pra Keo�
   看这张照片先找主殿的屋顶与山墙：泰式寺庙的多层屋顶与装饰；再看殿前空间——朝拜路线与庭院布局，是读寺庙空间的基本入口。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Hoofdgebouw van het tempelcomplex van Wat Pra Keo (Tempel van de Smaragdgroene B》，作者或署名为Rijksmuseum，年代著录为1870。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Hoofdgebouw van het tempelcomplex van Wat Pra Keo (Tempel van de Smaragdgroene Boeddha) in by Rijksmuseum
+  (c. 1870) is a photographic print work in the regional visual tradition tradition of Southeast Asia. The image opens a selected
+  themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
+  the object.'
+why_here_zh: 该条目为东南亚序列补充一件纪实照片样本，年代著录为1870，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Southeast Asia sequence, Hoofdgebouw van het tempelcomplex van Wat Pra Keo (Tempel van de Smaragdgroene
+  B (Rijksmuseum, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![Hoofdgebouw van het tempelcomplex van Wat Pra Keo (Tempel van de Smaragdgroene Boeddha) in Bangkok, RP-F-F01197-AC](https://photo19c.chenhua.net/photos/1870s/auto-b7a2d9d2-a24bf902.jpg)
@@ -97,3 +103,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录写明：照片正面有 G.R. Lambert 新加坡压印，属一册 50 帧的东南亚旅行相册；画面为玉佛寺主殿。玉佛寺是曼谷最重要的寺庙，主殿供奉玉佛，建筑等级最高；1870 年代的寺庙照片多由旅行摄影师拍摄并收入相册，这类影像既是宗教建筑记录，也是海峡殖民地「东方图像」商品的一部分。主殿是玉佛寺等级最高的建筑，照片因此是读其建筑语言的一手材料。
 
 看这张照片先找主殿的屋顶与山墙：泰式寺庙的多层屋顶与装饰；再看殿前空间——朝拜路线与庭院布局，是读寺庙空间的基本入口。
+
+## English
+
+Hoofdgebouw van het tempelcomplex van Wat Pra Keo (Tempel van de Smaragdgroene Boeddha) in by Rijksmuseum (c. 1870) is a photographic print work in the regional visual tradition tradition of Southeast Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Southeast Asia sequence, Hoofdgebouw van het tempelcomplex van Wat Pra Keo (Tempel van de Smaragdgroene B (Rijksmuseum, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

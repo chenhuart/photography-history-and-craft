@@ -80,6 +80,16 @@ note: '一张 1936 年的纪实照片：金门大桥施工场景。摄影出自 
   1936 年大桥钢构接近合龙，桥塔间的缆索作业与桥面准备是画面主体；企业摄影档案的系统性，使这批照片成为金门大桥建设史的标准视觉记录之一，按施工阶段可排出时间线。看这张照片先找钢桁架与悬索作业的位置——大桥合龙前的结构状态；一张照片里的钢骨，是工程史上最著名的曲线。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Golden Gate Bridge under construction 3c00678u》，作者或署名为Associated Oil Company / Chas.
+  M. Hiller，年代著录为1936。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Golden Gate Bridge under construction 3c00678u (Associated Oil Company / Chas. M. Hiller, c. 1936) is a photographic
+  print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look
+  first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
+  and collection details.
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1936，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Golden Gate Bridge under construction 3c00678u (Associated Oil Company / Chas.
+  M. Hiller, 1936) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![Golden Gate Bridge under construction 3c00678u](https://photo20c.chenhua.net/photos/1930s/auto-48d4bc0c-79350aee.jpg)
@@ -91,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 企业摄影体系（Associated Oil Company）保存这批施工照片，说明工程影像在工业公司的档案传统；Hiller 的系列照片以施工阶段为序，是金门大桥建设史的标准视觉记录之一。
 
 1936 年大桥钢构接近合龙，桥塔间的缆索作业与桥面准备是画面主体；企业摄影档案的系统性，使这批照片成为金门大桥建设史的标准视觉记录之一，按施工阶段可排出时间线。看这张照片先找钢桁架与悬索作业的位置——大桥合龙前的结构状态；一张照片里的钢骨，是工程史上最著名的曲线。
+
+## English
+
+Golden Gate Bridge under construction 3c00678u (Associated Oil Company / Chas. M. Hiller, c. 1936) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the North America sequence, Golden Gate Bridge under construction 3c00678u (Associated Oil Company / Chas. M. Hiller, 1936) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

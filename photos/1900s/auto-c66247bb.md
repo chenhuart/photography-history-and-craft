@@ -39,9 +39,9 @@ license_snapshot:
   fetched_at: '2026-11-09T11:31:45'
   raw_license: Public domain
   credit: Item is held by John Oxley Library, State Library of Queensland.
-  description: StateLibQld 1 252421 Harvesting a sorghum crop near Ipswich ca. 1900 | Harvesting a sorghum crop
-    near Ipswich ca. 1900 Grain sorghum, also known as milo, is a grass similar to corn and is mainly used for stock
-    feed. | Item is held by John Oxley Library, State Library of Queensland. | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
+  description: StateLibQld 1 252421 Harvesting a sorghum crop near Ipswich ca. 1900 | Harvesting a sorghum crop near Ipswich
+    ca. 1900 Grain sorghum, also known as milo, is a grass similar to corn and is mainly used for stock feed. | Item is held
+    by John Oxley Library, State Library of Queensland. | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1900'
   source_ref: File:StateLibQld 1 252421 Harvesting a sorghum crop near Ipswich ca. 1900.jpg
   file_or_record: File:StateLibQld 1 252421 Harvesting a sorghum crop near Ipswich ca. 1900.jpg
@@ -72,13 +72,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 45579358b9b2bcfad228218ba845d81bd644bf364bbac95cf768ba501dcbcb41
 image_processing: long-edge-1600-q82
-note: '一张约 1900 年的纪实照片：伊普斯维奇（Ipswich）附近的高粱（sorghum）作物收割。记录出自昆士兰州立图书馆 John Oxley 图书馆，经维基共享资源开放，公有领域，编号 StateLibQld
-  1 252421。
+note: '一张约 1900 年的纪实照片：伊普斯维奇（Ipswich）附近的高粱（sorghum）作物收割。记录出自昆士兰州立图书馆 John Oxley 图书馆，经维基共享资源开放，公有领域，编号 StateLibQld 1 252421。
 
 
   源站著录交代了作物背景：谷类高粱（grain sorghum，又名 milo）是类似玉米的草本植物，主要用作牲畜饲料。昆士兰的粮食作物收割影像是农业史的基层记录：收割方式、人力与畜力的配比，都是研究农业史的实证材料。看这张照片先注意收割的工具与动作，再找田地里作物的排布——高粱收割的场景在今天的农业影像里已难再见。高粱收割是昆士兰谷物的基层记录：镰刀、捆扎与堆垛，每一步都是人力密集的作业。这类照片在农业史研究里常与气象记录配合使用，重建作物的年景。谷物收割的影像在农业史里常与气象记录配合使用：收割的早晚与作物的长势对应着当年的雨水。这张照片里的高粱与工具，为重建世纪之交昆士兰的农业年景提供了物证。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《StateLibQld 1 252421 Harvesting a sorghum crop near Ipswich ca. 1900》，作者或署名为State Library
+  of Queensland，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1900 and attributed to State Library of Queensland, StateLibQld 1 252421 Harvesting a sorghum
+  crop near Ipswich ca. 1900 uses photographic print to address selected themes imagery in the visual culture of transregional
+  contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
+  same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, StateLibQld 1 252421 Harvesting a sorghum crop near Ipswich ca. 1900
+  (State Library of Queensland, 1900) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![StateLibQld 1 252421 Harvesting a sorg](https://photo20c.chenhua.net/photos/1900s/auto-c66247bb-45579358.jpg)
@@ -86,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张约 1900 年的纪实照片：伊普斯维奇（Ipswich）附近的高粱（sorghum）作物收割。记录出自昆士兰州立图书馆 John Oxley 图书馆，经维基共享资源开放，公有领域，编号 StateLibQld 1 252421。
 
 源站著录交代了作物背景：谷类高粱（grain sorghum，又名 milo）是类似玉米的草本植物，主要用作牲畜饲料。昆士兰的粮食作物收割影像是农业史的基层记录：收割方式、人力与畜力的配比，都是研究农业史的实证材料。看这张照片先注意收割的工具与动作，再找田地里作物的排布——高粱收割的场景在今天的农业影像里已难再见。高粱收割是昆士兰谷物的基层记录：镰刀、捆扎与堆垛，每一步都是人力密集的作业。这类照片在农业史研究里常与气象记录配合使用，重建作物的年景。谷物收割的影像在农业史里常与气象记录配合使用：收割的早晚与作物的长势对应着当年的雨水。这张照片里的高粱与工具，为重建世纪之交昆士兰的农业年景提供了物证。
+
+## English
+
+Dated around 1900 and attributed to State Library of Queensland, StateLibQld 1 252421 Harvesting a sorghum crop near Ipswich ca. 1900 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, StateLibQld 1 252421 Harvesting a sorghum crop near Ipswich ca. 1900 (State Library of Queensland, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

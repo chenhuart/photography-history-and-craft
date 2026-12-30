@@ -75,6 +75,13 @@ note: '一张约 1852 至 1853 年的照片：题名「亨利埃特·罗贝尔�
   看这张照片先找背景与光：私人影像里的「不表演」最动人——亨利埃特·罗贝尔没有面对镜头的紧张，这说明拍摄者与她之间有足够的熟悉，熟悉本身就是另一种布光。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Henriette Robert》，作者或署名为Louis-Rémy Robert，年代著录为1852–1853。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Henriette Robert (Louis-Rémy Robert, c. 1852) is a photographic print work from transregional contexts, placed
+  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
+  and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1852–1853，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Henriette Robert (Louis-Rémy Robert, 1852) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Henriette Robert](https://photo19c.chenhua.net/photos/1850s/cle-dd3b4a27-a637735f.jpg)
@@ -84,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 罗贝尔是法国摄影史的多面手：绘画训练让他对构图与光线格外敏感，其肖像与风景作品在 1850 年代的法国沙龙屡获展出。给家人拍照是摄影师的私人练习，也是那个年代影集（albums）文化的常态——照片按家庭、朋友、风景分类装订，是「视觉日记」的雏形。1852 至 1853 年正值湿版工艺在法国扩散，罗贝尔的作品多由火棉胶底片印相，影调温润。
 
 看这张照片先找背景与光：私人影像里的「不表演」最动人——亨利埃特·罗贝尔没有面对镜头的紧张，这说明拍摄者与她之间有足够的熟悉，熟悉本身就是另一种布光。
+
+## English
+
+Henriette Robert (Louis-Rémy Robert, c. 1852) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Henriette Robert (Louis-Rémy Robert, 1852) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

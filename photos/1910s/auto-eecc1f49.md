@@ -37,22 +37,19 @@ license_snapshot:
   fetched_at: '2026-11-09T10:19:55'
   raw_license: CC0
   credit: Nationaal Archief
-  description: 'WORLD WAR 1. Soon after the armistice, German troops entered the Province of Lim, Bestanddeelnr
-    158-0831 | Collectie / Archief : Fotocollectie Eerste Wereldoorlog Reportage / Serie : [ onbekend ] Beschrijving
-    : WORLD WAR 1. Soon after the armistice, German troops entered the Province of Limburg, Holland, where the Dutch
-    disarmed them. Germany said it was necessary for her troops to take this shorter route through Holland but there
-    may have been the additional purpose of avoiding the wrath of the Belgians and of obtaining Dutch food. This
-    photo shows a long line passing through one of the narro'
+  description: 'WORLD WAR 1. Soon after the armistice, German troops entered the Province of Lim, Bestanddeelnr 158-0831 |
+    Collectie / Archief : Fotocollectie Eerste Wereldoorlog Reportage / Serie : [ onbekend ] Beschrijving : WORLD WAR 1. Soon
+    after the armistice, German troops entered the Province of Limburg, Holland, where the Dutch disarmed them. Germany said
+    it was necessary for her troops to take this shorter route through Holland but there may have been the additional purpose
+    of avoiding the wrath of the Belgians and of obtaining Dutch food. This photo shows a long line passing through one of
+    the narro'
   date_original: '1918'
-  source_ref: File:WORLD WAR 1. Soon after the armistice, German troops entered the Province of Lim, Bestanddeelnr
-    158-0831.jpg
-  file_or_record: File:WORLD WAR 1. Soon after the armistice, German troops entered the Province of Lim, Bestanddeelnr
-    158-0831.jpg
+  source_ref: File:WORLD WAR 1. Soon after the armistice, German troops entered the Province of Lim, Bestanddeelnr 158-0831.jpg
+  file_or_record: File:WORLD WAR 1. Soon after the armistice, German troops entered the Province of Lim, Bestanddeelnr 158-0831.jpg
 evidence:
   claim: 1918 《WORLD WAR 1. Soon after the armistice,》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:WORLD WAR 1. Soon after the armistice, German troops entered the Province of Lim, Bestanddeelnr
-    158-0831.jpg
+  catalog_id: File:WORLD WAR 1. Soon after the armistice, German troops entered the Province of Lim, Bestanddeelnr 158-0831.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:WORLD_WAR_1._Soon_after_the_armistice,_German_troops_entered_the_Province_of_Lim,_Bestanddeelnr_158-0831.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -87,6 +84,16 @@ note: '一张 1918 年的纪实照片：停战协定签署后不久，德军进�
   来源为荷兰国家档案馆第一次世界大战摄影收藏，CC0 公有领域。看这张照片先注意德军与荷军的队列关系：解除武装的过程被照片记录，双方姿态的差异说明了胜利与失败在停战时刻的具象化；注意装备的堆放方式，那是军事秩序瓦解的视觉证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《WORLD WAR 1. Soon after the armistice, German troops entered the Province of Lim》，作者或署名为Nationaal
+  Archief，年代著录为1918。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1918 by Nationaal Archief, WORLD WAR 1. Soon after the armistice, German troops entered the
+  Province of Lim, Bestandd belongs to the visual tradition of Europe and is rendered in photographic print. It can be read
+  as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source
+  page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1918，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, WORLD WAR 1. Soon after the armistice, German troops entered the Province of Lim (Nationaal
+  Archief, 1918) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![WORLD WAR 1. Soon after the armistice, German troops entered the Province of Lim, Bestanddeelnr 158-0831](https://photo20c.chenhua.net/photos/1910s/auto-eecc1f49-3e8259ea.jpg)
@@ -96,3 +103,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1918 年 11 月停战协定后，部分德军仍滞留被占领区或退入中立国荷兰；这张照片记录的正是德军进入荷兰林堡省并被解除武装的场景——战争结束时，军事撤离与中立国的应对构成了停战初期的复杂局面：停战不是一声令下，而是一连串的交接与解除。
 
 来源为荷兰国家档案馆第一次世界大战摄影收藏，CC0 公有领域。看这张照片先注意德军与荷军的队列关系：解除武装的过程被照片记录，双方姿态的差异说明了胜利与失败在停战时刻的具象化；注意装备的堆放方式，那是军事秩序瓦解的视觉证据。
+
+## English
+
+Created around 1918 by Nationaal Archief, WORLD WAR 1. Soon after the armistice, German troops entered the Province of Lim, Bestandd belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, WORLD WAR 1. Soon after the armistice, German troops entered the Province of Lim (Nationaal Archief, 1918) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

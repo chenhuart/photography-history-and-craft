@@ -37,10 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T10:13:33'
   raw_license: Public domain
   credit: Item is held by John Oxley Library, State Library of Queensland.
-  description: StateLibQld 1 188723 Children playing in their backyard, 1910-1920 | Children playing in their backyard,
-    1910-1920. Two children, and a baby in a pram, in the backyard of their home playing with a toy train set. A
-    horse is standing behind them. | Item is held by John Oxley Library, State Library of Queensland. | between
-    1910 and 1920 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1910-00-00T00:00:00Z/9,P1326,+1920-00-00T00:00:00Z/9
+  description: StateLibQld 1 188723 Children playing in their backyard, 1910-1920 | Children playing in their backyard, 1910-1920.
+    Two children, and a baby in a pram, in the backyard of their home playing with a toy train set. A horse is standing behind
+    them. | Item is held by John Oxley Library, State Library of Queensland. | between 1910 and 1920 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1910-00-00T00:00:00Z/9,P1326,+1920-00-00T00:00:00Z/9
   date_original: '1910'
   source_ref: File:StateLibQld 1 188723 Children playing in their backyard, 1910-1920.jpg
   file_or_record: File:StateLibQld 1 188723 Children playing in their backyard, 1910-1920.jpg
@@ -76,8 +75,24 @@ title_note: 按源站描述补全题名
 note: 一张约 1910 至 1920 年间拍摄的纪实照片：后院的儿童，藏于昆士兰州立图书馆约翰·奥克斯利图书馆，编号 StateLibQld 1 188723，来源为维基共享资源，公有领域。源站著录记载：两名儿童与一名婴儿车里的婴儿在自家后院玩耍，玩具是一列玩具火车，身后站着一匹马。这类家庭照片属于二十世纪初家庭记录摄影的常见题材：后院、玩具、宠物与婴儿车构成了一幅家庭生活的日常图景。与商业摄影不同，这类照片多为非正式拍摄，画面自然、没有布置，记录的是一家人的周末午后。昆士兰州立图书馆的这批照片属于地方家庭收藏数字化的部分，多为银盐印相。看这张照片先找玩具火车与人物的位置关系，再看背景中的马与后院围栏——那是家庭影像的自然状态，也是那个年代郊区日常生活的温柔记录。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《StateLibQld 1 188723 Children playing in their backyard, 1910-1920》，作者或署名为State Library
+  of Queensland，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1910 and attributed to State Library of Queensland, StateLibQld 1 188723 Children playing in
+  their backyard, 1910-1920 uses photographic print to address selected themes imagery in the visual culture of transregional
+  contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
+  same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, StateLibQld 1 188723 Children playing in their backyard, 1910-1920 (State
+  Library of Queensland, 1910) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![StateLibQld 1 188723 Children playing in their backyard, 1910-1920](https://photo20c.chenhua.net/photos/1910s/auto-6904bca8-ea083c66.jpg)
 
 一张约 1910 至 1920 年间拍摄的纪实照片：后院的儿童，藏于昆士兰州立图书馆约翰·奥克斯利图书馆，编号 StateLibQld 1 188723，来源为维基共享资源，公有领域。源站著录记载：两名儿童与一名婴儿车里的婴儿在自家后院玩耍，玩具是一列玩具火车，身后站着一匹马。这类家庭照片属于二十世纪初家庭记录摄影的常见题材：后院、玩具、宠物与婴儿车构成了一幅家庭生活的日常图景。与商业摄影不同，这类照片多为非正式拍摄，画面自然、没有布置，记录的是一家人的周末午后。昆士兰州立图书馆的这批照片属于地方家庭收藏数字化的部分，多为银盐印相。看这张照片先找玩具火车与人物的位置关系，再看背景中的马与后院围栏——那是家庭影像的自然状态，也是那个年代郊区日常生活的温柔记录。
+
+## English
+
+Dated around 1910 and attributed to State Library of Queensland, StateLibQld 1 188723 Children playing in their backyard, 1910-1920 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, StateLibQld 1 188723 Children playing in their backyard, 1910-1920 (State Library of Queensland, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

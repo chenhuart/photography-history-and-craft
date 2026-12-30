@@ -72,6 +72,14 @@ note: '一张 2019 年 6 月 6 日夜晚拍摄的东京新宿歌舞伎町街景�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 2a29bb4e0f915dd350239192ada3bb9c80d259eafe068f73a544e7026b713a90
+description_zh: 本页是一件收录于东亚图像序列的彩色照片文献《新宿歌舞伎町霓虹》，作者或署名为Basile Morin，年代著录为2019-06-06 19:44:10。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2019 by Basile Morin, Colorful neon street signs in Kabukichō, Shinjuku, Tokyo.jpg belongs
+  to the visual tradition of East Asia and is rendered in photographic print. It can be read as a selected themes image within
+  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为东亚序列补充一件彩色照片样本，年代著录为2019-06-06 19:44:10，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the East Asia sequence, Colorful neon street signs in Kabukichō, Shinjuku, Tokyo.jpg (Basile Morin, 2019)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 
@@ -86,3 +94,9 @@ image_sha256: 2a29bb4e0f915dd350239192ada3bb9c80d259eafe068f73a544e7026b713a90
 看这张街景先分区找光源：霓虹招牌的品红、路灯的橙黄、灯箱的冷白各占一片——再想白平衡保住了哪一种情绪，放弃了哪一种。
 
 街牌层层叠叠挂满立面，品红、橙黄与冷白的光带在画面里分区出现——歌舞伎町的色温混杂被直接拍进画面，教材级的光源分布一目了然。
+
+## English
+
+Created around 2019 by Basile Morin, Colorful neon street signs in Kabukichō, Shinjuku, Tokyo.jpg belongs to the visual tradition of East Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the East Asia sequence, Colorful neon street signs in Kabukichō, Shinjuku, Tokyo.jpg (Basile Morin, 2019) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

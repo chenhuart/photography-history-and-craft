@@ -39,8 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-08T21:48:35'
   raw_license: Public domain
   credit: Kineo Kuwabara
-  description: Moga women in Ginza, Tokyo, circa 1930s | Women in the "Moga", "modan gāru" or "Modern girl" fashion
-    style in Ginza, Tokyo in Japan, circa 1930s | https://www.theguardian.com/cities/gallery/2019/may/17/the-lost-metropolis-1930s-tokyo-street-life-kineo-kuwabara-in-pictures
+  description: Moga women in Ginza, Tokyo, circa 1930s | Women in the "Moga", "modan gāru" or "Modern girl" fashion style
+    in Ginza, Tokyo in Japan, circa 1930s | https://www.theguardian.com/cities/gallery/2019/may/17/the-lost-metropolis-1930s-tokyo-street-life-kineo-kuwabara-in-pictures
     | 1930-01-01
   date_original: '1930'
   source_ref: File:Moga women in Ginza, Tokyo, circa 1930s.jpg
@@ -72,8 +72,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 015912730789fbfa2a60aac155445e8176b6a1584a759a4a9010893e2b3bdf0f
 image_processing: long-edge-1600-q82
-note: '一张约 1930 年代东京银座的纪实照片：身着「モガ」（moga，modan gāru，摩登女郎）装束的女性。摄影出自 Kineo Kuwabara（桑原金男），影像收入《The Guardian》2019 年「Lost
-  Metropolis: 1930s Tokyo Street Life」图集。记录经维基共享资源开放，公有领域。
+note: '一张约 1930 年代东京银座的纪实照片：身着「モガ」（moga，modan gāru，摩登女郎）装束的女性。摄影出自 Kineo Kuwabara（桑原金男），影像收入《The Guardian》2019 年「Lost Metropolis:
+  1930s Tokyo Street Life」图集。记录经维基共享资源开放，公有领域。
 
 
   画面以摩登女郎为主体：西式时装、发式与妆容构成场景；银座是当时东京的西洋化消费中心，moga 风格是这座城市现代性的可见标志，照片因此是都市史的图像标本。
@@ -85,6 +85,13 @@ note: '一张约 1930 年代东京银座的纪实照片：身着「モガ」（m
   看这张照片先看 moga 的装束细节——帽子、大衣与发型如何把西方时尚本地化；一张街拍里的时尚，是城市开放的证据，也是性别史的材料。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Moga women in Ginza, Tokyo, circa 1930s》，作者或署名为Kineo Kuwabara，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Moga women in Ginza, Tokyo, circa 1930s (Kineo Kuwabara, c. 1930) is a photographic print work from East Asia,
+  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
+  picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为东亚序列补充一件纪实照片样本，年代著录为1930，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the East Asia sequence, Moga women in Ginza, Tokyo, circa 1930s (Kineo Kuwabara, 1930) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Moga women in Ginza, Tokyo, circa 1930](https://photo20c.chenhua.net/photos/1930s/auto-04ca9a34-01591273.jpg)
@@ -96,3 +103,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 约 1930 年代的东京，银座是「现代性」的橱窗：咖啡、百货与摩登女郎构成都市想象的核心；moga（modan gāru）是当时对都市职业女性的称呼，其装束是日式与西式混搭的产物。桑原金男的街景摄影记录了这一时期东京的都市生活。
 
 看这张照片先看 moga 的装束细节——帽子、大衣与发型如何把西方时尚本地化；一张街拍里的时尚，是城市开放的证据，也是性别史的材料。
+
+## English
+
+Moga women in Ginza, Tokyo, circa 1930s (Kineo Kuwabara, c. 1930) is a photographic print work from East Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the East Asia sequence, Moga women in Ginza, Tokyo, circa 1930s (Kineo Kuwabara, 1930) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

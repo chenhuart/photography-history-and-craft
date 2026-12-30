@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: ddccbe2da127ebf9aca6687570b72e6c24e8c770a46231fa22804bf1e543c63f
 image_processing: long-edge-1600-q82
-note: '一张 1886 年的照片：题名「收起鳗网」（Taking Up the Eel Net），记录出自英国摄影家彼得·亨利·爱默生（Peter Henry Emerson，1856–1936）之手，现藏克利夫兰艺术博物馆，编号
-  2019.98，以 CC0 开放；源站未附著录，画面内容以题名为据。
+note: '一张 1886 年的照片：题名「收起鳗网」（Taking Up the Eel Net），记录出自英国摄影家彼得·亨利·爱默生（Peter Henry Emerson，1856–1936）之手，现藏克利夫兰艺术博物馆，编号 2019.98，以
+  CC0 开放；源站未附著录，画面内容以题名为据。
 
 
   爱默生是 1880 年代「自然主义摄影」运动的旗手：他主张摄影应如绘画般捕捉光、空气与水的氛围，反对摆拍的「绘画主义」，1889 年更出版《摄影的自然主义》为这场运动立论。他的代表作多为诺福克 Broads 水域的渔夫、驳船与芦苇——《收起鳗网》正是这一脉：渔民拉网、水鸟惊起、天光在水面上碎成鳞片。这一帧既是劳动记录，更是爱默生美学宣言的图像注脚：网是真实的网，光却是他追着光跑出来的光。
@@ -74,6 +74,13 @@ note: '一张 1886 年的照片：题名「收起鳗网」（Taking Up the Eel N
   看这张照片先看水面：爱默生最擅长把逆光下的水拍成半透明的银灰；再看人物的姿态与网的弧线——劳动的身体语言在这类影像里从未被摆拍过。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Taking Up the Eel Net》，作者或署名为Peter Henry Emerson，年代著录为1886。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1886 and attributed to Peter Henry Emerson, Taking Up the Eel Net uses photographic print to
+  address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition,
+  comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1886，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Taking Up the Eel Net (Peter Henry Emerson, 1886) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Taking Up the Eel Net](https://photo19c.chenhua.net/photos/1880s/cle-eae9c8e2-ddccbe2d.jpg)
@@ -83,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 爱默生是 1880 年代「自然主义摄影」运动的旗手：他主张摄影应如绘画般捕捉光、空气与水的氛围，反对摆拍的「绘画主义」，1889 年更出版《摄影的自然主义》为这场运动立论。他的代表作多为诺福克 Broads 水域的渔夫、驳船与芦苇——《收起鳗网》正是这一脉：渔民拉网、水鸟惊起、天光在水面上碎成鳞片。这一帧既是劳动记录，更是爱默生美学宣言的图像注脚：网是真实的网，光却是他追着光跑出来的光。
 
 看这张照片先看水面：爱默生最擅长把逆光下的水拍成半透明的银灰；再看人物的姿态与网的弧线——劳动的身体语言在这类影像里从未被摆拍过。
+
+## English
+
+Dated around 1886 and attributed to Peter Henry Emerson, Taking Up the Eel Net uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Taking Up the Eel Net (Peter Henry Emerson, 1886) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

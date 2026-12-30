@@ -77,6 +77,16 @@ note: '一帧摄于 1863 至 1870 年间的加尔各答港景照片：海关码�
   看这张照片先找河面上的船：船型与桅杆数目透露航线与货类；再看码头建筑的立面——海关与仓库的尺度，就是一座港口城市的权力地图。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Calcutta. The Custom House Landing Place. Shipping in the River Hoogly》，作者或署名为Samuel
+  Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1863 by Samuel Bourne, Calcutta. The Custom House Landing Place. Shipping in the River Hoogly
+  belongs to the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected themes
+  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
+  and rights.'
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Calcutta. The Custom House Landing Place. Shipping in the River Hoogly (Samuel Bourne,
+  1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Calcutta. The Custom House Landing Place. Shipping in the River Hoogly](https://photo19c.chenhua.net/photos/1860s/cle-69c9b11c-28aeec3e.jpg)
@@ -88,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代的加尔各答是英属印度最重要的港口，照片里的船帆与岸线记录了蒸汽与帆船并存的转型年代；旅行摄影师把港口当作「东方贸易」的视觉证据来拍摄。CC0 许可下，这张照片可自由使用。
 
 看这张照片先找河面上的船：船型与桅杆数目透露航线与货类；再看码头建筑的立面——海关与仓库的尺度，就是一座港口城市的权力地图。
+
+## English
+
+Created around 1863 by Samuel Bourne, Calcutta. The Custom House Landing Place. Shipping in the River Hoogly belongs to the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the South Asia sequence, Calcutta. The Custom House Landing Place. Shipping in the River Hoogly (Samuel Bourne, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

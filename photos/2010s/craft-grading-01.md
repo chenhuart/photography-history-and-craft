@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-10T21:55:10'
   raw_license: CC BY-SA 4.0
   credit: Own work
-  description: Attendee editing Wikipedia. "Women in Cinema" editatona at Mexico Film Archives, Cineteca Nacional,
-    Mexico City.
+  description: Attendee editing Wikipedia. "Women in Cinema" editatona at Mexico Film Archives, Cineteca Nacional, Mexico
+    City.
   date_original: '2016-10-15 22:55:37'
   source_ref: File:Editatona Mujeres en el cine - 8.jpg
   file_or_record: File:Editatona Mujeres en el cine - 8.jpg
@@ -72,6 +72,14 @@ note: '一张 2016 年 10 月 15 日夜晚拍摄的影像编辑工作坊照片�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: f73f525297b9a3e709ea4da43f4fed2a91556bc6ced80b4767bed6c6d8d52b16
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《影像编辑工作坊》，作者或署名为ProtoplasmaKid，年代著录为2016-10-15 22:55:37。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2016 by ProtoplasmaKid, Editatona Mujeres en el cine - 8.jpg belongs to the visual tradition
+  of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2016-10-15 22:55:37，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Editatona Mujeres en el cine - 8.jpg (ProtoplasmaKid, 2016) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 
@@ -86,3 +94,9 @@ image_sha256: f73f525297b9a3e709ea4da43f4fed2a91556bc6ced80b4767bed6c6d8d52b16
 调色曾是暗房里师傅带徒弟的手艺，数码时代它变成了可以协作的空间：多人同屏调色、参数共享、版本管理——但核心没变，用影调与色彩讲情绪。
 
 看这张现场照先找协作的证据：多人围着同一块屏幕还是各调各的——参数共享与版本管理，是数码调色与暗房手艺的分界线。
+
+## English
+
+Created around 2016 by ProtoplasmaKid, Editatona Mujeres en el cine - 8.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Editatona Mujeres en el cine - 8.jpg (ProtoplasmaKid, 2016) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

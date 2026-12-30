@@ -37,21 +37,19 @@ license_snapshot:
   fetched_at: '2026-11-09T10:02:24'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: 'In 1922 trouwt Lord Louis Mountbatten (1900-1979) met de destijds rijkste erfdochter van Engeland,
-    SFA022002978 | Omschrijving: In 1922 trouwt Lord Louis Mountbatten (1900-1979) met de destijds rijkste erfdochter
-    van Engeland Edwina Ashley. Mountbatten werd later de laatste onderkoning van India. Edwina zou daar een affaire
-    met Nehru krijgen. Engeland, 1922 | https://beeldbank.spaarnestadphoto.com/search.pp?flush=1&multikeyword=SFA022002978&searchtype=0#ctr-thumbnails
+  description: 'In 1922 trouwt Lord Louis Mountbatten (1900-1979) met de destijds rijkste erfdochter van Engeland, SFA022002978
+    | Omschrijving: In 1922 trouwt Lord Louis Mountbatten (1900-1979) met de destijds rijkste erfdochter van Engeland Edwina
+    Ashley. Mountbatten werd later de laatste onderkoning van India. Edwina zou daar een affaire met Nehru krijgen. Engeland,
+    1922 | https://beeldbank.spaarnestadphoto.com/search.pp?flush=1&multikeyword=SFA022002978&searchtype=0#ctr-thumbnails
     | 1922'
   date_original: '1922'
-  source_ref: File:In 1922 trouwt Lord Louis Mountbatten (1900-1979) met de destijds rijkste erfdochter van Engeland,
+  source_ref: File:In 1922 trouwt Lord Louis Mountbatten (1900-1979) met de destijds rijkste erfdochter van Engeland, SFA022002978.jpg
+  file_or_record: File:In 1922 trouwt Lord Louis Mountbatten (1900-1979) met de destijds rijkste erfdochter van Engeland,
     SFA022002978.jpg
-  file_or_record: File:In 1922 trouwt Lord Louis Mountbatten (1900-1979) met de destijds rijkste erfdochter van
-    Engeland, SFA022002978.jpg
 evidence:
   claim: 1922 《In 1922 trouwt Lord Louis Mountbatten 》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:In 1922 trouwt Lord Louis Mountbatten (1900-1979) met de destijds rijkste erfdochter van Engeland,
-    SFA022002978.jpg
+  catalog_id: File:In 1922 trouwt Lord Louis Mountbatten (1900-1979) met de destijds rijkste erfdochter van Engeland, SFA022002978.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:In_1922_trouwt_Lord_Louis_Mountbatten_(1900-1979)_met_de_destijds_rijkste_erfdochter_van_Engeland,_SFA022002978.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -77,8 +75,8 @@ image_original_sha256: af8fac085b3e0ad9f49a0a12a7aca2f198bfe856a34fb0e5ec294019b
 image_processing: long-edge-1600-q82
 title_original: 'In 1922 trouwt Lord Louis Mountbatten '
 title_note: 按源站描述补全题名
-note: '一张 1922 年的英国纪实照片：Louis Mountbatten（1900–1979）与 Edwina Ashley 的婚礼。荷兰 Spaarnestad 影像档案（编号 SFA022002978）著录：Ashley
-  为当时英国最富有的女继承人，Mountbatten 后成为末代印度总督，档案并提及后续史实。记录未署名作者，1922 年，经维基共享资源开放，公有领域。
+note: '一张 1922 年的英国纪实照片：Louis Mountbatten（1900–1979）与 Edwina Ashley 的婚礼。荷兰 Spaarnestad 影像档案（编号 SFA022002978）著录：Ashley 为当时英国最富有的女继承人，Mountbatten
+  后成为末代印度总督，档案并提及后续史实。记录未署名作者，1922 年，经维基共享资源开放，公有领域。
 
 
   画面是婚礼场景的记录：新人与宾客构成主体；档案的文字著录把人物关系与后续命运一并交代，照片因此不只是影像，而是一段被注释过的历史。
@@ -90,6 +88,15 @@ note: '一张 1922 年的英国纪实照片：Louis Mountbatten（1900–1979）
   看这张照片先看婚礼的阵容与场合——一张照片里的财富与门第，比社论更直白；档案著录的后续评述提醒我们，照片只保存瞬间，命运在照片之外。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《In 1922 trouwt Lord Louis Mountbatten (1900-1979) met de destijds rijkste erfdoc》，作者或署名为作者不详（源站未著录），年代著录为1922。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1922 and attributed to the attributed maker, In 1922 trouwt Lord Louis Mountbatten (1900-1979)
+  met de destijds rijkste erfdochter van E uses photographic print to address selected themes imagery in the visual culture
+  of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related
+  works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1922，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, In 1922 trouwt Lord Louis Mountbatten (1900-1979) met de destijds rijkste
+  erfdoc (the attributed maker, 1922) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![In 1922 trouwt Lord Louis Mountbatten (1900-1979) met de destijds rijkste erfdochter van Engeland, SFA022002978](https://photo20c.chenhua.net/photos/1920s/auto-ae21f7cb-af8fac08.jpg)
@@ -101,3 +108,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1922 年的这场联姻在英国报刊是头条话题：贵族军官与巨额继承人的结合，是那个年代社交版面的固定题材；婚礼照片的排场本身就是阶层信息，宾客名单与仪式规格都是时代的注脚。
 
 看这张照片先看婚礼的阵容与场合——一张照片里的财富与门第，比社论更直白；档案著录的后续评述提醒我们，照片只保存瞬间，命运在照片之外。
+
+## English
+
+Dated around 1922 and attributed to the attributed maker, In 1922 trouwt Lord Louis Mountbatten (1900-1979) met de destijds rijkste erfdochter van E uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, In 1922 trouwt Lord Louis Mountbatten (1900-1979) met de destijds rijkste erfdoc (the attributed maker, 1922) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -39,12 +39,11 @@ license_snapshot:
   fetched_at: '2026-11-09T07:21:43'
   raw_license: CC0
   credit: Rijksmuseum
-  description: 'Boten aan de kade van een water in Bangkok, RP-F-F01197-Q | Identificatie Titel(s): Boten aan de
-    kade van een water in Bangkok Objecttype: foto Objectnummer: RP-F-F01197-Q Opschriften / Merken: blindstempel,
-    recto: ‘G.R. Lambert & Co Singapore’ Omschrijving: Onderdeel van Album met 50 foto''s van een reis door Zuidoost-Azië.
-    Vervaardiging Vervaardiger: fotograaf: G.R. Lambert & Co. Plaats vervaardiging: Bangkok Datering: ca. 1870 -
-    ca. 1900 Fysieke kenmerken: albuminedruk Materiaal: papier fotopapier Techniek: albuminedruk Afmetingen: h 207
-    mm × b 274 mm Onderwerp Wat: river bank Waar: Bangkok '
+  description: 'Boten aan de kade van een water in Bangkok, RP-F-F01197-Q | Identificatie Titel(s): Boten aan de kade van
+    een water in Bangkok Objecttype: foto Objectnummer: RP-F-F01197-Q Opschriften / Merken: blindstempel, recto: ‘G.R. Lambert
+    & Co Singapore’ Omschrijving: Onderdeel van Album met 50 foto''s van een reis door Zuidoost-Azië. Vervaardiging Vervaardiger:
+    fotograaf: G.R. Lambert & Co. Plaats vervaardiging: Bangkok Datering: ca. 1870 - ca. 1900 Fysieke kenmerken: albuminedruk
+    Materiaal: papier fotopapier Techniek: albuminedruk Afmetingen: h 207 mm × b 274 mm Onderwerp Wat: river bank Waar: Bangkok '
   date_original: '1870'
   source_ref: File:Boten aan de kade van een water in Bangkok, RP-F-F01197-Q.jpg
   file_or_record: File:Boten aan de kade van een water in Bangkok, RP-F-F01197-Q.jpg
@@ -75,8 +74,7 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 55f2f3e34ce6ec548a35990d96f54591d446e0e99079280e3847893cbb8861ae
 image_processing: long-edge-1600-q82
-note: '一张 1870 年的东南亚纪实照片：曼谷一处水岸边停靠的船只。记录出自荷兰国家博物馆（编号 RP-F-F01197-Q），属「东南亚旅行 50 帧」相册，压印标记为 G.R. Lambert & Co 新加坡，以
-  CC0 开放。
+note: '一张 1870 年的东南亚纪实照片：曼谷一处水岸边停靠的船只。记录出自荷兰国家博物馆（编号 RP-F-F01197-Q），属「东南亚旅行 50 帧」相册，压印标记为 G.R. Lambert & Co 新加坡，以 CC0 开放。
 
 
   源站著录写明：照片正面有 G.R. Lambert & Co 新加坡压印，属一册 50 帧的东南亚旅行相册；画面为曼谷水边的船。1870 年代的曼谷是河道之城：湄南河及其支流是城市的动脉，船是主要交通工具，岸边的码头、货栈与船屋构成水都的日常——河道即街道，船即车辆，城市的节奏跟着水走。这类照片多由旅行摄影师拍摄并收入相册，是海峡殖民地与暹罗贸易往来的图像见证：每一册相册里的曼谷，都从这条河开始。
@@ -85,6 +83,13 @@ note: '一张 1870 年的东南亚纪实照片：曼谷一处水岸边停靠的�
   看这张照片先找船的类型与数量：长尾船、货船还是渡船；再看岸线——船与岸的关系，是读水都生活的第一把钥匙。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Boten aan de kade van een water in Bangkok》，作者或署名为Rijksmuseum，年代著录为1870。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1870 and attributed to Rijksmuseum, Boten aan de kade van een water in Bangkok uses photographic
+  print to address selected themes imagery in the visual culture of Southeast Asia. Read it as part of regional visual tradition,
+  comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为东南亚序列补充一件纪实照片样本，年代著录为1870，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Southeast Asia sequence, Boten aan de kade van een water in Bangkok (Rijksmuseum, 1870) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Boten aan de kade van een water in Ban](https://photo19c.chenhua.net/photos/1870s/auto-c87e451f-55f2f3e3.jpg)
@@ -94,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录写明：照片正面有 G.R. Lambert & Co 新加坡压印，属一册 50 帧的东南亚旅行相册；画面为曼谷水边的船。1870 年代的曼谷是河道之城：湄南河及其支流是城市的动脉，船是主要交通工具，岸边的码头、货栈与船屋构成水都的日常——河道即街道，船即车辆，城市的节奏跟着水走。这类照片多由旅行摄影师拍摄并收入相册，是海峡殖民地与暹罗贸易往来的图像见证：每一册相册里的曼谷，都从这条河开始。
 
 看这张照片先找船的类型与数量：长尾船、货船还是渡船；再看岸线——船与岸的关系，是读水都生活的第一把钥匙。
+
+## English
+
+Dated around 1870 and attributed to Rijksmuseum, Boten aan de kade van een water in Bangkok uses photographic print to address selected themes imagery in the visual culture of Southeast Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Southeast Asia sequence, Boten aan de kade van een water in Bangkok (Rijksmuseum, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

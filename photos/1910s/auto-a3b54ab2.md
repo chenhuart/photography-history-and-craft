@@ -37,10 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T11:45:08'
   raw_license: Public domain
   credit: National Photo Company Collection
-  description: 'Happy Walker''s Orchestra LCCN2016824248 | Title: Happy Walker''s Orchestra Abstract/medium: 1 negative
-    : glass ; 8 x 10 in. or smaller. | Library of Congress Catalog: http://lccn.loc.gov/2016824248 Image download:
-    http://cdn.loc.gov/service/pnp/npcc/30500/30593v.jpg Original url: https://www.loc.gov/pictures/item/2016824248/
-    | between 1910 and 1920 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1910-00-00T00:00:00Z/9,P1326,+1920-00-00T00:00:00Z/9'
+  description: 'Happy Walker''s Orchestra LCCN2016824248 | Title: Happy Walker''s Orchestra Abstract/medium: 1 negative :
+    glass ; 8 x 10 in. or smaller. | Library of Congress Catalog: http://lccn.loc.gov/2016824248 Image download: http://cdn.loc.gov/service/pnp/npcc/30500/30593v.jpg
+    Original url: https://www.loc.gov/pictures/item/2016824248/ | between 1910 and 1920 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1910-00-00T00:00:00Z/9,P1326,+1920-00-00T00:00:00Z/9'
   date_original: '1910'
   source_ref: File:Happy Walker's Orchestra LCCN2016824248.jpg
   file_or_record: File:Happy Walker's Orchestra LCCN2016824248.jpg
@@ -80,6 +79,14 @@ note: '一张约 1910 至 1920 年间的新闻照片：Happy Walker 乐队的合
   来源为美国国会图书馆 National Photo Company 收藏，公有领域。看这张照片先数乐器与人数：弦乐、管乐与打击乐的比例，能反推这支乐队的演奏风格与编制规模——一张合影里就是一份声音清单；与同系列另一版本对比，服装与队列的微调说明照片经过了精心的棚内安排。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Happy Walker's Orchestra LCCN201682424》，作者或署名为National Photo Company Collection，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Happy Walker''s Orchestra LCCN201682424 by National Photo Company Collection (c. 1910) is a photographic
+  print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme:
+  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Happy Walker's Orchestra LCCN201682424 (National Photo Company Collection,
+  1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Happy Walker's Orchestra LCCN201682424](https://photo20c.chenhua.net/photos/1910s/auto-a3b54ab2-f20a4ceb.jpg)
@@ -89,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 与同系列其他编号为同一乐队的不同批次留影：National Photo Company 长期记录华盛顿特区的人物与社交生活，舞曲乐队是其中常见的拍摄对象——留声机尚未普及的年代，舞会现场的乐队是城市娱乐生活的核心配置，这类合影既是宣传也是行业档案：乐队靠照片被预订，照片靠乐队被需要。
 
 来源为美国国会图书馆 National Photo Company 收藏，公有领域。看这张照片先数乐器与人数：弦乐、管乐与打击乐的比例，能反推这支乐队的演奏风格与编制规模——一张合影里就是一份声音清单；与同系列另一版本对比，服装与队列的微调说明照片经过了精心的棚内安排。
+
+## English
+
+Happy Walker's Orchestra LCCN201682424 by National Photo Company Collection (c. 1910) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Happy Walker's Orchestra LCCN201682424 (National Photo Company Collection, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

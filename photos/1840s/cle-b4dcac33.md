@@ -75,6 +75,14 @@ note: '一张约 1848 年的照片：源站题名「Portrait of a Young Boy」�
   看这张照片先找男孩的神情：那个年代的儿童肖像普遍如此，镜头前的孩子都提前学会了大人物的沉稳——这份沉稳不是性格，是工艺要求的产物。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Portrait of a Young Boy》，作者或署名为Louis-Adolphe Humbert de Molard，年代著录为c. 1848。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Portrait of a Young Boy by Louis-Adolphe Humbert de Molard (c. 1848) is a photographic print work in the
+  regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the
+  main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1848，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Portrait of a Young Boy (Louis-Adolphe Humbert de Molard, 1848) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Portrait of a Young Boy](https://photo19c.chenhua.net/photos/1840s/cle-b4dcac33-bfae5522.jpg)
@@ -84,3 +92,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1848 年是法国二月革命与摄影术普及交汇的年份：银版肖像在巴黎已不是稀罕物，中产家庭开始为孩子留影。这张少年像属于当时肖像作品的一路：曝光数十秒，孩子必须在镜头前保持极端的静止，于是「不配合」被压制成一种超龄的安静。照片为纪实照片类别，1840 年代末法国肖像多为银版或蜡纸印相，源站未注明具体工艺。
 
 看这张照片先找男孩的神情：那个年代的儿童肖像普遍如此，镜头前的孩子都提前学会了大人物的沉稳——这份沉稳不是性格，是工艺要求的产物。
+
+## English
+
+Portrait of a Young Boy by Louis-Adolphe Humbert de Molard (c. 1848) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Portrait of a Young Boy (Louis-Adolphe Humbert de Molard, 1848) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

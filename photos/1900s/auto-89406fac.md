@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T11:34:58'
   raw_license: Public domain
   credit: File URL IIIF manifest Catalog record
-  description: '1900 Interior View (approximately 1900) - DPLA - 9b38df3cab7f3b9edd646a43179591c6 | A woman holding
-    a small book stands next to a table and bookshelf in this interior view of a home around 1900. The room also
-    contains a guitar, music stand and an upholstered chair. Terms associated with the photograph are: dwellings
-    | living rooms | File URL IIIF manifest Catalog record | 1900'
+  description: '1900 Interior View (approximately 1900) - DPLA - 9b38df3cab7f3b9edd646a43179591c6 | A woman holding a small
+    book stands next to a table and bookshelf in this interior view of a home around 1900. The room also contains a guitar,
+    music stand and an upholstered chair. Terms associated with the photograph are: dwellings | living rooms | File URL IIIF
+    manifest Catalog record | 1900'
   date_original: '1900'
   source_ref: File:1900 Interior View (approximately 1900) - DPLA - 9b38df3cab7f3b9edd646a43179591c6.jpg
   file_or_record: File:1900 Interior View (approximately 1900) - DPLA - 9b38df3cab7f3b9edd646a43179591c6.jpg
@@ -85,6 +85,16 @@ note: '一张约 1900 年的室内纪实照片：一位手持小册子的女子�
   看这张照片先找吉他、谱架与书架的组合，再想「起居室」这个词——1900 年的客厅既是接待空间，也是家庭文化的舞台。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《1900 Interior View (approximately 1900) - DPLA - 9b38df3cab7f3b9edd646a43179591c》，作者或署名为File
+  URL IIIF manifest Catalog record，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 1900 Interior View (approximately 1900) - DPLA - 9b38df3cab7f3b9edd646a43179591c6 (File URL IIIF manifest
+  Catalog record, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition
+  and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials,
+  then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, 1900 Interior View (approximately 1900) - DPLA - 9b38df3cab7f3b9edd646a43179591c
+  (File URL IIIF manifest Catalog record, 1900) serves as a photographic print example of selected themes imagery and a point
+  of comparison with related works from the same region and across regions.
 ---
 
 ![1900 Interior View (approximately 1900) - DPLA - 9b38df3cab7f3b9edd646a43179591c6](https://photo20c.chenhua.net/photos/1900s/auto-89406fac-f65cc760.jpg)
@@ -96,3 +106,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 DPLA 的收藏来自各地图书馆与档案馆的数字化联合。公有领域意味着可自由利用。
 
 看这张照片先找吉他、谱架与书架的组合，再想「起居室」这个词——1900 年的客厅既是接待空间，也是家庭文化的舞台。
+
+## English
+
+1900 Interior View (approximately 1900) - DPLA - 9b38df3cab7f3b9edd646a43179591c6 (File URL IIIF manifest Catalog record, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, 1900 Interior View (approximately 1900) - DPLA - 9b38df3cab7f3b9edd646a43179591c (File URL IIIF manifest Catalog record, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

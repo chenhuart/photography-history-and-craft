@@ -39,12 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-09T07:21:30'
   raw_license: CC0
   credit: Rijksmuseum
-  description: 'Schepen en roeiboten in de haven van Singapore Harbour, S.pore (titel op object), RP-F-F01197-AE
-    | Identificatie Titel(s): Schepen en roeiboten in de haven van Singapore. Harbour, S.pore (titel op object)
-    Objecttype: foto Objectnummer: RP-F-F01197-AE Opschriften / Merken: blindstempel, recto: ‘G.R. Lambert Singapore’negatiefnummer,
-    recto: ‘6’ Omschrijving: Onderdeel van Album met 50 foto''s van een reis door Zuidoost-Azië. Vervaardiging Vervaardiger:
-    fotograaf: G.R. Lambert & Co. Plaats vervaardiging: Singapore Datering: ca. 1870 - ca. 1900 Fysieke kenmerken:
-    albuminedruk Materiaal: papier foto'
+  description: 'Schepen en roeiboten in de haven van Singapore Harbour, S.pore (titel op object), RP-F-F01197-AE | Identificatie
+    Titel(s): Schepen en roeiboten in de haven van Singapore. Harbour, S.pore (titel op object) Objecttype: foto Objectnummer:
+    RP-F-F01197-AE Opschriften / Merken: blindstempel, recto: ‘G.R. Lambert Singapore’negatiefnummer, recto: ‘6’ Omschrijving:
+    Onderdeel van Album met 50 foto''s van een reis door Zuidoost-Azië. Vervaardiging Vervaardiger: fotograaf: G.R. Lambert
+    & Co. Plaats vervaardiging: Singapore Datering: ca. 1870 - ca. 1900 Fysieke kenmerken: albuminedruk Materiaal: papier
+    foto'
   date_original: '1870'
   source_ref: File:Schepen en roeiboten in de haven van Singapore Harbour, S.pore (titel op object), RP-F-F01197-AE.jpg
   file_or_record: File:Schepen en roeiboten in de haven van Singapore Harbour, S.pore (titel op object), RP-F-F01197-AE.jpg
@@ -76,8 +76,8 @@ image_repo: 19century
 image_original_sha256: 33a966383183f19d0f6f576375509b2c2b6f6f299c77941f8fd2ce258ad7ae5e
 image_processing: long-edge-1600-q82
 topic_note: 人工按题名/画面复核校正
-note: '一张 1870 年的东南亚纪实照片：新加坡港（Singapore Harbour）的船只与舢板。记录出自荷兰国家博物馆（编号 RP-F-F01197-AE），属「东南亚旅行 50 帧」相册，压印标记为 G.R.
-  Lambert 新加坡，照片背面有负片编号「6」，以 CC0 开放。
+note: '一张 1870 年的东南亚纪实照片：新加坡港（Singapore Harbour）的船只与舢板。记录出自荷兰国家博物馆（编号 RP-F-F01197-AE），属「东南亚旅行 50 帧」相册，压印标记为 G.R. Lambert 新加坡，照片背面有负片编号「6」，以
+  CC0 开放。
 
 
   源站著录写明：照片正面有 G.R. Lambert 新加坡压印与负片编号，属一册 50 帧的东南亚旅行相册；画面为新加坡港的船与舢板。1870 年代的新加坡是海峡殖民地核心港：蒸汽船与本地舢板同港，货物、旅客与补给在此交汇，港口照片因此是读贸易史的入口。这类照片既是记录，也是商品——旅行相册里的港口图，是那个年代「环游世界」的常见一站；照片因此既是地理记录，也是旅行文化的样本。
@@ -86,6 +86,14 @@ note: '一张 1870 年的东南亚纪实照片：新加坡港（Singapore Harbou
   看这张照片先找船的种类：西式帆船、蒸汽船与舢板的并存；再看码头与水面——港口照片的价值，正在于保存多种交通方式同框的瞬间。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Schepen en roeiboten in de haven van Singapore Harbour, S.pore》，作者或署名为Rijksmuseum，年代著录为1870。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1870 and attributed to Rijksmuseum, Schepen en roeiboten in de haven van Singapore Harbour, S.pore
+  uses photographic print to address landscape imagery in the visual culture of Southeast Asia. Read it as part of regional
+  visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为东南亚序列补充一件纪实照片样本，年代著录为1870，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Southeast Asia sequence, Schepen en roeiboten in de haven van Singapore Harbour, S.pore (Rijksmuseum,
+  1870) serves as a photographic print example of landscape imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Schepen en roeiboten in de haven van S](https://photo19c.chenhua.net/photos/1870s/auto-db5ba509-33a96638.jpg)
@@ -95,3 +103,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录写明：照片正面有 G.R. Lambert 新加坡压印与负片编号，属一册 50 帧的东南亚旅行相册；画面为新加坡港的船与舢板。1870 年代的新加坡是海峡殖民地核心港：蒸汽船与本地舢板同港，货物、旅客与补给在此交汇，港口照片因此是读贸易史的入口。这类照片既是记录，也是商品——旅行相册里的港口图，是那个年代「环游世界」的常见一站；照片因此既是地理记录，也是旅行文化的样本。
 
 看这张照片先找船的种类：西式帆船、蒸汽船与舢板的并存；再看码头与水面——港口照片的价值，正在于保存多种交通方式同框的瞬间。
+
+## English
+
+Dated around 1870 and attributed to Rijksmuseum, Schepen en roeiboten in de haven van Singapore Harbour, S.pore uses photographic print to address landscape imagery in the visual culture of Southeast Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Southeast Asia sequence, Schepen en roeiboten in de haven van Singapore Harbour, S.pore (Rijksmuseum, 1870) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

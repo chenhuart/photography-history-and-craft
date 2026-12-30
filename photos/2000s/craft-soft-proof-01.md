@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-11T21:40:14'
   raw_license: CC BY-SA 2.0
   credit: https://www.flickr.com/photos/boston_public_library/2357160647/
-  description: 'Color proof of Alley beer advertisement: File name: 07_06_000007 Title: Color proof of Alley beer
-    advertisement Date issued: 1880 (approximate) Physical description: 1 print (poster) : chromolithograp'
+  description: 'Color proof of Alley beer advertisement: File name: 07_06_000007 Title: Color proof of Alley beer advertisement
+    Date issued: 1880 (approximate) Physical description: 1 print (poster) : chromolithograp'
   date_original: '2007-09-27 12:05:18'
   source_ref: File:Color proof of Alley beer advertisement.jpg
   file_or_record: File:Color proof of Alley beer advertisement.jpg
@@ -68,6 +68,14 @@ note: '一张约 1880 年的 Alley 啤酒广告彩色打样照片：记录由 Bo
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: c19b2c4b3515a2711ebba9631a449fbe472baf26a12f3f3247138517651d43d1
+description_zh: 本页是一件收录于北美图像序列的摄影文献《啤酒广告彩色打样》，作者或署名为Boston Public Library (BPL)，年代著录为2007-09-27 12:05:18。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Color proof of Alley beer advertisement.jpg (Boston Public Library (BPL), c. 2007) is a photography work from
+  North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为2007-09-27 12:05:18，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Color proof of Alley beer advertisement.jpg (Boston Public Library (BPL), 2007)
+  serves as a photography example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 
@@ -76,3 +84,9 @@ image_sha256: c19b2c4b3515a2711ebba9631a449fbe472baf26a12f3f3247138517651d43d1
 一张约 1880 年的 Alley 啤酒广告彩色打样照片：记录由 Boston Public Library (BPL) 上传，来源维基共享资源，授权 CC BY-SA 2.0。画面呈现 Alley 啤酒广告的彩色打样——印刷前的色彩确认：打样的逻辑从石版印刷时代就存在，屏幕只是新载体；打样师在正式量产前用样张核对颜色、对版与细节，错误在样张上暴露，成本只有一张纸，这笔「学费」永远比量产后的返工便宜。软打样是屏幕上的模拟输出：用打印机的 ICC 特性文件在屏幕上预览成品效果，正式打印前先在屏幕上「打」一遍，省纸省墨省等待；但屏幕永远不等于纸，最终验证还得靠试印——1880 年的石版打样与今天的软打样，逻辑完全一致：先让颜色落在纸上，再决定量产。
 
 这张打样先看颜色：广告色的饱和度与套准——打样的价值就在「先错后印」；再看版式——文字与图形的关系在打样上定型。
+
+## English
+
+Color proof of Alley beer advertisement.jpg (Boston Public Library (BPL), c. 2007) is a photography work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the North America sequence, Color proof of Alley beer advertisement.jpg (Boston Public Library (BPL), 2007) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -37,10 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T10:08:33'
   raw_license: Public domain
   credit: Horace Nicholls
-  description: The Shipbuilding Industry in Britain, 1914-1918 Q20117 | The Shipbuilding Industry in Britain, 1914-1918
-    Workers removing bilge blocks in preparation for the launch of a Standard ship at a shipyard in Sunderland.
-    | http://media.iwm.org.uk/iwm/mediaLib//278/media-278051/large.jpg This photograph Q 20117 comes from the collections
-    of the Imperial War Museums . | between 1914 and 1918 date QS:P571,+1914-00-00T00:00:00Z/8,P1319,+1914-00-00T00:00:00Z/9,P1326,+1918-00-00T00:00:00Z/9
+  description: The Shipbuilding Industry in Britain, 1914-1918 Q20117 | The Shipbuilding Industry in Britain, 1914-1918 Workers
+    removing bilge blocks in preparation for the launch of a Standard ship at a shipyard in Sunderland. | http://media.iwm.org.uk/iwm/mediaLib//278/media-278051/large.jpg
+    This photograph Q 20117 comes from the collections of the Imperial War Museums . | between 1914 and 1918 date QS:P571,+1914-00-00T00:00:00Z/8,P1319,+1914-00-00T00:00:00Z/9,P1326,+1918-00-00T00:00:00Z/9
   date_original: '1914'
   source_ref: File:The Shipbuilding Industry in Britain, 1914-1918 Q20117.jpg
   file_or_record: File:The Shipbuilding Industry in Britain, 1914-1918 Q20117.jpg
@@ -73,8 +72,8 @@ image_original_sha256: f0005fd951ff4831b09452adfe7d2ba3967b56f072099b2692495d351
 image_processing: long-edge-1600-q82
 title_original: 'The Shipbuilding Industry in Britain, '
 title_note: 按源站描述补全题名
-note: '一张 1914 至 1918 年间的纪实照片：英国桑德兰船厂，工人拆除船台支撑墩，为一艘标准型货船下水做准备（Q20117 版本）。记录署名战时官方摄影师 Horace Nicholls，藏帝国战争博物馆，公有领域；与同场景
-  Q20115、Q20116 为连拍系列。
+note: '一张 1914 至 1918 年间的纪实照片：英国桑德兰船厂，工人拆除船台支撑墩，为一艘标准型货船下水做准备（Q20117 版本）。记录署名战时官方摄影师 Horace Nicholls，藏帝国战争博物馆，公有领域；与同场景 Q20115、Q20116
+  为连拍系列。
 
 
   战时英国船厂以标准船计划批量建造货船，桑德兰的船台照片以连续编号记录了下水前后的工序——拆除船台支撑墩只是其中一个瞬间。这种系统拍摄让照片集成为一部图像化的工业档案，比单张照片更接近生产现场的真实节奏。
@@ -83,6 +82,14 @@ note: '一张 1914 至 1918 年间的纪实照片：英国桑德兰船厂，工�
   来源为帝国战争博物馆藏战时摄影档案（编号 Q 20117），公有领域。看这张照片先与同组照片对比：工人动作的细微变化说明这是连拍——一张照片是记录，一组连拍就是时间，这是这批战时工业照最独特的观看方式。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《The Shipbuilding Industry in Britain, 1914-1918 Q20117》，作者或署名为Horace Nicholls，年代著录为1914。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'The Shipbuilding Industry in Britain, 1914-1918 Q20117 by Horace Nicholls (c. 1914) is a photographic print
+  work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main
+  subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1914，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, The Shipbuilding Industry in Britain, 1914-1918 Q20117 (Horace Nicholls, 1914) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![The Shipbuilding Industry in Britain, 1914-1918 Q20117](https://photo20c.chenhua.net/photos/1910s/auto-bfef1847-f0005fd9.jpg)
@@ -92,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 战时英国船厂以标准船计划批量建造货船，桑德兰的船台照片以连续编号记录了下水前后的工序——拆除船台支撑墩只是其中一个瞬间。这种系统拍摄让照片集成为一部图像化的工业档案，比单张照片更接近生产现场的真实节奏。
 
 来源为帝国战争博物馆藏战时摄影档案（编号 Q 20117），公有领域。看这张照片先与同组照片对比：工人动作的细微变化说明这是连拍——一张照片是记录，一组连拍就是时间，这是这批战时工业照最独特的观看方式。
+
+## English
+
+The Shipbuilding Industry in Britain, 1914-1918 Q20117 by Horace Nicholls (c. 1914) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, The Shipbuilding Industry in Britain, 1914-1918 Q20117 (Horace Nicholls, 1914) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

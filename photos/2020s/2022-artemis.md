@@ -77,6 +77,13 @@ note: '一帧 2022 年 8 月的影像：阿尔忒弥斯 I 任务的飞行准备�
   补充：画面为飞行准备评审现场，人员与设备构成场景；观看时先找评审席的位置，再看设备屏幕。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的航天影像文献《阿尔忒弥斯 I 飞行准备评审》，作者或署名为NASA，年代著录为2022-08-22。它来自NASA，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 阿尔忒弥斯 I 飞行准备评审 (NASA, c. 2022) is a photographic print work from North America, placed within regional visual
+  tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of
+  materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为北美序列补充一件航天影像样本，年代著录为2022-08-22，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, 阿尔忒弥斯 I 飞行准备评审 (NASA, 2022) serves as a photographic print example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![阿尔忒弥斯 I 飞行准备评审](https://photo21c.chenhua.net/photos/2020s/2022-artemis-a8586db0.jpg)
@@ -87,3 +94,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧影像先看屏幕与材料：会议桌的形状决定谁在说话——评审照片的构图，就是任务权力的构图。
 补充：画面为飞行准备评审现场，人员与设备构成场景；观看时先找评审席的位置，再看设备屏幕。
+
+## English
+
+阿尔忒弥斯 I 飞行准备评审 (NASA, c. 2022) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the North America sequence, 阿尔忒弥斯 I 飞行准备评审 (NASA, 2022) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

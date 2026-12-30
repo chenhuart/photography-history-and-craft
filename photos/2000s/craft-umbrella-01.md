@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-10T20:35:41'
   raw_license: CC BY 2.0
   credit: https://www.flickr.com/photos/aunto/2950803646/
-  description: 'Photographic studio setup. This particular set-up: Main through a dark umbrella 45 degrees from
-    subject. Fill, using a soft box, almost straight on. Hairlight (softbox) lighting the back of the scree…'
+  description: 'Photographic studio setup. This particular set-up: Main through a dark umbrella 45 degrees from subject. Fill,
+    using a soft box, almost straight on. Hairlight (softbox) lighting the back of the scree…'
   date_original: 2008-10-15
   source_ref: File:Photographic studio setup.jpg
   file_or_record: File:Photographic studio setup.jpg
@@ -68,6 +68,13 @@ note: '一张 2008 年 10 月 15 日由 Aunt Owwee 拍摄的影室布光设置�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: c4ce34295f0096ddbabe578e78da51fafa0d9f2de76f73f656ead3697de02d42
+description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《伞灯影室设置》，作者或署名为Aunt Owwee，年代著录为2008-10-15。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Photographic studio setup.jpg (Aunt Owwee, c. 2008) is a photographic print work from Europe, placed within
+  regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and
+  the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2008-10-15，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Photographic studio setup.jpg (Aunt Owwee, 2008) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -76,3 +83,9 @@ image_sha256: c4ce34295f0096ddbabe578e78da51fafa0d9f2de76f73f656ead3697de02d42
 一张 2008 年 10 月 15 日由 Aunt Owwee 拍摄的影室布光设置照片：记录来源维基共享资源，授权 CC BY 2.0。画面呈现影室布光设置实拍：主光经深色伞以 45° 打向被摄体，辅光用柔光箱，另加轮廓光——伞作为控光修饰器的典型示例；深色伞（伞面为黑色或深色反光布）比柔光箱便宜、比裸灯柔和，是外拍影室的性价比之选，伞的便携性让它成为外景布光的第一选择。伞灯的角度决定光质：45° 主光定调、柔光箱辅光补暗、轮廓光分离——伞比柔光箱便宜，效果接近，外拍首选；布光的性价比就藏在「用便宜的附件做够用的光」里。
 
 伞灯先算角度：45° 是经典的主光入射角，光从侧上方向下打；再看灯与伞的相对位置——跳伞（伞面反射）与直打（伞面透射）的光质完全不同。伞灯的角度与距离决定光斑大小：离被摄体越近光越散，越远光越聚——布光的几何学就是距离与角度的算术。
+
+## English
+
+Photographic studio setup.jpg (Aunt Owwee, c. 2008) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Photographic studio setup.jpg (Aunt Owwee, 2008) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

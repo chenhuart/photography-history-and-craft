@@ -75,6 +75,14 @@ note: '一张 1878–80 年间的蛋白印相照片：「Fort Attock with Bridge
   看这张照片先读三要素的位置：城堡、浮桥与城镇在印度河两岸如何排布——这类全景的看点是「控制线」：谁在渡口立了城与桥，谁就管住了水的通路；再看河面的宽度，它解释了浮桥的必要性。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Fort Attock with Bridge of Boats and Khairabad》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Fort Attock with Bridge of Boats and Khairabad by John Burke (c. 1878) is a albumen print work in the regional
+  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
+  is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1878–80，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Fort Attock with Bridge of Boats and Khairabad (John Burke, 1878) serves
+  as a albumen print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Fort Attock with Bridge of Boats and Khairabad](https://photo19c.chenhua.net/photos/1870s/cle-8feb5f7f-7603bc70.jpg)
@@ -84,3 +92,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这批照片多为 1878–80 年间英属印度军队在西北 frontier 的行军记录：阿托克（Attock）位于印度河上的渡口要地，城堡、浮桥与对岸的海拉巴德构成一组「渡河点全景」——河流在这里被工程（浮桥）与武力（城堡）共同驯服，照片的价值正是记录这种驯服的形态：桥怎么跨、城怎么守、镇怎么布。蛋白印相是当时照片复制的主流工艺：以蛋清与盐调感光纸分版接触印相，适合成批流通，画面呈温润的银褐色调。Burke 的署名说明这批照片多与随军摄影团队相关，具体拍摄者身份以馆藏著录为准。
 
 看这张照片先读三要素的位置：城堡、浮桥与城镇在印度河两岸如何排布——这类全景的看点是「控制线」：谁在渡口立了城与桥，谁就管住了水的通路；再看河面的宽度，它解释了浮桥的必要性。
+
+## English
+
+Fort Attock with Bridge of Boats and Khairabad by John Burke (c. 1878) is a albumen print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Fort Attock with Bridge of Boats and Khairabad (John Burke, 1878) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

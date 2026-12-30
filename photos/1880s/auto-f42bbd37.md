@@ -80,6 +80,13 @@ note: '一幅 1883 年的木刻插图：《The Deadly Stampede on the Brooklyn B
   看这幅插图先找桥面人群的姿态与构图中心——踩踏事件的核心是人群的拥挤与失控，画家的笔触多半聚焦于此；再想新闻图像的立场：事件报道的画既是记录，也是叙事，构图决定读者如何「在场」。构图决定读者如何「在场」，这是新闻插图的叙事力量。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的木刻插图文献《The Deadly Stampede on the Brooklyn Bridge》，作者或署名为Frank Leslie，年代著录为1883。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1883 and attributed to Frank Leslie, The Deadly Stampede on the Brooklyn Bridge uses photographic
+  print to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition,
+  comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为北美序列补充一件木刻插图样本，年代著录为1883，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, The Deadly Stampede on the Brooklyn Bridge (Frank Leslie, 1883) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![The Deadly Stampede on the Brooklyn Bridge](https://photo19c.chenhua.net/photos/1880s/auto-f42bbd37-2bf8cdd6.png)
@@ -91,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 19 世纪末，新闻插图是大众了解事件的主要方式，木刻复制让画稿能大量印行。
 
 看这幅插图先找桥面人群的姿态与构图中心——踩踏事件的核心是人群的拥挤与失控，画家的笔触多半聚焦于此；再想新闻图像的立场：事件报道的画既是记录，也是叙事，构图决定读者如何「在场」。构图决定读者如何「在场」，这是新闻插图的叙事力量。
+
+## English
+
+Dated around 1883 and attributed to Frank Leslie, The Deadly Stampede on the Brooklyn Bridge uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the North America sequence, The Deadly Stampede on the Brooklyn Bridge (Frank Leslie, 1883) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

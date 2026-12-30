@@ -37,12 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-09T10:22:52'
   raw_license: Public domain
   credit: Hiram Bingham III
-  description: 'Bird''s-eye view of Machu Picchu (during clearing) and the Urubamba Cañon | On top of the ridge
-    at the foot of the hill called Huayna Picchu and protected on all sides by precipices and on three sides by
-    the rapids of the Urubamba River, the wonderful Inca city of Machu Picchu, discovered in 1911, was one of the
-    principal scenes of action of the Peruvian Expedition of 1912. The mountains in the distance forming the fringe
-    of the Grand Cañon of the Urubamba are from five to seven thousand feet above the river, which at this point
-    is six thousand feet above the sea. | Internet Archive identifier '
+  description: 'Bird''s-eye view of Machu Picchu (during clearing) and the Urubamba Cañon | On top of the ridge at the foot
+    of the hill called Huayna Picchu and protected on all sides by precipices and on three sides by the rapids of the Urubamba
+    River, the wonderful Inca city of Machu Picchu, discovered in 1911, was one of the principal scenes of action of the Peruvian
+    Expedition of 1912. The mountains in the distance forming the fringe of the Grand Cañon of the Urubamba are from five
+    to seven thousand feet above the river, which at this point is six thousand feet above the sea. | Internet Archive identifier '
   date_original: '1912'
   source_ref: File:Machu Picchu and the Urubamba Canyon.jpg
   file_or_record: File:Machu Picchu and the Urubamba Canyon.jpg
@@ -73,8 +72,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 5f0745075bb8aeec055221f3ea8bca8ec9c4e613a7f5b42db0ae87fae996e7b1
 image_processing: long-edge-1600-q82
-note: '一张 1912 年的照片：马丘比丘与 Urubamba 峡谷的鸟瞰（清理进行中）。记录关联 Hiram Bingham III，刊于《国家地理》杂志报道，经维基共享资源开放，公有领域；源站著录：遗址位于 Huayna
-  Picchu 山脚山脊上，三面被悬崖与 Urubamba 河激流保护。
+note: '一张 1912 年的照片：马丘比丘与 Urubamba 峡谷的鸟瞰（清理进行中）。记录关联 Hiram Bingham III，刊于《国家地理》杂志报道，经维基共享资源开放，公有领域；源站著录：遗址位于 Huayna Picchu
+  山脚山脊上，三面被悬崖与 Urubamba 河激流保护。
 
 
   1912 年考察队清理马丘比丘期间，这批鸟瞰照片记录了遗址与峡谷的整体关系——城市、山脊与河流的地理格局在照片中一目了然。照片由考察队或随队摄影者拍摄，刊于《国家地理》，使『失落的印加城市』第一次以全景姿态进入公众视野：一张鸟瞰，就是一个地理发现。
@@ -83,6 +82,14 @@ note: '一张 1912 年的照片：马丘比丘与 Urubamba 峡谷的鸟瞰（清
   来源为维基共享资源，公有领域。看这张照片先按著录找地理要素：山脊、悬崖、河流与城址的位置关系——照片的价值在于把考古发现还原为地理事实，没有这张鸟瞰，遗址只是石头堆；有了它，遗址才成为『城市』；注意清理痕迹与未清理区域的对比。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Machu Picchu and the Urubamba Canyon》，作者或署名为Hiram Bingham III，年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Machu Picchu and the Urubamba Canyon by Hiram Bingham III (c. 1912) is a photographic print work in the regional
+  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
+  is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Machu Picchu and the Urubamba Canyon (Hiram Bingham III, 1912) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Machu Picchu and the Urubamba Canyon](https://photo20c.chenhua.net/photos/1910s/auto-fdf07479-5f074507.jpg)
@@ -92,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1912 年考察队清理马丘比丘期间，这批鸟瞰照片记录了遗址与峡谷的整体关系——城市、山脊与河流的地理格局在照片中一目了然。照片由考察队或随队摄影者拍摄，刊于《国家地理》，使『失落的印加城市』第一次以全景姿态进入公众视野：一张鸟瞰，就是一个地理发现。
 
 来源为维基共享资源，公有领域。看这张照片先按著录找地理要素：山脊、悬崖、河流与城址的位置关系——照片的价值在于把考古发现还原为地理事实，没有这张鸟瞰，遗址只是石头堆；有了它，遗址才成为『城市』；注意清理痕迹与未清理区域的对比。
+
+## English
+
+Machu Picchu and the Urubamba Canyon by Hiram Bingham III (c. 1912) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Machu Picchu and the Urubamba Canyon (Hiram Bingham III, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

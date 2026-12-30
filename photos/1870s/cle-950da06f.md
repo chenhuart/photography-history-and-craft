@@ -75,6 +75,13 @@ note: '一张 1878–80 年间的蛋白印相照片：「Safed Sang Camp from 51
   看这张照片先找两个营地：它们在画面里的位置与间距——这类「营望营」影像的看点是部署关系：距离交代了呼应与警戒；再看地形把它们如何分隔，山脊与谷地决定了营地的选择。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Safed Sang Camp from 51st Camp》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Safed Sang Camp from 51st Camp (John Burke, c. 1878) is a albumen print work from transregional contexts,
+  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
+  picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1878–80，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Safed Sang Camp from 51st Camp (John Burke, 1878) serves as a albumen
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Safed Sang Camp from 51st Camp](https://photo19c.chenhua.net/photos/1870s/cle-950da06f-3f9601f3.jpg)
@@ -84,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这批照片多为 1878–80 年间英属印度军队在西北 frontier 的行军记录：萨菲德桑是开伯尔一带的地名，题名里的「第 51 营地」指向英军第 51 轻步兵团的驻营位置——「从某营望某营」的取景，说明照片记录的是营地之间的相互瞰视与部署关系：两支驻军的间距、视线与地形，都是行军影像关心的部署情报。蛋白印相是当时照片复制的主流工艺：以蛋清与盐调感光纸分版接触印相，适合成批流通。Burke 的署名说明这批照片多与随军摄影团队相关，具体拍摄者身份以馆藏著录为准。
 
 看这张照片先找两个营地：它们在画面里的位置与间距——这类「营望营」影像的看点是部署关系：距离交代了呼应与警戒；再看地形把它们如何分隔，山脊与谷地决定了营地的选择。
+
+## English
+
+Safed Sang Camp from 51st Camp (John Burke, c. 1878) is a albumen print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Safed Sang Camp from 51st Camp (John Burke, 1878) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

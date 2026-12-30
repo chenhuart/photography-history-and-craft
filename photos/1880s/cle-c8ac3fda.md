@@ -71,6 +71,14 @@ note: '一张约 1887 年的照片「Hong Lim Green, Singapore」：新加坡（
   19 世纪后期的新加坡是海峡殖民地的贸易枢纽，伦敦立体摄影公司是当时世界上最大的立体照片出版商，以幻灯片形式在全球分发风景照，把「帝国的角落」视觉化并批量卖给英国家庭——这张绿地影像正是这一出版工程的产物。看这张照片先找绿地与周边建筑的边界：殖民城市的规划感在绿地影像里最明显——公园是谁的公园，城市空间的归属写在布局里；绿地是帝国的客厅，而客厅的布置从来不是自然形成的。绿地是帝国的客厅，而客厅的布置从来不是自然形成的——规划感即归属。把帝国的角落视觉化，是立体照片出版工程的核心生意。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Hong Lim Green, Singapore》，作者或署名为London Stereoscopic and Photographic Com，年代著录为c. 1887。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Hong Lim Green, Singapore by London Stereoscopic and Photographic Company (c. 1887) is a photographic print
+  work in the regional visual tradition tradition of Southeast Asia. The image opens a selected themes theme: consider how
+  the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为东南亚序列补充一件纪实照片样本，年代著录为c. 1887，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Southeast Asia sequence, Hong Lim Green, Singapore (London Stereoscopic and Photographic Com, 1887) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Hong Lim Green, Singapore](https://photo19c.chenhua.net/photos/1880s/cle-c8ac3fda-ed6b07b3.jpg)
@@ -78,3 +86,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张约 1887 年的照片「Hong Lim Green, Singapore」：新加坡（Singapore）的直落亚逸（Hong Lim）绿地景观。记录署名 London Stereoscopic and Photographic Company（伦敦立体摄影公司，活跃 1854–1922），现藏克利夫兰艺术博物馆（编号 2022.340），CC0 开放。
 
 19 世纪后期的新加坡是海峡殖民地的贸易枢纽，伦敦立体摄影公司是当时世界上最大的立体照片出版商，以幻灯片形式在全球分发风景照，把「帝国的角落」视觉化并批量卖给英国家庭——这张绿地影像正是这一出版工程的产物。看这张照片先找绿地与周边建筑的边界：殖民城市的规划感在绿地影像里最明显——公园是谁的公园，城市空间的归属写在布局里；绿地是帝国的客厅，而客厅的布置从来不是自然形成的。绿地是帝国的客厅，而客厅的布置从来不是自然形成的——规划感即归属。把帝国的角落视觉化，是立体照片出版工程的核心生意。
+
+## English
+
+Hong Lim Green, Singapore by London Stereoscopic and Photographic Company (c. 1887) is a photographic print work in the regional visual tradition tradition of Southeast Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Southeast Asia sequence, Hong Lim Green, Singapore (London Stereoscopic and Photographic Com, 1887) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

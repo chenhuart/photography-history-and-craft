@@ -40,8 +40,8 @@ license_snapshot:
   raw_license: Public domain
   credit: 'Snyder, Frank R. Flickr: Miami U. Libraries - Digital Collections'
   description: 'Portrait photograph of baby standing on chair 1910 (3191530124) | Persistent URL: digital.lib.muohio.edu/u?/snyder,495
-    Subject (TGM): Infants; Children; Chairs; Portrait photographs; Location: Oxford, Ohio Photo ordered by Mrs.
-    Sam Brandenberg. | https://www.flickr.com/photos/muohio_digital_collections/3191530124/ | 1910-07'
+    Subject (TGM): Infants; Children; Chairs; Portrait photographs; Location: Oxford, Ohio Photo ordered by Mrs. Sam Brandenberg.
+    | https://www.flickr.com/photos/muohio_digital_collections/3191530124/ | 1910-07'
   date_original: '1910'
   source_ref: File:Portrait photograph of baby standing on chair 1910 (3191530124).jpg
   file_or_record: File:Portrait photograph of baby standing on chair 1910 (3191530124).jpg
@@ -81,6 +81,14 @@ note: '一张 1910 年 7 月的摄影棚肖像：站在椅子上的婴儿。记�
   来源为维基共享资源，公有领域。看这张照片先注意影棚背景布与椅子的摆位：背景简洁、道具单一，是棚拍的标准配置——这张照片的价值不在独创性，而在它记录了一个普通家庭在 1910 年为婴儿留影的常规仪式。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Portrait photograph of baby standing on chair 1910》，作者或署名为作者不详（源站未著录），年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Portrait photograph of baby standing on chair 1910 by the attributed maker (c. 1910) is a photographic print
+  work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider
+  how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Portrait photograph of baby standing on chair 1910 (the attributed maker,
+  1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Portrait photograph of baby standing o](https://photo20c.chenhua.net/photos/1910s/auto-c5450d2c-a3a24944.jpg)
@@ -90,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 世纪之交的婴儿照多由本地摄影棚拍摄，父母或亲属订购留念；『站在椅子上』是那个年代常见的pose——既利用椅子固定幼儿身体，又在构图上获得略高于视线的角度。这张照片的订购记录保留在源站著录中，说明照片与家庭之间有明确的所有权关系。
 
 来源为维基共享资源，公有领域。看这张照片先注意影棚背景布与椅子的摆位：背景简洁、道具单一，是棚拍的标准配置——这张照片的价值不在独创性，而在它记录了一个普通家庭在 1910 年为婴儿留影的常规仪式。
+
+## English
+
+Portrait photograph of baby standing on chair 1910 by the attributed maker (c. 1910) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Portrait photograph of baby standing on chair 1910 (the attributed maker, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

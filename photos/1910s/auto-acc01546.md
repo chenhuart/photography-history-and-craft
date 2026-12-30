@@ -37,12 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-09T11:44:36'
   raw_license: Public domain
   credit: Unknown
-  description: Howard Gill in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11713 | Photograph of aviator
-    Howard Gill in a Wright biplane at the Dominguez Hills Air Meet, 1912. The large biplane can be seen flying
-    at center flying forward . It has two broad wings and twin pusher propellers. Gill is seated in the middle of
-    the plane, slightly to the right of center. A large crowd of people and early-model automobiles is gathered
-    on the ground at right, while several large buildings are visible in the distance at left. | https://digitallibrary.usc.edu/CS.aspx?VP3=CMS3&VF=Home
-    | 1912
+  description: Howard Gill in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11713 | Photograph of aviator Howard
+    Gill in a Wright biplane at the Dominguez Hills Air Meet, 1912. The large biplane can be seen flying at center flying
+    forward . It has two broad wings and twin pusher propellers. Gill is seated in the middle of the plane, slightly to the
+    right of center. A large crowd of people and early-model automobiles is gathered on the ground at right, while several
+    large buildings are visible in the distance at left. | https://digitallibrary.usc.edu/CS.aspx?VP3=CMS3&VF=Home | 1912
   date_original: '1912'
   source_ref: File:Howard Gill in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11713.jpg
   file_or_record: File:Howard Gill in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11713.jpg
@@ -75,8 +74,7 @@ image_original_sha256: 13863121631c86a412c04d5259b1321ab34561eb8eb45eb7df8907c58
 image_processing: long-edge-1600-q82
 title_original: Howard Gill in a Wright biplane at the
 title_note: 按源站描述补全题名
-note: '一张约 1912 年的照片：飞行员 Howard Gill 驾驶莱特双翼机参加多明格斯山飞行集会。记录未署作者，经维基共享资源开放，公有领域；源站著录：大型双翼机居中向前飞行，双宽机翼与对转推进螺旋桨，Gill
-  坐于机身的中偏右位置，地面聚集大量观众与早期车辆。
+note: '一张约 1912 年的照片：飞行员 Howard Gill 驾驶莱特双翼机参加多明格斯山飞行集会。记录未署作者，经维基共享资源开放，公有领域；源站著录：大型双翼机居中向前飞行，双宽机翼与对转推进螺旋桨，Gill 坐于机身的中偏右位置，地面聚集大量观众与早期车辆。
 
 
   Howard Gill 与 Farnum Fish 等同为 1910 年代加州飞行集会的常客飞行员；莱特双翼机的对转推进布局（双桨反向旋转抵消扭矩）是早期航空工程的典型方案。这张照片记录了飞行中的瞬间，地面的观众与车辆提供了时代坐标——空中的人与地上的人，共同构成一场航空表演的完整画面。
@@ -85,6 +83,15 @@ note: '一张约 1912 年的照片：飞行员 Howard Gill 驾驶莱特双翼机
   来源为维基共享资源，公有领域。看这张照片先找螺旋桨与机翼的关系：推进式双桨在机身后方，与后世的拉进式布局相反——这种布局差异是判断早期飞机照片年代的直观线索；再看地面人群的朝向，所有人的头都仰向同一个方向。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Howard Gill in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11713》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Howard Gill in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11713 by the attributed maker (c.
+  1912) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens
+  a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source
+  record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Howard Gill in a Wright biplane at the Dominguez Hills Air Meet 1912
+  CHS-11713 (the attributed maker, 1912) serves as a photographic print example of selected themes imagery and a point of
+  comparison with related works from the same region and across regions.
 ---
 
 ![Howard Gill in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11713](https://photo20c.chenhua.net/photos/1910s/auto-acc01546-13863121.jpg)
@@ -94,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Howard Gill 与 Farnum Fish 等同为 1910 年代加州飞行集会的常客飞行员；莱特双翼机的对转推进布局（双桨反向旋转抵消扭矩）是早期航空工程的典型方案。这张照片记录了飞行中的瞬间，地面的观众与车辆提供了时代坐标——空中的人与地上的人，共同构成一场航空表演的完整画面。
 
 来源为维基共享资源，公有领域。看这张照片先找螺旋桨与机翼的关系：推进式双桨在机身后方，与后世的拉进式布局相反——这种布局差异是判断早期飞机照片年代的直观线索；再看地面人群的朝向，所有人的头都仰向同一个方向。
+
+## English
+
+Howard Gill in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11713 by the attributed maker (c. 1912) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Howard Gill in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11713 (the attributed maker, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

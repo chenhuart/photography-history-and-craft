@@ -71,6 +71,14 @@ note: '一张 2018 年 6 月 14 日傍晚拍摄的建筑照片：维也纳人民
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 60eb2a8669408119bc7ab8b3b4f1a442bf0c2a5eb14fd4f976552b312d943004
+description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《忒修斯神庙》，作者或署名为Dietmar Rabich，年代著录为Taken on 14 June 2018, 19:39。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Wien, Volksgarten, Theseustempel -- 2018 -- 3128.jpg (Dietmar Rabich, c. 2018) is a photographic print work
+  from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为Taken on 14 June 2018, 19:39，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Wien, Volksgarten, Theseustempel -- 2018 -- 3128.jpg (Dietmar Rabich, 2018) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 
@@ -85,3 +93,9 @@ image_sha256: 60eb2a8669408119bc7ab8b3b4f1a442bf0c2a5eb14fd4f976552b312d943004
 傍晚的侧光让柱列的明暗层次分明，正是检查线条的好时机——柱廊的垂直线是命脉，线条向哪边倾斜，透视就向哪边歪。
 
 看这张照片先查垂直线：眼睛默认垂直线是垂直的，画面替它歪了就会被察觉——柱廊若歪向一边，透视就错了。
+
+## English
+
+Wien, Volksgarten, Theseustempel -- 2018 -- 3128.jpg (Dietmar Rabich, c. 2018) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Wien, Volksgarten, Theseustempel -- 2018 -- 3128.jpg (Dietmar Rabich, 2018) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 2393514bd5fe0bc9bffe32875d0a118f7d1defd5533dd7f60fd5e1e359f0c5d4
 image_processing: long-edge-1600-q82
-note: '一张约 1870 年的摄影影像，题名《Stone Horses》（石马），记录署名 Lai Fong（黎芳，阿芳照相馆主人，约 1839–1890），为活跃于广州、香港的华人摄影师；来源为克利夫兰艺术博物馆（馆藏编号
-  2026.69.b），CC0 1.0 开放。
+note: '一张约 1870 年的摄影影像，题名《Stone Horses》（石马），记录署名 Lai Fong（黎芳，阿芳照相馆主人，约 1839–1890），为活跃于广州、香港的华人摄影师；来源为克利夫兰艺术博物馆（馆藏编号 2026.69.b），CC0
+  1.0 开放。
 
 
   源站未提供画面著录，可确认的信息来自题名与作者：黎芳是 19 世纪华南最著名的华人摄影师之一，作品流通中外；石马属于中国陵墓神道石刻的传统品类——帝陵与勋贵墓前常列石马、石羊、武将等成对石刻，南京明孝陵一带即有神道石刻群。黎芳同批照片记录了南京陵墓的石人与石兽，这张《Stone
@@ -78,6 +78,13 @@ note: '一张约 1870 年的摄影影像，题名《Stone Horses》（石马）�
   看这张照片先看石马的体量与雕工——鬃毛、鞍具与腿部的线条；再看风化的表面与周围的草木，石刻的「年龄」就写在石头上。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Stone Horses》，作者或署名为Lai Fong，年代著录为c. 1870。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Stone Horses (Lai Fong, c. 1870) is a photographic print work from transregional contexts, placed within regional
+  visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling
+  of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1870，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Stone Horses (Lai Fong, 1870) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Stone Horses](https://photo19c.chenhua.net/photos/1870s/cle-e46d123b-2393514b.jpg)
@@ -89,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1870 年代，中国古迹照片多面向中外访客与收藏者。
 
 看这张照片先看石马的体量与雕工——鬃毛、鞍具与腿部的线条；再看风化的表面与周围的草木，石刻的「年龄」就写在石头上。
+
+## English
+
+Stone Horses (Lai Fong, c. 1870) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Stone Horses (Lai Fong, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

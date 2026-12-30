@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-16T19:45:08'
   raw_license: Public domain
   credit: Great Images in NASA Description
-  description: On January 28, 1986, the Space Shuttle Challenger and her seven-member crew were lost when a ruptured
-    O-ring in the right Solid Rocket Booster caused an explosion soon after launch. Search teams later retrieved
-    pieces from the Atlantic Ocean. The recovered airlock, which joined the payload bay to the crew module, rests
-    in storage with other debris from the Shuttle's final mission.
+  description: On January 28, 1986, the Space Shuttle Challenger and her seven-member crew were lost when a ruptured O-ring
+    in the right Solid Rocket Booster caused an explosion soon after launch. Search teams later retrieved pieces from the
+    Atlantic Ocean. The recovered airlock, which joined the payload bay to the crew module, rests in storage with other debris
+    from the Shuttle's final mission.
   date_original: after 28 January 1986 date QS:P,+1986-01-28T00:00:00Z/7,P1319,+1986-01-28T00:00:00Z/11
   source_ref: File:STS-51-L Debris (Airlock) - GPN-2004-00015.jpg
   file_or_record: File:STS-51-L Debris (Airlock) - GPN-2004-00015.jpg
@@ -80,6 +80,13 @@ note: '一帧航天影像：挑战者号残骸中的气闸舱段，编号 GPN-20
   补充：画面中舱段变形与编号标记清晰，周边散落其他残骸；帧编号 GPN-2004-00015，出自 NASA 档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《STS-51-L Debris (Airlock) - GPN-2004-00015》，作者或署名为NASA，年代著录为1986。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: STS-51-L Debris (Airlock) - GPN-2004-00015 (NASA, c. 1986) is a photographic print work from transregional
+  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1986，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, STS-51-L Debris (Airlock) - GPN-2004-00015 (NASA, 1986) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![STS-51-L Debris (Airlock) - GPN-2004-00015](https://photo20c.chenhua.net/photos/1980s/auto-88a12b3f-448ebe7f.jpg)
@@ -90,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧影像先找舱段的编号与变形：残骸不是遗物，是数据。
 补充：画面中舱段变形与编号标记清晰，周边散落其他残骸；帧编号 GPN-2004-00015，出自 NASA 档案影像。
+
+## English
+
+STS-51-L Debris (Airlock) - GPN-2004-00015 (NASA, c. 1986) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, STS-51-L Debris (Airlock) - GPN-2004-00015 (NASA, 1986) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

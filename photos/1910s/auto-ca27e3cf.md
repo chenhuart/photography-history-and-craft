@@ -37,8 +37,7 @@ license_snapshot:
   fetched_at: '2026-11-09T12:09:07'
   raw_license: Public domain
   credit: Friedrich Brandseph
-  description: Ferdinand Graf von Zeppelin, 1913 | Ferdinand Graf von Zeppelin zum 75. Geburtstag, 1913 | ebay |
-    1913
+  description: Ferdinand Graf von Zeppelin, 1913 | Ferdinand Graf von Zeppelin zum 75. Geburtstag, 1913 | ebay | 1913
   date_original: '1913'
   source_ref: File:Ferdinand Graf von Zeppelin, 1913.jpg
   file_or_record: File:Ferdinand Graf von Zeppelin, 1913.jpg
@@ -78,6 +77,14 @@ note: '一张 1913 年的照片：齐柏林伯爵七十五岁寿辰影像。记�
   来源为维基共享资源，公有领域。看这张照片先注意寿辰场合的布置与人物姿态：正式肖像的构图、桌面的陈设与徽章的佩戴，都是祝寿仪式的视觉注脚——一张生日照，拍下的是一位发明家在公共记忆中的位置；注意鲜花与礼物的摆放，那是庆典的道具语言。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Ferdinand Graf von Zeppelin, 1913》，作者或署名为Friedrich Brandseph，年代著录为1913。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Ferdinand Graf von Zeppelin, 1913 by Friedrich Brandseph (c. 1913) is a photographic print work in the regional
+  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
+  is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1913，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Ferdinand Graf von Zeppelin, 1913 (Friedrich Brandseph, 1913) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Ferdinand Graf von Zeppelin, 1913](https://photo20c.chenhua.net/photos/1910s/auto-ca27e3cf-46894f8d.jpg)
@@ -87,3 +94,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 齐柏林伯爵生于 1838 年，1913 年的 75 岁寿辰正值其飞艇事业巅峰后的争议期——德国皇室与政要均参与祝寿，这类影像多由官方或半官方摄影师记录。Brandseph 长期为德国上层社会与皇室拍摄，这张寿辰照片属于其名人肖像序列：一位发明家的生日，被拍成了国家事件。
 
 来源为维基共享资源，公有领域。看这张照片先注意寿辰场合的布置与人物姿态：正式肖像的构图、桌面的陈设与徽章的佩戴，都是祝寿仪式的视觉注脚——一张生日照，拍下的是一位发明家在公共记忆中的位置；注意鲜花与礼物的摆放，那是庆典的道具语言。
+
+## English
+
+Ferdinand Graf von Zeppelin, 1913 by Friedrich Brandseph (c. 1913) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Ferdinand Graf von Zeppelin, 1913 (Friedrich Brandseph, 1913) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

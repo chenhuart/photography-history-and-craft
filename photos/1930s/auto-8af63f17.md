@@ -37,11 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-08T22:14:17'
   raw_license: Public domain
   credit: Dorothea Lange
-  description: White Angel Breadline, San Francisco, 1932, by Dorothea Lange, 4 | White Angel Breadline, San Francisco,
-    1932. Lois Jordan, a wealthy widow living in San Francisco, known as the White Angel , established a soup kitchen
-    to feed the needy and hungry. With little or no outside funding, Jordan fed more than one million hungry men
-    over a three year period. Version not cropped. | https://picturethis.museumca.org/pictures/white-angel-bread-line-san-francisco
-    | Taken in 1932
+  description: White Angel Breadline, San Francisco, 1932, by Dorothea Lange, 4 | White Angel Breadline, San Francisco, 1932.
+    Lois Jordan, a wealthy widow living in San Francisco, known as the White Angel , established a soup kitchen to feed the
+    needy and hungry. With little or no outside funding, Jordan fed more than one million hungry men over a three year period.
+    Version not cropped. | https://picturethis.museumca.org/pictures/white-angel-bread-line-san-francisco | Taken in 1932
   date_original: '1932'
   source_ref: File:White Angel Breadline, San Francisco, 1932, by Dorothea Lange, 4.jpg
   file_or_record: File:White Angel Breadline, San Francisco, 1932, by Dorothea Lange, 4.jpg
@@ -87,6 +86,15 @@ note: '一张 1932 年的纪实照片：旧金山「白衣天使」施粥队列�
   看这张照片先比较裁剪与未裁剪版的差异——画幅如何改变叙事；一张照片的两个版本，是摄影编辑史的微型案例。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《White Angel Breadline, San Francisco, 1932, by Dorothea Lange, 4》，作者或署名为Dorothea Lange，年代著录为1932。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: White Angel Breadline, San Francisco, 1932, by Dorothea Lange, 4 (Dorothea Lange, c. 1932) is a photographic
+  print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look
+  first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
+  and collection details.
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1932，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, White Angel Breadline, San Francisco, 1932, by Dorothea Lange, 4 (Dorothea Lange,
+  1932) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![White Angel Breadline, San Francisco, 1932, by Dorothea Lange, 4](https://photo20c.chenhua.net/photos/1930s/auto-8af63f17-956a762e.jpg)
@@ -98,3 +106,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1932 年旧金山的施粥站是大萧条城市贫困的标志；Dorothea Lange 的这张照片以队列记录救济场景，未裁剪版更完整地保存了画面语境；版本对照是理解摄影编辑的练习。
 
 看这张照片先比较裁剪与未裁剪版的差异——画幅如何改变叙事；一张照片的两个版本，是摄影编辑史的微型案例。
+
+## English
+
+White Angel Breadline, San Francisco, 1932, by Dorothea Lange, 4 (Dorothea Lange, c. 1932) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the North America sequence, White Angel Breadline, San Francisco, 1932, by Dorothea Lange, 4 (Dorothea Lange, 1932) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

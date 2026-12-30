@@ -37,11 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T10:02:50'
   raw_license: Public domain
   credit: Edith Irvine
-  description: 979 Market Street after San Francisco Earthquake 1906 | Aftermath of 1906 San Francisco Earthquake.
-    A view of the front panel of a store that reads "Ale Bros. Inc." that is severely damaged, almost hollow. Rubble
-    and bricks are covering the foreground, and there is a brick wall with bars sticking out. | Courtesy Edith Irvine
-    Collection , L. Tom Perry Special Collections, Harold B. Lee Library, Brigham Young University, Provo, UT, 84602
-    | 1906
+  description: 979 Market Street after San Francisco Earthquake 1906 | Aftermath of 1906 San Francisco Earthquake. A view
+    of the front panel of a store that reads "Ale Bros. Inc." that is severely damaged, almost hollow. Rubble and bricks are
+    covering the foreground, and there is a brick wall with bars sticking out. | Courtesy Edith Irvine Collection , L. Tom
+    Perry Special Collections, Harold B. Lee Library, Brigham Young University, Provo, UT, 84602 | 1906
   date_original: '1906'
   source_ref: File:979 Market Street after San Francisco Earthquake 1906.jpg
   file_or_record: File:979 Market Street after San Francisco Earthquake 1906.jpg
@@ -77,11 +76,19 @@ title_note: 按源站描述补全题名
 note: '一张 1906 年的纪实照片：旧金山大地震后的 Market 街 979 号。记录署名 Edith Irvine，出自 Edith Irvine 收藏（杨百翰大学 L. Tom Perry 特藏），经维基共享资源开放，公有领域。
 
 
-  源站著录交代了画面：一家名为「Ale Bros. Inc.」的店铺正面严重受损、几乎被掏空，前景满是碎石与砖块，还有一堵露出钢筋的砖墙。1906 年 4 月 18 日的旧金山大地震与随后三天大火摧毁了约四万九千栋建筑，Irvine
-  的照片是灾后记录的重要一组。看这张照片先找店铺招牌与受损结构的关系——建筑的「空壳化」是地震火灾双重破坏的证据；再想 Market 街的位置，那是城市商业核心的受灾现场。Edith Irvine 是早期女摄影师之一，其加州与地震影像经家族捐赠进入特藏。这张照片里的店铺招牌几乎被烧空，但名字仍可辨认——商业灾难的现场记录往往就是这样具体而微。震后照片的价值在于细节的诚实：烧空的店铺、露出的钢筋、覆盖街道的碎石，每一处都是灾难规模的注脚。Irvine
+  源站著录交代了画面：一家名为「Ale Bros. Inc.」的店铺正面严重受损、几乎被掏空，前景满是碎石与砖块，还有一堵露出钢筋的砖墙。1906 年 4 月 18 日的旧金山大地震与随后三天大火摧毁了约四万九千栋建筑，Irvine 的照片是灾后记录的重要一组。看这张照片先找店铺招牌与受损结构的关系——建筑的「空壳化」是地震火灾双重破坏的证据；再想
+  Market 街的位置，那是城市商业核心的受灾现场。Edith Irvine 是早期女摄影师之一，其加州与地震影像经家族捐赠进入特藏。这张照片里的店铺招牌几乎被烧空，但名字仍可辨认——商业灾难的现场记录往往就是这样具体而微。震后照片的价值在于细节的诚实：烧空的店铺、露出的钢筋、覆盖街道的碎石，每一处都是灾难规模的注脚。Irvine
   的收藏经家族整理入特藏，照片因此得以系统保存。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《979 Market Street after San Francisco Earthquake 1906》，作者或署名为Edith Irvine，年代著录为1906。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: '979 Market Street after San Francisco Earthquake 1906 by Edith Irvine (c. 1906) is a photographic print work
+  in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main
+  subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1906，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, 979 Market Street after San Francisco Earthquake 1906 (Edith Irvine, 1906) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![979 Market Street after San Francisco Earthquake 1906](https://photo20c.chenhua.net/photos/1900s/auto-b520dc80-dd2d237e.jpg)
@@ -89,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张 1906 年的纪实照片：旧金山大地震后的 Market 街 979 号。记录署名 Edith Irvine，出自 Edith Irvine 收藏（杨百翰大学 L. Tom Perry 特藏），经维基共享资源开放，公有领域。
 
 源站著录交代了画面：一家名为「Ale Bros. Inc.」的店铺正面严重受损、几乎被掏空，前景满是碎石与砖块，还有一堵露出钢筋的砖墙。1906 年 4 月 18 日的旧金山大地震与随后三天大火摧毁了约四万九千栋建筑，Irvine 的照片是灾后记录的重要一组。看这张照片先找店铺招牌与受损结构的关系——建筑的「空壳化」是地震火灾双重破坏的证据；再想 Market 街的位置，那是城市商业核心的受灾现场。Edith Irvine 是早期女摄影师之一，其加州与地震影像经家族捐赠进入特藏。这张照片里的店铺招牌几乎被烧空，但名字仍可辨认——商业灾难的现场记录往往就是这样具体而微。震后照片的价值在于细节的诚实：烧空的店铺、露出的钢筋、覆盖街道的碎石，每一处都是灾难规模的注脚。Irvine 的收藏经家族整理入特藏，照片因此得以系统保存。
+
+## English
+
+979 Market Street after San Francisco Earthquake 1906 by Edith Irvine (c. 1906) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the North America sequence, 979 Market Street after San Francisco Earthquake 1906 (Edith Irvine, 1906) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

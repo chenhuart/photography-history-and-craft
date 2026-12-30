@@ -34,15 +34,14 @@ commercial_ok: true
 usage_code: U1
 fetched_at: '2026-11-08T22:18:41'
 upstream: commons
-classification: heuristic（按检索词与题名推断，可校正）；region 由 regionfix v1.0 按整词词库校正；provenance v1.0 补齐 rights；reclass v1.0
-  重判
+classification: heuristic（按检索词与题名推断，可校正）；region 由 regionfix v1.0 按整词词库校正；provenance v1.0 补齐 rights；reclass v1.0 重判
 license_snapshot:
   fetched_at: '2026-11-08T22:18:41'
   raw_license: Public domain
   credit: Unknown photographer
-  description: 'Foundation for the Sikh gurdwara at Landian, Nairobi, Kenya, ca.1900–1903 | Foundation for the gurdwara
-    [Landian Gurdwara] at Landian, Nairobi, Kenya, Africa, ca.1900–1903. | Work titled ''On to Global Sikhism: The
-    Early Phase (1900-1950)'' by Gurinder Singh Mann & Amarjit Singh Chandan, available at: [1] | ca.1900–1903'
+  description: 'Foundation for the Sikh gurdwara at Landian, Nairobi, Kenya, ca.1900–1903 | Foundation for the gurdwara [Landian
+    Gurdwara] at Landian, Nairobi, Kenya, Africa, ca.1900–1903. | Work titled ''On to Global Sikhism: The Early Phase (1900-1950)''
+    by Gurinder Singh Mann & Amarjit Singh Chandan, available at: [1] | ca.1900–1903'
   date_original: '1900'
   source_ref: File:Foundation for the Sikh gurdwara at Landian, Nairobi, Kenya, ca.1900–1903.jpg
   file_or_record: File:Foundation for the Sikh gurdwara at Landian, Nairobi, Kenya, ca.1900–1903.jpg
@@ -73,8 +72,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: e7549050902a2c04fe5a72503cb1c0d5bf948122f38d45ee1f5a0f3354d64a94
 image_processing: long-edge-1600-q82
-note: '一张约 1900 至 1903 年的黑白纪实照片：肯尼亚兰迪安（Landian, Nairobi）锡克教谒师所（gurdwara）的地基工程，作者不详（源站未著录），公有领域。源站著录给出研究出处：Gurinder
-  Singh Mann 与 Amarjit Singh Chandan 的研究《论全球锡克教：早期阶段（1900–1950）》。
+note: '一张约 1900 至 1903 年的黑白纪实照片：肯尼亚兰迪安（Landian, Nairobi）锡克教谒师所（gurdwara）的地基工程，作者不详（源站未著录），公有领域。源站著录给出研究出处：Gurinder Singh Mann
+  与 Amarjit Singh Chandan 的研究《论全球锡克教：早期阶段（1900–1950）》。
 
 
   世纪之交，东非铁路（乌干达铁路）的建设把大量印度契约劳工与商人和工程师带到肯尼亚，内罗毕的锡克社群在此建立第一座谒师所——这张照片记录的是地基阶段，即一座宗教建筑在东非的奠基时刻。锡克教在海外的早期传播史，正是由这类影像与文字共同构成的：铁路沿线的巴基斯坦与印度社群，把信仰空间从旁遮普带到了东非。照片经维基共享资源开放，公有领域。
@@ -83,6 +82,15 @@ note: '一张约 1900 至 1903 年的黑白纪实照片：肯尼亚兰迪安（L
   看这张照片先找地基与施工现场：一座信仰建筑的第一锹土，往往就是移民社群安顿下来的第一颗钉子。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于撒哈拉以南非洲图像序列的纪实照片文献《Foundation for the Sikh gurdwara at Landian, Nairobi, Kenya, ca.1900–1903》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Foundation for the Sikh gurdwara at Landian, Nairobi, Kenya, ca.1900–1903 (the attributed maker, c. 1900)
+  is a photographic print work from Sub-Saharan Africa, placed within regional visual tradition and centred on the theme of
+  selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source
+  page for title, medium and collection details.
+why_here_zh: 该条目为撒哈拉以南非洲序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Sub-Saharan Africa sequence, Foundation for the Sikh gurdwara at Landian, Nairobi, Kenya, ca.1900–1903
+  (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![Foundation for the Sikh gurdwara at La](https://photo20c.chenhua.net/photos/1900s/auto-5f68fc6c-e7549050.jpg)
@@ -92,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 世纪之交，东非铁路（乌干达铁路）的建设把大量印度契约劳工与商人和工程师带到肯尼亚，内罗毕的锡克社群在此建立第一座谒师所——这张照片记录的是地基阶段，即一座宗教建筑在东非的奠基时刻。锡克教在海外的早期传播史，正是由这类影像与文字共同构成的：铁路沿线的巴基斯坦与印度社群，把信仰空间从旁遮普带到了东非。照片经维基共享资源开放，公有领域。
 
 看这张照片先找地基与施工现场：一座信仰建筑的第一锹土，往往就是移民社群安顿下来的第一颗钉子。
+
+## English
+
+Foundation for the Sikh gurdwara at Landian, Nairobi, Kenya, ca.1900–1903 (the attributed maker, c. 1900) is a photographic print work from Sub-Saharan Africa, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Sub-Saharan Africa sequence, Foundation for the Sikh gurdwara at Landian, Nairobi, Kenya, ca.1900–1903 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

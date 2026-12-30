@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-08T22:16:31'
   raw_license: Public domain
   credit: NASA
-  description: Perseverance Landing Skycrane | This high-resolution still image is part of a video taken by several
-    cameras as NASA’s Perseverance rover touched down on Mars on February 18, 2021. A camera aboard the descent
-    stage captured this shot. | https://mars.nasa.gov/resources/25609/high-resolution-still-image-of-perseverances-landing/
-    | Taken on 18 February 2021
+  description: Perseverance Landing Skycrane | This high-resolution still image is part of a video taken by several cameras
+    as NASA’s Perseverance rover touched down on Mars on February 18, 2021. A camera aboard the descent stage captured this
+    shot. | https://mars.nasa.gov/resources/25609/high-resolution-still-image-of-perseverances-landing/ | Taken on 18 February
+    2021
   date_original: '2021'
   source_ref: File:Perseverance Landing Skycrane.jpg
   file_or_record: File:Perseverance Landing Skycrane.jpg
@@ -71,8 +71,7 @@ image_century: 21century
 image_repo: 21century
 image_original_sha256: aff0c6be0fd636a4b5265571c55376853acb623eb3826b03224ee65ccb49b11d
 image_processing: long-edge-1600-q82
-note: '一帧 2021 年 2 月的影像：毅力号火星车着陆过程中的「空中吊车」（Skycrane）阶段，源站著录写明这是高分辨率静态影像，出自多台相机拍摄的着陆视频，相机安装在下降级上，拍摄日 2021 年 2 月 18
-  日，记录署名 NASA，公有领域。
+note: '一帧 2021 年 2 月的影像：毅力号火星车着陆过程中的「空中吊车」（Skycrane）阶段，源站著录写明这是高分辨率静态影像，出自多台相机拍摄的着陆视频，相机安装在下降级上，拍摄日 2021 年 2 月 18 日，记录署名 NASA，公有领域。
 
   空中吊车是毅力号着陆的关键设计：下降级悬停，用缆绳把火星车放到地面，然后自己飞走坠毁——火星车不携带反推火箭落地。这帧影像拍的是「悬吊」的瞬间：一台车被另一台机器吊着，落在另一颗行星上。着陆视频的多机位记录，让这次「从天而降」有了完整的证据链。
 
@@ -81,6 +80,13 @@ note: '一帧 2021 年 2 月的影像：毅力号火星车着陆过程中的「�
   看这帧影像先找缆绳：一根绳子把两台机器连在一起——火星着陆最「细」的一根线，承载着最重的一步。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Perseverance Landing Skycrane》，作者或署名为NASA，年代著录为2021。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Perseverance Landing Skycrane (NASA, c. 2021) is a photographic print work from transregional contexts, placed
+  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
+  and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2021，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Perseverance Landing Skycrane (NASA, 2021) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Perseverance Landing Skycrane](https://photo21c.chenhua.net/photos/2020s/auto-c3073ab3-aff0c6be.jpg)
@@ -92,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 空中吊车系统的缆绳长度约七点五米，下降级悬停时火星车被缓慢放下，触地瞬间缆绳切断、下降级飞离坠毁——整个过程只有几秒钟，却需要完全自主控制。
 
 看这帧影像先找缆绳：一根绳子把两台机器连在一起——火星着陆最「细」的一根线，承载着最重的一步。
+
+## English
+
+Perseverance Landing Skycrane (NASA, c. 2021) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Perseverance Landing Skycrane (NASA, 2021) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

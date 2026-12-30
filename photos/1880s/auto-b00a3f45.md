@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-16T19:19:35'
   raw_license: Public domain
   credit: This file is from the Mechanical Curator collection , a set of over 1 million images scanned from out-of-copyright
-    books and released to Flickr Commons by the British Library in London, England. View image on Flickr View all
-    images from book View catalogue entry for book .
+    books and released to Flickr Commons by the British Library in London, England. View image on Flickr View all images from
+    book View catalogue entry for book .
   description: This view was taken from exactly in the center of the Bridge, locking towards Brooklyn.
   date_original: 1883 date QS:P571,+1883-00-00T00:00:00Z/9
   source_ref: File:New York and Brooklyn Bridge (1883) - Plate 9.jpg
@@ -85,6 +85,13 @@ note: '一幅 1883 年的版画：《New York and Brooklyn Bridge (1883) - Plate
   看这幅版画先找桥面的纵深与两端的桥塔，再看缆索的弧线——中央视点把桥的对称性呈现得最完整。系列图版让同一座桥被多个视点记录，构成完整的图像档案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的版画文献《New York and Brooklyn Bridge (1883) - Plate 9》，作者或署名为佚名，年代著录为1883。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'New York and Brooklyn Bridge (1883) - Plate 9 by Anonymous (c. 1883) is a print work in the regional visual
+  tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed,
+  how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为北美序列补充一件版画样本，年代著录为1883，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, New York and Brooklyn Bridge (1883) - Plate 9 (Anonymous, 1883) serves as a print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![New York and Brooklyn Bridge (1883) - Plate 9](https://photo19c.chenhua.net/photos/1880s/auto-b00a3f45-0f3d468a.jpg)
@@ -98,3 +105,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这类图版的价值在于：同一座桥被多个视点反复记录，构成完整图像档案。
 
 看这幅版画先找桥面的纵深与两端的桥塔，再看缆索的弧线——中央视点把桥的对称性呈现得最完整。系列图版让同一座桥被多个视点记录，构成完整的图像档案。
+
+## English
+
+New York and Brooklyn Bridge (1883) - Plate 9 by Anonymous (c. 1883) is a print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the North America sequence, New York and Brooklyn Bridge (1883) - Plate 9 (Anonymous, 1883) serves as a print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

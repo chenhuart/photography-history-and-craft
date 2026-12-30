@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-11T13:53:22'
   raw_license: CC BY-SA 3.0
   credit: Own work
-  description: Series of images demonstrating a 6 image focus bracket of A Tachinid fly. First two images illustrate
-    typical DOF of a single image while the third image is the composite of 6 images.
+  description: Series of images demonstrating a 6 image focus bracket of A Tachinid fly. First two images illustrate typical
+    DOF of a single image while the third image is the composite of 6 images.
   date_original: 2009-03
   source_ref: File:Focus stacking Tachinid fly.jpg
   file_or_record: File:Focus stacking Tachinid fly.jpg
@@ -67,6 +67,14 @@ note: '一张 2009 年 3 月由 Muhammad Mahdi Karim 拍摄的焦点堆栈寄生
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 19f1064feaedc1c2413281fd9049684641e027797f6c83cd47b920774e57a837
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《焦点堆栈：寄生蝇》，作者或署名为Muhammad Mahdi Karim，年代著录为2009-03。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Focus stacking Tachinid fly.jpg (Muhammad Mahdi Karim, c. 2009) is a photographic print work from transregional
+  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2009-03，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Focus stacking Tachinid fly.jpg (Muhammad Mahdi Karim, 2009) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 
@@ -75,3 +83,9 @@ image_sha256: 19f1064feaedc1c2413281fd9049684641e027797f6c83cd47b920774e57a837
 一张 2009 年 3 月由 Muhammad Mahdi Karim 拍摄的焦点堆栈寄生蝇照片：记录来源维基共享资源，授权 CC BY-SA 3.0。画面呈现复眼、刚毛到足尖逐层清晰的寄生蝇——微距摄影里单张最大光圈也换不来的全景深，靠的是焦点堆栈：多张不同焦点的照片合成一张全景深影像，每一层都对上焦再合并，软件把每张照片最清晰的部分挑出来拼成「全清楚」。焦点堆栈的意义在于突破光学极限：微距下景深只有毫米级，复眼到足尖不可能同时清晰；逐层拍摄、软件合成，让「每一层都清晰」从不可能变成常规；堆栈是数字时代给微距的礼物。
 
 堆栈样张先找全景深：从复眼到足尖每一层都清晰——单张做不到，堆栈做得到，这就是多帧合成的意义；再看复眼的刚毛——最细的层次也在焦点里。堆栈合成的代价是时间：逐层拍摄加软件对齐，一张好片的工作量是单张的十倍——微距的「清楚」从来不是免费的。
+
+## English
+
+Focus stacking Tachinid fly.jpg (Muhammad Mahdi Karim, c. 2009) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Focus stacking Tachinid fly.jpg (Muhammad Mahdi Karim, 2009) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

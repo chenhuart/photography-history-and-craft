@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-08T22:10:26'
   raw_license: Public domain
   credit: Graves, C. H. (Carleton H.), d. 1943., Philadeldelphia
-  description: 'Vladimirskaya Church 1900 | Vladimirskaya Church in 1900. 1 photographic print on stereo card :
-    stereograph. | This image is available from the United States Library of Congress ''s Prints and Photographs
-    division under the digital ID cph.3c01811 . This tag does not indicate the copyright status of the attached
-    work. A normal copyright tag is still required. See Commons:Licensing . | 1900'
+  description: 'Vladimirskaya Church 1900 | Vladimirskaya Church in 1900. 1 photographic print on stereo card : stereograph.
+    | This image is available from the United States Library of Congress ''s Prints and Photographs division under the digital
+    ID cph.3c01811 . This tag does not indicate the copyright status of the attached work. A normal copyright tag is still
+    required. See Commons:Licensing . | 1900'
   date_original: '1900'
   source_ref: File:Vladimirskaya Church 1900.jpg
   file_or_record: File:Vladimirskaya Church 1900.jpg
@@ -84,6 +84,15 @@ note: '一张 1900 年的立体照片：弗拉基米尔教堂（Vladimirskaya Ch
   看这张照片先对准双影：两幅略异的画面就是立体镜时代的「3D」；再找教堂与街道的关系——宗教建筑在 1900 年城市里的中心位置。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Vladimirskaya Church 1900》，作者或署名为Graves, C. H. , d. 1943., Philadeldelphi，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Vladimirskaya Church 1900 (Graves, C. H. , d. 1943., Philadeldelphia, c. 1900) is a photographic print work
+  from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Vladimirskaya Church 1900 (Graves, C. H. , d. 1943., Philadeldelphi,
+  1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Vladimirskaya Church 1900](https://photo20c.chenhua.net/photos/1900s/auto-eb9b2d9d-77b13e79.jpg)
@@ -95,3 +104,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 弗拉基米尔教堂的题名未指明具体城市，按记录字段收敛为「Vladimirskaya Church」，不虚构地点细节；这张照片公有领域开放。
 
 看这张照片先对准双影：两幅略异的画面就是立体镜时代的「3D」；再找教堂与街道的关系——宗教建筑在 1900 年城市里的中心位置。
+
+## English
+
+Vladimirskaya Church 1900 (Graves, C. H. , d. 1943., Philadeldelphia, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Vladimirskaya Church 1900 (Graves, C. H. , d. 1943., Philadeldelphi, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

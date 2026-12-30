@@ -39,12 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-09T12:32:06'
   raw_license: Public domain
   credit: Pierce, C.C. (Charles C.), 1861-1946
-  description: Two monks working in the blacksmith shop at Mission Santa Barbara, ca.1900 (CHS-4070) | Two monks
-    working in the blacksmith shop at Mission Santa Barbara, ca.1900 Photograph of two monks working in the blacksmith
-    shop at Mission Santa Barbara, ca.1900. They are both wearing the traditional Franciscan habit. One, at left,
-    holds a small item just pulled from the forge (at back) with long tongs on an anvil. He holds a hammer in his
-    other hand. The other brother holds a large sledge hammer over his shoulder facing the first brother. Sundry
-    blacksmith paraphernalia is visible in the wooden shop aro
+  description: Two monks working in the blacksmith shop at Mission Santa Barbara, ca.1900 (CHS-4070) | Two monks working in
+    the blacksmith shop at Mission Santa Barbara, ca.1900 Photograph of two monks working in the blacksmith shop at Mission
+    Santa Barbara, ca.1900. They are both wearing the traditional Franciscan habit. One, at left, holds a small item just
+    pulled from the forge (at back) with long tongs on an anvil. He holds a hammer in his other hand. The other brother holds
+    a large sledge hammer over his shoulder facing the first brother. Sundry blacksmith paraphernalia is visible in the wooden
+    shop aro
   date_original: '1900'
   source_ref: File:Two monks working in the blacksmith shop at Mission Santa Barbara, ca.1900 (CHS-4070).jpg
   file_or_record: File:Two monks working in the blacksmith shop at Mission Santa Barbara, ca.1900 (CHS-4070).jpg
@@ -82,6 +82,16 @@ note: '一张约 1900 年的纪实照片：两名方济会修士在圣巴巴拉�
   活跃于世纪之交的加利福尼亚，其照片多经 California Historic Library 等机构数字化入 Commons，编号 CHS 系列即其馆藏标识。修道院铁匠铺这样的场景在后世的修葺中已难再见，这张照片因此兼有工艺史与建筑史的双重价值。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Two monks working in the blacksmith shop at Mission Santa Barbara, ca.1900 (CHS-》，作者或署名为Pierce,
+  C.C. , 1861-1946，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1900 by Pierce, C.C. , 1861-1946, Two monks working in the blacksmith shop at Mission Santa
+  Barbara, ca.1900 (CHS-4070) belongs to the visual tradition of transregional contexts and is rendered in photographic print.
+  It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then
+  check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Two monks working in the blacksmith shop at Mission Santa Barbara, ca.1900
+  (CHS- (Pierce, C.C. , 1861-1946, 1900) serves as a photographic print example of selected themes imagery and a point of
+  comparison with related works from the same region and across regions.
 ---
 
 ![Two monks working in the blacksmith sh](https://photo20c.chenhua.net/photos/1900s/auto-a054a05c-cec5584f.jpg)
@@ -89,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张约 1900 年的纪实照片：两名方济会修士在圣巴巴拉修道院的铁匠铺里劳作。记录署名 C.C. Pierce（1861–1946），来源维基共享资源，公有领域，编号 CHS-4070。
 
 源站著录给出了清晰的画面：两人都穿着传统方济会会衣，左侧一人在炉边用长钳夹着一件刚锻打好的小物件。修道院作坊里的手工艺是这一时期影像的常见题材——铁匠铺、织坊、磨坊，记录者关注的不是仪式而是劳作本身。修道院经济在西班牙加州时期自有其手工业体系，铁匠铺为修士与社区打制工具与器具，这张照片让一个几乎消失的日常场景留了影。看这张照片先看炉火与铁砧的关系：修士的会衣与铁匠的工具同框，宗教生活与日常生计在同一个空间里并存，这正是这批照片最耐看的地方。Pierce 活跃于世纪之交的加利福尼亚，其照片多经 California Historic Library 等机构数字化入 Commons，编号 CHS 系列即其馆藏标识。修道院铁匠铺这样的场景在后世的修葺中已难再见，这张照片因此兼有工艺史与建筑史的双重价值。
+
+## English
+
+Created around 1900 by Pierce, C.C. , 1861-1946, Two monks working in the blacksmith shop at Mission Santa Barbara, ca.1900 (CHS-4070) belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Two monks working in the blacksmith shop at Mission Santa Barbara, ca.1900 (CHS- (Pierce, C.C. , 1861-1946, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

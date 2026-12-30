@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-11T21:40:14'
   raw_license: CC BY-SA 2.0
   credit: Frame styles at Alacrity Frame
-  description: Alacrity Frame Workshop on Lark Street in Albany, New York has many styles, colors, and shapes of
-    frames for your pictures and photos.
+  description: Alacrity Frame Workshop on Lark Street in Albany, New York has many styles, colors, and shapes of frames for
+    your pictures and photos.
   date_original: 2017-05-28 09:57
   source_ref: File:Frame styles at Alacrity Frame (34945184885).jpg
   file_or_record: File:Frame styles at Alacrity Frame (34945184885).jpg
@@ -72,6 +72,15 @@ note: '一张 2017 年 5 月 28 日拍摄于美国纽约州特洛伊的画框工
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 4aeb456fae7177239aa28c5574e1bb75037c078b32cef812cec99121aa785b08
+description_zh: 本页是一件收录于北美图像序列的彩色照片文献《画框工坊的框样墙》，作者或署名为Henry Bellagnome from Troy, New York, Un，年代著录为2017-05-28 09:57。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Frame styles at Alacrity Frame (34945184885).jpg (Henry Bellagnome from Troy, New York, United State, c. 2017)
+  is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected
+  themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for
+  title, medium and collection details.
+why_here_zh: 该条目为北美序列补充一件彩色照片样本，年代著录为2017-05-28 09:57，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Frame styles at Alacrity Frame (34945184885).jpg (Henry Bellagnome from Troy,
+  New York, Un, 2017) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 
@@ -86,3 +95,9 @@ image_sha256: 4aeb456fae7177239aa28c5574e1bb75037c078b32cef812cec99121aa785b08
 框样墙的存在意义，就是把「选框」从凭感觉变成有选项——不同材质与颜色的框条对应不同作品气质；装裱不是附属品，是作品与观众之间的第一层对话。
 
 看这面墙先按材质与颜色分区：木质、金属、亮色、哑光各占一片——再看每根框条的断面形状，同一张作品换个框就是换种气质。
+
+## English
+
+Frame styles at Alacrity Frame (34945184885).jpg (Henry Bellagnome from Troy, New York, United State, c. 2017) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the North America sequence, Frame styles at Alacrity Frame (34945184885).jpg (Henry Bellagnome from Troy, New York, Un, 2017) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

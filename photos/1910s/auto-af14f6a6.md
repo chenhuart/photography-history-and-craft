@@ -37,11 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T07:28:20'
   raw_license: Public domain
   credit: Theodor Hilsdorf , Munich (1868-1944)
-  description: 'Ferdinand Graf von Zeppelin um 1915 | Ferdinand Graf von Zeppelin (1838-1917). Halbporträt sitzend,
-    mit einem Familienfoto in der rechten Hand. Fotografie von Theodor Hilsdorf, München um 1915. Vintage print
-    mit Ausschnitt-Kennzeichnung und Atelieraufdruck verso. Silbergelatine chamoise halbmatt, Karton; 21,3 x 17,2
-    cm | http://www.deutschefotothek.de/documents/obj/90075595 Eigentümer: SLUB / Deutsche Fotothek, Reproduktion
-    nach Vorlage Deutsche Akademie der Künste | 1915'
+  description: 'Ferdinand Graf von Zeppelin um 1915 | Ferdinand Graf von Zeppelin (1838-1917). Halbporträt sitzend, mit einem
+    Familienfoto in der rechten Hand. Fotografie von Theodor Hilsdorf, München um 1915. Vintage print mit Ausschnitt-Kennzeichnung
+    und Atelieraufdruck verso. Silbergelatine chamoise halbmatt, Karton; 21,3 x 17,2 cm | http://www.deutschefotothek.de/documents/obj/90075595
+    Eigentümer: SLUB / Deutsche Fotothek, Reproduktion nach Vorlage Deutsche Akademie der Künste | 1915'
   date_original: '1915'
   source_ref: File:Ferdinand Graf von Zeppelin um 1915.jpg
   file_or_record: File:Ferdinand Graf von Zeppelin um 1915.jpg
@@ -82,6 +81,14 @@ note: '一张约 1915 年的银盐照片：齐柏林伯爵（Ferdinand Graf von 
   来源为德国照片文献库（Deutschefotothek）/SLUB 藏，公有领域。看这张照片先注意他手中的家庭照：一张公开展览的肖像里夹着一张私密影像，这种公私的并置是世纪之交名人肖像的常用修辞——人物被同时塑造成公众符号与家庭成员。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Ferdinand Graf von Zeppelin um 1915》，作者或署名为Theodor Hilsdorf , Munich，年代著录为1915。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1915 by Theodor Hilsdorf , Munich, Ferdinand Graf von Zeppelin um 1915 belongs to the visual
+  tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within
+  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1915，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Ferdinand Graf von Zeppelin um 1915 (Theodor Hilsdorf , Munich, 1915)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Ferdinand Graf von Zeppelin um 1915](https://photo20c.chenhua.net/photos/1910s/auto-af14f6a6-247732da.jpg)
@@ -91,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 齐柏林是硬式飞艇的发明人与齐柏林飞艇公司的创始人，一战期间其名字与德国战略空袭联系在一起，成为时代符号。这张约拍摄于一战期间的肖像由慕尼黑摄影家 Hilsdorf 制作，背面有影棚印记与裁切标记，是典型的影棚宣传式肖像。
 
 来源为德国照片文献库（Deutschefotothek）/SLUB 藏，公有领域。看这张照片先注意他手中的家庭照：一张公开展览的肖像里夹着一张私密影像，这种公私的并置是世纪之交名人肖像的常用修辞——人物被同时塑造成公众符号与家庭成员。
+
+## English
+
+Created around 1915 by Theodor Hilsdorf , Munich, Ferdinand Graf von Zeppelin um 1915 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Ferdinand Graf von Zeppelin um 1915 (Theodor Hilsdorf , Munich, 1915) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

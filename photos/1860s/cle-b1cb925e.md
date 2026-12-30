@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 25ec0b4ddb292736cbe76bc20613b1be592820e777202f47771d5c4ec0a799dc
 image_processing: long-edge-1600-q82
-note: '一帧摄于 1861 年的肖像照片：《梅兰先生》（Monsieur Merlen）。记录署名安德烈–阿道夫–欧仁·迪塞里（André Adolphe-Eugène Disdéri，1819–1889，法国人）——「
-  carte de visite」名片式照的发明者，1860 年代巴黎最成功的商业摄影师，把摄影变成大众产业。现藏克利夫兰艺术博物馆，馆藏编号 1995.179，以 CC0 开放。
+note: '一帧摄于 1861 年的肖像照片：《梅兰先生》（Monsieur Merlen）。记录署名安德烈–阿道夫–欧仁·迪塞里（André Adolphe-Eugène Disdéri，1819–1889，法国人）——「 carte de
+  visite」名片式照的发明者，1860 年代巴黎最成功的商业摄影师，把摄影变成大众产业。现藏克利夫兰艺术博物馆，馆藏编号 1995.179，以 CC0 开放。
 
 
   源站未另附画面著录；从类别推断，这是一张棚内男性肖像：1861 年的照片多为蛋白印相，人物半身、姿态端正、背景素净。梅兰先生的身份已不可考，但迪塞里的客户恰是那个年代最广泛的市民阶层——名片照让普通体面人第一次拥有自己的标准化肖像。就年代推断，这张多为蛋白印相。
@@ -77,6 +77,13 @@ note: '一帧摄于 1861 年的肖像照片：《梅兰先生》（Monsieur Merl
   看这张肖像先找衣着的体面细节：领结、背心与外套的剪裁——那是 1861 年市民身份的标配；再看姿态的端正程度：名片照的规矩里，个人是被「规格化」呈现的。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Monsieur Merlen》，作者或署名为André Adolphe-Eugène Disdéri，年代著录为1861。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1861 by André Adolphe-Eugène Disdéri, Monsieur Merlen belongs to the visual tradition of transregional
+  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1861，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Monsieur Merlen (André Adolphe-Eugène Disdéri, 1861) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Monsieur Merlen](https://photo19c.chenhua.net/photos/1860s/cle-b1cb925e-25ec0b4d.jpg)
@@ -88,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代迪塞里的照相馆日产量惊人：一张脸被拍成成打的副本，再按张出售——摄影民主化的起点正是这种商业规模。CC0 许可下，这张照片可自由使用。
 
 看这张肖像先找衣着的体面细节：领结、背心与外套的剪裁——那是 1861 年市民身份的标配；再看姿态的端正程度：名片照的规矩里，个人是被「规格化」呈现的。
+
+## English
+
+Created around 1861 by André Adolphe-Eugène Disdéri, Monsieur Merlen belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Monsieur Merlen (André Adolphe-Eugène Disdéri, 1861) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -80,6 +80,13 @@ note: '一张 1935 年 5 月 27 日的纪实照片：胡佛水坝（当时称 Bo
   1935 年水坝开始蓄水，进水塔与坝体是画面核心；国家档案馆与胡佛总统图书馆的收藏覆盖施工全程，这批照片既是工程档案也是新政视觉史，日期精确到日是其特征。看这张照片先找坝体与峡谷的关系——混凝土坝在峡谷中的尺度；一张照片里的坝，是那个年代国家能力的物证。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Hoover Dam 1935》，作者或署名为U.S. National Archives，年代著录为1935-05-27。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Hoover Dam 1935 (U.S. National Archives, c. 1935) is a photographic print work from North America, placed
+  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
+  and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1935-05-27，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Hoover Dam 1935 (U.S. National Archives, 1935) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Hoover Dam 1935](https://photo20c.chenhua.net/photos/1930s/auto-5cd23f0c-de103c10.jpg)
@@ -91,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1935 年胡佛水坝接近完工（1936 年落成、1935 年开始蓄水）；国家档案馆与胡佛总统图书馆的收藏记录施工全程，这批照片既是工程档案也是新政（New Deal）视觉史——大萧条时期最大公共工程的影像日志。
 
 1935 年水坝开始蓄水，进水塔与坝体是画面核心；国家档案馆与胡佛总统图书馆的收藏覆盖施工全程，这批照片既是工程档案也是新政视觉史，日期精确到日是其特征。看这张照片先找坝体与峡谷的关系——混凝土坝在峡谷中的尺度；一张照片里的坝，是那个年代国家能力的物证。
+
+## English
+
+Hoover Dam 1935 (U.S. National Archives, c. 1935) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the North America sequence, Hoover Dam 1935 (U.S. National Archives, 1935) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

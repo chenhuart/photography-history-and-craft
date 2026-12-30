@@ -39,10 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-08T21:48:28'
   raw_license: Public domain
   credit: Agence Rol. Agence photographique (commanditaire)
-  description: 'Mosquée de Paris, souk, café maure : [photographie de presse] / [Agence Rol] | Sujet : Cafés --
-    Paris (France) Paris (France) -- Mosquée de Paris Paris (France) -- Arrondissement (05e) Référence bibliographique
-    : Rol, 118085 Appartient à l’ensemble documentaire : Pho20Rol Image de presse Couverture : .. avril 1927 Langue
-    : français | Bibliothèque nationale de France | 1927 date QS:P571,+1927-00-00T00:00:00Z/9'
+  description: 'Mosquée de Paris, souk, café maure : [photographie de presse] / [Agence Rol] | Sujet : Cafés -- Paris (France)
+    Paris (France) -- Mosquée de Paris Paris (France) -- Arrondissement (05e) Référence bibliographique : Rol, 118085 Appartient
+    à l’ensemble documentaire : Pho20Rol Image de presse Couverture : .. avril 1927 Langue : français | Bibliothèque nationale
+    de France | 1927 date QS:P571,+1927-00-00T00:00:00Z/9'
   date_original: '1927'
   source_ref: File:Mosquée de Paris, souk, café maure - btv1b531772984.jpg
   file_or_record: File:Mosquée de Paris, souk, café maure - btv1b531772984.jpg
@@ -73,8 +73,7 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 331da777bf38753befe9b5d435266bd48c1c764e8c5f4a1df78e5011957e9320
 image_processing: long-edge-1600-q82
-note: '一张 1927 年 4 月的新闻照片：巴黎大清真寺内的市集（souk）与摩尔咖啡馆场景。影像由法国 Rol 通讯社（Agence Rol）拍摄，属法国国家图书馆新闻照片档案（编号 Rol 118085，属 Pho20Rol
-  文档集），经维基共享资源开放，公有领域。
+note: '一张 1927 年 4 月的新闻照片：巴黎大清真寺内的市集（souk）与摩尔咖啡馆场景。影像由法国 Rol 通讯社（Agence Rol）拍摄，属法国国家图书馆新闻照片档案（编号 Rol 118085，属 Pho20Rol 文档集），经维基共享资源开放，公有领域。
 
 
   画面以市集摊位与商品构成主体：souk 的陈列方式、商品与顾客共同构成场景；这组三张的 Rol 通讯社照片（咖啡馆、炉灶、市集）共同完成对巴黎大清真寺商业空间的影像普查，这张是市集视角。
@@ -86,6 +85,14 @@ note: '一张 1927 年 4 月的新闻照片：巴黎大清真寺内的市集（s
   看这张照片先看摊位与商品的陈设：所谓「souk」是清真寺建筑里的再造空间，奇观的流水线连布景都分工明确；市集的「真实感」，正是布景工程的产物。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Mosquée de Paris, souk, café maure - btv1b531772984》，作者或署名为Agence Rol. Agence photographique，年代著录为1927。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1927 and attributed to Agence Rol. Agence photographique, Mosquée de Paris, souk, café maure
+  - btv1b531772984 uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as
+  part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1927，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Mosquée de Paris, souk, café maure - btv1b531772984 (Agence Rol. Agence photographique,
+  1927) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Mosquée de Paris, souk, café maure - b](https://photo20c.chenhua.net/photos/1920s/auto-f83ef508-331da777.jpg)
@@ -97,3 +104,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 二十年代的巴黎媒体以东方风情题材配图，清真寺内的商业空间被镜头当作奇观记录；镜头按商业空间逐一登记，照片的「客观」记录与「奇观」消费在此重叠。
 
 看这张照片先看摊位与商品的陈设：所谓「souk」是清真寺建筑里的再造空间，奇观的流水线连布景都分工明确；市集的「真实感」，正是布景工程的产物。
+
+## English
+
+Dated around 1927 and attributed to Agence Rol. Agence photographique, Mosquée de Paris, souk, café maure - btv1b531772984 uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, Mosquée de Paris, souk, café maure - btv1b531772984 (Agence Rol. Agence photographique, 1927) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

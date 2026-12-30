@@ -64,14 +64,21 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: f4aab2268fb172089e7488e727ddc71d9cad6827fd049ec20456096ea55d4e63
 image_processing: long-edge-1600-q82
-note: '一张约 1882 至 1887 年间的纪实照片：占西象兵队军官合影，位于相片正面。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.8.2），CC0
-  开放。
+note: '一张约 1882 至 1887 年间的纪实照片：占西象兵队军官合影，位于相片正面。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.8.2），CC0 开放。
 
 
   象兵队的军官与士兵影像在 Deen Dayal 的占西相册中成组出现：军官帧、士兵帧、行军帧各有分工，构成对这支特殊部队的完整记录，构成对这支特殊部队的完整记录，构成对这支特殊部队的完整记录——一支部队的影像档案，按等级与场合分格拍摄；19
   世纪英属印度以大象驮运重炮的编制早已没落，这类影像因此是军事史的活化石。19 世纪英属印度以大象驮运重炮的编制早已没落，这类影像因此是军事史的活化石。看这张照片先比较军官帧与同页士兵帧的差异：排场、队列与姿态的等级感，在这组影像里格外分明——等级不是写在制服上，而是写在站位上。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Officers of Elephant Battery, Jhansi (recto)》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Officers of Elephant Battery, Jhansi (recto) (Raja Deen Dayal, c. 1882) is a photographic print work from
+  South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Officers of Elephant Battery, Jhansi (recto) (Raja Deen Dayal, 1882) serves as a
+  photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Officers of Elephant Battery, Jhansi (recto)](https://photo19c.chenhua.net/photos/1880s/cle-9acb554d-f4aab226.jpg)
@@ -79,3 +86,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张约 1882 至 1887 年间的纪实照片：占西象兵队军官合影，位于相片正面。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.8.2），CC0 开放。
 
 象兵队的军官与士兵影像在 Deen Dayal 的占西相册中成组出现：军官帧、士兵帧、行军帧各有分工，构成对这支特殊部队的完整记录，构成对这支特殊部队的完整记录，构成对这支特殊部队的完整记录——一支部队的影像档案，按等级与场合分格拍摄；19 世纪英属印度以大象驮运重炮的编制早已没落，这类影像因此是军事史的活化石。19 世纪英属印度以大象驮运重炮的编制早已没落，这类影像因此是军事史的活化石。看这张照片先比较军官帧与同页士兵帧的差异：排场、队列与姿态的等级感，在这组影像里格外分明——等级不是写在制服上，而是写在站位上。
+
+## English
+
+Officers of Elephant Battery, Jhansi (recto) (Raja Deen Dayal, c. 1882) is a photographic print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the South Asia sequence, Officers of Elephant Battery, Jhansi (recto) (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -73,6 +73,15 @@ note: '一张 1863–70 年间的照片：《德里：阿拉乌丁宫门，旧�
   补充：画面为德里阿拉乌丁宫门，宫门与城墙构成主体；观看时先找宫门的结构，再看城墙的走向。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Delhi. Gateway of Allahood Deen's Palace, Old Delhi》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Delhi. Gateway of Allahood Deen's Palace, Old Delhi (Samuel Bourne, c. 1863) is a photographic print work
+  from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the
+  organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Delhi. Gateway of Allahood Deen's Palace, Old Delhi (Samuel Bourne, 1863) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Delhi. Gateway of Allahood Deen's Palace, Old Delhi](https://photo19c.chenhua.net/photos/1860s/cle-1d5901cf-b70c9c89.jpg)
@@ -83,3 +92,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这张照片先读门洞的进深与雕刻带：宫门是权力空间的阈限，照片以正中构图把观者置于门槛前——观看位置本身就是权力关系的演练。
 补充：画面为德里阿拉乌丁宫门，宫门与城墙构成主体；观看时先找宫门的结构，再看城墙的走向。
+
+## English
+
+Delhi. Gateway of Allahood Deen's Palace, Old Delhi (Samuel Bourne, c. 1863) is a photographic print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the South Asia sequence, Delhi. Gateway of Allahood Deen's Palace, Old Delhi (Samuel Bourne, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

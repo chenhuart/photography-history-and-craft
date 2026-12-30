@@ -37,12 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-09T11:40:26'
   raw_license: Public domain
   credit: Aussie~mobs
-  description: 'Alaskan Village - Chicago World''s Fair 1893 | Published in January 1894 by The Historical Publishing
-    Company, author J. W. Buel, this book contains 300 photographs of every aspect of the fair. The World''s Fair:
-    Columbian Exposition (also known as the Chicago World''s Fair) was a world''s fair held in Chicago in 1893 to
-    celebrate the 400th anniversary of Christopher Columbus'' arrival in the New World in 1492. At the core of the
-    fair was an area that quickly became known as the White City for its buildings with white stucco siding and
-    its streets illuminated by electric lights. | https://www.flick'
+  description: 'Alaskan Village - Chicago World''s Fair 1893 | Published in January 1894 by The Historical Publishing Company,
+    author J. W. Buel, this book contains 300 photographs of every aspect of the fair. The World''s Fair: Columbian Exposition
+    (also known as the Chicago World''s Fair) was a world''s fair held in Chicago in 1893 to celebrate the 400th anniversary
+    of Christopher Columbus'' arrival in the New World in 1492. At the core of the fair was an area that quickly became known
+    as the White City for its buildings with white stucco siding and its streets illuminated by electric lights. | https://www.flick'
   date_original: '1893'
   source_ref: File:Alaskan Village - Chicago World's Fair 1893.jpg
   file_or_record: File:Alaskan Village - Chicago World's Fair 1893.jpg
@@ -73,8 +72,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 03a23d51d8959a925a1458a39a16d76420f36d405a3988cdeccec5fb2dbd2985
 image_processing: long-edge-1600-q82
-note: '一张 1893 年的照片：芝加哥世博会的「阿拉斯加村」（Alaskan Village）。记录作者不详（源站未著录），经维基共享资源开放，公有领域；藏系出自一本 1894 年 1 月由历史出版公司出版、J. W.
-  Buel 著的书——书中收录三百幅世博会照片；此图由一位朋友借阅后经 Flickr 上传共享，现署名 Aussie~mobs。
+note: '一张 1893 年的照片：芝加哥世博会的「阿拉斯加村」（Alaskan Village）。记录作者不详（源站未著录），经维基共享资源开放，公有领域；藏系出自一本 1894 年 1 月由历史出版公司出版、J. W. Buel 著的书——书中收录三百幅世博会照片；此图由一位朋友借阅后经
+  Flickr 上传共享，现署名 Aussie~mobs。
 
 
   1893 年世博会的「中间地带」与民族展示区把「边疆民族」搬进芝加哥：阿拉斯加于 1867 年刚从俄罗斯购得，在世博会开幕时仍是「新领土」——阿拉斯加村以因纽特/尤皮克人的居所、船只与器物展示「北方原住民」的生活，属于世博会常见的「民族志展示」（ethnological
@@ -84,6 +83,13 @@ note: '一张 1893 年的照片：芝加哥世博会的「阿拉斯加村」（A
   看这张照片先找居所与船只的形制：雪屋、皮舟与驯鹿雪橇是「北方」的符号化布景；再看人物的衣着与动作——展示场景里的「日常生活」往往是编排过的；最后找解说牌或围栏，那是「被观看」的边界。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Alaskan Village - Chicago World's Fair》，作者或署名为Aussie~mobs，年代著录为1893。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Alaskan Village - Chicago World's Fair (Aussie~mobs, c. 1893) is a photographic print work from North America,
+  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
+  picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1893，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Alaskan Village - Chicago World's Fair (Aussie~mobs, 1893) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Alaskan Village - Chicago World's Fair](https://photo19c.chenhua.net/photos/1890s/auto-99e4c8e5-03a23d51.jpg)
@@ -93,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1893 年世博会的「中间地带」与民族展示区把「边疆民族」搬进芝加哥：阿拉斯加于 1867 年刚从俄罗斯购得，在世博会开幕时仍是「新领土」——阿拉斯加村以因纽特/尤皮克人的居所、船只与器物展示「北方原住民」的生活，属于世博会常见的「民族志展示」（ethnological display）：真实与表演并存，观众隔着距离「观看他者」。这批书照片以三百幅覆盖世博会全貌，阿拉斯加村即其「边疆展区」的一页。
 
 看这张照片先找居所与船只的形制：雪屋、皮舟与驯鹿雪橇是「北方」的符号化布景；再看人物的衣着与动作——展示场景里的「日常生活」往往是编排过的；最后找解说牌或围栏，那是「被观看」的边界。
+
+## English
+
+Alaskan Village - Chicago World's Fair (Aussie~mobs, c. 1893) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the North America sequence, Alaskan Village - Chicago World's Fair (Aussie~mobs, 1893) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

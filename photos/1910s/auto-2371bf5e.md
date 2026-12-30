@@ -38,9 +38,8 @@ license_snapshot:
   raw_license: Public domain
   credit: Unknown author Unknown author
   description: 'MFS football team 1910 | The national team of the Moscow Football League, which won the first international
-    match in 1910 against the Czech team "Corinthians" Composition: Mikhail Romm, Gebhard, Parker, Allison, Tripp,
-    Ed. Charnock, Whitehead, Harry Newman, Lunn, V. Charnock, F. Rozanov. | Russian illustrated magazine (unknown)
-    | 23 October 1910'
+    match in 1910 against the Czech team "Corinthians" Composition: Mikhail Romm, Gebhard, Parker, Allison, Tripp, Ed. Charnock,
+    Whitehead, Harry Newman, Lunn, V. Charnock, F. Rozanov. | Russian illustrated magazine (unknown) | 23 October 1910'
   date_original: '1910'
   source_ref: File:MFS football team 1910.jpg
   file_or_record: File:MFS football team 1910.jpg
@@ -75,8 +74,21 @@ note: 一张 1910 年 10 月 23 日出版的图像：莫斯科足球联赛国家
   F. 罗扎诺夫。作者不详，来源为维基共享资源，公有领域。1910 年代是足球在俄国刚开始普及的年代：这项运动经由英国侨民与学生传入莫斯科与圣彼得堡，城市俱乐部陆续成立，国际比赛成为新鲜事。照片刊出于一份不详名的俄国插图杂志，说明这场胜利曾被当作体育新闻来报道——一支城市联赛选出的队伍赢下来访的英国球队，在当时是值得上杂志的冷门。合影式球队照片是当时体育记录的常见形态，队员排成几排、面向镜头。看这张合影先数前排与后排的人数与排列方式，再找队服上的标识——那是早期足球俱乐部视觉识别的形态，也是这项运动在俄国落地的痕迹。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《MFS football team 1910》，作者或署名为作者不详（源站未著录），年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1910 by the attributed maker, MFS football team 1910 belongs to the visual tradition of transregional
+  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, MFS football team 1910 (the attributed maker, 1910) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![MFS football team 1910](https://photo20c.chenhua.net/photos/1910s/auto-2371bf5e-cb20196f.jpg)
 
 一张 1910 年 10 月 23 日出版的图像：莫斯科足球联赛国家队合影，队伍在 1910 年对阵捷克「科林蒂安」队时赢得首场国际比赛。照片出自一份俄国插图杂志，刊出了十一名队员的名单：米哈伊尔·罗姆、格布哈德、帕克、艾利森、特里普、爱德华·查诺克、怀特黑德、哈里·纽曼、勒恩、维克托·查诺克与 F. 罗扎诺夫。作者不详，来源为维基共享资源，公有领域。1910 年代是足球在俄国刚开始普及的年代：这项运动经由英国侨民与学生传入莫斯科与圣彼得堡，城市俱乐部陆续成立，国际比赛成为新鲜事。照片刊出于一份不详名的俄国插图杂志，说明这场胜利曾被当作体育新闻来报道——一支城市联赛选出的队伍赢下来访的英国球队，在当时是值得上杂志的冷门。合影式球队照片是当时体育记录的常见形态，队员排成几排、面向镜头。看这张合影先数前排与后排的人数与排列方式，再找队服上的标识——那是早期足球俱乐部视觉识别的形态，也是这项运动在俄国落地的痕迹。
+
+## English
+
+Created around 1910 by the attributed maker, MFS football team 1910 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, MFS football team 1910 (the attributed maker, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

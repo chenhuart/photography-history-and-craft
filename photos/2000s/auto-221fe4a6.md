@@ -37,9 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T11:30:23'
   raw_license: Public domain
   credit: NASA
-  description: ISS on 9 December 2000 | International Space Station an 9 December 2000 after installation of the
-    P6 Truss by STS-97 | http://spaceflight.nasa.gov/gallery/images/shuttle/sts-97/html/s97e5120.html | Taken on
-    9 December 2000
+  description: ISS on 9 December 2000 | International Space Station an 9 December 2000 after installation of the P6 Truss
+    by STS-97 | http://spaceflight.nasa.gov/gallery/images/shuttle/sts-97/html/s97e5120.html | Taken on 9 December 2000
   date_original: '2000'
   source_ref: File:ISS on 9 December 2000.jpg
   file_or_record: File:ISS on 9 December 2000.jpg
@@ -79,6 +78,13 @@ note: '一帧 2000 年 12 月的航天影像：STS-97 任务安装 P6 桁架后�
   看这帧影像先找桁架与太阳翼的连接：空间站的「骨架」比舱体更能说明它是什么——一个在太空里搭起来的工地；工地没有围墙，只有轨道。工地没有围墙只有轨道，骨架一节节长成了家。骨架一节节长成了家，桁架是空间站最先长出的 bones。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《ISS on 9 December 2000》，作者或署名为NASA，年代著录为2000。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 2000 and attributed to NASA, ISS on 9 December 2000 uses photographic print to address selected
+  themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
+  its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2000，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, ISS on 9 December 2000 (NASA, 2000) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![ISS on 9 December 2000](https://photo21c.chenhua.net/photos/2000s/auto-221fe4a6-d8aabb5a.jpg)
@@ -88,3 +94,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 P6 桁架是国际空间站电力系统的核心部件：装上它，太阳翼的发电能力大幅扩展——桁架不是装饰，是「骨架加血管」。2000 年 12 月正是空间站装配的密集期：曙光号与统一号在 11 月刚完成对接，各国舱段相继上天。这帧影像拍的是「长大的过程」：桁架一节节接上，空间站从「两个舱」长成「一个结构」；成长的速度，就是装配的速度。
 
 看这帧影像先找桁架与太阳翼的连接：空间站的「骨架」比舱体更能说明它是什么——一个在太空里搭起来的工地；工地没有围墙，只有轨道。工地没有围墙只有轨道，骨架一节节长成了家。骨架一节节长成了家，桁架是空间站最先长出的 bones。
+
+## English
+
+Dated around 2000 and attributed to NASA, ISS on 9 December 2000 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, ISS on 9 December 2000 (NASA, 2000) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

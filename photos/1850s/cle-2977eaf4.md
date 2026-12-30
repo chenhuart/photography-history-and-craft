@@ -74,6 +74,14 @@ note: '一张 1855 年的照片，源站题名「Lord Burghersh, Earl of Westmor
   看这张照片先找服饰与姿态的等级符号：一位伯爵的肖像在 1855 年要「摆」出身份——照片里的勋爵不是个人，而是一个头衔的载体；Fenton 后来拍战争，正是把镜头从沙龙转向战场的过程。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Lord Burghersh, Earl of Westmorland》，作者或署名为Roger Fenton，年代著录为1855。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1855 by Roger Fenton, Lord Burghersh, Earl of Westmorland belongs to the visual tradition
+  of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1855，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Lord Burghersh, Earl of Westmorland (Roger Fenton, 1855) serves as a
+  photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Lord Burghersh, Earl of Westmorland](https://photo19c.chenhua.net/photos/1850s/cle-2977eaf4-919c5435.jpg)
@@ -83,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Fenton 在 1855 年赴克里米亚拍摄战争纪实，是摄影史上最著名的战地报道之一；但他在英国本土也拍大量贵族与文人肖像，这张勋爵肖像正属其「沙龙期」作品。1850 年代英国肖像摄影多为湿版与蛋白印相，贵族肖像的仪式感极强：正装、侧坐、深色背景。照片为纪实照片类别，具体印相工艺源站未著录。
 
 看这张照片先找服饰与姿态的等级符号：一位伯爵的肖像在 1855 年要「摆」出身份——照片里的勋爵不是个人，而是一个头衔的载体；Fenton 后来拍战争，正是把镜头从沙龙转向战场的过程。
+
+## English
+
+Created around 1855 by Roger Fenton, Lord Burghersh, Earl of Westmorland belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Lord Burghersh, Earl of Westmorland (Roger Fenton, 1855) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

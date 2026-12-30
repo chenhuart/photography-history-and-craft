@@ -74,6 +74,13 @@ note: '一张 1865 年的照片：《切斯特的桥街》（Bridge Street, Ches
   补充：画面为切斯特的桥街，街道与建筑立面构成主体；观看时先找街道的走向，再看建筑立面的排布——1865 年的英国小镇街景。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Bridge Street, Chester》，作者或署名为Augustus Kelham，年代著录为1865。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Bridge Street, Chester (Augustus Kelham, c. 1865) is a photographic print work from transregional contexts,
+  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
+  picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1865，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Bridge Street, Chester (Augustus Kelham, 1865) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Bridge Street, Chester](https://photo19c.chenhua.net/photos/1860s/cle-05f027bb-6c09b616.jpg)
@@ -84,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这张照片先找沿街立面与招牌：1865 年的英国街景照片往往兼有店铺、住宅与行人，街道是城市生活的剖面——这类影像的价值正在于它把「街」当作记录对象，而非背景。
 补充：画面为切斯特的桥街，街道与建筑立面构成主体；观看时先找街道的走向，再看建筑立面的排布——1865 年的英国小镇街景。
+
+## English
+
+Bridge Street, Chester (Augustus Kelham, c. 1865) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Bridge Street, Chester (Augustus Kelham, 1865) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

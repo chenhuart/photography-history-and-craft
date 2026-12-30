@@ -74,6 +74,14 @@ note: '一张约 1900 年的纪实照片：Constitución 车站的乘客。记�
   源站著录很简短：Constitución 火车站，约 1900 年。与同批次另一张站台影像同属一组记录：车站、乘客、月台，构成布宜诺斯艾利斯铁路交通的日常档案。Constitución 车站自 19 世纪末启用以来就是阿根廷铁路网的重要节点。看这张照片先注意乘客与列车的关系，再找车站建筑的细节——同一车站的不同瞬间，拼合起来就是铁路时代的城市记忆。与同组的站台影像相对，这张照片的记录角度略有不同。成组的同类影像让研究者可以做对比阅读：同一车站、不同瞬间，拼合起来就是一部车站微历史。成组的车站影像让研究者可以做对比阅读：同一站台、不同瞬间，人群与列车的关系各有不同。这类组照的价值正在它的重复性——重复中藏着车站的日常节奏。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Estacion constitucion pasajeros c1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Estacion constitucion pasajeros c1900 (the attributed maker, c. 1900) is a photographic print work from transregional
+  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Estacion constitucion pasajeros c1900 (the attributed maker, 1900) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Estacion constitucion pasajeros c1900](https://photo20c.chenhua.net/photos/1900s/auto-c387f5be-108ef740.jpg)
@@ -81,3 +89,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张约 1900 年的纪实照片：Constitución 车站的乘客。记录署名作者不详，经维基共享资源开放，公有领域。
 
 源站著录很简短：Constitución 火车站，约 1900 年。与同批次另一张站台影像同属一组记录：车站、乘客、月台，构成布宜诺斯艾利斯铁路交通的日常档案。Constitución 车站自 19 世纪末启用以来就是阿根廷铁路网的重要节点。看这张照片先注意乘客与列车的关系，再找车站建筑的细节——同一车站的不同瞬间，拼合起来就是铁路时代的城市记忆。与同组的站台影像相对，这张照片的记录角度略有不同。成组的同类影像让研究者可以做对比阅读：同一车站、不同瞬间，拼合起来就是一部车站微历史。成组的车站影像让研究者可以做对比阅读：同一站台、不同瞬间，人群与列车的关系各有不同。这类组照的价值正在它的重复性——重复中藏着车站的日常节奏。
+
+## English
+
+Estacion constitucion pasajeros c1900 (the attributed maker, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Estacion constitucion pasajeros c1900 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

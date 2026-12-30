@@ -39,8 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T09:56:22'
   raw_license: Public domain
   credit: Associated Press
-  description: Crowds gathering outside New York Stock Exchange | Crowds panic in the Wall Street district of Manhattan
-    due to the heavy trading on the stock market in New York City on Oct. 24, 1929. | https://www.pennlive.com/business/2019/10/stock-market-crash-of-1929-left-people-hysterical-with-fear.html
+  description: Crowds gathering outside New York Stock Exchange | Crowds panic in the Wall Street district of Manhattan due
+    to the heavy trading on the stock market in New York City on Oct. 24, 1929. | https://www.pennlive.com/business/2019/10/stock-market-crash-of-1929-left-people-hysterical-with-fear.html
     | Taken on 24 October 1929
   date_original: '1929'
   source_ref: File:Crowds gathering outside New York Stock Exchange.jpg
@@ -81,6 +81,14 @@ note: '一张 1929 年 10 月 24 日的新闻照片：纽约华尔街证券区�
   来源为维基共享资源，公有领域。看这张照片先注意人群的密度与朝向：聚集在交易所外的人群，身体语言里全是等待与不安——照片拍的是恐慌的边缘时刻，真正的崩溃还在后面，这种『将崩未崩』的张力是它的历史价值；注意衣着与天气，那是秋天的华尔街。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Crowds gathering outside New York Stock Exchange》，作者或署名为Associated Press，年代著录为1929。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1929 and attributed to Associated Press, Crowds gathering outside New York Stock Exchange uses
+  photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional
+  visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1929，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Crowds gathering outside New York Stock Exchange (Associated Press, 1929) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Crowds gathering outside New York Stoc](https://photo20c.chenhua.net/photos/1920s/auto-0dcc1a55-b1b9f57a.jpg)
@@ -90,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1929 年 10 月 24 日是华尔街股灾的前奏日：大量投资者抛售，交易拥挤到交易所大厅难以处理；这张照片由美联社记录，捕捉的是股市崩溃前夜的集体焦虑——几天后（10 月 29 日）市场彻底崩盘，大萧条随之开始。爵士时代的终点，被一张人群照片标记。
 
 来源为维基共享资源，公有领域。看这张照片先注意人群的密度与朝向：聚集在交易所外的人群，身体语言里全是等待与不安——照片拍的是恐慌的边缘时刻，真正的崩溃还在后面，这种『将崩未崩』的张力是它的历史价值；注意衣着与天气，那是秋天的华尔街。
+
+## English
+
+Dated around 1929 and attributed to Associated Press, Crowds gathering outside New York Stock Exchange uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the North America sequence, Crowds gathering outside New York Stock Exchange (Associated Press, 1929) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

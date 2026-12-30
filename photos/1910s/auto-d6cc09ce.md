@@ -37,9 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T11:31:15'
   raw_license: Public domain
   credit: Edward Ratcliffe Garth Russell Evans; Huxley, Leonard; Ponting, Herbert George; Scott, Robert Falcon
-  description: To the South Pole. Captain Scott's own story told from his journals (Page (122)) BHL48505310 | To
-    the South Pole. Captain Scott's own story told from his journals / | https://www.biodiversitylibrary.org/pageimage/48505310
-    | 1913
+  description: To the South Pole. Captain Scott's own story told from his journals (Page (122)) BHL48505310 | To the South
+    Pole. Captain Scott's own story told from his journals / | https://www.biodiversitylibrary.org/pageimage/48505310 | 1913
   date_original: '1913'
   source_ref: File:To the South Pole. Captain Scott's own story told from his journals (Page (122)) BHL48505310.jpg
   file_or_record: File:To the South Pole. Captain Scott's own story told from his journals (Page (122)) BHL48505310.jpg
@@ -70,8 +69,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 0a70aeae0f52e5b81b94eaffe7cdebe68dc87ef7f6c28f5831c60ffc1064a781
 image_processing: long-edge-1600-q82
-note: '一张约 1913 年的照片：刊于《To the South Pole》书中的第 122 页插图。记录关联 Edward Evans、整理者 Leonard Huxley、摄影师 Herbert Ponting
-  与 Robert Falcon Scott 船长，藏 Biodiversity Heritage Library 扫描（编号 BHL48505310），公有领域。
+note: '一张约 1913 年的照片：刊于《To the South Pole》书中的第 122 页插图。记录关联 Edward Evans、整理者 Leonard Huxley、摄影师 Herbert Ponting 与 Robert Falcon
+  Scott 船长，藏 Biodiversity Heritage Library 扫描（编号 BHL48505310），公有领域。
 
 
   这本以 Scott 船长日记为底本的著作，由 Huxley 整理、Ponting 摄影，1913 年出版；书中插图记录了探险队在南极的营地、犬队与冰原行军。探险队全员遇难的结局使这批影像具有了纪念性质——书是纪念碑，照片是碑文；每一页插图都在参与塑造公众对这次探险的记忆，而记忆需要图像的支撑，图像也依赖书籍的流传而存世。
@@ -80,6 +79,15 @@ note: '一张约 1913 年的照片：刊于《To the South Pole》书中的第 1
   来源为 Biodiversity Heritage Library 图书页扫描，公有领域。看这张照片先注意画面内容与页码语境：第 122 页的插图对应日记中的哪个阶段，需要对照原文才能读出图像的叙事位置——图书插图的阅读永远不能脱离书页顺序；插图与文字的互文关系，是这类出版物的核心结构，也是它的阅读方法。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于极地图像序列的纪实照片文献《To the South Pole. Captain Scott's own》，作者或署名为Edward Ratcliffe Garth Russell Evans，年代著录为1913。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1913 by Edward Ratcliffe Garth Russell Evans, To the South Pole. Captain Scott''s own belongs
+  to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes
+  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
+  and rights.'
+why_here_zh: 该条目为极地序列补充一件纪实照片样本，年代著录为1913，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, To the South Pole. Captain Scott's own (Edward Ratcliffe Garth Russell
+  Evans, 1913) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 ![To the South Pole. Captain Scott's own](https://photo20c.chenhua.net/photos/1910s/auto-d6cc09ce-0a70aeae.jpg)
@@ -89,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这本以 Scott 船长日记为底本的著作，由 Huxley 整理、Ponting 摄影，1913 年出版；书中插图记录了探险队在南极的营地、犬队与冰原行军。探险队全员遇难的结局使这批影像具有了纪念性质——书是纪念碑，照片是碑文；每一页插图都在参与塑造公众对这次探险的记忆，而记忆需要图像的支撑，图像也依赖书籍的流传而存世。
 
 来源为 Biodiversity Heritage Library 图书页扫描，公有领域。看这张照片先注意画面内容与页码语境：第 122 页的插图对应日记中的哪个阶段，需要对照原文才能读出图像的叙事位置——图书插图的阅读永远不能脱离书页顺序；插图与文字的互文关系，是这类出版物的核心结构，也是它的阅读方法。
+
+## English
+
+Created around 1913 by Edward Ratcliffe Garth Russell Evans, To the South Pole. Captain Scott's own belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, To the South Pole. Captain Scott's own (Edward Ratcliffe Garth Russell Evans, 1913) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

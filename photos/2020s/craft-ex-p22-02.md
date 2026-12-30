@@ -38,15 +38,13 @@ license_snapshot:
   credit: Own work https://julesvernex2.com
   description: Exhibition display in the foyer, Stiftsarchiv and Staatsarchiv St. Gallen, St. Gallen, Switzerland
   date_original: '2024-02-16'
-  source_ref: File:Exhibition display in the foyer, Stiftsarchiv and Staatsarchiv St. Gallen, St. Gallen, Switzerland
-    julesvernex2.jpg
+  source_ref: File:Exhibition display in the foyer, Stiftsarchiv and Staatsarchiv St. Gallen, St. Gallen, Switzerland julesvernex2.jpg
   file_or_record: File:Exhibition display in the foyer, Stiftsarchiv and Staatsarchiv St. Gallen, St. Gallen, Switzerland
     julesvernex2.jpg
 evidence:
   claim: 2024 档案馆前厅展陈
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Exhibition display in the foyer, Stiftsarchiv and Staatsarchiv St. Gallen, St. Gallen, Switzerland
-    julesvernex2.jpg
+  catalog_id: File:Exhibition display in the foyer, Stiftsarchiv and Staatsarchiv St. Gallen, St. Gallen, Switzerland julesvernex2.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Exhibition_display_in_the_foyer,_Stiftsarchiv_and_Staatsarchiv_St._Gallen,_St._Gallen,_Switzerland_julesvernex2.jpg
   checked_at: '2026-12-11'
   status: 已核对源站著录
@@ -72,6 +70,15 @@ note: '一张 2024 年 2 月 16 日拍摄的照片：圣加仑修道院档案馆
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 90a062a7f1d8151370b99863d3cd01b1be508261e208b34a51fd8b3104d3526b
+description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《档案馆前厅展陈》，作者或署名为Jules Verne Times Two，年代著录为2024-02-16。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2024 by Jules Verne Times Two, Exhibition display in the foyer, Stiftsarchiv and Staatsarchiv
+  St. Gallen, St. Gallen, Swi belongs to the visual tradition of Europe and is rendered in photographic print. It can be read
+  as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source
+  page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2024-02-16，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Exhibition display in the foyer, Stiftsarchiv and Staatsarchiv St. Gallen, St. G (Jules
+  Verne Times Two, 2024) serves as a photographic print example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 ![档案馆前厅展陈](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Exhibition_display_in_the_foyer%2C_Stiftsarchiv_and_Staatsarchiv_St._Gallen%2C_St._Gallen%2C_Switzerland_julesvernex2.jpg/1920px-Exhibition_display_in_the_foyer%2C_Stiftsarchiv_and_Staatsarchiv_St._Gallen%2C_St._Gallen%2C_Switzerland_julesvernex2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
@@ -83,3 +90,9 @@ image_sha256: 90a062a7f1d8151370b99863d3cd01b1be508261e208b34a51fd8b3104d3526b
 展览的排列逻辑与作品集的编排逻辑同构：节奏、密度、留白，决定观众走完全程的观感——前厅展陈就是作品集编辑的公共版。
 
 看这个展陈先找排列的节奏：作品之间的间距与高度是否统一——上墙之前的排列与呼吸，就是这场展览的编辑逻辑。
+
+## English
+
+Created around 2024 by Jules Verne Times Two, Exhibition display in the foyer, Stiftsarchiv and Staatsarchiv St. Gallen, St. Gallen, Swi belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, Exhibition display in the foyer, Stiftsarchiv and Staatsarchiv St. Gallen, St. G (Jules Verne Times Two, 2024) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

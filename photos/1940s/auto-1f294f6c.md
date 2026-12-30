@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T10:20:12'
   raw_license: Public domain
   credit: Yamahata Yōsuke
-  description: Near Urakami Cathedral in Naka-machi, Nagasaki city - 10 August 1945 - Yamahata Yōsuke | 長崎市中町・浦上天主堂付近にて
-    | 『日本の写真家 23 山端庸介』岩波書店、1998年7月28日、 ISBN 4-00-008363-5 | 1945-08-10
+  description: Near Urakami Cathedral in Naka-machi, Nagasaki city - 10 August 1945 - Yamahata Yōsuke | 長崎市中町・浦上天主堂付近にて |
+    『日本の写真家 23 山端庸介』岩波書店、1998年7月28日、 ISBN 4-00-008363-5 | 1945-08-10
   date_original: '1945'
   source_ref: File:Near Urakami Cathedral in Naka-machi, Nagasaki city - 10 August 1945 - Yamahata Yōsuke.png
   file_or_record: File:Near Urakami Cathedral in Naka-machi, Nagasaki city - 10 August 1945 - Yamahata Yōsuke.png
@@ -81,6 +81,16 @@ note: '一张 1945 年 8 月 10 日的长崎纪实照片：长崎市中町、浦
   看这张照片先找教堂的残骸：塔楼与墙体剩下什么、周边屋舍的损毁程度——哥特式的骨架立在废墟里，是这张照片最刺眼的部分。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Near Urakami Cathedral in Naka-machi, Nagasaki city - 10 August 1945 - Yamahata 》，作者或署名为Yamahata
+  Yōsuke，年代著录为1945。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1945 and attributed to Yamahata Yōsuke, Near Urakami Cathedral in Naka-machi, Nagasaki city -
+  10 August 1945 - Yamahata Yōsuke uses photographic print to address selected themes imagery in the visual culture of East
+  Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same
+  region and period.
+why_here_zh: 该条目为东亚序列补充一件纪实照片样本，年代著录为1945，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the East Asia sequence, Near Urakami Cathedral in Naka-machi, Nagasaki city - 10 August 1945 - Yamahata  (Yamahata
+  Yōsuke, 1945) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 ![Near Urakami Cathedral in Naka-machi, Nagasaki city - 10 August 1945 - Yamahata Yōsuke](https://photo20c.chenhua.net/photos/1940s/auto-1f294f6c-15509574.png)
@@ -90,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 浦上天主堂是长崎的地标，也是日本最古老的哥特式教堂之一，周边是天主教社区的核心；8 月 9 日原子弹爆炸后，教堂区域受灾极重。山端庸介在轰炸次日走进市区记录，这帧照片正出自那一批——废墟里的教堂框架，是长崎影像中最常被引用的场景之一：一座信仰建筑在爆炸后的状态，本身就是这场灾难的证词。
 
 看这张照片先找教堂的残骸：塔楼与墙体剩下什么、周边屋舍的损毁程度——哥特式的骨架立在废墟里，是这张照片最刺眼的部分。
+
+## English
+
+Dated around 1945 and attributed to Yamahata Yōsuke, Near Urakami Cathedral in Naka-machi, Nagasaki city - 10 August 1945 - Yamahata Yōsuke uses photographic print to address selected themes imagery in the visual culture of East Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the East Asia sequence, Near Urakami Cathedral in Naka-machi, Nagasaki city - 10 August 1945 - Yamahata  (Yamahata Yōsuke, 1945) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

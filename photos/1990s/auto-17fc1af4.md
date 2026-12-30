@@ -37,12 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-08T21:59:48'
   raw_license: Public domain
   credit: Mars Pathfinder, JPL, NASA
-  description: Pathfinder on Mars (apod) | On July 4th, 1997, using its own array of fireworks, a parachute, and
-    a cocoon of airbags, the Mars Pathfinder spacecraft bounced like a giant beach ball at least 15 times before
-    it came to rest on the surface of Mars at 10:07 AM Pacific Daylight Time. After its then novel airbag-assisted
-    landing sequence was completed, Pathfinder transmitted this color mosaic to mission operators on Earth. In the
-    scene from another world, the Mars Sojourner robot rover is visible in the foreground, crouched on top of the
-    unfolded Pathfinder. About the size of a large house cat, the
+  description: Pathfinder on Mars (apod) | On July 4th, 1997, using its own array of fireworks, a parachute, and a cocoon
+    of airbags, the Mars Pathfinder spacecraft bounced like a giant beach ball at least 15 times before it came to rest on
+    the surface of Mars at 10:07 AM Pacific Daylight Time. After its then novel airbag-assisted landing sequence was completed,
+    Pathfinder transmitted this color mosaic to mission operators on Earth. In the scene from another world, the Mars Sojourner
+    robot rover is visible in the foreground, crouched on top of the unfolded Pathfinder. About the size of a large house
+    cat, the
   date_original: '1997'
   source_ref: File:Pathfinder on Mars (apod).jpg
   file_or_record: File:Pathfinder on Mars (apod).jpg
@@ -73,8 +73,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 21ce2ee6835c1d5ff5e241aaa1b6fd98da3305519eb60e7be8b7bd37460b8dae
 image_processing: long-edge-1600-q82
-note: '一帧 1997 年的航天影像：火星探路者号着陆后传回的马赛克影像。源站著录写明：1997 年 7 月 4 日，探测器依靠降落伞、气囊与反推火箭在火星表面像「大浪球」一样弹跳至少 15 次后停住（太平洋夏令时间上午
-  10 时 07 分）；气囊着陆完成后，探路者传回这幅彩色拼图，记录署名 JPL/NASA，公有领域。
+note: '一帧 1997 年的航天影像：火星探路者号着陆后传回的马赛克影像。源站著录写明：1997 年 7 月 4 日，探测器依靠降落伞、气囊与反推火箭在火星表面像「大浪球」一样弹跳至少 15 次后停住（太平洋夏令时间上午 10 时 07
+  分）；气囊着陆完成后，探路者传回这幅彩色拼图，记录署名 JPL/NASA，公有领域。
 
   气囊着陆是当时的新方案：火星表面崎岖，气囊把「硬着陆」变成「软弹跳」，省去了着陆腿的复杂结构。探路者由此带上了一台小机器人——旅居者号，人类第一辆火星车。这帧影像的拍摄位置就在火星上：相机在探测器本体上，是「站在另一颗行星上」拍下的第一批全景。
 
@@ -83,6 +83,13 @@ note: '一帧 1997 年的航天影像：火星探路者号着陆后传回的马�
   补充：画面为拼接马赛克，地平线处天空呈淡橙色，地面散布碎石；帧出自 JPL 档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Pathfinder on Mars (apod)》，作者或署名为NASA，年代著录为1997。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1997 by NASA, Pathfinder on Mars (apod) belongs to the visual tradition of transregional contexts
+  and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin
+  with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1997，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Pathfinder on Mars (apod) (NASA, 1997) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Pathfinder on Mars (apod)](https://photo20c.chenhua.net/photos/1990s/auto-17fc1af4-21ce2ee6.jpg)
@@ -93,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧影像先找地平线：另一颗行星的地平线，颜色是锈红——视角换了，地面就换了。
 补充：画面为拼接马赛克，地平线处天空呈淡橙色，地面散布碎石；帧出自 JPL 档案影像。
+
+## English
+
+Created around 1997 by NASA, Pathfinder on Mars (apod) belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Pathfinder on Mars (apod) (NASA, 1997) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

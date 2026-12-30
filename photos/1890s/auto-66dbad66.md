@@ -39,12 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-09T10:24:23'
   raw_license: Public domain
   credit: Muller, E
-  description: 'StateLibQld 2 201815 Three children playing with their toys in the backyard, 1890-1900 | Three children
-    playing with their toys in the backyard, 1890-1900 Group portrait of three children playing in their backyard.
-    The boy on the right is sitting on his tricycle while another child takes his younger sibling for a ride on
-    a rickshaw. Toys on the ground in front of the children include a rockinghorse chair, a small wheelbarrow, and
-    a cart. The children are positioned around a small ornamental fountain with ferns behind it. The original photograph
-    is an albumen print, in cabinet format, with the '
+  description: 'StateLibQld 2 201815 Three children playing with their toys in the backyard, 1890-1900 | Three children playing
+    with their toys in the backyard, 1890-1900 Group portrait of three children playing in their backyard. The boy on the
+    right is sitting on his tricycle while another child takes his younger sibling for a ride on a rickshaw. Toys on the ground
+    in front of the children include a rockinghorse chair, a small wheelbarrow, and a cart. The children are positioned around
+    a small ornamental fountain with ferns behind it. The original photograph is an albumen print, in cabinet format, with
+    the '
   date_original: '1890'
   source_ref: File:StateLibQld 2 201815 Three children playing with their toys in the backyard, 1890-1900.jpg
   file_or_record: File:StateLibQld 2 201815 Three children playing with their toys in the backyard, 1890-1900.jpg
@@ -84,6 +84,16 @@ note: '一张约 1890 至 1900 年的照片：三个孩子在后院玩玩具。�
   看这张照片先找玩具的形制：三轮车的木轮与黄包车的拉杆，都是 1890 年代工业设计的儿童版；再看孩子的姿势差异——坐者、拉者、旁观者，游戏的分工一目了然；最后看后院的植被与围栏，那是殖民地家庭的户外空间。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《StateLibQld 2 201815 Three children playing with their toys in the backyard, 189》，作者或署名为Muller,
+  E，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1890 by Muller, E, StateLibQld 2 201815 Three children playing with their toys in the backyard,
+  1890-1900 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read
+  as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source
+  page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, StateLibQld 2 201815 Three children playing with their toys in the backyard,
+  189 (Muller, E, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![StateLibQld 2 201815 Three children pl](https://photo19c.chenhua.net/photos/1890s/auto-66dbad66-e58ac13b.jpg)
@@ -93,3 +103,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 19 世纪末的儿童摄影正在从「纪念肖像」转向「生活快照」：三轮车（tricycle）是维多利亚时代中后期的新式儿童玩具，黄包车则因日本与中国的输入而在西方城市出现——玩具的全球化就写在孩子的游戏里。后院场景说明这是家庭自己拍的（或影室布置的「家庭后院」），穆勒的署名提示它出自某家摄影室；无论哪种，这帧照片都是儿童摄影史的标本：从正襟危坐到玩耍被抓拍，摄影观念的转移就在这几件玩具之间。
 
 看这张照片先找玩具的形制：三轮车的木轮与黄包车的拉杆，都是 1890 年代工业设计的儿童版；再看孩子的姿势差异——坐者、拉者、旁观者，游戏的分工一目了然；最后看后院的植被与围栏，那是殖民地家庭的户外空间。
+
+## English
+
+Created around 1890 by Muller, E, StateLibQld 2 201815 Three children playing with their toys in the backyard, 1890-1900 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, StateLibQld 2 201815 Three children playing with their toys in the backyard, 189 (Muller, E, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

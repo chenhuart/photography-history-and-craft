@@ -68,13 +68,23 @@ note: '一张 1865 至 1868 年间拍摄、1869 至 1870 年间刊行的摄影�
   2022.58.15），以 CC0 开放。
 
 
-  源站著录只给出题名，画面细节待核。胡马雍是莫卧儿帝国的第二位皇帝，其陵墓位于德里，是印度陵墓建筑史上从穹顶墓向泰姬陵过渡的关键一站——红砂岩与大理石、穹顶与庭院，构成莫卧儿纪念建筑的早期范本。1860 年代的 Rousselet
-  把德里古迹批量拍进图集，这类影像既是建筑记录，也是帝国兴亡的凭吊材料——胡马雍的墓在德里，是莫卧儿由盛转衰前最后的 monumental 遗迹之一。
+  源站著录只给出题名，画面细节待核。胡马雍是莫卧儿帝国的第二位皇帝，其陵墓位于德里，是印度陵墓建筑史上从穹顶墓向泰姬陵过渡的关键一站——红砂岩与大理石、穹顶与庭院，构成莫卧儿纪念建筑的早期范本。1860 年代的 Rousselet 把德里古迹批量拍进图集，这类影像既是建筑记录，也是帝国兴亡的凭吊材料——胡马雍的墓在德里，是莫卧儿由盛转衰前最后的
+  monumental 遗迹之一。
 
 
   看这张照片先找陵墓与庭院的关系：门廊的进深、穹顶的高度，是读莫卧儿陵墓的基本入口；再看碑刻与几何纹样——伊斯兰陵墓的装饰以书法与几何为主，这是它的身份标识。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Mausoleum of the Emperor Hoomayoon, Delhi》，作者或署名为Louis-Théophile Marie Rousselet，年代著录为1865–68,
+  published 1869–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Mausoleum of the Emperor Hoomayoon, Delhi (Louis-Théophile Marie Rousselet, c. 1865) is a photographic print
+  work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at
+  the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1865–68, published 1869–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Mausoleum of the Emperor Hoomayoon, Delhi (Louis-Théophile Marie Rousselet, 1865)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Mausoleum of the Emperor Hoomayoon, Delhi](https://photo19c.chenhua.net/photos/1860s/cle-edbac3de-30f68db6.jpg)
@@ -84,3 +94,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录只给出题名，画面细节待核。胡马雍是莫卧儿帝国的第二位皇帝，其陵墓位于德里，是印度陵墓建筑史上从穹顶墓向泰姬陵过渡的关键一站——红砂岩与大理石、穹顶与庭院，构成莫卧儿纪念建筑的早期范本。1860 年代的 Rousselet 把德里古迹批量拍进图集，这类影像既是建筑记录，也是帝国兴亡的凭吊材料——胡马雍的墓在德里，是莫卧儿由盛转衰前最后的 monumental 遗迹之一。
 
 看这张照片先找陵墓与庭院的关系：门廊的进深、穹顶的高度，是读莫卧儿陵墓的基本入口；再看碑刻与几何纹样——伊斯兰陵墓的装饰以书法与几何为主，这是它的身份标识。
+
+## English
+
+Mausoleum of the Emperor Hoomayoon, Delhi (Louis-Théophile Marie Rousselet, c. 1865) is a photographic print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the South Asia sequence, Mausoleum of the Emperor Hoomayoon, Delhi (Louis-Théophile Marie Rousselet, 1865) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

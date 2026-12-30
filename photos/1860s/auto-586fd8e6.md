@@ -39,12 +39,11 @@ license_snapshot:
   fetched_at: '2026-11-09T10:11:48'
   raw_license: Public domain
   credit: United Kingdom Hydrographic Office
-  description: Admiralty Chart No 2082 Africa south coast Table Bay to Cape Agulhas, Published 1867 | Nautical chart
-    of the south coast of Africa from Table Bay to Cape Agulhas including Cape Town and the Cape of Good Hope. Compiled
-    from the surveys of Lieut. Joseph Dayman 1853, Francis Skead Master 1860, and Navigating Lieutenant W.E. Archdeacon
-    1869. Cape of Good Hope to to Kommetje B. by Comr. H.E. Purey-Cust and the officers of H.M. Surveying Ship Rambler
-    1900. Not current - not to be used for navigation! | https://collections.lib.uwm.edu/digital/collection/agdm/id/9046/rec/156
-    | 1867-04-24
+  description: Admiralty Chart No 2082 Africa south coast Table Bay to Cape Agulhas, Published 1867 | Nautical chart of the
+    south coast of Africa from Table Bay to Cape Agulhas including Cape Town and the Cape of Good Hope. Compiled from the
+    surveys of Lieut. Joseph Dayman 1853, Francis Skead Master 1860, and Navigating Lieutenant W.E. Archdeacon 1869. Cape
+    of Good Hope to to Kommetje B. by Comr. H.E. Purey-Cust and the officers of H.M. Surveying Ship Rambler 1900. Not current
+    - not to be used for navigation! | https://collections.lib.uwm.edu/digital/collection/agdm/id/9046/rec/156 | 1867-04-24
   date_original: '1867'
   source_ref: File:Admiralty Chart No 2082 Africa south coast Table Bay to Cape Agulhas, Published 1867.jpg
   file_or_record: File:Admiralty Chart No 2082 Africa south coast Table Bay to Cape Agulhas, Published 1867.jpg
@@ -77,14 +76,23 @@ image_original_sha256: a54ca8b5fe20470170b418ff5bb8689159f42a737486ae650e13123e6
 image_processing: long-edge-1600-q82
 note: '一帧 1867 年出版的非洲南岸海图影像：从桌湾（今开普敦）到厄加勒斯角的海图，即好望角一带海域。记录署名英国水道测量局（United Kingdom Hydrographic Office），经维基共享资源开放，公有领域。
 
-  画面主体是一幅印刷海图而非实景：源站著录说明它覆盖桌湾至厄加勒斯角，包括开普敦与好望角，由 1853 年德伊曼、1860 年斯凯德与 1869 年阿克迪肯等人的测量资料汇编而成——一张图叠着三代测量员的水深记号。1867
-  年正值帆船航运依赖好望角航线的年代，英国水道测量局以海图形式把测量的南岸公诸于世。
+  画面主体是一幅印刷海图而非实景：源站著录说明它覆盖桌湾至厄加勒斯角，包括开普敦与好望角，由 1853 年德伊曼、1860 年斯凯德与 1869 年阿克迪肯等人的测量资料汇编而成——一张图叠着三代测量员的水深记号。1867 年正值帆船航运依赖好望角航线的年代，英国水道测量局以海图形式把测量的南岸公诸于世。
 
   看这张图先找开普敦与厄加勒斯角两个端点，再沿海岸读等深线与锚地符号：海图是纸上的航行地图，每一处标注都来自某位测量员的实测。
 
   补充：画面为桌湾到厄加勒斯角的海图，海岸线与水深标注构成主体；观看时先找海岸线走向，再看等深线的分布。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于撒哈拉以南非洲图像序列的纪实照片文献《Admiralty Chart No 2082 Africa south coast Table Bay to Cape Agulhas, Published
+  》，作者或署名为United Kingdom Hydrographic Office，年代著录为1867。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1867 and attributed to United Kingdom Hydrographic Office, Admiralty Chart No 2082 Africa south
+  coast Table Bay to Cape Agulhas, Published 1867 uses photographic print to address landscape imagery in the visual culture
+  of Sub-Saharan Africa. Read it as part of regional visual tradition, comparing its composition and surface with related
+  works from the same region and period.
+why_here_zh: 该条目为撒哈拉以南非洲序列补充一件纪实照片样本，年代著录为1867，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Sub-Saharan Africa sequence, Admiralty Chart No 2082 Africa south coast Table Bay to Cape Agulhas, Published  (United
+  Kingdom Hydrographic Office, 1867) serves as a photographic print example of landscape imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![Admiralty Chart No 2082 Africa south c](https://photo19c.chenhua.net/photos/1860s/auto-586fd8e6-a54ca8b5.jpg)
@@ -95,3 +103,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这张图先找开普敦与厄加勒斯角两个端点，再沿海岸读等深线与锚地符号：海图是纸上的航行地图，每一处标注都来自某位测量员的实测。
 补充：画面为桌湾到厄加勒斯角的海图，海岸线与水深标注构成主体；观看时先找海岸线走向，再看等深线的分布。
+
+## English
+
+Dated around 1867 and attributed to United Kingdom Hydrographic Office, Admiralty Chart No 2082 Africa south coast Table Bay to Cape Agulhas, Published 1867 uses photographic print to address landscape imagery in the visual culture of Sub-Saharan Africa. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Sub-Saharan Africa sequence, Admiralty Chart No 2082 Africa south coast Table Bay to Cape Agulhas, Published  (United Kingdom Hydrographic Office, 1867) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

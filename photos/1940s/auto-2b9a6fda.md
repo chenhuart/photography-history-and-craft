@@ -39,11 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T12:03:39'
   raw_license: Public domain
   credit: Marjory Collins
-  description: Women factory workers attending mass 8d28313v | Buffalo, New York. Women factory workers attending
-    mass at nine a.m. Sunday directly after working the third shift | This image is available from the United States
-    Library of Congress 's Prints and Photographs division under the digital ID fsa.8d28313 . This tag does not
-    indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing
-    . | April 1943 date QS:P571,+1943-04-00T00:00:00Z/10
+  description: Women factory workers attending mass 8d28313v | Buffalo, New York. Women factory workers attending mass at
+    nine a.m. Sunday directly after working the third shift | This image is available from the United States Library of Congress
+    's Prints and Photographs division under the digital ID fsa.8d28313 . This tag does not indicate the copyright status
+    of the attached work. A normal copyright tag is still required. See Commons:Licensing . | April 1943 date QS:P571,+1943-04-00T00:00:00Z/10
   date_original: '1943'
   source_ref: File:Women factory workers attending mass 8d28313v.jpg
   file_or_record: File:Women factory workers attending mass 8d28313v.jpg
@@ -84,6 +83,14 @@ note: '一张 1943 年的纪实照片：纽约州布法罗，女工厂工人在�
   看这张照片先找与前一帧的差别：机位、人物排布有何变化——连续拍摄让一场普通弥撒有了战时社会学的质感。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Women factory workers attending mass 8d28313v》，作者或署名为Marjory Collins，年代著录为1943。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Women factory workers attending mass 8d28313v by Marjory Collins (c. 1943) is a photographic print work in
+  the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how
+  the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1943，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Women factory workers attending mass 8d28313v (Marjory Collins, 1943)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Women factory workers attending mass 8](https://photo20c.chenhua.net/photos/1940s/auto-2b9a6fda-4caeced8.jpg)
@@ -93,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 珍珠港之后美国战时工业全速运转，军工厂多实行三班制，大批女性进入车间。柯林斯记录的这个场景里，女工们下夜班后直接去教堂——工作、礼拜与睡眠被战争压缩进同一段时间。与同系列其他帧相比，这帧属于同一事件的连续拍摄：FSA 摄影师习惯围绕一个场景拍多张照片，从不同角度记录同一群体，构成一组完整的社会记录。
 
 看这张照片先找与前一帧的差别：机位、人物排布有何变化——连续拍摄让一场普通弥撒有了战时社会学的质感。
+
+## English
+
+Women factory workers attending mass 8d28313v by Marjory Collins (c. 1943) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Women factory workers attending mass 8d28313v (Marjory Collins, 1943) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

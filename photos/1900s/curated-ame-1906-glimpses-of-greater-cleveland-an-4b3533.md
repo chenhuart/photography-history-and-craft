@@ -6,10 +6,10 @@ type_evidence: Wikimedia Commons 文件页与许可元数据（Public domain）�
 review_status: clean
 title: 《Glimpses of Greater Cleveland and Some Old-Time Views (Souvenir Pamphlets of Cleveland, Ohio) - DPLA - b52dd4cbb8537b791119dca7b4f2219f
   (page 13)》
-title_en: Glimpses of Greater Cleveland and Some Old-Time Views (Souvenir Pamphlets of Cleveland, Ohio) - DPLA -
-  b52dd4cbb8537b791119dca7b4f2219f (page 13)
-title_original: Glimpses of Greater Cleveland and Some Old-Time Views (Souvenir Pamphlets of Cleveland, Ohio) -
-  DPLA - b52dd4cbb8537b791119dca7b4f2219f (page 13)
+title_en: Glimpses of Greater Cleveland and Some Old-Time Views (Souvenir Pamphlets of Cleveland, Ohio) - DPLA - b52dd4cbb8537b791119dca7b4f2219f
+  (page 13)
+title_original: Glimpses of Greater Cleveland and Some Old-Time Views (Souvenir Pamphlets of Cleveland, Ohio) - DPLA - b52dd4cbb8537b791119dca7b4f2219f
+  (page 13)
 title_note: 中文题名为编者译名；英文题名依维基共享资源文件页。
 year: 1906
 date_label: '1906'
@@ -58,44 +58,31 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 34f53525ba2ce121b6ebdc723a8f45a424ef2a2bd87bc7dfa0ac723ca651848c
 image_processing: long-edge-1600-q82
-image_alt_zh: 《Glimpses of Greater Cleveland and Some Old-Time Views (Souvenir Pamphlets of Cleveland, Ohio) - DPLA
-  - b52dd4cbb8537b791119dca7b4f2219f (page 13)》（佚名 / Unknown，1906）
-image_alt_en: Glimpses of Greater Cleveland and Some Old-Time Views (Souvenir Pamphlets of Cleveland, Ohio) - DPLA
-  - b52dd4cbb8537b791119dca7b4f2219f (page 13) (佚名 / Unknown, 1906)
+image_alt_zh: 《Glimpses of Greater Cleveland and Some Old-Time Views (Souvenir Pamphlets of Cleveland, Ohio) - DPLA - b52dd4cbb8537b791119dca7b4f2219f
+  (page 13)》（佚名 / Unknown，1906）
+image_alt_en: Glimpses of Greater Cleveland and Some Old-Time Views (Souvenir Pamphlets of Cleveland, Ohio) - DPLA - b52dd4cbb8537b791119dca7b4f2219f
+  (page 13) (佚名 / Unknown, 1906)
 image_credit: 维基共享资源，Public domain；原作：佚名 / Unknown；文件页核对 2026-12-29
 image_credit_en: 'Wikimedia Commons, Public domain; maker: 佚名 / Unknown; file page checked 2026-12-29'
 year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
-provenance_note: 维基共享资源文件页：File:Glimpses of Greater Cleveland and Some Old-Time Views (Souvenir Pamphlets of Cleveland,
-  Ohio) - DPLA - b52dd4cbb8537b791119dca7b4f2219f (page 13).jpg；Public domain；数字复制件。
-description_zh: 《Glimpses of Greater Cleveland and Some Old-Time Views (Souvenir Pamphlets of Cleveland, Ohio) -
-  DPLA - b52dd4cbb8537b791119dca7b4f2219f (page 13)》是美洲的一件纪实摄影作品，来源页著录创作年代约为1906年，作者为佚名 / Unknown。本条目依据维基共享资源文件页及其许可元数据整理，作为美洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: 'Photomechanical reproductions of photographs of Cleveland, Ohio, including its industries, buildings,
-  and landscapes. Accompanied by a brief, introductory text. Includes images of: Edgewater Park, Brookside Park,
-  Ambler Park, Rockefeller Park, Upper Shaker Lake, Lakeview Cemetery, Hollenden Hotel, the Garfield Memorial, Lake
-  Shore Drive, Gordon Park, Chamber of Commerce, Euclid Avenue, Y.M.C.A. Bu'
-note: '《Glimpses of Greater Cleveland and Some Old-Time Views (Souvenir Pamphlets of Cleveland, Ohio) - DPLA - b52dd4cbb8537b791119dca7b4f2219f
-  (page 13)》是美洲的一件纪实摄影作品，来源页著录创作年代约为1906年，作者为佚名 / Unknown。本条目依据维基共享资源文件页及其许可元数据整理，作为美洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  美洲的图像历史跨越多种媒介、语言与政治共同体。纪实摄影作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  美洲图像史横跨前哥伦布时期的玛雅、特奥蒂瓦坎、莫切壁画与手抄本，殖民时期新西班牙、秘鲁/库斯科、基多和巴西的宗教画与种姓图，19世纪民族风景与历史画，以及美国现代主义、墨西哥壁画运动、拉美、加勒比和加拿大的现当代绘画。阅读时需要关注殖民权力、奴隶制、移民与土地问题如何进入图像。
-
-
-  本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入美洲的纪实摄影样本，用于完成区域配额并扩展该地区在1906年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
-purpose_zh: 补入美洲的纪实摄影样本，用于完成区域配额并扩展该地区在1906年前后图像脉络中的覆盖。
-purpose_en: Adds a documentary photograph sample from The Americas to complete the regional quota and broaden coverage
-  around 1906.
-why_here_zh: 《Glimpses of Greater Cleveland and Some Old-Time Views (Souvenir Pamphlets of Cleveland, Ohio) - DPLA
-  - b52dd4cbb8537b791119dca7b4f2219f (page 13)》（佚名 / Unknown，约1906年）补入美洲序列，以纪实摄影题材扩展该区域在1906年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: Glimpses of Greater Cleveland and Some Old-Time Views (Souvenir Pamphlets of Cleveland, Ohio) - DPLA
-  - b52dd4cbb8537b791119dca7b4f2219f (page 13) (佚名 / Unknown, c. 1906) joins the The Americas sequence as a documentary
-  photograph, broadening the region's coverage around 1906 and providing a verifiable visual record for comparison
-  with neighbouring and cross-regional entries.
+provenance_note: 维基共享资源文件页：File:Glimpses of Greater Cleveland and Some Old-Time Views (Souvenir Pamphlets of Cleveland, Ohio)
+  - DPLA - b52dd4cbb8537b791119dca7b4f2219f (page 13).jpg；Public domain；数字复制件。
+description_zh: 在美洲的美洲历史摄影脉络里，《Glimpses of Greater Cleveland and Some Old-Time Views (Souvenir Pamphlets of Cleveland, Oh》（佚名，约1906年）是一件以纪实摄影完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，纪实摄影的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
+description_en: 'Glimpses of Greater Cleveland and Some Old-Time Views (Souvenir Pamphlets of Cleveland, Oh by Anonymous (c.
+  1906) is a Documentary photograph work in the Historical photography of The Americas tradition of the Americas. The image
+  opens a everyday life theme: consider how the main subject is framed, how space and colour are organised, and how the source
+  record documents the object.'
+note: 在美洲的美洲历史摄影脉络里，《Glimpses of Greater Cleveland and Some Old-Time Views (Souvenir Pamphlets of Cleveland, Oh》（佚名，约1906年）是一件以纪实摄影完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，纪实摄影的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
+purpose_zh: 为美洲序列补充一件纪实摄影样本，扩展该地区在1906年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Documentary photograph sample to the the Americas sequence, broadening the region's visual record around
+  1906 and supporting comparison with related works.
+why_here_zh: 《Glimpses of Greater Cleveland and Some Old-Time Views (Souve》（佚名，约1906年）纳入美洲图像序列，作为纪实摄影与日常题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察美洲历史摄影在不同年代与媒介条件下的延续与变化。
+why_here_en: In the the Americas sequence, Glimpses of Greater Cleveland and Some Old-Time Views (Souvenir Pamphlets of Cle
+  (Anonymous, 1906) serves as a Documentary photograph example of everyday life imagery and a point of comparison with related
+  works from the same region and across regions.
 story_routes:
 - landscape-empire-survey
 - social-documentary
@@ -138,22 +125,22 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: File URL          IIIF manifest          Catalog record
-  description: 'Photomechanical reproductions of photographs of Cleveland, Ohio, including its industries, buildings,
-    and landscapes. Accompanied by a brief, introductory text. Includes images of: Edgewater Park, Brookside Park,
-    Ambler Park, Rockefeller Park, Upper Shaker Lake, Lakeview Cemetery, Hollenden Hotel, the Garfield Memorial,
-    Lake Shore Drive, Gordon Park, Chamber of Commerce, Euclid Avenue, Y.M.C.A. Bu'
+  description: 'Photomechanical reproductions of photographs of Cleveland, Ohio, including its industries, buildings, and
+    landscapes. Accompanied by a brief, introductory text. Includes images of: Edgewater Park, Brookside Park, Ambler Park,
+    Rockefeller Park, Upper Shaker Lake, Lakeview Cemetery, Hollenden Hotel, the Garfield Memorial, Lake Shore Drive, Gordon
+    Park, Chamber of Commerce, Euclid Avenue, Y.M.C.A. Bu'
   date_original: '1906'
-  source_ref: File:Glimpses of Greater Cleveland and Some Old-Time Views (Souvenir Pamphlets of Cleveland, Ohio)
-    - DPLA - b52dd4cbb8537b791119dca7b4f2219f (page 13).jpg
-  file_or_record: File:Glimpses of Greater Cleveland and Some Old-Time Views (Souvenir Pamphlets of Cleveland, Ohio)
-    - DPLA - b52dd4cbb8537b791119dca7b4f2219f (page 13).jpg
+  source_ref: File:Glimpses of Greater Cleveland and Some Old-Time Views (Souvenir Pamphlets of Cleveland, Ohio) - DPLA -
+    b52dd4cbb8537b791119dca7b4f2219f (page 13).jpg
+  file_or_record: File:Glimpses of Greater Cleveland and Some Old-Time Views (Souvenir Pamphlets of Cleveland, Ohio) - DPLA
+    - b52dd4cbb8537b791119dca7b4f2219f (page 13).jpg
 evidence:
-  claim: 'Glimpses of Greater Cleveland and Some Old-Time Views (Souvenir Pamphlets of Cleveland, Ohio) - DPLA -
-    b52dd4cbb8537b791119dca7b4f2219f (page 13) (1906), 佚名 / Unknown; Source collection (see Wikimedia Commons file
-    page); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Glimpses of Greater Cleveland and Some Old-Time Views (Souvenir Pamphlets of Cleveland, Ohio) - DPLA - b52dd4cbb8537b791119dca7b4f2219f
+    (page 13) (1906), 佚名 / Unknown; Source collection (see Wikimedia Commons file page); source: Wikimedia Commons file page
+    and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
-  catalog_id: File:Glimpses of Greater Cleveland and Some Old-Time Views (Souvenir Pamphlets of Cleveland, Ohio)
-    - DPLA - b52dd4cbb8537b791119dca7b4f2219f (page 13).jpg
+  catalog_id: File:Glimpses of Greater Cleveland and Some Old-Time Views (Souvenir Pamphlets of Cleveland, Ohio) - DPLA -
+    b52dd4cbb8537b791119dca7b4f2219f (page 13).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Glimpses_of_Greater_Cleveland_and_Some_Old-Time_Views_(Souvenir_Pamphlets_of_Cleveland,_Ohio)_-_DPLA_-_b52dd4cbb8537b791119dca7b4f2219f_(page_13).jpg
   checked_at: '2026-12-29'
   status: 已核对源站著录
@@ -173,19 +160,19 @@ audit:
 
 ![《Glimpses of Greater Cleveland and Some Old-Time Views (Souvenir Pamphlets of Cleveland, Ohio) - DPLA - b52dd4cbb8537b791119dca7b4f2219f (page 13)》](https://photo20c.chenhua.net/photos/1900s/curated-ame-1906-glimpses-of-greater-cleveland-an-4b3533-87ad2d84.jpg)
 
-《Glimpses of Greater Cleveland and Some Old-Time Views (Souvenir Pamphlets of Cleveland, Ohio) - DPLA - b52dd4cbb8537b791119dca7b4f2219f (page 13)》是美洲的一件纪实摄影作品，来源页著录创作年代约为1906年，作者为佚名 / Unknown。本条目依据维基共享资源文件页及其许可元数据整理，作为美洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+在美洲的美洲历史摄影脉络里，《Glimpses of Greater Cleveland and Some Old-Time Views (Souvenir Pamphlets of Cleveland, Oh》（佚名，约1906年）是一件以纪实摄影完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，纪实摄影的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
 
 美洲的图像历史跨越多种媒介、语言与政治共同体。纪实摄影作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 美洲图像史横跨前哥伦布时期的玛雅、特奥蒂瓦坎、莫切壁画与手抄本，殖民时期新西班牙、秘鲁/库斯科、基多和巴西的宗教画与种姓图，19世纪民族风景与历史画，以及美国现代主义、墨西哥壁画运动、拉美、加勒比和加拿大的现当代绘画。阅读时需要关注殖民权力、奴隶制、移民与土地问题如何进入图像。
 
-本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入美洲的纪实摄影样本，用于完成区域配额并扩展该地区在1906年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入美洲的纪实摄影样本，用于扩展该地区在1906年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
 ![Glimpses of Greater Cleveland and Some Old-Time Views (Souvenir Pamphlets of Cleveland, Ohio) - DPLA - b52dd4cbb8537b791119dca7b4f2219f (page 13)](https://photo20c.chenhua.net/photos/1900s/curated-ame-1906-glimpses-of-greater-cleveland-an-4b3533-87ad2d84.jpg)
 
-Photomechanical reproductions of photographs of Cleveland, Ohio, including its industries, buildings, and landscapes. Accompanied by a brief, introductory text. Includes images of: Edgewater Park, Brookside Park, Ambler Park, Rockefeller Park, Upper Shaker Lake, Lakeview Cemetery, Hollenden Hotel, the Garfield Memorial, Lake Shore Drive, Gordon Park, Chamber of Commerce, Euclid Avenue, Y.M.C.A. Bu
+Glimpses of Greater Cleveland and Some Old-Time Views (Souvenir Pamphlets of Cleveland, Oh by Anonymous (c. 1906) is a Documentary photograph work in the Historical photography of The Americas tradition of the Americas. The image opens a everyday life theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
 
 The visual history of The Americas spans many media, languages and political communities. Documentary photograph works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

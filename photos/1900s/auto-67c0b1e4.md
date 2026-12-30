@@ -39,9 +39,9 @@ license_snapshot:
   fetched_at: '2026-11-09T09:39:46'
   raw_license: Public domain
   credit: Item is held by John Oxley Library, State Library of Queensland.
-  description: StateLibQld 1 46091 Family portrait, 1900-1910 | Family portrait, 1900-1910 A family poses for a
-    portrait in front of a fabric backdrop on the veranda of their home, in the early 1900s. | Item is held by John
-    Oxley Library, State Library of Queensland. | between 1900 and 1910 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1900-00-00T00:00:00Z/9,P1326,+1910-00-00T00:00:00Z/9
+  description: StateLibQld 1 46091 Family portrait, 1900-1910 | Family portrait, 1900-1910 A family poses for a portrait in
+    front of a fabric backdrop on the veranda of their home, in the early 1900s. | Item is held by John Oxley Library, State
+    Library of Queensland. | between 1900 and 1910 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1900-00-00T00:00:00Z/9,P1326,+1910-00-00T00:00:00Z/9
   date_original: '1900'
   source_ref: File:StateLibQld 1 46091 Family portrait, 1900-1910.jpg
   file_or_record: File:StateLibQld 1 46091 Family portrait, 1900-1910.jpg
@@ -72,8 +72,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: e6a911d155b8b038e999b163dbe239f5c504d3ff15f83b9ed0bb4378a3700cce
 image_processing: long-edge-1600-q82
-note: '一张约 1900 至 1910 年的黑白纪实照片：一个家庭在自家门廊前、布景布前摆拍的全家福，现藏昆士兰州立图书馆约翰·奥克斯利图书馆（John Oxley Library），编号 StateLibQld 1
-  46091，公有领域。源站著录写明：20 世纪初，一个家庭在住宅门廊的织物背景前合影。
+note: '一张约 1900 至 1910 年的黑白纪实照片：一个家庭在自家门廊前、布景布前摆拍的全家福，现藏昆士兰州立图书馆约翰·奥克斯利图书馆（John Oxley Library），编号 StateLibQld 1 46091，公有领域。源站著录写明：20
+  世纪初，一个家庭在住宅门廊的织物背景前合影。
 
 
   家庭肖像是世纪之交最普及的摄影类型：布景布、门廊与住宅台阶是家庭照的三大背景，摆拍的姿势——站、坐、扶——有固定的家族语法，孩子的座位与家长的站位都有讲究。这张照片的价值在类型：一个昆士兰家庭把自己的体面与秩序，摆进了这张照片；门廊是家与街道的过渡带，选择在那里拍照，等于向镜头宣告「这就是我们的家」。照片经维基共享资源开放，公有领域。
@@ -82,6 +82,15 @@ note: '一张约 1900 至 1910 年的黑白纪实照片：一个家庭在自家�
   看这张照片先找布景布的折痕与门廊的木柱：家庭照的背景不是装饰，是「我们家」这三个字的空间声明。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《StateLibQld 1 46091 Family portrait, 1900-1910》，作者或署名为State Library of Queensland，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: StateLibQld 1 46091 Family portrait, 1900-1910 (State Library of Queensland, c. 1900) is a photographic print
+  work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look
+  first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
+  and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, StateLibQld 1 46091 Family portrait, 1900-1910 (State Library of Queensland,
+  1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![StateLibQld 1 46091 Family portrait, 1](https://photo20c.chenhua.net/photos/1900s/auto-67c0b1e4-e6a911d1.jpg)
@@ -91,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 家庭肖像是世纪之交最普及的摄影类型：布景布、门廊与住宅台阶是家庭照的三大背景，摆拍的姿势——站、坐、扶——有固定的家族语法，孩子的座位与家长的站位都有讲究。这张照片的价值在类型：一个昆士兰家庭把自己的体面与秩序，摆进了这张照片；门廊是家与街道的过渡带，选择在那里拍照，等于向镜头宣告「这就是我们的家」。照片经维基共享资源开放，公有领域。
 
 看这张照片先找布景布的折痕与门廊的木柱：家庭照的背景不是装饰，是「我们家」这三个字的空间声明。
+
+## English
+
+StateLibQld 1 46091 Family portrait, 1900-1910 (State Library of Queensland, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, StateLibQld 1 46091 Family portrait, 1900-1910 (State Library of Queensland, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T10:21:06'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Archivo General de la Nación Argentina 1900 aprox El General Lucio V. Mansilla en su casa | El General
-    Lucio V. Mansilla en su casa. c.1900. | Archivo General de la Nación Argentina | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Archivo General de la Nación Argentina 1900 aprox El General Lucio V. Mansilla en su casa | El General Lucio
+    V. Mansilla en su casa. c.1900. | Archivo General de la Nación Argentina | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1900'
   source_ref: File:Archivo General de la Nación Argentina 1900 aprox El General Lucio V. Mansilla en su casa.jpg
   file_or_record: File:Archivo General de la Nación Argentina 1900 aprox El General Lucio V. Mansilla en su casa.jpg
@@ -76,6 +76,14 @@ note: '一张约 1900 年的纪实照片：卢西奥·V·曼西拉将军（Lucio
   19 世纪末知识精英生活史的一角。曼西拉（1831–1913）是阿根廷最重要的 19 世纪作家之一，这张照片摄于他晚年。国家档案馆的这类人物影像多来自家族捐赠或机构档案，是研究阿根廷知识精英生活史的常用材料。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Archivo General de la Nación Argentina》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Archivo General de la Nación Argentina (the attributed maker, c. 1900) is a photographic print work from transregional
+  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Archivo General de la Nación Argentina (the attributed maker, 1900) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Archivo General de la Nación Argentina](https://photo20c.chenhua.net/photos/1900s/auto-a827a5c0-b83f17b3.jpg)
@@ -83,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张约 1900 年的纪实照片：卢西奥·V·曼西拉将军（Lucio V. Mansilla）在自家宅中。记录出自阿根廷国家档案馆（AGN）馆藏，作者不详，经维基共享资源开放，公有领域。
 
 曼西拉是阿根廷作家、军官与外交官，这张照片记录的是他晚年的居家场景。1900 年代的肖像与居家影像是中产以上家庭的常见记录方式：宅邸、庭院、家具，既是个人记录也是社会地位的表达。看这张照片先注意室内的陈设与光线——居家影像是「被拍摄的日常生活」，家具的位置与朝向往往有讲究；再想曼西拉的身份与宅邸的关系，那是阿根廷 19 世纪末知识精英生活史的一角。曼西拉（1831–1913）是阿根廷最重要的 19 世纪作家之一，这张照片摄于他晚年。国家档案馆的这类人物影像多来自家族捐赠或机构档案，是研究阿根廷知识精英生活史的常用材料。
+
+## English
+
+Archivo General de la Nación Argentina (the attributed maker, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Archivo General de la Nación Argentina (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

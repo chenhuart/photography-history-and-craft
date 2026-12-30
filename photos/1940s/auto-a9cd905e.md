@@ -39,9 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T12:05:32'
   raw_license: Public domain
   credit: Hampton J A (Lt), Royal Navy official photographer
-  description: Landing craft for Operation OVERLORD at Southampton | Landing craft assembled along the quayside
-    at Southampton , waiting for D Day . | This photograph A 23731 comes from the collections of the Imperial War
-    Museums . | 1944-06
+  description: Landing craft for Operation OVERLORD at Southampton | Landing craft assembled along the quayside at Southampton
+    , waiting for D Day . | This photograph A 23731 comes from the collections of the Imperial War Museums . | 1944-06
   date_original: '1944'
   source_ref: File:Landing craft for Operation OVERLORD at Southampton.jpg
   file_or_record: File:Landing craft for Operation OVERLORD at Southampton.jpg
@@ -73,8 +72,7 @@ image_repo: 20century
 image_original_sha256: 8e174dd74e7c77709c44faaf751de718c7628d5432ea8d6791b12ddb937e1d86
 image_processing: long-edge-1600-q82
 topic_note: 人工按题名/画面复核校正
-note: '一张 1944 年 6 月的诺曼底纪实照片：南安普敦码头，为「霸王行动」集结的登陆艇沿泊位排开，等待 D 日。记录署名汉普顿上尉（Lt Hampton J A），皇家海军官方摄影师，影像属帝国战争博物馆馆藏（编号
-  A 23731），经维基共享资源开放，公有领域。
+note: '一张 1944 年 6 月的诺曼底纪实照片：南安普敦码头，为「霸王行动」集结的登陆艇沿泊位排开，等待 D 日。记录署名汉普顿上尉（Lt Hampton J A），皇家海军官方摄影师，影像属帝国战争博物馆馆藏（编号 A 23731），经维基共享资源开放，公有领域。
 
 
   南安普敦是「霸王行动」的主要集结港之一：登陆艇、车辆与人员在此登船，横渡英吉利海峡抵达诺曼底。1944 年 6 月初，码头的登陆艇密度达到顶点——这批照片与同系列另一帧互为姊妹：同一条码头、同一种集结，只是取景不同。战地摄影队记录出发前的静止，因为战役的真正开始不在海上，而在码头的等待里。
@@ -83,6 +81,14 @@ note: '一张 1944 年 6 月的诺曼底纪实照片：南安普敦码头，为�
   看这张照片先看队列：登陆艇的排列长度与间距——一条码头的停泊能力，就是战役的出发规模——码头装得下多少船，滩头就站得上多少兵——集结即战役。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Landing craft for Operation OVERLORD at Southampton》，作者或署名为Hampton J A , Royal Navy，年代著录为1944。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Landing craft for Operation OVERLORD at Southampton by Hampton J A , Royal Navy (c. 1944) is a photographic
+  print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the
+  main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1944，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Landing craft for Operation OVERLORD at Southampton (Hampton J A , Royal Navy, 1944)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Landing craft for Operation OVERLORD a](https://photo20c.chenhua.net/photos/1940s/auto-a9cd905e-8e174dd7.jpg)
@@ -92,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 南安普敦是「霸王行动」的主要集结港之一：登陆艇、车辆与人员在此登船，横渡英吉利海峡抵达诺曼底。1944 年 6 月初，码头的登陆艇密度达到顶点——这批照片与同系列另一帧互为姊妹：同一条码头、同一种集结，只是取景不同。战地摄影队记录出发前的静止，因为战役的真正开始不在海上，而在码头的等待里。
 
 看这张照片先看队列：登陆艇的排列长度与间距——一条码头的停泊能力，就是战役的出发规模——码头装得下多少船，滩头就站得上多少兵——集结即战役。
+
+## English
+
+Landing craft for Operation OVERLORD at Southampton by Hampton J A , Royal Navy (c. 1944) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, Landing craft for Operation OVERLORD at Southampton (Hampton J A , Royal Navy, 1944) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

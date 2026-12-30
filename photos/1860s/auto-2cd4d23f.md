@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T10:24:39'
   raw_license: Public domain
   credit: William Luson Thomas / After Charles Robert Leslie
-  description: Scene from Taming of the Shrew , by C. R. Leslie R.A., in the South Kensington Museum. | The Taming
-    of the Shrew , by C. R. Leslie | The Illustrated London News, Nov. 3, 1866 - p. 429 | 3 November 1866 date QS:P571,+1866-11-03T00:00:00Z/11
+  description: Scene from Taming of the Shrew , by C. R. Leslie R.A., in the South Kensington Museum. | The Taming of the
+    Shrew , by C. R. Leslie | The Illustrated London News, Nov. 3, 1866 - p. 429 | 3 November 1866 date QS:P571,+1866-11-03T00:00:00Z/11
   date_original: '1866'
   source_ref: File:Taming of the Shrew.jpg
   file_or_record: File:Taming of the Shrew.jpg
@@ -79,6 +79,15 @@ note: '一张 1866 年的照片：出自《伦敦新闻画报》1866 年 11 月 
   看这张照片先找原画的构图：摄影如何把油画的笔触压平为影调——复制得越忠实，越说明博物馆对藏品的「再现」意图。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Taming of the Shrew》，作者或署名为William Luson Thomas / After Charles Rob，年代著录为1866。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1866 by William Luson Thomas / After Charles Robert Leslie, Taming of the Shrew belongs to
+  the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes
+  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
+  and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1866，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Taming of the Shrew (William Luson Thomas / After Charles Rob, 1866)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Taming of the Shrew](https://photo19c.chenhua.net/photos/1860s/auto-2cd4d23f-a2e47ab0.jpg)
@@ -88,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这是「以摄影复制绘画」的品类：19 世纪中叶，博物馆与画廊开始系统拍摄藏品，用途包括图录制作、学术研究、版画制版与教育传播——照片是画作的「替身」，让公众不必到场也能观看。《驯悍记》是莎士比亚的喜剧，莱斯利（1794–1859）以文学题材绘画闻名，其作品被拍照存档，等于给画作又加了一层「媒介寿命」。这种复制史是理解图像传播的关键一环。
 
 看这张照片先找原画的构图：摄影如何把油画的笔触压平为影调——复制得越忠实，越说明博物馆对藏品的「再现」意图。
+
+## English
+
+Created around 1866 by William Luson Thomas / After Charles Robert Leslie, Taming of the Shrew belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Taming of the Shrew (William Luson Thomas / After Charles Rob, 1866) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

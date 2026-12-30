@@ -39,8 +39,7 @@ license_snapshot:
   fetched_at: '2026-11-09T09:35:09'
   raw_license: Public domain
   credit: Timothy H. O'Sullivan
-  description: Railroad, near Devil's Slide, Utah | U.S. National Archives and Records Administration | 1869 date
-    QS:P571,+1869-00-00T00:00:00Z/9
+  description: Railroad, near Devil's Slide, Utah | U.S. National Archives and Records Administration | 1869 date QS:P571,+1869-00-00T00:00:00Z/9
   date_original: '1869'
   source_ref: File:Railroad, near Devil's Slide, Utah - NARA - 519551.jpg
   file_or_record: File:Railroad, near Devil's Slide, Utah - NARA - 519551.jpg
@@ -80,6 +79,15 @@ note: '一张 1869 年的照片：《犹他州魔鬼滑坡附近的铁路》。�
   补充：画面为魔鬼滑坡附近的铁路，工程与山地岩壁构成主体；观看时先找铁路的走向，再看岩壁的形态。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Railroad, near Devil's Slide, Utah - NARA - 519551》，作者或署名为Timothy H. O'Sullivan，年代著录为1869。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1869 by Timothy H. O''Sullivan, Railroad, near Devil''s Slide, Utah - NARA - 519551 belongs
+  to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image
+  within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
+  and rights.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1869，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Railroad, near Devil's Slide, Utah - NARA - 519551 (Timothy H. O'Sullivan, 1869)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Railroad, near Devil's Slide, Utah - N](https://photo19c.chenhua.net/photos/1860s/auto-6d276dd1-c9a8794a.jpg)
@@ -90,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这张照片先找轨道如何贴著岩壁走：工程的选线逻辑与山体的天然裂纹互相妥协，照片把这种妥协固定在岩层与铁轨的关系里。
 补充：画面为魔鬼滑坡附近的铁路，工程与山地岩壁构成主体；观看时先找铁路的走向，再看岩壁的形态。
+
+## English
+
+Created around 1869 by Timothy H. O'Sullivan, Railroad, near Devil's Slide, Utah - NARA - 519551 belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the North America sequence, Railroad, near Devil's Slide, Utah - NARA - 519551 (Timothy H. O'Sullivan, 1869) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

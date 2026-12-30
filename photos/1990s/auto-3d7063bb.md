@@ -37,10 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-16T19:58:04'
   raw_license: Public domain
   credit: https://images.nasa.gov/details/sts088-719-059 http://spaceflight.nasa.gov/gallery/images/shuttle/sts-88/html/sts088-719-059.html
-  description: STS088-719-059 (6 Dec. 1998) --- Backdropped against the darkness of space, the Russian-built FGB,
-    also called Zarya, approaches the out-of-frame Space Shuttle Endeavour and the U.S.-built Node 1, also called
-    Unity. Inside Endeavour's cabin, the STS-88 crew readied the remote manipulator system (RMS) for Zarya capture
-    as they awaited the rendezvous.
+  description: STS088-719-059 (6 Dec. 1998) --- Backdropped against the darkness of space, the Russian-built FGB, also called
+    Zarya, approaches the out-of-frame Space Shuttle Endeavour and the U.S.-built Node 1, also called Unity. Inside Endeavour's
+    cabin, the STS-88 crew readied the remote manipulator system (RMS) for Zarya capture as they awaited the rendezvous.
   date_original: Taken on 6 December 1998
   source_ref: File:Zarya from STS-88.jpg
   file_or_record: File:Zarya from STS-88.jpg
@@ -81,6 +80,13 @@ note: '一帧 1998 年 12 月 6 日的航天影像：以黑暗太空为背景，
   补充：画面中舱体在黑暗太空里显出亮部，对接口与舷窗轮廓分明；帧编号 STS088-719-059，出自 NASA 档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Zarya from STS-88》，作者或署名为NASA，年代著录为1998-12-06。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1998 and attributed to NASA, Zarya from STS-88 uses photographic print to address selected themes
+  imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition
+  and surface with related works from the same region and period.
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1998-12-06，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Zarya from STS-88 (NASA, 1998) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Zarya from STS-88](https://photo20c.chenhua.net/photos/1990s/auto-3d7063bb-489e33ae.jpg)
@@ -91,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧影像先找舱体上的对接口与窗：一个舱段「游」向另一个舱段，方向感全靠仪表——肉眼看到的黑暗，才是操作员的屏幕。
 补充：画面中舱体在黑暗太空里显出亮部，对接口与舷窗轮廓分明；帧编号 STS088-719-059，出自 NASA 档案影像。
+
+## English
+
+Dated around 1998 and attributed to NASA, Zarya from STS-88 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Zarya from STS-88 (NASA, 1998) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

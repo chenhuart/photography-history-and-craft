@@ -37,8 +37,7 @@ license_snapshot:
   fetched_at: '2026-11-09T09:39:02'
   raw_license: Public domain
   credit: Abraham Moses Luncz
-  description: Jerusalem. Tvuaat HaAretz. 1900 | Jerusalem | Joseph Schwarz. Tvuaat HaAretz. 1900 , p.373 | 1900
-    date QS:P571,+1900-00-00T00:00:00Z/9
+  description: Jerusalem. Tvuaat HaAretz. 1900 | Jerusalem | Joseph Schwarz. Tvuaat HaAretz. 1900 , p.373 | 1900 date QS:P571,+1900-00-00T00:00:00Z/9
   date_original: '1900'
   source_ref: File:Jerusalem. Tvuaat HaAretz. 1900.jpg
   file_or_record: File:Jerusalem. Tvuaat HaAretz. 1900.jpg
@@ -69,8 +68,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: ffaf97f2ab4a05f21394d5e3d82d639b718a0b661f9a4c9268bd326fea63a912
 image_processing: long-edge-1600-q82
-note: '一张 1900 年的纪实照片：耶路撒冷，出自约瑟夫·施瓦茨（Joseph Schwarz）编著的《以色列土地的景象》（Tvuaat HaAretz）一书 1900 年版第 373 页，由亚伯拉罕·摩西·伦茨（Abraham
-  Moses Luncz）刊行，经维基共享资源开放，公有领域。
+note: '一张 1900 年的纪实照片：耶路撒冷，出自约瑟夫·施瓦茨（Joseph Schwarz）编著的《以色列土地的景象》（Tvuaat HaAretz）一书 1900 年版第 373 页，由亚伯拉罕·摩西·伦茨（Abraham Moses
+  Luncz）刊行，经维基共享资源开放，公有领域。
 
 
   伦茨是耶路撒冷希伯来出版界的先驱，Tvuaat HaAretz 是一部以希伯来文记录巴勒斯坦地区风物、古迹与犹太社区的重要出版物；这张照片即出自该书插图，记录的是世纪之交耶路撒冷的城市景观。源站著录只给出书名、页码与年代，画面细节需以原书图版为准——这类出版插图的价值在于文献性：它把照片纳入了书籍出版史，而非单纯的档案影像。
@@ -82,6 +81,14 @@ note: '一张 1900 年的纪实照片：耶路撒冷，出自约瑟夫·施瓦�
   看这张照片先对照书页编号找到原始出处，再看城市轮廓与建筑——一页书里的 1900 年，比档案更带叙事温度。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Jerusalem. Tvuaat HaAretz. 1900》，作者或署名为Abraham Moses Luncz，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Jerusalem. Tvuaat HaAretz. 1900 by Abraham Moses Luncz (c. 1900) is a photographic print work in the regional
+  visual tradition tradition of West Asia and North Africa. The image opens a selected themes theme: consider how the main
+  subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the West Asia and North Africa sequence, Jerusalem. Tvuaat HaAretz. 1900 (Abraham Moses Luncz, 1900) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Jerusalem. Tvuaat HaAretz. 1900](https://photo20c.chenhua.net/photos/1900s/auto-7e068ffb-ffaf97f2.jpg)
@@ -93,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 世纪之交的耶路撒冷影像大量出自旅人、传教机构与本地出版者之手，这张照片是其中少数由希伯来文出版机构刊布的，本身就说明了当时耶路撒冷犹太社群的自我记录意识。公有领域意味着可自由引用。
 
 看这张照片先对照书页编号找到原始出处，再看城市轮廓与建筑——一页书里的 1900 年，比档案更带叙事温度。
+
+## English
+
+Jerusalem. Tvuaat HaAretz. 1900 by Abraham Moses Luncz (c. 1900) is a photographic print work in the regional visual tradition tradition of West Asia and North Africa. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the West Asia and North Africa sequence, Jerusalem. Tvuaat HaAretz. 1900 (Abraham Moses Luncz, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

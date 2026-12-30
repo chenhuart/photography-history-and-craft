@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-12-11T13:53:22'
   raw_license: CC BY 3.0
   credit: Imported from 500px ( archived version ) by the Archive Team . ( detail page )
-  description: '500px provided description: ??????????????????????????? Lomo LC-A+, Splitzer Fujifilm 500D 8592
-    7395-0025 2016-05-04 ~ 2016-05-13 ISO200 P1:9.5~3.5 1~24 DayLight P2:3.5~9.5 1~24 Night [#street ,#film '
+  description: '500px provided description: ??????????????????????????? Lomo LC-A+, Splitzer Fujifilm 500D 8592 7395-0025
+    2016-05-04 ~ 2016-05-13 ISO200 P1:9.5~3.5 1~24 DayLight P2:3.5~9.5 1~24 Night [#street ,#film '
   date_original: before 28 July 2016, 15:22:53 (UTC)
   source_ref: File:Double Exposure Splitzer Taipei Taiwan Fujifi (165248943).jpeg
   file_or_record: File:Double Exposure Splitzer Taipei Taiwan Fujifi (165248943).jpeg
@@ -69,6 +69,14 @@ note: '一张 2016 年 7 月 28 日前由 Toomore Chiang 拍摄的台北双重�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: a2dbea43bd0a7140c79d85416dccca44e9405b75aa40001e2f60964f3160f57f
+description_zh: 本页是一件收录于东亚图像序列的彩色照片文献《双重曝光（Splitzer）》，作者或署名为Toomore Chiang，年代著录为before 28 July 2016, 15:22:53 (UTC)。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 2016 and attributed to Toomore Chiang, Double Exposure Splitzer Taipei Taiwan Fujifi (165248943).jpeg
+  uses photographic print to address selected themes imagery in the visual culture of East Asia. Read it as part of regional
+  visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为东亚序列补充一件彩色照片样本，年代著录为before 28 July 2016, 15:22:53 (UTC)，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the East Asia sequence, Double Exposure Splitzer Taipei Taiwan Fujifi (165248943).jpeg (Toomore Chiang, 2016)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 
@@ -77,3 +85,9 @@ image_sha256: a2dbea43bd0a7140c79d85416dccca44e9405b75aa40001e2f60964f3160f57f
 一张 2016 年 7 月 28 日前由 Toomore Chiang 拍摄的台北双重曝光照片：记录来源维基共享资源，授权 CC BY 3.0。画面呈现用 Splitzer 半遮幅在同张底片上两次曝光的台北街景——双重曝光实验：合成不是加滤镜，而是让两个现场共用一次显影；Splitzer 是装在镜头前的半遮幅附件，遮住一半画面拍一张、转个方向再拍一张，两次曝光叠在同一格底片上。双重曝光与有意相机移动（ICM）是「一次曝光、多次记录」的两种玩法：前者用 Splitzer 半遮幅分次曝光，后者在慢门中移动相机把清晰主体与流动背景叠在一起；合成不是造假，是把时间压缩进一张照片。
 
 这张照片先找两个现场：画面里叠着几层影像——Splitzer 的半遮幅让两次曝光各占一半再交叠；再看交叠处——时间的压缩感就在重叠的半秒里。Splitzer 的半遮幅设计让两次曝光各占画面一半再交叠：双重曝光的「魔法」其实是一块铁片与一台相机的配合。
+
+## English
+
+Dated around 2016 and attributed to Toomore Chiang, Double Exposure Splitzer Taipei Taiwan Fujifi (165248943).jpeg uses photographic print to address selected themes imagery in the visual culture of East Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the East Asia sequence, Double Exposure Splitzer Taipei Taiwan Fujifi (165248943).jpeg (Toomore Chiang, 2016) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

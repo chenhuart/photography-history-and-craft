@@ -64,13 +64,21 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 2c36b94925554da178898044cd9cc3e81be71105f2027486f922d16bb627e90b
 image_processing: long-edge-1600-q82
-note: '一张约 1882 至 1887 年间的纪实照片「Captain Watkins and Non Com. officers」：沃特金斯上尉（Captain Watkins）与军士军官（non-commissioned
-  officers）的合影。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.1），CC0 开放。
+note: '一张约 1882 至 1887 年间的纪实照片「Captain Watkins and Non Com. officers」：沃特金斯上尉（Captain Watkins）与军士军官（non-commissioned officers）的合影。记录署名
+  Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.1），CC0 开放。
 
 
   英属印度军队的连队级合影是军事影像的基础品类：军官与军士同框，记录的是日常指挥链的实貌。1880 年代的驻地摄影棚以军官客户为主，这类合影常被军官自行购买留存，随调动带往新的驻地——合影是流动的档案，跟着人走。看这张照片先数军衔：制服与肩章区分军官与军士，合影里的位置安排本身就是军内等级的图解——连队影像的价值正在于这种「无序中的秩序」：谁挨着上尉、谁站在边缘，都是一份无声的名册。合影是流动的档案，跟着人走——连队影像的价值在无序中的秩序。合影是流动的档案，跟着人走——随调动抵达新驻地。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Captain Watkins and Non Com. officers》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1882 and attributed to Raja Deen Dayal, Captain Watkins and Non Com. officers uses photographic
+  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Captain Watkins and Non Com. officers (Raja Deen Dayal, 1882) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Captain Watkins and Non Com. officers](https://photo19c.chenhua.net/photos/1880s/cle-5024afb4-2c36b949.jpg)
@@ -78,3 +86,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张约 1882 至 1887 年间的纪实照片「Captain Watkins and Non Com. officers」：沃特金斯上尉（Captain Watkins）与军士军官（non-commissioned officers）的合影。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.1），CC0 开放。
 
 英属印度军队的连队级合影是军事影像的基础品类：军官与军士同框，记录的是日常指挥链的实貌。1880 年代的驻地摄影棚以军官客户为主，这类合影常被军官自行购买留存，随调动带往新的驻地——合影是流动的档案，跟着人走。看这张照片先数军衔：制服与肩章区分军官与军士，合影里的位置安排本身就是军内等级的图解——连队影像的价值正在于这种「无序中的秩序」：谁挨着上尉、谁站在边缘，都是一份无声的名册。合影是流动的档案，跟着人走——连队影像的价值在无序中的秩序。合影是流动的档案，跟着人走——随调动抵达新驻地。
+
+## English
+
+Dated around 1882 and attributed to Raja Deen Dayal, Captain Watkins and Non Com. officers uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Captain Watkins and Non Com. officers (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

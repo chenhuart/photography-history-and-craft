@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-11T21:40:14'
   raw_license: Public domain
   credit: Location Scouting
-  description: 'Members of the CRATER team hike up a hillside during a scouting trip to find field sites for the
-    campaign. CRATER (Costa Rica Airborne research on foresT Ecosystem Response to volcanic emissions), is '
+  description: 'Members of the CRATER team hike up a hillside during a scouting trip to find field sites for the campaign.
+    CRATER (Costa Rica Airborne research on foresT Ecosystem Response to volcanic emissions), is '
   date_original: 6 November 2025, 20:36:14 (upload date)
   source_ref: File:Location Scouting (crater-052025-loiacono-2854).jpg
   file_or_record: File:Location Scouting (crater-052025-loiacono-2854).jpg
@@ -70,6 +70,14 @@ note: '一张 2025 年 11 月 6 日上传的照片：CRATER 团队在哥斯达�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 3826de163c212702f6321b2a80d15eb21c959dadcf814ee34447be789323ef8f
+description_zh: 本页是一件收录于北美图像序列的彩色照片文献《火山口勘察队》，作者或署名为NASA/Milan Loiacono，年代著录为6 November 2025, 20:36:14 (upload date)。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 2025 and attributed to NASA/Milan Loiacono, Location Scouting (crater-052025-loiacono-2854).jpg
+  uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional
+  visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为北美序列补充一件彩色照片样本，年代著录为6 November 2025, 20:36:14 (upload date)，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Location Scouting (crater-052025-loiacono-2854).jpg (NASA/Milan Loiacono, 2025)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 
@@ -82,3 +90,9 @@ image_sha256: 3826de163c212702f6321b2a80d15eb21c959dadcf814ee34447be789323ef8f
 看分镜先排优先级：哪格必拍、哪格可弃——清单不是限制，是把创意提前排好序，现场才有余地给意外；勘察队走的就是这条预演之路。
 
 勘察队行进在火山口的岩壳地带，地形起伏与植被分布入镜——实地踩点的现场感被直接记录，前期准备的科研版有了画面对应。
+
+## English
+
+Dated around 2025 and attributed to NASA/Milan Loiacono, Location Scouting (crater-052025-loiacono-2854).jpg uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the North America sequence, Location Scouting (crater-052025-loiacono-2854).jpg (NASA/Milan Loiacono, 2025) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

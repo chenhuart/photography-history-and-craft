@@ -68,8 +68,7 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 79b43d5e9e2452d08b6bdc91567a078d354fc5f9eaa39e6f470c9ee080790eae
 image_processing: long-edge-1600-q82
-note: '一张 1930 年的巴黎街景影像：《巴黎的街道》（Street in Paris）。与日本画家 Ōhashi Ryōkai（大桥良槐）相关联，影像出自《没後80年記念 佐伯祐三展》图录（产经新闻大阪本社，2008
-  年）。记录未详署名，经维基共享资源开放，公有领域。
+note: '一张 1930 年的巴黎街景影像：《巴黎的街道》（Street in Paris）。与日本画家 Ōhashi Ryōkai（大桥良槐）相关联，影像出自《没後80年記念 佐伯祐三展》图录（产经新闻大阪本社，2008 年）。记录未详署名，经维基共享资源开放，公有领域。
 
 
   画面以巴黎街道为主体：街景、建筑与行人构成场景；作品与旅日法画家佐伯祐三相关——1930 年前后佐伯祐三在巴黎，这张影像可能是其巴黎时期的记录或相关文献，2008 年纪念展图录收录说明其文献价值。
@@ -81,6 +80,13 @@ note: '一张 1930 年的巴黎街景影像：《巴黎的街道》（Street in 
   看这张影像先找街道的空间感——巴黎街景的构图传统；一张照片里的巴黎，是旅法艺术家们的共同背景板。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《ŌhashiRyōkai-1930-Street in Paris》，作者或署名为Ōhashi Ryōkai，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: ŌhashiRyōkai-1930-Street in Paris (Ōhashi Ryōkai, c. 1930) is a photographic print work from Europe, placed
+  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
+  and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1930，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, ŌhashiRyōkai-1930-Street in Paris (Ōhashi Ryōkai, 1930) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![ŌhashiRyōkai-1930-Street in Paris](https://photo20c.chenhua.net/photos/1930s/auto-9729ecbc-79b43d5e.png)
@@ -92,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1930 年的巴黎是各国艺术家聚集地；佐伯祐三（1898–1928）旅法期间以巴黎街景著称，这张 1930 年影像与他的巴黎记忆相关；展览图录的收录使影像进入艺术史叙述。
 
 看这张影像先找街道的空间感——巴黎街景的构图传统；一张照片里的巴黎，是旅法艺术家们的共同背景板。
+
+## English
+
+ŌhashiRyōkai-1930-Street in Paris (Ōhashi Ryōkai, c. 1930) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, ŌhashiRyōkai-1930-Street in Paris (Ōhashi Ryōkai, 1930) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T09:57:41'
   raw_license: Public domain
   credit: Fylkesarkivet i Sogn og Fjordane
-  description: 'Knut A. Aaning Living room interior ca. 1900-1922. | Identifier: SFFf-1995033.268556. Photographer:
-    Knut Aaaning. Date: ca. 1900-1922. Medium: Glass plate negative. Extent: 18 x 24 cm. <a href=" http://www.fylkesarkiv.no/foto/detalj?http://www.sffarkiv.no/sffbasar/default.asp?p=result&ptype=single&db=dbfoto&sql=sfffoto
-    = ''SFFf-1995033.268556''" rel="nofollow">www.fylkesarkiv.no/foto/detalj? http://www.sffarkiv.no/sff ...</a>
-    | Flickr : Living room interior ca. 1900-1922. | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902'
+  description: 'Knut A. Aaning Living room interior ca. 1900-1922. | Identifier: SFFf-1995033.268556. Photographer: Knut Aaaning.
+    Date: ca. 1900-1922. Medium: Glass plate negative. Extent: 18 x 24 cm. <a href=" http://www.fylkesarkiv.no/foto/detalj?http://www.sffarkiv.no/sffbasar/default.asp?p=result&ptype=single&db=dbfoto&sql=sfffoto
+    = ''SFFf-1995033.268556''" rel="nofollow">www.fylkesarkiv.no/foto/detalj? http://www.sffarkiv.no/sff ...</a> | Flickr
+    : Living room interior ca. 1900-1922. | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902'
   date_original: '1900'
   source_ref: File:Knut A. Aaning Living room interior ca. 1900-1922..jpg
   file_or_record: File:Knut A. Aaning Living room interior ca. 1900-1922..jpg
@@ -71,8 +71,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: fbabb8bb3387780e5a93f3cdddb5153f78033c341923fc7378240a42ffa30b8d
 image_processing: long-edge-1600-q82
-note: '一张约 1900 至 1922 年的玻璃底片照片：Knut A. Aaning 拍摄的起居室内部（Living room interior），编号 SFFf-1995033.268556，玻璃底片 18×24
-  厘米，现藏挪威松恩-菲尤拉讷郡档案馆（Fylkesarkivet i Sogn og Fjordane），公有领域。
+note: '一张约 1900 至 1922 年的玻璃底片照片：Knut A. Aaning 拍摄的起居室内部（Living room interior），编号 SFFf-1995033.268556，玻璃底片 18×24 厘米，现藏挪威松恩-菲尤拉讷郡档案馆（Fylkesarkivet
+  i Sogn og Fjordane），公有领域。
 
 
   室内摄影在世纪之交是家庭记录与地方档案的双重类型：玻璃底片是当时的标准载体，18×24 厘米是常见的中等规格；起居室的内部记录——家具、壁炉、织物——既是家庭记忆，也是地方档案对「日常生活」的采集。松恩-菲尤拉讷位于挪威西海岸，峡湾与渔业塑造了当地社会；这批底片属于该郡的地方影像档案，记录的是普通人的房间而非名人宅邸。照片经维基共享资源开放，公有领域。
@@ -81,6 +81,15 @@ note: '一张约 1900 至 1922 年的玻璃底片照片：Knut A. Aaning 拍摄�
   看这张照片先找壁炉与织物的位置，再看墙上的画框与烛台：世纪之交挪威西海岸的起居室，温暖的核心就是那座炉子——家庭的地理学从这里开始，体面从墙上开始。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Knut A. Aaning Living room interior ca》，作者或署名为Fylkesarkivet i Sogn og Fjordane，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1900 by Fylkesarkivet i Sogn og Fjordane, Knut A. Aaning Living room interior ca belongs to
+  the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes
+  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
+  and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Knut A. Aaning Living room interior ca (Fylkesarkivet i Sogn og Fjordane,
+  1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Knut A. Aaning Living room interior ca](https://photo20c.chenhua.net/photos/1900s/auto-6cbddbb0-fbabb8bb.jpg)
@@ -90,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 室内摄影在世纪之交是家庭记录与地方档案的双重类型：玻璃底片是当时的标准载体，18×24 厘米是常见的中等规格；起居室的内部记录——家具、壁炉、织物——既是家庭记忆，也是地方档案对「日常生活」的采集。松恩-菲尤拉讷位于挪威西海岸，峡湾与渔业塑造了当地社会；这批底片属于该郡的地方影像档案，记录的是普通人的房间而非名人宅邸。照片经维基共享资源开放，公有领域。
 
 看这张照片先找壁炉与织物的位置，再看墙上的画框与烛台：世纪之交挪威西海岸的起居室，温暖的核心就是那座炉子——家庭的地理学从这里开始，体面从墙上开始。
+
+## English
+
+Created around 1900 by Fylkesarkivet i Sogn og Fjordane, Knut A. Aaning Living room interior ca belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Knut A. Aaning Living room interior ca (Fylkesarkivet i Sogn og Fjordane, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T12:20:18'
   raw_license: Public domain
   credit: Scan by NYPL
-  description: Chionin, Kyoto (NYPL Hades-2360229-4044028) (cropped) | Japanese postcard of the stairs of Chionin
-    Temple in Kyoto | https://digitalcollections.nypl.org/items/c261ef12-e4c1-3577-e040-e00a18067776 | 1900
+  description: Chionin, Kyoto (NYPL Hades-2360229-4044028) (cropped) | Japanese postcard of the stairs of Chionin Temple in
+    Kyoto | https://digitalcollections.nypl.org/items/c261ef12-e4c1-3577-e040-e00a18067776 | 1900
   date_original: '1900'
   source_ref: File:Chionin, Kyoto (NYPL Hades-2360229-4044028) (cropped).jpg
   file_or_record: File:Chionin, Kyoto (NYPL Hades-2360229-4044028) (cropped).jpg
@@ -83,6 +83,14 @@ note: '一张约 1900 年的日本明信片：京都知恩院（Chionin）石阶
   看这张裁切版先注意构图与全幅版的差异——裁切改变视角，也改变叙事的重点；再找石阶与建筑的关系。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于东亚图像序列的明信片文献《Chionin, Kyoto (NYPL Hades-2360229-4044028) (cropped)》，作者或署名为Scan by NYPL，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1900 and attributed to Scan by NYPL, Chionin, Kyoto (NYPL Hades-2360229-4044028) (cropped) uses
+  photographic print to address selected themes imagery in the visual culture of East Asia. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为东亚序列补充一件明信片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the East Asia sequence, Chionin, Kyoto (NYPL Hades-2360229-4044028) (cropped) (Scan by NYPL, 1900) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Chionin, Kyoto (NYPL Hades-2360229-4044028) (cropped)](https://photo20c.chenhua.net/photos/1900s/auto-8c26d5bc-338a7f8e.jpg)
@@ -94,3 +102,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 纽约公共图书馆的亚洲数字收藏使其可全球检索。公有领域意味着可自由复制。
 
 看这张裁切版先注意构图与全幅版的差异——裁切改变视角，也改变叙事的重点；再找石阶与建筑的关系。
+
+## English
+
+Dated around 1900 and attributed to Scan by NYPL, Chionin, Kyoto (NYPL Hades-2360229-4044028) (cropped) uses photographic print to address selected themes imagery in the visual culture of East Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the East Asia sequence, Chionin, Kyoto (NYPL Hades-2360229-4044028) (cropped) (Scan by NYPL, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

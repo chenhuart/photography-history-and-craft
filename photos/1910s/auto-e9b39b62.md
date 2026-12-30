@@ -37,9 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-08T22:20:55'
   raw_license: Public domain
   credit: Adolf Miethe (1862 - 1927)
-  description: Zeppelin Spitzbergen 1910 | Print of a three-color photograph of Ferdinand von Zeppelin during the
-    expedition to Spitzbergen (Svalbard), taken by Adolf Miethe in 1910. | Adolf Miethe, Hugo Hergesell (1910) Mit
-    Zeppelin nach Spitzbergen. Bilder von der Studienreise der deutschen arktischen Zeppelin-Expedition. | 1910
+  description: Zeppelin Spitzbergen 1910 | Print of a three-color photograph of Ferdinand von Zeppelin during the expedition
+    to Spitzbergen (Svalbard), taken by Adolf Miethe in 1910. | Adolf Miethe, Hugo Hergesell (1910) Mit Zeppelin nach Spitzbergen.
+    Bilder von der Studienreise der deutschen arktischen Zeppelin-Expedition. | 1910
   date_original: '1910'
   source_ref: File:Zeppelin Spitzbergen 1910.png
   file_or_record: File:Zeppelin Spitzbergen 1910.png
@@ -70,8 +70,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 34a541e4891b02acd45f3e48e3c3dcff4672f887231c982016ab781ef1903ac1
 image_processing: long-edge-1600-q82
-note: '一张 1910 年的三色照片：齐柏林伯爵在斯匹次卑尔根（北极斯瓦尔巴）探险中的影像。记录署名 Adolf Miethe（1862–1927），刊于《Mit Zeppelin nach Spitzbergen》一书（Miethe
-  与 Hugo Hergesell 著），为三色分版印刷照片，经维基共享资源开放，公有领域。
+note: '一张 1910 年的三色照片：齐柏林伯爵在斯匹次卑尔根（北极斯瓦尔巴）探险中的影像。记录署名 Adolf Miethe（1862–1927），刊于《Mit Zeppelin nach Spitzbergen》一书（Miethe 与
+  Hugo Hergesell 著），为三色分版印刷照片，经维基共享资源开放，公有领域。
 
 
   1910 年 7 月，齐柏林飞艇搭载德国北极考察队飞往斯匹次卑尔根，为极地研究做科学考察；Miethe 是德国摄影化学权威，随队用三色工艺记录了这次旅程。这批彩色分版照片是早期航空科考影像的稀有代表——飞艇不仅载人，还载着相机进入极地；科学考察与影像记录从起点就是
@@ -81,6 +81,13 @@ note: '一张 1910 年的三色照片：齐柏林伯爵在斯匹次卑尔根（�
   来源为维基共享资源，公有领域。看这张照片先注意三色印刷的网点痕迹：红绿蓝三色分版叠印出彩色，颗粒感与色偏是工艺特征——照片拍的是北极，但印刷工艺本身也是 1910 年科技水平的一部分；注意人物在舱内的位置，那是飞艇旅行的内部视角。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Zeppelin Spitzbergen 1910》，作者或署名为Adolf Miethe，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1910 by Adolf Miethe, Zeppelin Spitzbergen 1910 belongs to the visual tradition of transregional
+  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Zeppelin Spitzbergen 1910 (Adolf Miethe, 1910) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Zeppelin Spitzbergen 1910](https://photo20c.chenhua.net/photos/1910s/auto-e9b39b62-34a541e4.png)
@@ -90,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1910 年 7 月，齐柏林飞艇搭载德国北极考察队飞往斯匹次卑尔根，为极地研究做科学考察；Miethe 是德国摄影化学权威，随队用三色工艺记录了这次旅程。这批彩色分版照片是早期航空科考影像的稀有代表——飞艇不仅载人，还载着相机进入极地；科学考察与影像记录从起点就是 twins。
 
 来源为维基共享资源，公有领域。看这张照片先注意三色印刷的网点痕迹：红绿蓝三色分版叠印出彩色，颗粒感与色偏是工艺特征——照片拍的是北极，但印刷工艺本身也是 1910 年科技水平的一部分；注意人物在舱内的位置，那是飞艇旅行的内部视角。
+
+## English
+
+Created around 1910 by Adolf Miethe, Zeppelin Spitzbergen 1910 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Zeppelin Spitzbergen 1910 (Adolf Miethe, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

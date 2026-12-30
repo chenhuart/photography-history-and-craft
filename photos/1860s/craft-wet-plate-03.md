@@ -69,6 +69,15 @@ note: '一张 1864 年优胜美地 Cathedral Rocks（主教岩）与水中倒影
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 31e2aa6b22f8c0be3aa1d12a1207f1c81ca36580d66843d72c2ffb4cf409a9a4
+description_zh: 本页是一件收录于北美图像序列的蛋白印相文献《优胜美地 Cathedral Rocks（1864）》，作者或署名为Charles Leander Weed (American, 1824–190，年代著录为1864。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Cathedral Rocks and Reflections, Yosemite (Charles Leander Weed (American, 1824–1903), c. 1864) is a albumen
+  print work from North America, placed within regional visual tradition and centred on the theme of landscape. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为北美序列补充一件蛋白印相样本，年代著录为1864，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Cathedral Rocks and Reflections, Yosemite (Charles Leander Weed (American, 1824–190,
+  1864) serves as a albumen print example of landscape imagery and a point of comparison with related works from the same
+  region and across regions.
 ---
 
 
@@ -77,3 +86,9 @@ image_sha256: 31e2aa6b22f8c0be3aa1d12a1207f1c81ca36580d66843d72c2ffb4cf409a9a4
 一张 1864 年优胜美地 Cathedral Rocks（主教岩）与水中倒影的照片：记录署名查尔斯·利安德·威德（1824–1903），湿版负片蛋白印相，克利夫兰艺术博物馆藏（编号 1995.78），CC0。画面呈现花岗岩巨岩与静水倒影的对称结构——1860 年代威德是首批在优胜美地拍照的摄影家之一，这批风景照把「发现」了的 Yosemite 推向东部乃至世界的视野。工艺链条是典型的湿版组合：玻璃湿版负片在野外完成拍摄（浇版、曝光、显影约十分钟），回暗房用蛋白印相放大——蛋白由蛋清与盐类制成，影调细腻、高光清透，是那个年代高端印相的标配。
 
 这张照片先看倒影：水面把岩壁完整复制，对称构图让花岗岩显得更庄严；再看天空与岩面的明暗过渡——湿版对高光的压缩让岩石的体积感全靠中灰层次撑起来。蛋白印相的高光清透与湿版负片的丰富灰阶相配，是 1860 年代风景照的顶级组合，也是早期优胜美地影像的质感标准。
+
+## English
+
+Cathedral Rocks and Reflections, Yosemite (Charles Leander Weed (American, 1824–1903), c. 1864) is a albumen print work from North America, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the North America sequence, Cathedral Rocks and Reflections, Yosemite (Charles Leander Weed (American, 1824–190, 1864) serves as a albumen print example of landscape imagery and a point of comparison with related works from the same region and across regions.

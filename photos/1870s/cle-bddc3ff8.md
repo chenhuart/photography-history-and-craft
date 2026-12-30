@@ -80,6 +80,13 @@ note: '一张约 1875 年的摄影影像，题名《Jewish Woman in Algeria》�
   看这张照片先看服饰细节——头巾、衣料与饰件往往提示身份与社区；再想拍照者与拍摄对象之间隔着怎样的权力关系，这是那个年代人类学影像绕不开的一层。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Jewish Woman in Algeria》，作者或署名为Jean Geiser，年代著录为c. 1875。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1875 and attributed to Jean Geiser, Jewish Woman in Algeria uses photographic print to address
+  selected themes imagery in the visual culture of West Asia and North Africa. Read it as part of regional visual tradition,
+  comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为c. 1875，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the West Asia and North Africa sequence, Jewish Woman in Algeria (Jean Geiser, 1875) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Jewish Woman in Algeria](https://photo19c.chenhua.net/photos/1870s/cle-bddc3ff8-9907b960.jpg)
@@ -93,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这张照片因此带有双重语境：个人的肖像与时代的档案。
 
 看这张照片先看服饰细节——头巾、衣料与饰件往往提示身份与社区；再想拍照者与拍摄对象之间隔着怎样的权力关系，这是那个年代人类学影像绕不开的一层。
+
+## English
+
+Dated around 1875 and attributed to Jean Geiser, Jewish Woman in Algeria uses photographic print to address selected themes imagery in the visual culture of West Asia and North Africa. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the West Asia and North Africa sequence, Jewish Woman in Algeria (Jean Geiser, 1875) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

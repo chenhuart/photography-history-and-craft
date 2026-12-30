@@ -37,11 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-16T19:16:56'
   raw_license: Public domain
   credit: NASA Image and Video Library
-  description: STS031-S-130 - The astronauts of STS-31 pose for a quick photo near the Space Shuttle Discovery following
-    a smooth landing on the runway at Edwards Air Force Base to complete a highly successful five-day mission. Pictured,
-    left to right, are Astronauts Steven A. Hawley, Charles F. Bolden Jr., Kathryn D. Sullivan, Loren J. Shriver,
-    and Bruce McCandless II. Theirs was an Earth orbital flight during which the Hubble Space Telescope (HST) was
-    sent toward its 15-year mission.
+  description: STS031-S-130 - The astronauts of STS-31 pose for a quick photo near the Space Shuttle Discovery following a
+    smooth landing on the runway at Edwards Air Force Base to complete a highly successful five-day mission. Pictured, left
+    to right, are Astronauts Steven A. Hawley, Charles F. Bolden Jr., Kathryn D. Sullivan, Loren J. Shriver, and Bruce McCandless
+    II. Theirs was an Earth orbital flight during which the Hubble Space Telescope (HST) was sent toward its 15-year mission.
   date_original: Taken on 29 April 1990
   source_ref: File:STS-31 crew poses on EAFB concrete runway after egressing Discovery.jpg
   file_or_record: File:STS-31 crew poses on EAFB concrete runway after egressing Discovery.jpg
@@ -82,6 +81,14 @@ note: '一帧 1990 年 4 月 29 日的航天影像：STS-31 乘组在爱德华�
   补充：画面中五人并排站立，身后发现号轮胎与机身热釉瓦清晰；帧编号 STS031-S-130，出自 NASA 档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《STS-31 crew poses on EAFB concrete runway after egressing Discovery》，作者或署名为NASA，年代著录为1990-04-29。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'STS-31 crew poses on EAFB concrete runway after egressing Discovery by NASA (c. 1990) is a photographic print
+  work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider
+  how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1990-04-29，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, STS-31 crew poses on EAFB concrete runway after egressing Discovery (NASA,
+  1990) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![STS-31 crew poses on EAFB concrete runway after egressing Discovery](https://photo20c.chenhua.net/photos/1990s/auto-3c907fc2-4e0f5174.jpg)
@@ -92,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧合影先找身后的发现号：机身的热釉瓦与轮胎——一架飞过的机器，落地后要重新变成「可飞」的样子。
 补充：画面中五人并排站立，身后发现号轮胎与机身热釉瓦清晰；帧编号 STS031-S-130，出自 NASA 档案影像。
+
+## English
+
+STS-31 crew poses on EAFB concrete runway after egressing Discovery by NASA (c. 1990) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, STS-31 crew poses on EAFB concrete runway after egressing Discovery (NASA, 1990) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

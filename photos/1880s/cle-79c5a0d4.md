@@ -71,6 +71,15 @@ note: '一张约 1882 至 1887 年间的多帧拼页相片：西姆拉主教科�
   主教科顿学校的班级合影按初级、中级、高级分册拍摄，本帧即其中「中级班与教师」一帧，与校长教师帧同属一册。这类按班级系统拍摄的做法，让整册相册成为学校影像档案——学生毕业、教师更替都有迹可循，学校影像因此具有机构史的价值。看这张照片先比较它与相邻帧的人数密度：中级班的队列更规整，教师坐在前排的位置是整套班级影像里不变的构图支点——支点不动，变化的是人数与年龄，那正是时间的形状。支点不动，变化的是人数与年龄——那正是时间的形状，学校影像的深意。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Middle Class Students and Staff, Bishop Cotton School, Shimla (verso)》，作者或署名为Raja Deen
+  Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1882 and attributed to Raja Deen Dayal, Middle Class Students and Staff, Bishop Cotton School,
+  Shimla (verso) uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as
+  part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Middle Class Students and Staff, Bishop Cotton School, Shimla (verso) (Raja Deen
+  Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 ![Middle Class Students and Staff, Bishop Cotton School, Shimla (verso)](https://photo19c.chenhua.net/photos/1880s/cle-79c5a0d4-2e2b3cbb.jpg)
@@ -78,3 +87,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张约 1882 至 1887 年间的多帧拼页相片：西姆拉主教科顿学校（Bishop Cotton School）中级班学生与教师合影，位于相片背面。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.23.1），CC0 开放。
 
 主教科顿学校的班级合影按初级、中级、高级分册拍摄，本帧即其中「中级班与教师」一帧，与校长教师帧同属一册。这类按班级系统拍摄的做法，让整册相册成为学校影像档案——学生毕业、教师更替都有迹可循，学校影像因此具有机构史的价值。看这张照片先比较它与相邻帧的人数密度：中级班的队列更规整，教师坐在前排的位置是整套班级影像里不变的构图支点——支点不动，变化的是人数与年龄，那正是时间的形状。支点不动，变化的是人数与年龄——那正是时间的形状，学校影像的深意。
+
+## English
+
+Dated around 1882 and attributed to Raja Deen Dayal, Middle Class Students and Staff, Bishop Cotton School, Shimla (verso) uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the South Asia sequence, Middle Class Students and Staff, Bishop Cotton School, Shimla (verso) (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

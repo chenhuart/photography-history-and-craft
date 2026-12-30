@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-11T13:53:22'
   raw_license: Public domain
   credit: Own work
-  description: A USB hard drive. This is made by Western Digital and uses a mini B USB connection for both power
-    and data transfer.
+  description: A USB hard drive. This is made by Western Digital and uses a mini B USB connection for both power and data
+    transfer.
   date_original: '2010-10-29'
   source_ref: File:USB-Hard-Drive.jpg
   file_or_record: File:USB-Hard-Drive.jpg
@@ -68,6 +68,13 @@ note: '一张 2010 年 10 月 29 日由 Evan-Amos 拍摄的外接 USB 机械硬�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 4a1a8b44734d6d03b17fd654a971fdce77c79bbb6c17fcd2e20e2b7eaa852faa
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《外接机械硬盘》，作者或署名为Evan-Amos，年代著录为2010-10-29。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'USB-Hard-Drive.jpg by Evan-Amos (c. 2010) is a photographic print work in the regional visual tradition tradition
+  of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and
+  colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2010-10-29，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, USB-Hard-Drive.jpg (Evan-Amos, 2010) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -76,3 +83,9 @@ image_sha256: 4a1a8b44734d6d03b17fd654a971fdce77c79bbb6c17fcd2e20e2b7eaa852faa
 一张 2010 年 10 月 29 日由 Evan-Amos 拍摄的外接 USB 机械硬盘照片：记录来自英文维基百科，来源维基共享资源，公有领域。画面呈现一只外接 USB 机械硬盘——3-2-1 备份原则里的本地副本：容量大价钱低，但要防摔防潮，不能当永久保险；机械硬盘的便宜大碗让它成为本地副本的主力，但它怕摔、怕潮、怕长期不通电——机械结构的老化与震动都是风险，「放在抽屉里」不等于「安全」。3-2-1 备份原则：三份副本、两种介质、一份异地；机械硬盘便宜大碗但怕摔怕潮，NAS 多盘互备可远程访问，云端解决异地；任何单一介质都不是保险——副本的意义在于让任何一场事故都只损失一份。
 
 这只硬盘先想它的位置：本地副本的第一层，不是保险箱；再看接口——USB 是它的速度与依赖。机械硬盘的「怕摔」不是夸张：读写中的磁头与盘片距离只有纳米级，一次跌落就是物理划伤——副本要放在「安全区」。
+
+## English
+
+USB-Hard-Drive.jpg by Evan-Amos (c. 2010) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, USB-Hard-Drive.jpg (Evan-Amos, 2010) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

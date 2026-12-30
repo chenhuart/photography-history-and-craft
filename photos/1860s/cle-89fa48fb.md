@@ -77,6 +77,14 @@ note: '一帧约摄于 1865 至 1866 年的北美风景照片：《圆顶石，�
   看这张照片先找花岗岩的体量与纹理：圆顶的曲面如何在光下显形；再看画面的前景岩石与远景天空的比例——优胜美地照片的震撼，来自尺度的直接呈现。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《The Domes, from the Sentinel Domes, Yosemite》，作者或署名为Carleton E. Watkins，年代著录为c. 1865–1866。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'The Domes, from the Sentinel Domes, Yosemite by Carleton E. Watkins (c. 1865) is a photographic print work
+  in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main
+  subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为c. 1865–1866，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, The Domes, from the Sentinel Domes, Yosemite (Carleton E. Watkins, 1865) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![The Domes, from the Sentinel Domes, Yosemite](https://photo19c.chenhua.net/photos/1860s/cle-89fa48fb-9ef59211.jpg)
@@ -88,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代沃特金斯的优胜美地照片既是艺术也是公关：它们为联邦政府保护峡地的决策提供了视觉证据——照片改变了美国对待西部的方式。CC0 许可下，这张照片可自由使用。
 
 看这张照片先找花岗岩的体量与纹理：圆顶的曲面如何在光下显形；再看画面的前景岩石与远景天空的比例——优胜美地照片的震撼，来自尺度的直接呈现。
+
+## English
+
+The Domes, from the Sentinel Domes, Yosemite by Carleton E. Watkins (c. 1865) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the North America sequence, The Domes, from the Sentinel Domes, Yosemite (Carleton E. Watkins, 1865) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

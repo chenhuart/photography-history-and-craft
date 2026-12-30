@@ -68,13 +68,21 @@ note: '一张 1850 年的盐纸照片：题名「菲莱的伊西斯大神殿（�
   Du Camp，1822–1894），法国作家，现藏克利夫兰艺术博物馆，编号 2022.18，CC0 开放。
 
 
-  迪康是摄影史上绕不开的名字：1850 年他与画家弗拉芒尼沿尼罗河拍摄埃及与努比亚，编成《埃及、努比亚与巴勒斯坦》——公认最早的摄影图集之一，比本批多数藏品都早。菲莱的伊西斯神庙供奉生殖与爱情女神伊西斯，托勒密与罗马时代不断扩建，19
-  世纪中叶仍半掩于沙与尼罗河水之中。迪康的镜头既是文学家的镜头：照片为文字配图，图志因此成为「浪漫主义考古学」的标本。
+  迪康是摄影史上绕不开的名字：1850 年他与画家弗拉芒尼沿尼罗河拍摄埃及与努比亚，编成《埃及、努比亚与巴勒斯坦》——公认最早的摄影图集之一，比本批多数藏品都早。菲莱的伊西斯神庙供奉生殖与爱情女神伊西斯，托勒密与罗马时代不断扩建，19 世纪中叶仍半掩于沙与尼罗河水之中。迪康的镜头既是文学家的镜头：照片为文字配图，图志因此成为「浪漫主义考古学」的标本。
 
 
   看这张照片先找神庙立面的柱列与尼罗河的相对位置：菲莱神庙在 1850 年代仍近水，水位与沙丘的消长是研究其保存状态的第一手证据——照片在这里是「环境监测」。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的盐纸文献《Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie》，作者或署名为Maxime Du Camp，年代著录为1850。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1850 by Maxime Du Camp, Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie
+  belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected
+  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
+  cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件盐纸样本，年代著录为1850，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie (Maxime
+  Du Camp, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie](https://photo19c.chenhua.net/photos/1850s/cle-ede88dcd-4a65dd0b.jpg)
@@ -84,3 +92,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 迪康是摄影史上绕不开的名字：1850 年他与画家弗拉芒尼沿尼罗河拍摄埃及与努比亚，编成《埃及、努比亚与巴勒斯坦》——公认最早的摄影图集之一，比本批多数藏品都早。菲莱的伊西斯神庙供奉生殖与爱情女神伊西斯，托勒密与罗马时代不断扩建，19 世纪中叶仍半掩于沙与尼罗河水之中。迪康的镜头既是文学家的镜头：照片为文字配图，图志因此成为「浪漫主义考古学」的标本。
 
 看这张照片先找神庙立面的柱列与尼罗河的相对位置：菲莱神庙在 1850 年代仍近水，水位与沙丘的消长是研究其保存状态的第一手证据——照片在这里是「环境监测」。
+
+## English
+
+Created around 1850 by Maxime Du Camp, Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie (Maxime Du Camp, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

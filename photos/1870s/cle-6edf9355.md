@@ -74,6 +74,14 @@ note: '一张 1878–80 年间的蛋白印相照片：「The Kabul River, Jellal
   看这张照片先看河：喀布尔河在画面里的宽度与流向——灾难叙事的看点是「景物不动、故事已散」：河岸的平静与题名的沉重形成的落差，就是这类影像最动人的部分。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的蛋白印相文献《The Kabul River, Jellalabad, Scene of the Disaster》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: The Kabul River, Jellalabad, Scene of the Disaster (John Burke, c. 1878) is a albumen print work from South
+  Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为南亚序列补充一件蛋白印相样本，年代著录为1878–80，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, The Kabul River, Jellalabad, Scene of the Disaster (John Burke, 1878) serves as a
+  albumen print example of selected themes imagery and a point of comparison with related works from the same region and across
+  regions.
 ---
 
 ![The Kabul River, Jellalabad, Scene of the Disaster](https://photo19c.chenhua.net/photos/1870s/cle-6edf9355-f92f1b7c.jpg)
@@ -83,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这批照片多为 1878–80 年间英属印度军队在西北 frontier 的行军记录：杰洛拉巴德位于喀布尔河沿岸，「灾难现场」所指，是 1842 年第一次英阿战争中英军败退、经开伯尔山口撤离时在这一带遭遇的覆灭——题名把这个地点标记为军事记忆的伤疤，摄影者重访故地，拍下的是一条河如何成为「事件」的容器。这是测绘影像里少见的情感题旨：地形与历史的叠印。蛋白印相是当时照片复制的主流工艺，画面呈温润的银褐色调。
 
 看这张照片先看河：喀布尔河在画面里的宽度与流向——灾难叙事的看点是「景物不动、故事已散」：河岸的平静与题名的沉重形成的落差，就是这类影像最动人的部分。
+
+## English
+
+The Kabul River, Jellalabad, Scene of the Disaster (John Burke, c. 1878) is a albumen print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the South Asia sequence, The Kabul River, Jellalabad, Scene of the Disaster (John Burke, 1878) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

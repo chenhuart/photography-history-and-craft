@@ -80,6 +80,16 @@ note: '一张 1935 年的纪实照片：金门大桥施工场景。摄影出自 
   1935 年大桥主体钢构接近完成，悬索作业与桥塔是画面主体；与同系列照片（auto-48d4bc0c、auto-d1332868）对照可读出施工时间线，企业摄影档案的系统性是其特征。看这张照片先找钢桁架与悬索作业的位置——大桥合龙前的结构状态；一张照片里的钢骨，是工程史上最著名的曲线在生长。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Construction of the Golden Gate Bridge 3c22793u》，作者或署名为Associated Oil Company / Chas.
+  M. Hiller，年代著录为1935。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1935 by Associated Oil Company / Chas. M. Hiller, Construction of the Golden Gate Bridge 3c22793u
+  belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes
+  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
+  and rights.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1935，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Construction of the Golden Gate Bridge 3c22793u (Associated Oil Company / Chas.
+  M. Hiller, 1935) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![Construction of the Golden Gate Bridge 3c22793u](https://photo20c.chenhua.net/photos/1930s/auto-9da87c55-6a739b12.jpg)
@@ -91,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 企业摄影体系（Associated Oil Company）保存这批施工照片，Hiller 的系列以施工阶段为序，是金门大桥建设史的标准视觉记录之一；与同系列其他照片（auto-48d4bc0c、auto-d1332868）对照可读出施工时间线。
 
 1935 年大桥主体钢构接近完成，悬索作业与桥塔是画面主体；与同系列照片（auto-48d4bc0c、auto-d1332868）对照可读出施工时间线，企业摄影档案的系统性是其特征。看这张照片先找钢桁架与悬索作业的位置——大桥合龙前的结构状态；一张照片里的钢骨，是工程史上最著名的曲线在生长。
+
+## English
+
+Created around 1935 by Associated Oil Company / Chas. M. Hiller, Construction of the Golden Gate Bridge 3c22793u belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the North America sequence, Construction of the Golden Gate Bridge 3c22793u (Associated Oil Company / Chas. M. Hiller, 1935) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

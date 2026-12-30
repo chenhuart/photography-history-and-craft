@@ -37,12 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-08T21:59:12'
   raw_license: Public domain
   credit: NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans
-  description: The Blue Marble label QS:Lar,"الگُلَّة (البلية) الزرقاء" label QS:Len,"The Blue Marble" | " The Blue
-    Marble " is a famous photograph of the Earth taken on December 7, 1972, by the crew of the Apollo 17 spacecraft
-    en route to the Moon at a distance of about 29,400 kilometres (18,300 mi). It shows Africa , Antarctica , and
-    the Arabian Peninsula . | https://web.archive.org/web/20160112123725/http://grin.hq.nasa.gov/ABSTRACTS/GPN-2000-001138.html
-    ( image link ); see also https://www.nasa.gov/multimedia/imagegallery/image_feature_329.html | 7 December 1972
-    date QS:P571,+1972-12-07T00:00:00Z/11
+  description: The Blue Marble label QS:Lar,"الگُلَّة (البلية) الزرقاء" label QS:Len,"The Blue Marble" | " The Blue Marble
+    " is a famous photograph of the Earth taken on December 7, 1972, by the crew of the Apollo 17 spacecraft en route to the
+    Moon at a distance of about 29,400 kilometres (18,300 mi). It shows Africa , Antarctica , and the Arabian Peninsula .
+    | https://web.archive.org/web/20160112123725/http://grin.hq.nasa.gov/ABSTRACTS/GPN-2000-001138.html ( image link ); see
+    also https://www.nasa.gov/multimedia/imagegallery/image_feature_329.html | 7 December 1972 date QS:P571,+1972-12-07T00:00:00Z/11
   date_original: '1972'
   source_ref: File:The Earth seen from Apollo 17.jpg
   file_or_record: File:The Earth seen from Apollo 17.jpg
@@ -73,8 +72,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 16eaa54446f761a80ee8de604107b66432a1e6b489aa99d4777dc92765fae80a
 image_processing: long-edge-1600-q82
-note: '一帧 1972 年 12 月的航天影像：「蓝色弹珠」的另一个存档版本，源站著录同时给出多语种标签（含阿拉伯语「الگُلَّة الزرقاء」与英语 The Blue Marble）：1972 年 12 月
-  7 日阿波罗 17 号乘组在飞往月球途中、距地约 29,400 公里处拍摄的地球，画面涵盖非洲、南极洲与阿拉伯半岛，公有领域。拍摄者按档案说法为谢米特或埃文斯。
+note: '一帧 1972 年 12 月的航天影像：「蓝色弹珠」的另一个存档版本，源站著录同时给出多语种标签（含阿拉伯语「الگُلَّة الزرقاء」与英语 The Blue Marble）：1972 年 12 月 7 日阿波罗 17
+  号乘组在飞往月球途中、距地约 29,400 公里处拍摄的地球，画面涵盖非洲、南极洲与阿拉伯半岛，公有领域。拍摄者按档案说法为谢米特或埃文斯。
 
   多语种标签的出现本身就是信息：这张地球照片早已越过英语世界，成为被各种语言引用的公共图像——一帧任务影像如何获得「全球货币」的地位，标签就是证据。
 
@@ -83,6 +82,13 @@ note: '一帧 1972 年 12 月的航天影像：「蓝色弹珠」的另一个存
   补充：画面中多语种标签位于图侧，蓝色球体居中，云系与陆块清晰；帧出自 NASA 档案影像，摄于 1972 年 12 月 7 日，为多语种存档版本。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《The Earth seen from Apollo 17》，作者或署名为NASA，年代著录为1972。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1972 and attributed to NASA, The Earth seen from Apollo 17 uses photographic print to address
+  selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
+  its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1972，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, The Earth seen from Apollo 17 (NASA, 1972) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![The Earth seen from Apollo 17](https://photo20c.chenhua.net/photos/1970s/auto-ff97f9c4-16eaa544.jpg)
@@ -93,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧影像先找标签与画面的关系：语言在图外排队，画面在图内统一——地球照片的通用性，正在这里。
 补充：画面中多语种标签位于图侧，蓝色球体居中，云系与陆块清晰；帧出自 NASA 档案影像，摄于 1972 年 12 月 7 日，为多语种存档版本。
+
+## English
+
+Dated around 1972 and attributed to NASA, The Earth seen from Apollo 17 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, The Earth seen from Apollo 17 (NASA, 1972) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

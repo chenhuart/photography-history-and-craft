@@ -70,8 +70,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 6a9d14e1ec3b191fba5c70a8a5e0babba7d6f30c503cc2a2157767a299f9293b
 image_processing: long-edge-1600-q82
-note: '一张约 1900 至 1927 年的明信片：澳大利亚新南威尔士州赖尔斯通（Rylstone）的邮政电报局（Post and Telegraph Office），编号 SLNSW 796827，记录署名 Broadhurst,
-  William Henry（1855–1927，悉尼 Broadhurst 明信片出版公司），现藏新南威尔士州立图书馆，公有领域。源站著录给出该馆的 item、album 与 collection 三个检索链接。
+note: '一张约 1900 至 1927 年的明信片：澳大利亚新南威尔士州赖尔斯通（Rylstone）的邮政电报局（Post and Telegraph Office），编号 SLNSW 796827，记录署名 Broadhurst, William
+  Henry（1855–1927，悉尼 Broadhurst 明信片出版公司），现藏新南威尔士州立图书馆，公有领域。源站著录给出该馆的 item、album 与 collection 三个检索链接。
 
 
   赖尔斯通是新南威尔士中部的小镇，邮政电报局是世纪之交乡村小镇最重要的公共机构——信件、电报与电话在同一家机构办理，是小镇与外部世界连接的唯一接口。Broadhurst 明信片公司是悉尼较早的本地风景明信片出版商之一，其相册记录了新南威尔士乡镇的街景与公共建筑，属于地方影像档案的先驱。照片经维基共享资源开放，公有领域。
@@ -80,6 +80,15 @@ note: '一张约 1900 至 1927 年的明信片：澳大利亚新南威尔士州�
   看这张明信片先找局房的门面与旗杆：一座小镇的邮政电报局，就是它与外部世界连接的全部接口。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的明信片文献《SLNSW 796827 Post and Telegraph Office》，作者或署名为Broadhurst, William Henry, 1855-1927，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: SLNSW 796827 Post and Telegraph Office (Broadhurst, William Henry, 1855-1927, c. 1900) is a photographic print
+  work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look
+  first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
+  and collection details.
+why_here_zh: 该条目为跨地域序列补充一件明信片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, SLNSW 796827 Post and Telegraph Office (Broadhurst, William Henry, 1855-1927,
+  1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![SLNSW 796827 Post and Telegraph Office](https://photo20c.chenhua.net/photos/1900s/auto-5e4d6ca8-6a9d14e1.jpg)
@@ -89,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 赖尔斯通是新南威尔士中部的小镇，邮政电报局是世纪之交乡村小镇最重要的公共机构——信件、电报与电话在同一家机构办理，是小镇与外部世界连接的唯一接口。Broadhurst 明信片公司是悉尼较早的本地风景明信片出版商之一，其相册记录了新南威尔士乡镇的街景与公共建筑，属于地方影像档案的先驱。照片经维基共享资源开放，公有领域。
 
 看这张明信片先找局房的门面与旗杆：一座小镇的邮政电报局，就是它与外部世界连接的全部接口。
+
+## English
+
+SLNSW 796827 Post and Telegraph Office (Broadhurst, William Henry, 1855-1927, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, SLNSW 796827 Post and Telegraph Office (Broadhurst, William Henry, 1855-1927, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

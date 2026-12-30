@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T09:37:25'
   raw_license: Public domain
   credit: File URL IIIF manifest Catalog record
-  description: 'Miami and Erie Canal, Defiance, Ohio (approximately 1900) - DPLA - 0deb840b88941ed4f532bc0170b2b6a3
-    | A canal boat goes through lock 13 on the Miami and Erie Canal at Defiance, Ohio in this colorized photo. Terms
-    associated with the photograph are: locks (hydraulic engineering) | canal boats | Miami and Erie Canal (Defiance,
-    Ohio) | Defiance (Ohio) | File URL IIIF manifest Catalog record | 1900'
+  description: 'Miami and Erie Canal, Defiance, Ohio (approximately 1900) - DPLA - 0deb840b88941ed4f532bc0170b2b6a3 | A canal
+    boat goes through lock 13 on the Miami and Erie Canal at Defiance, Ohio in this colorized photo. Terms associated with
+    the photograph are: locks (hydraulic engineering) | canal boats | Miami and Erie Canal (Defiance, Ohio) | Defiance (Ohio)
+    | File URL IIIF manifest Catalog record | 1900'
   date_original: '1900'
   source_ref: File:Miami and Erie Canal, Defiance, Ohio (approximately 1900) - DPLA - 0deb840b88941ed4f532bc0170b2b6a3.jpg
   file_or_record: File:Miami and Erie Canal, Defiance, Ohio (approximately 1900) - DPLA - 0deb840b88941ed4f532bc0170b2b6a3.jpg
@@ -82,6 +82,16 @@ note: '一张约 1900 年的上色纪实照片：俄亥俄州代顿（Defiance�
   看这张照片先找船闸的闸门与水位差：运河船过闸，靠的是水的重力——这是前铁路时代工程最直观的一课。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Miami and Erie Canal, Defiance, Ohio (approximately 1900) - DPLA - 0deb840b88941》，作者或署名为File
+  URL IIIF manifest Catalog record，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1900 by File URL IIIF manifest Catalog record, Miami and Erie Canal, Defiance, Ohio (approximately
+  1900) - DPLA - 0deb840b88941ed4f532bc0 belongs to the visual tradition of North America and is rendered in photographic
+  print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface,
+  then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Miami and Erie Canal, Defiance, Ohio (approximately 1900) - DPLA - 0deb840b88941
+  (File URL IIIF manifest Catalog record, 1900) serves as a photographic print example of selected themes imagery and a point
+  of comparison with related works from the same region and across regions.
 ---
 
 ![Miami and Erie Canal, Defiance, Ohio (approximately 1900) - DPLA - 0deb840b88941ed4f532bc0170b2b6a3](https://photo20c.chenhua.net/photos/1900s/auto-4fe8c7c7-7ba5949f.jpg)
@@ -91,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 迈阿密—伊利运河是俄亥俄州早期最重要的运输动脉，连接俄亥俄河与伊利湖，船闸是它克服地形高差的工程语言；世纪之交运河客运货运渐让位于铁路，但运河仍是工业城镇的供水与排污通道。这张照片的上色（colorized）说明它经过了后期手工着色处理——这是那个年代照片进入家庭相册与商业展示的常见做法。照片经维基共享资源开放，公有领域。
 
 看这张照片先找船闸的闸门与水位差：运河船过闸，靠的是水的重力——这是前铁路时代工程最直观的一课。
+
+## English
+
+Created around 1900 by File URL IIIF manifest Catalog record, Miami and Erie Canal, Defiance, Ohio (approximately 1900) - DPLA - 0deb840b88941ed4f532bc0 belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the North America sequence, Miami and Erie Canal, Defiance, Ohio (approximately 1900) - DPLA - 0deb840b88941 (File URL IIIF manifest Catalog record, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

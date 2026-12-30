@@ -37,12 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-09T10:00:37'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Church of Our Lady of Guadalupe, near Mexico City, Mexico, ca.1900 (CHS-686) | Church of Our Lady
-    of Guadalupe, near Mexico City, Mexico, ca.1900 Photograph of the Church of Our Lady of Guadalupe, near Mexico
-    City, Mexico,1900. The church has a tall bell tower at each front corner. The left one also serves as a clock
-    tower. The central dome is also visible. Throngs of people clog the place in front of the church. There are
-    numerous open air stalls for vendors as well.; "The Church of Our Lady of Guadalupe near Mexico City, which
-    contains the most sacred relic, The Indian's Tilma with the mirac
+  description: Church of Our Lady of Guadalupe, near Mexico City, Mexico, ca.1900 (CHS-686) | Church of Our Lady of Guadalupe,
+    near Mexico City, Mexico, ca.1900 Photograph of the Church of Our Lady of Guadalupe, near Mexico City, Mexico,1900. The
+    church has a tall bell tower at each front corner. The left one also serves as a clock tower. The central dome is also
+    visible. Throngs of people clog the place in front of the church. There are numerous open air stalls for vendors as well.;
+    "The Church of Our Lady of Guadalupe near Mexico City, which contains the most sacred relic, The Indian's Tilma with the
+    mirac
   date_original: '1900'
   source_ref: File:Church of Our Lady of Guadalupe, near Mexico City, Mexico, ca.1900 (CHS-686).jpg
   file_or_record: File:Church of Our Lady of Guadalupe, near Mexico City, Mexico, ca.1900 (CHS-686).jpg
@@ -87,6 +87,15 @@ note: '一张约 1900 年的纪实照片：墨西哥城近郊瓜达卢佩圣母�
   看这张照片先数人群：朝圣者的规模与分布；再看钟塔与穹顶的组合——双塔夹穹顶的立面构图，是墨西哥巴洛克教堂的典型。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Church of Our Lady of Guadalupe, near Mexico City, Mexico, ca.1900 (CHS-686)》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Church of Our Lady of Guadalupe, near Mexico City, Mexico, ca.1900 (CHS-686) (the attributed maker, c. 1900)
+  is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme
+  of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source
+  page for title, medium and collection details.
+why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Church of Our Lady of Guadalupe, near Mexico City, Mexico, ca.1900 (CHS-686)
+  (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![Church of Our Lady of Guadalupe, near Mexico City, Mexico, ca.1900 (CHS-686)](https://photo20c.chenhua.net/photos/1900s/auto-eb1ab34c-22f3ee83.jpg)
@@ -98,3 +107,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1900 年的墨西哥仍处于波菲里奥时代，瓜达卢佩圣殿是民族信仰的象征；这张照片经历史图像机构编目（CHS 编号），公有领域开放。
 
 看这张照片先数人群：朝圣者的规模与分布；再看钟塔与穹顶的组合——双塔夹穹顶的立面构图，是墨西哥巴洛克教堂的典型。
+
+## English
+
+Church of Our Lady of Guadalupe, near Mexico City, Mexico, ca.1900 (CHS-686) (the attributed maker, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Church of Our Lady of Guadalupe, near Mexico City, Mexico, ca.1900 (CHS-686) (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

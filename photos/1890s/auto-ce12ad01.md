@@ -39,12 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-09T12:16:40'
   raw_license: Public domain
   credit: Eduard Uhlenhuth
-  description: 'Queen Victoria surrounded by her family - Coburg, 1894 (1 of 2) | Queen Victoria surrounded by her
-    entire family, that reigned across the entire Europe. It is a royal family group photograph at Coburg, into
-    the Palais Edinburgh , following the wedding of Princess Victoria Melita of Saxe-Coburg and Gotha, and Grand
-    Duke Ernest of Hesse, 21 April 1894. (The wedding took place two days before, on 19 April 1894) The following
-    people are in the photo from left to right: 1. Kaiser Wilhelm II . Son of No. 3. 2. Queen Victoria . 3. Victoria,
-    the Empress Frederick , was the eldest child of Queen Victor'
+  description: 'Queen Victoria surrounded by her family - Coburg, 1894 (1 of 2) | Queen Victoria surrounded by her entire
+    family, that reigned across the entire Europe. It is a royal family group photograph at Coburg, into the Palais Edinburgh
+    , following the wedding of Princess Victoria Melita of Saxe-Coburg and Gotha, and Grand Duke Ernest of Hesse, 21 April
+    1894. (The wedding took place two days before, on 19 April 1894) The following people are in the photo from left to right:
+    1. Kaiser Wilhelm II . Son of No. 3. 2. Queen Victoria . 3. Victoria, the Empress Frederick , was the eldest child of
+    Queen Victor'
   date_original: '1894'
   source_ref: File:Queen Victoria surrounded by her family - Coburg, 1894 (1 of 2).jpg
   file_or_record: File:Queen Victoria surrounded by her family - Coburg, 1894 (1 of 2).jpg
@@ -85,6 +85,15 @@ note: '一张 1894 年的纪实照片：「Queen Victoria surrounded by her fami
   看这张照片先数代际的位置：两三代人如何围绕同一个中心排开——一张合影里，一张欧洲王室的家谱正在成形。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Queen Victoria surrounded by her family - Coburg, 1894 (1 of 2)》，作者或署名为Eduard Uhlenhuth，年代著录为1894。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1894 by Eduard Uhlenhuth, Queen Victoria surrounded by her family - Coburg, 1894 (1 of 2)
+  belongs to the visual tradition of China and is rendered in photographic print. It can be read as a selected themes image
+  within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
+  and rights.'
+why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为1894，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the China sequence, Queen Victoria surrounded by her family - Coburg, 1894 (1 of 2) (Eduard Uhlenhuth, 1894)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Queen Victoria surrounded by her famil](https://photo19c.chenhua.net/photos/1890s/auto-ce12ad01-308511f8.jpg)
@@ -94,3 +103,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 需要说明：记录的地域字段标注为「中国」，与著录的拍摄地科堡不符，正文依源站著录处理。1887 年长子和骤逝后，维多利亚大半时间退居温莎，这张全家福因此珍贵——它记录的不是王朝的排场，而是世纪末欧洲王室的血缘网络：一场联姻，把整个欧洲的王座连成一张亲属表。
 
 看这张照片先数代际的位置：两三代人如何围绕同一个中心排开——一张合影里，一张欧洲王室的家谱正在成形。
+
+## English
+
+Created around 1894 by Eduard Uhlenhuth, Queen Victoria surrounded by her family - Coburg, 1894 (1 of 2) belongs to the visual tradition of China and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the China sequence, Queen Victoria surrounded by her family - Coburg, 1894 (1 of 2) (Eduard Uhlenhuth, 1894) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

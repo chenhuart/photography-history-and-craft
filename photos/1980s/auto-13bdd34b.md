@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-16T19:44:53'
   raw_license: Public domain
   credit: https://roundupreads.jsc.nasa.gov/Images/setc_12.png
-  description: STS-51-L astronauts Onizuka, left, McAuliffe, Smith, Scobee, Resnik, McNair, and Jarvis enjoy the
-    traditional prelaunch breakfast.
+  description: STS-51-L astronauts Onizuka, left, McAuliffe, Smith, Scobee, Resnik, McNair, and Jarvis enjoy the traditional
+    prelaunch breakfast.
   date_original: '1986-01-28'
   source_ref: File:STS-51-L preflight breakfast.jpg
   file_or_record: File:STS-51-L preflight breakfast.jpg
@@ -71,14 +71,21 @@ image_original_sha256: 7db52efa9a617768a7ebb17626cc3ddac245552785ddb43eef9cbb94c
 image_processing: long-edge-1600-q82
 note: '一帧 1986 年 1 月 28 日的航天影像：STS-51-L 乘组的发射前传统早餐。源站著录写明在场者：小野田弥生、麦考利夫、史密斯、斯科比、雷斯克、麦克奈尔与贾维斯。记录署名 NASA，来源维基共享资源，公有领域。
 
-  发射前早餐是航天传统：机组与地面团队在发射大楼或营地共进早餐，任务前的紧张被一餐饭稀释——这个仪式从水星时代沿用至今，也是乘组最后一次以「普通人」身份聚餐。几小时后，挑战者号在升空后爆炸，这顿早餐成了七人最后同框的公共影像之一，每次回顾
-  STS-51-L 都会被重新拿出。
+  发射前早餐是航天传统：机组与地面团队在发射大楼或营地共进早餐，任务前的紧张被一餐饭稀释——这个仪式从水星时代沿用至今，也是乘组最后一次以「普通人」身份聚餐。几小时后，挑战者号在升空后爆炸，这顿早餐成了七人最后同框的公共影像之一，每次回顾 STS-51-L
+  都会被重新拿出。
 
   看这帧影像先看桌上的食物与表情：日常越具体，后来的告别就越沉重。
 
   补充：画面中桌面摆有餐具与食物，人物围坐交谈，表情松弛；帧出自 NASA 档案，摄于发射前数小时。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《STS-51-L preflight breakfast》，作者或署名为NASA，年代著录为1986-01-28。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'STS-51-L preflight breakfast by NASA (c. 1986) is a photographic print work in the regional visual tradition
+  tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how
+  space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1986-01-28，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, STS-51-L preflight breakfast (NASA, 1986) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![STS-51-L preflight breakfast](https://photo20c.chenhua.net/photos/1980s/auto-13bdd34b-7db52efa.jpg)
@@ -89,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧影像先看桌上的食物与表情：日常越具体，后来的告别就越沉重。
 补充：画面中桌面摆有餐具与食物，人物围坐交谈，表情松弛；帧出自 NASA 档案，摄于发射前数小时。
+
+## English
+
+STS-51-L preflight breakfast by NASA (c. 1986) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, STS-51-L preflight breakfast (NASA, 1986) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

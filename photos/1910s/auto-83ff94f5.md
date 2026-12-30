@@ -39,8 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T09:25:07'
   raw_license: Public domain
   credit: Lewis Hine
-  description: Slavic coal miner in Pittsburgh district, 1910 | Slavic coal miner in Pittsburgh district, 1910.
-    | https://digitalcollections.nypl.org/items/510d47d9-4dcd-a3d9-e040-e00a18064a99 | 1910
+  description: Slavic coal miner in Pittsburgh district, 1910 | Slavic coal miner in Pittsburgh district, 1910. | https://digitalcollections.nypl.org/items/510d47d9-4dcd-a3d9-e040-e00a18064a99
+    | 1910
   date_original: '1910'
   source_ref: File:Slavic coal miner in Pittsburgh district, 1910.jpg
   file_or_record: File:Slavic coal miner in Pittsburgh district, 1910.jpg
@@ -80,6 +80,14 @@ note: '一张 1910 年的纪实照片：匹兹堡矿区的一位斯拉夫族矿�
   来源为维基共享资源，公有领域。看这张照片先注意矿尘之下人物的脸与手：海因的镜头不回避疲惫——他不是为美学拍摄，而是为社会证据拍摄；这张面孔的重量来自它背后的立法史，也来自拍摄者与被摄者之间那种克制的尊重。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Slavic coal miner in Pittsburgh district, 1910》，作者或署名为Lewis Hine，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Slavic coal miner in Pittsburgh district, 1910 by Lewis Hine (c. 1910) is a photographic print work in the
+  regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject
+  is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Slavic coal miner in Pittsburgh district, 1910 (Lewis Hine, 1910) serves as a
+  photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Slavic coal miner in Pittsburgh distri](https://photo20c.chenhua.net/photos/1910s/auto-83ff94f5-52625751.jpg)
@@ -89,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1908 年起，海因受美国全国童工委员会委托，深入工厂、矿区与移民社区拍摄劳工影像；1910 年前后他在匹兹堡矿区记录下大批东欧与南欧移民矿工——他们的面孔、伤疤与黑灰是工业革命最沉默的证词。这批照片与精确的著录一起，成为后来童工与劳工改革立法的直接证据：照片不是艺术创作，而是社会调查的视觉文书。
 
 来源为维基共享资源，公有领域。看这张照片先注意矿尘之下人物的脸与手：海因的镜头不回避疲惫——他不是为美学拍摄，而是为社会证据拍摄；这张面孔的重量来自它背后的立法史，也来自拍摄者与被摄者之间那种克制的尊重。
+
+## English
+
+Slavic coal miner in Pittsburgh district, 1910 by Lewis Hine (c. 1910) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the North America sequence, Slavic coal miner in Pittsburgh district, 1910 (Lewis Hine, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -37,8 +37,7 @@ license_snapshot:
   fetched_at: '2026-11-09T09:28:49'
   raw_license: Public domain
   credit: US Signal Corps
-  description: 1930 Shanghai | Panorama of Shanghai Bund. | http://www.fourthmarinesband.com/additional.htm | Taken
-    in 1930
+  description: 1930 Shanghai | Panorama of Shanghai Bund. | http://www.fourthmarinesband.com/additional.htm | Taken in 1930
   date_original: '1930'
   source_ref: File:1930 Shanghai.jpg
   file_or_record: File:1930 Shanghai.jpg
@@ -81,6 +80,13 @@ note: '一张 1930 年的中国纪实照片：上海外滩全景。影像出自�
   看这张照片先找建筑群的轮廓与江面船只——外滩全景是上海开港史的图像总结；一张照片里的天际线，是半殖民地都市的复杂面孔。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中国图像序列的纪实照片文献《1930 Shanghai》，作者或署名为US Signal Corps，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 1930 Shanghai (US Signal Corps, c. 1930) is a photographic print work from China, placed within regional visual
+  tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of
+  materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为1930，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the China sequence, 1930 Shanghai (US Signal Corps, 1930) serves as a photographic print example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![1930 Shanghai](https://photo20c.chenhua.net/photos/1930s/auto-6ff1dde2-cd7a3412.jpg)
@@ -92,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1930 年的上海是远东最大城市，外滩集中了各国银行与洋行；美国海军与陆军通信兵在上海有常设记录传统，这批照片因此是租界史与港口史的交叉档案，全景视角记录了外滩的天际线。
 
 看这张照片先找建筑群的轮廓与江面船只——外滩全景是上海开港史的图像总结；一张照片里的天际线，是半殖民地都市的复杂面孔。
+
+## English
+
+1930 Shanghai (US Signal Corps, c. 1930) is a photographic print work from China, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the China sequence, 1930 Shanghai (US Signal Corps, 1930) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

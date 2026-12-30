@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T09:25:15'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Gilera assembly line - ca. 1960s | The assembly line of Gilera Giubileo at the Arcore factory, Italy,
-    ca. 1960s. | gilera.com | between 1959 and 1970 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1959-00-00T00:00:00Z/9,P1326,+1970-00-00T00:00:00Z/9
+  description: Gilera assembly line - ca. 1960s | The assembly line of Gilera Giubileo at the Arcore factory, Italy, ca. 1960s.
+    | gilera.com | between 1959 and 1970 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1959-00-00T00:00:00Z/9,P1326,+1970-00-00T00:00:00Z/9
   date_original: '1959'
   source_ref: File:Gilera assembly line - ca. 1960s.jpg
   file_or_record: File:Gilera assembly line - ca. 1960s.jpg
@@ -80,6 +80,14 @@ note: '一张约 1960 年代的纪实照片：意大利阿科尔（Arcore）的 
   看这张照片先看装配线：传送带上的车架、工位上的工人——一条流水线，就是战后意大利工业奇迹的剖面，人与车架的节奏一致，1960 年代的意大利制造就是这样流动起来的，装配线即经济奇迹。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Gilera assembly line - ca. 1960s》，作者或署名为作者不详（源站未著录），年代著录为1959。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1959 and attributed to the attributed maker, Gilera assembly line - ca. 1960s uses photographic
+  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1959，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Gilera assembly line - ca. 1960s (the attributed maker, 1959) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Gilera assembly line - ca. 1960s](https://photo20c.chenhua.net/photos/1950s/auto-3c08aea0-1efd8881.jpg)
@@ -89,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1950 至 60 年代是意大利「经济奇迹」期，摩托车是战后欧洲代步工具革命的主角之一：Gilera 是意大利历史悠久的摩托车品牌，Giubileo 是其经典车型，阿科尔工厂的装配线记录的是战后意大利工业的流水线生产——传送带、工位与成排的车架，是那个年代制造业的图景；Giubileo 的名字取自纪念（giubileo），一款车的命名也是品牌史。
 
 看这张照片先看装配线：传送带上的车架、工位上的工人——一条流水线，就是战后意大利工业奇迹的剖面，人与车架的节奏一致，1960 年代的意大利制造就是这样流动起来的，装配线即经济奇迹。
+
+## English
+
+Dated around 1959 and attributed to the attributed maker, Gilera assembly line - ca. 1960s uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Gilera assembly line - ca. 1960s (the attributed maker, 1959) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

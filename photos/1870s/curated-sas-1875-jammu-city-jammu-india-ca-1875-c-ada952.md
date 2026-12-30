@@ -55,43 +55,29 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 708905fe6e5626d9f20614b7c3d3ece7740c66105a51c614bbd2277d17a58122
 image_processing: long-edge-1600-q82
-image_alt_zh: 《Jammu City, Jammu, India, ca.1875-ca.1940 (imp-cswc-GB-237-CSWC47-LS10-006)》（Unknown author Unknown
-  author，1875）
-image_alt_en: Jammu City, Jammu, India, ca.1875-ca.1940 (imp-cswc-GB-237-CSWC47-LS10-006) (Unknown author Unknown
-  author, 1875)
+image_alt_zh: 《Jammu City, Jammu, India, ca.1875-ca.1940 (imp-cswc-GB-237-CSWC47-LS10-006)》（Unknown author Unknown author，1875）
+image_alt_en: Jammu City, Jammu, India, ca.1875-ca.1940 (imp-cswc-GB-237-CSWC47-LS10-006) (Unknown author Unknown author,
+  1875)
 image_credit: 维基共享资源，Public domain；原作：Unknown author Unknown author；文件页核对 2026-12-29
 image_credit_en: 'Wikimedia Commons, Public domain; maker: Unknown author Unknown author; file page checked 2026-12-29'
 year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
-provenance_note: 维基共享资源文件页：File:Jammu City, Jammu, India, ca.1875-ca.1940 (imp-cswc-GB-237-CSWC47-LS10-006).jpg；Public
-  domain；数字复制件。
-description_zh: 《Jammu City, Jammu, India, ca.1875-ca.1940 (imp-cswc-GB-237-CSWC47-LS10-006)》是南亚的一件彩色摄影作品，来源页著录创作年代约为1875年，作者为Unknown
-  author Unknown author。本条目依据维基共享资源文件页及其许可元数据整理，作为南亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: Jammu City, Jammu, India, ca.1875-ca.1940 Photograph of an elevated viewpoint over looking the city
-  of Jammu. The city is built into a hillside.; This belongs to a series of Church of Scotland Foreign Missions
-  Committee lantern slides relating to Jammu City, which is also known as the "City of Temples". A mission station
-  occupied by Church of Scotland missionaries was founded here in the late 19th
-note: '《Jammu City, Jammu, India, ca.1875-ca.1940 (imp-cswc-GB-237-CSWC47-LS10-006)》是南亚的一件彩色摄影作品，来源页著录创作年代约为1875年，作者为Unknown
-  author Unknown author。本条目依据维基共享资源文件页及其许可元数据整理，作为南亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  南亚的图像历史跨越多种媒介、语言与政治共同体。彩色摄影作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  南亚绘画涵盖佛教石窟壁画、耆那教与伊斯兰写本、莫卧儿与拉贾斯坦/帕哈里细密画、德干宫廷画、公司画派、孟加拉学派与现代/当代绘画。作品常在寺庙、苏丹宫廷、拉杰普特王公、商人和殖民市场之间流通，诗歌与图像关系紧密，需要留意赞助制度、地域画派与殖民地收藏的再编排。
-
-
-  本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入南亚的彩色摄影样本，用于完成区域配额并扩展该地区在1875年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
-purpose_zh: 补入南亚的彩色摄影样本，用于完成区域配额并扩展该地区在1875年前后图像脉络中的覆盖。
-purpose_en: Adds a colour photography sample from South Asia to complete the regional quota and broaden coverage
-  around 1875.
-why_here_zh: 《Jammu City, Jammu, India, ca.1875-ca.1940 (imp-cswc-GB-237-CSWC47-LS10-006)》（Unknown author Unknown
-  author，约1875年）补入南亚序列，以彩色摄影题材扩展该区域在1875年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: Jammu City, Jammu, India, ca.1875-ca.1940 (imp-cswc-GB-237-CSWC47-LS10-006) (Unknown author Unknown
-  author, c. 1875) joins the South Asia sequence as a colour photography, broadening the region's coverage around
-  1875 and providing a verifiable visual record for comparison with neighbouring and cross-regional entries.
+provenance_note: 维基共享资源文件页：File:Jammu City, Jammu, India, ca.1875-ca.1940 (imp-cswc-GB-237-CSWC47-LS10-006).jpg；Public domain；数字复制件。
+description_zh: 《Jammu City, Jammu, India, ca.1875-ca.1940 (imp-cswc-GB-237-CSWC47-LS10-006)》（Unknown author Unknown author，约1875年）以彩色摄影创作，属于南亚的日常题材。它可作为理解南亚历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+description_en: Dated around 1875 and attributed to Unknown author Unknown author, Jammu City, Jammu, India, ca.1875-ca.1940
+  (imp-cswc-GB-237-CSWC47-LS10-006) uses Colour photography to address everyday life imagery in the visual culture of South
+  Asia. Read it as part of Historical photography of South Asia, comparing its composition and surface with related works
+  from the same region and period.
+note: 《Jammu City, Jammu, India, ca.1875-ca.1940 (imp-cswc-GB-237-CSWC47-LS10-006)》（Unknown author Unknown author，约1875年）以彩色摄影创作，属于南亚的日常题材。它可作为理解南亚历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+purpose_zh: 为南亚序列补充一件彩色摄影样本，扩展该地区在1875年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Colour photography sample to the South Asia sequence, broadening the region's visual record around 1875
+  and supporting comparison with related works.
+why_here_zh: 《Jammu City, Jammu, India, ca.1875-ca.1940 (imp-cswc-GB-237-C》（Unknown author Unknown author，约1875年）纳入南亚图像序列，作为彩色摄影与日常题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察南亚历史摄影在不同年代与媒介条件下的延续与变化。
+why_here_en: In the South Asia sequence, Jammu City, Jammu, India, ca.1875-ca.1940 (imp-cswc-GB-237-CSWC47-LS10-006) (Unknown
+  author Unknown author, 1875) serves as a Colour photography example of everyday life imagery and a point of comparison with
+  related works from the same region and across regions.
 story_routes:
 - landscape-empire-survey
 - social-documentary
@@ -134,17 +120,16 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: http://digitallibrary.usc.edu/cdm/ref/collection/p15799coll123/id/64840
-  description: Jammu City, Jammu, India, ca.1875-ca.1940 Photograph of an elevated viewpoint over looking the city
-    of Jammu. The city is built into a hillside.; This belongs to a series of Church of Scotland Foreign Missions
-    Committee lantern slides relating to Jammu City, which is also known as the "City of Temples". A mission station
-    occupied by Church of Scotland missionaries was founded here in the late 19th
+  description: Jammu City, Jammu, India, ca.1875-ca.1940 Photograph of an elevated viewpoint over looking the city of Jammu.
+    The city is built into a hillside.; This belongs to a series of Church of Scotland Foreign Missions Committee lantern
+    slides relating to Jammu City, which is also known as the "City of Temples". A mission station occupied by Church of Scotland
+    missionaries was founded here in the late 19th
   date_original: '1875'
   source_ref: File:Jammu City, Jammu, India, ca.1875-ca.1940 (imp-cswc-GB-237-CSWC47-LS10-006).jpg
   file_or_record: File:Jammu City, Jammu, India, ca.1875-ca.1940 (imp-cswc-GB-237-CSWC47-LS10-006).jpg
 evidence:
-  claim: 'Jammu City, Jammu, India, ca.1875-ca.1940 (imp-cswc-GB-237-CSWC47-LS10-006) (1875), Unknown author Unknown
-    author; Source collection (see Wikimedia Commons file page); source: Wikimedia Commons file page and license
-    metadata.'
+  claim: 'Jammu City, Jammu, India, ca.1875-ca.1940 (imp-cswc-GB-237-CSWC47-LS10-006) (1875), Unknown author Unknown author;
+    Source collection (see Wikimedia Commons file page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Jammu City, Jammu, India, ca.1875-ca.1940 (imp-cswc-GB-237-CSWC47-LS10-006).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Jammu_City,_Jammu,_India,_ca.1875-ca.1940_(imp-cswc-GB-237-CSWC47-LS10-006).jpg
@@ -166,19 +151,19 @@ audit:
 
 ![《Jammu City, Jammu, India, ca.1875-ca.1940 (imp-cswc-GB-237-CSWC47-LS10-006)》](https://photo19c.chenhua.net/photos/1870s/curated-sas-1875-jammu-city-jammu-india-ca-1875-c-ada952-cf227fd2.jpg)
 
-《Jammu City, Jammu, India, ca.1875-ca.1940 (imp-cswc-GB-237-CSWC47-LS10-006)》是南亚的一件彩色摄影作品，来源页著录创作年代约为1875年，作者为Unknown author Unknown author。本条目依据维基共享资源文件页及其许可元数据整理，作为南亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+《Jammu City, Jammu, India, ca.1875-ca.1940 (imp-cswc-GB-237-CSWC47-LS10-006)》（Unknown author Unknown author，约1875年）以彩色摄影创作，属于南亚的日常题材。它可作为理解南亚历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
 
 南亚的图像历史跨越多种媒介、语言与政治共同体。彩色摄影作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 南亚绘画涵盖佛教石窟壁画、耆那教与伊斯兰写本、莫卧儿与拉贾斯坦/帕哈里细密画、德干宫廷画、公司画派、孟加拉学派与现代/当代绘画。作品常在寺庙、苏丹宫廷、拉杰普特王公、商人和殖民市场之间流通，诗歌与图像关系紧密，需要留意赞助制度、地域画派与殖民地收藏的再编排。
 
-本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入南亚的彩色摄影样本，用于完成区域配额并扩展该地区在1875年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入南亚的彩色摄影样本，用于扩展该地区在1875年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
 ![Jammu City, Jammu, India, ca.1875-ca.1940 (imp-cswc-GB-237-CSWC47-LS10-006)](https://photo19c.chenhua.net/photos/1870s/curated-sas-1875-jammu-city-jammu-india-ca-1875-c-ada952-cf227fd2.jpg)
 
-Jammu City, Jammu, India, ca.1875-ca.1940 Photograph of an elevated viewpoint over looking the city of Jammu. The city is built into a hillside.; This belongs to a series of Church of Scotland Foreign Missions Committee lantern slides relating to Jammu City, which is also known as the "City of Temples". A mission station occupied by Church of Scotland missionaries was founded here in the late 19th
+Dated around 1875 and attributed to Unknown author Unknown author, Jammu City, Jammu, India, ca.1875-ca.1940 (imp-cswc-GB-237-CSWC47-LS10-006) uses Colour photography to address everyday life imagery in the visual culture of South Asia. Read it as part of Historical photography of South Asia, comparing its composition and surface with related works from the same region and period.
 
 The visual history of South Asia spans many media, languages and political communities. Colour photography works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

@@ -75,6 +75,14 @@ note: '一张 1878–80 年间的蛋白印相照片：「Birds Eye View of Jella
   看这张照片先读格局：城镇、河流与营地在俯瞰里如何各占一块——鸟瞰照的看点是「关系的压缩」：把地形、聚落与驻军压进一帧；再看拍摄点的高度感：泉水高地的位置决定了画面的倾斜角。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Birds Eye View of Jellalabad, from the Springs》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Birds Eye View of Jellalabad, from the Springs by John Burke (c. 1878) is a albumen print work in the regional
+  visual tradition tradition of transregional contexts. The image opens a landscape theme: consider how the main subject is
+  framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1878–80，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Birds Eye View of Jellalabad, from the Springs (John Burke, 1878) serves
+  as a albumen print example of landscape imagery and a point of comparison with related works from the same region and across
+  regions.
 ---
 
 ![Birds Eye View of Jellalabad, from the Springs](https://photo19c.chenhua.net/photos/1870s/cle-43ec2f26-6c5b523b.jpg)
@@ -84,3 +92,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这批照片多为 1878–80 年间英属印度军队在西北 frontier 的行军记录：杰洛拉巴德（贾拉拉巴德）是阿富汗东部的城镇与军事要地，鸟瞰视角的照片多来自制高点——城镇的格局、河流的走向、营地的分布被收进同一画面，属于「军事测绘影像」的典型品类：俯瞰图承担的是情报功能，一张图交代一城的地形。蛋白印相是当时照片复制的主流工艺，画面呈温润的银褐色调。Burke 的署名说明这批照片多与随军摄影团队相关，具体拍摄者身份以馆藏著录为准。
 
 看这张照片先读格局：城镇、河流与营地在俯瞰里如何各占一块——鸟瞰照的看点是「关系的压缩」：把地形、聚落与驻军压进一帧；再看拍摄点的高度感：泉水高地的位置决定了画面的倾斜角。
+
+## English
+
+Birds Eye View of Jellalabad, from the Springs by John Burke (c. 1878) is a albumen print work in the regional visual tradition tradition of transregional contexts. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Birds Eye View of Jellalabad, from the Springs (John Burke, 1878) serves as a albumen print example of landscape imagery and a point of comparison with related works from the same region and across regions.

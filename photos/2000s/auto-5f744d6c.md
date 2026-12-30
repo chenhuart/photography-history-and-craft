@@ -37,12 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-08T21:59:14'
   raw_license: Public domain
   credit: 'NASA images by Reto Stöckli, based on data from NASA and NOAA. Instrument: Terra - MODIS'
-  description: 'Blue Marble Western Hemisphere | RELEASE DATE: OCTOBER 9, 2007 Credit: NASA/Goddard Space Flight
-    Center/Reto Stöckli A day’s clouds. The shape and texture of the land. The living ocean. City lights as a beacon
-    of human presence across the globe. This amazingly beautiful view of Earth from space is a fusion of science
-    and art, a showcase for the remote-sensing technology that makes such views possible, and a testament to the
-    passion and creativity of the scientists who devote their careers to understanding how land, ocean, and atmosphere—even
-    life itself—interact to generate Earth’s unique (as '
+  description: 'Blue Marble Western Hemisphere | RELEASE DATE: OCTOBER 9, 2007 Credit: NASA/Goddard Space Flight Center/Reto
+    Stöckli A day’s clouds. The shape and texture of the land. The living ocean. City lights as a beacon of human presence
+    across the globe. This amazingly beautiful view of Earth from space is a fusion of science and art, a showcase for the
+    remote-sensing technology that makes such views possible, and a testament to the passion and creativity of the scientists
+    who devote their careers to understanding how land, ocean, and atmosphere—even life itself—interact to generate Earth’s
+    unique (as '
   date_original: '2007'
   source_ref: File:Blue Marble Western Hemisphere.jpg
   file_or_record: File:Blue Marble Western Hemisphere.jpg
@@ -73,8 +73,8 @@ image_century: 21century
 image_repo: 21century
 image_original_sha256: f0837222f74d39c14a400fbe9645cac0370f8717e2bf72b96643340b68239fb3
 image_processing: long-edge-1600-q82
-note: '一帧 2007 年的影像：「蓝色弹珠」西半球版，源站著录写明发布日期 2007 年 10 月 9 日，NASA 戈达德空间飞行中心的 Reto Stöckli 基于 Terra 卫星 MODIS 仪器与 NOAA
-  数据制作，记录署名 NASA，公有领域。源站描述写道：一天的云、陆地的形状、活着的海洋、城市灯光作为人类存在的灯塔——这是科学与艺术的融合。
+note: '一帧 2007 年的影像：「蓝色弹珠」西半球版，源站著录写明发布日期 2007 年 10 月 9 日，NASA 戈达德空间飞行中心的 Reto Stöckli 基于 Terra 卫星 MODIS 仪器与 NOAA 数据制作，记录署名
+  NASA，公有领域。源站描述写道：一天的云、陆地的形状、活着的海洋、城市灯光作为人类存在的灯塔——这是科学与艺术的融合。
 
   与 1972 年阿波罗 17 号随手拍下的「蓝色弹珠」不同，这帧是合成产品：用一年的卫星数据「拼」出一天的地球。它不是照片，是数据可视化——但它的观众不会在意区别，因为它承担了前者的全部情感功能。2007 年的「蓝色弹珠」提醒我们：看地球的方式，已经从「拍到」变成「算出来」。
 
@@ -83,6 +83,13 @@ note: '一帧 2007 年的影像：「蓝色弹珠」西半球版，源站著录�
   补充：画面为蓝色弹珠西半球版，一天的云与城市灯光构成主体；观看时先找云系分布，再看城市灯光的位置。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Blue Marble Western Hemisphere》，作者或署名为NASA，年代著录为2007。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Blue Marble Western Hemisphere (NASA, c. 2007) is a photographic print work from transregional contexts, placed
+  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
+  and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2007，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Blue Marble Western Hemisphere (NASA, 2007) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Blue Marble Western Hemisphere](https://photo21c.chenhua.net/photos/2000s/auto-5f744d6c-f0837222.jpg)
@@ -93,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧影像先找城市灯光：夜晚的西半球比白天更诚实——灯光的分布，就是人口的分布。
 补充：画面为蓝色弹珠西半球版，一天的云与城市灯光构成主体；观看时先找云系分布，再看城市灯光的位置。
+
+## English
+
+Blue Marble Western Hemisphere (NASA, c. 2007) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Blue Marble Western Hemisphere (NASA, 2007) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

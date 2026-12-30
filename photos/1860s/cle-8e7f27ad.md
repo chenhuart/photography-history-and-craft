@@ -77,6 +77,14 @@ note: '一帧摄于 1862 年的肖像照片：格恩西岛上的维克多·雨�
   看这张肖像先找面部特征与神态：雨果标志性的轮廓与目光；再看背景与衣着——流亡者的居家形象，与影楼里的英雄塑造是两种真实。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Portrait of Victor Hugo on Guernsey》，作者或署名为Edmond Bacot，年代著录为1862。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Portrait of Victor Hugo on Guernsey by Edmond Bacot (c. 1862) is a photographic print work in the regional
+  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
+  is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1862，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Portrait of Victor Hugo on Guernsey (Edmond Bacot, 1862) serves as a
+  photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Portrait of Victor Hugo on Guernsey](https://photo19c.chenhua.net/photos/1860s/cle-8e7f27ad-bc7a4565.jpg)
@@ -88,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1862 年的雨果是法国文学的流亡者与国际名人，他的肖像具有政治与文化的双重意义；巴科的这类作品提醒我们，摄影从诞生起就与名人文化相互成就。CC0 许可下，这张照片可自由使用。
 
 看这张肖像先找面部特征与神态：雨果标志性的轮廓与目光；再看背景与衣着——流亡者的居家形象，与影楼里的英雄塑造是两种真实。
+
+## English
+
+Portrait of Victor Hugo on Guernsey by Edmond Bacot (c. 1862) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Portrait of Victor Hugo on Guernsey (Edmond Bacot, 1862) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

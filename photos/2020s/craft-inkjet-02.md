@@ -59,8 +59,8 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Canon_imagePROGRAF_TX-5310_LARGE_FORMAT_PRINTER.jpg/1920px-Canon_imagePROGRAF_TX-5310_LARGE_FORMAT_PRINTER.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/fc/Canon_imagePROGRAF_TX-5310_LARGE_FORMAT_PRINTER.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: '一张 2023 年 2 月 24 日上午拍摄的照片：佳能 imagePROGRAF TX-5310 大幅面打印机，Dinkun Chen 摄，CC BY-SA 4.0 授权；源站题名即「佳能 imagePROGRAF
-  TX-5310 大幅面打印机」。
+note: '一张 2023 年 2 月 24 日上午拍摄的照片：佳能 imagePROGRAF TX-5310 大幅面打印机，Dinkun Chen 摄，CC BY-SA 4.0 授权；源站题名即「佳能 imagePROGRAF TX-5310
+  大幅面打印机」。
 
   原注的读法是「输出主力」：图纸与海报的生产主力，多色墨组与卷纸输出是它的工作方式。大幅面喷墨打印机是艺术微喷的主力：颜料墨水耐光年限长，幅面决定输出尺寸；打印前的色彩管理（ICC 加软打样）决定成品与屏幕的一致性——打印不是按打印键，是整条链路的验收。
 
@@ -72,6 +72,14 @@ note: '一张 2023 年 2 月 24 日上午拍摄的照片：佳能 imagePROGRAF T
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: fcfb447c117598cba6a708e72da5c8c664c42f1d79bf2fa6aa7ec7fac302d52b
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《TX-5310 大幅面打印机》，作者或署名为Dinkun Chen，年代著录为2023-02-24 10:28:12。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 2023 and attributed to Dinkun Chen, Canon imagePROGRAF TX-5310 LARGE FORMAT PRINTER.jpg uses
+  photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of
+  regional visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2023-02-24 10:28:12，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Canon imagePROGRAF TX-5310 LARGE FORMAT PRINTER.jpg (Dinkun Chen, 2023)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 
@@ -86,3 +94,9 @@ image_sha256: fcfb447c117598cba6a708e72da5c8c664c42f1d79bf2fa6aa7ec7fac302d52b
 机器通体呈工程白与深灰的配色，宽幅机身占满画面——TX 系列面向图纸与海报生产的定位，从体积与结构上就能读出来。
 
 宽幅机身的工程白配色与图纸生产定位一致——设备的外形语言就是它的用途说明书，看机器先读它的体积。
+
+## English
+
+Dated around 2023 and attributed to Dinkun Chen, Canon imagePROGRAF TX-5310 LARGE FORMAT PRINTER.jpg uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Canon imagePROGRAF TX-5310 LARGE FORMAT PRINTER.jpg (Dinkun Chen, 2023) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

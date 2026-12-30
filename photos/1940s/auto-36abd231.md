@@ -39,20 +39,17 @@ license_snapshot:
   fetched_at: '2026-11-08T22:14:54'
   raw_license: CC0
   credit: Unknown author Unknown author , Agence LAPI (Les Actualités Photographiques Internationales)
-  description: Liberation de paris - 26 aout 1944 - portrait du general jacques-philippe leclerc de hautecl 427563
-    | Guerre 1939-1945. Libération de Paris. Portrait du général Philippe Leclerc de Hauteclocque (1902-1947). Chef
-    de la 2e DB (division blindée). 26 août 1944. Paris, musée Carnavalet. | https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/liberation-de-paris-26-aout-1944-portrait-du-general-jacques-philippe
+  description: Liberation de paris - 26 aout 1944 - portrait du general jacques-philippe leclerc de hautecl 427563 | Guerre
+    1939-1945. Libération de Paris. Portrait du général Philippe Leclerc de Hauteclocque (1902-1947). Chef de la 2e DB (division
+    blindée). 26 août 1944. Paris, musée Carnavalet. | https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/liberation-de-paris-26-aout-1944-portrait-du-general-jacques-philippe
     | Taken on 26 August 1944
   date_original: '1944'
-  source_ref: File:Liberation de paris - 26 aout 1944 - portrait du general jacques-philippe leclerc de hautecl
-    427563.jpg
-  file_or_record: File:Liberation de paris - 26 aout 1944 - portrait du general jacques-philippe leclerc de hautecl
-    427563.jpg
+  source_ref: File:Liberation de paris - 26 aout 1944 - portrait du general jacques-philippe leclerc de hautecl 427563.jpg
+  file_or_record: File:Liberation de paris - 26 aout 1944 - portrait du general jacques-philippe leclerc de hautecl 427563.jpg
 evidence:
   claim: 1944 《Liberation de paris - 26 aout 1944 - p》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Liberation de paris - 26 aout 1944 - portrait du general jacques-philippe leclerc de hautecl
-    427563.jpg
+  catalog_id: File:Liberation de paris - 26 aout 1944 - portrait du general jacques-philippe leclerc de hautecl 427563.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Liberation_de_paris_-_26_aout_1944_-_portrait_du_general_jacques-philippe_leclerc_de_hautecl_427563.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -87,6 +84,15 @@ note: '一张 1944 年 8 月 26 日的巴黎纪实照片：自由法国名将菲
   看这张肖像先注意军装与徽章：第 2 装甲师的标识、肩章的样式——一位将军的肖像，在 1944 年的巴黎就是解放本身的注脚。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Liberation de paris - 26 aout 1944 - portrait du general jacques-philippe lecler》，作者或署名为作者不详（源站未著录），年代著录为1944。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Liberation de paris - 26 aout 1944 - portrait du general jacques-philippe leclerc de haute by the attributed
+  maker (c. 1944) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected
+  themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
+  the object.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1944，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Liberation de paris - 26 aout 1944 - portrait du general jacques-philippe lecler (the
+  attributed maker, 1944) serves as a photographic print example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 ![Liberation de paris - 26 aout 1944 - p](https://photo20c.chenhua.net/photos/1940s/auto-36abd231-f4d0087b.jpg)
@@ -96,3 +102,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 勒克莱尔时任法国第 2 装甲师（2e DB）师长，1944 年 8 月率部抢先冲进巴黎、通过凯旋门，是巴黎解放的关键人物。这张肖像出自战时记录摄影，后被博物馆收藏为解放史的文物：将军的面容与装甲师的战果一起，构成法国二战史叙事的核心一页；1944 年的 8 月，巴黎的解放首先是这支部队的行军结果，肖像因此有了纪念意义——巴黎人记住了这张面孔。CC0 意味着该图像已无任何权利限制，可自由使用。
 
 看这张肖像先注意军装与徽章：第 2 装甲师的标识、肩章的样式——一位将军的肖像，在 1944 年的巴黎就是解放本身的注脚。
+
+## English
+
+Liberation de paris - 26 aout 1944 - portrait du general jacques-philippe leclerc de haute by the attributed maker (c. 1944) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, Liberation de paris - 26 aout 1944 - portrait du general jacques-philippe lecler (the attributed maker, 1944) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

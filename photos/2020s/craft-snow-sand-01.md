@@ -70,6 +70,13 @@ note: '一张 2026 年 1 月 15 日上午拍摄的照片：波兰塔特拉山冬
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: cc74e64a022e1b2b4fad1fb2fe4138d34682fe16cb871bfda4e4e352764ae6a9
+description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《塔特拉山冬景》，作者或署名为Radek Kucharski，年代著录为Taken on 15 January 2026, 09:47:22。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 2026 and attributed to Radek Kucharski, Winter in Tatry Mountains - Poland.jpg uses photographic
+  print to address landscape imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing
+  its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为Taken on 15 January 2026, 09:47:22，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Winter in Tatry Mountains - Poland.jpg (Radek Kucharski, 2026) serves as a photographic
+  print example of landscape imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -82,3 +89,9 @@ image_sha256: cc74e64a022e1b2b4fad1fb2fe4138d34682fe16cb871bfda4e4e352764ae6a9
 看这张冬景先想测光的陷阱：雪地把反射率推向「中灰」，机身会欠曝——白色不等于错误曝光，加补偿是雪地的必修课；塔特拉山的冬景把雪地反射的极端案例摆进画面——大面积白色面前，机身测光的「中灰」假设必然失灵，补偿是唯一的修正。
 
 山体覆雪、天空清朗，雪面反射的亮度占据画面主体——大面积白色面前，测光表的「中灰」假设面临的考验被直接摆进画面。
+
+## English
+
+Dated around 2026 and attributed to Radek Kucharski, Winter in Tatry Mountains - Poland.jpg uses photographic print to address landscape imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, Winter in Tatry Mountains - Poland.jpg (Radek Kucharski, 2026) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

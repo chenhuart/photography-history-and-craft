@@ -64,8 +64,7 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 0464ac4936587c32083998f3545a8108fbf608dc87f125e9e04b813e43cbc611
 image_processing: long-edge-1600-q82
-note: '一张 1875 年的摄影影像，题名《Queen of the May》，作者为英国摄影家朱莉娅·玛格丽特·卡梅隆（1815–1879）；记录归属跨地域，现藏克利夫兰艺术博物馆（馆藏编号 1984.166），CC0
-  1.0 开放。
+note: '一张 1875 年的摄影影像，题名《Queen of the May》，作者为英国摄影家朱莉娅·玛格丽特·卡梅隆（1815–1879）；记录归属跨地域，现藏克利夫兰艺术博物馆（馆藏编号 1984.166），CC0 1.0 开放。
 
 
   源站未提供画面著录，可确认的信息来自题名与作者：「五月的王后」指英国五月节传统中选出的少女，卡梅隆自 1860 年代末起在怀特岛拍摄了大量以身边人为主角的寓意题材——神话、文学与节令场景，常把柔焦、布景与戏剧姿态揉进一张照片，把摄影当作绘画式的表达。
@@ -77,6 +76,13 @@ note: '一张 1875 年的摄影影像，题名《Queen of the May》，作者为
   看这张照片先看光与柔焦——卡梅隆的标志性处理让画面更像一幅画；再找画面里的少女与可能的花冠、长袍，五月节庆的仪式感多半藏在这些细节里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Queen of the May》，作者或署名为Julia Margaret Cameron，年代著录为1875。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1875 and attributed to Julia Margaret Cameron, Queen of the May uses photographic print to address
+  selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
+  its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1875，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Queen of the May (Julia Margaret Cameron, 1875) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Queen of the May](https://photo19c.chenhua.net/photos/1870s/cle-b2a7a767-0464ac49.jpg)
@@ -88,3 +94,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1875 年前后，卡梅隆已因这种「绘画派摄影」在英国艺坛站稳位置；她的作品当时屡遭评论界争议，今天却被视为摄影进入艺术行列的见证。
 
 看这张照片先看光与柔焦——卡梅隆的标志性处理让画面更像一幅画；再找画面里的少女与可能的花冠、长袍，五月节庆的仪式感多半藏在这些细节里。
+
+## English
+
+Dated around 1875 and attributed to Julia Margaret Cameron, Queen of the May uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Queen of the May (Julia Margaret Cameron, 1875) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

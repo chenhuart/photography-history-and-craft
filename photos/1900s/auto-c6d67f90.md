@@ -39,12 +39,11 @@ license_snapshot:
   fetched_at: '2026-11-09T12:05:18'
   raw_license: Public domain
   credit: U.S. Department of Defense
-  description: Soldiers in San Francisco 1906 ruins DA-SN-03-00962 | Soldiers from the Presidio stand amid the rubble
-    of fallen buildings after the earthquake. The Hall of Records (dome) is in the background (right). On April
-    18, 1906 at 5:15 AM a quake of 8.25 on the Richter scale hit San Francisco. Greater destruction came from the
-    fires afterwards. The city burned for three days. The combination destroyed 490 city blocks and 25,000 buildings,
-    leaving 250,000 homeless and killing between 450 and 700. Estimated damages, over $350 million. DA-SN-03-00962
-    | High resolution download from http://www.dodmedia.os
+  description: Soldiers in San Francisco 1906 ruins DA-SN-03-00962 | Soldiers from the Presidio stand amid the rubble of fallen
+    buildings after the earthquake. The Hall of Records (dome) is in the background (right). On April 18, 1906 at 5:15 AM
+    a quake of 8.25 on the Richter scale hit San Francisco. Greater destruction came from the fires afterwards. The city burned
+    for three days. The combination destroyed 490 city blocks and 25,000 buildings, leaving 250,000 homeless and killing between
+    450 and 700. Estimated damages, over $350 million. DA-SN-03-00962 | High resolution download from http://www.dodmedia.os
   date_original: '1906'
   source_ref: File:Soldiers in San Francisco 1906 ruins DA-SN-03-00962.JPEG
   file_or_record: File:Soldiers in San Francisco 1906 ruins DA-SN-03-00962.JPEG
@@ -83,6 +82,14 @@ note: '一张 1906 年的纪实照片：旧金山地震废墟中的士兵。记�
   士兵进驻废墟的日期可以被精确锚定，让这张照片成为灾难时间轴上的一个节点。 soldiers 与圆顶地标同框，空间关系因此可以反推拍摄位置。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Soldiers in San Francisco 1906 ruins DA-SN-03-00962》，作者或署名为U.S. Department of Defense，年代著录为1906。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Soldiers in San Francisco 1906 ruins DA-SN-03-00962 by U.S. Department of Defense (c. 1906) is a photographic
+  print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider
+  how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1906，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Soldiers in San Francisco 1906 ruins DA-SN-03-00962 (U.S. Department of Defense,
+  1906) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Soldiers in San Francisco 1906 ruins D](https://photo20c.chenhua.net/photos/1900s/auto-c6d67f90-4f58e854.jpg)
@@ -90,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张 1906 年的纪实照片：旧金山地震废墟中的士兵。记录出自美国国防部，编号 DA-SN-03-00962，经维基共享资源开放，公有领域。
 
 源站著录交代了画面：来自 Presidio（普雷西迪奥）的士兵站在倒塌建筑的废墟中，背景右侧是带圆顶的 Hall of Records（档案大厦）。1906 年 4 月 18 日凌晨 5:15，里氏 8.25 级地震袭击旧金山，随后的火灾烧毁城市三天，约 490 个街区被毁。军队是最早进入废墟的组织之一，军方影像记录了秩序的重建。看这张照片先注意士兵与废墟的关系，再找背景圆顶建筑的位置——地标建筑在灾难影像里是空间坐标。Presidio 士兵是最早进入旧金山废墟的秩序力量之一，军方影像因此承担了记录与稳定民心的双重功能。背景里的档案大厦圆顶在废墟中仍然可辨，是灾难影像里罕见的地标锚点。军方影像的另一重价值在于时间戳：Presidio 士兵进驻废墟的日期可以被精确锚定，让这张照片成为灾难时间轴上的一个节点。 soldiers 与圆顶地标同框，空间关系因此可以反推拍摄位置。
+
+## English
+
+Soldiers in San Francisco 1906 ruins DA-SN-03-00962 by U.S. Department of Defense (c. 1906) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the North America sequence, Soldiers in San Francisco 1906 ruins DA-SN-03-00962 (U.S. Department of Defense, 1906) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

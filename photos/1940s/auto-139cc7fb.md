@@ -37,11 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-09T12:03:34'
   raw_license: Public domain
   credit: Ministry of Information Photo Division Photographer
-  description: Welfare Facilities at a Royal Ordnance Factory, Britain, 1943 D15544 | Welfare Facilities at a Royal
-    Ordnance Factory, Britain, 1943 A view of women war workers seated at tables as they eat their lunch, smoke
-    and listen to music being performed in the canteen of the Royal Ordnance Factory in which they work. Some women
-    are gathered around the sides of the room, as all the seats are taken. | http://media.iwm.org.uk/iwm/mediaLib//43/media-43239/large.jpg
-    This photograph D 15544 comes from the collections of the Imperial War Museums . | 1943 date QS:P571,+1943-00-00T00:00:00Z/9
+  description: Welfare Facilities at a Royal Ordnance Factory, Britain, 1943 D15544 | Welfare Facilities at a Royal Ordnance
+    Factory, Britain, 1943 A view of women war workers seated at tables as they eat their lunch, smoke and listen to music
+    being performed in the canteen of the Royal Ordnance Factory in which they work. Some women are gathered around the sides
+    of the room, as all the seats are taken. | http://media.iwm.org.uk/iwm/mediaLib//43/media-43239/large.jpg This photograph
+    D 15544 comes from the collections of the Imperial War Museums . | 1943 date QS:P571,+1943-00-00T00:00:00Z/9
   date_original: '1943'
   source_ref: File:Welfare Facilities at a Royal Ordnance Factory, Britain, 1943 D15544.jpg
   file_or_record: File:Welfare Facilities at a Royal Ordnance Factory, Britain, 1943 D15544.jpg
@@ -72,8 +72,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 4bcce31c98a59a742e5ad3c07e1605483bd5eefc5770cc7164067c43ff6e1b6e
 image_processing: long-edge-1600-q82
-note: '一张 1943 年的英国战时纪实照片：皇家兵工厂的食堂里，女战时工人们围桌午餐、吸烟、听音乐；座位已经坐满，有些人只能站在房间四周。记录出自情报部摄影处（Ministry of Information Photo
-  Division），影像属帝国战争博物馆馆藏（编号 D 15544），经维基共享资源开放，公有领域。
+note: '一张 1943 年的英国战时纪实照片：皇家兵工厂的食堂里，女战时工人们围桌午餐、吸烟、听音乐；座位已经坐满，有些人只能站在房间四周。记录出自情报部摄影处（Ministry of Information Photo Division），影像属帝国战争博物馆馆藏（编号
+  D 15544），经维基共享资源开放，公有领域。
 
 
   战时英国把「福利设施」当成军工生产的一环：兵工厂不仅管吃饭，还管消遣——食堂里的音乐与休息，被官方视为维持士气的正经事。这张照片正是情报部宣传摄影的典型题材：女工们不在生产线上，而是在午餐时间里，被拍摄成「后方生活正常运转」的证据。生产与休息同框，是战时影像最常见的语法；这类照片后来也常被报刊用作「后方安定」的插图。
@@ -82,6 +82,15 @@ note: '一张 1943 年的英国战时纪实照片：皇家兵工厂的食堂里�
   看这张照片先找声音的来源：音乐从哪里来、围站的人望向哪里——一顿午饭里的秩序，就是战时生产线的另一面。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Welfare Facilities at a Royal Ordnance》，作者或署名为Ministry of Information Photo Division，年代著录为1943。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Welfare Facilities at a Royal Ordnance (Ministry of Information Photo Division, c. 1943) is a photographic
+  print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1943，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Welfare Facilities at a Royal Ordnance (Ministry of Information Photo Division, 1943)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Welfare Facilities at a Royal Ordnance](https://photo20c.chenhua.net/photos/1940s/auto-139cc7fb-4bcce31c.jpg)
@@ -91,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 战时英国把「福利设施」当成军工生产的一环：兵工厂不仅管吃饭，还管消遣——食堂里的音乐与休息，被官方视为维持士气的正经事。这张照片正是情报部宣传摄影的典型题材：女工们不在生产线上，而是在午餐时间里，被拍摄成「后方生活正常运转」的证据。生产与休息同框，是战时影像最常见的语法；这类照片后来也常被报刊用作「后方安定」的插图。
 
 看这张照片先找声音的来源：音乐从哪里来、围站的人望向哪里——一顿午饭里的秩序，就是战时生产线的另一面。
+
+## English
+
+Welfare Facilities at a Royal Ordnance (Ministry of Information Photo Division, c. 1943) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Welfare Facilities at a Royal Ordnance (Ministry of Information Photo Division, 1943) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

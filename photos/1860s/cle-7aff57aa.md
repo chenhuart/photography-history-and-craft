@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 08e79ea124d96be74c3238053d73ede644a2dbb852296d54bcc9c5bfcd063b8f
 image_processing: long-edge-1600-q82
-note: '一帧摄于 1863 至 1870 年间的阿格拉照片：《阿格拉。从庭院一角望泰姬陵》（View of the Taj from a Corner in the Quadrangle）。记录署名塞缪尔·伯恩（Samuel
-  Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.41，以 CC0 开放。
+note: '一帧摄于 1863 至 1870 年间的阿格拉照片：《阿格拉。从庭院一角望泰姬陵》（View of the Taj from a Corner in the Quadrangle）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号
+  2024.5.41，以 CC0 开放。
 
 
   源站未另附画面著录；从题名可知画面不是泰姬陵的正面全景，而是从陵墓庭院一角的侧望：建筑的一角、庭院的地面与围墙构成局部构图。伯恩的阿格拉系列多次重访泰姬陵，从不同角度与距离拍摄——这张属于「庭院内」的少见视角。就年代推断，多为蛋白印相。
@@ -77,6 +77,14 @@ note: '一帧摄于 1863 至 1870 年间的阿格拉照片：《阿格拉。从�
   看这张照片先找画面边缘的墙体与地面：那是庭院的边界，提示观看的位置；再看穹顶在局部构图里的体量——少了全景的衬托，建筑反而显得更近。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Agra. View of the Taj from a Corner in the Quadrangle》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Agra. View of the Taj from a Corner in the Quadrangle (Samuel Bourne, c. 1863) is a photographic print work
+  from South Asia, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Agra. View of the Taj from a Corner in the Quadrangle (Samuel Bourne, 1863) serves
+  as a photographic print example of landscape imagery and a point of comparison with related works from the same region and
+  across regions.
 ---
 
 ![Agra. View of the Taj from a Corner in the Quadrangle](https://photo19c.chenhua.net/photos/1860s/cle-7aff57aa-08e79ea1.jpg)
@@ -88,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代泰姬陵已是欧洲旅行者必到之地，伯恩的影集让它进入大众相册；但多数照片取正面全景，庭院内的角度反而少见。CC0 许可下，这张照片可自由使用。
 
 看这张照片先找画面边缘的墙体与地面：那是庭院的边界，提示观看的位置；再看穹顶在局部构图里的体量——少了全景的衬托，建筑反而显得更近。
+
+## English
+
+Agra. View of the Taj from a Corner in the Quadrangle (Samuel Bourne, c. 1863) is a photographic print work from South Asia, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the South Asia sequence, Agra. View of the Taj from a Corner in the Quadrangle (Samuel Bourne, 1863) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

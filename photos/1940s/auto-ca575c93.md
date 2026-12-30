@@ -71,13 +71,19 @@ image_processing: long-edge-1600-q82
 note: '一张 1941 年的纪实照片：美国的「印第安牛仔」（Indian cowboys）放牧牛群。记录作者不详（源站未著录），影像属美国国家档案馆（NARA）藏品，经维基共享资源开放，公有领域。
 
 
-  1941 年的美国正处战时动员前夜，西部牧区的牛仔传统仍在延续；「印第安牛仔」的称谓指向美洲原住民背景的牧场工人——在纳瓦霍等保留地与西部 ranch，原住民长期承担牧牛与马术工作，牛仔文化本就是多族群共同塑造的。这批照片出自
-  NARA 的纪实摄影档案，记录的是美国西部的牧业日常，牛仔传统与原住民劳动交织——战时档案里不只有战场，也有牧场。
+  1941 年的美国正处战时动员前夜，西部牧区的牛仔传统仍在延续；「印第安牛仔」的称谓指向美洲原住民背景的牧场工人——在纳瓦霍等保留地与西部 ranch，原住民长期承担牧牛与马术工作，牛仔文化本就是多族群共同塑造的。这批照片出自 NARA 的纪实摄影档案，记录的是美国西部的牧业日常，牛仔传统与原住民劳动交织——战时档案里不只有战场，也有牧场。
 
 
   看这张照片先看放牧场面：骑手、牛群与开阔地——一组 1941 年的牛仔影像，记录的是西部生活方式的延续——马背上的日常，也是战时大后方的一页——1941 年的美国，西部的牧歌还没被战争打断。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Indian cowboys working cattle - NARA -》，作者或署名为作者不详（源站未著录），年代著录为1941。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1941 by the attributed maker, Indian cowboys working cattle - NARA - belongs to the visual
+  tradition of South Asia and is rendered in photographic print. It can be read as a selected themes image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1941，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Indian cowboys working cattle - NARA - (the attributed maker, 1941) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Indian cowboys working cattle - NARA -](https://photo20c.chenhua.net/photos/1940s/auto-ca575c93-3f817e6d.jpg)
@@ -87,3 +93,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1941 年的美国正处战时动员前夜，西部牧区的牛仔传统仍在延续；「印第安牛仔」的称谓指向美洲原住民背景的牧场工人——在纳瓦霍等保留地与西部 ranch，原住民长期承担牧牛与马术工作，牛仔文化本就是多族群共同塑造的。这批照片出自 NARA 的纪实摄影档案，记录的是美国西部的牧业日常，牛仔传统与原住民劳动交织——战时档案里不只有战场，也有牧场。
 
 看这张照片先看放牧场面：骑手、牛群与开阔地——一组 1941 年的牛仔影像，记录的是西部生活方式的延续——马背上的日常，也是战时大后方的一页——1941 年的美国，西部的牧歌还没被战争打断。
+
+## English
+
+Created around 1941 by the attributed maker, Indian cowboys working cattle - NARA - belongs to the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the South Asia sequence, Indian cowboys working cattle - NARA - (the attributed maker, 1941) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

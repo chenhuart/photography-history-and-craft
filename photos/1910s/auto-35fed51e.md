@@ -39,12 +39,11 @@ license_snapshot:
   fetched_at: '2026-11-09T11:44:28'
   raw_license: Public domain
   credit: Unknown
-  description: Glenn Curtiss with his biplane at Dominguez Field 1912 CHS-11691 | Photograph of aviation pioneer
-    Glenn Curtiss at the wheel of an airplane at Dominguez Field, ca.1912. Curtiss is seated at center and has both
-    hands on a metal control wheel at right. He is wearing a pinstriped suit and tie with a dark hat and has a thick
-    dark mustache. The canvas-covered wings of the airplane are visible at the top and bottom of the image, and
-    the small engine is mounted behind Curtiss's head at left. | https://digitallibrary.usc.edu/CS.aspx?VP3=CMS3&VF=Home
-    | 1912
+  description: Glenn Curtiss with his biplane at Dominguez Field 1912 CHS-11691 | Photograph of aviation pioneer Glenn Curtiss
+    at the wheel of an airplane at Dominguez Field, ca.1912. Curtiss is seated at center and has both hands on a metal control
+    wheel at right. He is wearing a pinstriped suit and tie with a dark hat and has a thick dark mustache. The canvas-covered
+    wings of the airplane are visible at the top and bottom of the image, and the small engine is mounted behind Curtiss's
+    head at left. | https://digitallibrary.usc.edu/CS.aspx?VP3=CMS3&VF=Home | 1912
   date_original: '1912'
   source_ref: File:Glenn Curtiss with his biplane at Dominguez Field 1912 CHS-11691.jpg
   file_or_record: File:Glenn Curtiss with his biplane at Dominguez Field 1912 CHS-11691.jpg
@@ -79,8 +78,22 @@ note: 一张约 1912 年拍摄的纪实照片：航空先驱格伦·柯蒂斯坐
   年前后他与莱特兄弟的专利纠纷也正在进行。这类照片属于当时人物与机械并置的档案摄影，多为银盐印相。看这张照片先找人物与机器的位置关系——人与操纵轮的姿态暗示着驾驶的操作方式；再看柯蒂斯的服装，那是把飞行员当作「绅士运动员」来呈现的时代眼光。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Glenn Curtiss with his biplane at Dominguez Field 1912 CHS-11691》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Glenn Curtiss with his biplane at Dominguez Field 1912 CHS-11691 by the attributed maker (c. 1912) is a photographic
+  print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme:
+  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Glenn Curtiss with his biplane at Dominguez Field 1912 CHS-11691 (the
+  attributed maker, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 ![Glenn Curtiss with his biplane at Domi](https://photo20c.chenhua.net/photos/1910s/auto-35fed51e-34dc7a1f.jpg)
 
 一张约 1912 年拍摄的纪实照片：航空先驱格伦·柯蒂斯坐在多米格斯飞行场的一架飞机驾驶位上，双手握着右侧的金属操纵轮，身穿细条纹西装、系领带、戴深色帽子，留着浓密的深色髭。作者不详，来源为南加州历史学会收藏，经维基共享资源开放，公有领域。蒙布机翼在画面上方可见。柯蒂斯是美国航空史上的关键人物：他从摩托车发动机起家，把马力引入早期飞机，其公司后来成为美国航空工业的重要力量；1912 年前后他与莱特兄弟的专利纠纷也正在进行。这类照片属于当时人物与机械并置的档案摄影，多为银盐印相。看这张照片先找人物与机器的位置关系——人与操纵轮的姿态暗示着驾驶的操作方式；再看柯蒂斯的服装，那是把飞行员当作「绅士运动员」来呈现的时代眼光。
+
+## English
+
+Glenn Curtiss with his biplane at Dominguez Field 1912 CHS-11691 by the attributed maker (c. 1912) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Glenn Curtiss with his biplane at Dominguez Field 1912 CHS-11691 (the attributed maker, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -68,8 +68,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: b25aac46834387b0ed7c6703d9270f06bccf624c617d52ee014063c84452870e
 image_processing: long-edge-1600-q82
-note: '一张 1900 年代的影像记录：题为「Mauresque」（穆斯林女子/摩尔风情）的照片，记录署名 P. Cousin et Cie，来源维基共享资源，公有领域；源站著录只有一句：P. Cousin et Cie
-  明信片，附 Delcampe 链接。
+note: '一张 1900 年代的影像记录：题为「Mauresque」（穆斯林女子/摩尔风情）的照片，记录署名 P. Cousin et Cie，来源维基共享资源，公有领域；源站著录只有一句：P. Cousin et Cie 明信片，附 Delcampe
+  链接。
 
 
   P. Cousin et Cie 是世纪之交的法国出版机构，发行北非与近东题材的明信片与照片；「Mauresque」是当时法国对马格里布地区穆斯林女性形象的常见标题，这类影像多出现在殖民语境下的出版物中。看这张照片先注意标题的视角：「Mauresque」是外来者的命名——画面记录的人物与服饰，经过出版者的分类与编排。源站著录信息极少，正文按标题与署名展开，不虚构画面细节。
@@ -81,6 +81,14 @@ note: '一张 1900 年代的影像记录：题为「Mauresque」（穆斯林女�
   看这张照片先找服饰与人物：头巾、长袍与饰品是画面信息的主体；再想出版者的分类逻辑——为什么是「Mauresque」，而不是别的标题。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《P. Cousin et Cie - Mauresque》，作者或署名为P. Cousin et Cie，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'P. Cousin et Cie - Mauresque by P. Cousin et Cie (c. 1900) is a photographic print work in the regional visual
+  tradition tradition of West Asia and North Africa. The image opens a selected themes theme: consider how the main subject
+  is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the West Asia and North Africa sequence, P. Cousin et Cie - Mauresque (P. Cousin et Cie, 1900) serves as a
+  photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![P. Cousin et Cie - Mauresque](https://photo20c.chenhua.net/photos/1900s/auto-ebfed0a9-b25aac46.jpg)
@@ -92,3 +100,9 @@ P. Cousin et Cie 是世纪之交的法国出版机构，发行北非与近东题
 1900 年前后的北非处于法国与西班牙的殖民扩张中；这类明信片的流通是殖民视觉文化的一部分。这张照片公有领域开放，观看时需要意识到出版视角的存在。
 
 看这张照片先找服饰与人物：头巾、长袍与饰品是画面信息的主体；再想出版者的分类逻辑——为什么是「Mauresque」，而不是别的标题。
+
+## English
+
+P. Cousin et Cie - Mauresque by P. Cousin et Cie (c. 1900) is a photographic print work in the regional visual tradition tradition of West Asia and North Africa. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the West Asia and North Africa sequence, P. Cousin et Cie - Mauresque (P. Cousin et Cie, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

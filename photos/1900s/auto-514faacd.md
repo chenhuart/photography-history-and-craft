@@ -37,9 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T12:33:28'
   raw_license: CC0
   credit: Rudolf Eickemeyer, Jr.
-  description: '[Ships Dockside in a Harbor] | Photograph; Photographs | This file was donated to Wikimedia Commons
-    as part of a project by the Metropolitan Museum of Art . See the Image and Data Resources Open Access Policy
-    | circa 1900 date QS:P571,+1900-00-00T00:00:00Z/9,P1480,Q5727902'
+  description: '[Ships Dockside in a Harbor] | Photograph; Photographs | This file was donated to Wikimedia Commons as part
+    of a project by the Metropolitan Museum of Art . See the Image and Data Resources Open Access Policy | circa 1900 date
+    QS:P571,+1900-00-00T00:00:00Z/9,P1480,Q5727902'
   date_original: '1900'
   source_ref: File:-Ships Dockside in a Harbor- MET DP114600.jpg
   file_or_record: File:-Ships Dockside in a Harbor- MET DP114600.jpg
@@ -80,6 +80,14 @@ note: '一张约 1900 年的黑白纪实照片：港口边停靠的船只，记�
   看这张照片先找影调的层次：画意摄影不追求清晰度，追求的是空气感——船与桅杆在雾气里的明度递进，就是它的语言。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《-Ships Dockside in a Harbor- MET DP114》，作者或署名为Rudolf Eickemeyer, Jr，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1900 by Rudolf Eickemeyer, Jr, -Ships Dockside in a Harbor- MET DP114 belongs to the visual
+  tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within
+  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, -Ships Dockside in a Harbor- MET DP114 (Rudolf Eickemeyer, Jr, 1900)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![-Ships Dockside in a Harbor- MET DP114](https://photo20c.chenhua.net/photos/1900s/auto-514faacd-cc1c4ee7.jpg)
@@ -89,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 艾克迈耶是美国摄影分离派（Photo-Secession）圈子的重要人物，与斯蒂格利茨（Alfred Stieglitz）同代——世纪之交的美国画意摄影（Pictorialism）主张摄影是艺术，构图、影调与主题经营同绘画看齐，照片常以柔焦与丰富的灰阶取代清晰度。港口与船只是画意摄影常见的题材：工业景观被处理成线条与光影的结构，桅杆与缆绳成为抽象的骨架。这张照片经大都会艺术博物馆开放，CC0 意味着可自由使用。
 
 看这张照片先找影调的层次：画意摄影不追求清晰度，追求的是空气感——船与桅杆在雾气里的明度递进，就是它的语言。
+
+## English
+
+Created around 1900 by Rudolf Eickemeyer, Jr, -Ships Dockside in a Harbor- MET DP114 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, -Ships Dockside in a Harbor- MET DP114 (Rudolf Eickemeyer, Jr, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

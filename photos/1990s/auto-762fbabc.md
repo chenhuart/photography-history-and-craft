@@ -39,12 +39,11 @@ license_snapshot:
   fetched_at: '2026-11-09T09:36:14'
   raw_license: Public domain
   credit: John Caldwell, Institute for Space and Terrestrial Science, and York University; and NASA/ESA
-  description: NASA Hubble Space Telescope Photographs Jupiter Aurora (1992-13-62) | The image at top right shows
-    Jovian aurora observed on February 8, 1992, by the European Space Agency's Faint Object Camera (FOC) aboard
-    NASA's Hubble Space Telescope (HST). This is the first direct image of the aurora taken in ultraviolet light
-    (1600 Angstroms) and the best auroral images ever. An earlier image of Jupiter's full disk (lower left), obtained
-    by HST's Wide Field/Planetary Camera, shows the location of the northern aurora (box) with respect to the rest
-    of the planet. | NASA Hubble Space Telescope Photographs Ju
+  description: NASA Hubble Space Telescope Photographs Jupiter Aurora (1992-13-62) | The image at top right shows Jovian aurora
+    observed on February 8, 1992, by the European Space Agency's Faint Object Camera (FOC) aboard NASA's Hubble Space Telescope
+    (HST). This is the first direct image of the aurora taken in ultraviolet light (1600 Angstroms) and the best auroral images
+    ever. An earlier image of Jupiter's full disk (lower left), obtained by HST's Wide Field/Planetary Camera, shows the location
+    of the northern aurora (box) with respect to the rest of the planet. | NASA Hubble Space Telescope Photographs Ju
   date_original: '1992'
   source_ref: File:NASA Hubble Space Telescope Photographs Jupiter Aurora (1992-13-62).jpg
   file_or_record: File:NASA Hubble Space Telescope Photographs Jupiter Aurora (1992-13-62).jpg
@@ -75,8 +74,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: be75700ae418d90a778dc21a7923493b67d4c970bace0f868d4db4a7bcc6c074
 image_processing: long-edge-1600-q82
-note: '一帧 1992 年的航天影像：哈勃空间望远镜拍摄的木星极光，源站著录写明这是欧洲空间局暗弱天体相机（FOC）在 1992 年 2 月 8 日于哈勃上获得的观测，是首张紫外波段（1600 埃）直接拍摄的极光影像，编号
-  1992-13-62，NASA 作品，公有领域。记录署名 John Caldwell 等与 NASA/ESA。
+note: '一帧 1992 年的航天影像：哈勃空间望远镜拍摄的木星极光，源站著录写明这是欧洲空间局暗弱天体相机（FOC）在 1992 年 2 月 8 日于哈勃上获得的观测，是首张紫外波段（1600 埃）直接拍摄的极光影像，编号 1992-13-62，NASA
+  作品，公有领域。记录署名 John Caldwell 等与 NASA/ESA。
 
   木星极光是太阳风与木星强磁场相互作用的结果，比地球极光强得多；紫外波段人眼看不见，相机与滤光片替人「看见」了它。这帧影像属于哈勃早期科学输出的代表：望远镜刚入轨不久，就开始拍地球人从未见过的东西。
 
@@ -85,6 +84,15 @@ note: '一帧 1992 年的航天影像：哈勃空间望远镜拍摄的木星极�
   补充：画面中极光呈环状结构，色调偏紫，亮度分布不均；帧编号 1992-13-62，出自 NASA 档案，摄于 1992 年 2 月 8 日，为紫外波段影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《NASA Hubble Space Telescope Photographs Jupiter Aurora (1992-13-62)》，作者或署名为NASA，年代著录为1992。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1992 by NASA, NASA Hubble Space Telescope Photographs Jupiter Aurora (1992-13-62) belongs
+  to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes
+  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
+  and rights.'
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1992，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, NASA Hubble Space Telescope Photographs Jupiter Aurora (1992-13-62) (NASA,
+  1992) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![NASA Hubble Space Telescope Photograph](https://photo20c.chenhua.net/photos/1990s/auto-762fbabc-be75700a.jpg)
@@ -95,3 +103,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧影像先找极光的环状结构：看不见的波段被翻成图像——摄影在这里是翻译，不是复制。
 补充：画面中极光呈环状结构，色调偏紫，亮度分布不均；帧编号 1992-13-62，出自 NASA 档案，摄于 1992 年 2 月 8 日，为紫外波段影像。
+
+## English
+
+Created around 1992 by NASA, NASA Hubble Space Telescope Photographs Jupiter Aurora (1992-13-62) belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, NASA Hubble Space Telescope Photographs Jupiter Aurora (1992-13-62) (NASA, 1992) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

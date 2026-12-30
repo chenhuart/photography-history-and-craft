@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-11T22:42:16'
   raw_license: Public domain
   credit: No machine-readable source provided. Own work assumed (based on copyright claims).
-  description: The same image as seen through the negative film, the real negative image once the orange mask removed,
-    and as a positive colour image.
+  description: The same image as seen through the negative film, the real negative image once the orange mask removed, and
+    as a positive colour image.
   date_original: 8 January 2006 (original upload date)
   source_ref: File:Negative Positive-Picture.jpg
   file_or_record: File:Negative Positive-Picture.jpg
@@ -67,6 +67,15 @@ note: '一张 2006 年 1 月 8 日由 Lozère（推定）拍摄的负片与正�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 270961d73df918e63415a7dc5e85123506bb30cbbc0ccddb489d2a77629299b2
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《负片与正片对照》，作者或署名为No machine-readable author provided. Loz，年代著录为8 January 2006 (original
+  upload date)。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 2006 and attributed to No machine-readable author provided. Lozère assume, Negative Positive-Picture.jpg
+  uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part
+  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为8 January 2006 (original upload date)，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Negative Positive-Picture.jpg (No machine-readable author provided. Loz,
+  2006) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 
@@ -75,3 +84,9 @@ image_sha256: 270961d73df918e63415a7dc5e85123506bb30cbbc0ccddb489d2a77629299b2
 一张 2006 年 1 月 8 日由 Lozère（推定）拍摄的负片与正片对照照片：记录来自英文维基百科，来源维基共享资源，公有领域。画面呈现彩色负片与正片的并排对照——扫描的输出端就是对照表的右边：左边是负像（橙色片基包裹的彩色负片），右边是反转后的正像；黑白场定了，右边才成立——负片的橙色是片基颜色不是影像颜色，扫描反转后才会还原真色。底片扫描练习：彩色负片的橙色系片基包裹银影，扫描的第一课是把负像读回正像；负片与正片对照让你理解扫描的反转逻辑——橙色片基是彩色负片的身份证。
 
 负片先认橙色片基：彩色负片的橙色是片基颜色不是影像颜色，扫描反转后才会还原真色——负像读正像是扫描的第一课；再看正片的色彩还原——反转后颜色是否准确。
+
+## English
+
+Dated around 2006 and attributed to No machine-readable author provided. Lozère assume, Negative Positive-Picture.jpg uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Negative Positive-Picture.jpg (No machine-readable author provided. Loz, 2006) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

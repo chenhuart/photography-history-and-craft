@@ -77,6 +77,13 @@ note: '一帧约 1860 年代的中国照片：广州十三行的商业街景（C
   看这张照片先找街面上的招牌与幌子：文字与图案是识别商铺的第一手资料；再看行人的衣着与姿态——那是口岸城市的日常节奏，比任何文字记录都直接。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Commercial Street, Canton (recto)》，作者或署名为Lai Fong，年代著录为c. 1860s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Commercial Street, Canton (recto) by Lai Fong (c. 1860) is a photographic print work in the regional visual
+  tradition tradition of China. The image opens a selected themes theme: consider how the main subject is framed, how space
+  and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为c. 1860s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the China sequence, Commercial Street, Canton (recto) (Lai Fong, 1860) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Commercial Street, Canton (recto)](https://photo19c.chenhua.net/photos/1860s/cle-62a7a7c2-81e2ee24.jpg)
@@ -88,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代的广州是唯一合法的通商口岸，行商区是中外贸易的枢纽；摄影在这里既是新生意，也是最早的「影像外交」——外商带走中国的照片，本地摄影师则面向中外两个市场。CC0 意味着这张照片可自由使用。
 
 看这张照片先找街面上的招牌与幌子：文字与图案是识别商铺的第一手资料；再看行人的衣着与姿态——那是口岸城市的日常节奏，比任何文字记录都直接。
+
+## English
+
+Commercial Street, Canton (recto) by Lai Fong (c. 1860) is a photographic print work in the regional visual tradition tradition of China. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the China sequence, Commercial Street, Canton (recto) (Lai Fong, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

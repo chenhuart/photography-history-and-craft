@@ -74,6 +74,14 @@ note: '一张 1870 年代的照片：「未题名：家庭合影（工作室）�
   看这张合影先排座次：谁坐中间、谁立两侧——工作室合影的位置就是家庭秩序的图；再看背景幕与道具，那是摄影师用来营造「庄重」的语法，人物反而成了布景里的定点。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Untitled (studio portrait of a family)》，作者或署名为Emil Tiedemann，年代著录为1870s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Untitled (studio portrait of a family) (Emil Tiedemann, c. 1870) is a photographic print work from transregional
+  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1870s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Untitled (studio portrait of a family) (Emil Tiedemann, 1870) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Untitled (studio portrait of a family)](https://photo19c.chenhua.net/photos/1870s/cle-7acebf16-7b1a5402.jpg)
@@ -83,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Emil Tiedemann 是在华活动的德裔摄影师，十九世纪中后期在广州、汕头一带经营摄影，作品多供外销相册——他的家庭合影属于工作室肖像的品类：布景、背景幕与摆好的座位把一家人收进一帧，服饰的西装与中式衣饰并置时，照片还额外记录了跨文化的日常。工作室肖像是那个年代的家庭仪式：照片代替画像，成为「留下长相」的主要方式。当时的照片多为蛋白印相：银褐色调里，衣料的织纹与首饰的亮点靠影调分层。
 
 看这张合影先排座次：谁坐中间、谁立两侧——工作室合影的位置就是家庭秩序的图；再看背景幕与道具，那是摄影师用来营造「庄重」的语法，人物反而成了布景里的定点。
+
+## English
+
+Untitled (studio portrait of a family) (Emil Tiedemann, c. 1870) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Untitled (studio portrait of a family) (Emil Tiedemann, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

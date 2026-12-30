@@ -39,8 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T09:36:50'
   raw_license: Public domain
   credit: Bain News Service, publisher
-  description: 'Count Zeppelin at grave of airship victims LCCN2014694756 | Title: Count Zeppelin at grave of airship
-    victims Abstract/medium: 1 negative : glass ; 5 x 7 in. or smaller. | Library of Congress Catalog: https://lccn.loc.gov/2014694756
+  description: 'Count Zeppelin at grave of airship victims LCCN2014694756 | Title: Count Zeppelin at grave of airship victims
+    Abstract/medium: 1 negative : glass ; 5 x 7 in. or smaller. | Library of Congress Catalog: https://lccn.loc.gov/2014694756
     Image download: https://cdn.loc.gov/service/pnp/ggbain/14700/14783v.jpg Original url: https://www.loc.gov/pictures/item/2014694756/
     | 1910'
   date_original: '1910'
@@ -77,8 +77,22 @@ note: 一张约 1910 年拍摄的纪实照片：齐伯林伯爵在飞艇遇难�
   20 世纪初主要的新闻图片社之一，为各国报纸供应新闻照片。齐伯林伯爵是德国飞艇事业的创办人，早期飞艇事故曾造成人员伤亡，这类纪念性影像记录了公众对航空安全的关注。1910 年代正是飞艇被视为「未来交通」的年代，事故随之成为新闻焦点：早期硬式飞艇在试验与客运初期多次出事，公众对这项新交通工具的安全性既好奇又担忧，纪念性影像因此成为新闻图片社的固定题材。看这张照片先找墓碑与人群的布局，再看齐伯林的位置与姿态——新闻照片的价值在于记录人物与事件的现场关系，这张正是飞艇时代公众情绪的档案。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Count Zeppelin at grave of airship victims》，作者或署名为Bain News Service, publisher，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1910 and attributed to Bain News Service, publisher, Count Zeppelin at grave of airship victims
+  uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part
+  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Count Zeppelin at grave of airship victims (Bain News Service, publisher,
+  1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Count Zeppelin at grave of airship vic](https://photo20c.chenhua.net/photos/1910s/auto-09af8dda-ab6b3e59.jpg)
 
 一张约 1910 年拍摄的纪实照片：齐伯林伯爵在飞艇遇难者墓前的影像，玻璃干版底片，尺寸 5×7 英寸或更小，出版者为贝恩新闻社，来源为美国国会图书馆，编号 LCCN2014694756，经维基共享资源开放，公有领域。贝恩新闻社是 20 世纪初主要的新闻图片社之一，为各国报纸供应新闻照片。齐伯林伯爵是德国飞艇事业的创办人，早期飞艇事故曾造成人员伤亡，这类纪念性影像记录了公众对航空安全的关注。1910 年代正是飞艇被视为「未来交通」的年代，事故随之成为新闻焦点：早期硬式飞艇在试验与客运初期多次出事，公众对这项新交通工具的安全性既好奇又担忧，纪念性影像因此成为新闻图片社的固定题材。看这张照片先找墓碑与人群的布局，再看齐伯林的位置与姿态——新闻照片的价值在于记录人物与事件的现场关系，这张正是飞艇时代公众情绪的档案。
+
+## English
+
+Dated around 1910 and attributed to Bain News Service, publisher, Count Zeppelin at grave of airship victims uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Count Zeppelin at grave of airship victims (Bain News Service, publisher, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

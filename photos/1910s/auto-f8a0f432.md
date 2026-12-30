@@ -39,12 +39,11 @@ license_snapshot:
   fetched_at: '2026-11-09T10:14:41'
   raw_license: Public domain
   credit: Sven Gustaf Hellström
-  description: '062 glass plate photograph by Sven Gustaf Hellström | Familjen Pettersons sommarträdgård Villa Viking,
-    Linnégatan 141, Nya Bellevue, Malmö, den 28 maj 1917. Personerna är från vänster: Märta Bergvall (fästmö till
-    kamerans ägare Sven Gustaf Hellström), Gustaf Lindahl (fästman till Doris Petterson, som var dotter i familjen),
-    okänd man ovanför trappstegen samt Gösta Pettersson, senare Hedander, i bildens högerkant (bror till Doris).
-    -- Påskrift på papperskopia: "114. Annandag pingst 28 maj 1917." Fotografiet är en glasplåt i format 9 x 12
-    cm. | Håkan Skogsjö | 1917-05-28'
+  description: '062 glass plate photograph by Sven Gustaf Hellström | Familjen Pettersons sommarträdgård Villa Viking, Linnégatan
+    141, Nya Bellevue, Malmö, den 28 maj 1917. Personerna är från vänster: Märta Bergvall (fästmö till kamerans ägare Sven
+    Gustaf Hellström), Gustaf Lindahl (fästman till Doris Petterson, som var dotter i familjen), okänd man ovanför trappstegen
+    samt Gösta Pettersson, senare Hedander, i bildens högerkant (bror till Doris). -- Påskrift på papperskopia: "114. Annandag
+    pingst 28 maj 1917." Fotografiet är en glasplåt i format 9 x 12 cm. | Håkan Skogsjö | 1917-05-28'
   date_original: '1917'
   source_ref: File:062 glass plate photograph by Sven Gustaf Hellström.jpg
   file_or_record: File:062 glass plate photograph by Sven Gustaf Hellström.jpg
@@ -75,8 +74,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 3e4c40593356386e47c951c0addbf0bf83af91604cc72b51e2c1cd41ac72cf1e
 image_processing: long-edge-1600-q82
-note: '一张 1917 年 5 月 28 日的玻璃底片照片：瑞典马尔默 Villa Viking 花园中的聚会，人物包括 Märta Bergvall（摄影师 Hellström 的未婚妻）、Gustaf Lindahl（Doris
-  Pettersson 的未婚夫）、楼梯上方一位身份不明的男子与 Gösta Pettersson（后改名 Hedander）。记录署名 Sven Gustaf Hellström，9×12 厘米玻璃底片，经维基共享资源开放，公有领域。
+note: '一张 1917 年 5 月 28 日的玻璃底片照片：瑞典马尔默 Villa Viking 花园中的聚会，人物包括 Märta Bergvall（摄影师 Hellström 的未婚妻）、Gustaf Lindahl（Doris Pettersson
+  的未婚夫）、楼梯上方一位身份不明的男子与 Gösta Pettersson（后改名 Hedander）。记录署名 Sven Gustaf Hellström，9×12 厘米玻璃底片，经维基共享资源开放，公有领域。
 
 
   源站著录给出了画面左侧至右侧的完整人物清单，是这批家庭照中人物信息最完整的一帧——1917 年五旬节聚会，花园、楼梯与人物构成一幅北欧中产家庭社交的场景，玻璃底片的小幅面适合这种近距群像。档案著录让无名者重新有了名字，这是照片与文献互证的价值。
@@ -85,6 +84,15 @@ note: '一张 1917 年 5 月 28 日的玻璃底片照片：瑞典马尔默 Villa
   来源为维基共享资源，公有领域。看这张照片先按著录的人物顺序找位置：每个名字对应一个身体，照片的观看从这里开始最可靠——档案著录让无名者的聚会重新有了名字；注意楼梯上方身份不明男子的位置，那是著录留下的悬案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《062 glass plate photograph by Sven Gustaf Hellström》，作者或署名为Sven Gustaf Hellström，年代著录为1917。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1917 by Sven Gustaf Hellström, 062 glass plate photograph by Sven Gustaf Hellström belongs
+  to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes
+  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
+  and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1917，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, 062 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström,
+  1917) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![062 glass plate photograph by Sven Gus](https://photo20c.chenhua.net/photos/1910s/auto-f8a0f432-3e4c4059.jpg)
@@ -94,3 +102,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录给出了画面左侧至右侧的完整人物清单，是这批家庭照中人物信息最完整的一帧——1917 年五旬节聚会，花园、楼梯与人物构成一幅北欧中产家庭社交的场景，玻璃底片的小幅面适合这种近距群像。档案著录让无名者重新有了名字，这是照片与文献互证的价值。
 
 来源为维基共享资源，公有领域。看这张照片先按著录的人物顺序找位置：每个名字对应一个身体，照片的观看从这里开始最可靠——档案著录让无名者的聚会重新有了名字；注意楼梯上方身份不明男子的位置，那是著录留下的悬案。
+
+## English
+
+Created around 1917 by Sven Gustaf Hellström, 062 glass plate photograph by Sven Gustaf Hellström belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, 062 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström, 1917) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

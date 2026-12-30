@@ -64,8 +64,7 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: a5102ebd182ae6dc1d67f29f66ac8e3ee360503231de3705a2032ac21572b56d
 image_processing: long-edge-1600-q82
-note: '一张 1878–80 年间的蛋白印相照片：「Landi Kotal Pass」——兰迪卡塔爾山口。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号 2024.6.v，CC0
-  1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
+note: '一张 1878–80 年间的蛋白印相照片：「Landi Kotal Pass」——兰迪卡塔爾山口。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号 2024.6.v，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 
 
   这批照片多为 1878–80 年间英属印度军队在西北 frontier 的行军记录：兰迪卡塔爾是开伯尔山口南侧的要地与聚落，由平原进入山口的门户——同一处山口在 Burke 系列里反复出现，说明它是这条行军路线的记录锚点：隘路的收窄处、哨所与村落的分布，都值得从不同角度各拍一帧。这类重复取景本身就是测绘影像的工作方法。蛋白印相是当时照片复制的主流工艺，画面呈温润的银褐色调。Burke
@@ -75,6 +74,13 @@ note: '一张 1878–80 年间的蛋白印相照片：「Landi Kotal Pass」—�
   看这张照片先找隘口的几何：两山夹峙处道路如何收窄——山口影像的看点是「瓶颈」：宽度在这里决定通行；再看村落与哨所的分布，它们依路的走向排开，说明地图就是由这类画面积累的。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Landi Kotal Pass》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1878 by John Burke, Landi Kotal Pass belongs to the visual tradition of transregional contexts
+  and is rendered in albumen print. It can be read as a selected themes image within regional visual tradition: begin with
+  composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1878–80，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Landi Kotal Pass (John Burke, 1878) serves as a albumen print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Landi Kotal Pass](https://photo19c.chenhua.net/photos/1870s/cle-79ae753d-a5102ebd.jpg)
@@ -84,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这批照片多为 1878–80 年间英属印度军队在西北 frontier 的行军记录：兰迪卡塔爾是开伯尔山口南侧的要地与聚落，由平原进入山口的门户——同一处山口在 Burke 系列里反复出现，说明它是这条行军路线的记录锚点：隘路的收窄处、哨所与村落的分布，都值得从不同角度各拍一帧。这类重复取景本身就是测绘影像的工作方法。蛋白印相是当时照片复制的主流工艺，画面呈温润的银褐色调。Burke 的署名说明这批照片多与随军摄影团队相关，具体拍摄者身份以馆藏著录为准。
 
 看这张照片先找隘口的几何：两山夹峙处道路如何收窄——山口影像的看点是「瓶颈」：宽度在这里决定通行；再看村落与哨所的分布，它们依路的走向排开，说明地图就是由这类画面积累的。
+
+## English
+
+Created around 1878 by John Burke, Landi Kotal Pass belongs to the visual tradition of transregional contexts and is rendered in albumen print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Landi Kotal Pass (John Burke, 1878) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

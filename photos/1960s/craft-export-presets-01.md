@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-11T21:40:14'
   raw_license: CC BY 2.0
   credit: Self-photographed
-  description: Original photo by Greg Lloyd 1969, used with permission. Photo of the Hypertext Editing System (HES)
-    console in use at Brown University , circa October 1969. HES was developed by Prof Andries (Andy) v
+  description: Original photo by Greg Lloyd 1969, used with permission. Photo of the Hypertext Editing System (HES) console
+    in use at Brown University , circa October 1969. HES was developed by Prof Andries (Andy) v
   date_original: 1969-10
   source_ref: File:HypertextEditingSystemConsoleBrownUniv1969.jpg
   file_or_record: File:HypertextEditingSystemConsoleBrownUniv1969.jpg
@@ -67,6 +67,14 @@ note: '一张 1969 年 10 月布朗大学超文本编辑系统控制台的照片
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: f76ff5b31a7030734ab5293b053c7c3126cbc32e86a029512109242b250f0d26
+description_zh: 本页是一件收录于北美图像序列的彩色照片文献《超文本编辑系统控制台》，作者或署名为Gregory Lloyd，年代著录为1969-10。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1969 and attributed to Gregory Lloyd, HypertextEditingSystemConsoleBrownUniv1969.jpg uses photographic
+  print to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition,
+  comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为北美序列补充一件彩色照片样本，年代著录为1969-10，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, HypertextEditingSystemConsoleBrownUniv1969.jpg (Gregory Lloyd, 1969) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 
@@ -75,3 +83,9 @@ image_sha256: f76ff5b31a7030734ab5293b053c7c3126cbc32e86a029512109242b250f0d26
 一张 1969 年 10 月布朗大学超文本编辑系统控制台的照片：记录署名 Gregory Lloyd，来源维基共享资源，授权 CC BY 2.0。画面呈现早期超文本编辑系统的控制台——按键、指示灯与输入输出设备排成一行；早期编辑机器把参数与操作固化成流程：预设的概念比图形界面早了三十年——编辑者不拖动滑块，而是录入指令与参数，系统按既定流程执行；「预设」的本质是把人的经验写成机器的流程。预设与导出：把重复的调整存下来，下次一键调用；今天的导出预设同理，但预设是起点不是终点——每张光况不同，导出前仍要肉眼过一遍；固化的是流程，不能固化的是判断。
 
 这张照片先找控制面板：每个按键对应什么操作——固化流程的物证；再看输入输出区——1969 年的「人机交互」长什么样。超文本编辑系统的理念后来在万维网时代开花结果——「链接与节点」的思想比它落地的年代早了二十年。
+
+## English
+
+Dated around 1969 and attributed to Gregory Lloyd, HypertextEditingSystemConsoleBrownUniv1969.jpg uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the North America sequence, HypertextEditingSystemConsoleBrownUniv1969.jpg (Gregory Lloyd, 1969) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

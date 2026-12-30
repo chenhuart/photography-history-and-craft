@@ -38,14 +38,14 @@ classification: heuristic（按检索词与题名推断，可校正）
 license_snapshot:
   fetched_at: '2026-11-09T10:09:24'
   raw_license: Public domain
-  credit: Harrison for Fox Photos Limited [1] (collection later acquired by Hulton Archive, subsequently purchased
-    by Getty Images
-  description: 'Holland House library after an air raid | Original caption: "HOLLAND HOUSE BADLY BURNED. WS/57.
-    Holland House, Lord Ilchester''s historic 17th. Century house, has been damaged during the recent air raids
-    on London. An oil bomb started a fire on one of the towers and a ''Molotoff breadbasket'' and a shower of incendiaries
-    fell on the building. Firemen saved the east wing from complete destruction, but the rest of the house is a
-    shell. Holland House, just off Kensington High-street, was London''s great Whig salon in the 18th century and
-    the home of Charles James Fox, and also earlier, of Joseph Addi'
+  credit: Harrison for Fox Photos Limited [1] (collection later acquired by Hulton Archive, subsequently purchased by Getty
+    Images
+  description: 'Holland House library after an air raid | Original caption: "HOLLAND HOUSE BADLY BURNED. WS/57. Holland House,
+    Lord Ilchester''s historic 17th. Century house, has been damaged during the recent air raids on London. An oil bomb started
+    a fire on one of the towers and a ''Molotoff breadbasket'' and a shower of incendiaries fell on the building. Firemen
+    saved the east wing from complete destruction, but the rest of the house is a shell. Holland House, just off Kensington
+    High-street, was London''s great Whig salon in the 18th century and the home of Charles James Fox, and also earlier, of
+    Joseph Addi'
   date_original: '1940'
   source_ref: File:Holland House library after an air raid.jpg
   file_or_record: File:Holland House library after an air raid.jpg
@@ -87,6 +87,13 @@ note: '一张 1940 年的伦敦纪实照片：荷兰宫（Holland House）在空
   看这张照片先看火后的建筑：塔楼的残损、东翼与图书馆的保存状态——一座十七世纪宅邸的火灾现场，就是文化财产战争的现场记录。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Holland House library after an air raid》，作者或署名为作者不详（源站未著录），年代著录为1940。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Holland House library after an air raid (the attributed maker, c. 1940) is a photographic print work from
+  Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1940，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Holland House library after an air raid (the attributed maker, 1940) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Holland House library after an air rai](https://photo20c.chenhua.net/photos/1940s/auto-8c4b10dc-6610aa21.jpg)
@@ -96,3 +103,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 荷兰宫是肯辛顿的历史建筑，1900 年前后曾作为图书馆与文化场所使用；1940 年代的不列颠轰炸中，许多贵族宅邸与公共建筑被焚毁，这类损失既包括物质，也包括文化记忆。照片由商业图片社记录并流通，说明战时损毁报道已形成专业的新闻摄影产业。
 
 看这张照片先看火后的建筑：塔楼的残损、东翼与图书馆的保存状态——一座十七世纪宅邸的火灾现场，就是文化财产战争的现场记录。
+
+## English
+
+Holland House library after an air raid (the attributed maker, c. 1940) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Holland House library after an air raid (the attributed maker, 1940) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

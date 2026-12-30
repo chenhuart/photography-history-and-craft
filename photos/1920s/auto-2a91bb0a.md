@@ -37,9 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T11:45:26'
   raw_license: Public domain
   credit: 'FOTO:Fortepan — ID 16754 : Adományozó/Donor: Unknown. archive copy at the Wayback Machine'
-  description: 'Tableau, men, jesting, beach, bathing suit, summer Fortepan 16754 | Tags: tableau, men, jesting,
-    beach, bathing suit, summer | http://www.fortepan.hu/_photo/download/fortepan_25246.jpg archive copy at the
-    Wayback Machine | 1920'
+  description: 'Tableau, men, jesting, beach, bathing suit, summer Fortepan 16754 | Tags: tableau, men, jesting, beach, bathing
+    suit, summer | http://www.fortepan.hu/_photo/download/fortepan_25246.jpg archive copy at the Wayback Machine | 1920'
   date_original: '1920'
   source_ref: File:Tableau, men, jesting, beach, bathing suit, summer Fortepan 16754.jpg
   file_or_record: File:Tableau, men, jesting, beach, bathing suit, summer Fortepan 16754.jpg
@@ -81,6 +80,15 @@ note: '一张约 1920 年的照片：夏日海滩，几位男子穿泳装嬉闹�
   来源为维基共享资源，公有领域。看这张照片先注意泳装的形制：1920 年代的男式泳装仍以连体与短裤为主，照片里的服饰细节是判断年代与场合的直观线索——海滩在 1920 年已是新兴的大众休闲空间；注意人物互动的姿态，那是夏日嬉闹的自然记录。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Tableau, men, jesting, beach, bathing suit, summer Fortepan 16754》，作者或署名为作者不详（源站未著录），年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Tableau, men, jesting, beach, bathing suit, summer Fortepan 16754 (the attributed maker, c. 1920) is a photographic
+  print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes.
+  Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
+  and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Tableau, men, jesting, beach, bathing suit, summer Fortepan 16754 (the
+  attributed maker, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 ![Tableau, men, jesting, beach, bathing suit, summer Fortepan 16754](https://photo20c.chenhua.net/photos/1920s/auto-2a91bb0a-292dd05b.jpg)
@@ -90,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Fotopán 档案记录了匈牙利 20 世纪的社会生活影像；这张约 1920 年的海滩照片，记录了战后欧洲年轻人对夏日与身体的重新态度——泳装、嬉闹与户外阳光，构成爵士时代生活方式的一帧地方切片：战争结束后，身体重新回到阳光下的海滩。
 
 来源为维基共享资源，公有领域。看这张照片先注意泳装的形制：1920 年代的男式泳装仍以连体与短裤为主，照片里的服饰细节是判断年代与场合的直观线索——海滩在 1920 年已是新兴的大众休闲空间；注意人物互动的姿态，那是夏日嬉闹的自然记录。
+
+## English
+
+Tableau, men, jesting, beach, bathing suit, summer Fortepan 16754 (the attributed maker, c. 1920) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Tableau, men, jesting, beach, bathing suit, summer Fortepan 16754 (the attributed maker, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

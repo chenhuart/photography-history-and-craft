@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-11T21:40:14'
   raw_license: CC BY-SA 4.0
   credit: Own work
-  description: Большая янтарная рама с флорентийской мозаикой "Вкус". ООО "Царскосельская янтарная мастерская",
-    СПб, 2008. Повторение утраченной мозаики из Янтарной комнаты.
+  description: Большая янтарная рама с флорентийской мозаикой "Вкус". ООО "Царскосельская янтарная мастерская", СПб, 2008.
+    Повторение утраченной мозаики из Янтарной комнаты.
   date_original: '2012-06-20 12:13:29'
   source_ref: File:Amber frame with florentine mosaic Taste (modern reconstruction) 01.JPG
   file_or_record: File:Amber frame with florentine mosaic Taste (modern reconstruction) 01.JPG
@@ -70,6 +70,14 @@ note: '一张 2012 年 6 月 20 日拍摄的画框照片：大尺寸的琥珀嵌
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 5a5a22a8ec86c25f8ac03b0040f57674ee0c88075a7b4f20aa6b2327509f2706
+description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《琥珀嵌花画框》，作者或署名为Shakko，年代著录为2012-06-20 12:13:29。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 2012 and attributed to Shakko, Amber frame with florentine mosaic Taste (modern reconstruction)
+  01.JPG uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional
+  visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2012-06-20 12:13:29，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Amber frame with florentine mosaic Taste (modern reconstruction) 01.JPG (Shakko, 2012)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 
@@ -82,3 +90,9 @@ image_sha256: 5a5a22a8ec86c25f8ac03b0040f57674ee0c88075a7b4f20aa6b2327509f2706
 佛罗伦萨马赛克是用彩色石片拼出图案的古老工艺，以宝石般的石片镶嵌见长——这只琥珀色的大框以石片嵌花装饰，本身就是工艺的展示。
 
 看这只框先分清两层：石片嵌花的图案是一层，框与画的关系是另一层——先认工艺，再想框该不该抢戏。
+
+## English
+
+Dated around 2012 and attributed to Shakko, Amber frame with florentine mosaic Taste (modern reconstruction) 01.JPG uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, Amber frame with florentine mosaic Taste (modern reconstruction) 01.JPG (Shakko, 2012) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 13b6dbbe966e640b1486cad2250c11afaec047b0fd7fe7fb3f86398d9513ad76
 image_processing: long-edge-1600-q82
-note: '一帧约摄于 1860 年代初的巴黎建筑照片：巴黎圣母院（Notre Dame de Paris）。记录署名查尔斯·苏利耶（Charles Soulier，1840–1875，法国人）。现藏克利夫兰艺术博物馆，馆藏编号
-  1989.56，以 CC0 开放。
+note: '一帧约摄于 1860 年代初的巴黎建筑照片：巴黎圣母院（Notre Dame de Paris）。记录署名查尔斯·苏利耶（Charles Soulier，1840–1875，法国人）。现藏克利夫兰艺术博物馆，馆藏编号 1989.56，以
+  CC0 开放。
 
 
   源站未另附画面著录；从题名可知画面是巴黎圣母院的外观：西立面的双塔、玫瑰窗与飞扶壁构成哥特建筑的经典正面。1860 年代圣母院正经历维奥莱–勒–杜克主持的大修，照片记录的正是修复前后的立面状态。就年代推断，这张多为蛋白印相。
@@ -77,6 +77,13 @@ note: '一帧约摄于 1860 年代初的巴黎建筑照片：巴黎圣母院（N
   看这张照片先找西立面的三层结构：拱廊、玫瑰窗与成排雕像的横向分层；再看塔顶与尖塔——大修前后的差异，在照片里就是哥特复兴的实物证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Notre Dame de Paris》，作者或署名为Charles Soulier，年代著录为early 1860s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1860 and attributed to Charles Soulier, Notre Dame de Paris uses photographic print to address
+  selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition
+  and surface with related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为early 1860s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Notre Dame de Paris (Charles Soulier, 1860) serves as a photographic print example of
+  selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Notre Dame de Paris](https://photo19c.chenhua.net/photos/1860s/cle-a3bcd706-13b6dbbe.jpg)
@@ -88,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代的巴黎圣母院既是信仰中心也是民族象征；雨果的小说刚刚让它重获公众目光，摄影则把它的正面变成可复制的城市图标。CC0 意味着这张照片可自由下载与再利用。
 
 看这张照片先找西立面的三层结构：拱廊、玫瑰窗与成排雕像的横向分层；再看塔顶与尖塔——大修前后的差异，在照片里就是哥特复兴的实物证据。
+
+## English
+
+Dated around 1860 and attributed to Charles Soulier, Notre Dame de Paris uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, Notre Dame de Paris (Charles Soulier, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

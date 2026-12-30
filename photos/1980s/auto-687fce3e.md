@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-16T19:44:57'
   raw_license: Public domain
   credit: Kennedy Space Center Photo Archive
-  description: Kennedy Space Center , Florida - Space Shuttle Challenger launches from launchpad 39B at the start
-    of STS-51-L .
+  description: Kennedy Space Center , Florida - Space Shuttle Challenger launches from launchpad 39B at the start of STS-51-L
+    .
   date_original: Taken on 28 January 1986
   source_ref: File:STS-51-L.jpg
   file_or_record: File:STS-51-L.jpg
@@ -78,6 +78,13 @@ note: '一帧 1986 年 1 月 28 日的航天影像：「挑战者号」从肯尼
   补充：画面中发射塔与烟柱清晰，机身初离发射台，背景为晨空；帧出自 NASA 档案，摄于 1986 年 1 月 28 日发射后初期，是 STS-51-L 任务的第一帧影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《STS-51-L》，作者或署名为NASA，年代著录为1986-01-28。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1986 by NASA, STS-51-L belongs to the visual tradition of transregional contexts and is rendered
+  in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition,
+  light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1986-01-28，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, STS-51-L (NASA, 1986) serves as a photographic print example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![STS-51-L](https://photo20c.chenhua.net/photos/1980s/auto-687fce3e-c1f7254e.jpg)
@@ -88,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧影像先记住时间轴：从这帧到解体只有 73 秒——影像的意义，一半在画面里，一半在画面外。
 补充：画面中发射塔与烟柱清晰，机身初离发射台，背景为晨空；帧出自 NASA 档案，摄于 1986 年 1 月 28 日发射后初期，是 STS-51-L 任务的第一帧影像。
+
+## English
+
+Created around 1986 by NASA, STS-51-L belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, STS-51-L (NASA, 1986) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -37,12 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-09T10:01:45'
   raw_license: Public domain
   credit: John T. Daniels
-  description: Wright First Flight 1903Dec17 (full restore 115) | The first powered, controlled, sustained airplane
-    flight in history. Orville Wright, age 32, is at the controls of the machine, lying prone on the lower wing
-    with hips in the cradle which operated the wing-warping mechanism. His brother, Wilbur Wright, age 36, ran alongside
-    to help balance the machine, having just released his hold on the forward upright of the right wing. The starting
-    rail, the wing-rest, a coil box, and other items needed for flight preparation are visible behind the machine.
-    (Orville Wright preset the camera and had John T.
+  description: Wright First Flight 1903Dec17 (full restore 115) | The first powered, controlled, sustained airplane flight
+    in history. Orville Wright, age 32, is at the controls of the machine, lying prone on the lower wing with hips in the
+    cradle which operated the wing-warping mechanism. His brother, Wilbur Wright, age 36, ran alongside to help balance the
+    machine, having just released his hold on the forward upright of the right wing. The starting rail, the wing-rest, a coil
+    box, and other items needed for flight preparation are visible behind the machine. (Orville Wright preset the camera and
+    had John T.
   date_original: '1903'
   source_ref: File:Wright First Flight 1903Dec17 (full restore 115).jpg
   file_or_record: File:Wright First Flight 1903Dec17 (full restore 115).jpg
@@ -88,6 +88,14 @@ note: '一张 1903 年 12 月 17 日的纪实照片：历史上第一次有动�
   看这张照片先找两个人：一个在机上、一个在机旁——1903 年飞行的全部成员；再看机翼的扭曲形态：那是翅膀的替代物。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Wright First Flight 1903Dec17 (full restore 115)》，作者或署名为John T. Daniels，年代著录为1903。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1903 and attributed to John T. Daniels, Wright First Flight 1903Dec17 (full restore 115) uses
+  photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of
+  regional visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1903，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Wright First Flight 1903Dec17 (full restore 115) (John T. Daniels, 1903)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Wright First Flight 1903Dec17 (full restore 115)](https://photo20c.chenhua.net/photos/1900s/auto-e7ca592a-fc817f76.jpg)
@@ -99,3 +107,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这张照片经数字修复流传，公有领域开放；它是理解「飞行从几秒开始」的最直接证据。
 
 看这张照片先找两个人：一个在机上、一个在机旁——1903 年飞行的全部成员；再看机翼的扭曲形态：那是翅膀的替代物。
+
+## English
+
+Dated around 1903 and attributed to John T. Daniels, Wright First Flight 1903Dec17 (full restore 115) uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Wright First Flight 1903Dec17 (full restore 115) (John T. Daniels, 1903) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

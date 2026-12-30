@@ -75,6 +75,13 @@ note: '一张 1843–47 年的照片：源站题名「James Nasmyth (1808–1890
   看这张照片先找人物的手势与背景：1840 年代的人物像多为半身、素背景，像一张被光雕刻的「名片」——纳斯密斯的身份不在头衔里，而在镜头前那个安稳的坐姿里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《James Nasmyth (1808-1890)》，作者或署名为David Octavius Hill，年代著录为1843–1847。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'James Nasmyth (1808-1890) by David Octavius Hill (c. 1843) is a photographic print work in the regional visual
+  tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is
+  framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1843–1847，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, James Nasmyth (1808-1890) (David Octavius Hill, 1843) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![James Nasmyth (1808-1890)](https://photo19c.chenhua.net/photos/1840s/cle-4b56ce58-eb85f894.jpg)
@@ -84,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Hill 本是爱丁堡的历史画家，1843 年起与卡尔通·巴盖特合作，用达盖尔—希尔式火棉胶负片（湿版前身）为《苏格兰新教教会》四百余位签约牧师拍群像，被视为人物摄影的开端。纳斯密斯是蒸汽锤与工程界的知名人物，给他留影属于那个年代「以镜头记录知识界」的风气——工程师、作家、艺术家、牧师，同一批相机、同一间爱丁堡工作室。照片为纪实照片类别，Hill 早期作品多为达盖尔式银版或蜡纸印相，源站未注明此件工艺。
 
 看这张照片先找人物的手势与背景：1840 年代的人物像多为半身、素背景，像一张被光雕刻的「名片」——纳斯密斯的身份不在头衔里，而在镜头前那个安稳的坐姿里。
+
+## English
+
+James Nasmyth (1808-1890) by David Octavius Hill (c. 1843) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, James Nasmyth (1808-1890) (David Octavius Hill, 1843) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -68,8 +68,7 @@ note: '一帧约 1860 年的男性肖像照片。记录题名直白：Unknown Ma
   1996.356，以 CC0 开放。
 
 
-  源站未另附画面著录；从类别推断，这是一张棚内肖像：被摄者半身或胸像，背景素净，光线自侧面来，突出面部体积——所罗门一派的做法。就年代推断，多为蛋白印相（albumen print），卡纸装裱常见。人物身份不详，这正是「Unknown
-  Sitter」的含义。
+  源站未另附画面著录；从类别推断，这是一张棚内肖像：被摄者半身或胸像，背景素净，光线自侧面来，突出面部体积——所罗门一派的做法。就年代推断，多为蛋白印相（albumen print），卡纸装裱常见。人物身份不详，这正是「Unknown Sitter」的含义。
 
 
   1860 年代的巴黎，摄影肖像进入市民生活：沙龙化的用光让照片接近雕塑与油画的效果，所罗门的作品多次获奖。这类无名被摄者的存留提醒我们：肖像的价值不只在身份，也在光线与姿态里。CC0 意味着这张照片可自由下载与再利用。
@@ -78,6 +77,13 @@ note: '一帧约 1860 年的男性肖像照片。记录题名直白：Unknown Ma
   看这张肖像先找主光的位置与阴影的边界：面部哪一侧亮、哪一侧没入阴影——那正是摄影师雕塑感的来源；再看衣领与姿态的摆布，那是那个年代的体面。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Unknown Male Sitter》，作者或署名为Antoine-Samuel Adam-Salomon，年代著录为c. 1860。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Unknown Male Sitter (Antoine-Samuel Adam-Salomon, c. 1860) is a photographic print work from transregional
+  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1860，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Unknown Male Sitter (Antoine-Samuel Adam-Salomon, 1860) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Unknown Male Sitter](https://photo19c.chenhua.net/photos/1860s/cle-625e8efe-3f9047cf.jpg)
@@ -89,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代的巴黎，摄影肖像进入市民生活：沙龙化的用光让照片接近雕塑与油画的效果，所罗门的作品多次获奖。这类无名被摄者的存留提醒我们：肖像的价值不只在身份，也在光线与姿态里。CC0 意味着这张照片可自由下载与再利用。
 
 看这张肖像先找主光的位置与阴影的边界：面部哪一侧亮、哪一侧没入阴影——那正是摄影师雕塑感的来源；再看衣领与姿态的摆布，那是那个年代的体面。
+
+## English
+
+Unknown Male Sitter (Antoine-Samuel Adam-Salomon, c. 1860) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Unknown Male Sitter (Antoine-Samuel Adam-Salomon, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

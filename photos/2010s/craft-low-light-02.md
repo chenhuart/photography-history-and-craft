@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-12-10T21:55:10'
   raw_license: CC BY 3.0
   credit: Own work
-  description: This file was uploaded with Commonist . This photograph was taken with a Nikon D300 Filé d'étoiles
-    vu du lac du Malsaucy. L'ensemble a été assemblé avec StarStaX.
+  description: This file was uploaded with Commonist . This photograph was taken with a Nikon D300 Filé d'étoiles vu du lac
+    du Malsaucy. L'ensemble a été assemblé avec StarStaX.
   date_original: '2013-08-14 23:15:05'
   source_ref: File:2013-08-14 23-15-05-startrails-malsaucy.jpg
   file_or_record: File:2013-08-14 23-15-05-startrails-malsaucy.jpg
@@ -73,6 +73,13 @@ note: '一张 2013 年 8 月 14 日深夜 23 时 15 分拍摄的星轨照片：�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 51bb557b59d0df082bc7f0fa31bab25af1af09ebc0ce012b3635b447cc46fe25
+description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《马尔索星轨》，作者或署名为Thomas Bresson，年代著录为2013-08-14 23:15:05。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 2013-08-14 23-15-05-startrails-malsaucy.jpg (Thomas Bresson, c. 2013) is a photographic print work from Europe,
+  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
+  picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2013-08-14 23:15:05，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 2013-08-14 23-15-05-startrails-malsaucy.jpg (Thomas Bresson, 2013) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -87,3 +94,9 @@ image_sha256: 51bb557b59d0df082bc7f0fa31bab25af1af09ebc0ce012b3635b447cc46fe25
 看这张星轨先找弧线的圆心：所有弧线绕着天极转，圆心越高、弧线越完整——曝光时长决定弧线长度，这是星轨照片的读数方式。
 
 弧线从画面一角扫向另一角，圆心落在构图的空白处——长曝之下星点连成连续轨迹，星轨的完整程度与曝光时长直接相关。
+
+## English
+
+2013-08-14 23-15-05-startrails-malsaucy.jpg (Thomas Bresson, c. 2013) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, 2013-08-14 23-15-05-startrails-malsaucy.jpg (Thomas Bresson, 2013) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

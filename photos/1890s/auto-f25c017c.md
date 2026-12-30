@@ -39,8 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T10:07:08'
   raw_license: Public domain
   credit: Unknown author Unknown author or not provided
-  description: Photograph with caption "Lock 2, Forming N. Wall, June 19, [18]95}. | U.S. National Archives and
-    Records Administration | 19 June 1895 date QS:P571,+1895-06-19T00:00:00Z/11
+  description: Photograph with caption "Lock 2, Forming N. Wall, June 19, [18]95}. | U.S. National Archives and Records Administration
+    | 19 June 1895 date QS:P571,+1895-06-19T00:00:00Z/11
   date_original: '1895'
   source_ref: File:Photograph with caption "Lock 2, Forming N. Wall, June 19, (18)95). - NARA - 282349.jpg
   file_or_record: File:Photograph with caption "Lock 2, Forming N. Wall, June 19, (18)95). - NARA - 282349.jpg
@@ -80,6 +80,15 @@ note: '一张 1895 年 6 月 19 日的工程纪实照片：图上题注为「Loc
   看这张照片先找墙体的砌筑面与基坑，再看相邻闸号照片的机位差异——同一组档案，机位就是进度表，照片就是施工日志的图像版。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Photograph with caption "Lock 2, Forming N. Wall, June 19, (18)95). - NARA - 282》，作者或署名为作者不详（源站未著录），年代著录为1895。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Photograph with caption "Lock 2, Forming N. Wall, June 19, (18)95). - NARA - 282349 (the attributed maker,
+  c. 1895) is a photographic print work from China, placed within regional visual tradition and centred on the theme of selected
+  themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for
+  title, medium and collection details.
+why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为1895，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the China sequence, Photograph with caption "Lock 2, Forming N. Wall, June 19, (18)95). - NARA - 282 (the
+  attributed maker, 1895) serves as a photographic print example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 ![Photograph with caption "Lock 2, Formi](https://photo19c.chenhua.net/photos/1890s/auto-f25c017c-1ce68d53.jpg)
@@ -89,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 与同组编号的第二、第三、第五号闸照片合看，这是一套按闸号与施工部位建档的工程影像：闸墙砌筑是船闸工程的核心工序，照片按日期（1895 年 6 月 19 日）与部位命名，属于标准的工程档案摄影——每一张都对应工地上的一个具体部位，为验收与审计留证。需要说明：记录的地域字段标注为「中国」，与题注信息不符，正文依题注与馆藏著录处理；工程所在具体地望以档案原始记录为准。
 
 看这张照片先找墙体的砌筑面与基坑，再看相邻闸号照片的机位差异——同一组档案，机位就是进度表，照片就是施工日志的图像版。
+
+## English
+
+Photograph with caption "Lock 2, Forming N. Wall, June 19, (18)95). - NARA - 282349 (the attributed maker, c. 1895) is a photographic print work from China, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the China sequence, Photograph with caption "Lock 2, Forming N. Wall, June 19, (18)95). - NARA - 282 (the attributed maker, 1895) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

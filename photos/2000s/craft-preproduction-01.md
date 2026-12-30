@@ -67,6 +67,13 @@ note: '一张 2009 年 3 月 28 日由 DanaJill Photography 拍摄的手绘分�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: c1d9aeb7e8eec286bb4965ca03ce126f9bbf9de8c5527057771e2e537e0d4cdf
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《分镜草图》，作者或署名为DanaJill Photography，年代著录为2009-03-28。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2009 by DanaJill Photography, Storyboard draft rs.jpg belongs to the visual tradition of transregional
+  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2009-03-28，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Storyboard draft rs.jpg (DanaJill Photography, 2009) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -75,3 +82,9 @@ image_sha256: c1d9aeb7e8eec286bb4965ca03ce126f9bbf9de8c5527057771e2e537e0d4cdf
 一张 2009 年 3 月 28 日由 DanaJill Photography 拍摄的手绘分镜草图照片：记录来源维基共享资源，公有领域。画面呈现一张手绘分镜草图——开拍前的画面预演：分镜草图是画面的预演，勘察队是现场的预演；前期准备把「拍什么」提前画出来，每一格对应一个镜头，景别、机位与内容都在纸上排好，纸上试错的成本是零，现场试错的成本是整天的行程。CRATER 团队徒步勘察火山口，为的是行星模拟场的拍摄计划——好照片在按下快门之前就已经决定了一半；分镜不是限制创意，是给创意排序。
 
 分镜先排优先级：哪格必拍、哪格可弃——清单不是限制，是把创意提前排好序，现场才有余地给意外；再看每格的构图——分镜的「画」不必精细，但「关系」必须清楚：前景是什么、主体在哪、背景留什么。分镜草图的价值不在「画得好」，在「想清楚」：每一格回答一个问题——观众要看什么、从哪里看、看完得到什么。
+
+## English
+
+Created around 2009 by DanaJill Photography, Storyboard draft rs.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Storyboard draft rs.jpg (DanaJill Photography, 2009) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

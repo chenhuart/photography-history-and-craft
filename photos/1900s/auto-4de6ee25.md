@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T09:27:16'
   raw_license: Public domain
   credit: Item is held by John Oxley Library, State Library of Queensland.
-  description: StateLibQld 2 125327 Group of children sitting on the grass reading books, 1900-1910 | Group of children
-    sitting on the grass reading books, 1900-1910 Portrait of a group of children sitting on the grass reading some
-    books, 1900-1910. Two girls hold books. A boy and a girl look over the shoulder of one of them at a large, illustrated
-    book. | Item is held by John Oxley Library, State Library of Queensland. | between 1900 and 1910 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1900-00-00T00:00:00Z/9,P1326,+1910-00-00T00:00:00Z/9
+  description: StateLibQld 2 125327 Group of children sitting on the grass reading books, 1900-1910 | Group of children sitting
+    on the grass reading books, 1900-1910 Portrait of a group of children sitting on the grass reading some books, 1900-1910.
+    Two girls hold books. A boy and a girl look over the shoulder of one of them at a large, illustrated book. | Item is held
+    by John Oxley Library, State Library of Queensland. | between 1900 and 1910 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1900-00-00T00:00:00Z/9,P1326,+1910-00-00T00:00:00Z/9
   date_original: '1900'
   source_ref: File:StateLibQld 2 125327 Group of children sitting on the grass reading books, 1900-1910.jpg
   file_or_record: File:StateLibQld 2 125327 Group of children sitting on the grass reading books, 1900-1910.jpg
@@ -80,6 +80,15 @@ note: '一张约 1900 至 1910 年的黑白纪实照片：一群孩子坐在草�
   看这张照片先找那本被两人共读的大开本图文书：世纪之交的公共图书馆与学校，正是靠这样的画面把自己讲给公众听的。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《StateLibQld 2 125327 Group of children》，作者或署名为State Library of Queensland，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: StateLibQld 2 125327 Group of children (State Library of Queensland, c. 1900) is a photographic print work
+  from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, StateLibQld 2 125327 Group of children (State Library of Queensland,
+  1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![StateLibQld 2 125327 Group of children](https://photo20c.chenhua.net/photos/1900s/auto-4de6ee25-9a83a4bf.jpg)
@@ -89,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 儿童与书是世纪之交摄影里最常见的「进步」意象：公共教育扩张、识字率上升，孩子读书的画面既是记录也是观念的展示。这张照片的场景安排并不随意——草地、围坐、共享一本书，构图本身就是一堂关于阅读的静物画。照片由昆士兰州立图书馆经维基共享资源开放，公有领域。
 
 看这张照片先找那本被两人共读的大开本图文书：世纪之交的公共图书馆与学校，正是靠这样的画面把自己讲给公众听的。
+
+## English
+
+StateLibQld 2 125327 Group of children (State Library of Queensland, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, StateLibQld 2 125327 Group of children (State Library of Queensland, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -74,6 +74,13 @@ note: '一张约 1852 年的照片，源站题名「Doorway to Sèvres Factory�
   看这张照片先找门楣与工坊的标识：一座瓷器厂的正门被拍成「建筑」——1852 年的照片里，工业建筑也开始拥有自己的肖像；这张入口照因此是塞夫尔厂最早的形象之一，门里的工坊与门外的世界隔着一道门槛。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Doorway to Sèvres Factory》，作者或署名为Louis-Rémy Robert，年代著录为c. 1852。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Doorway to Sèvres Factory (Louis-Rémy Robert, c. 1852) is a photographic print work from transregional contexts,
+  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
+  picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1852，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Doorway to Sèvres Factory (Louis-Rémy Robert, 1852) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Doorway to Sèvres Factory](https://photo19c.chenhua.net/photos/1850s/cle-50b4e27a-777b4e64.jpg)
@@ -83,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 塞夫尔（Sèvres）是法国国家瓷器厂，19 世纪中叶隶属王室与政府，是「国家工艺」的象征。Robert 为博物馆与公共机构拍摄艺术品与工坊记录，这张工厂入口照片属于「工业与工艺档案」：门口是工坊的脸，照片把生产的地方变成被观看的对象。照片为纪实照片类别，具体印相工艺源站未著录。
 
 看这张照片先找门楣与工坊的标识：一座瓷器厂的正门被拍成「建筑」——1852 年的照片里，工业建筑也开始拥有自己的肖像；这张入口照因此是塞夫尔厂最早的形象之一，门里的工坊与门外的世界隔着一道门槛。
+
+## English
+
+Doorway to Sèvres Factory (Louis-Rémy Robert, c. 1852) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Doorway to Sèvres Factory (Louis-Rémy Robert, 1852) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

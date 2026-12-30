@@ -77,6 +77,13 @@ note: '一张约 1860 年代的摄影影像：一位骑在马上的男子。记�
   看这张照片先找马的动作：静止还是行进，人与马的配合是这类题材的技术难点——曝光时间内马不能大幅移动；再看背景是否有布景痕迹，那是棚拍时代的特征。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Man on a Horse》，作者或署名为Nadar，年代著录为c. 1860s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Man on a Horse (Nadar, c. 1860) is a photographic print work from transregional contexts, placed within regional
+  visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling
+  of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1860s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Man on a Horse (Nadar, 1860) serves as a photographic print example of
+  selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Man on a Horse](https://photo19c.chenhua.net/photos/1860s/cle-d0b1c8a5-3ffd3b8c.jpg)
@@ -88,3 +95,9 @@ Nadar 是那个年代最富传奇色彩的摄影家：漫画家出身，以名�
 源站著录未详画面内容，但从工艺类别看，这是典型的纪实照片：影像由感光材料直接记录，马与人物的质地、光影都被如实保留。
 
 看这张照片先找马的动作：静止还是行进，人与马的配合是这类题材的技术难点——曝光时间内马不能大幅移动；再看背景是否有布景痕迹，那是棚拍时代的特征。
+
+## English
+
+Man on a Horse (Nadar, c. 1860) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Man on a Horse (Nadar, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

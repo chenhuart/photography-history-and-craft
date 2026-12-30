@@ -37,23 +37,21 @@ license_snapshot:
   fetched_at: '2026-11-16T20:05:37'
   raw_license: CC0
   credit: https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/construction-de-la-tour-eiffel-7eme-arrondissement-paris-14-septembre-1888#infos-principales
-  description: 'Auteur(s): Feau, Théophile (Orléans, 08–12–1839 — 2–9–1919 - Passy (ancienne commune), 21–12–1895),
-    photographe Autre titre: 14 septembre 1888. (Titre inscrit (lettre)) Date de production: 14–09–1888 Datation
-    en siècle: 4e quart du 19e siècle Type(s) d''objet(s): Photographie, Arts graphiques Dénomination(s): Album,
-    Photographie Matériaux et techniques: Tirage sur papier albuminé Dimensions - Oeuvre: Hauteur : 24.6 cm Largeur
-    : 10.4 cm Dimensions - Montage ancien: Hauteur : 30.1 cm Largeur : 24 cm Description: Tirage contrecollé sur
-    montage ancien avec le tirage PH9114-11. Photographie appartenant à un album de 20 images montrant l''évolution
-    de la construction de la tour Eiffel. Les 11 planches (chacune avec une ou deux images) sont montées en accordéon,
-    avec seulement la première fixée à la reliure de l''album afin que l''on puisse déplier l''ensemble. Reliure
-    en cuir vert. Marques, inscriptions, poinçons: Tampon - Sur le coin de l''image en bas à droite, tampon "VILLE
-    / DE / PARIS" à l''encre noire (cf. Lugt Suppl. nº2012c). \ Inscription à l''encre Inscription - "14 Septembre
-    1888" manuscrit à l''encre noire en bas du carton de montage (sous l''image). \ Inscription à l''encre Description
-    iconographique: Construction de la tour Eiffel pour l''Exposition universelle de 1889. Vue du Champs-de-Mars
-    photographié depuis l''une des tours du palais du Trocadéro, 7ème arrondissement, Paris. 9 septembre 1887..
-    Les quatres pieds de la tour Eiffel en début de construction. L''Ecole militaire au fond. Mode d''acquisition:
-    Don manuel Nom du donateur, testateur, vendeur: Feau Genlis (Madame) Date d’acquisition: 02–02–1939 Institution:
-    Musée Carnavalet, Histoire de Paris Numéro d’inventaire: PH9114-12 Fait partie de: Album - La construction de
-    la tour Eiffel, 7ème arrondissement, Paris. IIIF Manifest: https://apicollections.parismusees.paris.fr/iiif/320175883/manifest'
+  description: 'Auteur(s): Feau, Théophile (Orléans, 08–12–1839 — 2–9–1919 - Passy (ancienne commune), 21–12–1895), photographe
+    Autre titre: 14 septembre 1888. (Titre inscrit (lettre)) Date de production: 14–09–1888 Datation en siècle: 4e quart du
+    19e siècle Type(s) d''objet(s): Photographie, Arts graphiques Dénomination(s): Album, Photographie Matériaux et techniques:
+    Tirage sur papier albuminé Dimensions - Oeuvre: Hauteur : 24.6 cm Largeur : 10.4 cm Dimensions - Montage ancien: Hauteur
+    : 30.1 cm Largeur : 24 cm Description: Tirage contrecollé sur montage ancien avec le tirage PH9114-11. Photographie appartenant
+    à un album de 20 images montrant l''évolution de la construction de la tour Eiffel. Les 11 planches (chacune avec une
+    ou deux images) sont montées en accordéon, avec seulement la première fixée à la reliure de l''album afin que l''on puisse
+    déplier l''ensemble. Reliure en cuir vert. Marques, inscriptions, poinçons: Tampon - Sur le coin de l''image en bas à
+    droite, tampon "VILLE / DE / PARIS" à l''encre noire (cf. Lugt Suppl. nº2012c). \ Inscription à l''encre Inscription -
+    "14 Septembre 1888" manuscrit à l''encre noire en bas du carton de montage (sous l''image). \ Inscription à l''encre Description
+    iconographique: Construction de la tour Eiffel pour l''Exposition universelle de 1889. Vue du Champs-de-Mars photographié
+    depuis l''une des tours du palais du Trocadéro, 7ème arrondissement, Paris. 9 septembre 1887.. Les quatres pieds de la
+    tour Eiffel en début de construction. L''Ecole militaire au fond. Mode d''acquisition: Don manuel Nom du donateur, testateur,
+    vendeur: Feau Genlis (Madame) Date d’acquisition: 02–02–1939 Institution: Musée Carnavalet, Histoire de Paris Numéro d’inventaire:
+    PH9114-12 Fait partie de: Album - La construction de la tour Eiffel, 7ème arrondissement, Paris. IIIF Manifest: https://apicollections.parismusees.paris.fr/iiif/320175883/manifest'
   date_original: 14–09–1888
   source_ref: File:Construction de la tour Eiffel, 7ème arrondissement, Paris. 14 septembre 1888, PH9114-12.jpg
   file_or_record: File:Construction de la tour Eiffel, 7ème arrondissement, Paris. 14 septembre 1888, PH9114-12.jpg
@@ -97,6 +95,16 @@ note: '一张 1888 年 9 月 14 日拍摄的摄影影像：巴黎第七区埃菲
   看这张照片先看塔身高度与顶部施工的状态，再找工地上的细节——日期题记说明它是按时间序列归档的记录。日期题记说明它是按时间序列归档的记录，属于费奥系列的一部分。蛋白 album 印相的影调细腻，适合成册保存。日期与载体信息共同构成这张照片的档案身份。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Construction de la tour Eiffel, 7ème arrondissement, Paris. 14 septembre 1888, P》，作者或署名为Feau,
+  Théophile , 21–12–1895)，年代著录为1888-09-14。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1888 by Feau, Théophile , 21–12–1895), Construction de la tour Eiffel, 7ème arrondissement,
+  Paris. 14 septembre 1888, PH9114-12 belongs to the visual tradition of Europe and is rendered in photographic print. It
+  can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then
+  check the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1888-09-14，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Construction de la tour Eiffel, 7ème arrondissement, Paris. 14 septembre 1888, P (Feau,
+  Théophile , 21–12–1895), 1888) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![Construction de la tour Eiffel, 7ème arrondissement, Paris. 14 septembre 1888, PH9114-12](https://photo19c.chenhua.net/photos/1880s/auto-ddd38311-301f0106.jpg)
@@ -108,3 +116,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 album 印相是 19 世纪档案照片的标准工艺，影调细腻、便于成册。
 
 看这张照片先看塔身高度与顶部施工的状态，再找工地上的细节——日期题记说明它是按时间序列归档的记录。日期题记说明它是按时间序列归档的记录，属于费奥系列的一部分。蛋白 album 印相的影调细腻，适合成册保存。日期与载体信息共同构成这张照片的档案身份。
+
+## English
+
+Created around 1888 by Feau, Théophile , 21–12–1895), Construction de la tour Eiffel, 7ème arrondissement, Paris. 14 septembre 1888, PH9114-12 belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, Construction de la tour Eiffel, 7ème arrondissement, Paris. 14 septembre 1888, P (Feau, Théophile , 21–12–1895), 1888) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

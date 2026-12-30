@@ -80,6 +80,13 @@ note: '一张 1878 至 1880 年的蛋白印相照片，题名《Bassaule, the Hi
   看这张照片先找山体上的洞穴分布，再看坡面与植被——洞穴之山的看点，是人工凿迹与自然山势的叠合。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Bassaule, the Hill of Caves》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1878 and attributed to John Burke, Bassaule, the Hill of Caves uses albumen print to address
+  selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
+  its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1878–80，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Bassaule, the Hill of Caves (John Burke, 1878) serves as a albumen print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Bassaule, the Hill of Caves](https://photo19c.chenhua.net/photos/1870s/cle-e3bc1a23-fdaf3ea3.jpg)
@@ -93,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这类影像的价值在于：山居与岩穴的利用方式，被摄影者一并记录进地理档案。
 
 看这张照片先找山体上的洞穴分布，再看坡面与植被——洞穴之山的看点，是人工凿迹与自然山势的叠合。
+
+## English
+
+Dated around 1878 and attributed to John Burke, Bassaule, the Hill of Caves uses albumen print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Bassaule, the Hill of Caves (John Burke, 1878) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

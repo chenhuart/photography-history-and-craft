@@ -76,6 +76,16 @@ note: '一张约 1910 年代的照片：一组儿童围成半圆，中央女孩�
   来源为克利夫兰艺术博物馆开放数据，CC0 1.0。看这张照片先注意天使装扮与圣婴道具：布翼、头冠与怀抱的娃娃，构成一套仪式性的图像语言——照片记录的不是一次游戏，而是一场被镜头保存的社区信仰实践。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Untitled (Semi-Circle of Children, Central Girl Dressed as an Angel Holding the 》，作者或署名为Andrés
+  and Francisco Hernández，年代著录为c. 1910s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Untitled (Semi-Circle of Children, Central Girl Dressed as an Angel Holding the Baby Jesus (Andrés and Francisco
+  Hernández, c. 1910) is a photographic print work from transregional contexts, placed within regional visual tradition and
+  centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then
+  return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1910s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Untitled (Semi-Circle of Children, Central Girl Dressed as an Angel Holding
+  the  (Andrés and Francisco Hernández, 1910) serves as a photographic print example of selected themes imagery and a point
+  of comparison with related works from the same region and across regions.
 ---
 
 ![Untitled (Semi-Circle of Children, Central Girl Dressed as an Angel Holding the Baby Jesus)](https://photo20c.chenhua.net/photos/1910s/cle-4bf60bb5-688b8756.jpg)
@@ -85,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 拉美 20 世纪初的摄影作坊常承接教会与社区的仪式摄影：圣诞马槽剧、圣婴像与天使装扮是常见的题材，儿童扮演天使的群像照片既是家庭纪念也是社区档案。两位 Hernández 的作坊以中美洲的影像记录见长，这类照片进入了今天的艺术馆藏。
 
 来源为克利夫兰艺术博物馆开放数据，CC0 1.0。看这张照片先注意天使装扮与圣婴道具：布翼、头冠与怀抱的娃娃，构成一套仪式性的图像语言——照片记录的不是一次游戏，而是一场被镜头保存的社区信仰实践。
+
+## English
+
+Untitled (Semi-Circle of Children, Central Girl Dressed as an Angel Holding the Baby Jesus (Andrés and Francisco Hernández, c. 1910) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Untitled (Semi-Circle of Children, Central Girl Dressed as an Angel Holding the  (Andrés and Francisco Hernández, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

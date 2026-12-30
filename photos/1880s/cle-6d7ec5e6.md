@@ -66,13 +66,22 @@ image_original_sha256: b676402fe909001606a3f66492e36bb33e4262ee45260b5d62fc201b3
 image_processing: long-edge-1600-q82
 title_original: 'B. c/o Devonshire Regiment, Jhansi (recto); Staff of Messrs. Glover & '
 title_note: 去除题名尾随空格
-note: '一张约 1882 至 1887 年间的多帧拼页相片：正面为德文郡团（Devonshire Regiment）驻占西（Jhansi）部队，背面另载格洛弗公司（Messrs. Glover）职员影像。记录署名 Raja
-  Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.15），CC0 开放。
+note: '一张约 1882 至 1887 年间的多帧拼页相片：正面为德文郡团（Devonshire Regiment）驻占西（Jhansi）部队，背面另载格洛弗公司（Messrs. Glover）职员影像。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号
+  2023.121.15），CC0 开放。
 
 
   英属印度驻军中，德文郡团这类英军团队定期换防，团队合影随军官携带流转；工作室同时承接军事团体与企业职员的订单，两种顾客在页上并置，一张相册的页面因此常混载不同社群——军人、文员、工程公司同页，正是驻地社会的全景切片。看这张照片先比较正背两帧：军人的队列与文员的排布，两种组织的影像语言在同一页纸上并行——队列的间距、坐姿的规整度，都是各自组织纪律的体现；这是驻地社会结构的微缩标本，一页纸读出两种组织——队列与坐姿，都是各自纪律的投影。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《B. c/o Devonshire Regiment, Jhansi (recto); Staff of Messrs. Glover &》，作者或署名为Raja Deen
+  Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'B. c/o Devonshire Regiment, Jhansi (recto); Staff of Messrs. Glover & by Raja Deen Dayal (c. 1882) is a photographic
+  print work in the regional visual tradition tradition of South Asia. The image opens a selected themes theme: consider how
+  the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, B. c/o Devonshire Regiment, Jhansi (recto); Staff of Messrs. Glover & (Raja Deen
+  Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 ![B. c/o Devonshire Regiment, Jhansi (recto); Staff of Messrs. Glover &](https://photo19c.chenhua.net/photos/1880s/cle-6d7ec5e6-b676402f.jpg)
@@ -80,3 +89,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张约 1882 至 1887 年间的多帧拼页相片：正面为德文郡团（Devonshire Regiment）驻占西（Jhansi）部队，背面另载格洛弗公司（Messrs. Glover）职员影像。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.15），CC0 开放。
 
 英属印度驻军中，德文郡团这类英军团队定期换防，团队合影随军官携带流转；工作室同时承接军事团体与企业职员的订单，两种顾客在页上并置，一张相册的页面因此常混载不同社群——军人、文员、工程公司同页，正是驻地社会的全景切片。看这张照片先比较正背两帧：军人的队列与文员的排布，两种组织的影像语言在同一页纸上并行——队列的间距、坐姿的规整度，都是各自组织纪律的体现；这是驻地社会结构的微缩标本，一页纸读出两种组织——队列与坐姿，都是各自纪律的投影。
+
+## English
+
+B. c/o Devonshire Regiment, Jhansi (recto); Staff of Messrs. Glover & by Raja Deen Dayal (c. 1882) is a photographic print work in the regional visual tradition tradition of South Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the South Asia sequence, B. c/o Devonshire Regiment, Jhansi (recto); Staff of Messrs. Glover & (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

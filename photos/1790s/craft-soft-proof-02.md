@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-11T21:40:14'
   raw_license: Public domain
   credit: Catalog Photo
-  description: Intertwined meanders of tulips, morning glories, carnations and roses among stylized acanthus leaves
-    with picotage effect.
+  description: Intertwined meanders of tulips, morning glories, carnations and roses among stylized acanthus leaves with picotage
+    effect.
   date_original: 1790–1800
   source_ref: File:Print, Trial Proof for a Flower Chintz, 1790–1800 (CH 18102903).jpg
   file_or_record: File:Print, Trial Proof for a Flower Chintz, 1790–1800 (CH 18102903).jpg
@@ -60,15 +60,24 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Print%2C_Trial_Proof_for_a_Flower_Chintz%2C_1790%E2%80%931800_%28CH_18102903%29.jpg/1920px-Print%2C_Trial_Proof_for_a_Flower_Chintz%2C_1790%E2%80%931800_%28CH_18102903%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/f1/Print%2C_Trial_Proof_for_a_Flower_Chintz%2C_1790%E2%80%931800_%28CH_18102903%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: '一张 1790 至 1800 年花卉印花布试印样张的照片：画面为郁金香与牵牛花的缠枝纹样试印，记录署名作者不详，藏于维多利亚与阿尔伯特博物馆（编号 CH 18102903），来源维基共享资源，公有领域。chintz
-  是印花棉布，18 世纪末是欧洲最畅销的民用面料之一；试印样张（trial proof）是正式量产前打出的样本——雕版工与印工用它核对颜色、对版与纹样密度，等于出厂前的软打样，不合格就重刻重调。今天的软打样成了屏幕上的操作：用打印机的
-  ICC 特性文件在显示器上预览成品效果，省纸省墨省等待；但屏幕永远不等于纸，最终验证还得靠试印——1790 年代的样张与数字时代色彩工作流的逻辑完全一致：先让颜色落在纸上，再决定量产。
+note: '一张 1790 至 1800 年花卉印花布试印样张的照片：画面为郁金香与牵牛花的缠枝纹样试印，记录署名作者不详，藏于维多利亚与阿尔伯特博物馆（编号 CH 18102903），来源维基共享资源，公有领域。chintz 是印花棉布，18
+  世纪末是欧洲最畅销的民用面料之一；试印样张（trial proof）是正式量产前打出的样本——雕版工与印工用它核对颜色、对版与纹样密度，等于出厂前的软打样，不合格就重刻重调。今天的软打样成了屏幕上的操作：用打印机的 ICC 特性文件在显示器上预览成品效果，省纸省墨省等待；但屏幕永远不等于纸，最终验证还得靠试印——1790
+  年代的样张与数字时代色彩工作流的逻辑完全一致：先让颜色落在纸上，再决定量产。
 
 
   这张样张先看纹样缠枝的接合处：对版是试印的考题；再看颜色的深浅过渡——大货之前，每一版印刷都是这样先在纸上验过的。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: f5e40d8ab718dbdd7345174b21b530b29324b6529e45a7fd9df02c882fd09919
+description_zh: 本页是一件收录于欧洲图像序列的摄影文献《花卉印花布试印样张》，作者或署名为Unknown artist Unknown artist，年代著录为1790–1800。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1790 by Unknown artist Unknown artist, Print, Trial Proof for a Flower Chintz, 1790–1800 (CH
+  18102903).jpg belongs to the visual tradition of Europe and is rendered in photography. It can be read as a selected themes
+  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
+  and rights.'
+why_here_zh: 该条目为欧洲序列补充一件摄影样本，年代著录为1790–1800，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Print, Trial Proof for a Flower Chintz, 1790–1800 (CH 18102903).jpg (Unknown artist Unknown
+  artist, 1790) serves as a photography example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 
@@ -77,3 +86,9 @@ image_sha256: f5e40d8ab718dbdd7345174b21b530b29324b6529e45a7fd9df02c882fd09919
 一张 1790 至 1800 年花卉印花布试印样张的照片：画面为郁金香与牵牛花的缠枝纹样试印，记录署名作者不详，藏于维多利亚与阿尔伯特博物馆（编号 CH 18102903），来源维基共享资源，公有领域。chintz 是印花棉布，18 世纪末是欧洲最畅销的民用面料之一；试印样张（trial proof）是正式量产前打出的样本——雕版工与印工用它核对颜色、对版与纹样密度，等于出厂前的软打样，不合格就重刻重调。今天的软打样成了屏幕上的操作：用打印机的 ICC 特性文件在显示器上预览成品效果，省纸省墨省等待；但屏幕永远不等于纸，最终验证还得靠试印——1790 年代的样张与数字时代色彩工作流的逻辑完全一致：先让颜色落在纸上，再决定量产。
 
 这张样张先看纹样缠枝的接合处：对版是试印的考题；再看颜色的深浅过渡——大货之前，每一版印刷都是这样先在纸上验过的。
+
+## English
+
+Created around 1790 by Unknown artist Unknown artist, Print, Trial Proof for a Flower Chintz, 1790–1800 (CH 18102903).jpg belongs to the visual tradition of Europe and is rendered in photography. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, Print, Trial Proof for a Flower Chintz, 1790–1800 (CH 18102903).jpg (Unknown artist Unknown artist, 1790) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -38,12 +38,12 @@ license_snapshot:
   raw_license: Public domain
   credit: 'This image or video was catalogued by Lyndon B. Johnson Space Center of the United States National Aeronautics
     and Space Administration (NASA) under Photo ID: ast-3-191 .'
-  description: AST-03-191 (17-19 July 1975) --- Astronaut Thomas P. Stafford and cosmonaut Aleksei A. Leonov are
-    seen at the hatchway leading from the Apollo Docking Module (DM) to the Soyuz Orbital Module (OM) during the
-    joint U.S.-USSR Apollo Soyuz Test Project (ASTP) docking mission in Earth orbit. Cosmonaut Leonov is in the
-    OM and astronaut Stafford is in the DM. Leonov holds a camera. The Apollo crew consisted of astronauts Stafford,
-    commander; Donald K. "Deke" Slayton, docking module pilot; Vance D. Brand, command module pilot. The Soyuz 19
-    crew consisted of cosmonauts Leonov, command pilot; and Valeri N. Kubasov, flight engineer.
+  description: AST-03-191 (17-19 July 1975) --- Astronaut Thomas P. Stafford and cosmonaut Aleksei A. Leonov are seen at the
+    hatchway leading from the Apollo Docking Module (DM) to the Soyuz Orbital Module (OM) during the joint U.S.-USSR Apollo
+    Soyuz Test Project (ASTP) docking mission in Earth orbit. Cosmonaut Leonov is in the OM and astronaut Stafford is in the
+    DM. Leonov holds a camera. The Apollo crew consisted of astronauts Stafford, commander; Donald K. "Deke" Slayton, docking
+    module pilot; Vance D. Brand, command module pilot. The Soyuz 19 crew consisted of cosmonauts Leonov, command pilot; and
+    Valeri N. Kubasov, flight engineer.
   date_original: '1975-07-17'
   source_ref: File:Cosmonaut Lenov and Astronaut Stafford during ASTP visit (ast-3-191).jpg
   file_or_record: File:Cosmonaut Lenov and Astronaut Stafford during ASTP visit (ast-3-191).jpg
@@ -84,6 +84,15 @@ note: '一帧 1975 年 7 月的航天影像：阿波罗-联盟测试计划期间
   看这帧影像先找舱口的宽度：两个人与一台相机，挤在两个国家飞船的接缝处——太空握手的物理尺寸。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Cosmonaut Lenov and Astronaut Stafford during ASTP visit (ast-3-191)》，作者或署名为NASA，年代著录为1975-07。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Cosmonaut Lenov and Astronaut Stafford during ASTP visit (ast-3-191) (NASA, c. 1975) is a photographic print
+  work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look
+  first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
+  and collection details.
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1975-07，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Cosmonaut Lenov and Astronaut Stafford during ASTP visit (ast-3-191)
+  (NASA, 1975) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 ![Cosmonaut Lenov and Astronaut Stafford during ASTP visit (ast-3-191)](https://photo20c.chenhua.net/photos/1970s/auto-a1f442c5-15c19b90.jpg)
@@ -93,3 +102,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 对接完成后的「串门」是这次任务最受关注的环节：两个系统的人第一次在轨道上进入彼此的舱段。列昂诺夫是苏联首位舱外活动宇航员，斯塔福德后来指令阿波罗-联盟测试计划——这帧影像拍下的两位，都是各自系统里的「第一次」保持者。相机在列昂诺夫手里，说明记录是双向的。
 
 看这帧影像先找舱口的宽度：两个人与一台相机，挤在两个国家飞船的接缝处——太空握手的物理尺寸。
+
+## English
+
+Cosmonaut Lenov and Astronaut Stafford during ASTP visit (ast-3-191) (NASA, c. 1975) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Cosmonaut Lenov and Astronaut Stafford during ASTP visit (ast-3-191) (NASA, 1975) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

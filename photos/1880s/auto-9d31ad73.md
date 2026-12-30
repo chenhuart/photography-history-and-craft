@@ -38,12 +38,12 @@ license_snapshot:
   fetched_at: '2026-11-08T21:47:55'
   raw_license: Public domain
   credit: Willoughby Wallace Hooper
-  description: Baker's shop, Mandalay Chinatown | Photograph of a baker’s shop in the Chinese quarter of Mandalay
-    in Burma (Myanmar), taken by Willoughby Wallace Hooper in 1886. The war culminated in the annexation of Upper
-    Burma by the British on 1 January 1886. Chinese communities had existed for many centuries in rural Burma and
-    were largely formed by migrants travelling overland from China into Burma along the north-eastern trade routes.
-    The urban Chinese population originated during the colonial era when Chinese from the coastal provinces of China
-    came by sea to work as merchants, among other profession
+  description: Baker's shop, Mandalay Chinatown | Photograph of a baker’s shop in the Chinese quarter of Mandalay in Burma
+    (Myanmar), taken by Willoughby Wallace Hooper in 1886. The war culminated in the annexation of Upper Burma by the British
+    on 1 January 1886. Chinese communities had existed for many centuries in rural Burma and were largely formed by migrants
+    travelling overland from China into Burma along the north-eastern trade routes. The urban Chinese population originated
+    during the colonial era when Chinese from the coastal provinces of China came by sea to work as merchants, among other
+    profession
   date_original: '1886'
   source_ref: File:Baker's shop, Mandalay Chinatown.jpg
   file_or_record: File:Baker's shop, Mandalay Chinatown.jpg
@@ -89,6 +89,14 @@ note: '一张 1886 年的摄影影像：曼德勒华人区的面包店（Bakers 
   看这张照片先找店面的招牌与陈列，再看店主与顾客的活动——华人社区的日常，就藏在这样的店铺照片里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Baker's shop, Mandalay Chinatown》，作者或署名为Willoughby Wallace Hooper，年代著录为1886。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Baker's shop, Mandalay Chinatown (Willoughby Wallace Hooper, c. 1886) is a photographic print work from Southeast
+  Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为东南亚序列补充一件纪实照片样本，年代著录为1886，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Southeast Asia sequence, Baker's shop, Mandalay Chinatown (Willoughby Wallace Hooper, 1886) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Baker's shop, Mandalay Chinatown](https://photo19c.chenhua.net/photos/1880s/auto-9d31ad73-d6b1c7fe.jpg)
@@ -102,3 +110,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1886 年正是缅甸被吞并之年，这张照片因此兼具社区记录与时代转折的语境。
 
 看这张照片先找店面的招牌与陈列，再看店主与顾客的活动——华人社区的日常，就藏在这样的店铺照片里。
+
+## English
+
+Baker's shop, Mandalay Chinatown (Willoughby Wallace Hooper, c. 1886) is a photographic print work from Southeast Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Southeast Asia sequence, Baker's shop, Mandalay Chinatown (Willoughby Wallace Hooper, 1886) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

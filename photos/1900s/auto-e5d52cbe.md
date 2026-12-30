@@ -39,12 +39,11 @@ license_snapshot:
   fetched_at: '2026-11-09T09:59:47'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: 'Lone mounted cowboy on the Santa Margarita cattle ranch, San Diego County (CHS-2359) | Lone mounted
-    cowboy on the Santa Margarita cattle ranch, San Diego County Photograph of a lone mounted cowbow on the Santa
-    Margarita cattle ranch, San Diego County, standing in an open grazing field in the distance. Small stands of
-    trees dot the rolling landscape. Call number : CHS-2359 Filename : CHS-2359 Coverage date : 1900 Part of collection
-    : California Historical Society Collection, 1860-1960 Format : glass plate negatives Type : images Part of subcollection
-    : Title Insurance and Trust, and C.C. Pierce'
+  description: 'Lone mounted cowboy on the Santa Margarita cattle ranch, San Diego County (CHS-2359) | Lone mounted cowboy
+    on the Santa Margarita cattle ranch, San Diego County Photograph of a lone mounted cowbow on the Santa Margarita cattle
+    ranch, San Diego County, standing in an open grazing field in the distance. Small stands of trees dot the rolling landscape.
+    Call number : CHS-2359 Filename : CHS-2359 Coverage date : 1900 Part of collection : California Historical Society Collection,
+    1860-1960 Format : glass plate negatives Type : images Part of subcollection : Title Insurance and Trust, and C.C. Pierce'
   date_original: '1900'
   source_ref: File:Lone mounted cowboy on the Santa Margarita cattle ranch, San Diego County (CHS-2359).jpg
   file_or_record: File:Lone mounted cowboy on the Santa Margarita cattle ranch, San Diego County (CHS-2359).jpg
@@ -87,6 +86,15 @@ note: '一张约 1900 年的纪实照片：圣地亚哥县圣玛格丽塔牧场�
   看这张照片先量空间的空旷：没有建筑、没有围栏的画面就是牧场本身；再看牛仔的站位——独处的劳动者是牧场影像的常见主角。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Lone mounted cowboy on the Santa Margarita cattle ranch, San Diego County (CHS-2》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Lone mounted cowboy on the Santa Margarita cattle ranch, San Diego County (CHS-2359) by the attributed maker
+  (c. 1900) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected
+  themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
+  the object.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Lone mounted cowboy on the Santa Margarita cattle ranch, San Diego County (CHS-2
+  (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![Lone mounted cowboy on the Santa Marga](https://photo20c.chenhua.net/photos/1900s/auto-e5d52cbe-5144efc9.jpg)
@@ -98,3 +106,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这张照片经历史图像机构编目（CHS 编号），公有领域开放；它是记录南加州牧场时代的影像之一。
 
 看这张照片先量空间的空旷：没有建筑、没有围栏的画面就是牧场本身；再看牛仔的站位——独处的劳动者是牧场影像的常见主角。
+
+## English
+
+Lone mounted cowboy on the Santa Margarita cattle ranch, San Diego County (CHS-2359) by the attributed maker (c. 1900) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the North America sequence, Lone mounted cowboy on the Santa Margarita cattle ranch, San Diego County (CHS-2 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

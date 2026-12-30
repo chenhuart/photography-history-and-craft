@@ -64,26 +64,18 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Singapore (SG), Marina Bay -- 2019 -- 4561-9.jpg；CC BY-SA 4.0；数字复制件。
-description_zh: 《Singapore (SG), Marina Bay -- 2019 -- 4561-9》是东南亚的一件蛋白印相作品，来源页著录创作年代约为2019年，作者为Dietmar Rabich。本条目依据维基共享资源文件页及其许可元数据整理，作为东南亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: Singapore (SG), Marina Bay -- 2019 -- 4561-9 is a albumen print from Southeast Asia, dated around
-  2019; see the Wikimedia Commons file page for cataloguing.
-note: '《Singapore (SG), Marina Bay -- 2019 -- 4561-9》是东南亚的一件蛋白印相作品，来源页著录创作年代约为2019年，作者为Dietmar Rabich。本条目依据维基共享资源文件页及其许可元数据整理，作为东南亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  东南亚的图像历史跨越多种媒介、语言与政治共同体。蛋白印相作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  东南亚绘画传统横跨大陆与群岛：蒲甘、阿瑜陀耶、吴哥与爪哇的寺观壁画，越南绢画与漆画，马来与印尼宫廷图像，菲律宾宗教画和19世纪学院派，以及20世纪民族独立后的现代绘画。岛屿海洋贸易、印度化、伊斯兰化、西班牙与荷兰殖民体系及本地宫廷赞助共同塑造了多样风格。
-
-
-  本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入东南亚的蛋白印相样本，用于完成区域配额并扩展该地区在2019年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
-purpose_zh: 补入东南亚的蛋白印相样本，用于完成区域配额并扩展该地区在2019年前后图像脉络中的覆盖。
-purpose_en: Adds a albumen print sample from Southeast Asia to complete the regional quota and broaden coverage
-  around 2019.
-why_here_zh: 《Singapore (SG), Marina Bay -- 2019 -- 4561-9》（Dietmar Rabich，约2019年）补入东南亚序列，以蛋白印相题材扩展该区域在2019年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: Singapore (SG), Marina Bay -- 2019 -- 4561-9 (Dietmar Rabich, c. 2019) joins the Southeast Asia sequence
-  as a albumen print, broadening the region's coverage around 2019 and providing a verifiable visual record for
-  comparison with neighbouring and cross-regional entries.
+description_zh: 《Singapore (SG), Marina Bay -- 2019 -- 4561-9》（Dietmar Rabich，约2019年）以蛋白印相创作，属于东南亚的日常题材。它可作为理解东南亚历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+description_en: Dated around 2019 and attributed to Dietmar Rabich, Singapore (SG), Marina Bay -- 2019 -- 4561-9 uses Albumen
+  print to address everyday life imagery in the visual culture of Southeast Asia. Read it as part of Historical photography
+  of Southeast Asia, comparing its composition and surface with related works from the same region and period.
+note: 《Singapore (SG), Marina Bay -- 2019 -- 4561-9》（Dietmar Rabich，约2019年）以蛋白印相创作，属于东南亚的日常题材。它可作为理解东南亚历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+purpose_zh: 为东南亚序列补充一件蛋白印相样本，扩展该地区在2019年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Albumen print sample to the Southeast Asia sequence, broadening the region's visual record around 2019
+  and supporting comparison with related works.
+why_here_zh: 《Singapore (SG), Marina Bay -- 2019 -- 4561-9》（Dietmar Rabich，约2019年）纳入东南亚图像序列，作为蛋白印相与日常题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察东南亚历史摄影在不同年代与媒介条件下的延续与变化。
+why_here_en: In the Southeast Asia sequence, Singapore (SG), Marina Bay -- 2019 -- 4561-9 (Dietmar Rabich, 2019) serves as
+  a Albumen print example of everyday life imagery and a point of comparison with related works from the same region and across
+  regions.
 story_routes:
 - landscape-empire-survey
 - social-documentary
@@ -116,9 +108,9 @@ sources_extra:
   url: https://creativecommons.org/licenses/by-sa/4.0
   note: 许可说明（CC BY-SA 4.0）
 related:
-- curated-sea-1319-burma-s-west-coast-west-of-rango-fa1dd1
-- curated-sea-1319-sts002-9-406-view-of-myanmar-3ad7c4
-- curated-sea-1319-sts006-43-297-view-of-myanmar-2c1180
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
 fetched_at: '2026-12-29'
 upstream: commons
 stage: Commons curated 2026-12-29
@@ -126,14 +118,14 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: CC BY-SA 4.0
   credit: Own work
-  description: Singapore (SG), Marina Bay -- 2019 -- 4561-9 is a albumen print from Southeast Asia, dated around
-    2019; see the Wikimedia Commons file page for cataloguing.
+  description: Singapore (SG), Marina Bay -- 2019 -- 4561-9 is a albumen print from Southeast Asia, dated around 2019; see
+    the Wikimedia Commons file page for cataloguing.
   date_original: '2019'
   source_ref: File:Singapore (SG), Marina Bay -- 2019 -- 4561-9.jpg
   file_or_record: File:Singapore (SG), Marina Bay -- 2019 -- 4561-9.jpg
 evidence:
-  claim: 'Singapore (SG), Marina Bay -- 2019 -- 4561-9 (2019), Dietmar Rabich; Source collection (see Wikimedia
-    Commons file page); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Singapore (SG), Marina Bay -- 2019 -- 4561-9 (2019), Dietmar Rabich; Source collection (see Wikimedia Commons file
+    page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Singapore (SG), Marina Bay -- 2019 -- 4561-9.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Singapore_(SG),_Marina_Bay_--_2019_--_4561-9.jpg
@@ -155,19 +147,19 @@ audit:
 
 ![《Singapore (SG), Marina Bay -- 2019 -- 4561-9》](https://photo21c.chenhua.net/photos/2010s/curated-sea-2019-singapore-sg-marina-bay-2019-456-019e84-bad9d21f.jpg)
 
-《Singapore (SG), Marina Bay -- 2019 -- 4561-9》是东南亚的一件蛋白印相作品，来源页著录创作年代约为2019年，作者为Dietmar Rabich。本条目依据维基共享资源文件页及其许可元数据整理，作为东南亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+《Singapore (SG), Marina Bay -- 2019 -- 4561-9》（Dietmar Rabich，约2019年）以蛋白印相创作，属于东南亚的日常题材。它可作为理解东南亚历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
 
 东南亚的图像历史跨越多种媒介、语言与政治共同体。蛋白印相作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 东南亚绘画传统横跨大陆与群岛：蒲甘、阿瑜陀耶、吴哥与爪哇的寺观壁画，越南绢画与漆画，马来与印尼宫廷图像，菲律宾宗教画和19世纪学院派，以及20世纪民族独立后的现代绘画。岛屿海洋贸易、印度化、伊斯兰化、西班牙与荷兰殖民体系及本地宫廷赞助共同塑造了多样风格。
 
-本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入东南亚的蛋白印相样本，用于完成区域配额并扩展该地区在2019年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入东南亚的蛋白印相样本，用于扩展该地区在2019年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
 ![Singapore (SG), Marina Bay -- 2019 -- 4561-9](https://photo21c.chenhua.net/photos/2010s/curated-sea-2019-singapore-sg-marina-bay-2019-456-019e84-bad9d21f.jpg)
 
-Singapore (SG), Marina Bay -- 2019 -- 4561-9 is a albumen print from Southeast Asia, dated around 2019; see the Wikimedia Commons file page for cataloguing.
+Dated around 2019 and attributed to Dietmar Rabich, Singapore (SG), Marina Bay -- 2019 -- 4561-9 uses Albumen print to address everyday life imagery in the visual culture of Southeast Asia. Read it as part of Historical photography of Southeast Asia, comparing its composition and surface with related works from the same region and period.
 
 The visual history of Southeast Asia spans many media, languages and political communities. Albumen print works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

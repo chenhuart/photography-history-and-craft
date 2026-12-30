@@ -74,6 +74,15 @@ note: '一张约 1867–78 年的照片：《贝鲁特的穆斯林妇女：城�
   补充：画面为贝鲁特穆斯林妇女城市装束，服饰与人物构成主体；观看时先找服饰的形制，再看人物的姿态。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Femmes musulmanes Syriennes à Beyrouth, Costume de Ville》，作者或署名为Félix Bonfils，年代著录为c.
+  1867–78。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Femmes musulmanes Syriennes à Beyrouth, Costume de Ville by Félix Bonfils (c. 1867) is a photographic print
+  work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider
+  how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1867–78，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Femmes musulmanes Syriennes à Beyrouth, Costume de Ville (Félix Bonfils,
+  1867) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Femmes musulmanes Syriennes à Beyrouth, Costume de Ville](https://photo19c.chenhua.net/photos/1860s/cle-2ecf085c-d2eb30fe.jpg)
@@ -84,3 +93,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这张照片先读衣料与头巾的层叠：邦菲尔斯的服饰照片是 19 世纪的「民族志幻灯片」，细节丰富但视角外来——类型志的价值与偏见并存，读图时要两头都看见。
 补充：画面为贝鲁特穆斯林妇女城市装束，服饰与人物构成主体；观看时先找服饰的形制，再看人物的姿态。
+
+## English
+
+Femmes musulmanes Syriennes à Beyrouth, Costume de Ville by Félix Bonfils (c. 1867) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Femmes musulmanes Syriennes à Beyrouth, Costume de Ville (Félix Bonfils, 1867) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -68,6 +68,14 @@ note: '一张法国博物馆修复研究中心（C2RMF）修复版蒙娜丽莎�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: bc7e67bc8d775b9cf7569efb69a56696a8e35afd391cbf8574b897fbee4c3c34
+description_zh: 本页是一件收录于欧洲图像序列的摄影文献《C2RMF 修复版蒙娜丽莎》，作者或署名为Leonardo da Vinci，年代著录为between 1503 and 1506 date QS:P,+1503-00。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1503 and attributed to Leonardo da Vinci, Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg
+  uses photography to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件摄影样本，年代著录为between 1503 and 1506 date QS:P,+1503-00，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg (Leonardo da Vinci, 1503) serves
+  as a photography example of selected themes imagery and a point of comparison with related works from the same region and
+  across regions.
 ---
 
 
@@ -76,3 +84,9 @@ image_sha256: bc7e67bc8d775b9cf7569efb69a56696a8e35afd391cbf8574b897fbee4c3c34
 一张法国博物馆修复研究中心（C2RMF）修复版蒙娜丽莎的摄影影像，原画约作于 1503 至 1506 年间，记录署名列奥纳多·达·芬奇，来源维基共享资源，公有领域。画面呈现的是卢浮宫藏蒙娜丽莎经修复清理后的样貌——清除了发黄的旧光油与后世重绘层，图像比修复前的版本更明亮通透。修版与改画从古典时代就难分彼此：清理可以除去数世纪的油污与清漆，但越过某条线就成了改画——C2RMF 的修复版蒙娜丽莎与菲茨杰拉德肖像的修复版，都在问同一个问题：修复与篡改的边界在哪。伦理讨论古已有之，技术只是让边界更模糊——当算法能一键完成「修复」，意图与告知的分量反而更重。
 
 这张图先想两个版本的对照：修复前去掉了什么、保住了什么——修复不是让它变新，是让它回到接近被制作时的状态，每一步都要有依据。
+
+## English
+
+Dated around 1503 and attributed to Leonardo da Vinci, Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg uses photography to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg (Leonardo da Vinci, 1503) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

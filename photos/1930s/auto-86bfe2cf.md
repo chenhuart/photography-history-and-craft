@@ -39,11 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T11:36:15'
   raw_license: Public domain
   credit: Banser
-  description: 'Maastricht, Ambachtsschool St Maartenslaan, bankwerkerij, 1930 | Leslokaal van de Ambachtsschool
-    aan de Sint Maartenslaan in Maastricht. Afdeling metaalbewerking met draaibanken. Fotocollectie RHCL Maastricht,
-    GAM 279. | .mw-parser-output .smallcaps{font-variant:small-caps} C.G. van der Grinten (1994): De Ambachtsschool
-    , page 26-27. Maastrichts Silhouet #35. Stichting Historische Reeks Maastricht, Maastricht. ISBN 90-70356-64-3
-    | 1930'
+  description: 'Maastricht, Ambachtsschool St Maartenslaan, bankwerkerij, 1930 | Leslokaal van de Ambachtsschool aan de Sint
+    Maartenslaan in Maastricht. Afdeling metaalbewerking met draaibanken. Fotocollectie RHCL Maastricht, GAM 279. | .mw-parser-output
+    .smallcaps{font-variant:small-caps} C.G. van der Grinten (1994): De Ambachtsschool , page 26-27. Maastrichts Silhouet
+    #35. Stichting Historische Reeks Maastricht, Maastricht. ISBN 90-70356-64-3 | 1930'
   date_original: '1930'
   source_ref: File:Maastricht, Ambachtsschool St Maartenslaan, bankwerkerij, 1930.jpg
   file_or_record: File:Maastricht, Ambachtsschool St Maartenslaan, bankwerkerij, 1930.jpg
@@ -74,8 +73,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: a8a0bfb916439db7505f5988229ffdfec107feb4e1bcaafbbb243baf30f447bb
 image_processing: long-edge-1600-q82
-note: '一张 1930 年的荷兰纪实照片：马斯特里赫特工艺学校（Ambachtsschool St Maartenslaan）的钳工房（bankwerkerij）。源站著录：这是该校位于 Sint Maartenslaan
-  的金属加工系教室，配有车床；画面为教学场景。影像出自马斯特里赫特历史收藏（RHCL Maastricht，GAM 279），摄影署名 Banser。经维基共享资源开放，公有领域。
+note: '一张 1930 年的荷兰纪实照片：马斯特里赫特工艺学校（Ambachtsschool St Maartenslaan）的钳工房（bankwerkerij）。源站著录：这是该校位于 Sint Maartenslaan 的金属加工系教室，配有车床；画面为教学场景。影像出自马斯特里赫特历史收藏（RHCL
+  Maastricht，GAM 279），摄影署名 Banser。经维基共享资源开放，公有领域。
 
 
   画面以钳工教室为主体：车床设备、工作台与学员构成场景；与同校锻工焊接教室照片（auto-13eeaebc）同属系列，这张记录的是金属加工的钳工专业——工艺学校的各专业教室照片构成完整的职业教育档案。
@@ -87,6 +86,15 @@ note: '一张 1930 年的荷兰纪实照片：马斯特里赫特工艺学校（A
   看这张照片先找车床的排列与工作台布局——教学空间的功能分区；一张照片里的钳工房，是工业教育的物质基础。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Maastricht, Ambachtsschool St Maartenslaan, bankwerkerij, 1930》，作者或署名为Banser，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Maastricht, Ambachtsschool St Maartenslaan, bankwerkerij, 1930 (Banser, c. 1930) is a photographic print work
+  from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1930，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Maastricht, Ambachtsschool St Maartenslaan, bankwerkerij, 1930 (Banser,
+  1930) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Maastricht, Ambachtsschool St Maartens](https://photo20c.chenhua.net/photos/1930s/auto-86bfe2cf-a8a0bfb9.jpg)
@@ -98,3 +106,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1930 年的荷兰工艺学校培养工业技工，马斯特里赫特的 Ambachtsschool 是地区职业教育机构；系列教室照片出自地方历史收藏，是研究地区教育史与工业史的常规材料。
 
 看这张照片先找车床的排列与工作台布局——教学空间的功能分区；一张照片里的钳工房，是工业教育的物质基础。
+
+## English
+
+Maastricht, Ambachtsschool St Maartenslaan, bankwerkerij, 1930 (Banser, c. 1930) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Maastricht, Ambachtsschool St Maartenslaan, bankwerkerij, 1930 (Banser, 1930) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

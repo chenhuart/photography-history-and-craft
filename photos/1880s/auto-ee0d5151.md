@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T10:03:06'
   raw_license: Public domain
   credit: Charles Reutlinger
-  description: Edmond Hébert Reutlinger BNF Gallica | Edmond Hébert (1812-1890), french geologist and paleontologist.
-    | Bibliothèque nationale de France | circa 1880 date QS:P,+1880-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Edmond Hébert Reutlinger BNF Gallica | Edmond Hébert (1812-1890), french geologist and paleontologist. | Bibliothèque
+    nationale de France | circa 1880 date QS:P,+1880-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1880'
   source_ref: File:Edmond Hébert Reutlinger BNF Gallica.jpg
   file_or_record: File:Edmond Hébert Reutlinger BNF Gallica.jpg
@@ -69,8 +69,7 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 877fa4fb3d1fa350e812044864a8d27dc5adbf47cee87771cdd9cb9bce2611ac
 image_processing: long-edge-1600-q82
-note: '一张约 1880 年的摄影影像：地质学家与古生物学家埃德蒙·埃贝尔（Edmond Hébert，1812–1890）的肖像，记录者查尔斯·罗特林热（Charles Reutlinger），藏于法国国家图书馆（BnF
-  Gallica）；来源维基共享资源，公有领域。
+note: '一张约 1880 年的摄影影像：地质学家与古生物学家埃德蒙·埃贝尔（Edmond Hébert，1812–1890）的肖像，记录者查尔斯·罗特林热（Charles Reutlinger），藏于法国国家图书馆（BnF Gallica）；来源维基共享资源，公有领域。
 
 
   源站著录交代了人物与出处：照片收入法国国家图书馆的 Gallica 数字档案，约 1880 年。罗特林热是 19 世纪巴黎著名的照相馆经营者，其工作室照片以文艺界与学术界人物肖像著称；埃贝尔是法国地质学与古生物学先驱，巴黎索邦的教授——这张肖像属于学者影像档案，照片多用于学术纪念与出版插图。
@@ -82,6 +81,14 @@ note: '一张约 1880 年的摄影影像：地质学家与古生物学家埃德�
   看这张照片先看人物的学者姿态——书桌、书籍或手稿往往入镜；再想肖像的用途：它既是个人记录，也是学科史的图像证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Edmond Hébert Reutlinger BNF Gallica》，作者或署名为Charles Reutlinger，年代著录为1880。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Edmond Hébert Reutlinger BNF Gallica (Charles Reutlinger, c. 1880) is a photographic print work from transregional
+  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1880，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Edmond Hébert Reutlinger BNF Gallica (Charles Reutlinger, 1880) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Edmond Hébert Reutlinger BNF Gallica](https://photo19c.chenhua.net/photos/1880s/auto-ee0d5151-877fa4fb.jpg)
@@ -93,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1880 年代，学者肖像经照相馆制作后进入图书馆与出版系统，是「知识人形象」的图像化。
 
 看这张照片先看人物的学者姿态——书桌、书籍或手稿往往入镜；再想肖像的用途：它既是个人记录，也是学科史的图像证据。
+
+## English
+
+Edmond Hébert Reutlinger BNF Gallica (Charles Reutlinger, c. 1880) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Edmond Hébert Reutlinger BNF Gallica (Charles Reutlinger, 1880) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

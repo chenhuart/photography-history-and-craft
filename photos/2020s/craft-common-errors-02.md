@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-10T21:55:10'
   raw_license: CC BY 2.0
   credit: Own work
-  description: A person is focused on their modern camera, adjusting settings while seated in a cozy indoor setting.
-    Soft lighting and comfortable surroundings create a warm atmosphere for photography.
+  description: A person is focused on their modern camera, adjusting settings while seated in a cozy indoor setting. Soft
+    lighting and comfortable surroundings create a warm atmosphere for photography.
   date_original: '2023-04-22 13:31:01'
   source_ref: File:Person holds a modern camera while preparing to capture moments in a cozy indoor setting.jpg
   file_or_record: File:Person holds a modern camera while preparing to capture moments in a cozy indoor setting.jpg
@@ -70,6 +70,15 @@ note: '一张 2023 年 4 月 22 日下午拍摄的照片：举起相机准备拍
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 3a931563f009ac1ddb103127cbee120d1f0e07740b79946b14773e9151b192ef
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《拍摄前检查相机》，作者或署名为Shixart1985，年代著录为2023-04-22 13:31:01。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Person holds a modern camera while preparing to capture moments in a cozy indoor setting.j by Shixart1985
+  (c. 2023) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens
+  a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source
+  record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2023-04-22 13:31:01，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Person holds a modern camera while preparing to capture moments in a
+  cozy indoor (Shixart1985, 2023) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 
@@ -82,3 +91,9 @@ image_sha256: 3a931563f009ac1ddb103127cbee120d1f0e07740b79946b14773e9151b192ef
 举起相机准备拍摄的姿态，就是「检查」的身体语言——取景、对焦、曝光参数在按下快门前逐项过一遍，能挡住大多数低级失误。
 
 看这张照片先找握持的姿态：相机举到眼前、手指在快门上——按下快门前的那一秒检查，就是这张照片记录的全部内容。
+
+## English
+
+Person holds a modern camera while preparing to capture moments in a cozy indoor setting.j by Shixart1985 (c. 2023) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Person holds a modern camera while preparing to capture moments in a cozy indoor (Shixart1985, 2023) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

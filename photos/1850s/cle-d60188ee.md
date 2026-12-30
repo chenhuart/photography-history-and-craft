@@ -75,6 +75,13 @@ note: '一张 1854 年的照片：题名「卢克索景观」（View of Luxor）
   格林是这批藏品里少数英年早逝的摄影师，存世影像因此几乎每一帧都有文献分量。看这张照片先找神庙柱廊的进深：格林的镜头会把「空间」拍成「结构」——你能数出柱距，就触摸到了他的考古学。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《View of Luxor》，作者或署名为John Beasley Greene，年代著录为1854。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: View of Luxor (John Beasley Greene, c. 1854) is a photographic print work from West Asia and North Africa,
+  placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture
+  and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1854，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the West Asia and North Africa sequence, View of Luxor (John Beasley Greene, 1854) serves as a photographic
+  print example of landscape imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![View of Luxor](https://photo19c.chenhua.net/photos/1850s/cle-d60188ee-92c18267.jpg)
@@ -84,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 格林是摄影史上早逝的天才：他在埃及与叙利亚的考察中拍摄了大量古迹影像，作品以「考古眼睛」著称——不只拍风景，更拍建筑细部与铭文，比同时代多数旅行摄影师更接近学术记录。卢克索的神庙与陵墓在 1850 年代正被欧洲学界系统「读取」，摄影是这场读取的最新工具。格林 1856 年因在埃及期间潜水感染去世，年仅二十四岁，存世作品因此几乎每一帧都值得细读。
 
 格林是这批藏品里少数英年早逝的摄影师，存世影像因此几乎每一帧都有文献分量。看这张照片先找神庙柱廊的进深：格林的镜头会把「空间」拍成「结构」——你能数出柱距，就触摸到了他的考古学。
+
+## English
+
+View of Luxor (John Beasley Greene, c. 1854) is a photographic print work from West Asia and North Africa, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the West Asia and North Africa sequence, View of Luxor (John Beasley Greene, 1854) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

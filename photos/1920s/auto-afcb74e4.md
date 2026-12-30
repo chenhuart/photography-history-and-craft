@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin silver print, from the National Portrait
-  Gallery - NPG-NPG 95 88Steinmetz-000001
+title: Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin silver print, from the National Portrait Gallery
+  - NPG-NPG 95 88Steinmetz-000001
 title_original: Charles Proteus Steinmetz by an uniden
 title_note: 按源站题名补全
 year: 1920
@@ -40,20 +40,20 @@ license_snapshot:
   fetched_at: '2026-11-08T22:10:21'
   raw_license: CC0
   credit: unidentified artist
-  description: Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin silver print, from the National
-    Portrait Gallery - NPG-NPG 95 88Steinmetz-000001 | Charles Proteus Steinmetz by an unidentified artist, c. 1920,
-    gelatin silver print, from the National Portrait Gallery which has explicitly released this digital image under
-    the CC0 license. ( https://npg.si.edu/object/npg_NPG.95.88 ) | National Portrait Gallery | circa 1920 date QS:P,+1920-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin silver print, from the National Portrait
+    Gallery - NPG-NPG 95 88Steinmetz-000001 | Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin silver
+    print, from the National Portrait Gallery which has explicitly released this digital image under the CC0 license. ( https://npg.si.edu/object/npg_NPG.95.88
+    ) | National Portrait Gallery | circa 1920 date QS:P,+1920-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1920'
-  source_ref: File:Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin silver print, from the
-    National Portrait Gallery - NPG-NPG 95 88Steinmetz-000001.jpg
-  file_or_record: File:Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin silver print, from
-    the National Portrait Gallery - NPG-NPG 95 88Steinmetz-000001.jpg
+  source_ref: File:Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin silver print, from the National Portrait
+    Gallery - NPG-NPG 95 88Steinmetz-000001.jpg
+  file_or_record: File:Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin silver print, from the National
+    Portrait Gallery - NPG-NPG 95 88Steinmetz-000001.jpg
 evidence:
   claim: 1920 《Charles Proteus Steinmetz by an uniden》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin silver print, from the
-    National Portrait Gallery - NPG-NPG 95 88Steinmetz-000001.jpg
+  catalog_id: File:Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin silver print, from the National Portrait
+    Gallery - NPG-NPG 95 88Steinmetz-000001.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Charles_Proteus_Steinmetz_by_an_unidentified_artist,_c._1920,_gelatin_silver_print,_from_the_National_Portrait_Gallery_-_NPG-NPG_95_88Steinmetz-000001.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -89,6 +89,15 @@ note: '一张约 1920 年的银盐肖像照片：电气工程师 Charles Proteus
   看这张照片先看人物的姿态与面部——眼镜、西装与沉静的表情，是「科学家」这一公共形象的定型样本；照片不解释成就，但它定义了成就应有的样子。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin silver pri》，作者或署名为作者不详（源站未著录），年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1920 by the attributed maker, Charles Proteus Steinmetz by an unidentified artist, c. 1920,
+  gelatin silver print, from t belongs to the visual tradition of transregional contexts and is rendered in photographic print.
+  It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then
+  check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin
+  silver pri (the attributed maker, 1920) serves as a photographic print example of selected themes imagery and a point of
+  comparison with related works from the same region and across regions.
 ---
 
 ![Charles Proteus Steinmetz by an uniden](https://photo20c.chenhua.net/photos/1920s/auto-afcb74e4-bdb4e8d5.jpg)
@@ -100,3 +109,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Steinmetz 是通用电气公司的传奇工程师，以交流电理论计算闻名，其形象频繁出现于当时的报刊与专利文献；这张画廊藏肖像即科技名人影像档案的一部分，肖像的功能是确立公共形象，而非记录私人瞬间。
 
 看这张照片先看人物的姿态与面部——眼镜、西装与沉静的表情，是「科学家」这一公共形象的定型样本；照片不解释成就，但它定义了成就应有的样子。
+
+## English
+
+Created around 1920 by the attributed maker, Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin silver print, from t belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin silver pri (the attributed maker, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

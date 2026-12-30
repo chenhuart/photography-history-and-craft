@@ -39,12 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-09T07:24:27'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: 'Young man carrying fruit of a breadfruit tree, Fiji, ca.1900-1930 | Young man carrying fruit of
-    a breadfruit tree, Fiji, ca.1900-1930. Cueillette du fruit de l''arbre a pain. - Archipel des Fidji." ("Gathering
-    of the fruit of breadfruit tree. - Archipelago of Fiji.") A young indigenous man carries seven round pieces
-    of fruit on his shoulder.; The postcard was issued by "Missions des Peres Maristes en Oceanie" a Catholic mission
-    agency. The back of the postcard is blank and contains printed information from the publisher: "Sous-Procure
-    des Missions - 6, Rue de Bagneux, Paris-VIe. | University of'
+  description: 'Young man carrying fruit of a breadfruit tree, Fiji, ca.1900-1930 | Young man carrying fruit of a breadfruit
+    tree, Fiji, ca.1900-1930. Cueillette du fruit de l''arbre a pain. - Archipel des Fidji." ("Gathering of the fruit of breadfruit
+    tree. - Archipelago of Fiji.") A young indigenous man carries seven round pieces of fruit on his shoulder.; The postcard
+    was issued by "Missions des Peres Maristes en Oceanie" a Catholic mission agency. The back of the postcard is blank and
+    contains printed information from the publisher: "Sous-Procure des Missions - 6, Rue de Bagneux, Paris-VIe. | University
+    of'
   date_original: '1900'
   source_ref: File:Young man carrying fruit of a breadfruit tree, Fiji, ca.1900-1930.jpg
   file_or_record: File:Young man carrying fruit of a breadfruit tree, Fiji, ca.1900-1930.jpg
@@ -75,8 +75,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 89b11ede1edb13412437542fe0df17acee266a6f27a293cf32ba565048bdef6f
 image_processing: long-edge-1600-q82
-note: '一张约 1900 至 1930 年代斐济明信片：一名斐济青年肩扛面包果，作者不详，公有领域。源站著录给出双语文句——「面包果的采摘——斐济群岛」（法文与英文对照）；明信片由法国天主教传教组织「Missions
-  des Pères Maristes」（圣母圣心会）发行；画面中，青年肩上扛着七个圆形的面包果。
+note: '一张约 1900 至 1930 年代斐济明信片：一名斐济青年肩扛面包果，作者不详，公有领域。源站著录给出双语文句——「面包果的采摘——斐济群岛」（法文与英文对照）；明信片由法国天主教传教组织「Missions des Pères
+  Maristes」（圣母圣心会）发行；画面中，青年肩上扛着七个圆形的面包果。
 
 
   面包果是南太平洋的主粮作物，一株面包果树即可养活一名成人，斐济群岛的村落以面包果为日常饮食的核心，采摘与储运是村落劳动的常规内容；世纪之交，圣母圣心会在斐济有传教据点，这类明信片既是传教区的记录，也是面向欧洲发行方的「风物证物」——南太平洋在殖民时代影像里的标准形象，往往由传教士与旅行者的镜头供给。照片经维基共享资源开放，公有领域。
@@ -85,6 +85,14 @@ note: '一张约 1900 至 1930 年代斐济明信片：一名斐济青年肩扛�
   看这张明信片先数肩上的果子：七个面包果的重量与姿态，是这座群岛饮食与劳动最直观的一张名片。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于大洋洲图像序列的明信片文献《Young man carrying fruit of a breadfruit tree, Fiji, ca.1900-1930》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Young man carrying fruit of a breadfruit tree, Fiji, ca.1900-1930 by the attributed maker (c. 1900) is a
+  photographic print work in the regional visual tradition tradition of Oceania. The image opens a selected themes theme:
+  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为大洋洲序列补充一件明信片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Oceania sequence, Young man carrying fruit of a breadfruit tree, Fiji, ca.1900-1930 (the attributed maker,
+  1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Young man carrying fruit of a breadfru](https://photo20c.chenhua.net/photos/1900s/auto-4beb0b11-89b11ede.jpg)
@@ -94,3 +102,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 面包果是南太平洋的主粮作物，一株面包果树即可养活一名成人，斐济群岛的村落以面包果为日常饮食的核心，采摘与储运是村落劳动的常规内容；世纪之交，圣母圣心会在斐济有传教据点，这类明信片既是传教区的记录，也是面向欧洲发行方的「风物证物」——南太平洋在殖民时代影像里的标准形象，往往由传教士与旅行者的镜头供给。照片经维基共享资源开放，公有领域。
 
 看这张明信片先数肩上的果子：七个面包果的重量与姿态，是这座群岛饮食与劳动最直观的一张名片。
+
+## English
+
+Young man carrying fruit of a breadfruit tree, Fiji, ca.1900-1930 by the attributed maker (c. 1900) is a photographic print work in the regional visual tradition tradition of Oceania. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Oceania sequence, Young man carrying fruit of a breadfruit tree, Fiji, ca.1900-1930 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

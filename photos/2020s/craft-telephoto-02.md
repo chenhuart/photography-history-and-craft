@@ -59,19 +59,24 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Carl_Zeiss_Jena_Triotar_135_mm_fr_02.jpg/1920px-Carl_Zeiss_Jena_Triotar_135_mm_fr_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/57/Carl_Zeiss_Jena_Triotar_135_mm_fr_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: '一张 2022 年 9 月 11 日下午拍摄的镜头照片：卡尔·蔡司·延那 Triotar 135mm 中远摄镜头，Alexey V. Kurochkin 摄，CC BY-SA 4.0 授权；源站题名即「Carl
-  Zeiss Jena Triotar 135 mm」。
+note: '一张 2022 年 9 月 11 日下午拍摄的镜头照片：卡尔·蔡司·延那 Triotar 135mm 中远摄镜头，Alexey V. Kurochkin 摄，CC BY-SA 4.0 授权；源站题名即「Carl Zeiss Jena
+  Triotar 135 mm」。
 
-  原注的读法是「东德经典设计」：三层结构校正至大光圈。长焦镜头压缩空间、夸张背景：同一距离，长焦把远处拉近、把前后景压扁；135mm、200mm 的人像长焦与体育长焦，核心都是「隔离」——把主体从杂乱背景里拎出来。Triotar
-  是蔡司·延那的经典三层设计，东德时期大量生产。
+  原注的读法是「东德经典设计」：三层结构校正至大光圈。长焦镜头压缩空间、夸张背景：同一距离，长焦把远处拉近、把前后景压扁；135mm、200mm 的人像长焦与体育长焦，核心都是「隔离」——把主体从杂乱背景里拎出来。Triotar 是蔡司·延那的经典三层设计，东德时期大量生产。
 
-  看这支镜头先认结构：Triotar 的三层设计与 135mm 焦距——长焦把空间压扁、把主体隔离，这是它的副作用也是魅力；东德时期的蔡司·延那光学工业，把 Triotar 的三层设计做成了量产经典——今天二手市场上的这支
-  135mm，正是那段工业史的流通物。
+  看这支镜头先认结构：Triotar 的三层设计与 135mm 焦距——长焦把空间压扁、把主体隔离，这是它的副作用也是魅力；东德时期的蔡司·延那光学工业，把 Triotar 的三层设计做成了量产经典——今天二手市场上的这支 135mm，正是那段工业史的流通物。
 
   镜身的铭文与结构细节在画面里清晰可辨——东德时期光学工业的量产经典，其形态被直接记录，二手流通物的身世一目了然。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 96924dbd10b9ce49bf578d5d4de9b2ede080599974cc501a68601eacf3b2ca37
+description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《蔡司 Triotar 135mm 镜头》，作者或署名为Alexey V. Kurochkin，年代著录为2022-09-11 14:15:45。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Carl Zeiss Jena Triotar 135 mm fr 02.jpg (Alexey V. Kurochkin, c. 2022) is a photographic print work from
+  Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2022-09-11 14:15:45，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Carl Zeiss Jena Triotar 135 mm fr 02.jpg (Alexey V. Kurochkin, 2022) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -84,3 +89,9 @@ image_sha256: 96924dbd10b9ce49bf578d5d4de9b2ede080599974cc501a68601eacf3b2ca37
 看这支镜头先认结构：Triotar 的三层设计与 135mm 焦距——长焦把空间压扁、把主体隔离，这是它的副作用也是魅力；东德时期的蔡司·延那光学工业，把 Triotar 的三层设计做成了量产经典——今天二手市场上的这支 135mm，正是那段工业史的流通物。
 
 镜身的铭文与结构细节在画面里清晰可辨——东德时期光学工业的量产经典，其形态被直接记录，二手流通物的身世一目了然。
+
+## English
+
+Carl Zeiss Jena Triotar 135 mm fr 02.jpg (Alexey V. Kurochkin, c. 2022) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Carl Zeiss Jena Triotar 135 mm fr 02.jpg (Alexey V. Kurochkin, 2022) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

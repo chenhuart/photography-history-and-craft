@@ -37,12 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-08T21:57:39'
   raw_license: Public domain
   credit: Appears to form part of Panama Canal Commission collection.
-  description: 'Construction of Panama Canal, Isthmian Historical Society, ca1913 | TITLE: [Construction of Panama
-    Canal] CALL NUMBER: PAN FOR GEOG - Panama no. 9 (F size) [P&P] REPRODUCTION NUMBER: LC-USZ62-121883 (b&w film
-    copy neg.) No known restrictions on publication. SUMMARY: May be Culebra Cut. MEDIUM: 1 photographic print :
-    gelatin silver ; 10 x 58.5 in. NOTES: Stamped on front: "Isthmian Historical Society". Title devised by cataloger.
-    Appears to form part of Panama Canal Commission collection transferred from LC Hispanic Division in 1983. Transfer;
-    LC Manuscript Division (Panama Canal Commission (Ca'
+  description: 'Construction of Panama Canal, Isthmian Historical Society, ca1913 | TITLE: [Construction of Panama Canal]
+    CALL NUMBER: PAN FOR GEOG - Panama no. 9 (F size) [P&P] REPRODUCTION NUMBER: LC-USZ62-121883 (b&w film copy neg.) No known
+    restrictions on publication. SUMMARY: May be Culebra Cut. MEDIUM: 1 photographic print : gelatin silver ; 10 x 58.5 in.
+    NOTES: Stamped on front: "Isthmian Historical Society". Title devised by cataloger. Appears to form part of Panama Canal
+    Commission collection transferred from LC Hispanic Division in 1983. Transfer; LC Manuscript Division (Panama Canal Commission
+    (Ca'
   date_original: '1913'
   source_ref: File:Construction of Panama Canal, Isthmian Historical Society, ca1913.jpg
   file_or_record: File:Construction of Panama Canal, Isthmian Historical Society, ca1913.jpg
@@ -73,8 +73,7 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 313d374cdad32e176dee2ea7015ce10ae15ed57efb97835f2199cc16e5bab9c8
 image_processing: long-edge-1600-q82
-note: '一张约 1913 年的明胶银盐照片：巴拿马运河的伊士密地峡施工场景。记录疑出自巴拿马运河委员会档案，藏美国国会图书馆，公有领域；源站著录判断画面可能为库莱布拉峡道（Culebra Cut），印相尺寸 10×58.5
-  英寸。
+note: '一张约 1913 年的明胶银盐照片：巴拿马运河的伊士密地峡施工场景。记录疑出自巴拿马运河委员会档案，藏美国国会图书馆，公有领域；源站著录判断画面可能为库莱布拉峡道（Culebra Cut），印相尺寸 10×58.5 英寸。
 
 
   库莱布拉峡道是巴拿马运河工程中最艰巨的一段：凿开大陆分水岭的岩层、并持续排除塌方形成的数亿方土方，耗费了数年的蒸汽铲与炸药。1913 年前后正是峡道开挖的高潮期，这类现场照片多由工程委员会自行拍摄存档，作为工程的官方记录与宣传材料；印上的
@@ -84,6 +83,16 @@ note: '一张约 1913 年的明胶银盐照片：巴拿马运河的伊士密地�
   来源为美国国会图书馆藏巴拿马运河影像（复制号 LC-USZ62-121883），明胶银盐印相，公有领域。看这张照片先注意 10×58.5 英寸的超宽画幅——这种横幅格式适合呈现峡道的绵延纵深，画面的『长』本身就是工程规模的证据；沿水平方向找蒸汽铲与运土轨道，它们是主角。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Construction of Panama Canal, Isthmian》，作者或署名为Appears to form part of Panama Canal
+  Com，年代著录为1913。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Construction of Panama Canal, Isthmian by Appears to form part of Panama Canal Commission co (c. 1913) is
+  a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected
+  themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
+  the object.'
+why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1913，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Construction of Panama Canal, Isthmian (Appears to form part of Panama
+  Canal Com, 1913) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![Construction of Panama Canal, Isthmian](https://photo20c.chenhua.net/photos/1910s/auto-77d71c5a-313d374c.jpg)
@@ -93,3 +102,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 库莱布拉峡道是巴拿马运河工程中最艰巨的一段：凿开大陆分水岭的岩层、并持续排除塌方形成的数亿方土方，耗费了数年的蒸汽铲与炸药。1913 年前后正是峡道开挖的高潮期，这类现场照片多由工程委员会自行拍摄存档，作为工程的官方记录与宣传材料；印上的 Isthmian Historical Society 戳记说明它曾被地方历史团体收藏流转。
 
 来源为美国国会图书馆藏巴拿马运河影像（复制号 LC-USZ62-121883），明胶银盐印相，公有领域。看这张照片先注意 10×58.5 英寸的超宽画幅——这种横幅格式适合呈现峡道的绵延纵深，画面的『长』本身就是工程规模的证据；沿水平方向找蒸汽铲与运土轨道，它们是主角。
+
+## English
+
+Construction of Panama Canal, Isthmian by Appears to form part of Panama Canal Commission co (c. 1913) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Construction of Panama Canal, Isthmian (Appears to form part of Panama Canal Com, 1913) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

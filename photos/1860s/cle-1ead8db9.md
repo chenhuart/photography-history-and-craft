@@ -73,6 +73,13 @@ note: '一张约 1860–65 年的照片：《母亲与孩子》（Mother and Chi
   补充：画面为母亲与孩子，人物亲密姿态构成主体；观看时先找两人的位置关系，再看背景处理。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Mother and Child》，作者或署名为作者不详（源站未著录），年代著录为c. 1860–65。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1860 by the attributed maker, Mother and Child belongs to the visual tradition of transregional
+  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1860–65，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Mother and Child (the attributed maker, 1860) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Mother and Child](https://photo19c.chenhua.net/photos/1860s/cle-1ead8db9-289771c6.jpg)
@@ -83,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这张照片先注意两人的视线方向：母亲看向镜头、孩子看向别处，是那个年代合影的常态——孩子坐不住，镜头等不了，照片于是记录了「一瞬间的驯服」。
 补充：画面为母亲与孩子，人物亲密姿态构成主体；观看时先找两人的位置关系，再看背景处理。
+
+## English
+
+Created around 1860 by the attributed maker, Mother and Child belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Mother and Child (the attributed maker, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

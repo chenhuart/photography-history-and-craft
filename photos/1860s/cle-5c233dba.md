@@ -77,6 +77,14 @@ note: '一帧摄于 1863 至 1870 年间的印度建筑照片：阿格拉附近�
   看这张照片先找建筑的整体几何：八角形的体量、中央穹顶与门洞的层次——再对照今日实景，留意百余年间周围地貌与植被的变化。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Secundra Near Agra. The Mausoleum of the Emperor Akbar》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Secundra Near Agra. The Mausoleum of the Emperor Akbar by Samuel Bourne (c. 1863) is a photographic print
+  work in the regional visual tradition tradition of South Asia. The image opens a selected themes theme: consider how the
+  main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Secundra Near Agra. The Mausoleum of the Emperor Akbar (Samuel Bourne, 1863) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Secundra Near Agra. The Mausoleum of the Emperor Akbar](https://photo19c.chenhua.net/photos/1860s/cle-5c233dba-367a3a93.jpg)
@@ -88,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代英国摄影界出现一批「旅行摄影师」，伯恩与合伙人的印度之旅是其中影响最大的一次：其影集成为西方世界了解莫卧儿建筑的入门读物，也让阿格拉与西克里进入大众视野。CC0 意味着这张照片可自由下载、印刷与再利用。
 
 看这张照片先找建筑的整体几何：八角形的体量、中央穹顶与门洞的层次——再对照今日实景，留意百余年间周围地貌与植被的变化。
+
+## English
+
+Secundra Near Agra. The Mausoleum of the Emperor Akbar by Samuel Bourne (c. 1863) is a photographic print work in the regional visual tradition tradition of South Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the South Asia sequence, Secundra Near Agra. The Mausoleum of the Emperor Akbar (Samuel Bourne, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

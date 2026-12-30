@@ -39,11 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T11:29:24'
   raw_license: Public domain
   credit: Detroit Publishing Co., copyright claimant, publisher.
-  description: Yard of a tenement at Park Ave. LOC det.4a28182 | Yard of a tenement at Park Ave. [Avenue] and 107th
-    St., New York | This image is available from the United States Library of Congress 's Prints and Photographs
-    division under the digital ID det.4a28182 . This tag does not indicate the copyright status of the attached
-    work. A normal copyright tag is still required. See Commons:Licensing . | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
-    .
+  description: Yard of a tenement at Park Ave. LOC det.4a28182 | Yard of a tenement at Park Ave. [Avenue] and 107th St., New
+    York | This image is available from the United States Library of Congress 's Prints and Photographs division under the
+    digital ID det.4a28182 . This tag does not indicate the copyright status of the attached work. A normal copyright tag
+    is still required. See Commons:Licensing . | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902 .
   date_original: '1900'
   source_ref: File:Yard of a tenement at Park Ave. LOC det.4a28182.jpg
   file_or_record: File:Yard of a tenement at Park Ave. LOC det.4a28182.jpg
@@ -74,8 +73,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 9ebc1987d7b72ced077709c14ee2566da7049251a5321ab695c25279e2aa2d4a
 image_processing: long-edge-1600-q82
-note: '一张约 1900 年的纪实照片：纽约帕克大道（Park Avenue）与东 107 街一间公寓的后院。记录署名底特律出版公司（Detroit Publishing Co.），来源维基共享资源，公有领域，藏于美国国会图书馆（编号
-  det.4a28182）；源站著录注明画面为公寓后院（yard of a tenement）。
+note: '一张约 1900 年的纪实照片：纽约帕克大道（Park Avenue）与东 107 街一间公寓的后院。记录署名底特律出版公司（Detroit Publishing Co.），来源维基共享资源，公有领域，藏于美国国会图书馆（编号 det.4a28182）；源站著录注明画面为公寓后院（yard
+  of a tenement）。
 
 
   世纪之交的纽约，帕克大道沿线是快速城市化的区域：公寓（tenement）与后来的高档住宅楼交替出现；这张照片记录的正是公寓的后院——洗衣绳、杂物与邻里生活的私人空间。底特律出版公司拍摄了大量城市社会景观，这类「后院」照片与它的主街照片构成城市生活的两面：前街是门面，后院是日常。看这张照片先找后院的布置：晒衣绳、盆栽与杂物的位置；再看建筑的后立面——与街道正立面完全不同的表情。
@@ -87,6 +86,16 @@ note: '一张约 1900 年的纪实照片：纽约帕克大道（Park Avenue）�
   看这张照片先找晒衣绳与衣物：后院生活的日常证据；再看建筑密度——公寓后院的拥挤程度就是城市住房压力的注脚。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Yard of a tenement at Park Ave. LOC det.4a28182》，作者或署名为Detroit Publishing Co., copyright
+  claima，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Yard of a tenement at Park Ave. LOC det.4a28182 by Detroit Publishing Co., copyright claimant, publis (c.
+  1900) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected
+  themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
+  the object.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Yard of a tenement at Park Ave. LOC det.4a28182 (Detroit Publishing Co., copyright
+  claima, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 ![Yard of a tenement at Park Ave. LOC de](https://photo20c.chenhua.net/photos/1900s/auto-f54a3e93-9ebc1987.jpg)
@@ -98,3 +107,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1900 年的纽约正经历移民涌入与住房紧张；这张照片经国会图书馆编目，公有领域开放。
 
 看这张照片先找晒衣绳与衣物：后院生活的日常证据；再看建筑密度——公寓后院的拥挤程度就是城市住房压力的注脚。
+
+## English
+
+Yard of a tenement at Park Ave. LOC det.4a28182 by Detroit Publishing Co., copyright claimant, publis (c. 1900) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the North America sequence, Yard of a tenement at Park Ave. LOC det.4a28182 (Detroit Publishing Co., copyright claima, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

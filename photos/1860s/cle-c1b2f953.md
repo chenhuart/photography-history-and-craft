@@ -75,6 +75,16 @@ note: '一张约 1860 年的摄影影像：法国演员 Pierre Bocage 与友人�
   看这张照片先看两个人的位置关系与衣着——合影的次序与距离，往往比表情更能说明关系；再看背景是否简单，那是早期肖像的典型布置。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Portrait of the Actor Pierre Bocage and Friend》，作者或署名为Jean-Baptiste Émile Colliau，年代著录为c.
+  1860。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Portrait of the Actor Pierre Bocage and Friend (Jean-Baptiste Émile Colliau, c. 1860) is a photographic print
+  work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look
+  first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
+  and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1860，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Portrait of the Actor Pierre Bocage and Friend (Jean-Baptiste Émile Colliau,
+  1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Portrait of the Actor Pierre Bocage and Friend](https://photo19c.chenhua.net/photos/1860s/cle-c1b2f953-03911e16.jpg)
@@ -84,3 +94,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录极简，画面细节待核；从标题可知这是一帧双人肖像：演员与友人并置入镜，属那个年代常见的纪念性合影。1860 年代正是摄影走向商业化的时期——相机从实验室走进街边影室，拍照从稀罕事变成普通事，演员留影尤其常见：一张肖像既是纪念，也是个人在公众视野里的存在证明。这张照片的价值正在此处：它记录的是一位法国演员的私交时刻，署名摄影家 Colliau 活跃于巴黎摄影圈。
 
 看这张照片先看两个人的位置关系与衣着——合影的次序与距离，往往比表情更能说明关系；再看背景是否简单，那是早期肖像的典型布置。
+
+## English
+
+Portrait of the Actor Pierre Bocage and Friend (Jean-Baptiste Émile Colliau, c. 1860) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Portrait of the Actor Pierre Bocage and Friend (Jean-Baptiste Émile Colliau, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

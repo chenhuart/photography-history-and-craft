@@ -68,13 +68,21 @@ note: '一张 1863 至 1870 年间拍摄的影像：西姆拉（Simla）康伯�
   2024.5.4），以 CC0 开放。
 
 
-  源站著录只给出题名，画面细节待核。西姆拉是英属印度的山地避暑地，Mall 是镇中最主要的林荫大道，康伯米尔桥是镇上的地标——这类照片拍的是殖民社会的公共空间：林荫道、桥梁、远处的山，构成英国官员度假场景的背景板。1860
-  年代 Bourne 的影像多在印度各地拍摄并刊行，这类风景照片是当时旅行图集的标配。西姆拉在 1860 年代正处于快速建设期，Mall 与桥梁是这座山地城镇最早成型的公共空间。
+  源站著录只给出题名，画面细节待核。西姆拉是英属印度的山地避暑地，Mall 是镇中最主要的林荫大道，康伯米尔桥是镇上的地标——这类照片拍的是殖民社会的公共空间：林荫道、桥梁、远处的山，构成英国官员度假场景的背景板。1860 年代 Bourne
+  的影像多在印度各地拍摄并刊行，这类风景照片是当时旅行图集的标配。西姆拉在 1860 年代正处于快速建设期，Mall 与桥梁是这座山地城镇最早成型的公共空间。
 
 
   看这张照片先找道路与桥的走向：人工建设的秩序如何摆进山地；再看树冠与远景——Mall 的景观价值正在于「建设过的自然」，这也是读殖民山地城镇的一把钥匙。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Simla. The Mall near Combermere Bridge》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1863 and attributed to Samuel Bourne, Simla. The Mall near Combermere Bridge uses photographic
+  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Simla. The Mall near Combermere Bridge (Samuel Bourne, 1863) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Simla. The Mall near Combermere Bridge](https://photo19c.chenhua.net/photos/1860s/cle-d3b861a5-17b1d79a.jpg)
@@ -84,3 +92,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录只给出题名，画面细节待核。西姆拉是英属印度的山地避暑地，Mall 是镇中最主要的林荫大道，康伯米尔桥是镇上的地标——这类照片拍的是殖民社会的公共空间：林荫道、桥梁、远处的山，构成英国官员度假场景的背景板。1860 年代 Bourne 的影像多在印度各地拍摄并刊行，这类风景照片是当时旅行图集的标配。西姆拉在 1860 年代正处于快速建设期，Mall 与桥梁是这座山地城镇最早成型的公共空间。
 
 看这张照片先找道路与桥的走向：人工建设的秩序如何摆进山地；再看树冠与远景——Mall 的景观价值正在于「建设过的自然」，这也是读殖民山地城镇的一把钥匙。
+
+## English
+
+Dated around 1863 and attributed to Samuel Bourne, Simla. The Mall near Combermere Bridge uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Simla. The Mall near Combermere Bridge (Samuel Bourne, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

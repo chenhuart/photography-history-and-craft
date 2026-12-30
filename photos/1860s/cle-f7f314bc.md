@@ -64,8 +64,7 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: e7497079a6f12f4826a0de0c19edde5a5b4a43a4ae7489222e7fc517061fa777
 image_processing: long-edge-1600-q82
-note: '一张 1863 至 1870 年间拍摄的南亚纪实照片：西姆拉（Shimla）欧洲居民住宅区东望。记录署名英国摄影家 Samuel Bourne（1834–1912），现藏克利夫兰艺术博物馆（编号 2024.5.3），以
-  CC0 开放。
+note: '一张 1863 至 1870 年间拍摄的南亚纪实照片：西姆拉（Shimla）欧洲居民住宅区东望。记录署名英国摄影家 Samuel Bourne（1834–1912），现藏克利夫兰艺术博物馆（编号 2024.5.3），以 CC0 开放。
 
 
   源站著录只给出题名，画面细节待核。西姆拉的欧洲居民区是殖民山地社会的核心：房屋依坡而建，道路与花园构成公共空间，住宅照片记录的是一种被移植到山地的英国生活——气候、坡度与材料，都在考验这种移植。Bourne 的这批西姆拉影像里，住宅与街道照片占很大比重——它们不拍事件，拍的是「定居」：英国官员如何在喜马拉雅山腰建起一座城，把异乡变成家。
@@ -74,6 +73,14 @@ note: '一张 1863 至 1870 年间拍摄的南亚纪实照片：西姆拉（Shim
   看这张照片先找房屋与坡度的关系：地基如何借势、台阶与围墙如何组织高差；再看植被——欧洲住宅区的树与花，是「异乡」被种进山里的证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Shimla. Houses of European Residents, Looking East》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Shimla. Houses of European Residents, Looking East (Samuel Bourne, c. 1863) is a photographic print work from
+  South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Shimla. Houses of European Residents, Looking East (Samuel Bourne, 1863) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Shimla. Houses of European Residents, Looking East](https://photo19c.chenhua.net/photos/1860s/cle-f7f314bc-e7497079.jpg)
@@ -83,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录只给出题名，画面细节待核。西姆拉的欧洲居民区是殖民山地社会的核心：房屋依坡而建，道路与花园构成公共空间，住宅照片记录的是一种被移植到山地的英国生活——气候、坡度与材料，都在考验这种移植。Bourne 的这批西姆拉影像里，住宅与街道照片占很大比重——它们不拍事件，拍的是「定居」：英国官员如何在喜马拉雅山腰建起一座城，把异乡变成家。
 
 看这张照片先找房屋与坡度的关系：地基如何借势、台阶与围墙如何组织高差；再看植被——欧洲住宅区的树与花，是「异乡」被种进山里的证据。
+
+## English
+
+Shimla. Houses of European Residents, Looking East (Samuel Bourne, c. 1863) is a photographic print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the South Asia sequence, Shimla. Houses of European Residents, Looking East (Samuel Bourne, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

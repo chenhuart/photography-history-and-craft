@@ -59,8 +59,7 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/8_gb_sandisk_SD_card_from_a_Nikon_coolpics_camera_during_data_transfer.jpg/1920px-8_gb_sandisk_SD_card_from_a_Nikon_coolpics_camera_during_data_transfer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/2/2a/8_gb_sandisk_SD_card_from_a_Nikon_coolpics_camera_during_data_transfer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: '一张 2025 年 7 月 21 日中午拍摄的照片：从相机取出、正在传输数据的 SD 卡，Magpieturtle 摄，CC BY 4.0 授权；源站题名即「尼康 Coolpics 相机 8GB SanDisk
-  SD 卡传输数据中」。
+note: '一张 2025 年 7 月 21 日中午拍摄的照片：从相机取出、正在传输数据的 SD 卡，Magpieturtle 摄，CC BY 4.0 授权；源站题名即「尼康 Coolpics 相机 8GB SanDisk SD 卡传输数据中」。
 
   原注的读法是「RAW 流程的第一公里」：卡没备份前别格式化，这是铁律。RAW 工作流的第一课是导入：存储卡、读卡器、电脑接口，每一环的带宽都决定效率；RAW 文件大，导入是瓶颈常客——备份完成前，卡里的帧不能删。
 
@@ -70,6 +69,14 @@ note: '一张 2025 年 7 月 21 日中午拍摄的照片：从相机取出、正
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: ac43e6ad0a4040c69fc011dfec5e6807d7f374c68839533530cbcd47727168c5
+description_zh: 本页是一件收录于北美图像序列的彩色照片文献《数据传输中的 SD 卡》，作者或署名为Magpieturtle，年代著录为2025-07-21 11:57:34。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: '8 gb sandisk SD card from a Nikon coolpics camera during data transfer.jpg by Magpieturtle (c. 2025) is a
+  photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme:
+  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为北美序列补充一件彩色照片样本，年代著录为2025-07-21 11:57:34，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, 8 gb sandisk SD card from a Nikon coolpics camera during data transfer.jpg (Magpieturtle,
+  2025) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 
@@ -82,3 +89,9 @@ image_sha256: ac43e6ad0a4040c69fc011dfec5e6807d7f374c68839533530cbcd47727168c5
 看这张照片先找传输状态：卡还在机器里、数据正在走——RAW 工作流的第一公里就是导入，备份完成前，卡里的帧一帧都不能删；这张记录里的 8GB SD 卡，正是「第一公里」的实物——导入的带宽与备份的纪律，决定 RAW 流程的起点是否干净。
 
 SD 卡插入机身、传输指示灯的状态入镜——导入环节的第一公里被直接记录，备份纪律的现场注脚就在这张画面里。
+
+## English
+
+8 gb sandisk SD card from a Nikon coolpics camera during data transfer.jpg by Magpieturtle (c. 2025) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the North America sequence, 8 gb sandisk SD card from a Nikon coolpics camera during data transfer.jpg (Magpieturtle, 2025) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

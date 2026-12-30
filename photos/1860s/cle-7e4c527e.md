@@ -76,6 +76,13 @@ note: '一帧约 1860 年的欧洲风景照片：罗马远景（View of Rome）�
   看这张照片先找天际线里的穹顶与塔楼：罗马的城市轮廓自文艺复兴以来就以穹顶为标志；再看前景与远景的层次——远景照片的功力全在空气透视的处理。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《View of Rome》，作者或署名为作者不详（源站未著录），年代著录为c. 1860。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1860 by the attributed maker, View of Rome belongs to the visual tradition of Europe and is
+  rendered in photographic print. It can be read as a landscape image within regional visual tradition: begin with composition,
+  light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为c. 1860，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, View of Rome (the attributed maker, 1860) serves as a photographic print example of landscape
+  imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![View of Rome](https://photo19c.chenhua.net/photos/1860s/cle-7e4c527e-b0335221.jpg)
@@ -87,3 +94,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代的罗马正要成为意大利首都（1870 年），此前的十年它还是朝圣与大旅行者的城市；照片是「壮游」的纪念，也是城市变迁的档案。无名作者的照片提醒我们：大量罗马影像出自匿名的工作室与游历者之手。CC0 许可下，这张照片可自由使用。
 
 看这张照片先找天际线里的穹顶与塔楼：罗马的城市轮廓自文艺复兴以来就以穹顶为标志；再看前景与远景的层次——远景照片的功力全在空气透视的处理。
+
+## English
+
+Created around 1860 by the attributed maker, View of Rome belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a landscape image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, View of Rome (the attributed maker, 1860) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

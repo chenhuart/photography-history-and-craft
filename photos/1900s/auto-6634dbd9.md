@@ -37,11 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T11:34:56'
   raw_license: Public domain
   credit: File URL IIIF manifest Catalog record
-  description: '1900 Home Interior (approximately 1900) - DPLA - b411798b65120bea2d13e211ace78d43 | A view of the
-    interior of a home as it appeared around the turn of the century. The dining room in the back of the house has
-    a large table and buffet. The living room is furnished upholstered chairs, rocking chairs and small tables.
-    Terms associated with the photograph are: dwellings | living rooms | dining rooms | File URL IIIF manifest Catalog
-    record | 1900'
+  description: '1900 Home Interior (approximately 1900) - DPLA - b411798b65120bea2d13e211ace78d43 | A view of the interior
+    of a home as it appeared around the turn of the century. The dining room in the back of the house has a large table and
+    buffet. The living room is furnished upholstered chairs, rocking chairs and small tables. Terms associated with the photograph
+    are: dwellings | living rooms | dining rooms | File URL IIIF manifest Catalog record | 1900'
   date_original: '1900'
   source_ref: File:1900 Home Interior (approximately 1900) - DPLA - b411798b65120bea2d13e211ace78d43.jpg
   file_or_record: File:1900 Home Interior (approximately 1900) - DPLA - b411798b65120bea2d13e211ace78d43.jpg
@@ -83,6 +82,16 @@ note: '一张约 1900 年的黑白纪实照片：世纪之交一处住宅的室�
   看这张照片先找餐具柜与摇椅：世纪之交美国家居的体面，就摆在这两件家具的位置上。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《1900 Home Interior (approximately 1900) - DPLA - b411798b65120bea2d13e211ace78d4》，作者或署名为File
+  URL IIIF manifest Catalog record，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 1900 Home Interior (approximately 1900) - DPLA - b411798b65120bea2d13e211ace78d43 (File URL IIIF manifest
+  Catalog record, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition
+  and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials,
+  then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, 1900 Home Interior (approximately 1900) - DPLA - b411798b65120bea2d13e211ace78d4
+  (File URL IIIF manifest Catalog record, 1900) serves as a photographic print example of selected themes imagery and a point
+  of comparison with related works from the same region and across regions.
 ---
 
 ![1900 Home Interior (approximately 1900) - DPLA - b411798b65120bea2d13e211ace78d43](https://photo20c.chenhua.net/photos/1900s/auto-6634dbd9-66d49993.jpg)
@@ -92,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 世纪之交的美国中产住宅内部，功能分区已经明确：餐厅与起居室分离，餐具柜与摇椅是标准陈设；室内摄影在 1900 年前后成为房产中介、家具商与家庭记录的常见类型——房间被当作商品展示，也被当作生活方式的证据。这张照片的价值在类型：它是一间标准住宅的「样本间」——家具与摆置都是那个年代体面生活的模板，摇椅的位置就是休闲的定义。照片经维基共享资源开放，公有领域。
 
 看这张照片先找餐具柜与摇椅：世纪之交美国家居的体面，就摆在这两件家具的位置上。
+
+## English
+
+1900 Home Interior (approximately 1900) - DPLA - b411798b65120bea2d13e211ace78d43 (File URL IIIF manifest Catalog record, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, 1900 Home Interior (approximately 1900) - DPLA - b411798b65120bea2d13e211ace78d4 (File URL IIIF manifest Catalog record, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

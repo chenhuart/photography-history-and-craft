@@ -41,8 +41,8 @@ note: '与「Flash Airlines Flight 604」相关的历史影像。来源：Wikime
 
   看这张图先找机身的涂装：同一批 737-300 停在各机场的日常画面——事故之后再看这类机队照，日常的停机位就多了另一层含义：机队照记录的是「事故之前，一切如常」。
 
-  这是 2004 年 1 月 3 日「Flash Airlines Flight 604」主题的相关历史影像。图像本身并非空难现场，而是一张飞机摄影：从文件名推断，它拍的是 2001 年 8 月 11 日巴黎戴高乐机场（CDG）的
-  Flash Airlines 波音 737-3Q8（SU-ZCF）——同机位的另一帧。记录署名 Aero Icarus，来源维基共享资源，CC BY-SA 2.0 开放。
+  这是 2004 年 1 月 3 日「Flash Airlines Flight 604」主题的相关历史影像。图像本身并非空难现场，而是一张飞机摄影：从文件名推断，它拍的是 2001 年 8 月 11 日巴黎戴高乐机场（CDG）的 Flash
+  Airlines 波音 737-3Q8（SU-ZCF）——同机位的另一帧。记录署名 Aero Icarus，来源维基共享资源，CC BY-SA 2.0 开放。
 
   这张照片与同组影像同属一个机位系列：SU-ZCF 在 CDG 的多帧记录；按记录字段收敛为「同机多帧」，不虚构差异。图像与主题的关系在「同一航空公司」：主题锚记录 2004-01-03 的班机主题，图像是涉事公司飞机的记录——事件与涉事方的并置。
 
@@ -54,6 +54,14 @@ event_group_topic: Flash Airlines Flight 604
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: ee66d4d5b90df05a0b9bdc07e3d275432ad6aace0e03daa333a41ecc29fce8f4
+description_zh: 本页是一件收录于世界图像序列的摄影文献《Flash Airlines Flight 604 · 影像 4》，作者或署名为Aero Icarus from Zürich, Switzerland，年代著录为2004-01-03。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Flash Airlines Flight 604 · 影像 4 by Aero Icarus from Zürich, Switzerland (c. 2004) is a photography work
+  in the regional visual tradition tradition of the world. The image opens a selected themes theme: consider how the main
+  subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为2004-01-03，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the the world sequence, Flash Airlines Flight 604 · 影像 4 (Aero Icarus from Zürich, Switzerland, 2004) serves
+  as a photography example of selected themes imagery and a point of comparison with related works from the same region and
+  across regions.
 ---
 
 与「Flash Airlines Flight 604」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -69,3 +77,9 @@ image_sha256: ee66d4d5b90df05a0b9bdc07e3d275432ad6aace0e03daa333a41ecc29fce8f4
 这张照片与同组影像同属一个机位系列：SU-ZCF 在 CDG 的多帧记录；按记录字段收敛为「同机多帧」，不虚构差异。图像与主题的关系在「同一航空公司」：主题锚记录 2004-01-03 的班机主题，图像是涉事公司飞机的记录——事件与涉事方的并置。
 
 看这张图先找机身细节：737-300 的发动机与起落架；再看机场环境——CDG 的 2001 年 8 月；最后想同一机位的系列：这些多帧照片把一架飞机停在机场的瞬间拆成多个角度，是航空摄影爱好者的记录方式。
+
+## English
+
+Flash Airlines Flight 604 · 影像 4 by Aero Icarus from Zürich, Switzerland (c. 2004) is a photography work in the regional visual tradition tradition of the world. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the the world sequence, Flash Airlines Flight 604 · 影像 4 (Aero Icarus from Zürich, Switzerland, 2004) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

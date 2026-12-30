@@ -39,12 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-08T21:47:45'
   raw_license: Public domain
   credit: Blunt
-  description: 'Mission Santa Barbara bell tower viewed from the cemetery, 1901 (CHS-1890) | Mission Santa Barbara
-    bell tower viewed from the cemetery, 1901 Photograph of the Mission Santa Barbara bell tower as viewed from
-    the cemetery, 1901. The bells themselves are not visible. A banana tree grows among other trees and shrubs at
-    center left. The wall of the church and the tile roof on top are visible at right. A simple cross is visible
-    above the lining of the tile roof. To the far left, a large stone structure is visible near the banana tree.
-    Call number : CHS-1890 Photographer : Blunt Filename : CHS-1890 C'
+  description: 'Mission Santa Barbara bell tower viewed from the cemetery, 1901 (CHS-1890) | Mission Santa Barbara bell tower
+    viewed from the cemetery, 1901 Photograph of the Mission Santa Barbara bell tower as viewed from the cemetery, 1901. The
+    bells themselves are not visible. A banana tree grows among other trees and shrubs at center left. The wall of the church
+    and the tile roof on top are visible at right. A simple cross is visible above the lining of the tile roof. To the far
+    left, a large stone structure is visible near the banana tree. Call number : CHS-1890 Photographer : Blunt Filename :
+    CHS-1890 C'
   date_original: '1901'
   source_ref: File:Mission Santa Barbara bell tower viewed from the cemetery, 1901 (CHS-1890).jpg
   file_or_record: File:Mission Santa Barbara bell tower viewed from the cemetery, 1901 (CHS-1890).jpg
@@ -87,6 +87,14 @@ note: '一张 1901 年的纪实照片：从墓地望去的圣巴巴拉传教站�
   看这张照片先找钟楼与墙瓦的层次，再看那棵香蕉树——传教站的钟楼下，长出了另一种加州。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Mission Santa Barbara bell tower viewed from the cemetery, 1901 (CHS-1890)》，作者或署名为Blunt，年代著录为1901。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Mission Santa Barbara bell tower viewed from the cemetery, 1901 (CHS-1890) by Blunt (c. 1901) is a photographic
+  print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider
+  how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1901，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Mission Santa Barbara bell tower viewed from the cemetery, 1901 (CHS-1890) (Blunt,
+  1901) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Mission Santa Barbara bell tower viewe](https://photo20c.chenhua.net/photos/1900s/auto-82efe2ec-86b4656c.jpg)
@@ -98,3 +106,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 筒瓦屋顶与香蕉树的并置提示了当地地中海式气候与农业史。公有领域意味着可自由利用。
 
 看这张照片先找钟楼与墙瓦的层次，再看那棵香蕉树——传教站的钟楼下，长出了另一种加州。
+
+## English
+
+Mission Santa Barbara bell tower viewed from the cemetery, 1901 (CHS-1890) by Blunt (c. 1901) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the North America sequence, Mission Santa Barbara bell tower viewed from the cemetery, 1901 (CHS-1890) (Blunt, 1901) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

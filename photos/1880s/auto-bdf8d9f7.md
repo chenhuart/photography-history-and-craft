@@ -36,23 +36,21 @@ classification: 按 eiffel 事件主题归入
 license_snapshot:
   fetched_at: '2026-11-16T20:05:39'
   raw_license: Public domain
-  credit: 'The Getty Center, Object 61770 This image was taken from the Getty Research Institute ''s Open Content
-    Program , which states the following regarding their assessment that no known copyright restrictions exist:
-    Open content images are digital surrogates of works of art that are in the Getty''s collections and in the public
-    domain, for which we hold all rights, or for which we are not aware of any rights restrictions. While the Getty
-    Research Institute cannot make an absolute statement on the copyright status of a given image, "Open content
-    images can be used for any purpose without first seeking permission from the Getty." More information can be
-    found at http://www.getty.edu/about/opencontent.html . No known copyright restrictions No restrictions http://www.getty.edu/about/opencontent.html
-    false'
-  description: The Centennial Exposition of 1889 was organized by the French government to commemorate the French
-    Revolution. Bridge engineer Gustave Eiffel's 984-foot (300-meter) tower of open-lattice wrought iron was selected
-    in a competition to erect a memorial at the exposition. Twice as high as the dome of St. Peter's in Rome or
-    the Great Pyramid of Giza, nothing like it had ever been built before. This view was made about four months
-    short of the tower's completion. Louis-Émile Durandelle photographed the tower from a low vantage point to emphasize
-    its monumentality. The massive building barely visible in the far distance is dwarfed under the tower's arches.
-    Incidentally, the tower's innovative glass-cage elevators, engineered to ascend on a curve, were designed by
-    the Otis Elevator Company of New York, the same company that designed the Getty Center's diagonally ascending
-    tram.
+  credit: 'The Getty Center, Object 61770 This image was taken from the Getty Research Institute ''s Open Content Program
+    , which states the following regarding their assessment that no known copyright restrictions exist: Open content images
+    are digital surrogates of works of art that are in the Getty''s collections and in the public domain, for which we hold
+    all rights, or for which we are not aware of any rights restrictions. While the Getty Research Institute cannot make an
+    absolute statement on the copyright status of a given image, "Open content images can be used for any purpose without
+    first seeking permission from the Getty." More information can be found at http://www.getty.edu/about/opencontent.html
+    . No known copyright restrictions No restrictions http://www.getty.edu/about/opencontent.html false'
+  description: The Centennial Exposition of 1889 was organized by the French government to commemorate the French Revolution.
+    Bridge engineer Gustave Eiffel's 984-foot (300-meter) tower of open-lattice wrought iron was selected in a competition
+    to erect a memorial at the exposition. Twice as high as the dome of St. Peter's in Rome or the Great Pyramid of Giza,
+    nothing like it had ever been built before. This view was made about four months short of the tower's completion. Louis-Émile
+    Durandelle photographed the tower from a low vantage point to emphasize its monumentality. The massive building barely
+    visible in the far distance is dwarfed under the tower's arches. Incidentally, the tower's innovative glass-cage elevators,
+    engineered to ascend on a curve, were designed by the Otis Elevator Company of New York, the same company that designed
+    the Getty Center's diagonally ascending tram.
   date_original: 23 November 1888 date QS:P571,+1888-11-23T00:00:00Z/11
   source_ref: File:Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888.jpg
   file_or_record: File:Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888.jpg
@@ -95,6 +93,16 @@ note: '一张 1888 年的摄影影像：埃菲尔铁塔施工中的状态，记�
   看这张照片先找钢架的格构与脚手架，再对照完工后的形象——施工照片的价值，正在于它记录了「不可能」如何一层层变成「可能」。施工照片的价值，正在于它记录了「不可能」如何一层层变成「可能」。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888》，作者或署名为Louis-Emile
+  Durandelle，年代著录为1888。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1888 by Louis-Emile Durandelle, Louis-Emile Durandelle, The Eiffel Tower - State of the Construction,
+  1888 belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes
+  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
+  and rights.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1888，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888 (Louis-Emile
+  Durandelle, 1888) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888](https://photo19c.chenhua.net/photos/1880s/auto-bdf8d9f7-9c67de36.jpg)
@@ -106,3 +114,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 照片里的塔尚未成形，更像一个巨大的工地。
 
 看这张照片先找钢架的格构与脚手架，再对照完工后的形象——施工照片的价值，正在于它记录了「不可能」如何一层层变成「可能」。施工照片的价值，正在于它记录了「不可能」如何一层层变成「可能」。
+
+## English
+
+Created around 1888 by Louis-Emile Durandelle, Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888 belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888 (Louis-Emile Durandelle, 1888) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

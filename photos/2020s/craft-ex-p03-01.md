@@ -69,6 +69,13 @@ note: '一张 2025 年 9 月 10 日上午拍摄的生态照片：熊蜂停在一
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 6aed674503985d6243fcf82b36d1b130b9741a71493cff9965a53605dc32a4fc
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《花上的熊蜂》，作者或署名为Kmarshall512，年代著录为2025-09-10 09:14:00。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2025 by Kmarshall512, Bumble Bee at the Bloom.jpg belongs to the visual tradition of transregional
+  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2025-09-10 09:14:00，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Bumble Bee at the Bloom.jpg (Kmarshall512, 2025) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -81,3 +88,9 @@ image_sha256: 6aed674503985d6243fcf82b36d1b130b9741a71493cff9965a53605dc32a4fc
 熊蜂停花正是浅景深的标准样本：主体在焦平面上，背景成色块；大光圈浅景深让主体锐利、焦平面之外全部溶解——柔焦是选择不是失败。
 
 看这张照片先找焦平面：熊蜂的复眼在焦平面上根根分明，花蕊之外全部融化——这条清晰与模糊的分界线，就是光圈写下的。
+
+## English
+
+Created around 2025 by Kmarshall512, Bumble Bee at the Bloom.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Bumble Bee at the Bloom.jpg (Kmarshall512, 2025) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -37,12 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-09T10:03:55'
   raw_license: Public domain
   credit: 'Contributor(s): The Queenslander'
-  description: 'StateLibQld 1 42043 Frank Forde pilots a train into Brisbane, 1930 | Frank Forde pilots a train
-    into Brisbane, 1930. Francis Michael Forde was the Acting Minister for Markets and Transport when he piloted
-    this train into Brisbane. Frank Forde was Prime Minister for only eight days, July 6 to 13 1945, after the death
-    of John Curtin. With unswerving loyalty to his party and its leadership, Forde was a federal parliamentarian
-    for 24 years. For 14 years he was deputy leader of the federal parliamentary Labor Party, and for nine of those
-    years was deputy Leader of the Opposition.Forde was Minister '
+  description: 'StateLibQld 1 42043 Frank Forde pilots a train into Brisbane, 1930 | Frank Forde pilots a train into Brisbane,
+    1930. Francis Michael Forde was the Acting Minister for Markets and Transport when he piloted this train into Brisbane.
+    Frank Forde was Prime Minister for only eight days, July 6 to 13 1945, after the death of John Curtin. With unswerving
+    loyalty to his party and its leadership, Forde was a federal parliamentarian for 24 years. For 14 years he was deputy
+    leader of the federal parliamentary Labor Party, and for nine of those years was deputy Leader of the Opposition.Forde
+    was Minister '
   date_original: '1930'
   source_ref: File:StateLibQld 1 42043 Frank Forde pilots a train into Brisbane, 1930.jpg
   file_or_record: File:StateLibQld 1 42043 Frank Forde pilots a train into Brisbane, 1930.jpg
@@ -86,6 +86,13 @@ note: '一张 1930 年的澳大利亚纪实照片：Frank Forde 驾驶火车驶�
   看这张照片先找火车与驾驶位的人物——政治人物的媒体形象管理；一张照片里的试驾，是政客的表演，也是交通史的记录。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《StateLibQld 1 42043 Frank Forde pilots》，作者或署名为作者不详（源站未著录），年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: StateLibQld 1 42043 Frank Forde pilots (the attributed maker, c. 1930) is a photographic print work from Oceania,
+  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
+  picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为大洋洲序列补充一件纪实照片样本，年代著录为1930，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Oceania sequence, StateLibQld 1 42043 Frank Forde pilots (the attributed maker, 1930) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![StateLibQld 1 42043 Frank Forde pilots](https://photo20c.chenhua.net/photos/1930s/auto-d282d24e-9a3070f2.jpg)
@@ -97,3 +104,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1930 年昆士兰的铁路建设是政治议题；Forde 后来在 1945 年担任短命总理（八天）；这张照片因此成为他政治生涯的早期影像，报纸（The Queenslander）的贡献者身份说明其新闻流通路径。
 
 看这张照片先找火车与驾驶位的人物——政治人物的媒体形象管理；一张照片里的试驾，是政客的表演，也是交通史的记录。
+
+## English
+
+StateLibQld 1 42043 Frank Forde pilots (the attributed maker, c. 1930) is a photographic print work from Oceania, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Oceania sequence, StateLibQld 1 42043 Frank Forde pilots (the attributed maker, 1930) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

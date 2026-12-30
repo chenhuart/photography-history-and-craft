@@ -39,12 +39,11 @@ license_snapshot:
   fetched_at: '2026-11-08T22:22:19'
   raw_license: Public domain
   credit: Kasai Torajirō
-  description: '''Wedding of Crown Prince Yoshihito and Princess Kujō Sadako | Wedding of Crown Prince Yoshihito
-    and Princess Kujō Sadako. The Crown Prince and the Princess at their wedding reception; The Meiji Emperor of
-    Japan, other members of the imperial family, and guests are present. | This image is available from the United
-    States Library of Congress ''s Prints and Photographs division under the digital ID jpd.02535 . This tag does
-    not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing
-    . | May 1900 date QS:P571,+1900-05-00T00:00:00Z/10'
+  description: '''Wedding of Crown Prince Yoshihito and Princess Kujō Sadako | Wedding of Crown Prince Yoshihito and Princess
+    Kujō Sadako. The Crown Prince and the Princess at their wedding reception; The Meiji Emperor of Japan, other members of
+    the imperial family, and guests are present. | This image is available from the United States Library of Congress ''s
+    Prints and Photographs division under the digital ID jpd.02535 . This tag does not indicate the copyright status of the
+    attached work. A normal copyright tag is still required. See Commons:Licensing . | May 1900 date QS:P571,+1900-05-00T00:00:00Z/10'
   date_original: '1900'
   source_ref: File:Torajirō Kasai, Wedding of Crown Prince Yoshihito and Princess Kujō Sadako, 1900.jpg
   file_or_record: File:Torajirō Kasai, Wedding of Crown Prince Yoshihito and Princess Kujō Sadako, 1900.jpg
@@ -84,6 +83,16 @@ note: '一张 1900 年的纪实照片：日本皇太子嘉仁亲王妃（久宫�
   看这张照片先读场面的等级：天皇的位置、宾客的排列、新人的居处；再看服饰细节——传统礼服与西式元素如何并置，那是明治宫廷的典型样式。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Torajirō Kasai, Wedding of Crown Prince Yoshihito and Princess Kujō Sadako, 1900》，作者或署名为Kasai
+  Torajirō，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Torajirō Kasai, Wedding of Crown Prince Yoshihito and Princess Kujō Sadako, 1900 (Kasai Torajirō, c. 1900)
+  is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme
+  of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source
+  page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Torajirō Kasai, Wedding of Crown Prince Yoshihito and Princess Kujō Sadako,
+  1900 (Kasai Torajirō, 1900) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![Torajirō Kasai, Wedding of Crown Princ](https://photo20c.chenhua.net/photos/1900s/auto-3f4d6a1b-d51ae7ee.jpg)
@@ -93,3 +102,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录明确了事件的规格：1900 年的这场婚礼是明治皇室的重要仪式，天皇、皇室成员与宾客同场；胜海寺麟太郎是明治期活跃的商业摄影师，其作品覆盖皇室、新闻与城市景观。皇室影像在明治日本具有双重功能：对内是王朝正统性的证明，对外是「日本现代化」的展示——婚礼的排场、服饰与摄影技术都是明治国家形象的一部分。这类照片常由宫廷指定摄影师拍摄并流通。
 
 看这张照片先读场面的等级：天皇的位置、宾客的排列、新人的居处；再看服饰细节——传统礼服与西式元素如何并置，那是明治宫廷的典型样式。
+
+## English
+
+Torajirō Kasai, Wedding of Crown Prince Yoshihito and Princess Kujō Sadako, 1900 (Kasai Torajirō, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Torajirō Kasai, Wedding of Crown Prince Yoshihito and Princess Kujō Sadako, 1900 (Kasai Torajirō, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -36,14 +36,14 @@ classification: heuristic（按检索词与题名推断，可校正）；reclass
 license_snapshot:
   fetched_at: '2026-11-09T11:28:35'
   raw_license: Public domain
-  credit: 'NASA’s Terra satellite for the MODIS imageries, combined by Meow . Credit: NASA Goddard Space Flight
-    Center Image by Ret'
-  description: Blue Marble 2002 | This spectacular “blue marble” image is the most detailed true-color image of
-    the entire Earth to date. Using a collection of satellite-based observations, scientists and visualizers stitched
-    together months of observations of the land surface, oceans, sea ice, and clouds into a seamless, true-color
-    mosaic of every square kilometer (.386 square mile) of our planet. These images are freely available to educators,
-    scientists, museums, and the public. Much of the information contained in this image came from a single remote-sensing
-    device-NASA’s Moderate Resolution Imaging Spec
+  credit: 'NASA’s Terra satellite for the MODIS imageries, combined by Meow . Credit: NASA Goddard Space Flight Center Image
+    by Ret'
+  description: Blue Marble 2002 | This spectacular “blue marble” image is the most detailed true-color image of the entire
+    Earth to date. Using a collection of satellite-based observations, scientists and visualizers stitched together months
+    of observations of the land surface, oceans, sea ice, and clouds into a seamless, true-color mosaic of every square kilometer
+    (.386 square mile) of our planet. These images are freely available to educators, scientists, museums, and the public.
+    Much of the information contained in this image came from a single remote-sensing device-NASA’s Moderate Resolution Imaging
+    Spec
   date_original: '2002'
   source_ref: File:Blue Marble 2002.png
   file_or_record: File:Blue Marble 2002.png
@@ -84,6 +84,13 @@ note: '一帧 2002 年的影像：「蓝色弹珠」2002 版，源站著录写�
   看这帧影像先找云与陆地的接缝：无缝不是没有缝，是缝被算法藏起来了——合成图的美，建立在「被隐藏的工作量」上。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Blue Marble 2002》，作者或署名为NASA，年代著录为2002。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2002 by NASA, Blue Marble 2002 belongs to the visual tradition of transregional contexts and
+  is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with
+  composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2002，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Blue Marble 2002 (NASA, 2002) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Blue Marble 2002](https://photo21c.chenhua.net/photos/2000s/auto-f83edb0e-967e766a.png)
@@ -95,3 +102,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 蓝色弹珠 2002 版的每平方公里无缝拼图，是此前所有地球观测数据的「最佳集合」——它不是某一天的快照，而是数月数据的精华汇编。
 
 看这帧影像先找云与陆地的接缝：无缝不是没有缝，是缝被算法藏起来了——合成图的美，建立在「被隐藏的工作量」上。
+
+## English
+
+Created around 2002 by NASA, Blue Marble 2002 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Blue Marble 2002 (NASA, 2002) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

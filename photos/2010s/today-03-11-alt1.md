@@ -50,6 +50,14 @@ event_group_topic: 2011年日本東北地方太平洋近海地震
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: 3a6d2200f88320dd12caf70efee0185a0c4bad13be83905970e8136dbf5620f1
+description_zh: 本页是一件收录于世界图像序列的摄影文献《2011年日本東北地方太平洋近海地震 · 影像 1》，作者或署名为Mass Communication Specialist 3rd Class ，年代著录为2010-03-11。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: '2011年日本東北地方太平洋近海地震 · 影像 1 by Mass Communication Specialist 3rd Class Dylan McCo (c. 2010) is a photography
+  work in the regional visual tradition tradition of the world. The image opens a selected themes theme: consider how the
+  main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为2010-03-11，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the the world sequence, 2011年日本東北地方太平洋近海地震 · 影像 1 (Mass Communication Specialist 3rd Class , 2010) serves
+  as a photography example of selected themes imagery and a point of comparison with related works from the same region and
+  across regions.
 ---
 
 与「2011年日本東北地方太平洋近海地震」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -93,3 +101,9 @@ image_sha256: 3a6d2200f88320dd12caf70efee0185a0c4bad13be83905970e8136dbf5620f1
 主题锚 2010-03-11 是记录归属日（主题锚年份与事件年份不一致），图像属 2011 年灾害记录，作为次生灾害的补充收录。
 
 看这张图先找消防车与火场：海啸之后火灾是次生灾害——日本地震那天，不止地震本身在杀人，火灾与核事故也在杀人：消防照片的价值，在于它记录「灾害之后」的时间。
+
+## English
+
+2011年日本東北地方太平洋近海地震 · 影像 1 by Mass Communication Specialist 3rd Class Dylan McCo (c. 2010) is a photography work in the regional visual tradition tradition of the world. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the the world sequence, 2011年日本東北地方太平洋近海地震 · 影像 1 (Mass Communication Specialist 3rd Class , 2010) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

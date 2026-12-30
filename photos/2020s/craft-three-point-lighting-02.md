@@ -69,6 +69,14 @@ note: '一张 2020 年 1 月 23 日中午拍摄的布光设置照片：同一三
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 3a1ab0188251c52e0952ad44ef966d33b928c51913a6a4d530fc2cc5e0c6ecd0
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《三点布光设置（正面视角）》，作者或署名为SweetCanadianMullet，年代著录为2020-01-23 12:43:06。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Three point lighting front.jpg by SweetCanadianMullet (c. 2020) is a photographic print work in the regional
+  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
+  is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2020-01-23 12:43:06，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Three point lighting front.jpg (SweetCanadianMullet, 2020) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 
@@ -81,3 +89,9 @@ image_sha256: 3a1ab0188251c52e0952ad44ef966d33b928c51913a6a4d530fc2cc5e0c6ecd0
 看这张正面图先找被摄体与相机的位置：三盏灯围着被摄体成三角，相机在三角的缺口处——正面与背面两个视角合起来，灯位关系才完整。
 
 正面视角下被摄体与相机的位置关系可见——背面图看不到的缺口在这一张里补全，两个视角合起来才是完整的灯位图。
+
+## English
+
+Three point lighting front.jpg by SweetCanadianMullet (c. 2020) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Three point lighting front.jpg (SweetCanadianMullet, 2020) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

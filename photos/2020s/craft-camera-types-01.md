@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-11T13:53:22'
   raw_license: CC BY-SA 4.0
   credit: 'Own work collage of images:'
-  description: 'common camera types: (a) Digital compact camera (b) Digital single-lens reflex camera (DSLR) (c)
-    Digital Mirrorless interchangeable-lens camera (DSLM)'
+  description: 'common camera types: (a) Digital compact camera (b) Digital single-lens reflex camera (DSLR) (c) Digital Mirrorless
+    interchangeable-lens camera (DSLM)'
   date_original: '2020-01-09'
   source_ref: File:Camera-comparison.jpg
   file_or_record: File:Camera-comparison.jpg
@@ -72,6 +72,13 @@ note: '一张 2020 年 1 月 9 日拍摄的对比照片：各类相机并排对�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 8f18f5dd45b0fe032911ceefba05340663890ba9dcdb336731315bbf951b545f
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《相机类型对比》，作者或署名为MikeRun，年代著录为2020-01-09。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2020 by MikeRun, Camera-comparison.jpg belongs to the visual tradition of transregional contexts
+  and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin
+  with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2020-01-09，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Camera-comparison.jpg (MikeRun, 2020) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -86,3 +93,9 @@ image_sha256: 8f18f5dd45b0fe032911ceefba05340663890ba9dcdb336731315bbf951b545f
 形态决定了你怎么拿它、怎么取景、怎么对焦——这些身体记忆比参数表上的数字更先影响拍摄体验，选型时先认形态再谈参数。
 
 看这张对比图先找形态差异：反光镜箱的有无、取景窗的位置、握把的深浅——这些决定你怎么拿它，比像素数字更先影响手感。
+
+## English
+
+Created around 2020 by MikeRun, Camera-comparison.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Camera-comparison.jpg (MikeRun, 2020) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

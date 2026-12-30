@@ -70,6 +70,13 @@ note: '一张 2024 年 8 月 23 日中午拍摄的照片：世光（Sekonic）Sp
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: f005479bda56ff99f40fe99314e52f547a65017390862df6f41738cfecf447f4
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《世光 Speedmaster L-858D》，作者或署名为DYVER，年代著录为2024-08-23 12:35:02。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2024 by DYVER, Sekonic Speedmaster L-858D.jpg belongs to the visual tradition of transregional
+  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2024-08-23 12:35:02，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Sekonic Speedmaster L-858D.jpg (DYVER, 2024) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -82,3 +89,9 @@ image_sha256: f005479bda56ff99f40fe99314e52f547a65017390862df6f41738cfecf447f4
 看这块表先分入射反射：入射罩读照向主体的光，反射窗读主体弹回的光——暗场景用入射，逆光用点测，一表双模式就是它的价值；Speedmaster 系列的旗舰定位，正是把入射、反射、点测与闪光比例收进一块表——影室布光的读数中枢，就是靠这种全能形态撑起来的。
 
 表身正面朝向镜头，白色入射罩与表体刻度清晰可辨——Speedmaster 系列旗舰的全能形态，从这块表身上就能读出来。
+
+## English
+
+Created around 2024 by DYVER, Sekonic Speedmaster L-858D.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Sekonic Speedmaster L-858D.jpg (DYVER, 2024) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -37,9 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T11:31:11'
   raw_license: Public domain
   credit: Edward Ratcliffe Garth Russell Evans; Huxley, Leonard; Ponting, Herbert George; Scott, Robert Falcon
-  description: To the South Pole. Captain Scott's own story told from his journals (Page 248) BHL48505436 | To the
-    South Pole. Captain Scott's own story told from his journals / | https://www.biodiversitylibrary.org/pageimage/48505436
-    | 1913
+  description: To the South Pole. Captain Scott's own story told from his journals (Page 248) BHL48505436 | To the South Pole.
+    Captain Scott's own story told from his journals / | https://www.biodiversitylibrary.org/pageimage/48505436 | 1913
   date_original: '1913'
   source_ref: File:To the South Pole. Captain Scott's own story told from his journals (Page 248) BHL48505436.jpg
   file_or_record: File:To the South Pole. Captain Scott's own story told from his journals (Page 248) BHL48505436.jpg
@@ -74,8 +73,22 @@ note: 一张 1913 年出版的书籍插图：《奔向南极点：斯科特船�
   年斯科特一队在返程中全部遇难，这本书出版时远征已成挽歌，文字与照片共同构成了英国南极探险史的经典叙述。看这张插图先找画面中的人物与装备布局，再看图版说明——书籍插图的价值在于图文互证，这张照片的叙事位置正是斯科特日记中某一天或某一段的记录。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于极地图像序列的纪实照片文献《To the South Pole. Captain Scott's own》，作者或署名为Edward Ratcliffe Garth Russell Evans，年代著录为1913。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'To the South Pole. Captain Scott''s own by Edward Ratcliffe Garth Russell Evans (c. 1913) is a photographic
+  print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme:
+  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为极地序列补充一件纪实照片样本，年代著录为1913，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, To the South Pole. Captain Scott's own (Edward Ratcliffe Garth Russell
+  Evans, 1913) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 ![To the South Pole. Captain Scott's own](https://photo20c.chenhua.net/photos/1910s/auto-18bee095-db6515c0.jpg)
 
 一张 1913 年出版的书籍插图：《奔向南极点：斯科特船长的故事》中的影像，由斯科特本人的日记讲述，插图出自第 248 页。作者为爱德华·拉特克利夫·高夫·罗素·埃文斯，合著者与摄影者还包括伦纳德·赫胥黎、赫伯特·庞廷与罗伯特·法尔肯·斯科特，来源为维基共享资源，公有领域，图像采自生物多样性和图书馆数字版。这本书是斯科特远征叙事的一部分，插图把远征的文字记录与影像档案结合在一起。1913 年斯科特一队在返程中全部遇难，这本书出版时远征已成挽歌，文字与照片共同构成了英国南极探险史的经典叙述。看这张插图先找画面中的人物与装备布局，再看图版说明——书籍插图的价值在于图文互证，这张照片的叙事位置正是斯科特日记中某一天或某一段的记录。
+
+## English
+
+To the South Pole. Captain Scott's own by Edward Ratcliffe Garth Russell Evans (c. 1913) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, To the South Pole. Captain Scott's own (Edward Ratcliffe Garth Russell Evans, 1913) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

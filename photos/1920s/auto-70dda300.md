@@ -34,24 +34,23 @@ commercial_ok: false
 usage_code: U4
 fetched_at: '2026-11-08T22:17:44'
 upstream: commons
-classification: heuristic（按检索词与题名推断，可校正）；region 由 regionfix v1.0 按整词词库校正；provenance v1.0 补齐 rights；reclass v1.0
-  重判
+classification: heuristic（按检索词与题名推断，可校正）；region 由 regionfix v1.0 按整词词库校正；provenance v1.0 补齐 rights；reclass v1.0 重判
 license_snapshot:
   fetched_at: '2026-11-08T22:17:44'
   raw_license: No restrictions
   credit: Ward, Francis Kingdon, 1885-1958
-  description: '1921 | Eastern Himalaya expedition record | Ward, Francis Kingdon, 1885-1958 | London : Seeley,
-    Service | Public domain source scan'
+  description: '1921 | Eastern Himalaya expedition record | Ward, Francis Kingdon, 1885-1958 | London : Seeley, Service |
+    Public domain source scan'
   date_original: '1921'
-  source_ref: File:In farthest Burma - the record of an arduous journey of exploration and research through the
-    unknown frontier territory of Burma and Tibet (1921) (14784336365).jpg
-  file_or_record: File:In farthest Burma - the record of an arduous journey of exploration and research through
-    the unknown frontier territory of Burma and Tibet (1921) (14784336365).jpg
+  source_ref: File:In farthest Burma - the record of an arduous journey of exploration and research through the unknown frontier
+    territory of Burma and Tibet (1921) (14784336365).jpg
+  file_or_record: File:In farthest Burma - the record of an arduous journey of exploration and research through the unknown
+    frontier territory of Burma and Tibet (1921) (14784336365).jpg
 evidence:
   claim: 1921 《In farthest Burma - the record of an a》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:In farthest Burma - the record of an arduous journey of exploration and research through the
-    unknown frontier territory of Burma and Tibet (1921) (14784336365).jpg
+  catalog_id: File:In farthest Burma - the record of an arduous journey of exploration and research through the unknown frontier
+    territory of Burma and Tibet (1921) (14784336365).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:In_farthest_Burma_-_the_record_of_an_arduous_journey_of_exploration_and_research_through_the_unknown_frontier_territory_of_Burma_and_Tibet_(1921)_(14784336365).jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -84,6 +83,13 @@ note: '一张 1921 年的照片：喜马拉雅山东缘考察记录。记录署�
   来源为维基共享资源，公有领域扫描。看这张照片先注意山地景观与随行人员的尺度：高山峡谷的纵深与人的渺小，说明这次考察的地理难度——照片拍下的不仅是风景，也是一次科学探险的现场；注意装备与向导的位置，那是远征队的日常配置。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中国图像序列的纪实照片文献《喜马拉雅东缘考察记录（1921）》，作者或署名为Ward, Francis Kingdon, 1885-1958，年代著录为1921。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 喜马拉雅东缘考察记录（1921） (Ward, Francis Kingdon, 1885-1958, c. 1921) is a photographic print work from China, placed
+  within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and
+  the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为1921，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the China sequence, 喜马拉雅东缘考察记录（1921） (Ward, Francis Kingdon, 1885-1958, 1921) serves as a photographic print
+  example of landscape imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![喜马拉雅东缘考察记录](https://photo20c.chenhua.net/photos/1920s/auto-70dda300-3ad75fc8.jpg)
@@ -93,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Ward 是 20 世纪初最著名的植物猎人之一，在喜马拉雅、云南与缅甸边境采集大量植物标本与种子；1921 年的考察记录以图文形式出版，向公众展示横断山脉与喜马拉雅东缘的自然与民族志。这类考察影像兼具科学记录与探险叙事的双重性质：照片为植物学服务，也为大众阅读服务。
 
 来源为维基共享资源，公有领域扫描。看这张照片先注意山地景观与随行人员的尺度：高山峡谷的纵深与人的渺小，说明这次考察的地理难度——照片拍下的不仅是风景，也是一次科学探险的现场；注意装备与向导的位置，那是远征队的日常配置。
+
+## English
+
+喜马拉雅东缘考察记录（1921） (Ward, Francis Kingdon, 1885-1958, c. 1921) is a photographic print work from China, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the China sequence, 喜马拉雅东缘考察记录（1921） (Ward, Francis Kingdon, 1885-1958, 1921) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

@@ -39,8 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-08T22:14:00'
   raw_license: Public domain
   credit: U.S. Army
-  description: US 64th regiment celebrate the Armistice | Men of U.S. 64th Regiment, 7th Infantry Division, celebrate
-    the news of the Armistice, November 11, 1918 | U.S. National Archive | 1918-11-11
+  description: US 64th regiment celebrate the Armistice | Men of U.S. 64th Regiment, 7th Infantry Division, celebrate the
+    news of the Armistice, November 11, 1918 | U.S. National Archive | 1918-11-11
   date_original: '1918'
   source_ref: File:US 64th regiment celebrate the Armistice.jpg
   file_or_record: File:US 64th regiment celebrate the Armistice.jpg
@@ -71,8 +71,7 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 0ff8573796d96a3be370dbd8524a2707fa48750a55c273e45a39303649093c86
 image_processing: long-edge-1600-q82
-note: '一张 1918 年 11 月 11 日的纪实照片：美国陆军第 64 团（第 7 步兵师）庆祝停战消息。记录出自美国国家档案馆，经维基共享资源开放，公有领域；源站著录：士兵们庆祝停战协定消息，日期为 1918 年
-  11 月 11 日。
+note: '一张 1918 年 11 月 11 日的纪实照片：美国陆军第 64 团（第 7 步兵师）庆祝停战消息。记录出自美国国家档案馆，经维基共享资源开放，公有领域；源站著录：士兵们庆祝停战协定消息，日期为 1918 年 11 月 11 日。
 
 
   1918 年 11 月 11 日晨，协约国与德国签署停战协定，第一次世界大战结束；驻法国的美军部队在停战消息传来时聚集庆祝。第 64 团隶属纽约国民警卫队组成的第 7 师，这张照片记录的正是普通士兵在战场后方迎接停战的一刻——战争影像的结尾，往往是这样没有战壕的场面：欢呼取代了戒备。
@@ -81,6 +80,14 @@ note: '一张 1918 年 11 月 11 日的纪实照片：美国陆军第 64 团（�
   来源为美国国家档案馆藏品，公有领域。看这张照片先找人物的表情与肢体语言：没有战斗装备的紧绷，取而代之的是松弛与聚集——从战斗到庆祝的转换，就发生在同一支部队身上，这是照片最动人的地方；注意有没有人还穿着战斗装备，那是战争尚未远去的证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《US 64th regiment celebrate the Armistice》，作者或署名为U.S. Army，年代著录为1918。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'US 64th regiment celebrate the Armistice by U.S. Army (c. 1918) is a photographic print work in the regional
+  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
+  is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1918，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, US 64th regiment celebrate the Armistice (U.S. Army, 1918) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![US 64th regiment celebrate the Armisti](https://photo20c.chenhua.net/photos/1910s/auto-aee0e73c-0ff85737.jpg)
@@ -90,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1918 年 11 月 11 日晨，协约国与德国签署停战协定，第一次世界大战结束；驻法国的美军部队在停战消息传来时聚集庆祝。第 64 团隶属纽约国民警卫队组成的第 7 师，这张照片记录的正是普通士兵在战场后方迎接停战的一刻——战争影像的结尾，往往是这样没有战壕的场面：欢呼取代了戒备。
 
 来源为美国国家档案馆藏品，公有领域。看这张照片先找人物的表情与肢体语言：没有战斗装备的紧绷，取而代之的是松弛与聚集——从战斗到庆祝的转换，就发生在同一支部队身上，这是照片最动人的地方；注意有没有人还穿着战斗装备，那是战争尚未远去的证据。
+
+## English
+
+US 64th regiment celebrate the Armistice by U.S. Army (c. 1918) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, US 64th regiment celebrate the Armistice (U.S. Army, 1918) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

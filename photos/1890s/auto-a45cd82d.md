@@ -37,9 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T07:31:43'
   raw_license: Public domain
   credit: Théodore Ralli
-  description: 'American English: Church Interior Church Interior (Ralli) title QS:P1476,en-us:"Church Interior
-    " label QS:Len-us,"Church Interior " label QS:Len,"Church Interior (Ralli)" | Greek Woman Lighting Sanctuary
-    Lamp | Source | 1893'
+  description: 'American English: Church Interior Church Interior (Ralli) title QS:P1476,en-us:"Church Interior " label QS:Len-us,"Church
+    Interior " label QS:Len,"Church Interior (Ralli)" | Greek Woman Lighting Sanctuary Lamp | Source | 1893'
   date_original: '1893'
   source_ref: File:Church Interior (Ralli).jpg
   file_or_record: File:Church Interior (Ralli).jpg
@@ -70,8 +69,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: fe92a33ca661e5ca2b298b29f8f732b8853c469abbf14b9afa355ddb0ec85722
 image_processing: long-edge-1600-q82
-note: '一张 1893 年的照片：教堂内部，一位希腊妇女点亮还愿灯（sanctuary lamp）。记录署名西奥多·拉利（Théodore Ralli），经维基共享资源开放，公有领域；源站题名标为「Church Interior
-  (Ralli)」，另注「Greek Woman Lighting Sanctuary Lamp」。
+note: '一张 1893 年的照片：教堂内部，一位希腊妇女点亮还愿灯（sanctuary lamp）。记录署名西奥多·拉利（Théodore Ralli），经维基共享资源开放，公有领域；源站题名标为「Church Interior (Ralli)」，另注「Greek
+  Woman Lighting Sanctuary Lamp」。
 
 
   西奥多·拉利是希俄斯（Chios）希腊家族成员，家族在奥斯曼帝国与欧洲商界均有影响，拉利之名常见于地中海贸易网络。照片记录的是东正教传统：还愿灯（lampas / sanctuary lamp）点亮于圣像前，信众以点灯代祈祷——烛火是东正教堂里最持久的光源，照片以它为中心，等于记录了一次最日常的虔诚。1893
@@ -81,6 +80,13 @@ note: '一张 1893 年的照片：教堂内部，一位希腊妇女点亮还愿�
   看这张照片先找圣像壁（iconostasis）：东正教堂里圣像壁分隔中殿与至圣所，是空间的骨架；再看点灯妇女的姿势——手、灯与烛焰的关系是动作的核心；最后看光比：烛火是唯一光源还是辅以窗光，决定画面的氛围。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Church Interior (Ralli)》，作者或署名为Théodore Ralli，年代著录为1893。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Church Interior (Ralli) by Théodore Ralli (c. 1893) is a photographic print work in the regional visual tradition
+  tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how
+  space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1893，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Church Interior (Ralli) (Théodore Ralli, 1893) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Church Interior (Ralli)](https://photo19c.chenhua.net/photos/1890s/auto-a45cd82d-fe92a33c.jpg)
@@ -90,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 西奥多·拉利是希俄斯（Chios）希腊家族成员，家族在奥斯曼帝国与欧洲商界均有影响，拉利之名常见于地中海贸易网络。照片记录的是东正教传统：还愿灯（lampas / sanctuary lamp）点亮于圣像前，信众以点灯代祈祷——烛火是东正教堂里最持久的光源，照片以它为中心，等于记录了一次最日常的虔诚。1893 年的摄影对室内弱光仍是挑战，此帧的曝光与颗粒正是「暗部技术」的标本：烛焰、金底圣像与暗处的衣褶，构成光的层次。
 
 看这张照片先找圣像壁（iconostasis）：东正教堂里圣像壁分隔中殿与至圣所，是空间的骨架；再看点灯妇女的姿势——手、灯与烛焰的关系是动作的核心；最后看光比：烛火是唯一光源还是辅以窗光，决定画面的氛围。
+
+## English
+
+Church Interior (Ralli) by Théodore Ralli (c. 1893) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Church Interior (Ralli) (Théodore Ralli, 1893) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

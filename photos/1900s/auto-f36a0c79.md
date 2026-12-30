@@ -39,12 +39,11 @@ license_snapshot:
   fetched_at: '2026-11-08T22:24:10'
   raw_license: Public domain
   credit: From an album of 104 photographs compiled by Sir G Richardson, 1897-1901
-  description: Indian troops at Temple of Heaven Peking 1900 | Photograph, 3rd China War (Boxer Rebellion), 1900.
-    The 16th Bengal Lancers joined the Allied Forces in China tasked with relieving the International Legation in
-    Peking, at that time besieged by nationalist revolutionaries, the 'Boxers United in Righteousness'. The 16th
-    Lancers were the first to reach the American Legation and as a token of esteem were presented with the flag
-    which had flown over the building during the siege. | https://collection.nam.ac.uk/detail.php?acc=1957-05-28-2-42
-    | 1900
+  description: Indian troops at Temple of Heaven Peking 1900 | Photograph, 3rd China War (Boxer Rebellion), 1900. The 16th
+    Bengal Lancers joined the Allied Forces in China tasked with relieving the International Legation in Peking, at that time
+    besieged by nationalist revolutionaries, the 'Boxers United in Righteousness'. The 16th Lancers were the first to reach
+    the American Legation and as a token of esteem were presented with the flag which had flown over the building during the
+    siege. | https://collection.nam.ac.uk/detail.php?acc=1957-05-28-2-42 | 1900
   date_original: '1900'
   source_ref: File:Indian troops at Temple of Heaven Peking 1900.jpg
   file_or_record: File:Indian troops at Temple of Heaven Peking 1900.jpg
@@ -88,6 +87,14 @@ note: '一张 1900 年的纪实照片：北京天坛的印度军队。记录作�
   看这张照片先找天坛的标志性建筑：蓝色琉璃瓦与白色栏杆的画面辨识度高；再看士兵与建筑的比例——皇家祭坛与外国军队同框的历史时刻。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Indian troops at Temple of Heaven Peking 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1900 by the attributed maker, Indian troops at Temple of Heaven Peking 1900 belongs to the
+  visual tradition of China and is rendered in photographic print. It can be read as a selected themes image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the China sequence, Indian troops at Temple of Heaven Peking 1900 (the attributed maker, 1900) serves as a
+  photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Indian troops at Temple of Heaven Peki](https://photo20c.chenhua.net/photos/1900s/auto-f36a0c79-566a0c3d.jpg)
@@ -99,3 +106,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Richardson 爵士的相册是记录这场战争的第一手影像；这张照片经维基共享资源流传，公有领域开放。
 
 看这张照片先找天坛的标志性建筑：蓝色琉璃瓦与白色栏杆的画面辨识度高；再看士兵与建筑的比例——皇家祭坛与外国军队同框的历史时刻。
+
+## English
+
+Created around 1900 by the attributed maker, Indian troops at Temple of Heaven Peking 1900 belongs to the visual tradition of China and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the China sequence, Indian troops at Temple of Heaven Peking 1900 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

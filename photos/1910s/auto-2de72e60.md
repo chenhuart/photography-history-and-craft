@@ -39,10 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T10:02:22'
   raw_license: Public domain
   credit: 'Contributor(s): Schaefer & Deazeley, Austral Studio'
-  description: StateLibQld 1 43355 Bride and bridesmaids, 1900-1910 | Bride and bridesmaids, 1900-1910 A studio
-    portrait of a bride and three bridesmaids. The bride wears a high necked dress and a veil with headpiece. The
-    bridesmaids wear matching dresses with full sleeves gathered at the top and with ruffles at the hem. Shaefer
-    & Deazley, Austral Studio, Toowoomba. | Item is held by John Oxley Library, State Library of Queensland. | 1910
+  description: StateLibQld 1 43355 Bride and bridesmaids, 1900-1910 | Bride and bridesmaids, 1900-1910 A studio portrait of
+    a bride and three bridesmaids. The bride wears a high necked dress and a veil with headpiece. The bridesmaids wear matching
+    dresses with full sleeves gathered at the top and with ruffles at the hem. Shaefer & Deazley, Austral Studio, Toowoomba.
+    | Item is held by John Oxley Library, State Library of Queensland. | 1910
   date_original: '1910'
   source_ref: File:StateLibQld 1 43355 Bride and bridesmaids, 1900-1910.jpg
   file_or_record: File:StateLibQld 1 43355 Bride and bridesmaids, 1900-1910.jpg
@@ -77,8 +77,22 @@ note: 一张约 1900 至 1910 年代拍摄的摄影棚肖像：新娘与三位�
   Shaefer 与 Deazley 工作室。这类婚礼影像是二十世纪初摄影棚的标准产品：新娘与伴娘排成紧凑的队形，面向镜头，背景多为手绘布景或素色幕布。摄影棚肖像的价值在于记录服饰与姿态的时代样式——这张照片里的服装细节正是那个年代婚礼摄影的公认形态。看这张照片先找新娘与伴娘的服饰差异——高领、头纱与配套礼服的配置，那是婚礼影像的身份语言；再看背景与姿势的排布方式。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《StateLibQld 1 43355 Bride and bridesmaids, 1900-1910》，作者或署名为作者不详（源站未著录），年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1910 and attributed to the attributed maker, StateLibQld 1 43355 Bride and bridesmaids, 1900-1910
+  uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part
+  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, StateLibQld 1 43355 Bride and bridesmaids, 1900-1910 (the attributed
+  maker, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 ![StateLibQld 1 43355 Bride and bridesma](https://photo20c.chenhua.net/photos/1910s/auto-2de72e60-76b34ef5.jpg)
 
 一张约 1900 至 1910 年代拍摄的摄影棚肖像：新娘与三位伴娘，藏于昆士兰州立图书馆约翰·奥克斯利图书馆，编号 StateLibQld 1 43355，来源为维基共享资源，公有领域。源站著录记载了服饰细节：新娘穿着高领礼服，戴头纱与头饰；伴娘穿着配套礼服，袖子在肩部抽褶、下摆带褶边。摄影出自图沃巴的 Shaefer 与 Deazley 工作室。这类婚礼影像是二十世纪初摄影棚的标准产品：新娘与伴娘排成紧凑的队形，面向镜头，背景多为手绘布景或素色幕布。摄影棚肖像的价值在于记录服饰与姿态的时代样式——这张照片里的服装细节正是那个年代婚礼摄影的公认形态。看这张照片先找新娘与伴娘的服饰差异——高领、头纱与配套礼服的配置，那是婚礼影像的身份语言；再看背景与姿势的排布方式。
+
+## English
+
+Dated around 1910 and attributed to the attributed maker, StateLibQld 1 43355 Bride and bridesmaids, 1900-1910 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, StateLibQld 1 43355 Bride and bridesmaids, 1900-1910 (the attributed maker, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

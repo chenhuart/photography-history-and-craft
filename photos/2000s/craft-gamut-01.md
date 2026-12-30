@@ -67,6 +67,13 @@ note: '一张 2005 年 7 月 25 日拍摄的潘通色卡样本册（nuancier）�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: ad7a7d71e638793b5002ea6109adfcc08fe60ae47d5a2caea7a5c1889c2f5fd3
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《潘通色卡样本册》，作者或署名为Unknown author，年代著录为2005-07-25 16:36:02。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 2005 and attributed to Unknown author, Nuancier Pantone 2.jpg uses photographic print to address
+  selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
+  its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2005-07-25 16:36:02，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Nuancier Pantone 2.jpg (Unknown author, 2005) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -75,3 +82,9 @@ image_sha256: ad7a7d71e638793b5002ea6109adfcc08fe60ae47d5a2caea7a5c1889c2f5fd3
 一张 2005 年 7 月 25 日拍摄的潘通色卡样本册（nuancier）照片：记录署名作者不详，来源维基共享资源，授权 CC BY-SA 3.0。样本册把颜色摊平成一套编号系统：每一种专色都有固定编号与配方，印刷厂按编号调墨，而不是凭感觉——潘通的色卡是专色系统的字母表，翻开就是颜色目录。这是现代色彩还原的基础设施：屏幕说 RGB，印刷说 CMYK，潘通这类专色则绕开混合、直接指定「这个红就是哪个红」。色域是颜色能覆盖的空间范围：屏幕的 sRGB、印刷的 CMYK、专色的潘通，各自的色域不同；每一种专色都是一个坐标，色域就是这些坐标能覆盖的空间——超出色域的颜色，设备只能放弃或近似。
 
 色卡先翻目标色号：专色的价值就是把差不多变成就是这个色——编号是色卡的字母表；再对照印刷品——色卡与成品的差异就是色域差异的现场。
+
+## English
+
+Dated around 2005 and attributed to Unknown author, Nuancier Pantone 2.jpg uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Nuancier Pantone 2.jpg (Unknown author, 2005) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

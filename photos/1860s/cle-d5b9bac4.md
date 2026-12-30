@@ -73,6 +73,13 @@ note: '一张约 1860 年代的欧洲纪实照片：巴黎凯旋门的影像。�
   看这张照片先找建筑与天空的关系：纪念性建筑的照片多取仰角或正面平视，强调体量；再看周围有没有人流与车流——城市的活力就藏在纪念碑的脚下。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Arc de Triomphe de l'Etoile, Paris》，作者或署名为Édouard Baldus，年代著录为c. 1860s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Arc de Triomphe de l'Etoile, Paris (Édouard Baldus, c. 1860) is a photographic print work from Europe, placed
+  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
+  and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为c. 1860s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Arc de Triomphe de l'Etoile, Paris (Édouard Baldus, 1860) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Arc de Triomphe de l'Etoile, Paris](https://photo19c.chenhua.net/photos/1860s/cle-d5b9bac4-86f00c9c.jpg)
@@ -82,3 +89,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Baldus 是 1850 至 60 年代法国官方纪实摄影的代表：他受国家委托拍摄教堂、古迹与大型工程，把摄影当作文物档案的工具。凯旋门是拿破仑为纪念战争胜利而建的纪念碑，落成于 1836 年，到 1860 年代已是巴黎最重要的城市地标之一；在这位古迹摄影家的镜头里，凯旋门既是建筑，也是国家的图像。源站著录未详画面角度，但这类官方拍摄通常取正面或对称构图，把建筑当作雕塑来拍。
 
 看这张照片先找建筑与天空的关系：纪念性建筑的照片多取仰角或正面平视，强调体量；再看周围有没有人流与车流——城市的活力就藏在纪念碑的脚下。
+
+## English
+
+Arc de Triomphe de l'Etoile, Paris (Édouard Baldus, c. 1860) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Arc de Triomphe de l'Etoile, Paris (Édouard Baldus, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

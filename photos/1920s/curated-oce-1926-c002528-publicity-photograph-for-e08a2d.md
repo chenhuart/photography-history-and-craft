@@ -55,10 +55,9 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 3279803842bca19e38cebe177da482d35754869457d8beca8f576d3234f788ce
 image_processing: long-edge-1600-q82
-image_alt_zh: 《C002528 Publicity photograph for HW Clarke New Zealand Limited Te Papa 118058 492142》（Gordon Burt
-  (photographer)，1926）
-image_alt_en: C002528 Publicity photograph for HW Clarke New Zealand Limited Te Papa 118058 492142 (Gordon Burt
-  (photographer), 1926)
+image_alt_zh: 《C002528 Publicity photograph for HW Clarke New Zealand Limited Te Papa 118058 492142》（Gordon Burt (photographer)，1926）
+image_alt_en: C002528 Publicity photograph for HW Clarke New Zealand Limited Te Papa 118058 492142 (Gordon Burt (photographer),
+  1926)
 image_credit: 维基共享资源，Public domain；原作：Gordon Burt (photographer)；文件页核对 2026-12-29
 image_credit_en: 'Wikimedia Commons, Public domain; maker: Gordon Burt (photographer); file page checked 2026-12-29'
 year_basis: public_record
@@ -67,29 +66,20 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:C002528 Publicity photograph for HW Clarke New Zealand Limited Te Papa 118058 492142.jpg；Public
   domain；数字复制件。
-description_zh: 《C002528 Publicity photograph for HW Clarke New Zealand Limited Te Papa 118058 492142》是大洋洲的一件湿版摄影作品，来源页著录创作年代约为1926年，作者为Gordon
-  Burt (photographer)。本条目依据维基共享资源文件页及其许可元数据整理，作为大洋洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: Family listening to the radio. Mother (Mrs Burt) and three children (Denise, Trevor and Jewell Beard)
-  are gathered around a Gulbransen radio.
-note: '《C002528 Publicity photograph for HW Clarke New Zealand Limited Te Papa 118058 492142》是大洋洲的一件湿版摄影作品，来源页著录创作年代约为1926年，作者为Gordon
-  Burt (photographer)。本条目依据维基共享资源文件页及其许可元数据整理，作为大洋洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  大洋洲的图像历史跨越多种媒介、语言与政治共同体。湿版摄影作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  大洋洲并非单一风格区域：波利尼西亚、密克罗尼西亚、美拉尼西亚与澳大利亚各有航海、岩画、木雕与肖像传统。18世纪库克航行的版画与水彩把太平洋带入欧洲印刷文化，19世纪殖民风景与毛利肖像又形成新的视觉档案。观看时需区分原住民文化实践与欧洲探险、传教和殖民收藏的再再现。
-
-
-  本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入大洋洲的湿版摄影样本，用于完成区域配额并扩展该地区在1926年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先看取景、人物姿态、服饰与环境细节，再核对来源页所记摄影者、年代、工艺与收藏信息，并注意摄影者与被摄者之间的观看关系。'
-purpose_zh: 补入大洋洲的湿版摄影样本，用于完成区域配额并扩展该地区在1926年前后图像脉络中的覆盖。
-purpose_en: Adds a wet collodion sample from Oceania to complete the regional quota and broaden coverage around
-  1926.
-why_here_zh: 《C002528 Publicity photograph for HW Clarke New Zealand Limited Te Papa 118058 492142》（Gordon Burt
-  (photographer)，约1926年）补入大洋洲序列，以湿版摄影题材扩展该区域在1926年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: C002528 Publicity photograph for HW Clarke New Zealand Limited Te Papa 118058 492142 (Gordon Burt (photographer),
-  c. 1926) joins the Oceania sequence as a wet collodion, broadening the region's coverage around 1926 and providing
-  a verifiable visual record for comparison with neighbouring and cross-regional entries.
+description_zh: 在大洋洲的大洋洲历史摄影脉络里，《C002528 Publicity photograph for HW Clarke New Zealand Limited Te Papa 118058 492142》（Gordon
+  Burt (photographer)，约1926年）是一件以湿版摄影完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，湿版摄影的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
+description_en: 'C002528 Publicity photograph for HW Clarke New Zealand Limited Te Papa 118058 492142 by Gordon Burt (photographer)
+  (c. 1926) is a Wet collodion work in the Historical photography of Oceania tradition of Oceania. The image opens a everyday
+  life theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
+  the object.'
+note: 在大洋洲的大洋洲历史摄影脉络里，《C002528 Publicity photograph for HW Clarke New Zealand Limited Te Papa 118058 492142》（Gordon Burt (photographer)，约1926年）是一件以湿版摄影完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，湿版摄影的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
+purpose_zh: 为大洋洲序列补充一件湿版摄影样本，扩展该地区在1926年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Wet collodion sample to the Oceania sequence, broadening the region's visual record around 1926 and supporting
+  comparison with related works.
+why_here_zh: 《C002528 Publicity photograph for HW Clarke New Zealand Limit》（Gordon Burt (photographer)，约1926年）纳入大洋洲图像序列，作为湿版摄影与日常题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察大洋洲历史摄影在不同年代与媒介条件下的延续与变化。
+why_here_en: In the Oceania sequence, C002528 Publicity photograph for HW Clarke New Zealand Limited Te Papa 118058 49 (Gordon
+  Burt (photographer), 1926) serves as a Wet collodion example of everyday life imagery and a point of comparison with related
+  works from the same region and across regions.
 story_routes:
 - landscape-empire-survey
 - social-documentary
@@ -132,15 +122,14 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: https://collections.tepapa.govt.nz/object/118058
-  description: Family listening to the radio. Mother (Mrs Burt) and three children (Denise, Trevor and Jewell Beard)
-    are gathered around a Gulbransen radio.
+  description: Family listening to the radio. Mother (Mrs Burt) and three children (Denise, Trevor and Jewell Beard) are gathered
+    around a Gulbransen radio.
   date_original: '1926'
   source_ref: File:C002528 Publicity photograph for HW Clarke New Zealand Limited Te Papa 118058 492142.jpg
   file_or_record: File:C002528 Publicity photograph for HW Clarke New Zealand Limited Te Papa 118058 492142.jpg
 evidence:
-  claim: 'C002528 Publicity photograph for HW Clarke New Zealand Limited Te Papa 118058 492142 (1926), Gordon Burt
-    (photographer); Source collection (see Wikimedia Commons file page); source: Wikimedia Commons file page and
-    license metadata.'
+  claim: 'C002528 Publicity photograph for HW Clarke New Zealand Limited Te Papa 118058 492142 (1926), Gordon Burt (photographer);
+    Source collection (see Wikimedia Commons file page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:C002528 Publicity photograph for HW Clarke New Zealand Limited Te Papa 118058 492142.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:C002528_Publicity_photograph_for_HW_Clarke_New_Zealand_Limited_Te_Papa_118058_492142.jpg
@@ -162,19 +151,19 @@ audit:
 
 ![《C002528 Publicity photograph for HW Clarke New Zealand Limited Te Papa 118058 492142》](https://photo20c.chenhua.net/photos/1920s/curated-oce-1926-c002528-publicity-photograph-for-e08a2d-7a9c4e29.jpg)
 
-《C002528 Publicity photograph for HW Clarke New Zealand Limited Te Papa 118058 492142》是大洋洲的一件湿版摄影作品，来源页著录创作年代约为1926年，作者为Gordon Burt (photographer)。本条目依据维基共享资源文件页及其许可元数据整理，作为大洋洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+在大洋洲的大洋洲历史摄影脉络里，《C002528 Publicity photograph for HW Clarke New Zealand Limited Te Papa 118058 492142》（Gordon Burt (photographer)，约1926年）是一件以湿版摄影完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，湿版摄影的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
 
 大洋洲的图像历史跨越多种媒介、语言与政治共同体。湿版摄影作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 大洋洲并非单一风格区域：波利尼西亚、密克罗尼西亚、美拉尼西亚与澳大利亚各有航海、岩画、木雕与肖像传统。18世纪库克航行的版画与水彩把太平洋带入欧洲印刷文化，19世纪殖民风景与毛利肖像又形成新的视觉档案。观看时需区分原住民文化实践与欧洲探险、传教和殖民收藏的再再现。
 
-本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入大洋洲的湿版摄影样本，用于完成区域配额并扩展该地区在1926年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先看取景、人物姿态、服饰与环境细节，再核对来源页所记摄影者、年代、工艺与收藏信息，并注意摄影者与被摄者之间的观看关系。
+本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入大洋洲的湿版摄影样本，用于扩展该地区在1926年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先看取景、人物姿态、服饰与环境细节，再核对来源页所记摄影者、年代、工艺与收藏信息，并注意摄影者与被摄者之间的观看关系。
 
 ## English
 
 ![C002528 Publicity photograph for HW Clarke New Zealand Limited Te Papa 118058 492142](https://photo20c.chenhua.net/photos/1920s/curated-oce-1926-c002528-publicity-photograph-for-e08a2d-7a9c4e29.jpg)
 
-Family listening to the radio. Mother (Mrs Burt) and three children (Denise, Trevor and Jewell Beard) are gathered around a Gulbransen radio.
+C002528 Publicity photograph for HW Clarke New Zealand Limited Te Papa 118058 492142 by Gordon Burt (photographer) (c. 1926) is a Wet collodion work in the Historical photography of Oceania tradition of Oceania. The image opens a everyday life theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
 
 The visual history of Oceania spans many media, languages and political communities. Wet collodion works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

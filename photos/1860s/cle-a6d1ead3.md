@@ -77,6 +77,13 @@ note: '一帧约 1860 年代的中国照片：《上海的茶馆》（Teahouse i
   看这张照片先找茶客的姿态与桌面的器具：茶碗、水烟与闲谈如何构成公共空间；再看店堂的光线与进深——室内照片的层次，往往来自门外的光。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Teahouse in Shanghai》，作者或署名为William Thomas Saunders，年代著录为1860s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Teahouse in Shanghai by William Thomas Saunders (c. 1860) is a photographic print work in the regional visual
+  tradition tradition of China. The image opens a selected themes theme: consider how the main subject is framed, how space
+  and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为1860s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the China sequence, Teahouse in Shanghai (William Thomas Saunders, 1860) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Teahouse in Shanghai](https://photo19c.chenhua.net/photos/1860s/cle-a6d1ead3-26a3dc4f.jpg)
@@ -88,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代的上海开埠未久，租界与华界并存的格局正在形成；茶馆照片记录了口岸城市的日常——与洋行、码头一起，构成上海最早的视觉档案。CC0 许可下，这张照片可自由使用。
 
 看这张照片先找茶客的姿态与桌面的器具：茶碗、水烟与闲谈如何构成公共空间；再看店堂的光线与进深——室内照片的层次，往往来自门外的光。
+
+## English
+
+Teahouse in Shanghai by William Thomas Saunders (c. 1860) is a photographic print work in the regional visual tradition tradition of China. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the China sequence, Teahouse in Shanghai (William Thomas Saunders, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

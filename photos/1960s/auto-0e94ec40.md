@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-16T19:46:06'
   raw_license: Public domain
   credit: http://spaceflight.nasa.gov/gallery/images/gemini/gemini4/hires/s65-30548.jpg
-  description: 'S65-30548 (3-7 June 1965) --- Astronaut Edward H. White II , Gemini IV pilot, is photographed onboard
-    the Gemini-Titan 4 spacecraft during the four-day Earth-orbital mission. Photo credit: NASA'
+  description: 'S65-30548 (3-7 June 1965) --- Astronaut Edward H. White II , Gemini IV pilot, is photographed onboard the
+    Gemini-Titan 4 spacecraft during the four-day Earth-orbital mission. Photo credit: NASA'
   date_original: between 3 June 1965 and 7 June 1965 date QS:P,+1965-06-00T00:00:00Z/10,P1319,+1965-06-03T00:00:00Z/11,P1326,+1965-06-07T00:00:00Z/11
   source_ref: File:Gemini 4 White aboard spacecraft.jpg
   file_or_record: File:Gemini 4 White aboard spacecraft.jpg
@@ -79,6 +79,13 @@ note: '一张 1965 年 6 月 3 日至 7 日的航天档案影像：双子星 4 �
   看这张影像先看舱内空间：宇航员在座舱中的位置、仪表与窗的排布——四天轨道飞行的一天，就在这个两平方米的座舱里；舱外就是真空，舱内是全部的生活；怀特的座舱位置与指令长相邻，四天任务里两人始终同舱。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Gemini 4 White aboard spacecraft》，作者或署名为NASA，年代著录为1965-06-03。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Gemini 4 White aboard spacecraft by NASA (c. 1965) is a photographic print work in the regional visual tradition
+  tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how
+  space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1965-06-03，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Gemini 4 White aboard spacecraft (NASA, 1965) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Gemini 4 White aboard spacecraft](https://photo20c.chenhua.net/photos/1960s/auto-0e94ec40-9662fda8.jpg)
@@ -88,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 双子星 4 号是美国首次四天轨道飞行，绕地 62 圈、总计 97 小时 56 分；怀特在任务中完成美国首次舱外活动（太空行走）。这张舱内肖像记录了宇航员在轨道上的状态：白色舱内服、狭窄的座舱——双子星飞船的座舱只能容纳两人并坐，任务期间的生活空间就是这么大。
 
 看这张影像先看舱内空间：宇航员在座舱中的位置、仪表与窗的排布——四天轨道飞行的一天，就在这个两平方米的座舱里；舱外就是真空，舱内是全部的生活；怀特的座舱位置与指令长相邻，四天任务里两人始终同舱。
+
+## English
+
+Gemini 4 White aboard spacecraft by NASA (c. 1965) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Gemini 4 White aboard spacecraft (NASA, 1965) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

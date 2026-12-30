@@ -74,6 +74,15 @@ note: '一张 1865 至 1868 年间拍摄、1869 至 1870 年间刊行的摄影�
   看这张照片先找建筑的形式：廊柱、百叶窗、屋顶的形制，是读殖民建筑的基本线索；再看花园与道路——住宅照片里的环境，往往比住宅本身更能说明时代。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《European House, Allahabad》，作者或署名为Louis-Théophile Marie Rousselet，年代著录为1865–68, published
+  1869–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1865 and attributed to Louis-Théophile Marie Rousselet, European House, Allahabad uses photographic
+  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1865–68, published 1869–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, European House, Allahabad (Louis-Théophile Marie Rousselet, 1865) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![European House, Allahabad](https://photo19c.chenhua.net/photos/1860s/cle-fcef6019-48b6472f.jpg)
@@ -83,3 +92,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录只给出题名，画面细节待核。阿拉哈巴德是恒河与亚穆纳河交汇处的城市，英属印度时期是重要的行政与军事中心，城郊分布着欧洲人住宅区。这类「欧洲住宅」照片拍的是殖民生活的空间：房屋、花园、围墙，把英国的居住方式移植到南亚；源站著录未详细节，但住宅照片的价值正在「日常性」——它记录的不是大事件，而是异乡生活的具体形态。
 
 看这张照片先找建筑的形式：廊柱、百叶窗、屋顶的形制，是读殖民建筑的基本线索；再看花园与道路——住宅照片里的环境，往往比住宅本身更能说明时代。
+
+## English
+
+Dated around 1865 and attributed to Louis-Théophile Marie Rousselet, European House, Allahabad uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, European House, Allahabad (Louis-Théophile Marie Rousselet, 1865) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

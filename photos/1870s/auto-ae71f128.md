@@ -39,9 +39,9 @@ license_snapshot:
   fetched_at: '2026-11-09T11:38:40'
   raw_license: Public domain
   credit: Unknown photographer
-  description: Commune de Paris, barricade du faubourg Saint-Antoine | Exposition La Commune de Paris à l'Hôtel
-    de Ville de Paris (18 mars - 28 mai 2011) - Barricade rue du Faubourg Saint-Antoine au départ de la rue de Charonne
-    - Bibliothèque historique de la Ville de Paris. | Own work | 1871
+  description: Commune de Paris, barricade du faubourg Saint-Antoine | Exposition La Commune de Paris à l'Hôtel de Ville de
+    Paris (18 mars - 28 mai 2011) - Barricade rue du Faubourg Saint-Antoine au départ de la rue de Charonne - Bibliothèque
+    historique de la Ville de Paris. | Own work | 1871
   date_original: '1871'
   source_ref: File:Commune de Paris, barricade du faubourg Saint-Antoine.jpg
   file_or_record: File:Commune de Paris, barricade du faubourg Saint-Antoine.jpg
@@ -72,8 +72,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: db31cd5f9d8c461028ff28c10a5348c4305883f2c2c4da10cacba3c1711511c3
 image_processing: long-edge-1600-q82
-note: '一张 1871 年的欧洲纪实照片：巴黎公社期间圣安托万郊区街（faubourg Saint-Antoine）的街垒，夏龙街（rue de Charonne）出口。作者不详（源站未著录），经维基共享资源开放，公有领域；曾被用于
-  2011 年巴黎市政厅「巴黎公社」展览。
+note: '一张 1871 年的欧洲纪实照片：巴黎公社期间圣安托万郊区街（faubourg Saint-Antoine）的街垒，夏龙街（rue de Charonne）出口。作者不详（源站未著录），经维基共享资源开放，公有领域；曾被用于 2011
+  年巴黎市政厅「巴黎公社」展览。
 
 
   源站著录写明：街垒位于圣安托万郊区街，自夏龙街方向进入处；照片出自巴黎市历史图书馆。圣安托万郊区街是巴黎东部的工人街区，也是 1871 年冲突最激烈的区域之一——街垒在此，说明公社与政府的战线穿过最密集的人口。这类照片的价值在「位置」：街垒封锁的是通往市中心的道路，读地图比读画面更能说明问题：圣安托万郊区街直通市中心，封锁它就是封锁去路。
@@ -82,6 +82,14 @@ note: '一张 1871 年的欧洲纪实照片：巴黎公社期间圣安托万郊�
   看这张照片先找街垒的封锁方式：材料、高度与街道宽度；再看周边建筑——工人街区的低层立面与作坊，是公社社会基础的证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Commune de Paris, barricade du faubourg Saint-Antoine》，作者或署名为作者不详（源站未著录），年代著录为1871。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Commune de Paris, barricade du faubourg Saint-Antoine by the attributed maker (c. 1871) is a photographic
+  print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the
+  main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1871，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Commune de Paris, barricade du faubourg Saint-Antoine (the attributed maker, 1871) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Commune de Paris, barricade du faubour](https://photo19c.chenhua.net/photos/1870s/auto-ae71f128-db31cd5f.jpg)
@@ -91,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录写明：街垒位于圣安托万郊区街，自夏龙街方向进入处；照片出自巴黎市历史图书馆。圣安托万郊区街是巴黎东部的工人街区，也是 1871 年冲突最激烈的区域之一——街垒在此，说明公社与政府的战线穿过最密集的人口。这类照片的价值在「位置」：街垒封锁的是通往市中心的道路，读地图比读画面更能说明问题：圣安托万郊区街直通市中心，封锁它就是封锁去路。
 
 看这张照片先找街垒的封锁方式：材料、高度与街道宽度；再看周边建筑——工人街区的低层立面与作坊，是公社社会基础的证据。
+
+## English
+
+Commune de Paris, barricade du faubourg Saint-Antoine by the attributed maker (c. 1871) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, Commune de Paris, barricade du faubourg Saint-Antoine (the attributed maker, 1871) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

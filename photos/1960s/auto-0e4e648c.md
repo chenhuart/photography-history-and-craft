@@ -38,8 +38,8 @@ license_snapshot:
   raw_license: Public domain
   credit: 'This image or video was catalogued by Lyndon B. Johnson Space Center of the United States National Aeronautics
     and Space Administration (NASA) under Photo ID: S65-29600 .'
-  description: S65-29600 (3 June 1965) --- View of the Gemini-Titan 4 spacecraft on Pad 19 on day of launch with
-    erector being removed.
+  description: S65-29600 (3 June 1965) --- View of the Gemini-Titan 4 spacecraft on Pad 19 on day of launch with erector being
+    removed.
   date_original: Taken on 3 June 1965
   source_ref: File:GEMINI LAUNCH VEHICLE (GLV) - GEMINI-TITAN (GT)-4 (ON PAD) - CAPE (S65-29600).jpg
   file_or_record: File:GEMINI LAUNCH VEHICLE (GLV) - GEMINI-TITAN (GT)-4 (ON PAD) - CAPE (S65-29600).jpg
@@ -77,10 +77,18 @@ note: '一张 1965 年 6 月 3 日的航天档案影像：卡纳维拉尔角 19 
   双子星 4 号是 NASA 双子星计划的第四次载人任务，1965 年 6 月 3 日上午 10 时 16 分发射，指令长麦克迪维特与驾驶员怀特执行四天轨道飞行，其间怀特完成美国首次太空行走。这张照片拍于发射前数小时：飞船在台上、竖立架拆除，是发射窗口的标准工序记录。
 
 
-  看这张影像先找飞船与发射台：GT-4 舱体的位置、竖立架的状态——发射前最后一道工序，就拍在这一帧里；拆除竖立架意味着发射窗口进入倒计时，这是发射前最后一张标准存档，S65 系列编号说明它出自约翰逊航天中心的编目，S65
-  编号即任务年份加序列。'
+  看这张影像先找飞船与发射台：GT-4 舱体的位置、竖立架的状态——发射前最后一道工序，就拍在这一帧里；拆除竖立架意味着发射窗口进入倒计时，这是发射前最后一张标准存档，S65 系列编号说明它出自约翰逊航天中心的编目，S65 编号即任务年份加序列。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《GEMINI LAUNCH VEHICLE (GLV) - GEMINI-TITAN (GT)-4 (ON PAD) - CAPE (S65-29600)》，作者或署名为NASA，年代著录为1965-06-03。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1965 by NASA, GEMINI LAUNCH VEHICLE (GLV) - GEMINI-TITAN (GT)-4 (ON PAD) - CAPE (S65-29600)
+  belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected
+  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
+  cataloguing and rights.'
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1965-06-03，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, GEMINI LAUNCH VEHICLE (GLV) - GEMINI-TITAN (GT)-4 (ON PAD) - CAPE (S65-29600)
+  (NASA, 1965) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 ![GEMINI LAUNCH VEHICLE (GLV) - GEMINI-TITAN (GT)-4 (ON PAD) - CAPE (S65-29600)](https://photo20c.chenhua.net/photos/1960s/auto-0e4e648c-f8779c5c.jpg)
@@ -90,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 双子星 4 号是 NASA 双子星计划的第四次载人任务，1965 年 6 月 3 日上午 10 时 16 分发射，指令长麦克迪维特与驾驶员怀特执行四天轨道飞行，其间怀特完成美国首次太空行走。这张照片拍于发射前数小时：飞船在台上、竖立架拆除，是发射窗口的标准工序记录。
 
 看这张影像先找飞船与发射台：GT-4 舱体的位置、竖立架的状态——发射前最后一道工序，就拍在这一帧里；拆除竖立架意味着发射窗口进入倒计时，这是发射前最后一张标准存档，S65 系列编号说明它出自约翰逊航天中心的编目，S65 编号即任务年份加序列。
+
+## English
+
+Created around 1965 by NASA, GEMINI LAUNCH VEHICLE (GLV) - GEMINI-TITAN (GT)-4 (ON PAD) - CAPE (S65-29600) belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, GEMINI LAUNCH VEHICLE (GLV) - GEMINI-TITAN (GT)-4 (ON PAD) - CAPE (S65-29600) (NASA, 1965) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

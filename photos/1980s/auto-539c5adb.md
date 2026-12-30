@@ -37,11 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-09T10:20:27'
   raw_license: Public domain
   credit: NASA
-  description: STS-1 Space Shuttle Columbia discarded external tank | Separation of space shuttle Columbia's external
-    tank, photographed by motion picture cameras in the umbilical bays, occurred following the shutdown of the vehicle's
-    three main engines. The Columbia's cameras were able to record the underside of the tank as the orbiter headed
-    toward its Earth-orbital mission with astronauts John W. Young and Robert L. Crippen aboard, and the fuel tank
-    fell toward Earth, passing through the atmosphere rapidly. | http://spaceflight.nasa.gov/gallery/ | 1981-04-12
+  description: STS-1 Space Shuttle Columbia discarded external tank | Separation of space shuttle Columbia's external tank,
+    photographed by motion picture cameras in the umbilical bays, occurred following the shutdown of the vehicle's three main
+    engines. The Columbia's cameras were able to record the underside of the tank as the orbiter headed toward its Earth-orbital
+    mission with astronauts John W. Young and Robert L. Crippen aboard, and the fuel tank fell toward Earth, passing through
+    the atmosphere rapidly. | http://spaceflight.nasa.gov/gallery/ | 1981-04-12
   date_original: '1981'
   source_ref: File:STS-1 Space Shuttle Columbia discarded external tank.jpg
   file_or_record: File:STS-1 Space Shuttle Columbia discarded external tank.jpg
@@ -81,6 +81,13 @@ note: '一帧 1981 年的航天影像：STS-1 任务中「哥伦比亚号」抛�
   补充：画面中外挂箱底面与分离缝清晰，涂层色橙；帧出自 NASA 档案，由脐带舱内电影相机拍摄。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《STS-1 Space Shuttle Columbia discarded》，作者或署名为NASA，年代著录为1981。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1981 and attributed to NASA, STS-1 Space Shuttle Columbia discarded uses photographic print to
+  address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition,
+  comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1981，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, STS-1 Space Shuttle Columbia discarded (NASA, 1981) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![STS-1 Space Shuttle Columbia discarded](https://photo20c.chenhua.net/photos/1980s/auto-539c5adb-bf06475c.jpg)
@@ -91,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧影像先找外挂箱表面的橙色涂层与分离缝：航天飞机的「一次性」与「可重复」，在这条缝上分界。
 补充：画面中外挂箱底面与分离缝清晰，涂层色橙；帧出自 NASA 档案，由脐带舱内电影相机拍摄。
+
+## English
+
+Dated around 1981 and attributed to NASA, STS-1 Space Shuttle Columbia discarded uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, STS-1 Space Shuttle Columbia discarded (NASA, 1981) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

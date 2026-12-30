@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-08T22:12:22'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Constitucion train station 1900 | The Constitución train station platforms. | Archivo General de
-    la Nación | 1870
+  description: Constitucion train station 1900 | The Constitución train station platforms. | Archivo General de la Nación
+    | 1870
   date_original: '1870'
   source_ref: File:Constitucion train station 1900.jpg
   file_or_record: File:Constitucion train station 1900.jpg
@@ -79,6 +79,14 @@ note: '一张 1870 年的影像：宪法站（Constitución）火车站的站台
   看这张照片先找站台的构造：雨棚、座椅与轨道的排列；再看有没有火车进站——站台照片的价值，正在于保存「等待出发」的那个瞬间。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Constitucion train station 1900》，作者或署名为作者不详（源站未著录），年代著录为1870。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1870 and attributed to the attributed maker, Constitucion train station 1900 uses photographic
+  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1870，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Constitucion train station 1900 (the attributed maker, 1870) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Constitucion train station 1900](https://photo19c.chenhua.net/photos/1870s/auto-7b607fbc-6db68177.jpg)
@@ -88,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录写明：画面为宪法站站台，年代 1870 年。宪法站是拉丁美洲最早的铁路之一——1860 年代布宜诺斯艾利斯省修筑的铁路通向南部的宪法镇，是阿根廷铁路化的起点之一，把南部的农产品与港口连在一起；火车站台照片因此既是交通记录，也是现代化叙事的图像：铁轨、站台与候车的人，构成 1870 年代拉美的「现代」图景——铁路是那个时代最快的现代性，也是国家整合的工具；站台照片的价值，正在于保存这种整合的现场。
 
 看这张照片先找站台的构造：雨棚、座椅与轨道的排列；再看有没有火车进站——站台照片的价值，正在于保存「等待出发」的那个瞬间。
+
+## English
+
+Dated around 1870 and attributed to the attributed maker, Constitucion train station 1900 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Constitucion train station 1900 (the attributed maker, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

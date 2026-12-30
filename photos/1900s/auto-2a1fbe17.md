@@ -39,12 +39,11 @@ license_snapshot:
   fetched_at: '2026-11-09T07:24:59'
   raw_license: No restrictions
   credit: National Library of Norway
-  description: 'Vardebygging på nordspissen av Axel Heiberg Land, 1900 (15616355253) | Beskrivelse / Description:
-    2. Fram-ekspedisjon: Nord-vest-Grønland og øyene nord for Øst-Canada : 1898-1902 / 2nd "Fram" expedition : Northwest
-    Greeland and the islands North of East Canada Dato / Date: mai 1900 Sted / Place: Canada, Nunavut, Sverdrup
-    Islands, Axel Heibergs Land / Axel Heiberg Island Fotograf / Photographer: ukjent / unknown Digital kopi av
-    original / Digital copy of original: Eier / Owner Institution: Nasjonalbiblioteket / National Library of Norway
-    Lenke / Link: www.nb.no Bildesignatur / Image Number: bld'
+  description: 'Vardebygging på nordspissen av Axel Heiberg Land, 1900 (15616355253) | Beskrivelse / Description: 2. Fram-ekspedisjon:
+    Nord-vest-Grønland og øyene nord for Øst-Canada : 1898-1902 / 2nd "Fram" expedition : Northwest Greeland and the islands
+    North of East Canada Dato / Date: mai 1900 Sted / Place: Canada, Nunavut, Sverdrup Islands, Axel Heibergs Land / Axel
+    Heiberg Island Fotograf / Photographer: ukjent / unknown Digital kopi av original / Digital copy of original: Eier / Owner
+    Institution: Nasjonalbiblioteket / National Library of Norway Lenke / Link: www.nb.no Bildesignatur / Image Number: bld'
   date_original: '1900'
   source_ref: File:Vardebygging på nordspissen av Axel Heiberg Land, 1900 (15616355253).jpg
   file_or_record: File:Vardebygging på nordspissen av Axel Heiberg Land, 1900 (15616355253).jpg
@@ -85,6 +84,15 @@ note: '一张 1900 年 5 月拍摄的纪实照片：在加拿大努纳武特地�
   看这张照片先找石堆的形状与周围的岩滩地貌——没有植被的北极荒野里，石头是唯一的建材；再想石标的功能：它是一个坐标，也是一份「我们到过这里」的声明。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于极地图像序列的纪实照片文献《Vardebygging på nordspissen av Axel Heiberg Land, 1900》，作者或署名为National Library of Norway，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1900 and attributed to National Library of Norway, Vardebygging på nordspissen av Axel Heiberg
+  Land, 1900 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read
+  it as part of regional visual tradition, comparing its composition and surface with related works from the same region and
+  period.
+why_here_zh: 该条目为极地序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Vardebygging på nordspissen av Axel Heiberg Land, 1900 (National Library
+  of Norway, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![Vardebygging på nordspissen av Axel He](https://photo20c.chenhua.net/photos/1900s/auto-2a1fbe17-2704ef42.jpg)
@@ -94,3 +102,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这帧照片属于极地带回家的科学影像：Fram 探险的目标是测绘未知海岸、宣称主权并记录地理，石堆地标（cairn）是探险队在无人海岸留下的可读路标——后来的航海者与考察队靠它们确认位置。摄影师不详，但影像的价值恰在「无名」：它记录的不是风景，而是北极探险的日常工作——在冰缘与岩滩上堆石头、立标志、等待下一次出发。
 
 看这张照片先找石堆的形状与周围的岩滩地貌——没有植被的北极荒野里，石头是唯一的建材；再想石标的功能：它是一个坐标，也是一份「我们到过这里」的声明。
+
+## English
+
+Dated around 1900 and attributed to National Library of Norway, Vardebygging på nordspissen av Axel Heiberg Land, 1900 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Vardebygging på nordspissen av Axel Heiberg Land, 1900 (National Library of Norway, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

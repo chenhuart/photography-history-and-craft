@@ -62,9 +62,8 @@ image: https://upload.wikimedia.org/wikipedia/commons/6/6d/Hong_Kong_Peak_Tilt_S
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/6d/Hong_Kong_Peak_Tilt_Shift_Lens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2012 年 12 月 26 日拍摄于香港的风景照片：维多利亚峰景，移轴镜头未做 shift——Christian Schröder 摄，CC BY-SA 3.0 授权；源站题名即「香港的移轴镜头」。
 
-  原注的读法是「未 shift 的对照基线」：垂直线会向顶部收敛——这是透视的自然规律，机位仰拍时竖线必然向画面中心聚拢。移轴镜头的价值正在于此：shift 控制透视（垂直线不收敛），tilt 控制焦平面（选择性清晰）；建筑摄影用
-  upward shift 把垂直线拉直，微距用 tilt 做沙姆定律景深——移轴是把相机后背变成光学的 playground。这张照片记录的正是「未矫正」的状态——它不是失败之作，而是与下一条矫正版配对的基线：没有它，就看不出
-  shift 做了什么。
+  原注的读法是「未 shift 的对照基线」：垂直线会向顶部收敛——这是透视的自然规律，机位仰拍时竖线必然向画面中心聚拢。移轴镜头的价值正在于此：shift 控制透视（垂直线不收敛），tilt 控制焦平面（选择性清晰）；建筑摄影用 upward
+  shift 把垂直线拉直，微距用 tilt 做沙姆定律景深——移轴是把相机后背变成光学的 playground。这张照片记录的正是「未矫正」的状态——它不是失败之作，而是与下一条矫正版配对的基线：没有它，就看不出 shift 做了什么。
 
   看这张照片先找竖线的收敛：峰顶的垂直线向哪边歪——记住这个「歪」的样子，下一条记录就是它的矫正版。
 
@@ -72,6 +71,14 @@ note: '一张 2012 年 12 月 26 日拍摄于香港的风景照片：维多利�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 62fd355a856a15e31b46c9e9e55035c7bcd790bca102fb672dbe26a66efcddf3
+description_zh: 本页是一件收录于东亚图像序列的彩色照片文献《移轴镜头未 shift（维多利亚峰）》，作者或署名为ChristianSchd Christian Schröder，年代著录为2012-12-26。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Hong Kong Peak Tilt Shift Lens.jpg (ChristianSchd Christian Schröder, c. 2012) is a photographic print work
+  from East Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为东亚序列补充一件彩色照片样本，年代著录为2012-12-26，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the East Asia sequence, Hong Kong Peak Tilt Shift Lens.jpg (ChristianSchd Christian Schröder, 2012) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 
@@ -84,3 +91,9 @@ image_sha256: 62fd355a856a15e31b46c9e9e55035c7bcd790bca102fb672dbe26a66efcddf3
 看这张照片先找竖线的收敛：峰顶的垂直线向哪边歪——记住这个「歪」的样子，下一条记录就是它的矫正版。
 
 峰景的垂直线在画面里向顶部聚拢——未矫正状态的透视自然规律被直接记录，作为对照基线的价值就在这道「歪」里。
+
+## English
+
+Hong Kong Peak Tilt Shift Lens.jpg (ChristianSchd Christian Schröder, c. 2012) is a photographic print work from East Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the East Asia sequence, Hong Kong Peak Tilt Shift Lens.jpg (ChristianSchd Christian Schröder, 2012) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

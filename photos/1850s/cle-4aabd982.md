@@ -74,6 +74,14 @@ note: '一张约 1855 年的照片，源站题名「Artist with His Palette and 
   看这张照片先找调色板上的颜色与画笔的握法：一张「艺术家」照片的重点不在脸，而在手与工具——1855 年的摄影已经懂得，道具就是身份的注脚；调色板与画笔入镜，等于艺术家在照片里给自己写了一份简历。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Artist with His Palette and Brushes》，作者或署名为作者不详（源站未著录），年代著录为c. 1855。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Artist with His Palette and Brushes by the attributed maker (c. 1855) is a photographic print work in the
+  regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the
+  main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1855，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Artist with His Palette and Brushes (the attributed maker, 1855) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Artist with His Palette and Brushes](https://photo19c.chenhua.net/photos/1850s/cle-4aabd982-b96a68ea.jpg)
@@ -83,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1850 年代的「艺术家肖像」常以工具自陈身份：调色板、画笔、画架是画家的「职业名片」——照片里的艺术家不是被画的人，而是「正在画的人」。这个题材在摄影普及后出现，本身说明摄影进入艺术圈：摄影师与画家互相入镜，互相记录。作者不详，照片为纪实照片类别，具体印相工艺源站未著录，1850 年代中期多为火棉胶湿版或蛋白印相。
 
 看这张照片先找调色板上的颜色与画笔的握法：一张「艺术家」照片的重点不在脸，而在手与工具——1855 年的摄影已经懂得，道具就是身份的注脚；调色板与画笔入镜，等于艺术家在照片里给自己写了一份简历。
+
+## English
+
+Artist with His Palette and Brushes by the attributed maker (c. 1855) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Artist with His Palette and Brushes (the attributed maker, 1855) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

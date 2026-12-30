@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 开放馆藏采集，来源页明确标注许可
 review_status: clean
-title: Christmas 'spirits' rush hits Bureau of Engraving and Printing. Washington, D.C., Nov. 8. In anticipation
-  of an unusual Christmas 'spirits' rush, the U.S. Bureau of Engraving and Printing is LCCN2016876575.jpg
+title: Christmas 'spirits' rush hits Bureau of Engraving and Printing. Washington, D.C., Nov. 8. In anticipation of an unusual
+  Christmas 'spirits' rush, the U.S. Bureau of Engraving and Printing is LCCN2016876575.jpg
 title_zh: 雕刻印刷局的圣诞加班
 year: 1939
 date_label: '1939'
@@ -37,18 +37,18 @@ license_snapshot:
   fetched_at: '2026-12-11T21:40:14'
   raw_license: Public domain
   credit: 'Library of Congress Catalog: https://lccn.loc.gov/2016876575 Image download: https://cdn.loc.gov/ser'
-  description: 'Title: Christmas ''spirits'' rush hits Bureau of Engraving and Printing. Washington, D.C., Nov.
-    8. In anticipation of an unusual Christmas ''spirits'' rush, the U.S. Bureau of Engraving and Printing is no'
+  description: 'Title: Christmas ''spirits'' rush hits Bureau of Engraving and Printing. Washington, D.C., Nov. 8. In anticipation
+    of an unusual Christmas ''spirits'' rush, the U.S. Bureau of Engraving and Printing is no'
   date_original: '1939'
-  source_ref: File:Christmas 'spirits' rush hits Bureau of Engraving and Printing. Washington, D.C., Nov. 8. In
-    anticipation of an unusual Christmas 'spirits' rush, the U.S. Bureau of Engraving and Printing is LCCN2016876575.jpg
-  file_or_record: File:Christmas 'spirits' rush hits Bureau of Engraving and Printing. Washington, D.C., Nov. 8.
-    In anticipation of an unusual Christmas 'spirits' rush, the U.S. Bureau of Engraving and Printing is LCCN2016876575.jpg
+  source_ref: File:Christmas 'spirits' rush hits Bureau of Engraving and Printing. Washington, D.C., Nov. 8. In anticipation
+    of an unusual Christmas 'spirits' rush, the U.S. Bureau of Engraving and Printing is LCCN2016876575.jpg
+  file_or_record: File:Christmas 'spirits' rush hits Bureau of Engraving and Printing. Washington, D.C., Nov. 8. In anticipation
+    of an unusual Christmas 'spirits' rush, the U.S. Bureau of Engraving and Printing is LCCN2016876575.jpg
 evidence:
   claim: 1939 雕刻印刷局的圣诞加班
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Christmas 'spirits' rush hits Bureau of Engraving and Printing. Washington, D.C., Nov. 8. In
-    anticipation of an unusual Christmas 'spirits' rush, the U.S. Bureau of Engraving and Printing is LCCN2016876575.jpg
+  catalog_id: File:Christmas 'spirits' rush hits Bureau of Engraving and Printing. Washington, D.C., Nov. 8. In anticipation
+    of an unusual Christmas 'spirits' rush, the U.S. Bureau of Engraving and Printing is LCCN2016876575.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Christmas_%27spirits%27_rush_hits_Bureau_of_Engraving_and_Printing._Washington,_D.C.,_Nov._8._In_anticipation_of_an_unusual_Christmas_%27spirits%27_rush,_the_U.S._Bureau_of_Engraving_and_Printing_is_LCCN2016876575.jpg
   checked_at: '2026-12-11'
   status: 已核对源站著录
@@ -72,6 +72,15 @@ note: '一张 1939 年 11 月 8 日美国雕刻印刷局为圣诞季加班的照
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 521f9c2c92c094f7e6b18a0920ed537a48290b1f2b9d84d307ed6c15b045712d
+description_zh: 本页是一件收录于北美图像序列的摄影文献《雕刻印刷局的圣诞加班》，作者或署名为Harris & Ewing, photographer，年代著录为1939。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Christmas 'spirits' rush hits Bureau of Engraving and Printing. Washington, D.C., Nov. 8.  (Harris & Ewing,
+  photographer, c. 1939) is a photography work from North America, placed within regional visual tradition and centred on
+  the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to
+  the source page for title, medium and collection details.
+why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为1939，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Christmas 'spirits' rush hits Bureau of Engraving and Printing. Washington, D.C.
+  (Harris & Ewing, photographer, 1939) serves as a photography example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![雕刻印刷局的圣诞加班](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Christmas_%27spirits%27_rush_hits_Bureau_of_Engraving_and_Printing._Washington%2C_D.C.%2C_Nov._8._In_anticipation_of_an_unusual_Christmas_%27spirits%27_rush%2C_the_U.S._Bureau_of_Engraving_and_Printing_is_LCCN2016876575.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
@@ -79,3 +88,9 @@ image_sha256: 521f9c2c92c094f7e6b18a0920ed537a48290b1f2b9d84d307ed6c15b045712d
 一张 1939 年 11 月 8 日美国雕刻印刷局为圣诞季加班的照片：记录署名哈里斯-尤因摄影室，藏于美国国会图书馆（编号 LCCN2016876575），公有领域。画面呈现印刷局为应对圣诞高峰而加班的印相场景——雕刻印刷局承担钞票、邮票与政府债券的印制，圣诞季是「礼品与邮票」的旺季，机器与人力同时满负荷；分辨率与密度的概念就是从这类活计里长出来的：钞票的雕刻线条与邮票的网点密度，都是工业印相的精度标杆。印刷分辨率决定成品的细腻程度：明信片印刷机时代的分辨率有限，数字时代 300dpi 是底线，但分辨率不是唯一——相纸、墨水、观察距离共同决定「够不够清晰」。
 
 这张照片先找机器与纸流——工业印相的节拍；再看工人的排班——峰值生产的组织学。钞票与邮票的印刷密度标准，后来成了整个工业印刷业的精度标杆——「政府级」三个字就是分辨率的背书。
+
+## English
+
+Christmas 'spirits' rush hits Bureau of Engraving and Printing. Washington, D.C., Nov. 8.  (Harris & Ewing, photographer, c. 1939) is a photography work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the North America sequence, Christmas 'spirits' rush hits Bureau of Engraving and Printing. Washington, D.C. (Harris & Ewing, photographer, 1939) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

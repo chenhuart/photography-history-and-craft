@@ -66,6 +66,14 @@ note: '一张布鲁克林博物馆藏品收纳盒的彩色照片：盒具断代�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 10123eab600eb31e257201df14dffdac642f971c83e8d65b02bca53022392201
+description_zh: 本页是一件收录于北美图像序列的彩色照片文献《博物馆的收藏盒》，作者或署名为Unknown author Unknown author，年代著录为19 th century date QS:P571,+1850-00-00T0。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Brooklyn Museum 2000.38.5 Storage Box (2).jpg by Unknown author Unknown author (c. 1850) is a photographic
+  print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider
+  how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为北美序列补充一件彩色照片样本，年代著录为19 th century date QS:P571,+1850-00-00T0，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Brooklyn Museum 2000.38.5 Storage Box (2).jpg (Unknown author Unknown author,
+  1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 
@@ -74,3 +82,9 @@ image_sha256: 10123eab600eb31e257201df14dffdac642f971c83e8d65b02bca53022392201
 一张布鲁克林博物馆藏品收纳盒的彩色照片：盒具断代为 19 世纪（记录作约 1850 年），盒上写着馆藏编号 2000.38.5，照片署名作者不详，来源维基共享资源，授权 CC BY 3.0。收纳盒是藏品的「住所」：博物馆藏品大多入库而非陈列，编号写在盒外，就是物件在馆藏体系里的身份——调阅、借展、清点都靠编号而非记忆，盒与号一一对应，错不得也乱不得。档案保存是三件事：环境、容器、编号——恒温恒湿的库房解决环境，无酸盒与聚酯套解决容器，可检索的编号体系解决秩序，三者缺一都会让载体慢慢坏掉。这种编号纪律值得私人收藏直接照抄：给每张照片编号、登记，收藏才真正成为收藏——没有编号的收藏只是堆放。
 
 这张照片先找盒上的编号：一串数字就是整个馆藏体系的入口，也是一件物品从「东西」变成「藏品」的标志。
+
+## English
+
+Brooklyn Museum 2000.38.5 Storage Box (2).jpg by Unknown author Unknown author (c. 1850) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the North America sequence, Brooklyn Museum 2000.38.5 Storage Box (2).jpg (Unknown author Unknown author, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

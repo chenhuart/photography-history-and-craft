@@ -37,12 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-08T22:16:49'
   raw_license: Public domain
   credit: NASA/JPL/Space Science Institute
-  description: Saturn from Cassini Orbiter (2004-10-06) | While cruising around Saturn in early October 2004, Cassini
-    captured a series of images that have been composed into the largest, most detailed, global natural color view
-    of Saturn and its rings ever made. This grand mosaic consists of 126 images acquired in a tile-like fashion,
-    covering one end of Saturn's rings to the other and the entire planet in between. The images were taken over
-    the course of two hours on Oct. 6, 2004, while Cassini was approximately 6.3 million kilometers (3.9 million
-    miles) from Saturn. Since the view seen by Cassini during t
+  description: Saturn from Cassini Orbiter (2004-10-06) | While cruising around Saturn in early October 2004, Cassini captured
+    a series of images that have been composed into the largest, most detailed, global natural color view of Saturn and its
+    rings ever made. This grand mosaic consists of 126 images acquired in a tile-like fashion, covering one end of Saturn's
+    rings to the other and the entire planet in between. The images were taken over the course of two hours on Oct. 6, 2004,
+    while Cassini was approximately 6.3 million kilometers (3.9 million miles) from Saturn. Since the view seen by Cassini
+    during t
   date_original: '2004'
   source_ref: File:Saturn from Cassini Orbiter (2004-10-06).jpg
   file_or_record: File:Saturn from Cassini Orbiter (2004-10-06).jpg
@@ -84,6 +84,13 @@ note: '一帧 2004 年 10 月的航天影像：卡西尼号土星轨道器拍摄
   看这帧影像先找环的阴影：环投在星体上的暗带，是这张图里唯一的「立体」证据——平面照片里的三维结构。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Saturn from Cassini Orbiter (2004-10-06)》，作者或署名为NASA，年代著录为2004。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 2004 and attributed to NASA, Saturn from Cassini Orbiter (2004-10-06) uses photographic print
+  to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition,
+  comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2004，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Saturn from Cassini Orbiter (2004-10-06) (NASA, 2004) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Saturn from Cassini Orbiter (2004-10-06)](https://photo21c.chenhua.net/photos/2000s/auto-6aa0b931-62cc432e.jpg)
@@ -95,3 +102,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这种以瓦片拼接全球视图的做法，已成为行星科学影像的标准流程——从火星到土星，单帧覆盖不了的行星表面都被分块拍摄后拼合。
 
 看这帧影像先找环的阴影：环投在星体上的暗带，是这张图里唯一的「立体」证据——平面照片里的三维结构。
+
+## English
+
+Dated around 2004 and attributed to NASA, Saturn from Cassini Orbiter (2004-10-06) uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Saturn from Cassini Orbiter (2004-10-06) (NASA, 2004) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

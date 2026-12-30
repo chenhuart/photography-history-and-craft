@@ -38,9 +38,8 @@ license_snapshot:
   raw_license: Public domain
   credit: Königlich Preußische Meßbildanstalt.
   description: 'Berlin, Tierarzneischule, Anatomisches Theater, Innenraum, 1909 | Anatomisches Theater der Tierärztlichen
-    Hochschule Berlin. Frühklassizistisches Bauwerk von 1789/90, Innenansicht. Architekt: Carl Gotthard Langhans.
-    | Richard Schneider (Hrsg.): Berlin um 1900 . Nicolaische Verlagsbuchhandlung, Berlin 2004. ISBN 3-89479-164-0
-    . | 1909'
+    Hochschule Berlin. Frühklassizistisches Bauwerk von 1789/90, Innenansicht. Architekt: Carl Gotthard Langhans. | Richard
+    Schneider (Hrsg.): Berlin um 1900 . Nicolaische Verlagsbuchhandlung, Berlin 2004. ISBN 3-89479-164-0 . | 1909'
   date_original: '1909'
   source_ref: File:Berlin, Tierarzneischule, Anatomisches Theater, Innenraum, 1909.jpg
   file_or_record: File:Berlin, Tierarzneischule, Anatomisches Theater, Innenraum, 1909.jpg
@@ -84,6 +83,14 @@ note: '一张 1909 年的纪实照片：柏林兽医学校（Tierarzneischule）
   看这张照片先找环形看台的层数与中央解剖区的位置，再想一座十八世纪建筑如何支撑起十九世纪末的兽医教育。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Berlin, Tierarzneischule, Anatomisches》，作者或署名为Königlich Preußische Meßbildanstalt，年代著录为1909。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1909 and attributed to Königlich Preußische Meßbildanstalt, Berlin, Tierarzneischule, Anatomisches
+  uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional
+  visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1909，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Berlin, Tierarzneischule, Anatomisches (Königlich Preußische Meßbildanstalt, 1909) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Berlin, Tierarzneischule, Anatomisches](https://photo20c.chenhua.net/photos/1900s/auto-7a6c81fa-aa0a1f46.jpg)
@@ -95,3 +102,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 测量图片所的照片带有档案测绘性质，构图严谨、细节清晰，是研究建筑与教学空间的可靠图像。公有领域意味着可自由引用。
 
 看这张照片先找环形看台的层数与中央解剖区的位置，再想一座十八世纪建筑如何支撑起十九世纪末的兽医教育。
+
+## English
+
+Dated around 1909 and attributed to Königlich Preußische Meßbildanstalt, Berlin, Tierarzneischule, Anatomisches uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, Berlin, Tierarzneischule, Anatomisches (Königlich Preußische Meßbildanstalt, 1909) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

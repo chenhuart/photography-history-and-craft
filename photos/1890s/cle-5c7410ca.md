@@ -74,6 +74,16 @@ note: '一张约 1890 至 1910 年的照片：「India. Ceylon. Colombo. Street 
   看这张照片先找街道的层次：店铺、行人、车辆与临街立面的关系——街景照的价值，在于把一座港口的日常秩序留在照片里；这张图就是科伦坡的一份街头档案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《India. Ceylon. Colombo. Street Scene, after photo by Dr. Kurt Boeck》，作者或署名为Photoglob
+  Co，年代著录为c. 1890–1910。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: India. Ceylon. Colombo. Street Scene, after photo by Dr. Kurt Boeck (Photoglob Co, c. 1890) is a photographic
+  print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为c. 1890–1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, India. Ceylon. Colombo. Street Scene, after photo by Dr. Kurt Boeck (Photoglob Co,
+  1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![India. Ceylon. Colombo. Street Scene, after photo by Dr. Kurt Boeck](https://photo19c.chenhua.net/photos/1890s/cle-5c7410ca-a5d48386.jpg)
@@ -83,3 +93,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Photoglob 的这批「依原照制作」照片，说明原底片出自他人之手——博克博士应是旅居南亚的摄影者，Photoglob 负责把底片转成光刻彩色画片批量发行。科伦坡是印度洋上的港口城市，世纪末的街景里混杂着殖民建筑、本地市井与多元人群，是「港口世界」的典型样本；街道影像也是殖民城市档案的常见品类。
 
 看这张照片先找街道的层次：店铺、行人、车辆与临街立面的关系——街景照的价值，在于把一座港口的日常秩序留在照片里；这张图就是科伦坡的一份街头档案。
+
+## English
+
+India. Ceylon. Colombo. Street Scene, after photo by Dr. Kurt Boeck (Photoglob Co, c. 1890) is a photographic print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the South Asia sequence, India. Ceylon. Colombo. Street Scene, after photo by Dr. Kurt Boeck (Photoglob Co, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

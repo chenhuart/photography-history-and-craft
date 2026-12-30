@@ -32,8 +32,8 @@ evidence:
   file_page: https://commons.wikimedia.org/wiki/File:Shown_here_May_22,_2013,_is_an_aerial_view_of_homes_destroyed_by_a_tornado_in_Moore,_Okla_130522-F-IE715-379.jpg
 audit:
   checked: '2026-11-16'
-note: '这是 2013 年 5 月 20 日「穆尔龙卷风」主题的相关历史影像，但图像本身晚于主题锚两天：从文件名推断，它拍的是 2013 年 5 月 22 日，穆尔市被龙卷风摧毁的住宅区的航拍全景。记录署名空军技术军士
-  TSgt Bradley Church，来源维基共享资源，公有领域。
+note: '这是 2013 年 5 月 20 日「穆尔龙卷风」主题的相关历史影像，但图像本身晚于主题锚两天：从文件名推断，它拍的是 2013 年 5 月 22 日，穆尔市被龙卷风摧毁的住宅区的航拍全景。记录署名空军技术军士 TSgt Bradley
+  Church，来源维基共享资源，公有领域。
 
 
   主题锚的故事：5 月 20 日 EF5 龙卷风袭击穆尔市，影响宽约 32 公里。航拍的意义在于「尺度」：地面视角只能看一条街，空中视角能把整个被毁街区收进一帧——这张图记录的是灾难的空间全貌：哪些片区被扫平、破坏带如何延伸，是评估损失最直接的证据。
@@ -47,6 +47,13 @@ event_group_topic: 2013年穆尔龙卷风
 event_group_size: 12
 event_audit_review_status: ai_heuristic
 image_sha256: 504c60bbc790958391b821eb72b265f3068836e4f36414ee0c365df98c2331ce
+description_zh: 本页是一件收录于世界图像序列的摄影文献《2013年穆尔龙卷风 · 影像 2》，作者或署名为TSgt Bradley Church，年代著录为2013-05-20。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 2013 and attributed to TSgt Bradley Church, 2013年穆尔龙卷风 · 影像 2 uses photography to address selected
+  themes imagery in the visual culture of the world. Read it as part of regional visual tradition, comparing its composition
+  and surface with related works from the same region and period.
+why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为2013-05-20，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the the world sequence, 2013年穆尔龙卷风 · 影像 2 (TSgt Bradley Church, 2013) serves as a photography example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 与「2013年穆尔龙卷风」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -62,3 +69,9 @@ image_sha256: 504c60bbc790958391b821eb72b265f3068836e4f36414ee0c365df98c2331ce
 主题锚的故事：5 月 20 日 EF5 龙卷风袭击穆尔市，影响宽约 32 公里。航拍的意义在于「尺度」：地面视角只能看一条街，空中视角能把整个被毁街区收进一帧——这张图记录的是灾难的空间全貌：哪些片区被扫平、破坏带如何延伸，是评估损失最直接的证据。
 
 看这张航拍先找破坏带的边界：完好与全毁的住宅如何分界——一条清晰的线，就是龙卷风的路径。一条清晰的线，就是龙卷风的路径；航拍把破坏带的全貌收进一帧，是评估损失最直接的证据。
+
+## English
+
+Dated around 2013 and attributed to TSgt Bradley Church, 2013年穆尔龙卷风 · 影像 2 uses photography to address selected themes imagery in the visual culture of the world. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the the world sequence, 2013年穆尔龙卷风 · 影像 2 (TSgt Bradley Church, 2013) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

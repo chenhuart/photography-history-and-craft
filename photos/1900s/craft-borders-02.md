@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-11T21:40:14'
   raw_license: Public domain
   credit: https://www.britishmuseum.org/collection/object/EA_Am-B59-60
-  description: Postcard (black and white); portrait of Chief Joe Capilano, a Squamish leader, standing outdoors;
-    he wears a fur hat, a hide coat with fringe, a blanke with woven border designs wrapped around himself
+  description: Postcard (black and white); portrait of Chief Joe Capilano, a Squamish leader, standing outdoors; he wears
+    a fur hat, a hide coat with fringe, a blanke with woven border designs wrapped around himself
   date_original: circa 1900 date QS:P571,+1900-00-00T00:00:00Z/9,P1480,Q57279
   source_ref: File:Postcard, photographic print (BM Am,B59.60).jpg
   file_or_record: File:Postcard, photographic print (BM Am,B59.60).jpg
@@ -67,6 +67,14 @@ note: '一张约 1900 年的照片明信片：斯夸米什（Squaxin）领袖的
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 2ce01561c7f5c6b7789073e9ea0304a1eeca29ae4bf2e4d4349518938a2bed83
+description_zh: 本页是一件收录于北美图像序列的摄影文献《原住民领袖肖像明信片》，作者或署名为Unknown author，年代著录为circa 1900 date QS:P571,+1900-00-00T00:0。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1900 and attributed to Unknown author, Postcard, photographic print (BM Am,B59.60).jpg uses photography
+  to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition,
+  comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为circa 1900 date QS:P571,+1900-00-00T00:0，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Postcard, photographic print (BM Am,B59.60).jpg (Unknown author, 1900) serves
+  as a photography example of selected themes imagery and a point of comparison with related works from the same region and
+  across regions.
 ---
 
 
@@ -75,3 +83,9 @@ image_sha256: 2ce01561c7f5c6b7789073e9ea0304a1eeca29ae4bf2e4d4349518938a2bed83
 一张约 1900 年的照片明信片：斯夸米什（Squaxin）领袖的肖像，印制边距围着画面，记录署名作者不详，来源维基共享资源，公有领域。画面中领袖以传统服饰与佩饰入镜，正面构图——这类肖像是 19 世纪末美国对原住民的「记录」出版浪潮的一部分：肖像被印在明信片上流通，图像成为大众消费品。明信片的印制边距是最早的大众化设计语言：画面被边距围住，正反面各有一个功能分区——图与信各占一半；边距不是浪费，是给书写与装订留的位置，也是「这是一张明信片」的身份标记。
 
 这张明信片先看边距与画面的比例：图像被压缩到中央，边距让出书写区——形式就是功能；再看领袖的服饰细节——明信片时代的民族志图像如何被批量生产与消费。明信片时代的领袖肖像大量流通，图像的意义早已超出记录本身——它参与塑造了公众对「原住民」的集体想象。
+
+## English
+
+Dated around 1900 and attributed to Unknown author, Postcard, photographic print (BM Am,B59.60).jpg uses photography to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the North America sequence, Postcard, photographic print (BM Am,B59.60).jpg (Unknown author, 1900) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

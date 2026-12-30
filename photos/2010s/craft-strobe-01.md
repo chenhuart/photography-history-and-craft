@@ -69,6 +69,14 @@ note: '一张 2019 年 2 月 12 日傍晚拍摄的影室闪光灯头正面照片
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 1f193bf5cce376a8b640cc37e937175b540d6710e8a344f77dea4904da18de4e
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《影室闪光灯头》，作者或署名为Dmitry Makeev，年代著录为2019-02-12 18:47:53。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2019 by Dmitry Makeev, Digital studio flash. Energy 600 j.jpg belongs to the visual tradition
+  of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2019-02-12 18:47:53，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Digital studio flash. Energy 600 j.jpg (Dmitry Makeev, 2019) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 
@@ -81,3 +89,9 @@ image_sha256: 1f193bf5cce376a8b640cc37e937175b540d6710e8a344f77dea4904da18de4e
 看这只灯头先认面板：能量档位、造型灯开关、接口位置——600J 的能量写在源站著录里，面板上的刻度就是它的输出范围。
 
 灯头正面的控制面板与造型灯开关布局清晰可辨——影室闪光的操作界面被直接记录，输出档位与开关的位置关系一目了然。
+
+## English
+
+Created around 2019 by Dmitry Makeev, Digital studio flash. Energy 600 j.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Digital studio flash. Energy 600 j.jpg (Dmitry Makeev, 2019) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

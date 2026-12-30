@@ -71,6 +71,13 @@ note: '一张 2015 年 5 月 18 日拍摄的镜头器材照片：Hartblei 80mm f
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 00100f612637f221c902d9446a4808f58911e2f1e96bcb64bcef9301163d4577
+description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《Hartblei TS-PC 移轴镜头》，作者或署名为Opiumus，年代著录为2015-05-18。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2015 by Opiumus, Hartblei .jpg belongs to the visual tradition of Europe and is rendered in
+  photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition,
+  light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2015-05-18，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Hartblei .jpg (Opiumus, 2015) serves as a photographic print example of selected themes
+  imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -83,3 +90,9 @@ image_sha256: 00100f612637f221c902d9446a4808f58911e2f1e96bcb64bcef9301163d4577
 看这支镜头先找旋转环：前组可旋转的结构就是它名字的来源——方向可转，移轴的用法才完整。
 
 镜身与旋转环的结构在画面里清晰可辨——可旋转前组的机械设计被直接记录，Super-Rotator 名字的由来一目了然。
+
+## English
+
+Created around 2015 by Opiumus, Hartblei .jpg belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, Hartblei .jpg (Opiumus, 2015) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

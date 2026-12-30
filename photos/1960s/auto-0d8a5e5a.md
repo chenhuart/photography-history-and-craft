@@ -39,9 +39,9 @@ license_snapshot:
   fetched_at: '2026-11-09T09:27:01'
   raw_license: Public domain
   credit: לא ידוע
-  description: Nof Yam Herzliya kindergarten 1960 Beit HaRishonim 37959 | Kindergarten in the Nof Yam neighbourhood
-    of Herzliya, November 1960, with Zehava Len of the Working Mothers organisation. From the Beit HaRishonim municipal
-    archive, item 37959. | Beit HaRishonim Archive, Herzliya, item 37959 , catalog 4-9-8/24 | 1960
+  description: Nof Yam Herzliya kindergarten 1960 Beit HaRishonim 37959 | Kindergarten in the Nof Yam neighbourhood of Herzliya,
+    November 1960, with Zehava Len of the Working Mothers organisation. From the Beit HaRishonim municipal archive, item 37959.
+    | Beit HaRishonim Archive, Herzliya, item 37959 , catalog 4-9-8/24 | 1960
   date_original: '1960'
   source_ref: File:Nof Yam Herzliya kindergarten 1960 Beit HaRishonim 37959.jpg
   file_or_record: File:Nof Yam Herzliya kindergarten 1960 Beit HaRishonim 37959.jpg
@@ -72,8 +72,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 53bd75386ce36c2eb718f174e1683fbd649927beb048e719bd796d75758c6e00
 image_processing: long-edge-1600-q82
-note: '一张 1960 年 11 月的纪实照片：以色列赫尔兹利亚（Herzliya）诺夫亚姆（Nof Yam）街区的幼儿园，画面中有劳动母亲组织（Working Mothers organisation）的泽哈瓦·莱恩（Zehava
-  Len）。记录作者不详（源站未著录），影像出自赫尔兹利亚市 Beit HaRishonim 档案馆（编号 37959），经维基共享资源开放，公有领域。
+note: '一张 1960 年 11 月的纪实照片：以色列赫尔兹利亚（Herzliya）诺夫亚姆（Nof Yam）街区的幼儿园，画面中有劳动母亲组织（Working Mothers organisation）的泽哈瓦·莱恩（Zehava Len）。记录作者不详（源站未著录），影像出自赫尔兹利亚市
+  Beit HaRishonim 档案馆（编号 37959），经维基共享资源开放，公有领域。
 
 
   1960 年代的以色列，妇女大规模进入劳动力市场，「劳动母亲组织」推动托育设施——幼儿园正是这套基础设施的一部分。诺夫亚姆是赫尔兹利亚的街区，照片记录了街区配套幼儿园的场景：泽哈瓦·莱恩代表劳动母亲组织出席，说明这是社区与组织共建的项目，托育设施由公共力量推动。
@@ -82,6 +82,14 @@ note: '一张 1960 年 11 月的纪实照片：以色列赫尔兹利亚（Herzli
   看这张照片先看幼儿园场景：孩子的活动、成人的位置——一间 1960 年的街区幼儿园，就是以色列托育史的社区切片；劳动母亲组织的参与说明托育是公共政策议题，照片存于市档案馆。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Nof Yam Herzliya kindergarten 1960 Beit HaRishonim 37959》，作者或署名为לא ידוע，年代著录为1960。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1960 by לא ידוע, Nof Yam Herzliya kindergarten 1960 Beit HaRishonim 37959 belongs to the visual
+  tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within
+  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1960，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Nof Yam Herzliya kindergarten 1960 Beit HaRishonim 37959 (לא ידוע, 1960)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Nof Yam Herzliya kindergarten 1960 Bei](https://photo20c.chenhua.net/photos/1960s/auto-0d8a5e5a-53bd7538.jpg)
@@ -91,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1960 年代的以色列，妇女大规模进入劳动力市场，「劳动母亲组织」推动托育设施——幼儿园正是这套基础设施的一部分。诺夫亚姆是赫尔兹利亚的街区，照片记录了街区配套幼儿园的场景：泽哈瓦·莱恩代表劳动母亲组织出席，说明这是社区与组织共建的项目，托育设施由公共力量推动。
 
 看这张照片先看幼儿园场景：孩子的活动、成人的位置——一间 1960 年的街区幼儿园，就是以色列托育史的社区切片；劳动母亲组织的参与说明托育是公共政策议题，照片存于市档案馆。
+
+## English
+
+Created around 1960 by לא ידוע, Nof Yam Herzliya kindergarten 1960 Beit HaRishonim 37959 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Nof Yam Herzliya kindergarten 1960 Beit HaRishonim 37959 (לא ידוע, 1960) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

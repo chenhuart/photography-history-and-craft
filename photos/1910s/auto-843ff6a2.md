@@ -39,12 +39,11 @@ license_snapshot:
   fetched_at: '2026-11-08T22:10:14'
   raw_license: CC0
   credit: Rijksmuseum
-  description: 'Portret van een vrouw met hoed, zittend voor een wandtapijt met landschap, RP-F-F15156 | Identificatie
-    Titel(s): Portret van een vrouw met hoed, zittend voor een wandtapijt met landschap Objecttype: foto Objectnummer:
-    RP-F-F15156 Omschrijving: Portret van een vrouw (gezicht en profil) met hoed, zittend voor een wandtapijt met
-    landschap. Vervaardiging Vervaardiger: fotograaf: Francis Bruguière Datering: 1910 Fysieke kenmerken: autochrome
-    Techniek: autochrome / diapositief Afmetingen: h 176 mm × b 126 mm Verwerving en rechten Verwerving: overdracht
-    van beheer 1994 Copyright: Publiek domein | htt'
+  description: 'Portret van een vrouw met hoed, zittend voor een wandtapijt met landschap, RP-F-F15156 | Identificatie Titel(s):
+    Portret van een vrouw met hoed, zittend voor een wandtapijt met landschap Objecttype: foto Objectnummer: RP-F-F15156 Omschrijving:
+    Portret van een vrouw (gezicht en profil) met hoed, zittend voor een wandtapijt met landschap. Vervaardiging Vervaardiger:
+    fotograaf: Francis Bruguière Datering: 1910 Fysieke kenmerken: autochrome Techniek: autochrome / diapositief Afmetingen:
+    h 176 mm × b 126 mm Verwerving en rechten Verwerving: overdracht van beheer 1994 Copyright: Publiek domein | htt'
   date_original: '1910'
   source_ref: File:Portret van een vrouw met hoed, zittend voor een wandtapijt met landschap, RP-F-F15156.jpg
   file_or_record: File:Portret van een vrouw met hoed, zittend voor een wandtapijt met landschap, RP-F-F15156.jpg
@@ -79,14 +78,23 @@ topic_note: 人工按题名/画面复核校正
 note: '一张约 1910 年的肖像照片：戴帽子的女士坐在风景挂毯前，兼取正面与侧面视角。记录署名摄影师 Francis Bruguière，藏阿姆斯特丹国立博物馆（编号 RP-F-F15156），以 CC0 开放。
 
 
-  Bruguière 是世纪之交活跃于巴黎与纽约的摄影师，以画意摄影与后来的舞台布景照明设计闻名；这张照片的构图值得注意——人物置于风景挂毯之前，织物图案与人物服饰形成一层一层的空间叠加，正、侧两像并置的手法更添一层构成趣味。这类肖像在
-  1910 年代是画意摄影的常见样式：用背景道具讲述人物的趣味与身份。
+  Bruguière 是世纪之交活跃于巴黎与纽约的摄影师，以画意摄影与后来的舞台布景照明设计闻名；这张照片的构图值得注意——人物置于风景挂毯之前，织物图案与人物服饰形成一层一层的空间叠加，正、侧两像并置的手法更添一层构成趣味。这类肖像在 1910
+  年代是画意摄影的常见样式：用背景道具讲述人物的趣味与身份。
 
 
-  来源为阿姆斯特丹国立博物馆开放数据，CC0 1.0，可自由复制与修改。看这张照片先找挂毯的纹样与人物帽檐的呼应：背景不是布景板，而是被人物『穿戴』的一部分风景——这种布置是那个年代中产肖像自我呈现的惯用语法；再看正侧两像的叠加方式，那是
-  Bruguière 的构成敏感。'
+  来源为阿姆斯特丹国立博物馆开放数据，CC0 1.0，可自由复制与修改。看这张照片先找挂毯的纹样与人物帽檐的呼应：背景不是布景板，而是被人物『穿戴』的一部分风景——这种布置是那个年代中产肖像自我呈现的惯用语法；再看正侧两像的叠加方式，那是 Bruguière
+  的构成敏感。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Portret van een vrouw met hoed, zittend voor een wandtapijt met landschap》，作者或署名为Rijksmuseum，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Portret van een vrouw met hoed, zittend voor een wandtapijt met landschap (Rijksmuseum, c. 1910) is a photographic
+  print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes.
+  Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
+  and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Portret van een vrouw met hoed, zittend voor een wandtapijt met landschap
+  (Rijksmuseum, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![Portret van een vrouw met hoed, zitten](https://photo20c.chenhua.net/photos/1910s/auto-843ff6a2-5baa326f.jpg)
@@ -96,3 +104,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Bruguière 是世纪之交活跃于巴黎与纽约的摄影师，以画意摄影与后来的舞台布景照明设计闻名；这张照片的构图值得注意——人物置于风景挂毯之前，织物图案与人物服饰形成一层一层的空间叠加，正、侧两像并置的手法更添一层构成趣味。这类肖像在 1910 年代是画意摄影的常见样式：用背景道具讲述人物的趣味与身份。
 
 来源为阿姆斯特丹国立博物馆开放数据，CC0 1.0，可自由复制与修改。看这张照片先找挂毯的纹样与人物帽檐的呼应：背景不是布景板，而是被人物『穿戴』的一部分风景——这种布置是那个年代中产肖像自我呈现的惯用语法；再看正侧两像的叠加方式，那是 Bruguière 的构成敏感。
+
+## English
+
+Portret van een vrouw met hoed, zittend voor een wandtapijt met landschap (Rijksmuseum, c. 1910) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Portret van een vrouw met hoed, zittend voor een wandtapijt met landschap (Rijksmuseum, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: b37498031a58bac0fae66742b1f79eec00605da839b3fc8de6b64e6f244b067d
 image_processing: long-edge-1600-q82
-note: '一帧摄于 1863 至 1870 年间的喜马拉雅 风景照片：《上喜马拉雅。自 Sangla 望 Buspa 谷》（The Upper Himmalayahs. View in the Buspa Valley
-  from Sangla）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.22，以 CC0 开放。
+note: '一帧摄于 1863 至 1870 年间的喜马拉雅 风景照片：《上喜马拉雅。自 Sangla 望 Buspa 谷》（The Upper Himmalayahs. View in the Buspa Valley from Sangla）。记录署名塞缪尔·伯恩（Samuel
+  Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.22，以 CC0 开放。
 
 
   源站未另附画面著录；从题名可知画面是自 Sangla 村望出去的 Buspa 谷景观：河谷、村落与山脊构成喜马拉雅 山地的纵深。Sangla 与 Buspa 谷均位于今喜马偕尔邦的金巴利地区，是伯恩喜马拉雅行程里的高山谷地；就年代推断，这张多为蛋白印相。
@@ -77,6 +77,14 @@ note: '一帧摄于 1863 至 1870 年间的喜马拉雅 风景照片：《上喜
   看这张照片先找谷地的开口与村落的分布：房屋在哪里聚集、田地在哪里展开；再看山脊的层叠——高山谷地照片的纵深，是一层一层山脊叠出来的。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《The Upper Himmalayahs. View in the Buspa Valley from Sangla》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'The Upper Himmalayahs. View in the Buspa Valley from Sangla by Samuel Bourne (c. 1863) is a photographic
+  print work in the regional visual tradition tradition of transregional contexts. The image opens a landscape theme: consider
+  how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, The Upper Himmalayahs. View in the Buspa Valley from Sangla (Samuel Bourne,
+  1863) serves as a photographic print example of landscape imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![The Upper Himmalayahs. View in the Buspa Valley from Sangla](https://photo19c.chenhua.net/photos/1860s/cle-c0bee58c-b3749803.jpg)
@@ -88,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代的高山谷地在地图上是空白，照片是最早的「抵达证明」：伯恩团队把村庄与谷地变成可流通的影像，让欧洲读者第一次看见喜马拉雅内部的居住世界。CC0 许可下，这张照片可自由使用。
 
 看这张照片先找谷地的开口与村落的分布：房屋在哪里聚集、田地在哪里展开；再看山脊的层叠——高山谷地照片的纵深，是一层一层山脊叠出来的。
+
+## English
+
+The Upper Himmalayahs. View in the Buspa Valley from Sangla by Samuel Bourne (c. 1863) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, The Upper Himmalayahs. View in the Buspa Valley from Sangla (Samuel Bourne, 1863) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

@@ -74,6 +74,15 @@ note: '一张 1870 年代的纪实照片：「Maharaja Ranbir Singh of Jammu and
   看这张照片先排座次：君主在哪、皇子与朝臣如何分列——十九世纪的王室合影，位置就是权力图；再看衣料与饰件的影调，那是工作室布光与工艺共同的结果。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Maharaja Ranbir Singh of Jammu and Kashmir with Sons and Courtiers》，作者或署名为Bourne &
+  Shepherd，年代著录为1870s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Maharaja Ranbir Singh of Jammu and Kashmir with Sons and Courtiers by Bourne & Shepherd (c. 1870) is a photographic
+  print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme:
+  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1870s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Maharaja Ranbir Singh of Jammu and Kashmir with Sons and Courtiers (Bourne
+  & Shepherd, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![Maharaja Ranbir Singh of Jammu and Kashmir with Sons and Courtiers](https://photo19c.chenhua.net/photos/1870s/cle-1210bfd8-e6aee274.jpg)
@@ -83,3 +92,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Bourne & Shepherd 是十九世纪印度最著名的摄影行：Daniel Bourne 与 Shepherd 各自创办、后又合作，行里长期承接宫廷、风景与建筑摄影，是欧洲了解印度图像的重要来源。朗比尔·辛格在位期间（1856–1885）正值查谟与克什米尔土邦的扩张期，王室合影把君主、皇子与朝臣并置入画，是宫廷权威的图像化。当时的工作室照片多为蛋白印相：蛋清与盐调感光纸接触印相，人物衣饰的织纹与首饰在银褐色调里仍有层次可辨。
 
 看这张照片先排座次：君主在哪、皇子与朝臣如何分列——十九世纪的王室合影，位置就是权力图；再看衣料与饰件的影调，那是工作室布光与工艺共同的结果。
+
+## English
+
+Maharaja Ranbir Singh of Jammu and Kashmir with Sons and Courtiers by Bourne & Shepherd (c. 1870) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Maharaja Ranbir Singh of Jammu and Kashmir with Sons and Courtiers (Bourne & Shepherd, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

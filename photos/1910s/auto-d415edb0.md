@@ -39,10 +39,9 @@ license_snapshot:
   fetched_at: '2026-11-08T22:14:01'
   raw_license: Public domain
   credit: American official photographer
-  description: Armistice Day in London, 11 November 1918 Q47852 | Armistice Day in London, 11 November 1918 Crowds
-    outside Buckingham Palace, London on Armistice Day. | http://media.iwm.org.uk/iwm/mediaLib//315/media-315445/large.jpg
-    This photograph Q 47852 comes from the collections of the Imperial War Museums . | 11 November 1918 (First World
-    War)
+  description: Armistice Day in London, 11 November 1918 Q47852 | Armistice Day in London, 11 November 1918 Crowds outside
+    Buckingham Palace, London on Armistice Day. | http://media.iwm.org.uk/iwm/mediaLib//315/media-315445/large.jpg This photograph
+    Q 47852 comes from the collections of the Imperial War Museums . | 11 November 1918 (First World War)
   date_original: '1918'
   source_ref: File:Armistice Day in London, 11 November 1918 Q47852.jpg
   file_or_record: File:Armistice Day in London, 11 November 1918 Q47852.jpg
@@ -83,6 +82,13 @@ note: '一张 1918 年 11 月 11 日的纪实照片：伦敦白金汉宫外的�
   来源为帝国战争博物馆藏第一次世界大战摄影档案，公有领域。看这张照片先注意人群的方向与密度：所有目光都朝向宫殿——停战消息由王室宣布，人群的身体语言（聚集、仰头、挥手）就是那一刻集体情绪的直接显影；数一数画面里的人头，那是欢呼的规模。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Armistice Day in London, 11 November 1918 Q47852》，作者或署名为American，年代著录为1918。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Armistice Day in London, 11 November 1918 Q47852 by American (c. 1918) is a photographic print work in the
+  regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is
+  framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1918，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Armistice Day in London, 11 November 1918 Q47852 (American, 1918) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Armistice Day in London, 11 November 1](https://photo20c.chenhua.net/photos/1910s/auto-d415edb0-acf9f263.jpg)
@@ -92,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1918 年 11 月 11 日停战协定生效，伦敦街头爆发大规模庆祝；白金汉宫作为王室象征，聚集了大量等待消息与欢呼的市民。这张照片由美国官方战地摄影师记录，说明协约国各国都在系统拍摄停战时刻——一场战争结束的影像，由多国摄影师共同完成，停战日因此有了全球同步的视觉记忆。
 
 来源为帝国战争博物馆藏第一次世界大战摄影档案，公有领域。看这张照片先注意人群的方向与密度：所有目光都朝向宫殿——停战消息由王室宣布，人群的身体语言（聚集、仰头、挥手）就是那一刻集体情绪的直接显影；数一数画面里的人头，那是欢呼的规模。
+
+## English
+
+Armistice Day in London, 11 November 1918 Q47852 by American (c. 1918) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, Armistice Day in London, 11 November 1918 Q47852 (American, 1918) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

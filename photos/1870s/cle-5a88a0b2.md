@@ -64,8 +64,7 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 4cdf74d37587262c314815c6a937a175a88d47aad47db46fd4af0f24c84d9f81
 image_processing: long-edge-1600-q82
-note: '一张 1875 年的照片（馆藏断代为 19 世纪后期）：「威尼斯：圣乔治岛、圣拉扎罗 Armeni 岛与丽都岛」。记录作者不详（源站未著录），来源克利夫兰艺术博物馆，馆藏编号 1986.170，CC0 1.0
-  开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
+note: '一张 1875 年的照片（馆藏断代为 19 世纪后期）：「威尼斯：圣乔治岛、圣拉扎罗 Armeni 岛与丽都岛」。记录作者不详（源站未著录），来源克利夫兰艺术博物馆，馆藏编号 1986.170，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
 
 
   题名串起威尼斯外海的三处地名：圣乔治马焦雷岛、圣拉扎罗 degli Armeni（亚美尼亚人岛上的修道院）与丽都岛——这个视角常见于自威尼斯本城望向泻湖出口的方向，是「威尼斯水色」类型影像的经典取景：岛屿、修道院与沙洲在同一条视线上排开。作者不详说明照片可能出自游历者的相册收藏。当时的照片多为蛋白印相：银褐色调里，水面的反光与建筑的轮廓靠影调分层，远景的雾感正是这类水城影像的质感。
@@ -74,6 +73,15 @@ note: '一张 1875 年的照片（馆藏断代为 19 世纪后期）：「威尼
   看这张照片先找三个地名的位置：两座岛与沙洲在画面里如何分层——这类全景水景的看点是视线的纵深：前景的水、中景的岛、远景的天；再看水面是否有船，船是判断画面「活气」的细节。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Venice - Island of San Giorgio, San Lazzaro degli Armeni, the Lido》，作者或署名为作者不详（源站未著录），年代著录为late
+  1800s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Venice - Island of San Giorgio, San Lazzaro degli Armeni, the Lido by the attributed maker (c. 1875) is a
+  photographic print work in the regional visual tradition tradition of Europe. The image opens a landscape theme: consider
+  how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为late 1800s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Venice - Island of San Giorgio, San Lazzaro degli Armeni, the Lido (the attributed maker,
+  1875) serves as a photographic print example of landscape imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Venice - Island of San Giorgio, San Lazzaro degli Armeni, the Lido](https://photo19c.chenhua.net/photos/1870s/cle-5a88a0b2-4cdf74d3.jpg)
@@ -83,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 题名串起威尼斯外海的三处地名：圣乔治马焦雷岛、圣拉扎罗 degli Armeni（亚美尼亚人岛上的修道院）与丽都岛——这个视角常见于自威尼斯本城望向泻湖出口的方向，是「威尼斯水色」类型影像的经典取景：岛屿、修道院与沙洲在同一条视线上排开。作者不详说明照片可能出自游历者的相册收藏。当时的照片多为蛋白印相：银褐色调里，水面的反光与建筑的轮廓靠影调分层，远景的雾感正是这类水城影像的质感。
 
 看这张照片先找三个地名的位置：两座岛与沙洲在画面里如何分层——这类全景水景的看点是视线的纵深：前景的水、中景的岛、远景的天；再看水面是否有船，船是判断画面「活气」的细节。
+
+## English
+
+Venice - Island of San Giorgio, San Lazzaro degli Armeni, the Lido by the attributed maker (c. 1875) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, Venice - Island of San Giorgio, San Lazzaro degli Armeni, the Lido (the attributed maker, 1875) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

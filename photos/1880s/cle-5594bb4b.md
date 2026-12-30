@@ -64,13 +64,23 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 4db6c2ed4350a6d493d2ca22939f6511f4c19665603d3bc69112e78f5187ca62
 image_processing: long-edge-1600-q82
-note: '一张约 1882 至 1887 年间的多帧拼页相片：正面为劳金森上校（Captain H.S. Rawhinson）肖像，背面为霍尔茨先生（Mr. Robert Holtz）及其家人的合影。记录署名 Raja
-  Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.20），CC0 开放。
+note: '一张约 1882 至 1887 年间的多帧拼页相片：正面为劳金森上校（Captain H.S. Rawhinson）肖像，背面为霍尔茨先生（Mr. Robert Holtz）及其家人的合影。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号
+  2023.121.20），CC0 开放。
 
 
   一张相片的正背两面分别承接不同订单——军官单像与家庭合影并置，直观呈现工作室的生产模式：同一张纸、同一批顾客群、不同的拍摄需求。这类「双面载像」的册页在 1880 年代印度极常见，既是相册也是样册；霍尔茨一家的影像另在同页背面另载一帧，军官与家庭的组合说明顾客以驻地欧裔社群为主。看这张照片先把正背两帧当作两个独立故事：上校的军装与霍尔茨一家的便装，两种身份在同一张纸上互为对照。上校的军装与一家的便装同页互为对照——驻地社群的完整切片。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Captain H.S. Rawhinson (recto); Mr. Robert Holtz and Family (verso)》，作者或署名为Raja Deen
+  Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1882 by Raja Deen Dayal, Captain H.S. Rawhinson (recto); Mr. Robert Holtz and Family (verso)
+  belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected
+  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
+  cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Captain H.S. Rawhinson (recto); Mr. Robert Holtz and Family (verso) (Raja
+  Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![Captain H.S. Rawhinson (recto); Mr. Robert Holtz and Family (verso)](https://photo19c.chenhua.net/photos/1880s/cle-5594bb4b-4db6c2ed.jpg)
@@ -78,3 +88,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张约 1882 至 1887 年间的多帧拼页相片：正面为劳金森上校（Captain H.S. Rawhinson）肖像，背面为霍尔茨先生（Mr. Robert Holtz）及其家人的合影。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.20），CC0 开放。
 
 一张相片的正背两面分别承接不同订单——军官单像与家庭合影并置，直观呈现工作室的生产模式：同一张纸、同一批顾客群、不同的拍摄需求。这类「双面载像」的册页在 1880 年代印度极常见，既是相册也是样册；霍尔茨一家的影像另在同页背面另载一帧，军官与家庭的组合说明顾客以驻地欧裔社群为主。看这张照片先把正背两帧当作两个独立故事：上校的军装与霍尔茨一家的便装，两种身份在同一张纸上互为对照。上校的军装与一家的便装同页互为对照——驻地社群的完整切片。
+
+## English
+
+Created around 1882 by Raja Deen Dayal, Captain H.S. Rawhinson (recto); Mr. Robert Holtz and Family (verso) belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Captain H.S. Rawhinson (recto); Mr. Robert Holtz and Family (verso) (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

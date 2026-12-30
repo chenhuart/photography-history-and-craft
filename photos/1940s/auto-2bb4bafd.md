@@ -37,11 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-08T21:58:20'
   raw_license: Public domain
   credit: Unknown photographer
-  description: Avro Tudor - The Berlin Airlift 1948 - 1949 HU98417 | The Berlin Airlift 1948 - 1949 A civil registered
-    Avro Tudor C5, G-AKBZ 'Star Falcon', of British South American Airways at Wunstorf aerodrome during the Berlin
-    Airlift, 1948. This aircraft was used as a fuel freighter during the Airlift. In the background can be seen
-    Handley Page Halifax, G-ALEF 'Red Eagle' of the Eagle Aviation company. | http://media.iwm.org.uk/iwm/mediaLib//11/media-11824/large.jpg
-    This photograph HU 98417 comes from the collections of the Imperial War Museums . | Taken in 1948
+  description: Avro Tudor - The Berlin Airlift 1948 - 1949 HU98417 | The Berlin Airlift 1948 - 1949 A civil registered Avro
+    Tudor C5, G-AKBZ 'Star Falcon', of British South American Airways at Wunstorf aerodrome during the Berlin Airlift, 1948.
+    This aircraft was used as a fuel freighter during the Airlift. In the background can be seen Handley Page Halifax, G-ALEF
+    'Red Eagle' of the Eagle Aviation company. | http://media.iwm.org.uk/iwm/mediaLib//11/media-11824/large.jpg This photograph
+    HU 98417 comes from the collections of the Imperial War Museums . | Taken in 1948
   date_original: '1948'
   source_ref: File:Avro Tudor - The Berlin Airlift 1948 - 1949 HU98417.jpg
   file_or_record: File:Avro Tudor - The Berlin Airlift 1948 - 1949 HU98417.jpg
@@ -72,8 +72,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 1aa298c5261fce179ab23c827b7a4ae0a4faf885bf63687bd83b2d16a02b5af6
 image_processing: long-edge-1600-q82
-note: '一张 1948 年的柏林空运纪实照片：一架民航注册的 Avro Tudor C5 型运输机 G-AKBZ「Star Falcon」，属英国南美航空公司（BSAA），在温斯多夫机场；背景中还可见鹰航空公司的 Handley
-  Page Halifax 运输机 G-ALEF「Red Eagle」。记录作者不详（源站未著录），影像属帝国战争博物馆馆藏（编号 HU 98417），经维基共享资源开放，公有领域。
+note: '一张 1948 年的柏林空运纪实照片：一架民航注册的 Avro Tudor C5 型运输机 G-AKBZ「Star Falcon」，属英国南美航空公司（BSAA），在温斯多夫机场；背景中还可见鹰航空公司的 Handley Page
+  Halifax 运输机 G-ALEF「Red Eagle」。记录作者不详（源站未著录），影像属帝国战争博物馆馆藏（编号 HU 98417），经维基共享资源开放，公有领域。
 
 
   柏林空运期间，英国政府征用民航运力：这批道格拉斯与阿弗罗的大型客机、货机被改装为「燃料货机」（fuel freighter），专运航空煤油——没有油，空运本身就停摆。照片里都铎客机与 Halifax 同框，正是民航转军用补给体系的一帧缩景：私营航空公司的机队，被战争征成了补给线的一部分，机身还挂着民航的注册号，像是被临时借调的平民。
@@ -82,6 +82,13 @@ note: '一张 1948 年的柏林空运纪实照片：一架民航注册的 Avro T
   看这张照片先认两架飞机：都铎的椭圆机身与 Halifax 的双发布局——一家航空公司的机队，就这样被战争征成了补给线。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Avro Tudor - The Berlin Airlift 1948 -》，作者或署名为作者不详（源站未著录），年代著录为1948。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Avro Tudor - The Berlin Airlift 1948 - (the attributed maker, c. 1948) is a photographic print work from Europe,
+  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
+  picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1948，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Avro Tudor - The Berlin Airlift 1948 - (the attributed maker, 1948) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Avro Tudor - The Berlin Airlift 1948 -](https://photo20c.chenhua.net/photos/1940s/auto-2bb4bafd-1aa298c5.jpg)
@@ -91,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 柏林空运期间，英国政府征用民航运力：这批道格拉斯与阿弗罗的大型客机、货机被改装为「燃料货机」（fuel freighter），专运航空煤油——没有油，空运本身就停摆。照片里都铎客机与 Halifax 同框，正是民航转军用补给体系的一帧缩景：私营航空公司的机队，被战争征成了补给线的一部分，机身还挂着民航的注册号，像是被临时借调的平民。
 
 看这张照片先认两架飞机：都铎的椭圆机身与 Halifax 的双发布局——一家航空公司的机队，就这样被战争征成了补给线。
+
+## English
+
+Avro Tudor - The Berlin Airlift 1948 - (the attributed maker, c. 1948) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Avro Tudor - The Berlin Airlift 1948 - (the attributed maker, 1948) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

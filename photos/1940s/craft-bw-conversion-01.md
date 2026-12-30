@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-12-10T21:55:10'
   raw_license: Public domain
   credit: This tag does not indicate the copyright status of the attached work. A normal copyright tag is stil
-  description: Ansel Adams The Tetons and the Snake River (1942) Grand Teton National Park, Wyoming. National Archives
-    and Records Administration, Records of the National Park Service. (79-AAG-1)
+  description: Ansel Adams The Tetons and the Snake River (1942) Grand Teton National Park, Wyoming. National Archives and
+    Records Administration, Records of the National Park Service. (79-AAG-1)
   date_original: 1942
   source_ref: File:Adams The Tetons and the Snake River.jpg
   file_or_record: File:Adams The Tetons and the Snake River.jpg
@@ -68,6 +68,13 @@ note: '一张安塞尔·亚当斯 1942 年拍摄的特顿山与蛇河黑白照�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 83ef4afc2df1f0714ea8cf9a096f3a6cbe1e7e84682f96f3e474c8d82396da35
+description_zh: 本页是一件收录于北美图像序列的摄影文献《特顿山与蛇河（亚当斯）》，作者或署名为Ansel Adams，年代著录为1942。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1942 by Ansel Adams, Adams The Tetons and the Snake River.jpg belongs to the visual tradition
+  of North America and is rendered in photography. It can be read as a landscape image within regional visual tradition: begin
+  with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为1942，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Adams The Tetons and the Snake River.jpg (Ansel Adams, 1942) serves as a photography
+  example of landscape imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -76,3 +83,9 @@ image_sha256: 83ef4afc2df1f0714ea8cf9a096f3a6cbe1e7e84682f96f3e474c8d82396da35
 一张安塞尔·亚当斯 1942 年拍摄的特顿山与蛇河黑白照片：记录来源维基共享资源，公有领域。画面呈现特顿山脉的尖锐山脊与蛇河的蜿蜒水面——这是亚当斯最著名的作品之一：1942 年他从直升机上俯拍，山脊的棱线与河流的曲线构成罕见的几何构图；区域曝光法把黑白影调分级推到极致，是黑白转换的标杆。黑白不是去掉颜色，是重新分配影调：彩色场景转黑白时，红镜压暗天空、黄镜提亮皮肤、绿镜拉开植被——滤镜决定哪种颜色变亮哪种变暗。亚当斯的区域曝光法把黑白影调分级推到极致：从纯黑到纯白分十个区，每个区有独立的曝光与显影策略——天空的蓝变多深、云的高光保留多少，都是算出来的。
 
 这张照片先找十个区：从天空到山脊到水面，影调分了几级；再看棱线——构图的几何学藏在取景里。
+
+## English
+
+Created around 1942 by Ansel Adams, Adams The Tetons and the Snake River.jpg belongs to the visual tradition of North America and is rendered in photography. It can be read as a landscape image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the North America sequence, Adams The Tetons and the Snake River.jpg (Ansel Adams, 1942) serves as a photography example of landscape imagery and a point of comparison with related works from the same region and across regions.

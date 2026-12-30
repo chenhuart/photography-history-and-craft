@@ -39,8 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T10:11:34'
   raw_license: Public domain
   credit: The New York Times
-  description: WRNY, New York's Latest Broadcaster, 1925 | Caption text says "The 500-watt Transmitter Is Located
-    Atop the Hotel Roosevelt. The Wave Length is 258.5 meters" | The New York Times, July 5, 1925 | 07-05-1925
+  description: WRNY, New York's Latest Broadcaster, 1925 | Caption text says "The 500-watt Transmitter Is Located Atop the
+    Hotel Roosevelt. The Wave Length is 258.5 meters" | The New York Times, July 5, 1925 | 07-05-1925
   date_original: '1925'
   source_ref: File:WRNY, New York's Latest Broadcaster, 1925.jpg
   file_or_record: File:WRNY, New York's Latest Broadcaster, 1925.jpg
@@ -83,6 +83,14 @@ note: '一张 1925 年 7 月 5 日的新闻照片：纽约最新广播电台 WRN
   看这张照片先找大厦顶部与发射设施的关联——在摩天楼顶装发射机，是二十年代城市技术的浪漫想象，也是真实的工程挑战；一张照片里的天线，撑起了一个行业的开局。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《WRNY, New York's Latest Broadcaster, 1925》，作者或署名为The New York Times，年代著录为1925。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1925 by The New York Times, WRNY, New York''s Latest Broadcaster, 1925 belongs to the visual
+  tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1925，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, WRNY, New York's Latest Broadcaster, 1925 (The New York Times, 1925) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![WRNY, New York's Latest Broadcaster, 1](https://photo20c.chenhua.net/photos/1920s/auto-d9fad3f2-79536b1e.jpg)
@@ -94,3 +102,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1925 年是美国商业广播前夜：纽约大报社与广播电台互相借势，时报的摄影记录既是新闻也是行业档案；WRNY 后来成为纽约知名电台，这张照片即其早期影像，记录了城市广播业的起步时刻。
 
 看这张照片先找大厦顶部与发射设施的关联——在摩天楼顶装发射机，是二十年代城市技术的浪漫想象，也是真实的工程挑战；一张照片里的天线，撑起了一个行业的开局。
+
+## English
+
+Created around 1925 by The New York Times, WRNY, New York's Latest Broadcaster, 1925 belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the North America sequence, WRNY, New York's Latest Broadcaster, 1925 (The New York Times, 1925) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-10T21:55:10'
   raw_license: CC BY-SA 4.0
   credit: Self-photographed
-  description: The ColorHug2 (an open source colorimeter ) fixed onto a monitor during its calibration, using the
-    included Fedora live USB key.
+  description: The ColorHug2 (an open source colorimeter ) fixed onto a monitor during its calibration, using the included
+    Fedora live USB key.
   date_original: 2017-05-27 14:51
   source_ref: File:ColorHug2 - 03.jpg
   file_or_record: File:ColorHug2 - 03.jpg
@@ -62,8 +62,7 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/ColorHug2_-_03.j
 source_image: https://upload.wikimedia.org/wikipedia/commons/9/9d/ColorHug2_-_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2017 年 5 月 27 日拍摄的校色仪照片：ColorHug2 开源校色仪实拍，MathieuMD 摄，CC BY-SA 4.0 授权；源站题名即「ColorHug2」。
 
-  原注的读法是「色彩管理的第一步」：挂在屏幕上测出显示器的色彩偏差，再生成 ICC 特性文件校正。没校准的屏幕，你看到的颜色不是文件里的颜色——色彩管理的第一步永远是校准显示器；让显示器「说谎最少」，后面每一步才有依据。ColorHug2
-  是开源硬件校色仪，配开源软件即可生成显示器剖面。
+  原注的读法是「色彩管理的第一步」：挂在屏幕上测出显示器的色彩偏差，再生成 ICC 特性文件校正。没校准的屏幕，你看到的颜色不是文件里的颜色——色彩管理的第一步永远是校准显示器；让显示器「说谎最少」，后面每一步才有依据。ColorHug2 是开源硬件校色仪，配开源软件即可生成显示器剖面。
 
   校色仪挂在屏幕上工作的样子，是色彩管理最日常的现场。
 
@@ -73,6 +72,13 @@ note: '一张 2017 年 5 月 27 日拍摄的校色仪照片：ColorHug2 开源�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: d79a16a5c8a0b87ea6b803db2ca8cf6fb08520e848ee9ca776b959e0ef2323e2
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《ColorHug2 校色仪》，作者或署名为MathieuMD，年代著录为2017-05-27 14:51。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: ColorHug2 - 03.jpg (MathieuMD, c. 2017) is a photographic print work from transregional contexts, placed within
+  regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and
+  the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2017-05-27 14:51，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, ColorHug2 - 03.jpg (MathieuMD, 2017) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -87,3 +93,9 @@ image_sha256: d79a16a5c8a0b87ea6b803db2ca8cf6fb08520e848ee9ca776b959e0ef2323e2
 看这张照片先找校色仪与屏幕的贴合位置——它测的是屏幕发光，不是环境光；生成的 ICC 剖面，才是显示器与文件之间的翻译官。
 
 校色仪吸附在屏幕上的工作状态被直接记录——器材与屏幕的关系一目了然，这是色彩管理最日常的现场证据。
+
+## English
+
+ColorHug2 - 03.jpg (MathieuMD, c. 2017) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, ColorHug2 - 03.jpg (MathieuMD, 2017) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

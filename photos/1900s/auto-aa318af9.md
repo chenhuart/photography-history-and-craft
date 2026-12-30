@@ -39,12 +39,11 @@ license_snapshot:
   fetched_at: '2026-11-09T10:04:04'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: 'Children on playground at Ninth and O''Fallon Streets | Horizontal, black and white photograph showing
-    children playing at a playground at 9th Street and O''Fallon Street. A group of girls are gathered around a
-    tetherball pole in the foreground, while boys play on a concrete area behind them. Two-story brick apartment
-    buildings can be seen in the background. Title: Children on playground at Ninth and O''Fallon Streets. | Missouri
-    History Museum URL: http://images.mohistory.org/image/A16941CB-A3D3-9203-747F-F65F4EBA917C/original.jpg Gallery:
-    http://collections.mohistory.org/resource/148067 | betwe'
+  description: 'Children on playground at Ninth and O''Fallon Streets | Horizontal, black and white photograph showing children
+    playing at a playground at 9th Street and O''Fallon Street. A group of girls are gathered around a tetherball pole in
+    the foreground, while boys play on a concrete area behind them. Two-story brick apartment buildings can be seen in the
+    background. Title: Children on playground at Ninth and O''Fallon Streets. | Missouri History Museum URL: http://images.mohistory.org/image/A16941CB-A3D3-9203-747F-F65F4EBA917C/original.jpg
+    Gallery: http://collections.mohistory.org/resource/148067 | betwe'
   date_original: '1900'
   source_ref: File:Children on playground at Ninth and O'Fallon Streets.jpg
   file_or_record: File:Children on playground at Ninth and O'Fallon Streets.jpg
@@ -82,6 +81,14 @@ note: '一张约 1900 年的黑白纪实照片：第九街与 O’Fallon 街交�
   tetherball 这类游戏的流行正对应着学校与社区场地的普及。照片里的公寓楼背景提醒我们，这是高密度城市里的稀缺绿地。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Children on playground at Ninth and O'Fallon Streets》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Children on playground at Ninth and O''Fallon Streets by the attributed maker (c. 1900) is a photographic
+  print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme:
+  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Children on playground at Ninth and O'Fallon Streets (the attributed
+  maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 ![Children on playground at Ninth and O'](https://photo20c.chenhua.net/photos/1900s/auto-aa318af9-3757fd19.jpg)
@@ -89,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张约 1900 年的黑白纪实照片：第九街与 O’Fallon 街交口的儿童游乐场。源站著录交代了构图：横构图，前景一群女孩围着 a tetherball 柱，后面的水泥地上男孩们在玩，背景是两层的砖砌公寓楼。记录署名作者不详，经维基共享资源开放，公有领域。
 
 世纪之交的城市正在为儿童建立专门的游玩空间——游乐场是城市化与公共卫生观念的产物。 tetherball（绕杆球）是当时流行的校园与社区游戏。看这张照片先找前景的女孩群与后面的男孩区——性别与游戏的分区本身就是一份社会记录；再想背景公寓楼与游乐场的关系，那是城市居住密度与公共空间的对话。游乐场影像是城市史的年轻门类：世纪之交的市政改革开始为儿童设立专门空间， tetherball 这类游戏的流行正对应着学校与社区场地的普及。照片里的公寓楼背景提醒我们，这是高密度城市里的稀缺绿地。
+
+## English
+
+Children on playground at Ninth and O'Fallon Streets by the attributed maker (c. 1900) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Children on playground at Ninth and O'Fallon Streets (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -37,12 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-16T19:19:38'
   raw_license: Public domain
   credit: This file is from the Mechanical Curator collection , a set of over 1 million images scanned from out-of-copyright
-    books and released to Flickr Commons by the British Library in London, England. View image on Flickr View all
-    images from book View catalogue entry for book .
-  description: View from top of Brooklyn Tower, looking down upon the Bridge and towards New York; the center promenade
-    is for foot passengers; on either side of the center, and adjoining it, are railway tracks for cars; the two
-    outside roadways are carriage roads. This is the only point from which all five roadways can be taken in one
-    photographic view.
+    books and released to Flickr Commons by the British Library in London, England. View image on Flickr View all images from
+    book View catalogue entry for book .
+  description: View from top of Brooklyn Tower, looking down upon the Bridge and towards New York; the center promenade is
+    for foot passengers; on either side of the center, and adjoining it, are railway tracks for cars; the two outside roadways
+    are carriage roads. This is the only point from which all five roadways can be taken in one photographic view.
   date_original: 1883 date QS:P571,+1883-00-00T00:00:00Z/9
   source_ref: File:New York and Brooklyn Bridge (1883) - Plate 2.jpg
   file_or_record: File:New York and Brooklyn Bridge (1883) - Plate 2.jpg
@@ -88,6 +87,13 @@ note: '一幅 1883 年的版画：《New York and Brooklyn Bridge (1883) - Plate
   看这幅版画先找五条通道的分层——步行道居中、铁路与车行道分列两侧；再想俯瞰视角的稀缺：全貌只有一个视点能拍全。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的版画文献《New York and Brooklyn Bridge (1883) - Plate 2》，作者或署名为佚名，年代著录为1883。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: New York and Brooklyn Bridge (1883) - Plate 2 (Anonymous, c. 1883) is a print work from North America, placed
+  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
+  and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为北美序列补充一件版画样本，年代著录为1883，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, New York and Brooklyn Bridge (1883) - Plate 2 (Anonymous, 1883) serves as a print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![New York and Brooklyn Bridge (1883) - Plate 2](https://photo19c.chenhua.net/photos/1880s/auto-3e3e514d-b5e0d5b4.jpg)
@@ -101,3 +107,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这类图版的价值在于：它把工程奇观转成可印刷、可订阅的图像。
 
 看这幅版画先找五条通道的分层——步行道居中、铁路与车行道分列两侧；再想俯瞰视角的稀缺：全貌只有一个视点能拍全。
+
+## English
+
+New York and Brooklyn Bridge (1883) - Plate 2 (Anonymous, c. 1883) is a print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the North America sequence, New York and Brooklyn Bridge (1883) - Plate 2 (Anonymous, 1883) serves as a print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

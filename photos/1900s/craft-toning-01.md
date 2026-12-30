@@ -38,8 +38,7 @@ license_snapshot:
   fetched_at: '2026-12-10T20:35:41'
   raw_license: Public domain
   credit: 'This file was derived from: A Jicarilla Man, 1904, Edward S. Curtis (sepia).jpg : derivative work:…'
-  description: A head-and-shoulders portrait of a Jicarilla Apache man. The scan was made from a color film copy
-    transparency.
+  description: A head-and-shoulders portrait of a Jicarilla Apache man. The scan was made from a color film copy transparency.
   date_original: circa 1904 date QS:P571,+1904-00-00T00:00:00Z/9,P1480,Q57279
   source_ref: File:A Jicarilla Man, 1904, Edward S. Curtis (sepia restored).jpg
   file_or_record: File:A Jicarilla Man, 1904, Edward S. Curtis (sepia restored).jpg
@@ -62,8 +61,7 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/A_Jicarilla_Man%2C_1904%2C_Edward_S._Curtis_%28sepia_restored%29.jpg/1920px-A_Jicarilla_Man%2C_1904%2C_Edward_S._Curtis_%28sepia_restored%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/f6/A_Jicarilla_Man%2C_1904%2C_Edward_S._Curtis_%28sepia_restored%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: '一张 Edward S. Curtis 约 1904 年拍摄的 Jicarilla（希卡里拉）男子肖像照片：为棕调（sepia）修复版，记录来源维基共享资源，公有领域。画面中男子以传统饰件与面部纹样入镜——Curtis
-  的《北美印第安人》图录以数百位各族人物的肖像著称，这批照片既是人类学档案也是时代肖像；棕调是照片印相最普遍的调色工艺：把银影转化为更耐久的色调，既延缓慢化又改变气质，档案的寿命与图像的温度同时被调色改变。调色不只为了美观，还为了档案保存：硒调银盐照片的耐光年限翻倍；棕调、蓝调、硒调各有化学路径与性格，卡尔雅
+note: '一张 Edward S. Curtis 约 1904 年拍摄的 Jicarilla（希卡里拉）男子肖像照片：为棕调（sepia）修复版，记录来源维基共享资源，公有领域。画面中男子以传统饰件与面部纹样入镜——Curtis 的《北美印第安人》图录以数百位各族人物的肖像著称，这批照片既是人类学档案也是时代肖像；棕调是照片印相最普遍的调色工艺：把银影转化为更耐久的色调，既延缓慢化又改变气质，档案的寿命与图像的温度同时被调色改变。调色不只为了美观，还为了档案保存：硒调银盐照片的耐光年限翻倍；棕调、蓝调、硒调各有化学路径与性格，卡尔雅
   1876 年为雨果拍的肖像，棕调气质是那个年代的签名——棕调是 19 世纪末照片的「标准肤色」。
 
 
@@ -71,6 +69,14 @@ note: '一张 Edward S. Curtis 约 1904 年拍摄的 Jicarilla（希卡里拉）
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 32cea88f281ad73cd7c9480f3b6f8fc7c6067407994a005b95a8b041205d1125
+description_zh: 本页是一件收录于北美图像序列的摄影文献《Jicarilla 男子棕调肖像》，作者或署名为Edward S. Curtis，年代著录为circa 1904 date QS:P571,+1904-00-00T00:0。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1904 by Edward S. Curtis, A Jicarilla Man, 1904, Edward S. Curtis (sepia restored).jpg belongs
+  to the visual tradition of North America and is rendered in photography. It can be read as a selected themes image within
+  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为circa 1904 date QS:P571,+1904-00-00T00:0，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, A Jicarilla Man, 1904, Edward S. Curtis (sepia restored).jpg (Edward S. Curtis,
+  1904) serves as a photography example of selected themes imagery and a point of comparison with related works from the same
+  region and across regions.
 ---
 
 
@@ -79,3 +85,9 @@ image_sha256: 32cea88f281ad73cd7c9480f3b6f8fc7c6067407994a005b95a8b041205d1125
 一张 Edward S. Curtis 约 1904 年拍摄的 Jicarilla（希卡里拉）男子肖像照片：为棕调（sepia）修复版，记录来源维基共享资源，公有领域。画面中男子以传统饰件与面部纹样入镜——Curtis 的《北美印第安人》图录以数百位各族人物的肖像著称，这批照片既是人类学档案也是时代肖像；棕调是照片印相最普遍的调色工艺：把银影转化为更耐久的色调，既延缓慢化又改变气质，档案的寿命与图像的温度同时被调色改变。调色不只为了美观，还为了档案保存：硒调银盐照片的耐光年限翻倍；棕调、蓝调、硒调各有化学路径与性格，卡尔雅 1876 年为雨果拍的肖像，棕调气质是那个年代的签名——棕调是 19 世纪末照片的「标准肤色」。
 
 这张肖像先看色调：棕调如何让肤色与背景统一在暖色里；再看眼神与饰件——人类学档案里的个人面孔。
+
+## English
+
+Created around 1904 by Edward S. Curtis, A Jicarilla Man, 1904, Edward S. Curtis (sepia restored).jpg belongs to the visual tradition of North America and is rendered in photography. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the North America sequence, A Jicarilla Man, 1904, Edward S. Curtis (sepia restored).jpg (Edward S. Curtis, 1904) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

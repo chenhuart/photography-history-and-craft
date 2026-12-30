@@ -39,12 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-09T10:02:41'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Procession of Idols, Jammu, India, ca.1875-ca.1940 (imp-cswc-GB-237-CSWC47-LS10-012) | Procession
-    of Idols, Jammu, India, ca.1875-ca.1940 Photograph of a procession of idols through the streets of Jammu city.
-    A large group of people are gathered and an idol can be seen elevated from the crowd to the left of the picture.
-    The procession is on a street with brick buildings to either side.; This belongs to a series of Church of Scotland
-    Foreign Missions Committee lantern slides relating to Jammu City, which is also known as the "City of Temples".
-    A mission station occupied by Church of Scotland mi
+  description: Procession of Idols, Jammu, India, ca.1875-ca.1940 (imp-cswc-GB-237-CSWC47-LS10-012) | Procession of Idols,
+    Jammu, India, ca.1875-ca.1940 Photograph of a procession of idols through the streets of Jammu city. A large group of
+    people are gathered and an idol can be seen elevated from the crowd to the left of the picture. The procession is on a
+    street with brick buildings to either side.; This belongs to a series of Church of Scotland Foreign Missions Committee
+    lantern slides relating to Jammu City, which is also known as the "City of Temples". A mission station occupied by Church
+    of Scotland mi
   date_original: '1875'
   source_ref: File:Procession of Idols, Jammu, India, ca.1875-ca.1940 (imp-cswc-GB-237-CSWC47-LS10-012).jpg
   file_or_record: File:Procession of Idols, Jammu, India, ca.1875-ca.1940 (imp-cswc-GB-237-CSWC47-LS10-012).jpg
@@ -85,6 +85,14 @@ note: '一张约 1875 至 1940 年间拍摄的南亚纪实照片：印度查谟�
   看这张照片先找神像的位置：被举过人群的一尊，是画面的焦点；再看两侧建筑与人群密度——游行的规模，就藏在街道与人群的比值里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Procession of Idols, Jammu, India, ca.1875-ca.1940》，作者或署名为作者不详（源站未著录），年代著录为1875。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1875 by the attributed maker, Procession of Idols, Jammu, India, ca.1875-ca.1940 belongs to
+  the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected themes image within
+  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1875，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Procession of Idols, Jammu, India, ca.1875-ca.1940 (the attributed maker, 1875) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Procession of Idols, Jammu, India, ca.](https://photo19c.chenhua.net/photos/1870s/auto-0c0f0c4d-6a812377.jpg)
@@ -94,3 +102,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录写明：神像游行穿过查谟市区街道，人群大规模聚集，画面左侧有一尊被举过人群的神像；游行所在街道两侧是砖砌建筑。这类影像属于「宗教游行」品类：游行的路线、队列与抬轿方式，是读地方信仰生活的材料；查谟是印度北部的城市，游行照片多由西方旅行者或本地摄影师拍摄，供图集发行；游行的路线与队列，是城市信仰生活的年度节律。年代跨约 1875 至 1940，说明它属于一个时间跨度较长的图像系列。
 
 看这张照片先找神像的位置：被举过人群的一尊，是画面的焦点；再看两侧建筑与人群密度——游行的规模，就藏在街道与人群的比值里。
+
+## English
+
+Created around 1875 by the attributed maker, Procession of Idols, Jammu, India, ca.1875-ca.1940 belongs to the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the South Asia sequence, Procession of Idols, Jammu, India, ca.1875-ca.1940 (the attributed maker, 1875) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

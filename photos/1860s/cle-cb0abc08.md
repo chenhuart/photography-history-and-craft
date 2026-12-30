@@ -67,13 +67,19 @@ image_processing: long-edge-1600-q82
 note: '一张约 1865 年的纪实照片：一位来自广州的女性肖像。记录署名英国摄影家 William Thomas Saunders（1832–1892），现藏克利夫兰艺术博物馆（编号 2026.70），以 CC0 开放。
 
 
-  源站著录只给出题名，画面细节待核。1860 年代的广州是通商口岸，外国摄影者与本地居民的日常接触频繁，女性肖像与街景是这类影像最常见的两类题材；受礼俗与观念限制，当时留下影像的中国女性远少于男性，这张照片因此更值得注意。Saunders
-  是活跃于华的英国摄影家，其作品多面向外国受众，属早期中国影像商业流通的一环——照片拍给谁看、为谁而拍，本身也是图像史的一部分。
+  源站著录只给出题名，画面细节待核。1860 年代的广州是通商口岸，外国摄影者与本地居民的日常接触频繁，女性肖像与街景是这类影像最常见的两类题材；受礼俗与观念限制，当时留下影像的中国女性远少于男性，这张照片因此更值得注意。Saunders 是活跃于华的英国摄影家，其作品多面向外国受众，属早期中国影像商业流通的一环——照片拍给谁看、为谁而拍，本身也是图像史的一部分。
 
 
   看这张照片先看服饰与发式：衣料、首饰、发型是判断身份与地域的线索；再看背景与光位——室内还是室外、自然光还是人工光，都是读一张 1860 年代照片的具体入口。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Portrait of a Woman from Guanzhou》，作者或署名为William Thomas Saunders，年代著录为c. 1865。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1865 and attributed to William Thomas Saunders, Portrait of a Woman from Guanzhou uses photographic
+  print to address selected themes imagery in the visual culture of China. Read it as part of regional visual tradition, comparing
+  its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为c. 1865，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the China sequence, Portrait of a Woman from Guanzhou (William Thomas Saunders, 1865) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Portrait of a Woman from Guanzhou](https://photo19c.chenhua.net/photos/1860s/cle-cb0abc08-f9b1ac54.jpg)
@@ -83,3 +89,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录只给出题名，画面细节待核。1860 年代的广州是通商口岸，外国摄影者与本地居民的日常接触频繁，女性肖像与街景是这类影像最常见的两类题材；受礼俗与观念限制，当时留下影像的中国女性远少于男性，这张照片因此更值得注意。Saunders 是活跃于华的英国摄影家，其作品多面向外国受众，属早期中国影像商业流通的一环——照片拍给谁看、为谁而拍，本身也是图像史的一部分。
 
 看这张照片先看服饰与发式：衣料、首饰、发型是判断身份与地域的线索；再看背景与光位——室内还是室外、自然光还是人工光，都是读一张 1860 年代照片的具体入口。
+
+## English
+
+Dated around 1865 and attributed to William Thomas Saunders, Portrait of a Woman from Guanzhou uses photographic print to address selected themes imagery in the visual culture of China. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the China sequence, Portrait of a Woman from Guanzhou (William Thomas Saunders, 1865) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

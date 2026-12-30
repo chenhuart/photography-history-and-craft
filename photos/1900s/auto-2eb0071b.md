@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T12:07:03'
   raw_license: Public domain
   credit: Detroit Publishing Co.
-  description: Lighthouse in Oswego2 | Light house and Fort Ontario, Oswego, N.Y. (Former lighthouse dismantled
-    in 1929) [1] | This image is available from the United States Library of Congress 's Prints and Photographs
-    division under the digital ID det.4a07737 . This tag does not indicate the copyright status of the attached
-    work. A normal copyright tag is still required. See Commons:Licensing . | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Lighthouse in Oswego2 | Light house and Fort Ontario, Oswego, N.Y. (Former lighthouse dismantled in 1929) [1]
+    | This image is available from the United States Library of Congress 's Prints and Photographs division under the digital
+    ID det.4a07737 . This tag does not indicate the copyright status of the attached work. A normal copyright tag is still
+    required. See Commons:Licensing . | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1900'
   source_ref: File:Lighthouse in Oswego2.jpg
   file_or_record: File:Lighthouse in Oswego2.jpg
@@ -71,8 +71,7 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 68e6d0df174783218e33edb3d8ece890fea5952fe4a414dddf2d2de4f0687d2c
 image_processing: long-edge-1600-q82
-note: '一张约 1900 年的纪实照片：纽约州奥斯威戈（Oswego）的灯塔与安大略堡（Fort Ontario）。记录出自底特律出版公司（Detroit Publishing Co.），藏于美国国会图书馆，数字编号
-  det.4a07737，经维基共享资源开放，公有领域。
+note: '一张约 1900 年的纪实照片：纽约州奥斯威戈（Oswego）的灯塔与安大略堡（Fort Ontario）。记录出自底特律出版公司（Detroit Publishing Co.），藏于美国国会图书馆，数字编号 det.4a07737，经维基共享资源开放，公有领域。
 
 
   源站著录点出一个后来：这座灯塔已于 1929 年拆除——也就是说，这张照片保存了它的原貌。奥斯威戈位于安大略湖出口，是伊利湖—安大略湖水系的关键港口；灯塔与堡垒同框，因为这里既有航道也有军事史：安大略堡十七世纪起就是法国与英国争夺的要塞，世纪之交仍是
@@ -82,6 +81,13 @@ note: '一张约 1900 年的纪实照片：纽约州奥斯威戈（Oswego）的�
   看这张照片先找灯塔与堡垒的位置关系——谁在岸上、谁在水中；再想湖面的开阔：一座港镇的安全感，就系在这两个石砌结构上。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Lighthouse in Oswego2》，作者或署名为Detroit Publishing Co，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Lighthouse in Oswego2 by Detroit Publishing Co (c. 1900) is a photographic print work in the regional visual
+  tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is
+  framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Lighthouse in Oswego2 (Detroit Publishing Co, 1900) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Lighthouse in Oswego2](https://photo20c.chenhua.net/photos/1900s/auto-2eb0071b-68e6d0df.jpg)
@@ -91,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录点出一个后来：这座灯塔已于 1929 年拆除——也就是说，这张照片保存了它的原貌。奥斯威戈位于安大略湖出口，是伊利湖—安大略湖水系的关键港口；灯塔与堡垒同框，因为这里既有航道也有军事史：安大略堡十七世纪起就是法国与英国争夺的要塞，世纪之交仍是 harbor defense 的一部分。底特律出版公司是世纪之交美国最大的风景图片出版商之一，它的五大湖影像把港镇风貌卖向全国。
 
 看这张照片先找灯塔与堡垒的位置关系——谁在岸上、谁在水中；再想湖面的开阔：一座港镇的安全感，就系在这两个石砌结构上。
+
+## English
+
+Lighthouse in Oswego2 by Detroit Publishing Co (c. 1900) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Lighthouse in Oswego2 (Detroit Publishing Co, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

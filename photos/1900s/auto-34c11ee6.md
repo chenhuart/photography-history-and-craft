@@ -39,9 +39,9 @@ license_snapshot:
   fetched_at: '2026-11-09T09:40:14'
   raw_license: Public domain
   credit: Underwood & Underwood.
-  description: 'View of interior of grocery store, from outside, Guayaquil, Ecuador LCCN92515804 | Title: View of
-    interior of grocery store, from outside, Guayaquil, Ecuador Abstract/medium: 1 photographic print : stereograph,
-    unmounted. | Library of Congress Catalog: https://lccn.loc.gov/92515804 Image download: https://cdn.loc.gov/service/pnp/cph/3c00000/3c06000/3c06000/3c06061v.jpg
+  description: 'View of interior of grocery store, from outside, Guayaquil, Ecuador LCCN92515804 | Title: View of interior
+    of grocery store, from outside, Guayaquil, Ecuador Abstract/medium: 1 photographic print : stereograph, unmounted. | Library
+    of Congress Catalog: https://lccn.loc.gov/92515804 Image download: https://cdn.loc.gov/service/pnp/cph/3c00000/3c06000/3c06000/3c06061v.jpg
     Original url: https://www.loc.gov/pictures/item/92515804/ | 1907'
   date_original: '1907'
   source_ref: File:View of interior of grocery store, from outside, Guayaquil, Ecuador LCCN92515804.jpg
@@ -83,6 +83,16 @@ note: '一张 1907 年的立体照片（stereograph）：厄瓜多尔瓜亚基�
   看这张照片先找双帧的边缘与视角差——立体影像的秘密就在这里；再读店内的商品陈列：货架上有什么、柜台多深，一家热带港口城市的杂货店如何组织空间。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《View of interior of grocery store, from outside, Guayaquil, Ecuador》，作者或署名为Underwood
+  & Underwood，年代著录为1907。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1907 by Underwood & Underwood, View of interior of grocery store, from outside, Guayaquil,
+  Ecuador belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read
+  as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source
+  page for cataloguing and rights.'
+why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1907，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, View of interior of grocery store, from outside, Guayaquil, Ecuador (Underwood
+  & Underwood, 1907) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![View of interior of grocery store, fro](https://photo20c.chenhua.net/photos/1900s/auto-34c11ee6-54583a0c.jpg)
@@ -92,3 +102,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Underwood & Underwood 是世纪之交美国最大的立体图与新闻图片出版商之一，其全球采集的影像支撑了美国的「世界知识」市场。立体照片以左右略偏移的双帧拍摄，经立体镜观看可呈现深度——这是当时家庭「环游世界」的主流媒介。这张照片的视角很特别：从店外向内看，杂货店的货架、柜台与进货通道被纳入一个取景框，像把店铺的内部当作橱窗展示。
 
 看这张照片先找双帧的边缘与视角差——立体影像的秘密就在这里；再读店内的商品陈列：货架上有什么、柜台多深，一家热带港口城市的杂货店如何组织空间。
+
+## English
+
+Created around 1907 by Underwood & Underwood, View of interior of grocery store, from outside, Guayaquil, Ecuador belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, View of interior of grocery store, from outside, Guayaquil, Ecuador (Underwood & Underwood, 1907) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

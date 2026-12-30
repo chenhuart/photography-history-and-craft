@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T11:31:36'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Boat Train at Fall River Wharf station, circa 1900 | The northbound Boat Train at Fall River Wharf
-    station in the early morning, about to leave for Boston | Fifty photographic views of the steamers of the Fall
-    River Line; their terminals and their route through East River, Long Island Sound, and Narragansett Bay. From
-    recent photographs , published 1900 | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Boat Train at Fall River Wharf station, circa 1900 | The northbound Boat Train at Fall River Wharf station
+    in the early morning, about to leave for Boston | Fifty photographic views of the steamers of the Fall River Line; their
+    terminals and their route through East River, Long Island Sound, and Narragansett Bay. From recent photographs , published
+    1900 | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1900'
   source_ref: File:Boat Train at Fall River Wharf station, circa 1900.jpg
   file_or_record: File:Boat Train at Fall River Wharf station, circa 1900.jpg
@@ -80,6 +80,14 @@ note: '一张约 1900 年的纪实照片：清晨的福尔里弗码头车站（F
   看这张照片先找铁轨延伸进码头的细节，再看车站站房与汽船的位置关系——一种已经消失的通勤方式，凝固在这一帧里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Boat Train at Fall River Wharf station》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Boat Train at Fall River Wharf station (the attributed maker, c. 1900) is a photographic print work from transregional
+  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Boat Train at Fall River Wharf station (the attributed maker, 1900) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Boat Train at Fall River Wharf station](https://photo20c.chenhua.net/photos/1900s/auto-1939eadd-940c69b9.jpg)
@@ -89,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录交代了它的出处：这张照片收入一套约五十幅的福尔里弗线（Fall River Line）汽船专辑，配文出版于 1900 年，整套影像记录该航线在东河、长岛海峡与内格巴内特湾的航程与终点站。「船火车」是铁路与夜航渡轮的衔接设计：火车整列推到码头、车厢直接搭上渡船，旅客与行李不必下车即可完成跨水转移——纽约与波士顿之间夜发朝至的航线，靠的就是这种铁水联运。照片拍下的正是衔接的瞬间：列车在码头待渡，清晨的光线里城市还没醒来。
 
 看这张照片先找铁轨延伸进码头的细节，再看车站站房与汽船的位置关系——一种已经消失的通勤方式，凝固在这一帧里。
+
+## English
+
+Boat Train at Fall River Wharf station (the attributed maker, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Boat Train at Fall River Wharf station (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -32,18 +32,16 @@ commercial_ok: true
 usage_code: U1
 fetched_at: '2026-11-08T22:13:08'
 upstream: commons
-classification: heuristic，postprocess 已按航天题材校正；region 由 regionfix v1.0 按整词词库校正；provenance v1.0 补齐 rights；reclass
-  v1.0 重判
+classification: heuristic，postprocess 已按航天题材校正；region 由 regionfix v1.0 按整词词库校正；provenance v1.0 补齐 rights；reclass v1.0 重判
 license_snapshot:
   fetched_at: '2026-11-08T22:13:08'
   raw_license: Public domain
   credit: NASA astronaut
-  description: 'Suez Canal, Port Said - ISS 2 | Port Said and the entrance to the Suez Canal . Photographed from
-    the International Space Station. Ship Traffic on the Suez Canal, Egypt This astronaut photograph captures a
-    northbound convoy of cargo ships entering the Mediterranean Sea from the Suez Canal in Egypt (leftmost canal
-    branch at image center). The Suez Canal connects Port Said on the Mediterranean Sea with the port of Suez on
-    the Red Sea, and provides an essentially direct route for transport of goods between Europe and Asia. The Canal
-    is 163 kilometers (approximately 100 miles) long, and 300 meters '
+  description: 'Suez Canal, Port Said - ISS 2 | Port Said and the entrance to the Suez Canal . Photographed from the International
+    Space Station. Ship Traffic on the Suez Canal, Egypt This astronaut photograph captures a northbound convoy of cargo ships
+    entering the Mediterranean Sea from the Suez Canal in Egypt (leftmost canal branch at image center). The Suez Canal connects
+    Port Said on the Mediterranean Sea with the port of Suez on the Red Sea, and provides an essentially direct route for
+    transport of goods between Europe and Asia. The Canal is 163 kilometers (approximately 100 miles) long, and 300 meters '
   date_original: '2006'
   source_ref: File:Suez Canal, Port Said - ISS 2.jpg
   file_or_record: File:Suez Canal, Port Said - ISS 2.jpg
@@ -83,6 +81,13 @@ note: '一帧 2006 年的航天影像：从国际空间站拍摄的苏伊士运�
   看这帧影像先找船队的间距：船与船的距离，是运河繁忙程度的刻度。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于西亚·北非图像序列的航天影像文献《Suez Canal, Port Said - ISS 2》，作者或署名为NASA，年代著录为2006。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2006 by NASA, Suez Canal, Port Said - ISS 2 belongs to the visual tradition of West Asia and
+  North Africa and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为西亚·北非序列补充一件航天影像样本，年代著录为2006，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the West Asia and North Africa sequence, Suez Canal, Port Said - ISS 2 (NASA, 2006) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Suez Canal, Port Said - ISS 2](https://photo21c.chenhua.net/photos/2000s/auto-c4fc0293-29b8fec0.jpg)
@@ -94,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 苏伊士运河是全球贸易的咽喉要道，从轨道上观察船队密度可以间接反映全球航运的景气程度——这种「太空经济学」的观测视角，是空间站地球观测的附加价值。
 
 看这帧影像先找船队的间距：船与船的距离，是运河繁忙程度的刻度。
+
+## English
+
+Created around 2006 by NASA, Suez Canal, Port Said - ISS 2 belongs to the visual tradition of West Asia and North Africa and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the West Asia and North Africa sequence, Suez Canal, Port Said - ISS 2 (NASA, 2006) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

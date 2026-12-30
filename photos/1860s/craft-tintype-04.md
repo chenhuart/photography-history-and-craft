@@ -68,6 +68,13 @@ note: '一张约 1860 年两名男子在影室摆拍斗殴的锡版照片：记�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 9749cb49f253187a2365384e59e6b78297239ba756f0797011fdff9eeec26d2b
+description_zh: 本页是一件收录于北美图像序列的锡版文献《影室摆拍斗殴（锡版）》，作者或署名为Unknown author，年代著录为c. 1860。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1860 and attributed to Unknown author, Two Men Staging a Fight in a Studio uses photographic
+  print to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition,
+  comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为北美序列补充一件锡版样本，年代著录为c. 1860，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Two Men Staging a Fight in a Studio (Unknown author, 1860) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -76,3 +83,9 @@ image_sha256: 9749cb49f253187a2365384e59e6b78297239ba756f0797011fdff9eeec26d2b
 一张约 1860 年两名男子在影室摆拍斗殴的锡版照片：记录署名作者不详，克利夫兰艺术博物馆藏（编号 2003.303），CC0。画面里两名男子在影室中摆出打斗姿势——这类虚构场景照是锡版时代的流行样式：摄影师摆布动作，两人演一场假斗殴，成品既是肖像也是娱乐；当时的观众买照片如同买戏剧海报，看的是「演」的趣味。锡版是铁皮上的湿版火棉胶正像，便宜、耐用、可直接观看而无底片，是 1850–1900 年代的大众肖像工艺，「平民的湿版」；摆拍场景照说明当时的摄影不只记录现实，也制造景观——摄影从诞生之日起就有「导演」的一翼。
 
 这张照片先分辨真假：两人的肌肉张力与表情都是表演，但他们愿意为镜头表演，本身就是时代最诚实的材料——虚构的场景，真实的姿态。这类摆拍照片也提醒我们：影室里的「真实」从来是被安排的，但安排本身是时代趣味的真实记录。
+
+## English
+
+Dated around 1860 and attributed to Unknown author, Two Men Staging a Fight in a Studio uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the North America sequence, Two Men Staging a Fight in a Studio (Unknown author, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

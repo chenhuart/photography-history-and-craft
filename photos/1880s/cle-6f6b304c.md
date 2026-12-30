@@ -73,6 +73,16 @@ note: '一张约 1880 年代的照片「Femmes musulmanes Syriennes à Beyrouth,
   19 世纪后期的贝鲁特是法国在东地中海的文化枢纽，Bonfils 工作室的「服饰」系列按族群与职业编排，面向欧洲市场发行——这些影像是当时「东方学」的图像载体：城市服饰与骑驴并置，正是西方观众想象中的黎凡特日常，被摄者往往按脚本摆姿。看这张照片先看服饰的层次：外袍、头巾与织物的细节，以及骑驴者作为画面配角的安排——一张照片里的「东方」是被编排过的；服饰系列的价值恰在于它记录了当时人如何观看与想象东方。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Femmes musulmanes Syriennes à Beyrouth, Costume de Ville (Man on a Donkey)》，作者或署名为Félix
+  Bonfils，年代著录为c. 1880s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Femmes musulmanes Syriennes à Beyrouth, Costume de Ville (Man on a Donkey) (Félix Bonfils, c. 1880) is a photographic
+  print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes.
+  Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
+  and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1880s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Femmes musulmanes Syriennes à Beyrouth, Costume de Ville (Man on a Donkey)
+  (Félix Bonfils, 1880) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![Femmes musulmanes Syriennes à Beyrouth, Costume de Ville (Man on a Donkey)](https://photo19c.chenhua.net/photos/1880s/cle-6f6b304c-799ffa3b.jpg)
@@ -80,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张约 1880 年代的照片「Femmes musulmanes Syriennes à Beyrouth, Costume de Ville (Man on a Donkey)」：贝鲁特（Beyrouth）的叙利亚穆斯林女性，着城市服装，画面另有骑驴的男子。记录署名 Félix Bonfils（1831–1885），法国摄影家，与家族在贝鲁特经营摄影工作室，大量出版「东方风土」影像；现藏克利夫兰艺术博物馆（编号 2021.208.a），CC0 开放。
 
 19 世纪后期的贝鲁特是法国在东地中海的文化枢纽，Bonfils 工作室的「服饰」系列按族群与职业编排，面向欧洲市场发行——这些影像是当时「东方学」的图像载体：城市服饰与骑驴并置，正是西方观众想象中的黎凡特日常，被摄者往往按脚本摆姿。看这张照片先看服饰的层次：外袍、头巾与织物的细节，以及骑驴者作为画面配角的安排——一张照片里的「东方」是被编排过的；服饰系列的价值恰在于它记录了当时人如何观看与想象东方。
+
+## English
+
+Femmes musulmanes Syriennes à Beyrouth, Costume de Ville (Man on a Donkey) (Félix Bonfils, c. 1880) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Femmes musulmanes Syriennes à Beyrouth, Costume de Ville (Man on a Donkey) (Félix Bonfils, 1880) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

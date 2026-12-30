@@ -64,14 +64,20 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 02a94da244a88246116721dba5aedce522a1318939d1e640a04047809cfe930b
 image_processing: long-edge-1600-q82
-note: '一张约 1880 年代初的照片：一张无题的婚礼肖像（marriage portrait）。记录署名 H.J. Neick（美国，活跃于 1883–1904），现藏克利夫兰艺术博物馆（编号 2022.355），CC0
-  开放。
+note: '一张约 1880 年代初的照片：一张无题的婚礼肖像（marriage portrait）。记录署名 H.J. Neick（美国，活跃于 1883–1904），现藏克利夫兰艺术博物馆（编号 2022.355），CC0 开放。
 
 
   19 世纪后期的美国，婚礼摄影尚属新兴消费——摄影棚婚礼像从「特殊场合的奢侈」逐步走入中产日常，婚礼照记录的是两个人愿意被记录的时刻——这在当时尚属新兴消费。Neick 的工作室即面向这类家庭纪念需求营业，婚姻影像是工作室产品线里规格最高、也最常翻拍的一类——婚礼照是家庭影像的顶点——婚礼照的规格决定了它在相册里的位置。看这张照片先找仪式道具：花束、手套与座位的安排——每一件都有用途，一场
   1880 年代婚礼的全部符号都在画面里；无题的档案里，道具就是故事的开头——花束与手套，替一场婚礼留下了全部符号。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Untitled (marriage portrait)》，作者或署名为H.J. Neick，年代著录为early 1880s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1880 by H.J. Neick, Untitled (marriage portrait) belongs to the visual tradition of transregional
+  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为early 1880s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Untitled (marriage portrait) (H.J. Neick, 1880) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Untitled (marriage portrait)](https://photo19c.chenhua.net/photos/1880s/cle-cd526ab4-02a94da2.jpg)
@@ -79,3 +85,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张约 1880 年代初的照片：一张无题的婚礼肖像（marriage portrait）。记录署名 H.J. Neick（美国，活跃于 1883–1904），现藏克利夫兰艺术博物馆（编号 2022.355），CC0 开放。
 
 19 世纪后期的美国，婚礼摄影尚属新兴消费——摄影棚婚礼像从「特殊场合的奢侈」逐步走入中产日常，婚礼照记录的是两个人愿意被记录的时刻——这在当时尚属新兴消费。Neick 的工作室即面向这类家庭纪念需求营业，婚姻影像是工作室产品线里规格最高、也最常翻拍的一类——婚礼照是家庭影像的顶点——婚礼照的规格决定了它在相册里的位置。看这张照片先找仪式道具：花束、手套与座位的安排——每一件都有用途，一场 1880 年代婚礼的全部符号都在画面里；无题的档案里，道具就是故事的开头——花束与手套，替一场婚礼留下了全部符号。
+
+## English
+
+Created around 1880 by H.J. Neick, Untitled (marriage portrait) belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Untitled (marriage portrait) (H.J. Neick, 1880) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -37,9 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T10:03:29'
   raw_license: Public domain
   credit: O. E. Meinzer
-  description: SanAntonioCubaCasaTecho1920 | Rural thatched houses, Cuba, c. 1920. "Typical homes in San Antonio.
-    Orienta Provence, Cuba." (sic, Oriente Province) | U.S. Department of the Interior U.S. Geological Survey photo
-    via [1] | circa 1920 date QS:P,+1920-00-00T00:00:00Z/9,P1480,Q5727902
+  description: SanAntonioCubaCasaTecho1920 | Rural thatched houses, Cuba, c. 1920. "Typical homes in San Antonio. Orienta
+    Provence, Cuba." (sic, Oriente Province) | U.S. Department of the Interior U.S. Geological Survey photo via [1] | circa
+    1920 date QS:P,+1920-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1920'
   source_ref: File:SanAntonioCubaCasaTecho1920.jpg
   file_or_record: File:SanAntonioCubaCasaTecho1920.jpg
@@ -80,6 +80,13 @@ note: '一张约 1920 年的纪实照片：古巴圣安东尼奥（Oriente 省�
   来源为维基共享资源，公有领域。看这张照片先注意屋顶的茅草层次与建筑结构：这种屋顶工艺适应热带气候，照片的记录目的虽是档案性的，却也意外保存了一种正在消失的建筑传统；注意房屋与植被的关系，那是乡村生活的生态语境。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《SanAntonioCubaCasaTecho1920》，作者或署名为O. E. Meinzer，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1920 by O. E. Meinzer, SanAntonioCubaCasaTecho1920 belongs to the visual tradition of transregional
+  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, SanAntonioCubaCasaTecho1920 (O. E. Meinzer, 1920) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![SanAntonioCubaCasaTecho1920](https://photo20c.chenhua.net/photos/1920s/auto-6ac0bdeb-60756613.jpg)
@@ -89,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 美国地质调查局在 20 世纪初对拉美地区进行了地质与资源调查，随队拍摄了大量地方风物照片；这批照片以科学考察的名义记录了古巴东部的乡村建筑与生活方式。茅草屋顶民居是加勒比地区殖民时期以来的典型建筑形态——科学考察的镜头，意外保存了建筑传统的样貌。
 
 来源为维基共享资源，公有领域。看这张照片先注意屋顶的茅草层次与建筑结构：这种屋顶工艺适应热带气候，照片的记录目的虽是档案性的，却也意外保存了一种正在消失的建筑传统；注意房屋与植被的关系，那是乡村生活的生态语境。
+
+## English
+
+Created around 1920 by O. E. Meinzer, SanAntonioCubaCasaTecho1920 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, SanAntonioCubaCasaTecho1920 (O. E. Meinzer, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

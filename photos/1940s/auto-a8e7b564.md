@@ -39,10 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-08T22:15:16'
   raw_license: Public domain
   credit: Department of State. Agency for International Development. 1961-10/1/1979
-  description: 'Corn Shipment] - [Corn Feed Imported Under the Marshall Plan | This file was contributed to Wikimedia
-    Commons by National Archives and Records Administration as part of a cooperation project. The donation was facilitated
-    by the Digital Public Library of America , via its partner Digital Public Library of America . Record in source
-    catalog DPLA identifier: 2256fac5e306cf09debe9667ce457298 National Archives Identifier: 19973979 | 1948-01-01/1967-12-31'
+  description: 'Corn Shipment] - [Corn Feed Imported Under the Marshall Plan | This file was contributed to Wikimedia Commons
+    by National Archives and Records Administration as part of a cooperation project. The donation was facilitated by the
+    Digital Public Library of America , via its partner Digital Public Library of America . Record in source catalog DPLA
+    identifier: 2256fac5e306cf09debe9667ce457298 National Archives Identifier: 19973979 | 1948-01-01/1967-12-31'
   date_original: '1948'
   source_ref: File:Corn Shipment) - (Corn Feed Imported Under the Marshall Plan - DPLA - 2256fac5e306cf09debe9667ce457298.jpg
   file_or_record: File:Corn Shipment) - (Corn Feed Imported Under the Marshall Plan - DPLA - 2256fac5e306cf09debe9667ce457298.jpg
@@ -76,13 +76,22 @@ image_processing: long-edge-1600-q82
 note: '一张 1948 年的纪实照片：马歇尔计划下的玉米饲料进口——美国玉米作为援助物资运抵欧洲。记录署名美国国务院，影像由美国国家档案馆转出（经数字公共图书馆 DPLA 合作项目数字化），经维基共享资源开放，公有领域。
 
 
-  1948 年的欧洲面临严重的粮食与饲料短缺：牲畜缺料意味着肉类与奶制品短缺，直接威胁民生；马歇尔计划把粮食与饲料列为援助重点，美国的玉米、小麦以贷款与赠予方式输入欧洲。这批照片出自国务院公共影像档案，记录的是援助链上最基础的一环——
-  饲料的抵达，就是民生恢复的起点——人先吃饭，牲畜先吃料，一船粮就是一个冬天。
+  1948 年的欧洲面临严重的粮食与饲料短缺：牲畜缺料意味着肉类与奶制品短缺，直接威胁民生；马歇尔计划把粮食与饲料列为援助重点，美国的玉米、小麦以贷款与赠予方式输入欧洲。这批照片出自国务院公共影像档案，记录的是援助链上最基础的一环—— 饲料的抵达，就是民生恢复的起点——人先吃饭，牲畜先吃料，一船粮就是一个冬天。
 
 
   看这张照片先看玉米与装卸场面：袋装粮料的堆积、码头的作业——一船玉米的重量，就是一个冬天的口粮。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Corn Shipment) - (Corn Feed Imported Under the Marshall Plan - DPLA - 2256fac5e3》，作者或署名为U.S.
+  Department of State，年代著录为1948。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1948 and attributed to U.S. Department of State, Corn Shipment) - (Corn Feed Imported Under the
+  Marshall Plan - DPLA - 2256fac5e306cf09debe uses photographic print to address selected themes imagery in the visual culture
+  of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related
+  works from the same region and period.
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1948，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Corn Shipment) - (Corn Feed Imported Under the Marshall Plan - DPLA -
+  2256fac5e3 (U.S. Department of State, 1948) serves as a photographic print example of selected themes imagery and a point
+  of comparison with related works from the same region and across regions.
 ---
 
 ![Corn Shipment) - (Corn Feed Imported U](https://photo20c.chenhua.net/photos/1940s/auto-a8e7b564-430e6a7a.jpg)
@@ -92,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1948 年的欧洲面临严重的粮食与饲料短缺：牲畜缺料意味着肉类与奶制品短缺，直接威胁民生；马歇尔计划把粮食与饲料列为援助重点，美国的玉米、小麦以贷款与赠予方式输入欧洲。这批照片出自国务院公共影像档案，记录的是援助链上最基础的一环—— 饲料的抵达，就是民生恢复的起点——人先吃饭，牲畜先吃料，一船粮就是一个冬天。
 
 看这张照片先看玉米与装卸场面：袋装粮料的堆积、码头的作业——一船玉米的重量，就是一个冬天的口粮。
+
+## English
+
+Dated around 1948 and attributed to U.S. Department of State, Corn Shipment) - (Corn Feed Imported Under the Marshall Plan - DPLA - 2256fac5e306cf09debe uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Corn Shipment) - (Corn Feed Imported Under the Marshall Plan - DPLA - 2256fac5e3 (U.S. Department of State, 1948) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

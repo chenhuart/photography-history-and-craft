@@ -37,9 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-16T19:57:48'
   raw_license: No restrictions
   credit: https://www.flickr.com/photos/44494372@N05/30845845066/
-  description: 'View of the FGB/Zarya module during the approach of the STS-88 orbiter Endeavour. The STS-88 crew
-    had the Unity module in the Shuttle''s payload bay. The crew brought the two modules together - the first on-orbit
-    assembly step in creating the International Space Station. Image Number: sts088-305-028 Date: December 6, 1998'
+  description: 'View of the FGB/Zarya module during the approach of the STS-88 orbiter Endeavour. The STS-88 crew had the
+    Unity module in the Shuttle''s payload bay. The crew brought the two modules together - the first on-orbit assembly step
+    in creating the International Space Station. Image Number: sts088-305-028 Date: December 6, 1998'
   date_original: '1998-12-06'
   source_ref: File:Zarya Module - International Space Station.jpg
   file_or_record: File:Zarya Module - International Space Station.jpg
@@ -80,6 +80,13 @@ note: '一帧 1998 年 12 月 6 日的航天影像：「曙光号」功能货舱
   补充：画面中舱体表面俄罗斯标识醒目，对接口朝向前方，舱体金属外壳反光；帧编号 sts088-305-028，出自 NASA 影像档案，摄于交会期间。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Zarya Module - International Space Station》，作者或署名为NASA，年代著录为1998-12-06。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1998 and attributed to NASA, Zarya Module - International Space Station uses photographic print
+  to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition,
+  comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1998-12-06，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Zarya Module - International Space Station (NASA, 1998) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Zarya Module - International Space Station](https://photo20c.chenhua.net/photos/1990s/auto-30bebf40-1b5e51d1.jpg)
@@ -90,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧影像先找舱体表面的俄罗斯标识与对接口：两个舱段的名字不同，对接后的编号才叫「空间站」。
 补充：画面中舱体表面俄罗斯标识醒目，对接口朝向前方，舱体金属外壳反光；帧编号 sts088-305-028，出自 NASA 影像档案，摄于交会期间。
+
+## English
+
+Dated around 1998 and attributed to NASA, Zarya Module - International Space Station uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Zarya Module - International Space Station (NASA, 1998) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

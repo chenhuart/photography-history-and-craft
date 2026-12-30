@@ -38,9 +38,9 @@ license_snapshot:
   raw_license: Public domain
   credit: Hague, Wilbur E
   description: 'Toledo and Monroe Railway Construction Locomotive, Monroe, Michigan, 1900 - DPLA - b9a80915e80ce5ff28a4bc112d848c3a
-    | A Toledo and Monroe Railway construction locomotive on tracks at the south end of Monroe, Michigan in 1900.
-    Terms associated with the photograph are: locomotives | Toledo and Monroe Railway | railroads - design and construction
-    | railroad tracks | File URL IIIF manifest Catalog record | 1900'
+    | A Toledo and Monroe Railway construction locomotive on tracks at the south end of Monroe, Michigan in 1900. Terms associated
+    with the photograph are: locomotives | Toledo and Monroe Railway | railroads - design and construction | railroad tracks
+    | File URL IIIF manifest Catalog record | 1900'
   date_original: '1900'
   source_ref: File:Toledo and Monroe Railway Construction Locomotive, Monroe, Michigan, 1900 - DPLA - b9a80915e80ce5ff28a4bc112d848c3a.jpg
   file_or_record: File:Toledo and Monroe Railway Construction Locomotive, Monroe, Michigan, 1900 - DPLA - b9a80915e80ce5ff28a4bc112d848c3a.jpg
@@ -78,6 +78,13 @@ note: '一张 1900 年的纪实照片：托莱多与门罗铁路（Toledo and Mo
   and Monroe Railway 是密歇根州的一条短支线，20 世纪初建成，如今早已不存。筑路阶段的机车影像因此成了这条线路存在过的少数证据之一。筑路机车是铁路建设最艰苦阶段的见证：铺轨、取土、架桥，机车的每一次推进都对应着地图上新增的一小段线。这张照片的轨道刚铺设不久，现场感正来自这种未完成的状态。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Toledo and Monroe Railway Construction》，作者或署名为Hague, Wilbur E，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1900 by Hague, Wilbur E, Toledo and Monroe Railway Construction belongs to the visual tradition
+  of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual
+  tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Toledo and Monroe Railway Construction (Hague, Wilbur E, 1900) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Toledo and Monroe Railway Construction](https://photo20c.chenhua.net/photos/1900s/auto-af95da02-e0e51f5b.jpg)
@@ -85,3 +92,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张 1900 年的纪实照片：托莱多与门罗铁路（Toledo and Monroe Railway）的筑路机车，摄于密歇根州门罗市南端轨道上。记录署名 Wilbur E. Hague，来源为 DPLA 数字馆藏，经维基共享资源开放，公有领域。
 
 源站著录交代了主题：这台机车正停在门罗市南端的轨道上，关键词包括机车、铁路设计与施工、铁轨。Toledo and Monroe Railway 是一条短途支线铁路，筑路影像记录的是铁路向地方渗透的瞬间。看这张照片先找机车与轨道的关系，再注意周围的施工痕迹——铁路建设的现场感往往比成品更能说明问题。Toledo and Monroe Railway 是密歇根州的一条短支线，20 世纪初建成，如今早已不存。筑路阶段的机车影像因此成了这条线路存在过的少数证据之一。筑路机车是铁路建设最艰苦阶段的见证：铺轨、取土、架桥，机车的每一次推进都对应着地图上新增的一小段线。这张照片的轨道刚铺设不久，现场感正来自这种未完成的状态。
+
+## English
+
+Created around 1900 by Hague, Wilbur E, Toledo and Monroe Railway Construction belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the North America sequence, Toledo and Monroe Railway Construction (Hague, Wilbur E, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

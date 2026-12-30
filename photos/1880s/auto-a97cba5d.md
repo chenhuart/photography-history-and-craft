@@ -37,22 +37,22 @@ license_snapshot:
   fetched_at: '2026-11-09T07:34:33'
   raw_license: No restrictions
   credit: The Library of Congress
-  description: 'Frances Benjamin Johnston on a balcony of the State, War and Navy Building with a tripod-mounted
-    camera, photographing an unidentified man LOC 5890981208 | [Frances Benjamin Johnston on a balcony of the State,
-    War and Navy Building with a tripod-mounted camera, photographing an unidentified man] [1888] 1 photographic
-    print : cyanotype. Notes: Title devised by Library staff. Photograph shows Johnston working at her camera preparing
-    to take a picture. This proof print includes the shadow cast by the photographer capturing the scene. Forms
-    part of: Frances Benjamin Johnston Collection (Library of'
+  description: 'Frances Benjamin Johnston on a balcony of the State, War and Navy Building with a tripod-mounted camera, photographing
+    an unidentified man LOC 5890981208 | [Frances Benjamin Johnston on a balcony of the State, War and Navy Building with
+    a tripod-mounted camera, photographing an unidentified man] [1888] 1 photographic print : cyanotype. Notes: Title devised
+    by Library staff. Photograph shows Johnston working at her camera preparing to take a picture. This proof print includes
+    the shadow cast by the photographer capturing the scene. Forms part of: Frances Benjamin Johnston Collection (Library
+    of'
   date_original: '1888'
-  source_ref: File:Frances Benjamin Johnston on a balcony of the State, War and Navy Building with a tripod-mounted
-    camera, photographing an unidentified man LOC 5890981208.jpg
-  file_or_record: File:Frances Benjamin Johnston on a balcony of the State, War and Navy Building with a tripod-mounted
-    camera, photographing an unidentified man LOC 5890981208.jpg
+  source_ref: File:Frances Benjamin Johnston on a balcony of the State, War and Navy Building with a tripod-mounted camera,
+    photographing an unidentified man LOC 5890981208.jpg
+  file_or_record: File:Frances Benjamin Johnston on a balcony of the State, War and Navy Building with a tripod-mounted camera,
+    photographing an unidentified man LOC 5890981208.jpg
 evidence:
   claim: 1888 《Frances Benjamin Johnston on a balcony》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Frances Benjamin Johnston on a balcony of the State, War and Navy Building with a tripod-mounted
-    camera, photographing an unidentified man LOC 5890981208.jpg
+  catalog_id: File:Frances Benjamin Johnston on a balcony of the State, War and Navy Building with a tripod-mounted camera,
+    photographing an unidentified man LOC 5890981208.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Frances_Benjamin_Johnston_on_a_balcony_of_the_State,_War_and_Navy_Building_with_a_tripod-mounted_camera,_photographing_an_unidentified_man_LOC_5890981208.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -76,8 +76,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 285cc45fe2503330471226ab46f097d15c8570c22c898bbefe986875f7858ff6
 image_processing: long-edge-1600-q82
-note: '一张 1888 年的氰蓝照片（cyanotype）：弗朗西丝·本杰明·约翰斯顿（Frances Benjamin Johnston）在一座建筑的露台上操作三脚架相机，拍摄一名身份不明的男子；地点出自美国国会图书馆藏（编号
-  LOC 5890981208）；来源维基共享资源，标注为「无已知版权限制」（来源声明，非许可）。
+note: '一张 1888 年的氰蓝照片（cyanotype）：弗朗西丝·本杰明·约翰斯顿（Frances Benjamin Johnston）在一座建筑的露台上操作三脚架相机，拍摄一名身份不明的男子；地点出自美国国会图书馆藏（编号 LOC
+  5890981208）；来源维基共享资源，标注为「无已知版权限制」（来源声明，非许可）。
 
 
   源站著录交代了画面与工艺：标题由国会图书馆馆员拟定；照片以氰蓝工艺印制——氰蓝是 19 世纪广泛使用的印相工艺，成像呈普鲁士蓝色调，耐光且成本低，常用于图录与档案复制。约翰斯顿是美国早期职业女摄影师之一，这张照片记录的正是「摄影师在拍照」的场景——拍摄行为本身成为题材，属于摄影史中的自反性记录。
@@ -89,6 +89,14 @@ note: '一张 1888 年的氰蓝照片（cyanotype）：弗朗西丝·本杰明·
   看这张照片先找三脚架与相机，再看露台与建筑立面——「拍照的人」出现在照片里，是这类自反影像的看点。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Frances Benjamin Johnston on a balcony》，作者或署名为Library of Congress，年代著录为1888。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1888 and attributed to Library of Congress, Frances Benjamin Johnston on a balcony uses photographic
+  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1888，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Frances Benjamin Johnston on a balcony (Library of Congress, 1888) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Frances Benjamin Johnston on a balcony](https://photo19c.chenhua.net/photos/1880s/auto-a97cba5d-285cc45f.jpg)
@@ -100,3 +108,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1888 年的华盛顿，State, War and Navy Building 是联邦政府的重要建筑。
 
 看这张照片先找三脚架与相机，再看露台与建筑立面——「拍照的人」出现在照片里，是这类自反影像的看点。
+
+## English
+
+Dated around 1888 and attributed to Library of Congress, Frances Benjamin Johnston on a balcony uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Frances Benjamin Johnston on a balcony (Library of Congress, 1888) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

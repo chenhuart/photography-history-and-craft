@@ -39,9 +39,9 @@ license_snapshot:
   fetched_at: '2026-11-09T10:22:22'
   raw_license: Public domain
   credit: African American Photographs Assembled for 1900 Paris Exposition
-  description: 'Printing with printing presses at Claflin University, Orangeburg, S.C. LCCN93506648 | Title: Printing
-    with printing presses at Claflin University, Orangeburg, S.C. Physical description: 1 photographic print. |
-    Library of Congress Catalog: http://lccn.loc.gov/93506648 Image download: http://lcweb2.loc.gov/service/pnp/cph/3c00000/3c07000/3c07800/3c07845v.jpg
+  description: 'Printing with printing presses at Claflin University, Orangeburg, S.C. LCCN93506648 | Title: Printing with
+    printing presses at Claflin University, Orangeburg, S.C. Physical description: 1 photographic print. | Library of Congress
+    Catalog: http://lccn.loc.gov/93506648 Image download: http://lcweb2.loc.gov/service/pnp/cph/3c00000/3c07000/3c07800/3c07845v.jpg
     Original url: http://hdl.loc.gov/loc.pnp/cph.3c07845 | 1899'
   date_original: '1899'
   source_ref: File:Printing with printing presses at Claflin University, Orangeburg, S.C. LCCN93506648.jpg
@@ -83,6 +83,15 @@ note: '一张 1899 年的照片：南卡罗来纳州奥兰治堡（Orangeburg, S
   看这张照片先找印刷机的形制：手动压印机与活字盘是 1890 年代的标准配置；再看操作者的姿势与分工——印刷是协作劳动，站位即工序；最后找纸页与墨迹——成品是「技能」的最直接证明。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Printing with printing presses at Claflin University, Orangeburg, S.C.》，作者或署名为作者不详（源站未著录），年代著录为1899。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Printing with printing presses at Claflin University, Orangeburg, S.C. (the attributed maker, c. 1899) is
+  a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme
+  of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source
+  page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1899，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Printing with printing presses at Claflin University, Orangeburg, S.C.
+  (the attributed maker, 1899) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![Printing with printing presses at Claf](https://photo19c.chenhua.net/photos/1890s/auto-7ea844fe-aa822408.jpg)
@@ -92,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 克拉夫林大学是 1869 年创建于奥兰治堡的非裔美国人大学（HBCU），印刷与工业培训是其职业教育的重要部分；照片记录学生或工人在印刷机前操作——排版、上墨与摇机的劳动场景。这批照片为 1900 年巴黎世界博览会准备：美国以「非洲裔美国人进步」为叙事参加世博会，展示重建后黑人教育、经济与公民参与——克拉夫林的印刷车间正是这一叙事的图像证据：技能与工业，是当时黑人共同体自我表述的核心。
 
 看这张照片先找印刷机的形制：手动压印机与活字盘是 1890 年代的标准配置；再看操作者的姿势与分工——印刷是协作劳动，站位即工序；最后找纸页与墨迹——成品是「技能」的最直接证明。
+
+## English
+
+Printing with printing presses at Claflin University, Orangeburg, S.C. (the attributed maker, c. 1899) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Printing with printing presses at Claflin University, Orangeburg, S.C. (the attributed maker, 1899) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

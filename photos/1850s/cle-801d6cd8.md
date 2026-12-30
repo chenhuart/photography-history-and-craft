@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 8faf5f5ed46779bcaffb8c2479aadb9c6f78eb3dc19dc2bff4088f07a2d67f35
 image_processing: long-edge-1600-q82
-note: '一张约 1857 年的照片：题名「本顺克里的水塘与寺庙」（Tank and Temples at Bunshunkuree），画面主体是印度德干地区的水塘与印度教寺庙群。记录署名 Thomas Biggs 上校（Col.
-  Thomas Biggs，1822–1905），英国军官兼摄影师，现藏克利夫兰艺术博物馆，编号 1992.221，CC0 开放。
+note: '一张约 1857 年的照片：题名「本顺克里的水塘与寺庙」（Tank and Temples at Bunshunkuree），画面主体是印度德干地区的水塘与印度教寺庙群。记录署名 Thomas Biggs 上校（Col. Thomas
+  Biggs，1822–1905），英国军官兼摄影师，现藏克利夫兰艺术博物馆，编号 1992.221，CC0 开放。
 
 
   Biggs 是 19 世纪印度摄影的先驱之一：他在孟博来（Madras）管辖区服役期间持续拍摄，留下南亚早期最系统的影像记录之一，题材涵盖寺庙、水利与市井。「水塘」（tank）是德干高原的命脉——雨季储水、旱季灌溉，人工蓄水池与寺庙常常构成同一套景观秩序：精神生活围绕水源展开。军官摄影师的镜头自带档案性格：先记录地理，再记录信仰。
@@ -74,6 +74,14 @@ note: '一张约 1857 年的照片：题名「本顺克里的水塘与寺庙」�
   看这张照片先分层：水面、庙宇轮廓、远景天际线——水塘的倒影与岸上的石雕如何在同一帧里互相印证，是这类影像最好的看点。Biggs 的相机也是身份的一部分：上校的行装里带着暗房，行军与拍摄同行。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Tank and Temples at Bunshunkuree》，作者或署名为Col. Thomas Biggs，年代著录为c. 1857。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Tank and Temples at Bunshunkuree (Col. Thomas Biggs, c. 1857) is a photographic print work from transregional
+  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1857，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Tank and Temples at Bunshunkuree (Col. Thomas Biggs, 1857) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Tank and Temples at Bunshunkuree](https://photo19c.chenhua.net/photos/1850s/cle-801d6cd8-8faf5f5e.jpg)
@@ -83,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Biggs 是 19 世纪印度摄影的先驱之一：他在孟博来（Madras）管辖区服役期间持续拍摄，留下南亚早期最系统的影像记录之一，题材涵盖寺庙、水利与市井。「水塘」（tank）是德干高原的命脉——雨季储水、旱季灌溉，人工蓄水池与寺庙常常构成同一套景观秩序：精神生活围绕水源展开。军官摄影师的镜头自带档案性格：先记录地理，再记录信仰。
 
 看这张照片先分层：水面、庙宇轮廓、远景天际线——水塘的倒影与岸上的石雕如何在同一帧里互相印证，是这类影像最好的看点。Biggs 的相机也是身份的一部分：上校的行装里带着暗房，行军与拍摄同行。
+
+## English
+
+Tank and Temples at Bunshunkuree (Col. Thomas Biggs, c. 1857) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Tank and Temples at Bunshunkuree (Col. Thomas Biggs, 1857) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

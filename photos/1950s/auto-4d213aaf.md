@@ -78,6 +78,14 @@ note: '一张 1950 年 5 月 20 日的东京纪实照片：昭和天皇的皇女
   看这张照片先看仪式场面：列席者的位置与着装——一场 1950 年的皇室婚礼，就是战后日本公共仪式的标准记录，镜头既拍人也拍礼，1950 年的皇室婚礼被完整存档。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Takatsukasa Wedding 1950 5 20》，作者或署名为毎日新聞社「日本の肖像」・「毎日グラフ」1950年6月10日号，年代著录为1950。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Takatsukasa Wedding 1950 5 20 by the attributed maker (c. 1950) is a photographic print work in the regional
+  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
+  is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1950，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Takatsukasa Wedding 1950 5 20 (the attributed maker, 1950) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Takatsukasa Wedding 1950 5 20](https://photo20c.chenhua.net/photos/1950s/auto-4d213aaf-8f5f8ce8.jpg)
@@ -87,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1950 年的日本处于战后重建期，皇室仪式是公众生活的重要事件：和子内亲王的婚礼由毎日新闻社摄影报道，「日本の肖像」与「毎日グラフ」是战后日本有影响的摄影画报，用影像报道社会事件。照片记录了仪式的场面与列席的皇室成员——新闻摄影把皇室的公共仪式转译成大众媒体图像，画报的版面让仪式进入千家万户。
 
 看这张照片先看仪式场面：列席者的位置与着装——一场 1950 年的皇室婚礼，就是战后日本公共仪式的标准记录，镜头既拍人也拍礼，1950 年的皇室婚礼被完整存档。
+
+## English
+
+Takatsukasa Wedding 1950 5 20 by the attributed maker (c. 1950) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Takatsukasa Wedding 1950 5 20 (the attributed maker, 1950) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

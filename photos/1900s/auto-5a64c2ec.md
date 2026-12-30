@@ -39,12 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-08T22:23:09'
   raw_license: Public domain
   credit: C. C. Pierce
-  description: Small outboard flat boat at Bill Williams Fork in the Colorado River, ca.1900 (CHS-3430) | Small
-    outboard flat boat at Bill Williams Fork in the Colorado River, ca.1900 Photograph of a small outboard flat
-    boat at the mouth of Bill Williams River , a tributary of the Colorado River, ca.1900. At center, an outboard
-    flat boat is moored to the shore with a rope tied around a rock at one end of the boat. The paddles stick up
-    out of the oarlocks on both sides of the boat. There are boxes and other contents scattered within the body
-    of the boat. In the foreground, the near shore consists of cracked d
+  description: Small outboard flat boat at Bill Williams Fork in the Colorado River, ca.1900 (CHS-3430) | Small outboard flat
+    boat at Bill Williams Fork in the Colorado River, ca.1900 Photograph of a small outboard flat boat at the mouth of Bill
+    Williams River , a tributary of the Colorado River, ca.1900. At center, an outboard flat boat is moored to the shore with
+    a rope tied around a rock at one end of the boat. The paddles stick up out of the oarlocks on both sides of the boat.
+    There are boxes and other contents scattered within the body of the boat. In the foreground, the near shore consists of
+    cracked d
   date_original: '1900'
   source_ref: File:Small outboard flat boat at Bill Williams Fork in the Colorado River, ca.1900 (CHS-3430).jpg
   file_or_record: File:Small outboard flat boat at Bill Williams Fork in the Colorado River, ca.1900 (CHS-3430).jpg
@@ -78,13 +78,23 @@ image_processing: long-edge-1600-q82
 note: '一张约 1900 年的黑白纪实照片：科罗拉多河比尔·威廉斯支流（Bill Williams Fork）河口的一艘外挂机平底船，编号 CHS-3430。记录署名 C. C. Pierce，公有领域。源站著录写道：平底船系泊于岸，一端以绳结系于岩石；画面中央是船与岸边的人物。
 
 
-  世纪之交的科罗拉多河水系是西南部的运输与灌溉动脉：平底船（flat boat）吃水浅，适合在沙洲与支流间航行，是拓殖年代最实用的船型，常用于摆渡、运货与探路。比尔·威廉斯河是科罗拉多河的重要支流，河口一带是牧人与旅人的补给点。C.
-  C. Pierce 是亚利桑那领地时期的商业摄影师，其底片今多由历史收藏机构整理开放。照片经维基共享资源开放，公有领域。
+  世纪之交的科罗拉多河水系是西南部的运输与灌溉动脉：平底船（flat boat）吃水浅，适合在沙洲与支流间航行，是拓殖年代最实用的船型，常用于摆渡、运货与探路。比尔·威廉斯河是科罗拉多河的重要支流，河口一带是牧人与旅人的补给点。C. C. Pierce
+  是亚利桑那领地时期的商业摄影师，其底片今多由历史收藏机构整理开放。照片经维基共享资源开放，公有领域。
 
 
   看这张照片先找船与岸的系泊方式：一根绳、一块石——在没有码头的河段，这就是全部的基础设施。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Small outboard flat boat at Bill Williams Fork in the Colorado River, ca.1900 (C》，作者或署名为C.
+  C. Pierce，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Small outboard flat boat at Bill Williams Fork in the Colorado River, ca.1900 (CHS-3430) (C. C. Pierce, c.
+  1900) is a photographic print work from North America, placed within regional visual tradition and centred on the theme
+  of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page
+  for title, medium and collection details.
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Small outboard flat boat at Bill Williams Fork in the Colorado River, ca.1900
+  (C (C. C. Pierce, 1900) serves as a photographic print example of landscape imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![Small outboard flat boat at Bill Willi](https://photo20c.chenhua.net/photos/1900s/auto-5a64c2ec-7867bc95.jpg)
@@ -94,3 +104,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 世纪之交的科罗拉多河水系是西南部的运输与灌溉动脉：平底船（flat boat）吃水浅，适合在沙洲与支流间航行，是拓殖年代最实用的船型，常用于摆渡、运货与探路。比尔·威廉斯河是科罗拉多河的重要支流，河口一带是牧人与旅人的补给点。C. C. Pierce 是亚利桑那领地时期的商业摄影师，其底片今多由历史收藏机构整理开放。照片经维基共享资源开放，公有领域。
 
 看这张照片先找船与岸的系泊方式：一根绳、一块石——在没有码头的河段，这就是全部的基础设施。
+
+## English
+
+Small outboard flat boat at Bill Williams Fork in the Colorado River, ca.1900 (CHS-3430) (C. C. Pierce, c. 1900) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the North America sequence, Small outboard flat boat at Bill Williams Fork in the Colorado River, ca.1900 (C (C. C. Pierce, 1900) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

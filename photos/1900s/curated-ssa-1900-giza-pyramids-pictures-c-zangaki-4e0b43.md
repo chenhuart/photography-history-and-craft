@@ -4,12 +4,12 @@ collection: photos
 content_type: photograph
 type_evidence: Wikimedia Commons 文件页与许可元数据（CC0）；2026-12-29核对文件页、作者、年代与来源
 review_status: clean
-title: 《Giza, Pyramids, Pictures, C. Zangaki, G. Zangaki, photo 14 of 27 - Archivio fotografico Museo Egizio, Turin
-  INV27 003》
-title_en: Giza, Pyramids, Pictures, C. Zangaki, G. Zangaki, photo 14 of 27 - Archivio fotografico Museo Egizio,
-  Turin INV27 003
-title_original: Giza, Pyramids, Pictures, C. Zangaki, G. Zangaki, photo 14 of 27 - Archivio fotografico Museo Egizio,
-  Turin INV27 003
+title: 《Giza, Pyramids, Pictures, C. Zangaki, G. Zangaki, photo 14 of 27 - Archivio fotografico Museo Egizio, Turin INV27
+  003》
+title_en: Giza, Pyramids, Pictures, C. Zangaki, G. Zangaki, photo 14 of 27 - Archivio fotografico Museo Egizio, Turin INV27
+  003
+title_original: Giza, Pyramids, Pictures, C. Zangaki, G. Zangaki, photo 14 of 27 - Archivio fotografico Museo Egizio, Turin
+  INV27 003
 title_note: 中文题名为编者译名；英文题名依维基共享资源文件页。
 year: 1900
 date_label: '1900'
@@ -58,43 +58,33 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: a618b00e544783c01e267a1ce720d6cac94a7a410e93db5e4f534f0023a095f7
 image_processing: long-edge-1600-q82
-image_alt_zh: 《Giza, Pyramids, Pictures, C. Zangaki, G. Zangaki, photo 14 of 27 - Archivio fotografico Museo Egizio,
-  Turin INV27 003》（Adelphoi Zangaki，1900）
-image_alt_en: Giza, Pyramids, Pictures, C. Zangaki, G. Zangaki, photo 14 of 27 - Archivio fotografico Museo Egizio,
-  Turin INV27 003 (Adelphoi Zangaki, 1900)
+image_alt_zh: 《Giza, Pyramids, Pictures, C. Zangaki, G. Zangaki, photo 14 of 27 - Archivio fotografico Museo Egizio, Turin
+  INV27 003》（Adelphoi Zangaki，1900）
+image_alt_en: Giza, Pyramids, Pictures, C. Zangaki, G. Zangaki, photo 14 of 27 - Archivio fotografico Museo Egizio, Turin
+  INV27 003 (Adelphoi Zangaki, 1900)
 image_credit: 维基共享资源，CC0；原作：Adelphoi Zangaki；文件页核对 2026-12-29
 image_credit_en: 'Wikimedia Commons, CC0; maker: Adelphoi Zangaki; file page checked 2026-12-29'
 year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
-provenance_note: 维基共享资源文件页：File:Giza, Pyramids, Pictures, C. Zangaki, G. Zangaki, photo 14 of 27 - Archivio fotografico
-  Museo Egizio, Turin INV27 003.jpg；CC0；数字复制件。
-description_zh: 《Giza, Pyramids, Pictures, C. Zangaki, G. Zangaki, photo 14 of 27 - Archivio fotografico Museo Egizio,
-  Turin INV27 003》是撒哈拉以南非洲的一件蛋白印相作品，来源页著录创作年代约为1900年，作者为Adelphoi Zangaki。本条目依据维基共享资源文件页及其许可元数据整理，作为撒哈拉以南非洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: View of the pyramid of Khufu, the largest of the three pyramids of Giza, where some local guides
-  are posing in front of it. A satellite pyramid is slightly visible on the right. The photograph is signed at the
-  bottom left.
-note: '《Giza, Pyramids, Pictures, C. Zangaki, G. Zangaki, photo 14 of 27 - Archivio fotografico Museo Egizio, Turin
-  INV27 003》是撒哈拉以南非洲的一件蛋白印相作品，来源页著录创作年代约为1900年，作者为Adelphoi Zangaki。本条目依据维基共享资源文件页及其许可元数据整理，作为撒哈拉以南非洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  撒哈拉以南非洲的图像历史跨越多种媒介、语言与政治共同体。蛋白印相作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  撒哈拉以南非洲跨越高原、草原、森林与海港，图像传统包括岩画、埃塞俄比亚基督教手抄本与木板圣像、南非殖民风景以及大量近现代摄影。观看时既要避免把非洲当作单一整体，也要追问外来收藏、殖民记录与本地创作者之间的权力关系。
-
-
-  本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入撒哈拉以南非洲的蛋白印相样本，用于完成区域配额并扩展该地区在1900年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先看取景、人物姿态、服饰与环境细节，再核对来源页所记摄影者、年代、工艺与收藏信息，并注意摄影者与被摄者之间的观看关系。'
-purpose_zh: 补入撒哈拉以南非洲的蛋白印相样本，用于完成区域配额并扩展该地区在1900年前后图像脉络中的覆盖。
-purpose_en: Adds a albumen print sample from Sub-Saharan Africa to complete the regional quota and broaden coverage
-  around 1900.
-why_here_zh: 《Giza, Pyramids, Pictures, C. Zangaki, G. Zangaki, photo 14 of 27 - Archivio fotografico Museo Egizio,
-  Turin INV27 003》（Adelphoi Zangaki，约1900年）补入撒哈拉以南非洲序列，以蛋白印相题材扩展该区域在1900年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: Giza, Pyramids, Pictures, C. Zangaki, G. Zangaki, photo 14 of 27 - Archivio fotografico Museo Egizio,
-  Turin INV27 003 (Adelphoi Zangaki, c. 1900) joins the Sub-Saharan Africa sequence as a albumen print, broadening
-  the region's coverage around 1900 and providing a verifiable visual record for comparison with neighbouring and
-  cross-regional entries.
+provenance_note: 维基共享资源文件页：File:Giza, Pyramids, Pictures, C. Zangaki, G. Zangaki, photo 14 of 27 - Archivio fotografico Museo
+  Egizio, Turin INV27 003.jpg；CC0；数字复制件。
+description_zh: 在撒哈拉以南非洲的撒哈拉以南非洲历史摄影脉络里，《Giza, Pyramids, Pictures, C. Zangaki, G. Zangaki, photo 14 of 27 - Archivio fotografico
+  Mu》（Adelphoi Zangaki，约1900年）是一件以蛋白印相完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，蛋白印相的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
+description_en: 'Giza, Pyramids, Pictures, C. Zangaki, G. Zangaki, photo 14 of 27 - Archivio fotografico Mu by Adelphoi Zangaki
+  (c. 1900) is a Albumen print work in the Historical photography of Sub-Saharan Africa tradition of Sub-Saharan Africa. The
+  image opens a everyday life theme: consider how the main subject is framed, how space and colour are organised, and how
+  the source record documents the object.'
+note: 在撒哈拉以南非洲的撒哈拉以南非洲历史摄影脉络里，《Giza, Pyramids, Pictures, C. Zangaki, G. Zangaki, photo 14 of 27 - Archivio fotografico Mu》（Adelphoi
+  Zangaki，约1900年）是一件以蛋白印相完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，蛋白印相的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
+purpose_zh: 为撒哈拉以南非洲序列补充一件蛋白印相样本，扩展该地区在1900年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Albumen print sample to the Sub-Saharan Africa sequence, broadening the region's visual record around 1900
+  and supporting comparison with related works.
+why_here_zh: 《Giza, Pyramids, Pictures, C. Zangaki, G. Zangaki, photo 14 o》（Adelphoi Zangaki，约1900年）纳入撒哈拉以南非洲图像序列，作为蛋白印相与日常题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察撒哈拉以南非洲历史摄影在不同年代与媒介条件下的延续与变化。
+why_here_en: In the Sub-Saharan Africa sequence, Giza, Pyramids, Pictures, C. Zangaki, G. Zangaki, photo 14 of 27 - Archivio
+  foto (Adelphoi Zangaki, 1900) serves as a Albumen print example of everyday life imagery and a point of comparison with
+  related works from the same region and across regions.
 story_routes:
 - landscape-empire-survey
 - social-documentary
@@ -137,21 +127,20 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: CC0
   credit: Archivio fotografico Museo Egizio, Turin - online catalogue
-  description: View of the pyramid of Khufu, the largest of the three pyramids of Giza, where some local guides
-    are posing in front of it. A satellite pyramid is slightly visible on the right. The photograph is signed at
-    the bottom left.
+  description: View of the pyramid of Khufu, the largest of the three pyramids of Giza, where some local guides are posing
+    in front of it. A satellite pyramid is slightly visible on the right. The photograph is signed at the bottom left.
   date_original: '1900'
-  source_ref: File:Giza, Pyramids, Pictures, C. Zangaki, G. Zangaki, photo 14 of 27 - Archivio fotografico Museo
-    Egizio, Turin INV27 003.jpg
-  file_or_record: File:Giza, Pyramids, Pictures, C. Zangaki, G. Zangaki, photo 14 of 27 - Archivio fotografico Museo
-    Egizio, Turin INV27 003.jpg
+  source_ref: File:Giza, Pyramids, Pictures, C. Zangaki, G. Zangaki, photo 14 of 27 - Archivio fotografico Museo Egizio, Turin
+    INV27 003.jpg
+  file_or_record: File:Giza, Pyramids, Pictures, C. Zangaki, G. Zangaki, photo 14 of 27 - Archivio fotografico Museo Egizio,
+    Turin INV27 003.jpg
 evidence:
-  claim: 'Giza, Pyramids, Pictures, C. Zangaki, G. Zangaki, photo 14 of 27 - Archivio fotografico Museo Egizio,
-    Turin INV27 003 (1900), Adelphoi Zangaki; Source collection (see Wikimedia Commons file page); source: Wikimedia
-    Commons file page and license metadata.'
+  claim: 'Giza, Pyramids, Pictures, C. Zangaki, G. Zangaki, photo 14 of 27 - Archivio fotografico Museo Egizio, Turin INV27
+    003 (1900), Adelphoi Zangaki; Source collection (see Wikimedia Commons file page); source: Wikimedia Commons file page
+    and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
-  catalog_id: File:Giza, Pyramids, Pictures, C. Zangaki, G. Zangaki, photo 14 of 27 - Archivio fotografico Museo
-    Egizio, Turin INV27 003.jpg
+  catalog_id: File:Giza, Pyramids, Pictures, C. Zangaki, G. Zangaki, photo 14 of 27 - Archivio fotografico Museo Egizio, Turin
+    INV27 003.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Giza,_Pyramids,_Pictures,_C._Zangaki,_G._Zangaki,_photo_14_of_27_-_Archivio_fotografico_Museo_Egizio,_Turin_INV27_003.jpg
   checked_at: '2026-12-29'
   status: 已核对源站著录
@@ -171,19 +160,19 @@ audit:
 
 ![《Giza, Pyramids, Pictures, C. Zangaki, G. Zangaki, photo 14 of 27 - Archivio fotografico Museo Egizio, Turin INV27 003》](https://photo20c.chenhua.net/photos/1900s/curated-ssa-1900-giza-pyramids-pictures-c-zangaki-4e0b43-a5491d14.jpg)
 
-《Giza, Pyramids, Pictures, C. Zangaki, G. Zangaki, photo 14 of 27 - Archivio fotografico Museo Egizio, Turin INV27 003》是撒哈拉以南非洲的一件蛋白印相作品，来源页著录创作年代约为1900年，作者为Adelphoi Zangaki。本条目依据维基共享资源文件页及其许可元数据整理，作为撒哈拉以南非洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+在撒哈拉以南非洲的撒哈拉以南非洲历史摄影脉络里，《Giza, Pyramids, Pictures, C. Zangaki, G. Zangaki, photo 14 of 27 - Archivio fotografico Mu》（Adelphoi Zangaki，约1900年）是一件以蛋白印相完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，蛋白印相的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
 
 撒哈拉以南非洲的图像历史跨越多种媒介、语言与政治共同体。蛋白印相作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 撒哈拉以南非洲跨越高原、草原、森林与海港，图像传统包括岩画、埃塞俄比亚基督教手抄本与木板圣像、南非殖民风景以及大量近现代摄影。观看时既要避免把非洲当作单一整体，也要追问外来收藏、殖民记录与本地创作者之间的权力关系。
 
-本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入撒哈拉以南非洲的蛋白印相样本，用于完成区域配额并扩展该地区在1900年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先看取景、人物姿态、服饰与环境细节，再核对来源页所记摄影者、年代、工艺与收藏信息，并注意摄影者与被摄者之间的观看关系。
+本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入撒哈拉以南非洲的蛋白印相样本，用于扩展该地区在1900年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先看取景、人物姿态、服饰与环境细节，再核对来源页所记摄影者、年代、工艺与收藏信息，并注意摄影者与被摄者之间的观看关系。
 
 ## English
 
 ![Giza, Pyramids, Pictures, C. Zangaki, G. Zangaki, photo 14 of 27 - Archivio fotografico Museo Egizio, Turin INV27 003](https://photo20c.chenhua.net/photos/1900s/curated-ssa-1900-giza-pyramids-pictures-c-zangaki-4e0b43-a5491d14.jpg)
 
-View of the pyramid of Khufu, the largest of the three pyramids of Giza, where some local guides are posing in front of it. A satellite pyramid is slightly visible on the right. The photograph is signed at the bottom left.
+Giza, Pyramids, Pictures, C. Zangaki, G. Zangaki, photo 14 of 27 - Archivio fotografico Mu by Adelphoi Zangaki (c. 1900) is a Albumen print work in the Historical photography of Sub-Saharan Africa tradition of Sub-Saharan Africa. The image opens a everyday life theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
 
 The visual history of Sub-Saharan Africa spans many media, languages and political communities. Albumen print works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

@@ -68,8 +68,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: acd89a3a1ba51293d075a062de99ae6e10bad2a57fe257816aeedafafdde4249
 image_processing: long-edge-1600-q82
-note: '一张 1900 年前后摄于中亚的老照片：撒马尔罕（Samarkand）比比哈努姆清真寺（Bibi-Khanim mosque），源站著录标明为「1900 年前」的老照片（Old photograph before
-  1900），作者不详（源站未著录），经维基共享资源开放，公有领域。这是 Old Samarkand 系列的第三帧，与兀鲁伯经学院一帧（auto-6e54b361）同属一组旧城影像。
+note: '一张 1900 年前后摄于中亚的老照片：撒马尔罕（Samarkand）比比哈努姆清真寺（Bibi-Khanim mosque），源站著录标明为「1900 年前」的老照片（Old photograph before 1900），作者不详（源站未著录），经维基共享资源开放，公有领域。这是
+  Old Samarkand 系列的第三帧，与兀鲁伯经学院一帧（auto-6e54b361）同属一组旧城影像。
 
 
   比比哈努姆清真寺由帖木儿帝国开国君主帖木儿为妻子比比哈努姆兴建，建于十四世纪末，其巨型穹顶与伊万（iwan）拱门是中亚建筑史的里程碑——据记载帖木儿曾对穹顶的规模自负，「比比哈努姆」即「夫人」之意。这张 1900 年前的照片记录的是清真寺在十九世纪的状态：帖木儿帝国衰落后，撒马尔罕作为区域城市延续，清真寺仍是城市的精神中心。
@@ -81,6 +81,13 @@ note: '一张 1900 年前后摄于中亚的老照片：撒马尔罕（Samarkand�
   看这张照片先找穹顶与拱门的轮廓，再对照同系列的兀鲁伯经学院一帧——两座建筑，相差半个世纪，同在一座城里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中亚图像序列的纪实照片文献《OldSamarkand3》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: OldSamarkand3 (the attributed maker, c. 1900) is a photographic print work from Central Asia, placed within
+  regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and
+  the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为中亚序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Central Asia sequence, OldSamarkand3 (the attributed maker, 1900) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![OldSamarkand3](https://photo20c.chenhua.net/photos/1900s/auto-98dc004f-acd89a3a.jpg)
@@ -92,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这类老照片多出自十九世纪末的考察队、旅行者或本地档案，经数字平台重新开放。公有领域意味着可自由研究。
 
 看这张照片先找穹顶与拱门的轮廓，再对照同系列的兀鲁伯经学院一帧——两座建筑，相差半个世纪，同在一座城里。
+
+## English
+
+OldSamarkand3 (the attributed maker, c. 1900) is a photographic print work from Central Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Central Asia sequence, OldSamarkand3 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

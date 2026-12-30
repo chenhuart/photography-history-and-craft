@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-12-10T21:55:10'
   raw_license: CC BY-SA 4.0
   credit: Own work
-  description: View of the Empire State Building as seen from the Rockefeller Center. Assembled from 45 images using
-    hugin. Images were taken with automatic exposure, assembled using exposure matching into a high dy
+  description: View of the Empire State Building as seen from the Rockefeller Center. Assembled from 45 images using hugin.
+    Images were taken with automatic exposure, assembled using exposure matching into a high dy
   date_original: '2008-05-26'
   source_ref: File:Empire State Building pano.jpg
   file_or_record: File:Empire State Building pano.jpg
@@ -67,6 +67,13 @@ note: "一张 2008 年 5 月 26 日由 Daniel Schwen 拍摄的帝国大厦全景
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 8036a6ff5359ce64735e1c630c663c4b055ea0cf986455b0e61b11de4673f590
+description_zh: 本页是一件收录于北美图像序列的彩色照片文献《帝国大厦全景 HDR》，作者或署名为Daniel Schwen，年代著录为2008-05-26。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Empire State Building pano.jpg (Daniel Schwen, c. 2008) is a photographic print work from North America, placed
+  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
+  and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为北美序列补充一件彩色照片样本，年代著录为2008-05-26，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Empire State Building pano.jpg (Daniel Schwen, 2008) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -75,3 +82,9 @@ image_sha256: 8036a6ff5359ce64735e1c630c663c4b055ea0cf986455b0e61b11de4673f590
 一张 2008 年 5 月 26 日由 Daniel Schwen 拍摄的帝国大厦全景 HDR 拼接照片：记录来源维基共享资源，授权 CC BY-SA 4.0。画面呈现帝国大厦的全景影像——多帧合成加全景接片：包围曝光序列压住高光与阴影，全景接片扩展视野，天空与地面同时压住是城市题材与日出日落的常用做法；单帧装不下的光比与视野，用「多帧」同时解决。高动态范围合成：单帧拍不全的光比，用包围曝光序列合成；但要小心光晕与噪点放大——天空与地面交界处的亮边是合成的破绽，HDR 的痕迹往往在边缘最先暴露。
 
  HDR 先查光晕：好的 HDR 让光比消失得无痕，破绽就在边缘的亮圈；再看全景的接缝——拼接处的错位是另一种破绽；最后看整体——城市题材的 HDR 容易「假亮」，自然的影调才是合成成功。帝国大厦是纽约天际线的锚点，全景 HDR 让它从「一座楼」变成「一片城」——视角的扩展也是叙事的扩展。
+
+## English
+
+Empire State Building pano.jpg (Daniel Schwen, c. 2008) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the North America sequence, Empire State Building pano.jpg (Daniel Schwen, 2008) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

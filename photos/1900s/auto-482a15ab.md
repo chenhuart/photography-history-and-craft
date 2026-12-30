@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T10:10:47'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Teatro La Granja 1900 | Vista del interior del teatro de La Granja de San Ildefonso, con asistencia
-    en el palco real de la infanta Isabel de Borbón | Tiempo de recuerdos. La Granja Valsaín, 1850-1950 | 1900
+  description: Teatro La Granja 1900 | Vista del interior del teatro de La Granja de San Ildefonso, con asistencia en el palco
+    real de la infanta Isabel de Borbón | Tiempo de recuerdos. La Granja Valsaín, 1850-1950 | 1900
   date_original: '1900'
   source_ref: File:Teatro La Granja 1900.jpg
   file_or_record: File:Teatro La Granja 1900.jpg
@@ -69,8 +69,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: c1c593df7a9f3036a3003a673a0037eab0d0a20088d9840e65b5787368043bd1
 image_processing: long-edge-1600-q82
-note: '一张 1900 年的黑白纪实照片：西班牙圣伊尔德丰索拉格兰哈宫（La Granja de San Ildefonso）剧院内景，作者不详（源站未著录），公有领域。源站著录写得明白：画面中波旁王室的伊莎贝尔公主（infanta
-  Isabel de Borbón）坐在王室包厢；照片出自纪念册《回忆的时光：拉格兰哈与瓦尔萨因，1850–1950》。
+note: '一张 1900 年的黑白纪实照片：西班牙圣伊尔德丰索拉格兰哈宫（La Granja de San Ildefonso）剧院内景，作者不详（源站未著录），公有领域。源站著录写得明白：画面中波旁王室的伊莎贝尔公主（infanta Isabel
+  de Borbón）坐在王室包厢；照片出自纪念册《回忆的时光：拉格兰哈与瓦尔萨因，1850–1950》。
 
 
   拉格兰哈宫是西班牙王室的夏宫，宫中式剧院保存至今。源站著录点出两个关键：其一，画面记录的是一场王室出席的演出——公主亲临包厢，可见这场演出的规格；其二，1900 年前后正值阿方索十三世时期，王室对宫中文娱生活的记录，构成了这一时期西班牙宫廷史的一部分。照片经维基共享资源从纪念册中开放，公有领域。
@@ -79,6 +79,13 @@ note: '一张 1900 年的黑白纪实照片：西班牙圣伊尔德丰索拉格�
   看这张照片先找包厢：王室包厢的位置与朝向，就是一座剧院权力地图的中心。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Teatro La Granja 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Teatro La Granja 1900 by the attributed maker (c. 1900) is a photographic print work in the regional visual
+  tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is
+  framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Teatro La Granja 1900 (the attributed maker, 1900) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Teatro La Granja 1900](https://photo20c.chenhua.net/photos/1900s/auto-482a15ab-c1c593df.jpg)
@@ -88,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 拉格兰哈宫是西班牙王室的夏宫，宫中式剧院保存至今。源站著录点出两个关键：其一，画面记录的是一场王室出席的演出——公主亲临包厢，可见这场演出的规格；其二，1900 年前后正值阿方索十三世时期，王室对宫中文娱生活的记录，构成了这一时期西班牙宫廷史的一部分。照片经维基共享资源从纪念册中开放，公有领域。
 
 看这张照片先找包厢：王室包厢的位置与朝向，就是一座剧院权力地图的中心。
+
+## English
+
+Teatro La Granja 1900 by the attributed maker (c. 1900) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Teatro La Granja 1900 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

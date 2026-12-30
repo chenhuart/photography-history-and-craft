@@ -39,12 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-09T11:40:47'
   raw_license: Public domain
   credit: NASA Johnson Space Center / N/A
-  description: 'Attempted Recovery - Mercury Spacecraft - End - Mercury-Redstone (MR)-4 Mission (S61-02820) | S61-02820
-    (21 July 1961) --- Attempted recovery of Mercury spacecraft at end of the Mercury-Redstone 4 (MR-4) mission.
-    View shows the Marine helicopter pulled almost to the waters surface by the weight of the capsule, which filled
-    with water. It eventually had to abandon its recovery attempts. Behind the Marine helicopter, a Navy helicopter
-    prepares to assist. Photo credit: NASA | This image or video was catalogued by Lyndon B. Johnson Space Center
-    of the United States National Aeronautics and Space A'
+  description: 'Attempted Recovery - Mercury Spacecraft - End - Mercury-Redstone (MR)-4 Mission (S61-02820) | S61-02820 (21
+    July 1961) --- Attempted recovery of Mercury spacecraft at end of the Mercury-Redstone 4 (MR-4) mission. View shows the
+    Marine helicopter pulled almost to the waters surface by the weight of the capsule, which filled with water. It eventually
+    had to abandon its recovery attempts. Behind the Marine helicopter, a Navy helicopter prepares to assist. Photo credit:
+    NASA | This image or video was catalogued by Lyndon B. Johnson Space Center of the United States National Aeronautics
+    and Space A'
   date_original: '1961'
   source_ref: File:Attempted Recovery - Mercury Spacecraft - End - Mercury-Redstone (MR)-4 Mission (S61-02820).jpg
   file_or_record: File:Attempted Recovery - Mercury Spacecraft - End - Mercury-Redstone (MR)-4 Mission (S61-02820).jpg
@@ -85,6 +85,15 @@ note: '一张 1961 年 7 月 21 日的航天档案影像：水星-红石 4 号�
   看这张影像先看直升机与座舱：座舱入水的深度、直升机被拉低的位置——一次失败的回收，就拍在沉没前的最后几秒；座舱进水后越来越重，直升机几乎贴到水面，最终只能放弃回收——档案里也收着失败的帧，回收失败同样是任务史。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的纪实照片文献《Attempted Recovery - Mercury Spacecraft - End - Mercury-Redstone (MR)-4 Mission 》，作者或署名为NASA，年代著录为1961。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1961 and attributed to NASA, Attempted Recovery - Mercury Spacecraft - End - Mercury-Redstone
+  (MR)-4 Mission (S61-02820 uses photographic print to address selected themes imagery in the visual culture of transregional
+  contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
+  same region and period.
+why_here_zh: 该条目为太空序列补充一件纪实照片样本，年代著录为1961，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Attempted Recovery - Mercury Spacecraft - End - Mercury-Redstone (MR)-4
+  Mission  (NASA, 1961) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![Attempted Recovery - Mercury Spacecraf](https://photo20c.chenhua.net/photos/1960s/auto-727fe2eb-7eeb7274.jpg)
@@ -94,3 +103,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 MR-4 编号与 7 月 21 日的日期说明，这帧画面记录的是水星-红石 4 号任务的回收作业——座舱进水下沉，直升机吊收失败，最终只能放弃。回收失败的影像同样是档案：太空计划的历史，由成功与失败共同构成。
 
 看这张影像先看直升机与座舱：座舱入水的深度、直升机被拉低的位置——一次失败的回收，就拍在沉没前的最后几秒；座舱进水后越来越重，直升机几乎贴到水面，最终只能放弃回收——档案里也收着失败的帧，回收失败同样是任务史。
+
+## English
+
+Dated around 1961 and attributed to NASA, Attempted Recovery - Mercury Spacecraft - End - Mercury-Redstone (MR)-4 Mission (S61-02820 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Attempted Recovery - Mercury Spacecraft - End - Mercury-Redstone (MR)-4 Mission  (NASA, 1961) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

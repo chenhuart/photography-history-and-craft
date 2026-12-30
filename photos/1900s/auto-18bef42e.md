@@ -37,12 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-09T07:33:35'
   raw_license: Public domain
   credit: Syracuse University
-  description: 'Von Ranke Library Interiors circa 1900 | Interior of the von Ranke Library, circa 1900. Syracuse
-    University Photograph Collection, University Archives, Special Collections Research Center. After spending approximately
-    a year in the basement of the Hall of Languages , the von Ranke Library was moved during March and April of
-    1889 into its new home in a purpose-built library (the present Tolley Humanities Building ). Two years later
-    the report of Bennett’s successor, Henry O. Sibley , noted the University’s total collection size was close
-    to 42,000 volumes. In addition to collection growth, the '
+  description: 'Von Ranke Library Interiors circa 1900 | Interior of the von Ranke Library, circa 1900. Syracuse University
+    Photograph Collection, University Archives, Special Collections Research Center. After spending approximately a year in
+    the basement of the Hall of Languages , the von Ranke Library was moved during March and April of 1889 into its new home
+    in a purpose-built library (the present Tolley Humanities Building ). Two years later the report of Bennett’s successor,
+    Henry O. Sibley , noted the University’s total collection size was close to 42,000 volumes. In addition to collection
+    growth, the '
   date_original: '1900'
   source_ref: File:Von Ranke Library Interiors circa 1900.png
   file_or_record: File:Von Ranke Library Interiors circa 1900.png
@@ -83,6 +83,14 @@ note: '一张约 1900 年的纪实照片：冯·兰克图书馆（von Ranke Libr
   看这张照片先找书架与阅览座位的布局，再留意空间的高度与采光：一座十九世纪末新建的大学图书馆如何把「藏书」变成「可阅读的空间」，画面里有答案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Von Ranke Library Interiors circa 1900》，作者或署名为Syracuse University，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1900 and attributed to Syracuse University, Von Ranke Library Interiors circa 1900 uses photographic
+  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Von Ranke Library Interiors circa 1900 (Syracuse University, 1900) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Von Ranke Library Interiors circa 1900](https://photo20c.chenhua.net/photos/1900s/auto-18bef42e-76991c48.png)
@@ -92,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录补上了这座图书馆的来历：它曾在语言楼（Hall of Languages）的地下室里度过约一年，1889 年 3 至 4 月迁入专门建造的新馆舍，即今天的托利人文馆（Tolley Humanities Building）一带。也就是说，1900 年前后的冯·兰克图书馆正处在新馆的早期阶段：书架、阅览空间与藏书初具规模，照片记录的正是这个新落成的知识空间。大学图书馆的室内影像在世纪之交并不多见——它们既是机构的自我记录，也暗含对藏书与阅览秩序的展示意图。
 
 看这张照片先找书架与阅览座位的布局，再留意空间的高度与采光：一座十九世纪末新建的大学图书馆如何把「藏书」变成「可阅读的空间」，画面里有答案。
+
+## English
+
+Dated around 1900 and attributed to Syracuse University, Von Ranke Library Interiors circa 1900 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Von Ranke Library Interiors circa 1900 (Syracuse University, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

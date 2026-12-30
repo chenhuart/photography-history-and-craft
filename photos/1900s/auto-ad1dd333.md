@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T07:33:33'
   raw_license: Public domain
   credit: African American Photographs Assembled for 1900 Paris Exposition
-  description: 'Fisk University, Nashville, Tenn., 1900 - library interior LCCN2001705788 | Title: Fisk University,
-    Nashville, Tenn., 1900 - library interior Physical description: 1 photographic print. Notes: Reportedly displayed
-    as part of the American Negro exhibit at the Paris Exposition of 1900.; Title and other information transcribed
-    from caption card. | Library of Congress Catalog: http://lccn.loc.gov/2001705788 Image download: http://lcweb2.loc.gov/service/pnp/cph/3a30000/3a38000/3a38900/3a38972r.jpg
+  description: 'Fisk University, Nashville, Tenn., 1900 - library interior LCCN2001705788 | Title: Fisk University, Nashville,
+    Tenn., 1900 - library interior Physical description: 1 photographic print. Notes: Reportedly displayed as part of the
+    American Negro exhibit at the Paris Exposition of 1900.; Title and other information transcribed from caption card. |
+    Library of Congress Catalog: http://lccn.loc.gov/2001705788 Image download: http://lcweb2.loc.gov/service/pnp/cph/3a30000/3a38000/3a38900/3a38972r.jpg
     Original url: http://hdl.loc.gov/loc.pnp/cph.3a38972 | 1900'
   date_original: '1900'
   source_ref: File:Fisk University, Nashville, Tenn., 1900 - library interior LCCN2001705788.jpg
@@ -81,6 +81,15 @@ note: '一张 1900 年的纪实照片：田纳西州纳什维尔 Fisk 大学的�
   1900 年跨文化展示政治的一部分。Fisk 大学由北方教会机构于内战结束后创建，其图书馆与印刷所在重建时期是非裔美国人教育成就的象征。这批照片被选入巴黎博览会展览，本身就是一份关于展示与被展示的历史文件。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Fisk University, Nashville, Tenn., 1900 - library interior LCCN2001705788》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1900 by the attributed maker, Fisk University, Nashville, Tenn., 1900 - library interior LCCN2001705788
+  belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes
+  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
+  and rights.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Fisk University, Nashville, Tenn., 1900 - library interior LCCN2001705788 (the
+  attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 ![Fisk University, Nashville, Tenn., 1900 - library interior LCCN2001705788](https://photo20c.chenhua.net/photos/1900s/auto-ad1dd333-5d885449.jpg)
@@ -88,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张 1900 年的纪实照片：田纳西州纳什维尔 Fisk 大学的图书馆内部。记录出自美国国会图书馆「为 1900 年巴黎博览会汇编的非裔美国人照片」，编号 LCCN2001705788，公有领域。
 
 源站著录交代了用途：这批照片「据报道作为 1900 年巴黎博览会美国 Negro exhibit 的一部分展出」——Fisk 大学是战后重建时期最重要的非裔美国人高等教育机构之一，图书馆影像是向国际观众展示非裔美国人教育成就的展品。看这张照片先找书架、阅览桌与读者的排布——图书馆空间是机构形象的浓缩；再想这批照片的展览语境，那是 1900 年跨文化展示政治的一部分。Fisk 大学由北方教会机构于内战结束后创建，其图书馆与印刷所在重建时期是非裔美国人教育成就的象征。这批照片被选入巴黎博览会展览，本身就是一份关于展示与被展示的历史文件。
+
+## English
+
+Created around 1900 by the attributed maker, Fisk University, Nashville, Tenn., 1900 - library interior LCCN2001705788 belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the North America sequence, Fisk University, Nashville, Tenn., 1900 - library interior LCCN2001705788 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

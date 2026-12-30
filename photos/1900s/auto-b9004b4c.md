@@ -39,12 +39,11 @@ license_snapshot:
   fetched_at: '2026-11-09T09:59:07'
   raw_license: CC0
   credit: Anonyme, photographe
-  description: 'Album photographique amateur de l''Exposition Universelle de 1900 Maroc, Paris Musées 20230901200835
-    | Auteur(s): Anonyme, photographe Date de production: En 1900 Datation en siècle: 1er quart du 20e siècle Type(s)
-    d''objet(s): Photographie Dénomination(s): Album photographique, Photographie Matériaux et techniques: Tirage
-    au gélatino-bromure d’argent, Papier cartonné Lieu(x) d''exécution / réalisation: Paris Dimensions - Oeuvre:
-    Hauteur : 6.7 cm Largeur : 9.2 cm Thèmes / Sujets / Lieux représentés : Exposition universelle de 1900 Mode
-    d''acquisition: Don manuel Nom du donateur, testateur, vendeur'
+  description: 'Album photographique amateur de l''Exposition Universelle de 1900 Maroc, Paris Musées 20230901200835 | Auteur(s):
+    Anonyme, photographe Date de production: En 1900 Datation en siècle: 1er quart du 20e siècle Type(s) d''objet(s): Photographie
+    Dénomination(s): Album photographique, Photographie Matériaux et techniques: Tirage au gélatino-bromure d’argent, Papier
+    cartonné Lieu(x) d''exécution / réalisation: Paris Dimensions - Oeuvre: Hauteur : 6.7 cm Largeur : 9.2 cm Thèmes / Sujets
+    / Lieux représentés : Exposition universelle de 1900 Mode d''acquisition: Don manuel Nom du donateur, testateur, vendeur'
   date_original: '1900'
   source_ref: File:Album photographique amateur de l'Exposition Universelle de 1900 Maroc, Paris Musées 20230901200835.jpg
   file_or_record: File:Album photographique amateur de l'Exposition Universelle de 1900 Maroc, Paris Musées 20230901200835.jpg
@@ -83,6 +82,15 @@ note: '一张 1900 年的纪实照片：1900 年巴黎世界博览会的业余�
   年世博会期间，业余摄影相册是常见的纪念品形式：游客在场馆间拍摄数十张照片，装册后带回或寄出。这批相册记录了世博会的观众视角——他们看什么、怎么拍。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Album photographique amateur de l'Exposition Universelle de 1900 Maroc, Paris Mu》，作者或署名为Anonyme，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Album photographique amateur de l'Exposition Universelle de 1900 Maroc, Paris Musées 20230 (Anonyme, c. 1900)
+  is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes.
+  Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
+  and collection details.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Album photographique amateur de l'Exposition Universelle de 1900 Maroc, Paris Mu (Anonyme,
+  1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Album photographique amateur de l'Expo](https://photo20c.chenhua.net/photos/1900s/auto-b9004b4c-606b8b21.jpg)
@@ -90,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张 1900 年的纪实照片：1900 年巴黎世界博览会的业余摄影相册中的一帧，主题为摩洛哥。记录署名匿名摄影师（Anonyme），法国巴黎博物馆藏，编号 20230901200835，银盐印相（gélatino-bromure d’argent）纸本，CC0 开放。
 
 源站著录交代了形制：业余摄影相册（Album photographique），拍摄于 1900 年，地点与世博会相关。世博会的业余摄影是大众旅游史的早期证据：普通游客用相机记录展品与建筑，这些影像与职业摄影师的作品共同构成了世博会的视觉档案。看这张照片先注意画面的构图与清晰度——业余拍摄的生涩感本身就是时代特征；再想摩洛哥馆或摩洛哥元素在世博会里的呈现。1900 年世博会期间，业余摄影相册是常见的纪念品形式：游客在场馆间拍摄数十张照片，装册后带回或寄出。这批相册记录了世博会的观众视角——他们看什么、怎么拍。
+
+## English
+
+Album photographique amateur de l'Exposition Universelle de 1900 Maroc, Paris Musées 20230 (Anonyme, c. 1900) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Album photographique amateur de l'Exposition Universelle de 1900 Maroc, Paris Mu (Anonyme, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

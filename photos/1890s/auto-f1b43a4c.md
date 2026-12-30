@@ -39,9 +39,9 @@ license_snapshot:
   fetched_at: '2026-11-08T22:11:29'
   raw_license: Public domain
   credit: Anders Zorn
-  description: 'French: Impressions de Londres Impressions of London title QS:P1476,fr:"Impressions de Londres"
-    label QS:Lfr,"Impressions de Londres" label QS:Len,"Impressions of London" | Impressions of London (1890), by
-    Anders Zorn | www.ttela.se | 1890 date QS:P571,+1890-00-00T00:00:00Z/9'
+  description: 'French: Impressions de Londres Impressions of London title QS:P1476,fr:"Impressions de Londres" label QS:Lfr,"Impressions
+    de Londres" label QS:Len,"Impressions of London" | Impressions of London (1890), by Anders Zorn | www.ttela.se | 1890
+    date QS:P571,+1890-00-00T00:00:00Z/9'
   date_original: '1890'
   source_ref: File:Impressions of London (1890), by Anders Zorn.jpg
   file_or_record: File:Impressions of London (1890), by Anders Zorn.jpg
@@ -82,6 +82,13 @@ note: '一组约 1890 年的影像：「Impressions of London」——伦敦印�
   看这组图像先分清「画」与「摄」：刀线与墨色是版画的笔触，摄影的灰阶不是——同一座伦敦，两种媒介各留了一份印象，照片与版画在世纪末本是并行的记录方式。 ——对佐恩而言，伦敦不是风景明信片，而是光与水的素材库；版画里的码头与河面，带着画家对工业城市的第一印象。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Impressions of London (1890), by Anders Zorn》，作者或署名为Anders Zorn，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Impressions of London (1890), by Anders Zorn (Anders Zorn, c. 1890) is a photographic print work from Europe,
+  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
+  picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Impressions of London (1890), by Anders Zorn (Anders Zorn, 1890) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Impressions of London (1890), by Ander](https://photo19c.chenhua.net/photos/1890s/auto-f1b43a4c-3b14e10a.jpg)
@@ -91,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 需要说明：记录将其归入纪实照片类，但佐恩的身份是画家与铜版画家，这批题名「伦敦印象」的作品更可能出自他的铜版画或相关印刷品，而非摄影底片——世纪末「印象」一词也常用于组画：一套作品以若干幅画面对同一座城市做印象式的记录。伦敦在世纪末是欧洲最大的城市之一，泰晤士河、码头、街头与雾都是版画题材的常客。
 
 看这组图像先分清「画」与「摄」：刀线与墨色是版画的笔触，摄影的灰阶不是——同一座伦敦，两种媒介各留了一份印象，照片与版画在世纪末本是并行的记录方式。 ——对佐恩而言，伦敦不是风景明信片，而是光与水的素材库；版画里的码头与河面，带着画家对工业城市的第一印象。
+
+## English
+
+Impressions of London (1890), by Anders Zorn (Anders Zorn, c. 1890) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Impressions of London (1890), by Anders Zorn (Anders Zorn, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

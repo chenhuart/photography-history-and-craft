@@ -39,9 +39,9 @@ license_snapshot:
   fetched_at: '2026-11-08T22:21:57'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Several people stroll by the Dance Hall on the Amusement Pier at Venice Beach, ca.1900-1920 | "Photograph
-    of several people strolling by the Dance Hall on the Amusement Pier at Venice Beach. 'Dance Hall / Venice' --
-    handwritten note on verso.; Streetscape." Los Angeles, California. | http://digitallibrary.usc.edu/cdm/ref/collection/p15799coll44/id/90936
+  description: Several people stroll by the Dance Hall on the Amusement Pier at Venice Beach, ca.1900-1920 | "Photograph of
+    several people strolling by the Dance Hall on the Amusement Pier at Venice Beach. 'Dance Hall / Venice' -- handwritten
+    note on verso.; Streetscape." Los Angeles, California. | http://digitallibrary.usc.edu/cdm/ref/collection/p15799coll44/id/90936
     | between circa 1900 and circa 1920 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1900-00-00T00:00:00Z/9,P1326,+1920-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1900'
   source_ref: File:Several people stroll by the Dance Hall on the Amusement Pier at Venice Beach, ca.1900-1920.jpg
@@ -86,6 +86,15 @@ note: '一张约 1900 至 1920 年的纪实照片：洛杉矶威尼斯海滩（V
   看这张照片先找舞厅招牌：背面手写的「Dance Hall / Venice」就是它的身份证据；再看码头与海的关系——娱乐码头的空间逻辑。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Several people stroll by the Dance Hall on the Amusement Pier at Venice Beach, c》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1900 and attributed to the attributed maker, Several people stroll by the Dance Hall on the Amusement
+  Pier at Venice Beach, ca.1900-192 uses photographic print to address selected themes imagery in the visual culture of Europe.
+  Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region
+  and period.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Several people stroll by the Dance Hall on the Amusement Pier at Venice Beach, c (the
+  attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 ![Several people stroll by the Dance Hal](https://photo20c.chenhua.net/photos/1900s/auto-fb56b9d4-91a5e0ea.jpg)
@@ -97,3 +106,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1900 至 1920 年的威尼斯海滩正经历从游乐场到工业港口的转变；这张照片经南加州大学数字图书馆保存，公有领域开放。注意：源站记录把地区字段标为「欧洲」，但画面内容明确是洛杉矶威尼斯海滩——这是元数据层面的错位，正文以画面内容为准。
 
 看这张照片先找舞厅招牌：背面手写的「Dance Hall / Venice」就是它的身份证据；再看码头与海的关系——娱乐码头的空间逻辑。
+
+## English
+
+Dated around 1900 and attributed to the attributed maker, Several people stroll by the Dance Hall on the Amusement Pier at Venice Beach, ca.1900-192 uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, Several people stroll by the Dance Hall on the Amusement Pier at Venice Beach, c (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

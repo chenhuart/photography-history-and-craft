@@ -40,11 +40,11 @@ license_snapshot:
   raw_license: Public domain
   credit: Unknown author Unknown author
   description: Four men and a woman eating on the deck of a boat, Changde, Hunan, China, ca.1900-1919 (IMP-YDS-RG008-358-0008-0039)
-    | Four men and a woman eating on the deck of a boat, Changde, Hunan, China, ca.1900-1919 "Chow time on a fairly
-    large junk. Note that the owner's wife, who has prepared the meal in the 'kitchen' below decks, does not eat
-    with the men!" Four men and one woman sit on the deck of a small boat eating from bowls with chopsticks.; Captions
-    for this set of lantern slides from the papers of Oliver and Jennie Logan, American Presbyterian missionaries
-    in Hunan, were provided by their daug
+    | Four men and a woman eating on the deck of a boat, Changde, Hunan, China, ca.1900-1919 "Chow time on a fairly large
+    junk. Note that the owner's wife, who has prepared the meal in the 'kitchen' below decks, does not eat with the men!"
+    Four men and one woman sit on the deck of a small boat eating from bowls with chopsticks.; Captions for this set of lantern
+    slides from the papers of Oliver and Jennie Logan, American Presbyterian missionaries in Hunan, were provided by their
+    daug
   date_original: '1900'
   source_ref: File:Four men and a woman eating on the deck of a boat, Changde, Hunan, China, ca.1900-1919 (IMP-YDS-RG008-358-0008-0039).jpg
   file_or_record: File:Four men and a woman eating on the deck of a boat, Changde, Hunan, China, ca.1900-1919 (IMP-YDS-RG008-358-0008-0039).jpg
@@ -76,8 +76,7 @@ image_repo: 20century
 image_original_sha256: 605a20ab125e90d86e21bbaadcc170e42629af817ef65afdfd5048e50ec1c245
 image_processing: long-edge-1600-q82
 note: '一张约 1900 至 1919 年的纪实照片：「Four men and a woman eating on the deck of a boat, Changde, Hunan, China」——中国湖南常德，四名男子与一名女子在船上用餐。记录出自
-  IMP-YDS 档案（编号 RG008-358-0008-0039），经维基共享资源开放，公有领域。源站著录写明：「在一艘相当大小的 junk（中式帆船）上的用餐时间。注意船主夫人——她在甲板下的「厨房」里准备好了饭——没有和
-  men 一起吃饭！」
+  IMP-YDS 档案（编号 RG008-358-0008-0039），经维基共享资源开放，公有领域。源站著录写明：「在一艘相当大小的 junk（中式帆船）上的用餐时间。注意船主夫人——她在甲板下的「厨房」里准备好了饭——没有和 men 一起吃饭！」
 
 
   世纪之交的湖南水运以帆船与渡船为主，船上用餐是行旅日常；照片的题名与附注保留了拍摄时的观察——包括对船上性别分工的记述，这是殖民时代影像的常见口吻，正文如实转述其著录内容。
@@ -86,6 +85,15 @@ note: '一张约 1900 至 1919 年的纪实照片：「Four men and a woman eati
   看这张照片先注意甲板上的饭桌与船的结构：船身、船篷与人的位置——一船人的饭，就在这么一块甲板上；照片记录的是行旅最普通的一餐。 船身、船篷与人的位置——一船人的饭，就在这么一块甲板上；照片记录的是行旅最普通的一餐，也是水路社会的一个日常切片。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Four men and a woman eating on the deck of a boat, Changde, Hunan, China, ca.190》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1900 by the attributed maker, Four men and a woman eating on the deck of a boat, Changde,
+  Hunan, China, ca.1900-1919 belongs to the visual tradition of China and is rendered in photographic print. It can be read
+  as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source
+  page for cataloguing and rights.'
+why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the China sequence, Four men and a woman eating on the deck of a boat, Changde, Hunan, China, ca.190 (the
+  attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 ![Four men and a woman eating on the dec](https://photo20c.chenhua.net/photos/1900s/auto-07caef34-605a20ab.jpg)
@@ -95,3 +103,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 世纪之交的湖南水运以帆船与渡船为主，船上用餐是行旅日常；照片的题名与附注保留了拍摄时的观察——包括对船上性别分工的记述，这是殖民时代影像的常见口吻，正文如实转述其著录内容。
 
 看这张照片先注意甲板上的饭桌与船的结构：船身、船篷与人的位置——一船人的饭，就在这么一块甲板上；照片记录的是行旅最普通的一餐。 船身、船篷与人的位置——一船人的饭，就在这么一块甲板上；照片记录的是行旅最普通的一餐，也是水路社会的一个日常切片。
+
+## English
+
+Created around 1900 by the attributed maker, Four men and a woman eating on the deck of a boat, Changde, Hunan, China, ca.1900-1919 belongs to the visual tradition of China and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the China sequence, Four men and a woman eating on the deck of a boat, Changde, Hunan, China, ca.190 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

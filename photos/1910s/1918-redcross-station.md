@@ -37,21 +37,21 @@ license_snapshot:
   fetched_at: '2026-11-08T21:26:40'
   raw_license: Public domain
   credit: National Photo Company Collection
-  description: 'Demonstration at the Red Cross Emergency Ambulance Station in Washington, D.C., during the influenza
-    pandemic of 1918 LCCN2016844533 | Title: Demonstration at the Red Cross Emergency Ambulance Station in Washington,
-    D.C., during the influenza pandemic of 1918 Abstract/medium: 1 negative : glass ; 4 x 5 in. or smaller | Library
-    of Congress Catalog: https://lccn.loc.gov/2016844533 Image download: https://cdn.loc.gov/service/pnp/npcc/18600/18661v.jpg
-    Original url: https://www.loc.gov/pictures/item/2016844533/ | 1918'
+  description: 'Demonstration at the Red Cross Emergency Ambulance Station in Washington, D.C., during the influenza pandemic
+    of 1918 LCCN2016844533 | Title: Demonstration at the Red Cross Emergency Ambulance Station in Washington, D.C., during
+    the influenza pandemic of 1918 Abstract/medium: 1 negative : glass ; 4 x 5 in. or smaller | Library of Congress Catalog:
+    https://lccn.loc.gov/2016844533 Image download: https://cdn.loc.gov/service/pnp/npcc/18600/18661v.jpg Original url: https://www.loc.gov/pictures/item/2016844533/
+    | 1918'
   date_original: '1918'
-  source_ref: File:Demonstration at the Red Cross Emergency Ambulance Station in Washington, D.C., during the influenza
+  source_ref: File:Demonstration at the Red Cross Emergency Ambulance Station in Washington, D.C., during the influenza pandemic
+    of 1918 LCCN2016844533.jpg
+  file_or_record: File:Demonstration at the Red Cross Emergency Ambulance Station in Washington, D.C., during the influenza
     pandemic of 1918 LCCN2016844533.jpg
-  file_or_record: File:Demonstration at the Red Cross Emergency Ambulance Station in Washington, D.C., during the
-    influenza pandemic of 1918 LCCN2016844533.jpg
 evidence:
   claim: 1918 年红十字会急救救护车站点救护演示，Commons 文件页著录
   basis: Wikimedia Commons 文件页著录（题名含机构、场景与年份）
-  catalog_id: File:Demonstration at the Red Cross Emergency Ambulance Station in Washington, D.C., during the influenza
-    pandemic of 1918 LCCN2016844533.jpg
+  catalog_id: File:Demonstration at the Red Cross Emergency Ambulance Station in Washington, D.C., during the influenza pandemic
+    of 1918 LCCN2016844533.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Demonstration_at_the_Red_Cross_Emergency_Ambulance_Station_in_Washington,_D.C.,_during_the_influenza_pandemic_of_1918_LCCN2016844533.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -79,8 +79,21 @@ note: 一张 1918 年拍摄的官方档案照片：华盛顿特区红十字会�
   年流感大流行期间，红十字会救护站不仅是救治场所，也是培训与演练的中心——救护动作、器材摆放、人员编组都要反复练习，以便在疫情暴发时迅速投入。国家照片公司是当时华盛顿主要的商业摄影机构，他们的玻璃底片后来成为国会图书馆摄影收藏的重要部分。看这张照片先注意队列的整齐与器材的摆放——那不是混乱的现场，而是有组织的演示；再看背景中的站点设施，那是救护车站在城市防疫体系中的位置。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的官方档案文献《红十字救护站的一次演示》，作者或署名为National Photo Company Collection，年代著录为1918。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1918 by National Photo Company Collection, 红十字救护站的一次演示 belongs to the visual tradition of
+  North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为北美序列补充一件官方档案样本，年代著录为1918，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, 红十字救护站的一次演示 (National Photo Company Collection, 1918) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![红十字救护站的一次演示](https://photo20c.chenhua.net/photos/1910s/1918-redcross-station-3fc4d08d.jpg)
 
 一张 1918 年拍摄的官方档案照片：华盛顿特区红十字会急救救护车站点内的一次救护演示，玻璃干版底片，尺寸 4×5 英寸或更小。作者为国家照片公司，来源为美国国会图书馆，编号 LCCN2016844533，经维基共享资源开放，公有领域。1918 年流感大流行期间，红十字会救护站不仅是救治场所，也是培训与演练的中心——救护动作、器材摆放、人员编组都要反复练习，以便在疫情暴发时迅速投入。国家照片公司是当时华盛顿主要的商业摄影机构，他们的玻璃底片后来成为国会图书馆摄影收藏的重要部分。看这张照片先注意队列的整齐与器材的摆放——那不是混乱的现场，而是有组织的演示；再看背景中的站点设施，那是救护车站在城市防疫体系中的位置。
+
+## English
+
+Created around 1918 by National Photo Company Collection, 红十字救护站的一次演示 belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the North America sequence, 红十字救护站的一次演示 (National Photo Company Collection, 1918) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

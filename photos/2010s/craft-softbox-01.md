@@ -69,6 +69,13 @@ note: '一张 2019 年 4 月 16 日拍摄的器材照片：影室闪光灯头装
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: ceb1396c67b2669e2162f3587f1ffb5416c733a4698d65df2fe599340c79e8f9
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《博维斯柔光箱影室灯》，作者或署名为Dmitry Makeev，年代著录为2019-04-16。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Softbox flash bowens.jpg (Dmitry Makeev, c. 2019) is a photographic print work from transregional contexts,
+  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
+  picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2019-04-16，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Softbox flash bowens.jpg (Dmitry Makeev, 2019) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -81,3 +88,9 @@ image_sha256: ceb1396c67b2669e2162f3587f1ffb5416c733a4698d65df2fe599340c79e8f9
 看这张器材照先看出光面形状：圆形出光面配圆形眼神光——光的面貌写在被摄者的眼睛里，附件决定眼神的形状。
 
 圆形柔光箱装在灯头上，箱体与灯头的连接结构清晰可辨——bowens 卡口的接法被直接记录，附件挂接的通用语法有了实物呈现。
+
+## English
+
+Softbox flash bowens.jpg (Dmitry Makeev, c. 2019) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Softbox flash bowens.jpg (Dmitry Makeev, 2019) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

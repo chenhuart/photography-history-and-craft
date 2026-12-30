@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T09:42:35'
   raw_license: Public domain
   credit: Item is held by John Oxley Library, State Library of Queensland.
-  description: StateLibQld 1 80359 Queensland wedding party, ca. 1920s | Queensland wedding party, ca. 1920s | Item
-    is held by John Oxley Library, State Library of Queensland. | between 1920 and 1930 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1920-00-00T00:00:00Z/9,P1326,+1930-00-00T00:00:00Z/9
+  description: StateLibQld 1 80359 Queensland wedding party, ca. 1920s | Queensland wedding party, ca. 1920s | Item is held
+    by John Oxley Library, State Library of Queensland. | between 1920 and 1930 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1920-00-00T00:00:00Z/9,P1326,+1930-00-00T00:00:00Z/9
   date_original: '1920'
   source_ref: File:StateLibQld 1 80359 Queensland wedding party, ca. 1920s.jpg
   file_or_record: File:StateLibQld 1 80359 Queensland wedding party, ca. 1920s.jpg
@@ -81,6 +81,14 @@ note: '一张约 1920 年代（1920–1930 年间）的昆士兰婚礼合影：�
   看这张照片先数人数与服饰——婚礼队伍的规模、着装与站位，是阶层与社群关系的切片；一张合影里能读出的信息，比新人的誓言更具体。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《StateLibQld 1 80359 Queensland wedding》，作者或署名为State Library of Queensland，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1920 and attributed to State Library of Queensland, StateLibQld 1 80359 Queensland wedding uses
+  photographic print to address selected themes imagery in the visual culture of Oceania. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为大洋洲序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Oceania sequence, StateLibQld 1 80359 Queensland wedding (State Library of Queensland, 1920) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![StateLibQld 1 80359 Queensland wedding](https://photo20c.chenhua.net/photos/1920s/auto-a998d9f7-09f28879.jpg)
@@ -92,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 二十年代昆士兰的婚礼摄影多由职业影室掌镜，队伍合影是常见形制：婚礼队伍的规模与结构，本身即是社区人际网络的可视化；公立图书馆的系统收藏使这类照片成为地方史研究的常规材料。
 
 看这张照片先数人数与服饰——婚礼队伍的规模、着装与站位，是阶层与社群关系的切片；一张合影里能读出的信息，比新人的誓言更具体。
+
+## English
+
+Dated around 1920 and attributed to State Library of Queensland, StateLibQld 1 80359 Queensland wedding uses photographic print to address selected themes imagery in the visual culture of Oceania. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Oceania sequence, StateLibQld 1 80359 Queensland wedding (State Library of Queensland, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

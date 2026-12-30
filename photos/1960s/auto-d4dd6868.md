@@ -38,8 +38,8 @@ license_snapshot:
   raw_license: Public domain
   credit: 'This image or video was catalogued by Lyndon B. Johnson Space Center of the United States National Aeronautics
     and Space Administration (NASA) under Photo ID: s65-19532 .'
-  description: The Gemini-4 Astronauts is shown being hoisted aboard the Aircraft Carrier USS Wasp. The flotation
-    collar is still attached to the spacecraft. DOWNRANGE RECOVERY AREA, ATLANTIC OCEAN B&W
+  description: The Gemini-4 Astronauts is shown being hoisted aboard the Aircraft Carrier USS Wasp. The flotation collar is
+    still attached to the spacecraft. DOWNRANGE RECOVERY AREA, ATLANTIC OCEAN B&W
   date_original: Taken on 24 February 1965
   source_ref: File:RECOVERY - GEMINI-TITAN (GT)-4 - ATLANTIC (s65-19532).jpg
   file_or_record: File:RECOVERY - GEMINI-TITAN (GT)-4 - ATLANTIC (s65-19532).jpg
@@ -70,8 +70,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 04fc2a38e67a85e5ac1ec814daa51acd59a23d9b6009257d217adca4f2e07f33
 image_processing: long-edge-1600-q82
-note: '一张 1965 年 6 月 7 日的航天影像：双子星 4 号宇航员被吊上美国航空母舰 USS Wasp 甲板——回收时漂浮项圈（flotation collar）仍连接在飞船上，地点为大西洋回收区，黑白影像。影像编号
-  S65-19532，记录署名 NASA 约翰逊航天中心，经维基共享资源开放，公有领域。
+note: '一张 1965 年 6 月 7 日的航天影像：双子星 4 号宇航员被吊上美国航空母舰 USS Wasp 甲板——回收时漂浮项圈（flotation collar）仍连接在飞船上，地点为大西洋回收区，黑白影像。影像编号 S65-19532，记录署名
+  NASA 约翰逊航天中心，经维基共享资源开放，公有领域。
 
 
   双子星 4 号于 1965 年 6 月 7 日在大西洋溅落，回收船队把飞船吊上航母 USS Wasp 甲板；漂浮项圈充水后使座舱浮于水面，回收作业随即展开。这张照片是任务收官的影像：四天飞行结束，宇航员被吊回舰上。
@@ -80,6 +80,14 @@ note: '一张 1965 年 6 月 7 日的航天影像：双子星 4 号宇航员被�
   看这张影像先看吊索与项圈：座舱被吊起的位置、漂浮项圈的形态——一次溅落回收的收官动作，就拍在这一吊；项圈仍连接在飞船上，说明回收作业正在完成，黑白影像是任务的收官记录，四天飞行在甲板上结束，回收舰是 Wasp 号，一艘航母就是回收的海上基地。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《RECOVERY - GEMINI-TITAN (GT)-4 - ATLANTIC (s65-19532)》，作者或署名为NASA，年代著录为1965-06-07。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'RECOVERY - GEMINI-TITAN (GT)-4 - ATLANTIC (s65-19532) by NASA (c. 1965) is a photographic print work in the
+  regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the
+  main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1965-06-07，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, RECOVERY - GEMINI-TITAN (GT)-4 - ATLANTIC (s65-19532) (NASA, 1965) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![RECOVERY - GEMINI-TITAN (GT)-4 - ATLANTIC (s65-19532)](https://photo20c.chenhua.net/photos/1960s/auto-d4dd6868-04fc2a38.jpg)
@@ -89,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 双子星 4 号于 1965 年 6 月 7 日在大西洋溅落，回收船队把飞船吊上航母 USS Wasp 甲板；漂浮项圈充水后使座舱浮于水面，回收作业随即展开。这张照片是任务收官的影像：四天飞行结束，宇航员被吊回舰上。
 
 看这张影像先看吊索与项圈：座舱被吊起的位置、漂浮项圈的形态——一次溅落回收的收官动作，就拍在这一吊；项圈仍连接在飞船上，说明回收作业正在完成，黑白影像是任务的收官记录，四天飞行在甲板上结束，回收舰是 Wasp 号，一艘航母就是回收的海上基地。
+
+## English
+
+RECOVERY - GEMINI-TITAN (GT)-4 - ATLANTIC (s65-19532) by NASA (c. 1965) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, RECOVERY - GEMINI-TITAN (GT)-4 - ATLANTIC (s65-19532) (NASA, 1965) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

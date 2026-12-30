@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 78f5ff2ffcd4b704cffcedf4aedbcf83e5526e20bd71b5f6613cc218e4280aa5
 image_processing: long-edge-1600-q82
-note: '一张 1878–80 年间的蛋白印相照片：「Ali Musjid and Surroundings」——阿里清真寺及其周边。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号
-  2024.6.p，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
+note: '一张 1878–80 年间的蛋白印相照片：「Ali Musjid and Surroundings」——阿里清真寺及其周边。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号 2024.6.p，CC0
+  1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 
 
   这批照片多为 1878–80 年间英属印度军队在西北 frontier 的行军记录：阿里清真寺是开伯尔山口北段山顶的要塞，Burke 系列对它的记录不止一帧——「及周边」的题旨说明取景比单帧要塞照更宽：山径、村落、营地与要塞的关系被一并收进，等于为这一带画了一张图像的地形志。这类「全景式」取景是测绘影像的常规操作：一帧交代一域的格局。蛋白印相是当时照片复制的主流工艺，画面呈温润的银褐色调。Burke
@@ -75,6 +75,13 @@ note: '一张 1878–80 年间的蛋白印相照片：「Ali Musjid and Surround
   看这张照片先画关系图：要塞、营地与周边村落在画面里的方位——全景影像的看点是「整体格局」：单看要塞是一帧，合看周边才是地形；再看山径的走向，它串起所有点位。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Ali Musjid and Surroundings》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1878 by John Burke, Ali Musjid and Surroundings belongs to the visual tradition of transregional
+  contexts and is rendered in albumen print. It can be read as a selected themes image within regional visual tradition: begin
+  with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1878–80，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Ali Musjid and Surroundings (John Burke, 1878) serves as a albumen print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Ali Musjid and Surroundings](https://photo19c.chenhua.net/photos/1870s/cle-81239bdd-78f5ff2f.jpg)
@@ -84,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这批照片多为 1878–80 年间英属印度军队在西北 frontier 的行军记录：阿里清真寺是开伯尔山口北段山顶的要塞，Burke 系列对它的记录不止一帧——「及周边」的题旨说明取景比单帧要塞照更宽：山径、村落、营地与要塞的关系被一并收进，等于为这一带画了一张图像的地形志。这类「全景式」取景是测绘影像的常规操作：一帧交代一域的格局。蛋白印相是当时照片复制的主流工艺，画面呈温润的银褐色调。Burke 的署名说明这批照片多与随军摄影团队相关，具体拍摄者身份以馆藏著录为准。
 
 看这张照片先画关系图：要塞、营地与周边村落在画面里的方位——全景影像的看点是「整体格局」：单看要塞是一帧，合看周边才是地形；再看山径的走向，它串起所有点位。
+
+## English
+
+Created around 1878 by John Burke, Ali Musjid and Surroundings belongs to the visual tradition of transregional contexts and is rendered in albumen print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Ali Musjid and Surroundings (John Burke, 1878) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

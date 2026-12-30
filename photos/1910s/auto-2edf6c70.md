@@ -39,10 +39,9 @@ license_snapshot:
   fetched_at: '2026-11-09T10:14:37'
   raw_license: Public domain
   credit: Sven Gustaf Hellström
-  description: 058 glass plate photograph by Sven Gustaf Hellström | Elly Lohman i familjen Pettersons sommarträdgård
-    Villa Viking, Linnég. 141, Nya Bellevue, Malmö. Att bilden föreställer Elly Lohman framgår av ett brev till
-    Märta Bergvall av den 1 aug 1917. Elly var född 1898 och dog 1965. Fotografiet är en glasplåt i format 9 x 12
-    cm. | Håkan Skogsjö | 1917-05-28
+  description: 058 glass plate photograph by Sven Gustaf Hellström | Elly Lohman i familjen Pettersons sommarträdgård Villa
+    Viking, Linnég. 141, Nya Bellevue, Malmö. Att bilden föreställer Elly Lohman framgår av ett brev till Märta Bergvall av
+    den 1 aug 1917. Elly var född 1898 och dog 1965. Fotografiet är en glasplåt i format 9 x 12 cm. | Håkan Skogsjö | 1917-05-28
   date_original: '1917'
   source_ref: File:058 glass plate photograph by Sven Gustaf Hellström.jpg
   file_or_record: File:058 glass plate photograph by Sven Gustaf Hellström.jpg
@@ -77,8 +76,22 @@ note: 一张 1917 年 5 月 28 日拍摄的照片：玻璃干版底片，尺寸 
   1917 年 8 月 1 日玛尔塔·贝里瓦尔的一封信，埃莉生于 1898 年、卒于 1965 年。这类家庭照片多为玻璃干版拍摄，尺寸较小，多为家庭记录的非正式影像——与商业摄影不同，它记录的是家人与朋友在花园中的日常，背景往往是自家居所的植物与家具。这张照片因一封信而得知画面中的人物，是家庭影像通过书信与实物互证的常见路径。看这张照片先找花园中的植物与背景中的居所轮廓，再注意人物的姿态与间距——那是家庭合影的自然状态，也是二十世纪初北欧中产家庭休闲生活的记录。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《058 glass plate photograph by Sven Gustaf Hellström》，作者或署名为Sven Gustaf Hellström，年代著录为1917。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1917 and attributed to Sven Gustaf Hellström, 058 glass plate photograph by Sven Gustaf Hellström
+  uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part
+  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1917，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, 058 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström,
+  1917) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![058 glass plate photograph by Sven Gus](https://photo20c.chenhua.net/photos/1910s/auto-2edf6c70-ba0c9908.jpg)
 
 一张 1917 年 5 月 28 日拍摄的照片：玻璃干版底片，尺寸 9×12 厘米，作者为瑞典摄影家斯文·古斯塔夫·赫尔斯特罗姆。画面记录埃莉·洛曼在瑞典马尔默新贝莱维区林奈街 141 号「维京别墅」的佩特森家夏季花园中；画面人物的认定出自 1917 年 8 月 1 日玛尔塔·贝里瓦尔的一封信，埃莉生于 1898 年、卒于 1965 年。这类家庭照片多为玻璃干版拍摄，尺寸较小，多为家庭记录的非正式影像——与商业摄影不同，它记录的是家人与朋友在花园中的日常，背景往往是自家居所的植物与家具。这张照片因一封信而得知画面中的人物，是家庭影像通过书信与实物互证的常见路径。看这张照片先找花园中的植物与背景中的居所轮廓，再注意人物的姿态与间距——那是家庭合影的自然状态，也是二十世纪初北欧中产家庭休闲生活的记录。
+
+## English
+
+Dated around 1917 and attributed to Sven Gustaf Hellström, 058 glass plate photograph by Sven Gustaf Hellström uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, 058 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström, 1917) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

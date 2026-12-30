@@ -39,11 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T09:39:00'
   raw_license: Public domain
   credit: American Colony (Jerusalem). Photo Dept., photographer.
-  description: Jerusalem panorama early twentieth century2 | View of Jerusalem from southeast, showing city walls,
-    the Dome of the Rock, and al-Aqsa mosque. | This image is available from the United States Library of Congress
-    's Prints and Photographs division under the digital ID ppmsca.18901 . This tag does not indicate the copyright
-    status of the attached work. A normal copyright tag is still required. See Commons:Licensing . | between 1900
-    and 1940 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1900-00-00T00:00:00Z/9,P1326,+1940-00-00T00:00:00Z/9
+  description: Jerusalem panorama early twentieth century2 | View of Jerusalem from southeast, showing city walls, the Dome
+    of the Rock, and al-Aqsa mosque. | This image is available from the United States Library of Congress 's Prints and Photographs
+    division under the digital ID ppmsca.18901 . This tag does not indicate the copyright status of the attached work. A normal
+    copyright tag is still required. See Commons:Licensing . | between 1900 and 1940 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1900-00-00T00:00:00Z/9,P1326,+1940-00-00T00:00:00Z/9
   date_original: '1900'
   source_ref: File:Jerusalem panorama early twentieth century2.jpg
   file_or_record: File:Jerusalem panorama early twentieth century2.jpg
@@ -87,6 +86,14 @@ note: '一张二十世纪初摄于耶路撒冷的全景照片：从东南方向�
   看这张照片先按著录的方位找城墙与两座清真寺的相对位置，再数城墙内的建筑密度——一张全景图就是一座城市的剖面说明书。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Jerusalem panorama early twentieth century2》，作者或署名为American Colony，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1900 and attributed to American Colony, Jerusalem panorama early twentieth century2 uses photographic
+  print to address selected themes imagery in the visual culture of West Asia and North Africa. Read it as part of regional
+  visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the West Asia and North Africa sequence, Jerusalem panorama early twentieth century2 (American Colony, 1900)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Jerusalem panorama early twentieth cen](https://photo20c.chenhua.net/photos/1900s/auto-7fe175e2-4b605bd7.jpg)
@@ -98,3 +105,9 @@ American Colony 照相部在 1870 年代至 1930 年代系统拍摄了圣地的�
 这批照片当年多用于向欧美观众展示圣地风貌，底片后随国会图书馆收藏数字化。公有领域意味着可自由研究与引用。
 
 看这张照片先按著录的方位找城墙与两座清真寺的相对位置，再数城墙内的建筑密度——一张全景图就是一座城市的剖面说明书。
+
+## English
+
+Dated around 1900 and attributed to American Colony, Jerusalem panorama early twentieth century2 uses photographic print to address selected themes imagery in the visual culture of West Asia and North Africa. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the West Asia and North Africa sequence, Jerusalem panorama early twentieth century2 (American Colony, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

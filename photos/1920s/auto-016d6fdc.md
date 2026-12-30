@@ -37,11 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T11:31:30'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Drag Ball in Webster Hall--1920s | Webster Hall, located in Greenwich Village, hosted several Drag
-    Balls during the 1920s. The events were wildly successful and it was one of the few times when transvestites
-    were allowed to openly dress in drag. The events continued until the Great Depression. Webster Hall is currently
-    a dance club and concert venue but caters to a mostly heterosexual clientèle. | http://gvh.aphdigital.org/items/show/947
-    | 1920s date QS:P,+1920-00-00T00:00:00Z/8
+  description: Drag Ball in Webster Hall--1920s | Webster Hall, located in Greenwich Village, hosted several Drag Balls during
+    the 1920s. The events were wildly successful and it was one of the few times when transvestites were allowed to openly
+    dress in drag. The events continued until the Great Depression. Webster Hall is currently a dance club and concert venue
+    but caters to a mostly heterosexual clientèle. | http://gvh.aphdigital.org/items/show/947 | 1920s date QS:P,+1920-00-00T00:00:00Z/8
   date_original: '1920'
   source_ref: File:Drag Ball in Webster Hall--1920s.jpg
   file_or_record: File:Drag Ball in Webster Hall--1920s.jpg
@@ -72,8 +71,7 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: a60dbd9ea9a91b5329e58ae8cb557912a52d5c3ee3fc318aa06ff67193d099e0
 image_processing: long-edge-1600-q82
-note: '一张约 1920 年代的照片：纽约格林威治村 Webster Hall 的 Drag Ball 舞会场景。记录未署作者，经维基共享资源开放，公有领域；源站著录：Webster Hall 在 1920 年代多次举办
-  Drag Ball，活动大获成功，是当时少数允许变装者公开着装的场合，此类活动持续到经济大萧条为止。
+note: '一张约 1920 年代的照片：纽约格林威治村 Webster Hall 的 Drag Ball 舞会场景。记录未署作者，经维基共享资源开放，公有领域；源站著录：Webster Hall 在 1920 年代多次举办 Drag Ball，活动大获成功，是当时少数允许变装者公开着装的场合，此类活动持续到经济大萧条为止。
 
 
   爵士时代的纽约，地下与半地下文化在格林威治村繁荣；Drag Ball 是其中最具标志性的事件之一——变装舞会既是娱乐也是当时社会边缘群体少数的公开空间。Webster Hall 作为舞厅与音乐场所，记录了这一城市亚文化的黄金年代。
@@ -82,6 +80,14 @@ note: '一张约 1920 年代的照片：纽约格林威治村 Webster Hall 的 D
   来源为维基共享资源，公有领域。看这张照片先注意舞池中的服饰与灯光：1920 年代的变装舞会照片里，夸张的服饰与昏暗的舞厅灯光构成一种『非常规的正常』——照片记录的不是奇景，而是一群人在特定场合做自己的日常。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Drag Ball in Webster Hall--1920s》，作者或署名为作者不详（源站未著录），年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Drag Ball in Webster Hall--1920s by the attributed maker (c. 1920) is a photographic print work in the regional
+  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
+  is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Drag Ball in Webster Hall--1920s (the attributed maker, 1920) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Drag Ball in Webster Hall--1920s](https://photo20c.chenhua.net/photos/1920s/auto-016d6fdc-a60dbd9e.jpg)
@@ -91,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 爵士时代的纽约，地下与半地下文化在格林威治村繁荣；Drag Ball 是其中最具标志性的事件之一——变装舞会既是娱乐也是当时社会边缘群体少数的公开空间。Webster Hall 作为舞厅与音乐场所，记录了这一城市亚文化的黄金年代。
 
 来源为维基共享资源，公有领域。看这张照片先注意舞池中的服饰与灯光：1920 年代的变装舞会照片里，夸张的服饰与昏暗的舞厅灯光构成一种『非常规的正常』——照片记录的不是奇景，而是一群人在特定场合做自己的日常。
+
+## English
+
+Drag Ball in Webster Hall--1920s by the attributed maker (c. 1920) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Drag Ball in Webster Hall--1920s (the attributed maker, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

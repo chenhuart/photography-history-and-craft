@@ -37,8 +37,7 @@ license_snapshot:
   fetched_at: '2026-11-09T11:45:59'
   raw_license: Public domain
   credit: Albert Marquet
-  description: Flood in Paris circa 1910 | http://www.the-athenaeum.org/art/list.php?m=a&s=du&aid=1709 | circa 1910
-    date QS:P571,+1910-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Flood in Paris circa 1910 | http://www.the-athenaeum.org/art/list.php?m=a&s=du&aid=1709 | circa 1910 date QS:P571,+1910-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1910'
   source_ref: File:Flood in Paris Albert Marquet - circa 1910.jpg
   file_or_record: File:Flood in Paris Albert Marquet - circa 1910.jpg
@@ -71,12 +70,25 @@ image_original_sha256: 35efda54ef4bf07165ae3cfc94f185a919d9444e78124d4c907f47236
 image_processing: long-edge-1600-q82
 title_original: 'Flood in Paris Albert Marquet - circa '
 title_note: 去除题名尾随空格
-note: 一张约 1910 年的照片，记录巴黎的洪水场景，作者为阿尔贝·马尔凯。马尔凯是法国画家，野兽派与后印象派之间的重要人物，以巴黎街景与河流题材著称；这张照片属于他留下的影像记录之一，来源为维基共享资源，公有领域。1910
-  年 1 月，塞纳河洪水淹没了巴黎多处街区，是这座城市历史上最著名的水灾之一——洪水持续数周，圣母院与桥梁周边一度被水包围。马尔凯的记录把这场灾难收进影像，也让这张照片成为城市记忆的一部分。这场洪水从 1 月中下旬起持续数周，低洼街区被水浸泡，渡船成为临时的交通方式，巴黎人第一次以「水城」的身份被外部世界注视。看这张照片先找水面与建筑的边界——洪水淹没到哪一层、哪些街道被淹；再看画面上是否有人或船在水中活动，那是洪水中的日常应对，也是这场水灾被记录的方式。
+note: 一张约 1910 年的照片，记录巴黎的洪水场景，作者为阿尔贝·马尔凯。马尔凯是法国画家，野兽派与后印象派之间的重要人物，以巴黎街景与河流题材著称；这张照片属于他留下的影像记录之一，来源为维基共享资源，公有领域。1910 年 1 月，塞纳河洪水淹没了巴黎多处街区，是这座城市历史上最著名的水灾之一——洪水持续数周，圣母院与桥梁周边一度被水包围。马尔凯的记录把这场灾难收进影像，也让这张照片成为城市记忆的一部分。这场洪水从
+  1 月中下旬起持续数周，低洼街区被水浸泡，渡船成为临时的交通方式，巴黎人第一次以「水城」的身份被外部世界注视。看这张照片先找水面与建筑的边界——洪水淹没到哪一层、哪些街道被淹；再看画面上是否有人或船在水中活动，那是洪水中的日常应对，也是这场水灾被记录的方式。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Flood in Paris Albert Marquet - circa》，作者或署名为Albert Marquet，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Flood in Paris Albert Marquet - circa by Albert Marquet (c. 1910) is a photographic print work in the regional
+  visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed,
+  how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Flood in Paris Albert Marquet - circa (Albert Marquet, 1910) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Flood in Paris Albert Marquet - circa](https://photo20c.chenhua.net/photos/1910s/auto-1ba7e231-35efda54.jpg)
 
 一张约 1910 年的照片，记录巴黎的洪水场景，作者为阿尔贝·马尔凯。马尔凯是法国画家，野兽派与后印象派之间的重要人物，以巴黎街景与河流题材著称；这张照片属于他留下的影像记录之一，来源为维基共享资源，公有领域。1910 年 1 月，塞纳河洪水淹没了巴黎多处街区，是这座城市历史上最著名的水灾之一——洪水持续数周，圣母院与桥梁周边一度被水包围。马尔凯的记录把这场灾难收进影像，也让这张照片成为城市记忆的一部分。这场洪水从 1 月中下旬起持续数周，低洼街区被水浸泡，渡船成为临时的交通方式，巴黎人第一次以「水城」的身份被外部世界注视。看这张照片先找水面与建筑的边界——洪水淹没到哪一层、哪些街道被淹；再看画面上是否有人或船在水中活动，那是洪水中的日常应对，也是这场水灾被记录的方式。
+
+## English
+
+Flood in Paris Albert Marquet - circa by Albert Marquet (c. 1910) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, Flood in Paris Albert Marquet - circa (Albert Marquet, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

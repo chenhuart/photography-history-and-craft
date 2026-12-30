@@ -77,6 +77,13 @@ note: '一帧摄于 1863 至 1870 年间的山景照片：西姆拉，雅罗河�
   看这张照片先找河谷的走向：山脊的层叠如何形成纵深；再看林木覆盖的高度——喜马拉雅南坡的植被分界，是照片里最诚实的地理信息。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Shimla. The Yarrows and Neighboring Hills》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1863 and attributed to Samuel Bourne, Shimla. The Yarrows and Neighboring Hills uses photographic
+  print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition,
+  comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Shimla. The Yarrows and Neighboring Hills (Samuel Bourne, 1863) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Shimla. The Yarrows and Neighboring Hills](https://photo19c.chenhua.net/photos/1860s/cle-7b7b9afd-2db91968.jpg)
@@ -88,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代西姆拉的建设刚刚兴起，照片记录了山岳地形如何被殖民社会重新阅读为「疗养地」；伯恩的西姆拉系列是他喜马拉雅作品的重要组成。CC0 意味着这张照片可自由下载与再利用。
 
 看这张照片先找河谷的走向：山脊的层叠如何形成纵深；再看林木覆盖的高度——喜马拉雅南坡的植被分界，是照片里最诚实的地理信息。
+
+## English
+
+Dated around 1863 and attributed to Samuel Bourne, Shimla. The Yarrows and Neighboring Hills uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the South Asia sequence, Shimla. The Yarrows and Neighboring Hills (Samuel Bourne, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

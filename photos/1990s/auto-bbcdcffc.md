@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-16T19:57:55'
   raw_license: Public domain
   credit: Great Images in NASA Description
-  description: The Unity module inside the shuttle payload bay of Space Shuttle Endeavour.Endeavour is scheduled
-    to fly on mission STS-88, the first Space Shuttle flight for the assembly of the International Space Station,
-    on December 3, 1998. The primary payload on the mission is the Unity connecting module, which will be mated
-    to the Russian-built Zarya Control Module already in orbit at that time.
+  description: The Unity module inside the shuttle payload bay of Space Shuttle Endeavour.Endeavour is scheduled to fly on
+    mission STS-88, the first Space Shuttle flight for the assembly of the International Space Station, on December 3, 1998.
+    The primary payload on the mission is the Unity connecting module, which will be mated to the Russian-built Zarya Control
+    Module already in orbit at that time.
   date_original: '1998-11-19'
   source_ref: File:Unity Module in the Payload Bay for STS-88 - GPN-2000-000825.jpg
   file_or_record: File:Unity Module in the Payload Bay for STS-88 - GPN-2000-000825.jpg
@@ -81,6 +81,14 @@ note: '一帧 1998 年 12 月的航天影像：「统一号」连接舱在「奋
   补充：画面中舱段固定在货舱支架上，门与接口未被使用；帧编号 GPN-2000-000825，出自 NASA 档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Unity Module in the Payload Bay for STS-88 - GPN-2000-000825》，作者或署名为NASA，年代著录为1998-12。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Unity Module in the Payload Bay for STS-88 - GPN-2000-000825 by NASA (c. 1998) is a photographic print work
+  in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider
+  how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1998-12，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Unity Module in the Payload Bay for STS-88 - GPN-2000-000825 (NASA, 1998)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Unity Module in the Payload Bay for STS-88 - GPN-2000-000825](https://photo20c.chenhua.net/photos/1990s/auto-bbcdcffc-fa8a4e66.jpg)
@@ -91,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧影像先找货舱的门与支架：舱段被「抱着」上天——它的第一程，是当货物。
 补充：画面中舱段固定在货舱支架上，门与接口未被使用；帧编号 GPN-2000-000825，出自 NASA 档案影像。
+
+## English
+
+Unity Module in the Payload Bay for STS-88 - GPN-2000-000825 by NASA (c. 1998) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Unity Module in the Payload Bay for STS-88 - GPN-2000-000825 (NASA, 1998) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -37,10 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-08T22:14:23'
   raw_license: Public domain
   credit: Sloan (?)
-  description: 'Dust Bowl - Dallas, South Dakota 1936 | Buried machinery in barn lot in Dallas , South Dakota ,
-    United States during the Dust Bowl , an agricultural, ecological, and economic disaster in the Great Plains
-    region of North America in 1936 | United States Department of Agriculture; Image Number: 00di0971 (original
-    link now dead) | Taken on 13 May 1936'
+  description: 'Dust Bowl - Dallas, South Dakota 1936 | Buried machinery in barn lot in Dallas , South Dakota , United States
+    during the Dust Bowl , an agricultural, ecological, and economic disaster in the Great Plains region of North America
+    in 1936 | United States Department of Agriculture; Image Number: 00di0971 (original link now dead) | Taken on 13 May 1936'
   date_original: '1936'
   source_ref: File:Dust Bowl - Dallas, South Dakota 1936.jpg
   file_or_record: File:Dust Bowl - Dallas, South Dakota 1936.jpg
@@ -85,6 +84,13 @@ note: '一张 1936 年 5 月 13 日的纪实照片：南达科他州 Dallas 的�
   看这张照片先找机械被埋的深度——土堆的高度就是灾情的刻度；一张照片里的农场，是尘暴年代的废墟标本。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Dust Bowl - Dallas, South Dakota 1936》，作者或署名为Sloan，年代著录为1936。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1936 and attributed to Sloan, Dust Bowl - Dallas, South Dakota 1936 uses photographic print to
+  address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing
+  its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1936，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Dust Bowl - Dallas, South Dakota 1936 (Sloan, 1936) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Dust Bowl - Dallas, South Dakota 1936](https://photo20c.chenhua.net/photos/1930s/auto-2efbc131-17d06a65.jpg)
@@ -96,3 +102,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1936 年大尘暴波及大平原诸州，南达科他州是受灾州之一；这类照片记录了尘暴对农业基础设施的侵蚀，是生态史与经济史的双重档案。源站原始链接已失效，照片经由维基共享资源流通。
 
 看这张照片先找机械被埋的深度——土堆的高度就是灾情的刻度；一张照片里的农场，是尘暴年代的废墟标本。
+
+## English
+
+Dated around 1936 and attributed to Sloan, Dust Bowl - Dallas, South Dakota 1936 uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the North America sequence, Dust Bowl - Dallas, South Dakota 1936 (Sloan, 1936) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

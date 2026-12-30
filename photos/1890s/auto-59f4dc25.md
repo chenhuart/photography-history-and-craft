@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-08T22:11:30'
   raw_license: Public domain
   credit: w:Francis Frith (1822-1898)
-  description: King William Street 1890 | Photograph of w:King William Street, London by Francis Frith | Francis
-    Frith Collection/Pamlin Pictures | 1890
+  description: King William Street 1890 | Photograph of w:King William Street, London by Francis Frith | Francis Frith Collection/Pamlin
+    Pictures | 1890
   date_original: '1890'
   source_ref: File:King William Street 1890.jpg
   file_or_record: File:King William Street 1890.jpg
@@ -80,6 +80,13 @@ note: '一张 1890 年的照片：伦敦国王街（King William Street）。记
   看这张照片先找街道的透视与建筑立面：维多利亚时代的银行与商行为石造古典立面；再看马车与行人的密度——金融城的速度感全在人流里；最后找招牌与店招，那是商业伦敦的文字景观。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《King William Street 1890》，作者或署名为作者不详（源站未著录），年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1890 by the attributed maker, King William Street 1890 belongs to the visual tradition of
+  Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, King William Street 1890 (the attributed maker, 1890) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![King William Street 1890](https://photo19c.chenhua.net/photos/1890s/auto-59f4dc25-e3b7a6c1.jpg)
@@ -89,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 弗里思是维多利亚时代英国最重要的风景摄影家之一：从利物浦到埃及与圣地，他以「旅行摄影+出版」模式把英国与地中海的风景拍成照片卖给人——1850 年代起即建立规模化影室与经销网，其藏品在 20 世纪仍被大量授权，是「摄影商品化」的早期样板。国王街是伦敦金融城的街道，19 世纪末正值金融城扩张：银行、保险公司与蒸汽时代的办公楼沿街生长，马车与行人混行。此帧因此是伦敦金融城的世纪末切片。
 
 看这张照片先找街道的透视与建筑立面：维多利亚时代的银行与商行为石造古典立面；再看马车与行人的密度——金融城的速度感全在人流里；最后找招牌与店招，那是商业伦敦的文字景观。
+
+## English
+
+Created around 1890 by the attributed maker, King William Street 1890 belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, King William Street 1890 (the attributed maker, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

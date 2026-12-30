@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T09:26:48'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Primary school photo Schaan, 1930 | A classroom photograph of the Schaan primary school, taken around
-    1930. | https://www.eliechtensteinensia.li/viewer/image/000000453_98/120/#topDocAnchor | 1930
+  description: Primary school photo Schaan, 1930 | A classroom photograph of the Schaan primary school, taken around 1930.
+    | https://www.eliechtensteinensia.li/viewer/image/000000453_98/120/#topDocAnchor | 1930
   date_original: '1930'
   source_ref: File:Primary school photo Schaan, 1930.jpg
   file_or_record: File:Primary school photo Schaan, 1930.jpg
@@ -81,6 +81,14 @@ note: '一张约 1930 年的列支敦士登纪实照片：沙恩（Schaan）小�
   教室合影的拍摄者是校方或流动摄影师；1930 年代列支敦士登的学校规模小，一张合影即覆盖全校，照片因此具有村落人口档案的价值。看这张照片先数学生与排位——教室合影的秩序是班级结构的图谱；一张照片里的学校，是小国教育史的底层档案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Primary school photo Schaan, 1930》，作者或署名为作者不详（源站未著录），年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1930 by the attributed maker, Primary school photo Schaan, 1930 belongs to the visual tradition
+  of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1930，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Primary school photo Schaan, 1930 (the attributed maker, 1930) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Primary school photo Schaan, 1930](https://photo20c.chenhua.net/photos/1930s/auto-24ade1f1-cd82344b.jpg)
@@ -92,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 约 1930 年的列支敦士登是农业小国，沙恩是主要城镇之一；这类学校照片出自地方数字馆藏，是教育史与社区史的常规材料——教室里的集体照，记录的是一个村落的未来世代。
 
 教室合影的拍摄者是校方或流动摄影师；1930 年代列支敦士登的学校规模小，一张合影即覆盖全校，照片因此具有村落人口档案的价值。看这张照片先数学生与排位——教室合影的秩序是班级结构的图谱；一张照片里的学校，是小国教育史的底层档案。
+
+## English
+
+Created around 1930 by the attributed maker, Primary school photo Schaan, 1930 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Primary school photo Schaan, 1930 (the attributed maker, 1930) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

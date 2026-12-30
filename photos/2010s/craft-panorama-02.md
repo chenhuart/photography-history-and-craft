@@ -37,8 +37,7 @@ license_snapshot:
   fetched_at: '2026-12-11T13:53:22'
   raw_license: CC BY-SA 4.0
   credit: Own work
-  description: Coastline in the direction of Selfoss (East) from the top of the Dyrhólaey peninsula, Suðurland,
-    Iceland
+  description: Coastline in the direction of Selfoss (East) from the top of the Dyrhólaey peninsula, Suðurland, Iceland
   date_original: Taken on 17 August 2014, 18:07:50
   source_ref: File:Dyrhólaey, Suðurland, Islandia, 2014-08-17, DD 149-151 PAN.JPG
   file_or_record: File:Dyrhólaey, Suðurland, Islandia, 2014-08-17, DD 149-151 PAN.JPG
@@ -71,6 +70,14 @@ note: '一张 2014 年 8 月 17 日傍晚拍摄的全景照片：冰岛 Dyrhóla
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: b9cd5f67311720ceed1db1e30da81d4ddb9b9f63df24c7e78a04b3bc0e8bd4c2
+description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《冰岛 Dyrhólaey 全景》，作者或署名为Diego Delso，年代著录为Taken on 17 August 2014, 18:07:50。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 2014 and attributed to Diego Delso, Dyrhólaey, Suðurland, Islandia, 2014-08-17, DD 149-151 PAN.JPG
+  uses photographic print to address landscape imagery in the visual culture of Europe. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为Taken on 17 August 2014, 18:07:50，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Dyrhólaey, Suðurland, Islandia, 2014-08-17, DD 149-151 PAN.JPG (Diego Delso, 2014) serves
+  as a photographic print example of landscape imagery and a point of comparison with related works from the same region and
+  across regions.
 ---
 
 
@@ -83,3 +90,9 @@ image_sha256: b9cd5f67311720ceed1db1e30da81d4ddb9b9f63df24c7e78a04b3bc0e8bd4c2
 看这张全景先查地平线：拱门与海岸线是否连贯——接缝藏在重叠区里，接片的质量就在这一条线上；再看透视是否一致，透视对了，弧度才圆。
 
 海蚀拱门在横幅里占据画面一侧，海岸线以完整弧度延伸——单帧装不下的场面在接片里摊开，拱门与海岸的连贯性正是检验接缝质量的标尺。
+
+## English
+
+Dated around 2014 and attributed to Diego Delso, Dyrhólaey, Suðurland, Islandia, 2014-08-17, DD 149-151 PAN.JPG uses photographic print to address landscape imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, Dyrhólaey, Suðurland, Islandia, 2014-08-17, DD 149-151 PAN.JPG (Diego Delso, 2014) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

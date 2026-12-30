@@ -39,10 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T09:25:03'
   raw_license: Public domain
   credit: Stanley Kubrick
-  description: Stanley Kubrick - Steelworker with molten steel cph.3d02358 | Steel worker in mill as molten steel
-    spills from vat, in Chicago, Illinois | This image is available from the United States Library of Congress 's
-    Prints and Photographs division under the digital ID cph.3d02358 . This tag does not indicate the copyright
-    status of the attached work. A normal copyright tag is still required. See Commons:Licensing . | 1949
+  description: Stanley Kubrick - Steelworker with molten steel cph.3d02358 | Steel worker in mill as molten steel spills from
+    vat, in Chicago, Illinois | This image is available from the United States Library of Congress 's Prints and Photographs
+    division under the digital ID cph.3d02358 . This tag does not indicate the copyright status of the attached work. A normal
+    copyright tag is still required. See Commons:Licensing . | 1949
   date_original: '1949'
   source_ref: File:Stanley Kubrick - Steelworker with molten steel cph.3d02358.jpg
   file_or_record: File:Stanley Kubrick - Steelworker with molten steel cph.3d02358.jpg
@@ -82,6 +82,14 @@ note: '一张 1949 年的纪实照片：芝加哥钢厂里，钢水从炼钢炉�
   看这张照片先看钢水的流向与工人位置：炉口倾泻的钢流到哪里、人在多近处操作——工业的力量与人的位置，同在一帧——钢水的白光照亮了厂房，也照亮了劳动的日常——火与汗同框——钢水的白光就是战后的工业照明。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Stanley Kubrick - Steelworker with molten steel cph.3d02358》，作者或署名为Stanley Kubrick，年代著录为1949。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Stanley Kubrick - Steelworker with molten steel cph.3d02358 by Stanley Kubrick (c. 1949) is a photographic
+  print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme:
+  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1949，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Stanley Kubrick - Steelworker with molten steel cph.3d02358 (Stanley
+  Kubrick, 1949) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![Stanley Kubrick - Steelworker with mol](https://photo20c.chenhua.net/photos/1940s/auto-c8cb3702-10330c1a.jpg)
@@ -91,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1949 年的库布里克是《LOOK》杂志的年轻摄影记者，这张钢水照与相邻编号的作品属同一组芝加哥工业拍摄：钢水从炉中流出，是钢铁厂最壮观也最危险的瞬间，高温照亮整个厂房。库布里克的工业摄影系列记录了战后美国工业的力量与劳动强度——钢水的亮度就是时代的光。
 
 看这张照片先看钢水的流向与工人位置：炉口倾泻的钢流到哪里、人在多近处操作——工业的力量与人的位置，同在一帧——钢水的白光照亮了厂房，也照亮了劳动的日常——火与汗同框——钢水的白光就是战后的工业照明。
+
+## English
+
+Stanley Kubrick - Steelworker with molten steel cph.3d02358 by Stanley Kubrick (c. 1949) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Stanley Kubrick - Steelworker with molten steel cph.3d02358 (Stanley Kubrick, 1949) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

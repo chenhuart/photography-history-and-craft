@@ -70,6 +70,14 @@ note: '一张 2024 年 6 月 16 日凌晨 2 时 24 分拍摄的夜雾照片，�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: a0355dd3fdad6d92dd87af764dfc121aa4c40e841f49af4335f3defffa771fc3
+description_zh: 本页是一件收录于欧洲图像序列的摄影文献《夜雾》，作者或署名为Tero Karppinen from Finland，年代著录为Taken on 16 June 2024, 02:24。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2024 by Tero Karppinen from Finland, (Night Fog) - Flickr - Tero Karppinen.jpg belongs to
+  the visual tradition of Europe and is rendered in photography. It can be read as a selected themes image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件摄影样本，年代著录为Taken on 16 June 2024, 02:24，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, (Night Fog) - Flickr - Tero Karppinen.jpg (Tero Karppinen from Finland, 2024) serves
+  as a photography example of selected themes imagery and a point of comparison with related works from the same region and
+  across regions.
 ---
 
 
@@ -82,3 +90,9 @@ image_sha256: a0355dd3fdad6d92dd87af764dfc121aa4c40e841f49af4335f3defffa771fc3
 凌晨的夜雾里几乎没有光污染，正是影调分层最安静的考题现场——夜雾的雾比白昼更浓，层次更稀缺，这张照片正是「影调分层」的考题。
 
 看这张照片先找影调分层：雾把远景压成灰、近景压成暗——黑白摄影比的就是灰阶层次，颜色退场后影调独奏；凌晨的夜雾里几乎没有光污染，正是影调分层最安静的考题现场。
+
+## English
+
+Created around 2024 by Tero Karppinen from Finland, (Night Fog) - Flickr - Tero Karppinen.jpg belongs to the visual tradition of Europe and is rendered in photography. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, (Night Fog) - Flickr - Tero Karppinen.jpg (Tero Karppinen from Finland, 2024) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -39,10 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T12:29:26'
   raw_license: Public domain
   credit: Item is held by John Oxley Library, State Library of Queensland.
-  description: StateLibQld 2 132875 Studio portrait of a baby on a cushion, 1910-1920 | Studio portrait of a baby
-    on a cushion, 1910-1920 Studio portrait of a baby on a patterned cushion on a chair, 1910-1920. The infant wears
-    a bonnet, cardigan and dress with a lace hem. | Item is held by John Oxley Library, State Library of Queensland.
-    | between 1910 and 1920 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1910-00-00T00:00:00Z/9,P1326,+1920-00-00T00:00:00Z/9
+  description: StateLibQld 2 132875 Studio portrait of a baby on a cushion, 1910-1920 | Studio portrait of a baby on a cushion,
+    1910-1920 Studio portrait of a baby on a patterned cushion on a chair, 1910-1920. The infant wears a bonnet, cardigan
+    and dress with a lace hem. | Item is held by John Oxley Library, State Library of Queensland. | between 1910 and 1920
+    date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1910-00-00T00:00:00Z/9,P1326,+1920-00-00T00:00:00Z/9
   date_original: '1910'
   source_ref: File:StateLibQld 2 132875 Studio portrait of a baby on a cushion, 1910-1920.jpg
   file_or_record: File:StateLibQld 2 132875 Studio portrait of a baby on a cushion, 1910-1920.jpg
@@ -82,6 +82,16 @@ note: '一张约 1910 至 1920 年间的摄影棚肖像：椅子上的婴儿坐�
   来源为昆士兰州立图书馆藏照片档案，公有领域。看这张照片先注意靠垫的图案与裙摆的蕾丝：道具的繁复程度反映了摄影师的棚内配置，也反映了雇主家庭对这次拍摄的郑重——一张婴儿照，就是一次小型的家庭事件。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《StateLibQld 2 132875 Studio portrait of a baby on a cushion, 1910-1920》，作者或署名为State
+  Library of Queensland，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1910 and attributed to State Library of Queensland, StateLibQld 2 132875 Studio portrait of a
+  baby on a cushion, 1910-1920 uses photographic print to address selected themes imagery in the visual culture of transregional
+  contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
+  same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, StateLibQld 2 132875 Studio portrait of a baby on a cushion, 1910-1920
+  (State Library of Queensland, 1910) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![StateLibQld 2 132875 Studio portrait o](https://photo20c.chenhua.net/photos/1910s/auto-ae9f9dc4-4b50503b.jpg)
@@ -91,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 世纪之交的婴儿肖像是摄影棚的标准业务：软帽、蕾丝与靠垫是那个年代儿童摄影的通用道具语言——照片不追求个性，而是呈现一种被社会认可的『可爱』范式。这类地方图书馆收藏的棚拍肖像，记录了普通家庭的仪式感。
 
 来源为昆士兰州立图书馆藏照片档案，公有领域。看这张照片先注意靠垫的图案与裙摆的蕾丝：道具的繁复程度反映了摄影师的棚内配置，也反映了雇主家庭对这次拍摄的郑重——一张婴儿照，就是一次小型的家庭事件。
+
+## English
+
+Dated around 1910 and attributed to State Library of Queensland, StateLibQld 2 132875 Studio portrait of a baby on a cushion, 1910-1920 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, StateLibQld 2 132875 Studio portrait of a baby on a cushion, 1910-1920 (State Library of Queensland, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

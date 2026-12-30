@@ -37,9 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T11:43:42'
   raw_license: Public domain
   credit: Gösta Florman
-  description: Sven Hedin on 31 May 1889 | Swedish explorer. He crossed the Pamir and the Taklamakan Desert in Central
-    Asia, and later travelled in the Himalayan plateau, crossing Asia from west to east, 1893-97. | National Library
-    of Norway | between 1880 and 1890 date QS:P,+1850-00-00T00:00:00Z/7,P1319,+1880-00-00T00:00:00Z/9,P1326,+1890-00-00T00:00:00Z/9
+  description: Sven Hedin on 31 May 1889 | Swedish explorer. He crossed the Pamir and the Taklamakan Desert in Central Asia,
+    and later travelled in the Himalayan plateau, crossing Asia from west to east, 1893-97. | National Library of Norway |
+    between 1880 and 1890 date QS:P,+1850-00-00T00:00:00Z/7,P1319,+1880-00-00T00:00:00Z/9,P1326,+1890-00-00T00:00:00Z/9
   date_original: '1880'
   source_ref: File:Sven Hedin on 31 May 1889.jpg
   file_or_record: File:Sven Hedin on 31 May 1889.jpg
@@ -83,6 +83,13 @@ note: '一张 1889 年 5 月 31 日拍摄的摄影影像：瑞典探险家斯文
   看这张照片先看人物的衣着与装备——探险影像的细节都在装备与装束里；再想照片的语境：这不是影棚肖像，而是荒野中的工作记录。随队摄影是早期科学考察的标准配置，照片即考察日志的视觉部分。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中亚图像序列的纪实照片文献《Sven Hedin on 31 May 1889》，作者或署名为Gösta Florman，年代著录为1880。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1880 by Gösta Florman, Sven Hedin on 31 May 1889 belongs to the visual tradition of Central
+  Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为中亚序列补充一件纪实照片样本，年代著录为1880，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Central Asia sequence, Sven Hedin on 31 May 1889 (Gösta Florman, 1880) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Sven Hedin on 31 May 1889](https://photo19c.chenhua.net/photos/1880s/auto-6c2de181-50af9311.jpg)
@@ -94,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Florman 的署名提示这是一次随队记录。
 
 看这张照片先看人物的衣着与装备——探险影像的细节都在装备与装束里；再想照片的语境：这不是影棚肖像，而是荒野中的工作记录。随队摄影是早期科学考察的标准配置，照片即考察日志的视觉部分。
+
+## English
+
+Created around 1880 by Gösta Florman, Sven Hedin on 31 May 1889 belongs to the visual tradition of Central Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Central Asia sequence, Sven Hedin on 31 May 1889 (Gösta Florman, 1880) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

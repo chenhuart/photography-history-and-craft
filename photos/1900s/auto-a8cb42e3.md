@@ -38,8 +38,8 @@ license_snapshot:
   raw_license: Public domain
   credit: Unknown author Unknown author
   description: Rösslitram Seefeld 1900 | Das letzte Rösslitram in Zürich am 5. August 1900 vor dem Restaurant 'Friedensburg'
-    im Seefeld. | https://baz.e-pics.ethz.ch/catalog/BAZ/r/193568/viewmode=infoview/qsr=Rösslitram%20Seefeld | circa
-    1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
+    im Seefeld. | https://baz.e-pics.ethz.ch/catalog/BAZ/r/193568/viewmode=infoview/qsr=Rösslitram%20Seefeld | circa 1900
+    date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1900'
   source_ref: File:Rösslitram Seefeld 1900.jpg
   file_or_record: File:Rösslitram Seefeld 1900.jpg
@@ -70,14 +70,20 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: c51c16daa20ba7228fb4acc4ae611772e6045628745ff519bd8684f62802c95b
 image_processing: long-edge-1600-q82
-note: '一张 1900 年的纪实照片：苏黎世 Seefeld 湖区的最后一班马车有轨电车（Rösslitram），摄于 1900 年 8 月 5 日，地点在 Friedensburg 餐厅门前。记录署名作者不详，出自
-  ETH 苏黎世图书馆数字馆藏，经维基共享资源开放，公有领域。
+note: '一张 1900 年的纪实照片：苏黎世 Seefeld 湖区的最后一班马车有轨电车（Rösslitram），摄于 1900 年 8 月 5 日，地点在 Friedensburg 餐厅门前。记录署名作者不详，出自 ETH 苏黎世图书馆数字馆藏，经维基共享资源开放，公有领域。
 
 
   源站著录点明了历史时刻：「苏黎世最后一班 Rösslitram」——马车轨道车向电力交通交接的瞬间被照片定格。Rösslitram 是马车在轨道上运行的早期公共交通形式，世纪之交正被电气有轨电车取代。看这张照片先找马与轨道的关系，再注意乘客与路人的位置——一种交通方式的谢幕，就发生在这样的街头场景里。Rösslitram
   是 19 世纪后半叶欧洲城市交通改造的产物：马车驶上铁轨，运量与速度都超过公共马车。苏黎世的这条线路在世纪之交被电气化取代，这张照片记录的正是技术换代前夜的最后一班。技术换代前夜的照片往往带着告别的意味：马车仍在运行，但电气时代已在轨道尽头。看这类照片可以问一个问题：如果电车明天就来，今天的马车乘客在想什么——照片里的人不会回答，但姿态里有答案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Rösslitram Seefeld 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Rösslitram Seefeld 1900 by the attributed maker (c. 1900) is a photographic print work in the regional visual
+  tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is
+  framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Rösslitram Seefeld 1900 (the attributed maker, 1900) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Rösslitram Seefeld 1900](https://photo20c.chenhua.net/photos/1900s/auto-a8cb42e3-c51c16da.jpg)
@@ -85,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张 1900 年的纪实照片：苏黎世 Seefeld 湖区的最后一班马车有轨电车（Rösslitram），摄于 1900 年 8 月 5 日，地点在 Friedensburg 餐厅门前。记录署名作者不详，出自 ETH 苏黎世图书馆数字馆藏，经维基共享资源开放，公有领域。
 
 源站著录点明了历史时刻：「苏黎世最后一班 Rösslitram」——马车轨道车向电力交通交接的瞬间被照片定格。Rösslitram 是马车在轨道上运行的早期公共交通形式，世纪之交正被电气有轨电车取代。看这张照片先找马与轨道的关系，再注意乘客与路人的位置——一种交通方式的谢幕，就发生在这样的街头场景里。Rösslitram 是 19 世纪后半叶欧洲城市交通改造的产物：马车驶上铁轨，运量与速度都超过公共马车。苏黎世的这条线路在世纪之交被电气化取代，这张照片记录的正是技术换代前夜的最后一班。技术换代前夜的照片往往带着告别的意味：马车仍在运行，但电气时代已在轨道尽头。看这类照片可以问一个问题：如果电车明天就来，今天的马车乘客在想什么——照片里的人不会回答，但姿态里有答案。
+
+## English
+
+Rösslitram Seefeld 1900 by the attributed maker (c. 1900) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Rösslitram Seefeld 1900 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

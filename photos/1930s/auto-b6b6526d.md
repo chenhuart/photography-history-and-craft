@@ -80,6 +80,16 @@ note: '一张 1935 年的美国纪实照片：Fort Point、施工中的金门大
   1935 年大桥施工进行中，Crissy Field 当时是一战时期的水上机场；国家公园管理局的摄影记录体系覆盖公园用地，这张照片因此是景观史与工程史的交叉档案，三地点同框是其特征。看这张照片先找三个地点的空间关系——堡垒、桥与机场的同框；一张照片里的旧金山港，是三层时间的叠加。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Fort Point, the Golden Gate bridge construction, and Crissy Field》，作者或署名为US National
+  Park Service，年代著录为1935。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1935 by US National Park Service, Fort Point, the Golden Gate bridge construction, and Crissy
+  Field belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected
+  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
+  cataloguing and rights.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1935，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Fort Point, the Golden Gate bridge construction, and Crissy Field (US National
+  Park Service, 1935) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![Fort Point, the Golden Gate bridge construction, and Crissy Field](https://photo20c.chenhua.net/photos/1930s/auto-b6b6526d-38fbbb24.jpg)
@@ -91,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1935 年大桥施工进行中；Crissy Field 当时是一战时期的水上机场，后来成为国家娱乐区；国家公园管理局的摄影记录体系覆盖公园 lands，这张照片因此是景观史与工程史的交叉档案。
 
 1935 年大桥施工进行中，Crissy Field 当时是一战时期的水上机场；国家公园管理局的摄影记录体系覆盖公园用地，这张照片因此是景观史与工程史的交叉档案，三地点同框是其特征。看这张照片先找三个地点的空间关系——堡垒、桥与机场的同框；一张照片里的旧金山港，是三层时间的叠加。
+
+## English
+
+Created around 1935 by US National Park Service, Fort Point, the Golden Gate bridge construction, and Crissy Field belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the North America sequence, Fort Point, the Golden Gate bridge construction, and Crissy Field (US National Park Service, 1935) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

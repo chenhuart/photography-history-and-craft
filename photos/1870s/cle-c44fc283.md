@@ -68,8 +68,7 @@ note: '一张 1870 年代（约 1870）的摄影影像，题名《Porcelain Pago
   2026.66），CC0 1.0 开放。
 
 
-  源站未提供画面著录，可确认的信息来自题名与作者：查尔德是长期居住在华的西人摄影师，以中国建筑、风景与社会影像著称，作品以影调扎实、记录性强见长，编号 No. 197 提示这批照片属于一个系统编目的系列。「Porcelain
-  Pagoda」通常指南京大报恩寺琉璃塔——以琉璃构件著称、在晚世图像里反复出现的塔。
+  源站未提供画面著录，可确认的信息来自题名与作者：查尔德是长期居住在华的西人摄影师，以中国建筑、风景与社会影像著称，作品以影调扎实、记录性强见长，编号 No. 197 提示这批照片属于一个系统编目的系列。「Porcelain Pagoda」通常指南京大报恩寺琉璃塔——以琉璃构件著称、在晚世图像里反复出现的塔。
 
 
   1870 年代，中国古迹是外销与学术影像的重要题材，琉璃塔更是西方读者熟悉的中国符号。
@@ -81,6 +80,13 @@ note: '一张 1870 年代（约 1870）的摄影影像，题名《Porcelain Pago
   看这张照片先看塔的层叠结构与塔顶轮廓，再想编号与系列——查尔德的照片不是单张散片，而是一整套可检索的中国档案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Porcelain Pagoda (No. 197)》，作者或署名为Thomas Child，年代著录为1870s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Porcelain Pagoda (No. 197) (Thomas Child, c. 1870) is a photographic print work from transregional contexts,
+  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
+  picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1870s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Porcelain Pagoda (No. 197) (Thomas Child, 1870) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Porcelain Pagoda (No. 197)](https://photo19c.chenhua.net/photos/1870s/cle-c44fc283-6f9d1957.jpg)
@@ -94,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这张照片因此是「中国风景」进入全球流通的一环。
 
 看这张照片先看塔的层叠结构与塔顶轮廓，再想编号与系列——查尔德的照片不是单张散片，而是一整套可检索的中国档案。
+
+## English
+
+Porcelain Pagoda (No. 197) (Thomas Child, c. 1870) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Porcelain Pagoda (No. 197) (Thomas Child, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

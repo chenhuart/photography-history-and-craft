@@ -39,10 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-08T22:20:29'
   raw_license: Public domain
   credit: Photochrom Print Collection
-  description: 'Bernese Alps, from Pilatus, Bernese Oberland, Switzerland | Forms part of: Views of Switzerland
-    in the Photochrom print collection.; Print no. "9281".; Title from the Detroit Publishing Co., Catalogue J-foreign
-    section, Detroit, Mich. : Detroit Publishing Company, 1905. | Library of Congress Catalog: http://lccn.loc.gov/2001701117
-    | between 1890 and 1900 date QS:P571,+1500-00-00T00:00:00Z/6,P1319,+1890-00-00T00:00:00Z/9,P1326,+1900-00-00T00:00:00Z/9'
+  description: 'Bernese Alps, from Pilatus, Bernese Oberland, Switzerland | Forms part of: Views of Switzerland in the Photochrom
+    print collection.; Print no. "9281".; Title from the Detroit Publishing Co., Catalogue J-foreign section, Detroit, Mich.
+    : Detroit Publishing Company, 1905. | Library of Congress Catalog: http://lccn.loc.gov/2001701117 | between 1890 and 1900
+    date QS:P571,+1500-00-00T00:00:00Z/6,P1319,+1890-00-00T00:00:00Z/9,P1326,+1900-00-00T00:00:00Z/9'
   date_original: '1890'
   source_ref: File:Bernese Alps, from Pilatus, Bernese Oberland, Switzerland-LCCN2001701117.jpg
   file_or_record: File:Bernese Alps, from Pilatus, Bernese Oberland, Switzerland-LCCN2001701117.jpg
@@ -83,6 +83,15 @@ note: '一幅约 1890 至 1900 年间的 Photochrom 彩色印刷：「Bernese Al
   看这张印刷先注意山脊线与云的位置关系：彩色套印里，空气的远近靠蓝色调的深浅交代——这是 Photochrom 的看山方式，也是它区别于摄影灰阶的地方。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的彩色印刷文献《Bernese Alps, from Pilatus, Bernese Oberland, Switzerland》，作者或署名为Photochrom Print Collection，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1890 by Photochrom Print Collection, Bernese Alps, from Pilatus, Bernese Oberland, Switzerland
+  belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image
+  within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
+  and rights.'
+why_here_zh: 该条目为欧洲序列补充一件彩色印刷样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Bernese Alps, from Pilatus, Bernese Oberland, Switzerland (Photochrom Print Collection,
+  1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Bernese Alps, from Pilatus, Bernese Ob](https://photo19c.chenhua.net/photos/1890s/auto-f1f44e91-9ece3f53.jpg)
@@ -92,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 十九世纪以来，瑞士山地是欧洲旅行者的朝圣目的地，铁路与登山业把阿尔卑斯变成可抵达的风景；Photochrom 工艺则把这种风景转成彩色印刷品，批量进入家庭与相册——山还是那座山，已被转译成套印的色彩。皮拉图斯山俯瞰琉森湖，是瑞士中部最经典的观景点之一，山、湖与远山的层叠是这类风景版画的常取景式。
 
 看这张印刷先注意山脊线与云的位置关系：彩色套印里，空气的远近靠蓝色调的深浅交代——这是 Photochrom 的看山方式，也是它区别于摄影灰阶的地方。
+
+## English
+
+Created around 1890 by Photochrom Print Collection, Bernese Alps, from Pilatus, Bernese Oberland, Switzerland belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, Bernese Alps, from Pilatus, Bernese Oberland, Switzerland (Photochrom Print Collection, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

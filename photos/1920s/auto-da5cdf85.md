@@ -39,8 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-08T21:57:57'
   raw_license: Public domain
   credit: Associated Press
-  description: Crowds gathering outside New York Stock Exchange (4) | Crowd gathering on Wall Street in New York
-    after the Wall Street crash late October 1929. | https://www.pennlive.com/business/2019/10/stock-market-crash-of-1929-left-people-hysterical-with-fear.html
+  description: Crowds gathering outside New York Stock Exchange (4) | Crowd gathering on Wall Street in New York after the
+    Wall Street crash late October 1929. | https://www.pennlive.com/business/2019/10/stock-market-crash-of-1929-left-people-hysterical-with-fear.html
     | Taken in October 1929
   date_original: '1929'
   source_ref: File:Crowds gathering outside New York Stock Exchange (4).jpg
@@ -84,6 +84,15 @@ note: '一张 1929 年 10 月的新闻照片：纽约华尔街，人群在纽约
   看这张照片先看人群与交易所立面的距离——围观者站得越近，市场离生活就越近；这张照片记录的是那个秋天恐慌的延续态：暴跌之后，人群为何还不散。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Crowds gathering outside New York Stock Exchange》，作者或署名为Associated Press，年代著录为1929。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Crowds gathering outside New York Stock Exchange (Associated Press, c. 1929) is a photographic print work
+  from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the
+  organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1929，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Crowds gathering outside New York Stock Exchange (Associated Press, 1929) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Crowds gathering outside New York Stoc](https://photo20c.chenhua.net/photos/1920s/auto-da5cdf85-98885673.jpg)
@@ -95,3 +104,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1929 年 10 月下旬的暴跌把「股灾」写进日常语言；美联社系列照片记录了交易所门口持续数日的围观——人群既是当事人也是观众，摄影记者的在场使市场情绪第一次被大规模视觉化。
 
 看这张照片先看人群与交易所立面的距离——围观者站得越近，市场离生活就越近；这张照片记录的是那个秋天恐慌的延续态：暴跌之后，人群为何还不散。
+
+## English
+
+Crowds gathering outside New York Stock Exchange (Associated Press, c. 1929) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the North America sequence, Crowds gathering outside New York Stock Exchange (Associated Press, 1929) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

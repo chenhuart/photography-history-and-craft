@@ -68,6 +68,15 @@ note: '一组 1860 年代的立体照片视图卡照片：共九张，题材为�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 8e282bc6ea0c74e5ed4580098b5c0f7d2e639bc3cd995cb04ec18d0a11762be1
+description_zh: 本页是一件收录于北美图像序列的立体照片文献《1860 年代立体照片组卡》，作者或署名为Unknown author Unknown author，年代著录为1860s date QS:P571,+1860-00-00T00:00:00Z。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1860 by Unknown author Unknown author, -Group of 9 Stereograph Views of Carriages, Stagecoaches,
+  and Wagons- MET DP75416.jpg belongs to the visual tradition of North America and is rendered in photographic print. It can
+  be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check
+  the source page for cataloguing and rights.'
+why_here_zh: 该条目为北美序列补充一件立体照片样本，年代著录为1860s date QS:P571,+1860-00-00T00:00:00Z，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, -Group of 9 Stereograph Views of Carriages, Stagecoaches, and Wagons- MET DP7541
+  (Unknown author Unknown author, 1860) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![1860 年代立体照片组卡](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/-Group_of_9_Stereograph_Views_of_Carriages%2C_Stagecoaches%2C_and_Wagons-_MET_DP75416.jpg/1920px--Group_of_9_Stereograph_Views_of_Carriages%2C_Stagecoaches%2C_and_Wagons-_MET_DP75416.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
@@ -75,3 +84,9 @@ image_sha256: 8e282bc6ea0c74e5ed4580098b5c0f7d2e639bc3cd995cb04ec18d0a11762be1
 一组 1860 年代的立体照片视图卡照片：共九张，题材为马车、驿车与货运马车，藏于大都会艺术博物馆（编号 DP75416），记录署名作者不详，来源维基共享资源，CC0。立体照片是从左右两个略不同的角度拍摄的一对照片，贴在同一张卡纸上，经立体镜观看时两幅影像在大脑里融合成有深度的单幅影像——这是 1850–1900 年最流行的家庭娱乐，相当于那个年代的「3D 电影」；一对照片必须基线一致、曝光一致，融合才不晕眩，制作是有技术门槛的手艺。马车题材正是当时交通场景的日常切片：驿车、运货马车与私人马车各司其职，立体效果让街道的纵深与车厢结构格外突出，看车如看景。
 
 这组视图卡先想象使用场景：卡片插入立体镜、旋钮调焦，平面影像在眼前「立」起来——19 世纪的 3D 不靠眼镜，靠大脑。
+
+## English
+
+Created around 1860 by Unknown author Unknown author, -Group of 9 Stereograph Views of Carriages, Stagecoaches, and Wagons- MET DP75416.jpg belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the North America sequence, -Group of 9 Stereograph Views of Carriages, Stagecoaches, and Wagons- MET DP7541 (Unknown author Unknown author, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

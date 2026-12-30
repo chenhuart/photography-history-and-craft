@@ -74,6 +74,13 @@ note: '一张约 1852 年的照片，源站题名「Rocks at Livermead near Torq
   看这张照片先找岩石的轮廓与海面的光：一块被拍成「风景」的海岸——1852 年的照片里，地质与审美已经分不开，照片本身就是观看方式；海岬、岩石、天光，三样东西各占画面三分之一，构图干净得像教科书。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Rocks at Livermead near Torquay (England)》，作者或署名为John Dillwyn Llewelyn，年代著录为c. 1852。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Rocks at Livermead near Torquay (England) (John Dillwyn Llewelyn, c. 1852) is a photographic print work from
+  Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为c. 1852，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Rocks at Livermead near Torquay (England) (John Dillwyn Llewelyn, 1852) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Rocks at Livermead near Torquay (England)](https://photo19c.chenhua.net/photos/1850s/cle-0c59af24-dd5470b5.jpg)
@@ -83,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 利弗米德是德文郡海岸的岩石岬角，19 世纪中叶是避暑与徒步之地。Llewelyn 是英国科学界最早的摄影实践者之一，常在海边与乡间拍摄地质与风景；海岸岩石是早期摄影的经典题材：岩石的质感、海水的反光、天空的云，考验着曝光与印相的极限。照片为纪实照片类别，具体印相工艺源站未著录。
 
 看这张照片先找岩石的轮廓与海面的光：一块被拍成「风景」的海岸——1852 年的照片里，地质与审美已经分不开，照片本身就是观看方式；海岬、岩石、天光，三样东西各占画面三分之一，构图干净得像教科书。
+
+## English
+
+Rocks at Livermead near Torquay (England) (John Dillwyn Llewelyn, c. 1852) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Rocks at Livermead near Torquay (England) (John Dillwyn Llewelyn, 1852) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

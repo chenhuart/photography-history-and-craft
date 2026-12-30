@@ -69,6 +69,15 @@ note: '一张意大利摄影师路易吉·诺诺（Luigi Nono）的工作室研�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: e5c9e2221023b4d9fb93b2a0d9eca42f4fb0567cf7c6aa0c395c6bee9d808105
+description_zh: 本页是一件收录于欧洲图像序列的摄影文献《Luigi Nono 农女工作室肖像》，作者或署名为Luigi Nono，年代著录为between 1895 and 1897 date QS:P571,+1895。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Luigi nono, contadinella (studio per il funerale di un bambino), 1895-97.jpg (Luigi Nono, c. 1895) is a photography
+  work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the
+  organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为欧洲序列补充一件摄影样本，年代著录为between 1895 and 1897 date QS:P571,+1895，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Luigi nono, contadinella (studio per il funerale di un bambino), 1895-97.jpg (Luigi Nono,
+  1895) serves as a photography example of selected themes imagery and a point of comparison with related works from the same
+  region and across regions.
 ---
 
 
@@ -77,3 +86,9 @@ image_sha256: e5c9e2221023b4d9fb93b2a0d9eca42f4fb0567cf7c6aa0c395c6bee9d808105
 一张意大利摄影师路易吉·诺诺（Luigi Nono）的工作室研究肖像，1895 至 1897 年间拍摄：记录题为「年轻农女（为婴儿葬礼壁画所做的习作）」，来源维基共享资源，公有领域。画面中一位年轻农女端坐入镜——这张照片不是成品肖像，而是壁画《婴儿葬礼》的习作：画家先让模特在工作室里摆出姿态、光线与表情，画稿再据此完成；研究肖像是 19 世纪学院传统的一部分，摄影在世纪末开始参与绘画的准备工作——照片成了画家的「素材库」。座机相机、影棚布光与大画幅玻璃干版是当时工作室研究的配置：每一帧都是一次「为图像而拍摄」的实验，模特的手位、头的角度都是可调的参数。
 
 这张照片先看姿态与手的位置：习作关注的是构图单元而非个性；再看与成品的距离——摄影如何从记录工具变成创作流程的一环。
+
+## English
+
+Luigi nono, contadinella (studio per il funerale di un bambino), 1895-97.jpg (Luigi Nono, c. 1895) is a photography work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Luigi nono, contadinella (studio per il funerale di un bambino), 1895-97.jpg (Luigi Nono, 1895) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

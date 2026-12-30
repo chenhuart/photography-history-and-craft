@@ -39,10 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T11:30:06'
   raw_license: Public domain
   credit: 'Hewitt (Sergeant), No 5 Army Film & Photographic Unit Post-Work: User:W.wolny'
-  description: Graffiti inside the ruins of the German Reichstag building | On 3 July 1945, graffiti left by Soviet
-    soldiers covers the pillars inside the ruins of the German Reichstag building in Berlin. A British soldier is
-    standing among the ruins and looking at those pillars. | This photograph BU 8582 comes from the collections
-    of the Imperial War Museums . | Taken on 4 June 1945
+  description: Graffiti inside the ruins of the German Reichstag building | On 3 July 1945, graffiti left by Soviet soldiers
+    covers the pillars inside the ruins of the German Reichstag building in Berlin. A British soldier is standing among the
+    ruins and looking at those pillars. | This photograph BU 8582 comes from the collections of the Imperial War Museums .
+    | Taken on 4 June 1945
   date_original: '1945'
   source_ref: File:Graffiti inside the ruins of the German Reichstag building.jpg
   file_or_record: File:Graffiti inside the ruins of the German Reichstag building.jpg
@@ -84,6 +84,15 @@ note: '一张 1945 年的柏林纪实照片：德国国会大厦废墟内部，�
   看这张照片先看涂鸦与人物：柱上的字迹、英军士兵仰望的姿态——一个帝国的废墟里，两种语言的留言并存。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Graffiti inside the ruins of the German Reichstag building》，作者或署名为作者不详（源站未著录），年代著录为1945。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Graffiti inside the ruins of the German Reichstag building (the attributed maker, c. 1945) is a photographic
+  print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1945，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Graffiti inside the ruins of the German Reichstag building (the attributed maker, 1945)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Graffiti inside the ruins of the Germa](https://photo20c.chenhua.net/photos/1940s/auto-ccac2df7-3a30b70d.jpg)
@@ -93,3 +102,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 国会大厦在柏林战役中被苏军攻占，建筑内部成为战胜方的「打卡地」：苏联士兵在断柱上留言、签名，英国随军摄影队记录下了这个场景——一名英军士兵看着苏军涂鸦，画面里有胜利者的姿态，也有两种军队在同一废墟前的对视。
 
 看这张照片先看涂鸦与人物：柱上的字迹、英军士兵仰望的姿态——一个帝国的废墟里，两种语言的留言并存。
+
+## English
+
+Graffiti inside the ruins of the German Reichstag building (the attributed maker, c. 1945) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Graffiti inside the ruins of the German Reichstag building (the attributed maker, 1945) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

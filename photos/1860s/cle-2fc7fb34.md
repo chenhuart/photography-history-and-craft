@@ -73,6 +73,14 @@ note: '一张 1860 年 10 月的照片：《北京鞑靼城的街市与商铺》
   补充：画面为北京鞑靼城街市商铺，街道与商铺构成主体；观看时先找街道的走向，再看商铺的排布。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Streets and Shops in the Tartar city of Pekin》，作者或署名为Felice A. Beato，年代著录为October 1860。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1860 and attributed to Felice A. Beato, Streets and Shops in the Tartar city of Pekin uses photographic
+  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为October 1860，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Streets and Shops in the Tartar city of Pekin (Felice A. Beato, 1860)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Streets and Shops in the Tartar city of Pekin](https://photo19c.chenhua.net/photos/1860s/cle-2fc7fb34-7f4e7664.jpg)
@@ -83,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这张照片先找招牌、幌子与摊位的密度：街市照片读的是城市的经济肌理——1860 年的北京商铺如何在窄街两侧展开，比任何文字都直观。
 补充：画面为北京鞑靼城街市商铺，街道与商铺构成主体；观看时先找街道的走向，再看商铺的排布。
+
+## English
+
+Dated around 1860 and attributed to Felice A. Beato, Streets and Shops in the Tartar city of Pekin uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Streets and Shops in the Tartar city of Pekin (Felice A. Beato, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

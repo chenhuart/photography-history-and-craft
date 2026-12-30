@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 47e8d167f743a3f8b3f4ae169d6b68d0ae77cdd926fea925a99deb8ca74779f1
 image_processing: long-edge-1600-q82
-note: '一张 1845 年的照片：源站题名「Newhaven Fishwives, Jeanie Wilson and Annie Linton」——纽黑文的两位渔妇 Jeanie Wilson 与 Annie Linton。记录署名
-  David Octavius Hill（英国，1802–1870），现藏克利夫兰艺术博物馆（编号 1987.18），CC0 开放。
+note: '一张 1845 年的照片：源站题名「Newhaven Fishwives, Jeanie Wilson and Annie Linton」——纽黑文的两位渔妇 Jeanie Wilson 与 Annie Linton。记录署名 David
+  Octavius Hill（英国，1802–1870），现藏克利夫兰艺术博物馆（编号 1987.18），CC0 开放。
 
 
   Newhaven 是苏格兰费夫的渔港。Hill 与巴盖特不仅拍牧师，也拍渔民、船工与街头人物——这张两位渔妇的肖像是 19 世纪纪实摄影中「劳动女性」影像的代表之一：名字被记录在案，说明她们不是无名群众，而是被认真当作拍摄对象的个体。照片为纪实照片类别，此期
@@ -75,6 +75,14 @@ note: '一张 1845 年的照片：源站题名「Newhaven Fishwives, Jeanie Wils
   看这张照片先看两位渔妇的衣着与背景：粗布外衣、海风里的日常——与爱丁堡沙龙肖像并排看，同一位摄影师的镜头同时装着两种苏格兰，这正是一批好照片的宽度。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Newhaven Fishwives, Jeanie Wilson and Annie Linton》，作者或署名为David Octavius Hill，年代著录为1845。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Newhaven Fishwives, Jeanie Wilson and Annie Linton by David Octavius Hill (c. 1845) is a photographic print
+  work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider
+  how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1845，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Newhaven Fishwives, Jeanie Wilson and Annie Linton (David Octavius Hill,
+  1845) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Newhaven Fishwives, Jeanie Wilson and Annie Linton](https://photo19c.chenhua.net/photos/1840s/cle-f127afde-47e8d167.jpg)
@@ -84,3 +92,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Newhaven 是苏格兰费夫的渔港。Hill 与巴盖特不仅拍牧师，也拍渔民、船工与街头人物——这张两位渔妇的肖像是 19 世纪纪实摄影中「劳动女性」影像的代表之一：名字被记录在案，说明她们不是无名群众，而是被认真当作拍摄对象的个体。照片为纪实照片类别，此期 Hill 多用达盖尔式银版与早期火棉胶湿版工艺；曝光数十秒，两位渔妇能在风里保持这个姿态，本身已是劳动纪律之外的耐心。
 
 看这张照片先看两位渔妇的衣着与背景：粗布外衣、海风里的日常——与爱丁堡沙龙肖像并排看，同一位摄影师的镜头同时装着两种苏格兰，这正是一批好照片的宽度。
+
+## English
+
+Newhaven Fishwives, Jeanie Wilson and Annie Linton by David Octavius Hill (c. 1845) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Newhaven Fishwives, Jeanie Wilson and Annie Linton (David Octavius Hill, 1845) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

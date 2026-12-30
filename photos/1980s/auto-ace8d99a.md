@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-16T19:45:03'
   raw_license: Public domain
   credit: http://science.ksc.nasa.gov/mirrors/images/html/STS51L.htm ( direct link )
-  description: Mission Control in Houston during the launch of STS-51-L. Flight director Jay H. Greene (upper left),
-    CAPCOM 2 Frederick Gregory (lower left), and CAPCOM 1 Richard O. Covey.
+  description: Mission Control in Houston during the launch of STS-51-L. Flight director Jay H. Greene (upper left), CAPCOM
+    2 Frederick Gregory (lower left), and CAPCOM 1 Richard O. Covey.
   date_original: Taken on 28 January 1986
   source_ref: File:STS-51-L mcc 01.jpg
   file_or_record: File:STS-51-L mcc 01.jpg
@@ -69,8 +69,7 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 4b113d86338bfb3e96b79dd91ba6ce1a45675198e34119043c6f03df7da39a6e
 image_processing: long-edge-1600-q82
-note: '一帧 1986 年 1 月 28 日的航天影像：休斯敦任务控制室内 STS-51-L 发射期间的画面，源站著录点名了在场者：飞行总监杰伊·格林、CAPCOM 2 弗雷德里克·格雷戈里与 CAPCOM 1 理查德·科维。记录署名
-  NASA，公有领域。
+note: '一帧 1986 年 1 月 28 日的航天影像：休斯敦任务控制室内 STS-51-L 发射期间的画面，源站著录点名了在场者：飞行总监杰伊·格林、CAPCOM 2 弗雷德里克·格雷戈里与 CAPCOM 1 理查德·科维。记录署名 NASA，公有领域。
 
   任务控制室是航天任务的「第二驾驶舱」：飞行总监坐镇，CAPCOM（航天通话员）负责与轨道上的乘组语音往来。发射时刻的控制室既紧张又秩序井然——这帧影像拍下的正是这种秩序：屏幕、耳机、白板，灾难发生前几分钟，这里的一切如常运转。后来每次回顾
   STS-51-L，控制室影像都是「当时地面并不知道」的注脚。
@@ -80,6 +79,13 @@ note: '一帧 1986 年 1 月 28 日的航天影像：休斯敦任务控制室内
   补充：画面中控制室屏幕与耳机可见，人员面向同一方向；帧出自 NASA 档案，摄于发射期间。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《STS-51-L mcc 01》，作者或署名为NASA，年代著录为1986-01-28。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1986 by NASA, STS-51-L mcc 01 belongs to the visual tradition of transregional contexts and
+  is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with
+  composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1986-01-28，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, STS-51-L mcc 01 (NASA, 1986) serves as a photographic print example of
+  selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![STS-51-L mcc 01](https://photo20c.chenhua.net/photos/1980s/auto-ace8d99a-4b113d86.jpg)
@@ -90,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧影像先找格林的位置：所有人的座位朝向同一块屏幕，方向就是权力与责任的方向。
 补充：画面中控制室屏幕与耳机可见，人员面向同一方向；帧出自 NASA 档案，摄于发射期间。
+
+## English
+
+Created around 1986 by NASA, STS-51-L mcc 01 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, STS-51-L mcc 01 (NASA, 1986) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -37,10 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T07:34:32'
   raw_license: Public domain
   credit: Rochester Optical Co.
-  description: 'Camera Tripod by Rochester Optical Co | Wooden camera tripod with metal brackets and felt covered
-    platform by Rochester Optical Co. Title: Camera Tripod by Rochester Optical Co. | Missouri History Museum URL:
-    http://images.mohistory.org/image/08B0DCE9-44A0-DF70-45CF-CC8B2CC85108/original.jpg Gallery: http://collections.mohistory.org/resource/91244
-    | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902'
+  description: 'Camera Tripod by Rochester Optical Co | Wooden camera tripod with metal brackets and felt covered platform
+    by Rochester Optical Co. Title: Camera Tripod by Rochester Optical Co. | Missouri History Museum URL: http://images.mohistory.org/image/08B0DCE9-44A0-DF70-45CF-CC8B2CC85108/original.jpg
+    Gallery: http://collections.mohistory.org/resource/91244 | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902'
   date_original: '1900'
   source_ref: File:Camera Tripod by Rochester Optical Co.jpg
   file_or_record: File:Camera Tripod by Rochester Optical Co.jpg
@@ -83,6 +82,14 @@ note: '一张约 1900 年的照片：罗切斯特光学公司（Rochester Optica
   看这张照片先看木腿与金属件的结合方式，再想一件器物背后的整个工艺链条：罗切斯特的光学工业，正是从这类基础器材起步的。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Camera Tripod by Rochester Optical Co》，作者或署名为Rochester Optical Co，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Camera Tripod by Rochester Optical Co (Rochester Optical Co, c. 1900) is a photographic print work from transregional
+  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Camera Tripod by Rochester Optical Co (Rochester Optical Co, 1900) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Camera Tripod by Rochester Optical Co](https://photo20c.chenhua.net/photos/1900s/auto-7e56d6fd-8e9e82b3.jpg)
@@ -94,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 密苏里历史博物馆以收藏地方工业与生活史器物著称，这件三脚架作为摄影器材的实例入藏。公有领域意味着图像可自由引用。
 
 看这张照片先看木腿与金属件的结合方式，再想一件器物背后的整个工艺链条：罗切斯特的光学工业，正是从这类基础器材起步的。
+
+## English
+
+Camera Tripod by Rochester Optical Co (Rochester Optical Co, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Camera Tripod by Rochester Optical Co (Rochester Optical Co, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

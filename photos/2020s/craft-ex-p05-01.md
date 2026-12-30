@@ -41,8 +41,7 @@ license_snapshot:
     Here is a step by step guide to do astrophotography. Equipment needed: 1) a tripod (mandatory '
   date_original: Taken on 1 August 2022, 02:18:47
   source_ref: File:036 Milky Way during Perseids seen from Oeschinensee with water reflections Photo by Giles Laurent.jpg
-  file_or_record: File:036 Milky Way during Perseids seen from Oeschinensee with water reflections Photo by Giles
-    Laurent.jpg
+  file_or_record: File:036 Milky Way during Perseids seen from Oeschinensee with water reflections Photo by Giles Laurent.jpg
 evidence:
   claim: 2022 湖上的银河倒影
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
@@ -72,6 +71,15 @@ note: '一张 2022 年 8 月 1 日凌晨 2 时 18 分拍摄的照片：厄希嫩
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 1a487a84bcdbd62aeb7a47522133055a1113ee66d3e2438cf604d1ae66d4774b
+description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《湖上的银河倒影》，作者或署名为Giles Laurent，年代著录为Taken on 1 August 2022, 02:18:47。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2022 by Giles Laurent, 036 Milky Way during Perseids seen from Oeschinensee with water reflections
+  Photo by Giles belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected
+  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
+  cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为Taken on 1 August 2022, 02:18:47，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 036 Milky Way during Perseids seen from Oeschinensee with water reflections Phot (Giles
+  Laurent, 2022) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 
@@ -84,3 +92,9 @@ image_sha256: 1a487a84bcdbd62aeb7a47522133055a1113ee66d3e2438cf604d1ae66d4774b
 湖上的银河倒影多一层水面反射，曝光要兼顾星点与倒影——星点要够亮、倒影要够清晰，两者对曝光的要求常常冲突，这正是长曝构图的难点。
 
 看这张照片先找倒影：银河在水里的镜像是否完整——倒影是第二层曝光，拍好它比单拍星空难一倍。
+
+## English
+
+Created around 2022 by Giles Laurent, 036 Milky Way during Perseids seen from Oeschinensee with water reflections Photo by Giles belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, 036 Milky Way during Perseids seen from Oeschinensee with water reflections Phot (Giles Laurent, 2022) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

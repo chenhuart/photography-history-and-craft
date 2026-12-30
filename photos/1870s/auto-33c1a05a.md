@@ -39,10 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T10:03:03'
   raw_license: Public domain
   credit: Charles Reutlinger
-  description: Garnier-Pages, Louis-Antoine, Reutlinger, BNF Gallica | Louis-Antoine Garnier-Pagès (1803 - 1878),
-    french politician, member of the Provisional Government of 1848 as well as Mayor of Paris, and then a member
-    of the Government of National Defense (1870-1871) | Bibliothèque nationale de France | circa 1870 date QS:P,+1870-00-00T00:00:00Z/9,P1480,Q5727902
-    . 2017-01-20 for upload
+  description: Garnier-Pages, Louis-Antoine, Reutlinger, BNF Gallica | Louis-Antoine Garnier-Pagès (1803 - 1878), french politician,
+    member of the Provisional Government of 1848 as well as Mayor of Paris, and then a member of the Government of National
+    Defense (1870-1871) | Bibliothèque nationale de France | circa 1870 date QS:P,+1870-00-00T00:00:00Z/9,P1480,Q5727902 .
+    2017-01-20 for upload
   date_original: '1870'
   source_ref: File:Garnier-Pages, Louis-Antoine, Reutlinger, BNF Gallica.jpg
   file_or_record: File:Garnier-Pages, Louis-Antoine, Reutlinger, BNF Gallica.jpg
@@ -76,14 +76,21 @@ image_processing: long-edge-1600-q82
 note: '一张约 1870 年的肖像照片：法国政治家 Louis-Antoine Garnier-Pagès（1803–1878）。记录署名 Charles Reutlinger 工作室，现藏法国国家图书馆（Gallica），经维基共享资源开放，公有领域。
 
 
-  源站著录写明：Garnier-Pagès 是 1848 年临时政府成员、巴黎市长，后为国防政府成员（1870–1871）；照片约摄于 1870 年，由 Reutlinger 工作室拍摄，属法国国家图书馆影像库。1870
-  年正值法兰西第二帝国崩溃、法兰西第三共和国建立之际——这张肖像拍下的是一位老人的政治生涯顶点：临时政府、巴黎市长、国防政府，三段身份连成 1848 至 1871 年的法国政治史；这张照片拍下的正是他政治生涯的最后几年。Reutlinger
-  的肖像语法是那个年代的标准：正面、沉稳、布光均匀。
+  源站著录写明：Garnier-Pagès 是 1848 年临时政府成员、巴黎市长，后为国防政府成员（1870–1871）；照片约摄于 1870 年，由 Reutlinger 工作室拍摄，属法国国家图书馆影像库。1870 年正值法兰西第二帝国崩溃、法兰西第三共和国建立之际——这张肖像拍下的是一位老人的政治生涯顶点：临时政府、巴黎市长、国防政府，三段身份连成
+  1848 至 1871 年的法国政治史；这张照片拍下的正是他政治生涯的最后几年。Reutlinger 的肖像语法是那个年代的标准：正面、沉稳、布光均匀。
 
 
   看这张照片先看面部与姿态：1870 年的 Garnier-Pagès 已年近七旬，照片记录的是政治老人的面容；再看服装与背景——肖像的每个元素都是身份的声明。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Garnier-Pages, Louis-Antoine, Reutlinger, BNF Gallica》，作者或署名为Charles Reutlinger，年代著录为1870。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1870 and attributed to Charles Reutlinger, Garnier-Pages, Louis-Antoine, Reutlinger, BNF Gallica
+  uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part
+  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1870，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Garnier-Pages, Louis-Antoine, Reutlinger, BNF Gallica (Charles Reutlinger,
+  1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Garnier-Pages, Louis-Antoine, Reutling](https://photo19c.chenhua.net/photos/1870s/auto-33c1a05a-3ef6ce4b.jpg)
@@ -93,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录写明：Garnier-Pagès 是 1848 年临时政府成员、巴黎市长，后为国防政府成员（1870–1871）；照片约摄于 1870 年，由 Reutlinger 工作室拍摄，属法国国家图书馆影像库。1870 年正值法兰西第二帝国崩溃、法兰西第三共和国建立之际——这张肖像拍下的是一位老人的政治生涯顶点：临时政府、巴黎市长、国防政府，三段身份连成 1848 至 1871 年的法国政治史；这张照片拍下的正是他政治生涯的最后几年。Reutlinger 的肖像语法是那个年代的标准：正面、沉稳、布光均匀。
 
 看这张照片先看面部与姿态：1870 年的 Garnier-Pagès 已年近七旬，照片记录的是政治老人的面容；再看服装与背景——肖像的每个元素都是身份的声明。
+
+## English
+
+Dated around 1870 and attributed to Charles Reutlinger, Garnier-Pages, Louis-Antoine, Reutlinger, BNF Gallica uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Garnier-Pages, Louis-Antoine, Reutlinger, BNF Gallica (Charles Reutlinger, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

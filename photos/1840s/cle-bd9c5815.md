@@ -75,6 +75,13 @@ note: '一张 1844 年之前的照片：源站题名「Westminster Abbey」—�
   看这张照片先找西塔的轮廓与立面细节：一块版把千年建筑的重量压成平面——1844 年的照片是这座教堂最早的影像之一，此后它每被拍一次，就多一层时间的沉积。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Westminster Abbey》，作者或署名为Nicholas Henneman，年代著录为before 1844。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1844 by Nicholas Henneman, Westminster Abbey belongs to the visual tradition of Europe and
+  is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with
+  composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为before 1844，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Westminster Abbey (Nicholas Henneman, 1844) serves as a photographic print example of
+  selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Westminster Abbey](https://photo19c.chenhua.net/photos/1840s/cle-bd9c5815-2e294009.jpg)
@@ -84,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 威斯敏斯特教堂是英国君主加冕与安葬的场所，19 世纪中期它既是宗教中心也是国族的「名人祠」，历代诗人、科学家、政治家的纪念牌匾嵌在墙体里。摄影术诞生之初，这类哥特建筑是最受欢迎的拍摄对象之一：石造的体量与细部适合记录，也适合向大众销售。Henneman 是英国早期摄影师之一，这张影像属于把「国宝建筑」变成照片的第一批尝试，与同时期的风景照、肖像照共同构成摄影术最初十年的面貌。照片为纪实照片类别，具体印相工艺源站未著录。
 
 看这张照片先找西塔的轮廓与立面细节：一块版把千年建筑的重量压成平面——1844 年的照片是这座教堂最早的影像之一，此后它每被拍一次，就多一层时间的沉积。
+
+## English
+
+Created around 1844 by Nicholas Henneman, Westminster Abbey belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, Westminster Abbey (Nicholas Henneman, 1844) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

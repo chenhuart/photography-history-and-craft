@@ -39,22 +39,20 @@ license_snapshot:
   fetched_at: '2026-11-09T09:36:37'
   raw_license: Public domain
   credit: Australasian Antarctic Expedition
-  description: 'An incident in March soon after completion of the hut, Adelie Land Australasian Antarctic Expedition,
-    1911-1914 | An incident in March soon after completion of the hut, Hodgeman, the night watchman returning from
-    his rounds outside pushes his way into the veranda through the rapidly accumulating drift snow, Adelie Land
-    [Australasian Antarctic Expedition, 1911-1914] The identity of the person in the photograph is uncertain as
-    he has been identified as Mertz in one publication and Hodgeman in another publication.; Part of the John George
-    Hunter collection of photographs, 1911-1914.; Condition: g'
+  description: 'An incident in March soon after completion of the hut, Adelie Land Australasian Antarctic Expedition, 1911-1914
+    | An incident in March soon after completion of the hut, Hodgeman, the night watchman returning from his rounds outside
+    pushes his way into the veranda through the rapidly accumulating drift snow, Adelie Land [Australasian Antarctic Expedition,
+    1911-1914] The identity of the person in the photograph is uncertain as he has been identified as Mertz in one publication
+    and Hodgeman in another publication.; Part of the John George Hunter collection of photographs, 1911-1914.; Condition:
+    g'
   date_original: '1911'
-  source_ref: File:An incident in March soon after completion of the hut, Adelie Land Australasian Antarctic Expedition,
+  source_ref: File:An incident in March soon after completion of the hut, Adelie Land Australasian Antarctic Expedition, 1911-1914.jpg
+  file_or_record: File:An incident in March soon after completion of the hut, Adelie Land Australasian Antarctic Expedition,
     1911-1914.jpg
-  file_or_record: File:An incident in March soon after completion of the hut, Adelie Land Australasian Antarctic
-    Expedition, 1911-1914.jpg
 evidence:
   claim: 1911 《An incident in March soon after comple》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:An incident in March soon after completion of the hut, Adelie Land Australasian Antarctic Expedition,
-    1911-1914.jpg
+  catalog_id: File:An incident in March soon after completion of the hut, Adelie Land Australasian Antarctic Expedition, 1911-1914.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:An_incident_in_March_soon_after_completion_of_the_hut,_Adelie_Land_Australasian_Antarctic_Expedition,_1911-1914.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -87,6 +85,16 @@ note: '一张约 1912 年 3 月的照片：南极大陆阿德利地，奥 austra
   来源为维基共享资源，公有领域。看这张照片先找雪堆与门框的关系：积雪已高过回廊台阶，人须『push』而入——照片没有渲染危险，却让危险自己显形，这正是它的纪实力量；注意门缝里漏出的光，那是棚屋内部与外部暴风的分界线。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于极地图像序列的纪实照片文献《An incident in March soon after completion of the hut, Adelie Land Australasian 》，作者或署名为Australasian
+  Antarctic Expedition，年代著录为1911。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'An incident in March soon after completion of the hut, Adelie Land Australasian Antarctic  by Australasian
+  Antarctic Expedition (c. 1911) is a photographic print work in the regional visual tradition tradition of transregional
+  contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised,
+  and how the source record documents the object.'
+why_here_zh: 该条目为极地序列补充一件纪实照片样本，年代著录为1911，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, An incident in March soon after completion of the hut, Adelie Land Australasian  (Australasian
+  Antarctic Expedition, 1911) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![An incident in March soon after comple](https://photo20c.chenhua.net/photos/1910s/auto-9ba332e8-0538c9c4.jpg)
@@ -96,3 +104,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这次由 Douglas Mawson 领导的探险队 1912 年在阿德利地建立主棚屋，队员在极夜与暴风雪中维持气象与地磁观测；这张照片记录的正是棚屋建成后最初几周的一次日常：吹雪以肉眼可见的速度掩埋回廊，守夜人须用力推门而入。它是南极探险影像中少有的『工作记录』而非景观照——极地生活的第一主题不是征服，而是维持。
 
 来源为维基共享资源，公有领域。看这张照片先找雪堆与门框的关系：积雪已高过回廊台阶，人须『push』而入——照片没有渲染危险，却让危险自己显形，这正是它的纪实力量；注意门缝里漏出的光，那是棚屋内部与外部暴风的分界线。
+
+## English
+
+An incident in March soon after completion of the hut, Adelie Land Australasian Antarctic  by Australasian Antarctic Expedition (c. 1911) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, An incident in March soon after completion of the hut, Adelie Land Australasian  (Australasian Antarctic Expedition, 1911) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

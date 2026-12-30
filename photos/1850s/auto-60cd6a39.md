@@ -40,21 +40,18 @@ license_snapshot:
   raw_license: CC0
   credit: Rijksmuseum
   description: 'Gezicht op de achterzijde van de Taj Mahal in Agra Agra-Taj-Mahal back view (titel op object), RP-F-F02434
-    | Identificatie Titel(s): Gezicht op de achterzijde van de Taj Mahal in Agra. Agra-Taj-Mahal back view (titel
-    op object) Objecttype: foto Objectnummer: RP-F-F02434 Vervaardiging Vervaardiger: fotograaf: anoniem Datering:
-    1850 - 1900 Fysieke kenmerken: albuminedruk Materiaal: papier karton Techniek: albuminedruk Afmetingen: foto:
-    h 221 mm × b 284 mm, blad: h 237 mm × b 318 mm Onderwerp Wat: palace Waar: Taj Mahal Verwerving en rechten Verwerving:
-    overdracht van beheer 1994 Copyright: Publi'
+    | Identificatie Titel(s): Gezicht op de achterzijde van de Taj Mahal in Agra. Agra-Taj-Mahal back view (titel op object)
+    Objecttype: foto Objectnummer: RP-F-F02434 Vervaardiging Vervaardiger: fotograaf: anoniem Datering: 1850 - 1900 Fysieke
+    kenmerken: albuminedruk Materiaal: papier karton Techniek: albuminedruk Afmetingen: foto: h 221 mm × b 284 mm, blad: h
+    237 mm × b 318 mm Onderwerp Wat: palace Waar: Taj Mahal Verwerving en rechten Verwerving: overdracht van beheer 1994 Copyright:
+    Publi'
   date_original: '1850'
-  source_ref: File:Gezicht op de achterzijde van de Taj Mahal in Agra Agra-Taj-Mahal back view (titel op object),
-    RP-F-F02434.jpg
-  file_or_record: File:Gezicht op de achterzijde van de Taj Mahal in Agra Agra-Taj-Mahal back view (titel op object),
-    RP-F-F02434.jpg
+  source_ref: File:Gezicht op de achterzijde van de Taj Mahal in Agra Agra-Taj-Mahal back view (titel op object), RP-F-F02434.jpg
+  file_or_record: File:Gezicht op de achterzijde van de Taj Mahal in Agra Agra-Taj-Mahal back view (titel op object), RP-F-F02434.jpg
 evidence:
   claim: 1850 《Gezicht op de achterzijde van de Taj M》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Gezicht op de achterzijde van de Taj Mahal in Agra Agra-Taj-Mahal back view (titel op object),
-    RP-F-F02434.jpg
+  catalog_id: File:Gezicht op de achterzijde van de Taj Mahal in Agra Agra-Taj-Mahal back view (titel op object), RP-F-F02434.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Gezicht_op_de_achterzijde_van_de_Taj_Mahal_in_Agra_Agra-Taj-Mahal_back_view_(titel_op_object),_RP-F-F02434.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -78,8 +75,7 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: b3636f3cf49588e39924bf1d2e1b115a6294a4e9edf20098ccf77d036965ff08
 image_processing: long-edge-1600-q82
-note: '一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名「Gezicht op de achterzijde van de Taj Mahal in Agra」——泰姬陵的背面景观。作者不详，荷兰国家博物馆藏（编号
-  RP-F-F02434），经维基共享资源开放，CC0。源站著录注明载体为蛋白印相（albuminedruk），纸与卡纸装裱。
+note: '一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名「Gezicht op de achterzijde van de Taj Mahal in Agra」——泰姬陵的背面景观。作者不详，荷兰国家博物馆藏（编号 RP-F-F02434），经维基共享资源开放，CC0。源站著录注明载体为蛋白印相（albuminedruk），纸与卡纸装裱。
 
 
   19 世纪中后期，泰姬陵是欧洲游客与摄影师到印度的必看目标：从莫卧儿王朝的巅峰到衰亡，这座白色陵墓承载着对「东方」的想象，照片成为旅行纪念的主要形式。荷兰国家博物馆藏有大量 19 世纪南亚影像档案，这批照片即其中一组，多摄于英属印度时期，作者佚名——它们既是照片，也是殖民时代「观看印度」的一部分。
@@ -88,6 +84,15 @@ note: '一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名
   看这张照片先找陵墓背面与正面视角的区别：对称的立面、穹顶与尖塔的角度——泰姬陵被拍了上百年，每张都是一次重新定位；背面照少见，正因为游客多从正面与水中倒影取景。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Gezicht op de achterzijde van de Taj Mahal in Agra Agra-Taj-Mahal back view》，作者或署名为Rijksmuseum，年代著录为1850。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1850 by Rijksmuseum, Gezicht op de achterzijde van de Taj Mahal in Agra Agra-Taj-Mahal back
+  view belongs to the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected themes
+  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
+  and rights.'
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1850，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Gezicht op de achterzijde van de Taj Mahal in Agra Agra-Taj-Mahal back view (Rijksmuseum,
+  1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Gezicht op de achterzijde van de Taj M](https://photo19c.chenhua.net/photos/1850s/auto-60cd6a39-b3636f3c.jpg)
@@ -97,3 +102,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 19 世纪中后期，泰姬陵是欧洲游客与摄影师到印度的必看目标：从莫卧儿王朝的巅峰到衰亡，这座白色陵墓承载着对「东方」的想象，照片成为旅行纪念的主要形式。荷兰国家博物馆藏有大量 19 世纪南亚影像档案，这批照片即其中一组，多摄于英属印度时期，作者佚名——它们既是照片，也是殖民时代「观看印度」的一部分。
 
 看这张照片先找陵墓背面与正面视角的区别：对称的立面、穹顶与尖塔的角度——泰姬陵被拍了上百年，每张都是一次重新定位；背面照少见，正因为游客多从正面与水中倒影取景。
+
+## English
+
+Created around 1850 by Rijksmuseum, Gezicht op de achterzijde van de Taj Mahal in Agra Agra-Taj-Mahal back view belongs to the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the South Asia sequence, Gezicht op de achterzijde van de Taj Mahal in Agra Agra-Taj-Mahal back view (Rijksmuseum, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

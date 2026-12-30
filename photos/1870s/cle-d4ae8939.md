@@ -64,12 +64,10 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 18cc46d7759bf037a15ec5fad5556d9ea241f302197e9b34b1e7682b94d96548
 image_processing: long-edge-1600-q82
-note: '一张 1873 年的摄影影像，题名《Yuen Fu Rapids》（元府滩），作者为苏格兰摄影家约翰·汤姆逊（John Thomson，1837–1921）；来源为克利夫兰艺术博物馆（馆藏编号 2026.62），CC0
-  1.0 开放。
+note: '一张 1873 年的摄影影像，题名《Yuen Fu Rapids》（元府滩），作者为苏格兰摄影家约翰·汤姆逊（John Thomson，1837–1921）；来源为克利夫兰艺术博物馆（馆藏编号 2026.62），CC0 1.0 开放。
 
 
-  源站未提供画面著录，可确认的信息来自题名与作者背景：汤姆逊于 1868 至 1872 年间首次到访中国，此后又多次重访，足迹遍及沿海与沿江地区，以《中国十周年摄影》等图集留下大量记录；「元府」为其行程中地名音译， Rapids
-  指滩水急流之处。这类山川风景照是汤姆逊全集的组成部分，既为影像志，也为西方读者提供中国的地理印象。
+  源站未提供画面著录，可确认的信息来自题名与作者背景：汤姆逊于 1868 至 1872 年间首次到访中国，此后又多次重访，足迹遍及沿海与沿江地区，以《中国十周年摄影》等图集留下大量记录；「元府」为其行程中地名音译， Rapids 指滩水急流之处。这类山川风景照是汤姆逊全集的组成部分，既为影像志，也为西方读者提供中国的地理印象。
 
 
   1870 年代初，中国内地对西方摄影者仍属边缘领域，风景与民俗照片因此带有「地理发现」的意味。
@@ -78,6 +76,13 @@ note: '一张 1873 年的摄影影像，题名《Yuen Fu Rapids》（元府滩�
   看这张照片先看水流的形态与两岸地势，再看构图有没有人物或舟船——汤姆逊的风景照常以人为尺度，滩险与人的关系是看点。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Yuen Fu Rapids》，作者或署名为John Thomson，年代著录为1873。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1873 and attributed to John Thomson, Yuen Fu Rapids uses photographic print to address selected
+  themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
+  its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1873，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Yuen Fu Rapids (John Thomson, 1873) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Yuen Fu Rapids](https://photo19c.chenhua.net/photos/1870s/cle-d4ae8939-18cc46d7.jpg)
@@ -89,3 +94,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1870 年代初，中国内地对西方摄影者仍属边缘领域，风景与民俗照片因此带有「地理发现」的意味。
 
 看这张照片先看水流的形态与两岸地势，再看构图有没有人物或舟船——汤姆逊的风景照常以人为尺度，滩险与人的关系是看点。
+
+## English
+
+Dated around 1873 and attributed to John Thomson, Yuen Fu Rapids uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Yuen Fu Rapids (John Thomson, 1873) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

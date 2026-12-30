@@ -39,8 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T10:20:19'
   raw_license: Public domain
   credit: Ishikawa Kōyō
-  description: Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-2 | Burnt-out ruins seen from a tower in Hachiōji, Tokyo
-    | 早乙女勝元監修『決定版 東京空襲写真集 アメリカ軍の無差別爆撃による被害記録』、2015年、勉誠出版、 ISBN 978-4585270195 、p.427. | 1945-08-04
+  description: Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-2 | Burnt-out ruins seen from a tower in Hachiōji, Tokyo | 早乙女勝元監修『決定版
+    東京空襲写真集 アメリカ軍の無差別爆撃による被害記録』、2015年、勉誠出版、 ISBN 978-4585270195 、p.427. | 1945-08-04
   date_original: '1945'
   source_ref: File:Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-2.png
   file_or_record: File:Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-2.png
@@ -71,8 +71,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: e6e57405c7a39761cd456b4b3e546fcf56ca3c281d06afd1f2e3cb35e89d28e3
 image_processing: long-edge-1600-q82
-note: '一张 1945 年 8 月 4 日的东京空袭纪实照片：与同批另一帧同题——从八王子（Hachiōji）的塔楼俯瞰烧毁的废墟，取景角度略有不同。记录署名石川耕业（Ishikawa Kōyō），源站著录引早乙女胜元监修《決定版
-  東京空襲写真集：アメリカ軍の無差別爆撃による被害記録》（勉誠出版，2015 年，ISBN 978-4585270195，第 427 页），影像经维基共享资源开放，公有领域。
+note: '一张 1945 年 8 月 4 日的东京空袭纪实照片：与同批另一帧同题——从八王子（Hachiōji）的塔楼俯瞰烧毁的废墟，取景角度略有不同。记录署名石川耕业（Ishikawa Kōyō），源站著录引早乙女胜元监修《決定版 東京空襲写真集：アメリカ軍の無差別爆撃による被害記録》（勉誠出版，2015
+  年，ISBN 978-4585270195，第 427 页），影像经维基共享资源开放，公有领域。
 
 
   同一机位、同一天的两帧，说明拍摄者按记录规程对同一场景做了多角度存档——空袭灾情记录在盟军与日本本地都按「证据链」操作：不同角度、不同时间的照片并列，才能支撑损毁评估。这组照片今天被收入专门写真集，是战后日本整理空袭记忆的一部分：废墟被重新看见，是为了不再被省略。
@@ -81,6 +81,13 @@ note: '一张 1945 年 8 月 4 日的东京空袭纪实照片：与同批另一�
   看这张照片先对比视角：与前一帧相比，塔上的取景换了方向没有——两帧并看，烧毁区的立体范围才拼得出来。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-2》，作者或署名为Ishikawa Kōyō，年代著录为1945。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-2 by Ishikawa Kōyō (c. 1945) is a photographic print work in the
+  regional visual tradition tradition of East Asia. The image opens a selected themes theme: consider how the main subject
+  is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为东亚序列补充一件纪实照片样本，年代著录为1945，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the East Asia sequence, Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-2 (Ishikawa Kōyō, 1945) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Photo-TokyoAirRaids-1945-8-2-Hachiōji-](https://photo20c.chenhua.net/photos/1940s/auto-2a1bbb40-e6e57405.png)
@@ -90,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 同一机位、同一天的两帧，说明拍摄者按记录规程对同一场景做了多角度存档——空袭灾情记录在盟军与日本本地都按「证据链」操作：不同角度、不同时间的照片并列，才能支撑损毁评估。这组照片今天被收入专门写真集，是战后日本整理空袭记忆的一部分：废墟被重新看见，是为了不再被省略。
 
 看这张照片先对比视角：与前一帧相比，塔上的取景换了方向没有——两帧并看，烧毁区的立体范围才拼得出来。
+
+## English
+
+Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-2 by Ishikawa Kōyō (c. 1945) is a photographic print work in the regional visual tradition tradition of East Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the East Asia sequence, Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-2 (Ishikawa Kōyō, 1945) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

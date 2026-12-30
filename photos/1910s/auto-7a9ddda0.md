@@ -37,12 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-09T12:04:48'
   raw_license: Public domain
   credit: Walter Spencer-Stanhope Tyrwhitt (W.S.S Tyrwhitt R.B.A.) 1859-1932
-  description: 'Cairo, Jerusalem, and Damascus- (1912) (14596567447) | Identifier : cairojerusalemda01marg ( find
-    matches ) Title : Cairo, Jerusalem, and Damascus: Year : 1912 ( 1910s ) Authors : Margoliouth, David Samuel,
-    1858-1940. (from old catalog) Tyrwhitt, Walter Spencer-Stanhope, 1859-1932, (from old catalog) illus Subjects
-    : Publisher : New York, Dodd, Mead and company Contributing Library : The Library of Congress Digitizing Sponsor
-    : The Library of Congress View Book Page : Book Viewer About This Book : Catalog Entry View All Images : All
-    Images From Book Click here to view book online to see this i'
+  description: 'Cairo, Jerusalem, and Damascus- (1912) (14596567447) | Identifier : cairojerusalemda01marg ( find matches
+    ) Title : Cairo, Jerusalem, and Damascus: Year : 1912 ( 1910s ) Authors : Margoliouth, David Samuel, 1858-1940. (from
+    old catalog) Tyrwhitt, Walter Spencer-Stanhope, 1859-1932, (from old catalog) illus Subjects : Publisher : New York, Dodd,
+    Mead and company Contributing Library : The Library of Congress Digitizing Sponsor : The Library of Congress View Book
+    Page : Book Viewer About This Book : Catalog Entry View All Images : All Images From Book Click here to view book online
+    to see this i'
   date_original: '1912'
   source_ref: File:Cairo, Jerusalem, and Damascus- (1912) (14596567447).jpg
   file_or_record: File:Cairo, Jerusalem, and Damascus- (1912) (14596567447).jpg
@@ -83,6 +83,15 @@ note: '一张约 1912 年的照片：开罗、耶路撒冷与大马士革旅行�
   来源为 Internet Archive 图书扫描影像，公有领域。看这张照片先注意书名页与插图的版式关系：一页图像、一页文字，是那个年代旅行书的标配——图像负责满足猎奇，文字负责提供考据，两者共同构成西方对东方的想象框架；插图是摄影原片经制版转印的再生产物，观看时要记得这层中介。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Cairo, Jerusalem, and Damascus- (1912)》，作者或署名为Walter Spencer-Stanhope Tyrwhitt 1859-19，年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1912 and attributed to Walter Spencer-Stanhope Tyrwhitt 1859-1932, Cairo, Jerusalem, and Damascus-
+  (1912) uses photographic print to address selected themes imagery in the visual culture of West Asia and North Africa. Read
+  it as part of regional visual tradition, comparing its composition and surface with related works from the same region and
+  period.
+why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the West Asia and North Africa sequence, Cairo, Jerusalem, and Damascus- (1912) (Walter Spencer-Stanhope Tyrwhitt
+  1859-19, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![Cairo, Jerusalem, and Damascus- (1912)](https://photo20c.chenhua.net/photos/1910s/auto-7a9ddda0-e02a41e5.jpg)
@@ -92,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 世纪之交，尼罗河与黎凡特是欧美旅行者最热门的东方线路，旅行图籍以文字加照片的方式向大众市场输出这一地区的城市与古迹。这本书正是此类出版物的代表——东方学者提供考据文字，Tyrwhitt 的插图把旅行所见的城市景观带进西方书房的视野，图文分工共同构成大众读者认识『东方』的框架。
 
 来源为 Internet Archive 图书扫描影像，公有领域。看这张照片先注意书名页与插图的版式关系：一页图像、一页文字，是那个年代旅行书的标配——图像负责满足猎奇，文字负责提供考据，两者共同构成西方对东方的想象框架；插图是摄影原片经制版转印的再生产物，观看时要记得这层中介。
+
+## English
+
+Dated around 1912 and attributed to Walter Spencer-Stanhope Tyrwhitt 1859-1932, Cairo, Jerusalem, and Damascus- (1912) uses photographic print to address selected themes imagery in the visual culture of West Asia and North Africa. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the West Asia and North Africa sequence, Cairo, Jerusalem, and Damascus- (1912) (Walter Spencer-Stanhope Tyrwhitt 1859-19, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

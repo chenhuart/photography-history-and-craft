@@ -77,6 +77,14 @@ note: '一张 1900 年代的照片：题为《无题（穿灰色纱丽与头巾�
   看这张照片先找织物：纱丽的灰色调与头巾的覆盖范围；再看姿态与视线——肖像的正式感来自被摄者的端坐与面向。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Untitled (Portrait of a Woman in Gray Sari and Veil)》，作者或署名为作者不详（源站未著录），年代著录为1900s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1900 and attributed to the attributed maker, Untitled (Portrait of a Woman in Gray Sari and Veil)
+  uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part
+  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Untitled (Portrait of a Woman in Gray Sari and Veil) (the attributed
+  maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 ![Untitled (Portrait of a Woman in Gray Sari and Veil)](https://photo20c.chenhua.net/photos/1900s/cle-0ffe8eaf-c12139dc.jpg)
@@ -88,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1900 年代的南亚肖像摄影多由本地照相馆拍摄，服装与姿态往往带有家族与社群的正式性；这张照片经克利夫兰艺术博物馆以 CC0 开放，可自由使用。
 
 看这张照片先找织物：纱丽的灰色调与头巾的覆盖范围；再看姿态与视线——肖像的正式感来自被摄者的端坐与面向。
+
+## English
+
+Dated around 1900 and attributed to the attributed maker, Untitled (Portrait of a Woman in Gray Sari and Veil) uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Untitled (Portrait of a Woman in Gray Sari and Veil) (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

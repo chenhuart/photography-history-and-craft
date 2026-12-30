@@ -77,6 +77,13 @@ note: '一帧约 1860 年代欧洲的艺术摄影照片：那不勒斯博物馆�
   看这张照片先找雕塑的光影：肌肉的体积感如何靠侧光显形；再看拍摄角度与背景——博物馆照片的构图，本身就是对作品的阐释。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Farnese Hercules, Museum of Naples, Italy》，作者或署名为Giorgio Sommer，年代著录为c. 1860s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Farnese Hercules, Museum of Naples, Italy by Giorgio Sommer (c. 1860) is a photographic print work in the
+  regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is
+  framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为c. 1860s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Farnese Hercules, Museum of Naples, Italy (Giorgio Sommer, 1860) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Farnese Hercules, Museum of Naples, Italy](https://photo19c.chenhua.net/photos/1860s/cle-a04e11d2-c26019c8.jpg)
@@ -88,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代，博物馆摄影兴起：雕塑被当作人类共同的遗产来记录，照片让无法移动的文物获得全球可见性。索默尔的作品正是这一趋势的代表。CC0 许可下，这张照片可自由使用。
 
 看这张照片先找雕塑的光影：肌肉的体积感如何靠侧光显形；再看拍摄角度与背景——博物馆照片的构图，本身就是对作品的阐释。
+
+## English
+
+Farnese Hercules, Museum of Naples, Italy by Giorgio Sommer (c. 1860) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, Farnese Hercules, Museum of Naples, Italy (Giorgio Sommer, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

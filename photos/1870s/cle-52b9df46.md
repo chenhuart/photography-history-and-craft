@@ -74,6 +74,13 @@ note: '一张 1878–80 年间的蛋白印相照片：「罗伯茨将军与幕�
   看这张照片先找中心：罗伯茨的位置与周围幕僚的环形关系——军事群像的看点是秩序的构图；再看军衔标识与配饰，那是判断人物的唯一依据，不要替他们编名字。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《General Roberts and Staff》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: General Roberts and Staff (John Burke, c. 1878) is a albumen print work from transregional contexts, placed
+  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
+  and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1878–80，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, General Roberts and Staff (John Burke, 1878) serves as a albumen print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![General Roberts and Staff](https://photo19c.chenhua.net/photos/1870s/cle-52b9df46-358ae700.jpg)
@@ -83,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这批照片多为 1878–80 年间英属印度军队在西北 frontier 的行军记录：罗伯茨将军是第二次英阿战争期间英军的指挥官，「将军与幕僚」的合影属于标准的军事群像：将领居中、幕属列旁，军装、佩剑与马匹（若有）构成身份的符号系统。这类照片既是个人纪念，也是军队组织的图像记录——谁在谁的幕下，位置即名单。蛋白印相是当时照片复制的主流工艺：以蛋清与盐调感光纸分版接触印相，适合成批流通，画面呈温润的银褐色调。Burke 的署名说明这批照片多与随军摄影团队相关，具体拍摄者身份以馆藏著录为准。
 
 看这张照片先找中心：罗伯茨的位置与周围幕僚的环形关系——军事群像的看点是秩序的构图；再看军衔标识与配饰，那是判断人物的唯一依据，不要替他们编名字。
+
+## English
+
+General Roberts and Staff (John Burke, c. 1878) is a albumen print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, General Roberts and Staff (John Burke, 1878) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

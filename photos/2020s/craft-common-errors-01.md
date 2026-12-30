@@ -36,12 +36,11 @@ license_snapshot:
   fetched_at: '2026-12-10T21:55:10'
   raw_license: CC BY 2.0
   credit: Own work
-  description: A woman sits comfortably while adjusting the settings on her vintage camera, showcasing her passion
-    for photography in a stylish indoor environment.
+  description: A woman sits comfortably while adjusting the settings on her vintage camera, showcasing her passion for photography
+    in a stylish indoor environment.
   date_original: '2023-01-13 17:51:21'
   source_ref: File:Woman adjusting camera settings while seated in a cozy indoor space during a photography session.jpg
-  file_or_record: File:Woman adjusting camera settings while seated in a cozy indoor space during a photography
-    session.jpg
+  file_or_record: File:Woman adjusting camera settings while seated in a cozy indoor space during a photography session.jpg
 evidence:
   claim: 2023 室内调整相机设置
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
@@ -71,6 +70,15 @@ note: '一张 2023 年 1 月 13 日傍晚拍摄的照片：室内拍摄间隙坐
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 180be04cddb1e95c2acef4c72028a993543e3335f3f59b1088597bc4249d0439
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《室内调整相机设置》，作者或署名为Shixart1985，年代著录为2023-01-13 17:51:21。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Woman adjusting camera settings while seated in a cozy indoor space during a photography s (Shixart1985, c.
+  2023) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the
+  theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the
+  source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2023-01-13 17:51:21，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Woman adjusting camera settings while seated in a cozy indoor space during
+  a pho (Shixart1985, 2023) serves as a photographic print example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 
@@ -83,3 +91,9 @@ image_sha256: 180be04cddb1e95c2acef4c72028a993543e3335f3f59b1088597bc4249d0439
 室内调整参数的场景提醒我们：检查不是出发前的一次性仪式，拍摄间隙的随时复核同样重要——电池耗尽、卡满、白平衡漂移，都可能在半路发生。
 
 看这张照片先找「检查」的姿态：手在拨盘上、眼在屏幕上——检查不是仪式，是把每个设置过一遍脑子；回来才发现废片，是最贵的错误。
+
+## English
+
+Woman adjusting camera settings while seated in a cozy indoor space during a photography s (Shixart1985, c. 2023) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Woman adjusting camera settings while seated in a cozy indoor space during a pho (Shixart1985, 2023) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

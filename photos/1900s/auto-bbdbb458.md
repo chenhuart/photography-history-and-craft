@@ -38,13 +38,12 @@ classification: heuristic（按检索词与题名推断，可校正）
 license_snapshot:
   fetched_at: '2026-11-09T12:05:21'
   raw_license: Public domain
-  credit: 'Transferred from en.wikipedia to Commons. (Original text : Digital reproduction or scan of original photo.
-    Under US laws'
-  description: 'San Francisco in ruins from Lawrence Captive Airship, 1906 edit3 | San Francisco in ruins from Lawrence
-    Captive Airship, 1906 Temporary file, edit for FPC | Transferred from en.wikipedia to Commons. (Original text
-    : Digital reproduction or scan of original photo. Under US laws mechanical reproduction of a work does not create
-    an additional copyright to that of the original. Category:Mechanical reproductions of original works in need
-    of additional detail ) | Taken in 1906'
+  credit: 'Transferred from en.wikipedia to Commons. (Original text : Digital reproduction or scan of original photo. Under
+    US laws'
+  description: 'San Francisco in ruins from Lawrence Captive Airship, 1906 edit3 | San Francisco in ruins from Lawrence Captive
+    Airship, 1906 Temporary file, edit for FPC | Transferred from en.wikipedia to Commons. (Original text : Digital reproduction
+    or scan of original photo. Under US laws mechanical reproduction of a work does not create an additional copyright to
+    that of the original. Category:Mechanical reproductions of original works in need of additional detail ) | Taken in 1906'
   date_original: '1906'
   source_ref: File:San Francisco in ruins from Lawrence Captive Airship, 1906 edit3.jpg
   file_or_record: File:San Francisco in ruins from Lawrence Captive Airship, 1906 edit3.jpg
@@ -82,6 +81,15 @@ note: '一张 1906 年的纪实照片：从劳伦斯 captive airship（系留气
   1906 年是冒险的技术：摄影师乘气球升空，在废墟上方完成拍摄。这类影像与地面街景互为补充——只有俯瞰才能读出火灾过境的完整路径与街区尺度。俯瞰视角在灾难影像里是稀缺的：只有气球、风筝或高楼能提供。这张照片的烟迹与废墟分布因此具有情报价值——城市损毁的完整图景只有从空中才能读出。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《San Francisco in ruins from Lawrence Captive Airship, 1906 edit3》，作者或署名为作者不详（源站未著录），年代著录为1906。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1906 by the attributed maker, San Francisco in ruins from Lawrence Captive Airship, 1906 edit3
+  belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes
+  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
+  and rights.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1906，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, San Francisco in ruins from Lawrence Captive Airship, 1906 edit3 (the attributed
+  maker, 1906) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 ![San Francisco in ruins from Lawrence C](https://photo20c.chenhua.net/photos/1900s/auto-bbdbb458-8ebcd45a.jpg)
@@ -89,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张 1906 年的纪实照片：从劳伦斯 captive airship（系留气球）上俯瞰的废墟中的旧金山。记录署名作者不详，经维基共享资源开放，公有领域；图片为原始照片的数字复制或扫描。
 
 源站著录交代了视角：从 Lawrence Captive Airship 上拍摄——1906 年地震后，摄影师乘坐系留气球升空拍摄城市损毁全貌。这类航拍影像在 1906 年是新技术的应用：气球升空，废墟尽收眼底。看这张照片先注意画面的俯瞰视角与烟雾分布，再找街道网格的轮廓——只有从空中才能读出火灾过境的完整路径。系留气球航拍在 1906 年是冒险的技术：摄影师乘气球升空，在废墟上方完成拍摄。这类影像与地面街景互为补充——只有俯瞰才能读出火灾过境的完整路径与街区尺度。俯瞰视角在灾难影像里是稀缺的：只有气球、风筝或高楼能提供。这张照片的烟迹与废墟分布因此具有情报价值——城市损毁的完整图景只有从空中才能读出。
+
+## English
+
+Created around 1906 by the attributed maker, San Francisco in ruins from Lawrence Captive Airship, 1906 edit3 belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the North America sequence, San Francisco in ruins from Lawrence Captive Airship, 1906 edit3 (the attributed maker, 1906) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

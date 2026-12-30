@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: c392bdc98c175ee55a96a1bb8e4231503aef6e73cd58f7e955b639c2bf2dcca2
 image_processing: long-edge-1600-q82
-note: '一帧摄于 1863 至 1870 年间的印度城市照片：《拉合尔城。自 Huzeer Khan 住宅拍摄的又一处景观》（The City of Lahore. Another View Taken from Huzeer
-  Khan 的住宅）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.27，以 CC0 开放。
+note: '一帧摄于 1863 至 1870 年间的印度城市照片：《拉合尔城。自 Huzeer Khan 住宅拍摄的又一处景观》（The City of Lahore. Another View Taken from Huzeer Khan
+  的住宅）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.27，以 CC0 开放。
 
 
   源站未另附画面著录；从题名可知画面是从某处住宅高点拍摄的拉合尔城景：城市的屋顶、城墙或宗教建筑构成俯瞰景观；「Another View」提示同一地点有系列取景。拉合尔是旁遮普的历史名城，19 世纪中叶仍是锡克帝国与英国势力交接地。就年代推断，这张多为蛋白印相。
@@ -77,6 +77,15 @@ note: '一帧摄于 1863 至 1870 年间的印度城市照片：《拉合尔城�
   看这张照片先找城市的天际线：哪一座是清真寺的穹顶或尖塔、哪一段是城墙；再看拍摄点的高度——从住宅望出去的城市，视角本身就说明摄影师的处境。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《The City of Lahore. Another View Taken from Huzeer Khan's House》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: The City of Lahore. Another View Taken from Huzeer Khan's House (Samuel Bourne, c. 1863) is a photographic
+  print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, The City of Lahore. Another View Taken from Huzeer Khan's House (Samuel Bourne, 1863)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![The City of Lahore. Another View Taken from Huzeer Khan's House](https://photo19c.chenhua.net/photos/1860s/cle-ad2002b9-c392bdc9.jpg)
@@ -88,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代拉合尔的影像多取自高处：城市全景是旅行摄影的惯用格式，住宅、堡垒与清真寺的轮廓构成东方面孔。CC0 许可下，这张照片可自由使用。
 
 看这张照片先找城市的天际线：哪一座是清真寺的穹顶或尖塔、哪一段是城墙；再看拍摄点的高度——从住宅望出去的城市，视角本身就说明摄影师的处境。
+
+## English
+
+The City of Lahore. Another View Taken from Huzeer Khan's House (Samuel Bourne, c. 1863) is a photographic print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the South Asia sequence, The City of Lahore. Another View Taken from Huzeer Khan's House (Samuel Bourne, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

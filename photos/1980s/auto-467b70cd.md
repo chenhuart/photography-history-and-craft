@@ -39,9 +39,9 @@ license_snapshot:
   fetched_at: '2026-11-09T10:20:31'
   raw_license: Public domain
   credit: NASA
-  description: Space Shuttle Columbia lands at the end of STS-1 | Space Shuttle Columbia lands at Edwards Air Force
-    Base, California, after orbiting the Earth 36 times in 54 hours during the STS-1 mission. | John W. Young -
-    photos ( image link ) | Taken on 14 April 1981
+  description: Space Shuttle Columbia lands at the end of STS-1 | Space Shuttle Columbia lands at Edwards Air Force Base,
+    California, after orbiting the Earth 36 times in 54 hours during the STS-1 mission. | John W. Young - photos ( image link
+    ) | Taken on 14 April 1981
   date_original: '1981'
   source_ref: File:Space Shuttle Columbia lands at the end of STS-1.jpg
   file_or_record: File:Space Shuttle Columbia lands at the end of STS-1.jpg
@@ -81,6 +81,14 @@ note: '一帧 1981 年 4 月 14 日的航天影像：「哥伦比亚号」在 ST
   补充：画面中航天飞机位于跑道，周围拖车与人员环绕，机身色深、背景开阔；帧出自 John W. Young 照片档案，NASA，摄于 1981 年 4 月 14 日，记录的是 STS-1 降落当日。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Space Shuttle Columbia lands at the end of STS-1》，作者或署名为NASA，年代著录为1981。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1981 and attributed to NASA, Space Shuttle Columbia lands at the end of STS-1 uses photographic
+  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1981，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Space Shuttle Columbia lands at the end of STS-1 (NASA, 1981) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Space Shuttle Columbia lands at the en](https://photo20c.chenhua.net/photos/1980s/auto-467b70cd-1cddb6c4.jpg)
@@ -91,3 +99,9 @@ STS-1 是航天飞机计划的第一次轨道飞行：没有部署卫星、没�
 
 看这帧影像先找机身周围的拖车与人员：航天飞机降落的不是终点，是一条被仔细归档的流程。
 补充：画面中航天飞机位于跑道，周围拖车与人员环绕，机身色深、背景开阔；帧出自 John W. Young 照片档案，NASA，摄于 1981 年 4 月 14 日，记录的是 STS-1 降落当日。
+
+## English
+
+Dated around 1981 and attributed to NASA, Space Shuttle Columbia lands at the end of STS-1 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Space Shuttle Columbia lands at the end of STS-1 (NASA, 1981) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

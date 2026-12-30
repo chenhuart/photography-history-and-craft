@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: Two officials of the New York City Tenement House Department inspect a cluttered basement living room, ca.
-  1900 - NARA - 535469
+title: Two officials of the New York City Tenement House Department inspect a cluttered basement living room, ca. 1900 - NARA
+  - 535469
 title_original: Two officials of the New York City Ten
 title_note: 按源站题名补全
 year: 1900
@@ -40,18 +40,18 @@ license_snapshot:
   fetched_at: '2026-11-08T22:11:24'
   raw_license: Public domain
   credit: Unknown author Unknown author or not provided
-  description: Two officials of the New York City Tenement House Department inspect a cluttered basement living
-    room | U.S. National Archives and Records Administration | circa 1900 date QS:P571,+1900-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Two officials of the New York City Tenement House Department inspect a cluttered basement living room | U.S.
+    National Archives and Records Administration | circa 1900 date QS:P571,+1900-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1900'
-  source_ref: File:Two officials of the New York City Tenement House Department inspect a cluttered basement living
-    room, ca. 1900 - NARA - 535469.jpg
-  file_or_record: File:Two officials of the New York City Tenement House Department inspect a cluttered basement
-    living room, ca. 1900 - NARA - 535469.jpg
+  source_ref: File:Two officials of the New York City Tenement House Department inspect a cluttered basement living room,
+    ca. 1900 - NARA - 535469.jpg
+  file_or_record: File:Two officials of the New York City Tenement House Department inspect a cluttered basement living room,
+    ca. 1900 - NARA - 535469.jpg
 evidence:
   claim: 1900 《Two officials of the New York City Ten》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Two officials of the New York City Tenement House Department inspect a cluttered basement living
-    room, ca. 1900 - NARA - 535469.jpg
+  catalog_id: File:Two officials of the New York City Tenement House Department inspect a cluttered basement living room,
+    ca. 1900 - NARA - 535469.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Two_officials_of_the_New_York_City_Tenement_House_Department_inspect_a_cluttered_basement_living_room,_ca._1900_-_NARA_-_535469.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -87,6 +87,15 @@ note: '一张约 1900 年的纪实照片：纽约市公寓住房局（Tenement H
   看这张照片先找两名官员与室内杂物的空间关系，再想「检查」这个动作——照片不是为居住者拍的，是为制度拍的照片。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Two officials of the New York City Tenement House Department inspect a cluttered》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1900 by the attributed maker, Two officials of the New York City Tenement House Department
+  inspect a cluttered basement  belongs to the visual tradition of North America and is rendered in photographic print. It
+  can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then
+  check the source page for cataloguing and rights.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Two officials of the New York City Tenement House Department inspect a cluttered
+  (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![Two officials of the New York City Ten](https://photo20c.chenhua.net/photos/1900s/auto-8d03bc71-4f1a792c.jpg)
@@ -98,3 +107,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 国家档案馆的收藏使这批照片成为美国城市社会史的可靠材料。公有领域意味着可自由研究。
 
 看这张照片先找两名官员与室内杂物的空间关系，再想「检查」这个动作——照片不是为居住者拍的，是为制度拍的照片。
+
+## English
+
+Created around 1900 by the attributed maker, Two officials of the New York City Tenement House Department inspect a cluttered basement  belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the North America sequence, Two officials of the New York City Tenement House Department inspect a cluttered (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

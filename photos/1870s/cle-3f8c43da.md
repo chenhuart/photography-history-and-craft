@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: b60523123e9d59d1437550c84f2fd15c713068b255b15fb4adf93eaf9c238c43
 image_processing: long-edge-1600-q82
-note: '一张约 1870 年的纪实照片：「月光下自圣马可广场望向圣乔治马焦雷」（英文原题记于圣马可教堂与圣乔治马焦雷之间、取月夜景，含所有格撇号，此处从略不录）——月光下的威尼斯，自圣马可广场望向圣乔治马焦雷。记录署名
-  Carlo Naya（意大利，1816–1882），来源克利夫兰艺术博物馆，馆藏编号 2009.350，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
+note: '一张约 1870 年的纪实照片：「月光下自圣马可广场望向圣乔治马焦雷」（英文原题记于圣马可教堂与圣乔治马焦雷之间、取月夜景，含所有格撇号，此处从略不录）——月光下的威尼斯，自圣马可广场望向圣乔治马焦雷。记录署名 Carlo Naya（意大利，1816–1882），来源克利夫兰艺术博物馆，馆藏编号
+  2009.350，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
 
 
   Carlo Naya 是威尼斯的职业摄影家，其工作室以水城风景照行销半个世纪，是「威尼斯相册」的主要供应者。月夜景属于他的招牌品类：夜里的圣马可广场与泻湖被灯光与月色重新绘制，与白天的明信片 Venice 判若两城——这类照片满足的是游客对「诗意威尼斯」的想象，也是摄影术早期与绘画趣味（夜曲传统）联姻的例子。当时的照片多为蛋白印相：银褐色调里，夜色的层次全靠长时间曝光与水面反光的控制。
@@ -74,6 +74,16 @@ note: '一张约 1870 年的纪实照片：「月光下自圣马可广场望向�
   看这张照片先找光源：月光与岸边灯光如何分别落在穹顶与立面上——夜景照片的看点是「光的地图」；再看水面：圣乔治马焦雷的倒影是否完整，那是曝光时长的证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: '本页是一件收录于欧洲图像序列的纪实照片文献《Venice: Saint Mark''s Looking toward San Giorgio Maggiore, in Moonlight》，作者或署名为Carlo
+  Naya，年代著录为c. 1870。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。'
+description_en: 'Created around 1870 by Carlo Naya, Venice: Saint Mark''s Looking toward San Giorgio Maggiore, in Moonlight
+  belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image
+  within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
+  and rights.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为c. 1870，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: 'In the Europe sequence, Venice: Saint Mark''s Looking toward San Giorgio Maggiore, in Moonlight (Carlo Naya,
+  1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.'
 ---
 
 ![Venice: Saint Mark's Looking toward San Giorgio Maggiore, in Moonlight](https://photo19c.chenhua.net/photos/1870s/cle-3f8c43da-b6052312.jpg)
@@ -83,3 +93,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Carlo Naya 是威尼斯的职业摄影家，其工作室以水城风景照行销半个世纪，是「威尼斯相册」的主要供应者。月夜景属于他的招牌品类：夜里的圣马可广场与泻湖被灯光与月色重新绘制，与白天的明信片 Venice 判若两城——这类照片满足的是游客对「诗意威尼斯」的想象，也是摄影术早期与绘画趣味（夜曲传统）联姻的例子。当时的照片多为蛋白印相：银褐色调里，夜色的层次全靠长时间曝光与水面反光的控制。
 
 看这张照片先找光源：月光与岸边灯光如何分别落在穹顶与立面上——夜景照片的看点是「光的地图」；再看水面：圣乔治马焦雷的倒影是否完整，那是曝光时长的证据。
+
+## English
+
+Created around 1870 by Carlo Naya, Venice: Saint Mark's Looking toward San Giorgio Maggiore, in Moonlight belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, Venice: Saint Mark's Looking toward San Giorgio Maggiore, in Moonlight (Carlo Naya, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

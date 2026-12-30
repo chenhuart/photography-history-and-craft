@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 241d35b62be7731d81890166c9e02ff0a097927cb81505450e2a28dfaf3c54c3
 image_processing: long-edge-1600-q82
-note: '一张 1852 年的照片，源站题名「Amiens, Northern Façade of the Transept」——亚眠大教堂北立面耳堂。记录署名 Henri Le Secq（法国，1818–1882），他是
-  1851–52 年受命拍摄法国古迹的「使命摄影师」之一，现藏克利夫兰艺术博物馆（编号 1996.253），CC0 开放。
+note: '一张 1852 年的照片，源站题名「Amiens, Northern Façade of the Transept」——亚眠大教堂北立面耳堂。记录署名 Henri Le Secq（法国，1818–1882），他是 1851–52
+  年受命拍摄法国古迹的「使命摄影师」之一，现藏克利夫兰艺术博物馆（编号 1996.253），CC0 开放。
 
 
   1851 年法国政府委托马尔ville、勒·塞克、 Baldus、 Du Camp 等人用相机系统记录「法国重要的古迹」——这是国家第一次用摄影做文化遗产建档，照片后来成为修复与研究的底本。亚眠大教堂的哥特立面是其中重要一站；勒·塞克的古迹照片以构图严整著称，这张耳堂立面正是「建筑档案摄影」的早期范本。照片为纪实照片类别，具体印相工艺源站未著录。
@@ -74,6 +74,14 @@ note: '一张 1852 年的照片，源站题名「Amiens, Northern Façade of the
   看这张照片先找立面的垂直线条与雕刻群：一张照片把哥特建筑的「高度」转成了构图的张力——1852 年的建筑摄影，已经是后来所有遗产照的祖先——国家雇摄影师拍古迹，这个念头本身比照片更超前。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Amiens, Northern Façade of the Transept》，作者或署名为Henri Le Secq，年代著录为1852。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1852 by Henri Le Secq, Amiens, Northern Façade of the Transept belongs to the visual tradition
+  of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1852，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Amiens, Northern Façade of the Transept (Henri Le Secq, 1852) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Amiens, Northern Façade of the Transept](https://photo19c.chenhua.net/photos/1850s/cle-0b8b768b-241d35b6.jpg)
@@ -83,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1851 年法国政府委托马尔ville、勒·塞克、 Baldus、 Du Camp 等人用相机系统记录「法国重要的古迹」——这是国家第一次用摄影做文化遗产建档，照片后来成为修复与研究的底本。亚眠大教堂的哥特立面是其中重要一站；勒·塞克的古迹照片以构图严整著称，这张耳堂立面正是「建筑档案摄影」的早期范本。照片为纪实照片类别，具体印相工艺源站未著录。
 
 看这张照片先找立面的垂直线条与雕刻群：一张照片把哥特建筑的「高度」转成了构图的张力——1852 年的建筑摄影，已经是后来所有遗产照的祖先——国家雇摄影师拍古迹，这个念头本身比照片更超前。
+
+## English
+
+Created around 1852 by Henri Le Secq, Amiens, Northern Façade of the Transept belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Amiens, Northern Façade of the Transept (Henri Le Secq, 1852) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

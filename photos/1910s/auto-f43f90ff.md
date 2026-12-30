@@ -39,11 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-08T22:13:56'
   raw_license: Public domain
   credit: American Press Association
-  description: Titanic survivors at St. Vincent's Hospital New York 1912 | Photo of some Titanic survivors recovering
-    at St. Vincent's Hospital in New York City. The two men with the nurse in the background are Titanic crew members.
-    The man with the pillow behind him is Thomas Whitely, who was a waiter on the ship. He suffered a broken leg
-    and burns. To his right is John Thompson, who was a fireman on the Titanic; Thompson suffered a broken arm.
-    | eBay front back | 1912-04-22
+  description: Titanic survivors at St. Vincent's Hospital New York 1912 | Photo of some Titanic survivors recovering at St.
+    Vincent's Hospital in New York City. The two men with the nurse in the background are Titanic crew members. The man with
+    the pillow behind him is Thomas Whitely, who was a waiter on the ship. He suffered a broken leg and burns. To his right
+    is John Thompson, who was a fireman on the Titanic; Thompson suffered a broken arm. | eBay front back | 1912-04-22
   date_original: '1912'
   source_ref: File:Titanic survivors at St. Vincent's Hospital New York 1912.jpg
   file_or_record: File:Titanic survivors at St. Vincent's Hospital New York 1912.jpg
@@ -74,8 +73,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 2964898cc39bdf9dcbe731a5150db308c875b658d149c286c7c18995c7aa4e58
 image_processing: long-edge-1600-q82
-note: '一张 1912 年的新闻照片：纽约圣文森特医院中的泰坦尼克号幸存者。记录署名美国报纸协会（American Press Association），经维基共享资源开放，公有领域；源站著录：病床上是泰坦尼克号船员
-  Thomas Whitely（腿部骨折并烧伤）与 John Thompson（司炉），背景两名男子为船员，旁有护士。
+note: '一张 1912 年的新闻照片：纽约圣文森特医院中的泰坦尼克号幸存者。记录署名美国报纸协会（American Press Association），经维基共享资源开放，公有领域；源站著录：病床上是泰坦尼克号船员 Thomas Whitely（腿部骨折并烧伤）与
+  John Thompson（司炉），背景两名男子为船员，旁有护士。
 
 
   泰坦尼克号沉没后，部分幸存者被送往纽约医院治疗；美国报纸协会作为新闻图片供应机构，记录了伤者在医院的恢复场景。这批照片让公众看到了灾难的另一面：不是沉没的瞬间，而是伤后的漫长日夜——灾难影像的完整链条，从海面到医院。
@@ -84,6 +83,14 @@ note: '一张 1912 年的新闻照片：纽约圣文森特医院中的泰坦尼�
   来源为维基共享资源，公有领域。看这张照片先注意病床与人物伤情的对应：绷带、轮椅与护士的位置，说明照片的记录目的是呈现后果——灾难照片的价值不止于爆炸，也在于愈合的艰难；注意船员的身份标识，他们是在职的幸存者。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Titanic survivors at St. Vincent's Hospital New York 1912》，作者或署名为American Press Association，年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Titanic survivors at St. Vincent''s Hospital New York 1912 by American Press Association (c. 1912) is a photographic
+  print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider
+  how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Titanic survivors at St. Vincent's Hospital New York 1912 (American Press Association,
+  1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Titanic survivors at St. Vincent's Hos](https://photo20c.chenhua.net/photos/1910s/auto-f43f90ff-2964898c.jpg)
@@ -93,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 泰坦尼克号沉没后，部分幸存者被送往纽约医院治疗；美国报纸协会作为新闻图片供应机构，记录了伤者在医院的恢复场景。这批照片让公众看到了灾难的另一面：不是沉没的瞬间，而是伤后的漫长日夜——灾难影像的完整链条，从海面到医院。
 
 来源为维基共享资源，公有领域。看这张照片先注意病床与人物伤情的对应：绷带、轮椅与护士的位置，说明照片的记录目的是呈现后果——灾难照片的价值不止于爆炸，也在于愈合的艰难；注意船员的身份标识，他们是在职的幸存者。
+
+## English
+
+Titanic survivors at St. Vincent's Hospital New York 1912 by American Press Association (c. 1912) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the North America sequence, Titanic survivors at St. Vincent's Hospital New York 1912 (American Press Association, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -40,21 +40,17 @@ license_snapshot:
   raw_license: Public domain
   credit: NASA Johnson Space Center
   description: Sohag, Egypt, on the River Nile's fertile plain, pictured from the International Space Station (iss073e0134645)
-    | iss073e0134645 (May 22, 2025) --- Sohag, Egypt (top center), on the River Nile's fertile plain with a population
-    of about 270,000, is pictured at approximately 12:17 a.m. local time from the International Space Station as
-    it orbited 259 miles above. Just to the south of Sohag, is the city of Sohag Al Gadida City, or New Sohag, established
-    in 2000. | This image or video was catalogued by Lyndon B. Johnson Space Center of the United States National
-    Aeronautics and Space Administratio
+    | iss073e0134645 (May 22, 2025) --- Sohag, Egypt (top center), on the River Nile's fertile plain with a population of
+    about 270,000, is pictured at approximately 12:17 a.m. local time from the International Space Station as it orbited 259
+    miles above. Just to the south of Sohag, is the city of Sohag Al Gadida City, or New Sohag, established in 2000. | This
+    image or video was catalogued by Lyndon B. Johnson Space Center of the United States National Aeronautics and Space Administratio
   date_original: '2025'
-  source_ref: File:Sohag, Egypt, on the River Nile's fertile plain, pictured from the International Space Station
-    (iss073e0134645).jpg
-  file_or_record: File:Sohag, Egypt, on the River Nile's fertile plain, pictured from the International Space Station
-    (iss073e0134645).jpg
+  source_ref: File:Sohag, Egypt, on the River Nile's fertile plain, pictured from the International Space Station (iss073e0134645).jpg
+  file_or_record: File:Sohag, Egypt, on the River Nile's fertile plain, pictured from the International Space Station (iss073e0134645).jpg
 evidence:
   claim: 2025 《Sohag, Egypt, on the River Nile's fert》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Sohag, Egypt, on the River Nile's fertile plain, pictured from the International Space Station
-    (iss073e0134645).jpg
+  catalog_id: File:Sohag, Egypt, on the River Nile's fertile plain, pictured from the International Space Station (iss073e0134645).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Sohag,_Egypt,_on_the_River_Nile%27s_fertile_plain,_pictured_from_the_International_Space_Station_(iss073e0134645).jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -88,6 +84,15 @@ note: '一帧 2025 年 5 月的航天影像：从国际空间站拍摄的埃及�
   补充：画面为从空间站拍摄的索哈杰市，凌晨的城市灯光与尼罗河构成主体；观看时先找城市灯光，再看河流的走向。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Sohag, Egypt, on the River Nile's fertile plain, pictured from the International》，作者或署名为NASA，年代著录为2025。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2025 by NASA, Sohag, Egypt, on the River Nile''s fertile plain, pictured from the International
+  Space Sta belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read
+  as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source
+  page for cataloguing and rights.'
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2025，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Sohag, Egypt, on the River Nile's fertile plain, pictured from the International
+  (NASA, 2025) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 ![Sohag, Egypt, on the River Nile's fert](https://photo21c.chenhua.net/photos/2020s/auto-5c93da91-ea543ae2.jpg)
@@ -98,3 +103,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧影像先找灯光与河的走向：灯沿河亮——地图的「水」与照片的「光」，说的是同一件事。
 补充：画面为从空间站拍摄的索哈杰市，凌晨的城市灯光与尼罗河构成主体；观看时先找城市灯光，再看河流的走向。
+
+## English
+
+Created around 2025 by NASA, Sohag, Egypt, on the River Nile's fertile plain, pictured from the International Space Sta belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Sohag, Egypt, on the River Nile's fertile plain, pictured from the International (NASA, 2025) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

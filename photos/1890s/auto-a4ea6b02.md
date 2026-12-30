@@ -39,12 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-09T10:06:37'
   raw_license: Public domain
   credit: Title Insurance and Trust Company
-  description: 'Exterior view of the A. C. Freeman residence, Los Angeles, ca.1890-1920 (CHS-5658) | Exterior view
-    of the A. C. Freeman residence, Los Angeles, ca.1890-1920 Photograph of an exterior view of the A. C. Freeman
-    residence, Los Angeles, ca.1890-1920. The two-story house features inclined shingled roofs, a side porch at
-    right, and several chimneys. Flowers and plants are planted in the window wells. Short bushes surround the right
-    side of the house. The lawn is well manicured. A young palm is planted along the sidewalks. Call number : CHS-5658
-    Legacy record ID : chs-m1593; USC-1-1-1-1640 Photograph'
+  description: 'Exterior view of the A. C. Freeman residence, Los Angeles, ca.1890-1920 (CHS-5658) | Exterior view of the
+    A. C. Freeman residence, Los Angeles, ca.1890-1920 Photograph of an exterior view of the A. C. Freeman residence, Los
+    Angeles, ca.1890-1920. The two-story house features inclined shingled roofs, a side porch at right, and several chimneys.
+    Flowers and plants are planted in the window wells. Short bushes surround the right side of the house. The lawn is well
+    manicured. A young palm is planted along the sidewalks. Call number : CHS-5658 Legacy record ID : chs-m1593; USC-1-1-1-1640
+    Photograph'
   date_original: '1890'
   source_ref: File:Exterior view of the A. C. Freeman residence, Los Angeles, ca.1890-1920 (CHS-5658).jpg
   file_or_record: File:Exterior view of the A. C. Freeman residence, Los Angeles, ca.1890-1920 (CHS-5658).jpg
@@ -75,8 +75,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 9335bce13a6e0ef35db5ba9c5880a98fbd159fe2fcbd2252f7c2ce75ef399053
 image_processing: long-edge-1600-q82
-note: '一张约 1890 至 1920 年的照片：洛杉矶 A. C. 弗里曼宅（A. C. Freeman residence）外观。记录作者不详（源站未著录），藏加州历史学会（California Historical
-  Society），编号 CHS-5658；另有著录指向 Title Insurance and Trust Company（产权与信托公司）藏系，经维基共享资源开放，公有领域。源站著录描述：两层住宅，倾斜的木瓦屋顶、右侧带侧廊、多个烟囱，窗井里种着花卉与植物。
+note: '一张约 1890 至 1920 年的照片：洛杉矶 A. C. 弗里曼宅（A. C. Freeman residence）外观。记录作者不详（源站未著录），藏加州历史学会（California Historical Society），编号
+  CHS-5658；另有著录指向 Title Insurance and Trust Company（产权与信托公司）藏系，经维基共享资源开放，公有领域。源站著录描述：两层住宅，倾斜的木瓦屋顶、右侧带侧廊、多个烟囱，窗井里种着花卉与植物。
 
 
   19 世纪末的洛杉矶正经历第一次房地产繁荣：1880 年代铁路通洛，土地投机与「内陆港」叙事把南加州变成 建设者的试验场——木瓦屋顶、侧廊与窗井花卉是 1890 年代「女王安妮式」与乡土风格的折衷组合。产权与信托公司的藏系提示这帧照片与地产记录有关：住宅照片在
@@ -86,6 +86,15 @@ note: '一张约 1890 至 1920 年的照片：洛杉矶 A. C. 弗里曼宅（A. 
   看这张照片先找屋顶的坡度与木瓦层：倾斜屋面是排水与防热的实用选择；再看窗井花卉——那是住宅的「门面园艺」，中产生活的装饰；最后找侧廊与烟囱的位置：功能布局即生活方式的地图。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Exterior view of the A. C. Freeman residence, Los Angeles, ca.1890-1920 (CHS-565》，作者或署名为作者不详（源站未著录），年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1890 and attributed to the attributed maker, Exterior view of the A. C. Freeman residence, Los
+  Angeles, ca.1890-1920 (CHS-5658) uses photographic print to address landscape imagery in the visual culture of North America.
+  Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region
+  and period.
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Exterior view of the A. C. Freeman residence, Los Angeles, ca.1890-1920 (CHS-565
+  (the attributed maker, 1890) serves as a photographic print example of landscape imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 ![Exterior view of the A. C. Freeman res](https://photo19c.chenhua.net/photos/1890s/auto-a4ea6b02-9335bce1.jpg)
@@ -95,3 +104,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 19 世纪末的洛杉矶正经历第一次房地产繁荣：1880 年代铁路通洛，土地投机与「内陆港」叙事把南加州变成 建设者的试验场——木瓦屋顶、侧廊与窗井花卉是 1890 年代「女王安妮式」与乡土风格的折衷组合。产权与信托公司的藏系提示这帧照片与地产记录有关：住宅照片在 19 世纪末是产权与销售的档案，弗里曼宅因此既是建筑记录，也是洛杉矶城市史的图像证词。
 
 看这张照片先找屋顶的坡度与木瓦层：倾斜屋面是排水与防热的实用选择；再看窗井花卉——那是住宅的「门面园艺」，中产生活的装饰；最后找侧廊与烟囱的位置：功能布局即生活方式的地图。
+
+## English
+
+Dated around 1890 and attributed to the attributed maker, Exterior view of the A. C. Freeman residence, Los Angeles, ca.1890-1920 (CHS-5658) uses photographic print to address landscape imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the North America sequence, Exterior view of the A. C. Freeman residence, Los Angeles, ca.1890-1920 (CHS-565 (the attributed maker, 1890) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

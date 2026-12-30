@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T10:10:52'
   raw_license: Public domain
   credit: Item is held by John Oxley Library, State Library of Queensland.
-  description: StateLibQld 2 197243 Young boy posing for a photograph with his baby sister or brother, 1900-1910
-    | Young boy posing for a photograph with his baby sister or brother, 1900-1910 Young boy, wearing a sailor suit,
-    sitting next to his younger brother or sister who is nestled in a pillow on a chair, in the early 1900s. | Item
-    is held by John Oxley Library, State Library of Queensland. | between 1900 and 1910 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1900-00-00T00:00:00Z/9,P1326,+1910-00-00T00:00:00Z/9
+  description: StateLibQld 2 197243 Young boy posing for a photograph with his baby sister or brother, 1900-1910 | Young boy
+    posing for a photograph with his baby sister or brother, 1900-1910 Young boy, wearing a sailor suit, sitting next to his
+    younger brother or sister who is nestled in a pillow on a chair, in the early 1900s. | Item is held by John Oxley Library,
+    State Library of Queensland. | between 1900 and 1910 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1900-00-00T00:00:00Z/9,P1326,+1910-00-00T00:00:00Z/9
   date_original: '1900'
   source_ref: File:StateLibQld 2 197243 Young boy posing for a photograph with his baby sister or brother, 1900-1910.jpg
   file_or_record: File:StateLibQld 2 197243 Young boy posing for a photograph with his baby sister or brother, 1900-1910.jpg
@@ -73,8 +73,8 @@ image_original_sha256: 2e4b255bdf35574e7165faf63153c6d547bf0888baed4f35682a1aa89
 image_processing: long-edge-1600-q82
 title_original: 'StateLibQld 2 197243 Young boy posing '
 title_note: 按源站描述补全题名
-note: '一张约 1900 至 1910 年代的照片：一名小男孩与他的婴儿弟弟或妹妹合影，男孩穿着水手服（sailor suit）坐在椅上，婴儿依偎在椅子的枕头里，出自澳大利亚昆士兰州立图书馆（State Library
-  of Queensland）John Oxley Library 收藏，编号 StateLibQld 2 197243，经维基共享资源开放，公有领域。源站著录只给出人物关系与服饰特征，拍摄地点与作者不详。
+note: '一张约 1900 至 1910 年代的照片：一名小男孩与他的婴儿弟弟或妹妹合影，男孩穿着水手服（sailor suit）坐在椅上，婴儿依偎在椅子的枕头里，出自澳大利亚昆士兰州立图书馆（State Library of Queensland）John
+  Oxley Library 收藏，编号 StateLibQld 2 197243，经维基共享资源开放，公有领域。源站著录只给出人物关系与服饰特征，拍摄地点与作者不详。
 
 
   水手服是世纪之交儿童服装的经典样式，受海军服饰影响，在欧美与澳大利亚广泛流行于中产家庭男童。这张照片的构图朴素而具体：哥哥坐在椅上，婴儿在枕头上，两人同框——源站著录甚至不确定婴儿性别（sister or brother），这种不确定性正是家庭影像档案的常态：信息随时间流失，画面留存。昆士兰州立图书馆的收藏使其成为澳大利亚家庭影像史的一部分。
@@ -86,6 +86,16 @@ note: '一张约 1900 至 1910 年代的照片：一名小男孩与他的婴儿�
   看这张照片先找男孩与婴儿的位置关系，再想水手服——二十世纪初的童年，连服装都有跨国的统一款式。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《StateLibQld 2 197243 Young boy posing for a photograph with his baby sister or b》，作者或署名为State
+  Library of Queensland，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1900 by State Library of Queensland, StateLibQld 2 197243 Young boy posing for a photograph
+  with his baby sister or brother, 19 belongs to the visual tradition of transregional contexts and is rendered in photographic
+  print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface,
+  then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, StateLibQld 2 197243 Young boy posing for a photograph with his baby
+  sister or b (State Library of Queensland, 1900) serves as a photographic print example of selected themes imagery and a
+  point of comparison with related works from the same region and across regions.
 ---
 
 ![StateLibQld 2 197243 Young boy posing for a photograph with his baby sister or brother, 1900-1910](https://photo20c.chenhua.net/photos/1900s/auto-98cc4fff-2e4b255b.jpg)
@@ -97,3 +107,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 公有领域意味着可自由复制。这类照片多来自家庭相册的捐赠，记录了普通家庭的日常温情。
 
 看这张照片先找男孩与婴儿的位置关系，再想水手服——二十世纪初的童年，连服装都有跨国的统一款式。
+
+## English
+
+Created around 1900 by State Library of Queensland, StateLibQld 2 197243 Young boy posing for a photograph with his baby sister or brother, 19 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, StateLibQld 2 197243 Young boy posing for a photograph with his baby sister or b (State Library of Queensland, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -37,10 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T09:24:20'
   raw_license: Public domain
   credit: לא ידוע
-  description: Rambam school class Neve Amal Herzliya 1950s Beit HaRishonim 35106 | A class at the Rambam school
-    of Agudat Yisrael in Neve Amal, Herzliya. The archive dates the photograph to the 1950s. From the Beit HaRishonim
-    municipal archive, item 35106. | Beit HaRishonim Archive, Herzliya, item 35106 , catalog 4-9-15/1 | 1950s date
-    QS:P,+1950-00-00T00:00:00Z/8
+  description: Rambam school class Neve Amal Herzliya 1950s Beit HaRishonim 35106 | A class at the Rambam school of Agudat
+    Yisrael in Neve Amal, Herzliya. The archive dates the photograph to the 1950s. From the Beit HaRishonim municipal archive,
+    item 35106. | Beit HaRishonim Archive, Herzliya, item 35106 , catalog 4-9-15/1 | 1950s date QS:P,+1950-00-00T00:00:00Z/8
   date_original: '1950'
   source_ref: File:Rambam school class Neve Amal Herzliya 1950s Beit HaRishonim 35106.jpg
   file_or_record: File:Rambam school class Neve Amal Herzliya 1950s Beit HaRishonim 35106.jpg
@@ -81,6 +80,13 @@ note: '一张约 1950 年代的纪实照片：以色列赫尔兹利亚（Herzliy
   看这张照片先看班级排布：师生座位的次序、教室的陈设——一间 1950 年代的教室，就是一个新国家的明天，孩子们坐在那里，未来就排在那里，一张合影就是一份社区名录，1950 年代的教室即档案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Rambam school class Neve Amal Herzliya》，作者或署名为לא ידוע，年代著录为1950。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Rambam school class Neve Amal Herzliya by לא ידוע (c. 1950) is a photographic print work in the regional
+  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
+  is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1950，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Rambam school class Neve Amal Herzliya (לא ידוע, 1950) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Rambam school class Neve Amal Herzliya](https://photo20c.chenhua.net/photos/1950s/auto-6aa7dac3-ce89a203.jpg)
@@ -90,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1950 年代的以色列正值建国初期，新移民社区快速扩张，宗教犹太复国主义运动（Agudat Yisrael）经营的学校网络是社区教育的一部分。班级合影是学校档案的标准形式：学生与教师的排布、教室背景，记录的是新兴国家的教育日常——一间教室里的合影，就是一个社区的人力投资。
 
 看这张照片先看班级排布：师生座位的次序、教室的陈设——一间 1950 年代的教室，就是一个新国家的明天，孩子们坐在那里，未来就排在那里，一张合影就是一份社区名录，1950 年代的教室即档案。
+
+## English
+
+Rambam school class Neve Amal Herzliya by לא ידוע (c. 1950) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Rambam school class Neve Amal Herzliya (לא ידוע, 1950) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

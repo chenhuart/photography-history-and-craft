@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T12:11:48'
   raw_license: Public domain
   credit: אין מידע
-  description: PikiWiki Israel 6890 School of Magdiel | Children when the break in the courtyard | muni. hod hasharon
-    via the PikiWiki - Israel free image collection project | between 1940 and 1945 date QS:P,+1940-00-00T00:00:00Z/8,P1319,+1940-00-00T00:00:00Z/9,P1326,+1945-00-00T00:00:00Z/9
+  description: PikiWiki Israel 6890 School of Magdiel | Children when the break in the courtyard | muni. hod hasharon via
+    the PikiWiki - Israel free image collection project | between 1940 and 1945 date QS:P,+1940-00-00T00:00:00Z/8,P1319,+1940-00-00T00:00:00Z/9,P1326,+1945-00-00T00:00:00Z/9
   date_original: '1940'
   source_ref: File:PikiWiki Israel 6890 School of Magdiel.jpg
   file_or_record: File:PikiWiki Israel 6890 School of Magdiel.jpg
@@ -78,6 +78,13 @@ note: '一张约 1940 至 1945 年的纪实照片：马格迪尔（Magdiel）学
   看这张照片先看庭院场景：孩子的分布、课间活动的姿态——一张校园照片，就是一个社区的明日名单——课间休息里的孩子，就是战后社区的明天——庭院里的休息时光，是那个年代最平常也最珍贵的画面。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《PikiWiki Israel 6890 School of Magdiel》，作者或署名为אין מידע，年代著录为1940。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'PikiWiki Israel 6890 School of Magdiel by אין מידע (c. 1940) is a photographic print work in the regional
+  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
+  is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1940，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, PikiWiki Israel 6890 School of Magdiel (אין מידע, 1940) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![PikiWiki Israel 6890 School of Magdiel](https://photo20c.chenhua.net/photos/1940s/auto-fa8ded18-8a1757df.jpg)
@@ -87,3 +94,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1940 年代的以色列地区（巴勒斯坦）正值二战与建国前夜：新移民持续涌入，学校是社区的核心设施，马格迪尔这类基布兹与社区学校承担教育与新移民子弟培养的功能。这批照片经由当代数字化项目进入公共流通，记录的是那个年代以色列社区教育的日常——庭院、课间与孩子的休息。
 
 看这张照片先看庭院场景：孩子的分布、课间活动的姿态——一张校园照片，就是一个社区的明日名单——课间休息里的孩子，就是战后社区的明天——庭院里的休息时光，是那个年代最平常也最珍贵的画面。
+
+## English
+
+PikiWiki Israel 6890 School of Magdiel by אין מידע (c. 1940) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, PikiWiki Israel 6890 School of Magdiel (אין מידע, 1940) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

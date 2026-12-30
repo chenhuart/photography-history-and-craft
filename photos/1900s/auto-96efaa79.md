@@ -39,10 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T11:34:51'
   raw_license: Public domain
   credit: File URL IIIF manifest Catalog record
-  description: Cleveland City Hall, 1900-Interior, CP00517 - DPLA - e2eea20d2b75114b5251054ec2e06271 | A meeting
-    in the Council chambers. The main floor and the balcony are filled with men in suits looking toward the speaker
-    at the podium. Thick binders sit on the desks of the council members. This was the interior of the Case Building
-    at East 3rd Street and Superior Avenue. | File URL IIIF manifest Catalog record | 1900
+  description: Cleveland City Hall, 1900-Interior, CP00517 - DPLA - e2eea20d2b75114b5251054ec2e06271 | A meeting in the Council
+    chambers. The main floor and the balcony are filled with men in suits looking toward the speaker at the podium. Thick
+    binders sit on the desks of the council members. This was the interior of the Case Building at East 3rd Street and Superior
+    Avenue. | File URL IIIF manifest Catalog record | 1900
   date_original: '1900'
   source_ref: File:Cleveland City Hall, 1900-Interior, CP00517 - DPLA - e2eea20d2b75114b5251054ec2e06271.jpg
   file_or_record: File:Cleveland City Hall, 1900-Interior, CP00517 - DPLA - e2eea20d2b75114b5251054ec2e06271.jpg
@@ -87,6 +87,16 @@ note: '一张约 1900 年的纪实照片： Cleveland 市政厅内景——市�
   看这张照片先找讲台、楼座与议员桌册子的空间关系，再想「临时市政厅」这个细节——一座城市的权力空间，也有自己的搬家史。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Cleveland City Hall, 1900-Interior, CP00517 - DPLA - e2eea20d2b75114b5251054ec2e》，作者或署名为File
+  URL IIIF manifest Catalog record，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Cleveland City Hall, 1900-Interior, CP00517 - DPLA - e2eea20d2b75114b5251054ec2e06271 (File URL IIIF manifest
+  Catalog record, c. 1900) is a photographic print work from North America, placed within regional visual tradition and centred
+  on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return
+  to the source page for title, medium and collection details.
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Cleveland City Hall, 1900-Interior, CP00517 - DPLA - e2eea20d2b75114b5251054ec2e
+  (File URL IIIF manifest Catalog record, 1900) serves as a photographic print example of selected themes imagery and a point
+  of comparison with related works from the same region and across regions.
 ---
 
 ![Cleveland City Hall, 1900-Interior, CP](https://photo20c.chenhua.net/photos/1900s/auto-96efaa79-dae6c402.jpg)
@@ -98,3 +108,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 DPLA 的收藏来自各地图书馆与档案馆的数字化。公有领域意味着可自由研究。
 
 看这张照片先找讲台、楼座与议员桌册子的空间关系，再想「临时市政厅」这个细节——一座城市的权力空间，也有自己的搬家史。
+
+## English
+
+Cleveland City Hall, 1900-Interior, CP00517 - DPLA - e2eea20d2b75114b5251054ec2e06271 (File URL IIIF manifest Catalog record, c. 1900) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the North America sequence, Cleveland City Hall, 1900-Interior, CP00517 - DPLA - e2eea20d2b75114b5251054ec2e (File URL IIIF manifest Catalog record, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

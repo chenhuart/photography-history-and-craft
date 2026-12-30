@@ -75,6 +75,13 @@ note: '一张 1850 年代的蛋白印相照片，源站题名「Untitled (Farm A
   看这张照片先看动物的姿态与谷仓的光：一张无题的农场动物照片，没有主角也没有故事——这正是它的价值：1850 年代的乡村日常，就这样被蛋白相纸留住。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Untitled (Farm Animals)》，作者或署名为Adolphe Braun，年代著录为1850s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1850 and attributed to Adolphe Braun, Untitled (Farm Animals) uses albumen print to address selected
+  themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
+  its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1850s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Untitled (Farm Animals) (Adolphe Braun, 1850) serves as a albumen print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Untitled (Farm Animals)](https://photo19c.chenhua.net/photos/1850s/cle-35c60fd3-5c36bd81.jpg)
@@ -84,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Braun 的摄影事业从 1850 年代开始：他与表兄弟经营织物印花厂，为记录纹样与产品而拿起相机，后来把摄影扩展为风景、动物与艺术复制的大型出版工程。农场动物是 19 世纪欧洲摄影的常见题材——牛马羊鸡被拍成「乡村档案」，既是记录，也是即将工业化的农业的挽歌。蛋白印相是 1850 年代的主流工艺：蛋清敏化、纸基印相，影像细腻但易褪色。
 
 看这张照片先看动物的姿态与谷仓的光：一张无题的农场动物照片，没有主角也没有故事——这正是它的价值：1850 年代的乡村日常，就这样被蛋白相纸留住。
+
+## English
+
+Dated around 1850 and attributed to Adolphe Braun, Untitled (Farm Animals) uses albumen print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Untitled (Farm Animals) (Adolphe Braun, 1850) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

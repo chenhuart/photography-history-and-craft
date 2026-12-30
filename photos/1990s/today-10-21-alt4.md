@@ -32,8 +32,8 @@ evidence:
   file_page: https://commons.wikimedia.org/wiki/File:Fernand_Léger,_1911-1912,_Les_Fumeurs_(The_Smokers),_oil_on_canvas,_129.2_x_96.5_cm,_Solomon_R._Guggenheim_Museum,_New_York..jpg
 audit:
   checked: '2026-11-16'
-note: '这是 1994 年 10 月 21 日「所羅門·古根漢美術館」主题的相关历史影像。图像本身并非美术馆建筑或馆内场景，而是一张绘画影像：从文件名推断，它是费尔南·莱热 1911 至 1912 年的《吸烟者》（Les
-  Fumeurs），油画，129.2×96.5 厘米——藏于纽约所罗门·古根汉美术馆。记录署名 Fernand Léger，来源维基共享资源，公有领域。
+note: '这是 1994 年 10 月 21 日「所羅門·古根漢美術館」主题的相关历史影像。图像本身并非美术馆建筑或馆内场景，而是一张绘画影像：从文件名推断，它是费尔南·莱热 1911 至 1912 年的《吸烟者》（Les Fumeurs），油画，129.2×96.5
+  厘米——藏于纽约所罗门·古根汉美术馆。记录署名 Fernand Léger，来源维基共享资源，公有领域。
 
 
   莱热是立体主义与机械美学的代表画家：1911 年前后他把人物与物体分解为圆柱、管道与几何块面，《吸烟者》正是这一时期的典型——抽烟的人被画成管状结构的组合。图像与主题的关系在「馆」与「藏」：这幅画本身就是古根汉美术馆的藏品，文件名注明了馆藏地；主题锚记录
@@ -48,6 +48,13 @@ event_group_topic: 所羅門·古根漢美術館
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: 0cca749b01a5c59553a1ac2e3ea9ea429d1ad073e3bb8fc7a87d7473845f611e
+description_zh: 本页是一件收录于世界图像序列的摄影文献《所羅門·古根漢美術館 · 影像 4》，作者或署名为Fernand Léger，年代著录为1994-10-21。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1994 by Fernand Léger, 所羅門·古根漢美術館 · 影像 4 belongs to the visual tradition of the world and
+  is rendered in photography. It can be read as a selected themes image within regional visual tradition: begin with composition,
+  light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为1994-10-21，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the the world sequence, 所羅門·古根漢美術館 · 影像 4 (Fernand Léger, 1994) serves as a photography example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 与「所羅門·古根漢美術館」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -63,3 +70,9 @@ image_sha256: 0cca749b01a5c59553a1ac2e3ea9ea429d1ad073e3bb8fc7a87d7473845f611e
 莱热是立体主义与机械美学的代表画家：1911 年前后他把人物与物体分解为圆柱、管道与几何块面，《吸烟者》正是这一时期的典型——抽烟的人被画成管状结构的组合。图像与主题的关系在「馆」与「藏」：这幅画本身就是古根汉美术馆的藏品，文件名注明了馆藏地；主题锚记录 1994-10-21 当日事件，图像是馆内一件代表藏品的影像记录。
 
 看这幅画先找那些圆柱与管状的块面：莱热把吸烟者画成机器零件的组合，这是立体主义与工业美学的合流——1911 年的巴黎与纽约，都在看这些几何的人。
+
+## English
+
+Created around 1994 by Fernand Léger, 所羅門·古根漢美術館 · 影像 4 belongs to the visual tradition of the world and is rendered in photography. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the the world sequence, 所羅門·古根漢美術館 · 影像 4 (Fernand Léger, 1994) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

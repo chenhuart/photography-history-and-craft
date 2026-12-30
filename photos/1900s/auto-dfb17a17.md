@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T12:08:46'
   raw_license: Public domain
   credit: C. W. Vernon
-  description: 'SydneySteel(Rolling)MillCa1900 | Rolling Mill, Sydney Steel Plant, ca 1900 | Print source: Cape
-    Breton at the Beginning of the Twentieth Century , Toronto: Nation Publishing, 1903 | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902'
+  description: 'SydneySteel(Rolling)MillCa1900 | Rolling Mill, Sydney Steel Plant, ca 1900 | Print source: Cape Breton at
+    the Beginning of the Twentieth Century , Toronto: Nation Publishing, 1903 | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902'
   date_original: '1900'
   source_ref: File:SydneySteel(Rolling)MillCa1900.jpg
   file_or_record: File:SydneySteel(Rolling)MillCa1900.jpg
@@ -69,8 +69,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 798b7401d79d1c0c5a47259a2ebd62a5b9ebe588b07757dfbbd1e368f60732f1
 image_processing: long-edge-1600-q82
-note: '一张约 1900 年的纪实照片：加拿大新斯科舍省悉尼（Sydney）的轧钢厂（Rolling Mill）。记录署名 C. W. Vernon，来源维基共享资源，公有领域；源站著录注明影像翻印自 1903 年多伦多
-  Nation Publishing 出版的《二十世纪初的布雷顿角》（Cape Breton at the Beginning of the Twentieth Century）。
+note: '一张约 1900 年的纪实照片：加拿大新斯科舍省悉尼（Sydney）的轧钢厂（Rolling Mill）。记录署名 C. W. Vernon，来源维基共享资源，公有领域；源站著录注明影像翻印自 1903 年多伦多 Nation Publishing
+  出版的《二十世纪初的布雷顿角》（Cape Breton at the Beginning of the Twentieth Century）。
 
 
   新斯科舍的悉尼是布雷顿角岛的工业中心：煤炭、钢铁与铁路在世纪之交支撑起这座城市的经济。轧钢厂是钢铁工业的核心设施：钢坯在辊间轧制成板材与型材，高温、重锤与蒸汽构成车间的日常。看这张照片先找厂房的钢架与烟囱：重工业建筑的空间尺度就是生产规模；再看设备与工人的关系——轧钢车间里机器永远比人显眼。
@@ -79,6 +79,13 @@ note: '一张约 1900 年的纪实照片：加拿大新斯科舍省悉尼（Sydn
   这张照片经 1903 年的地方出版物翻印，属于布雷顿角工业史的图像档案；它记录的是加拿大钢铁工业早期的现场。看这张照片先找轧辊与传动机构：那是「Rolling Mill」名称的由来；再看厂房的采光——世纪之交的重工业车间靠天窗与火炬照明。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《SydneySteel(Rolling)MillCa1900》，作者或署名为C. W. Vernon，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'SydneySteel(Rolling)MillCa1900 by C. W. Vernon (c. 1900) is a photographic print work in the regional visual
+  tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is
+  framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, SydneySteel(Rolling)MillCa1900 (C. W. Vernon, 1900) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![SydneySteel(Rolling)MillCa1900](https://photo20c.chenhua.net/photos/1900s/auto-dfb17a17-798b7401.jpg)
@@ -88,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 新斯科舍的悉尼是布雷顿角岛的工业中心：煤炭、钢铁与铁路在世纪之交支撑起这座城市的经济。轧钢厂是钢铁工业的核心设施：钢坯在辊间轧制成板材与型材，高温、重锤与蒸汽构成车间的日常。看这张照片先找厂房的钢架与烟囱：重工业建筑的空间尺度就是生产规模；再看设备与工人的关系——轧钢车间里机器永远比人显眼。
 
 这张照片经 1903 年的地方出版物翻印，属于布雷顿角工业史的图像档案；它记录的是加拿大钢铁工业早期的现场。看这张照片先找轧辊与传动机构：那是「Rolling Mill」名称的由来；再看厂房的采光——世纪之交的重工业车间靠天窗与火炬照明。
+
+## English
+
+SydneySteel(Rolling)MillCa1900 by C. W. Vernon (c. 1900) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, SydneySteel(Rolling)MillCa1900 (C. W. Vernon, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

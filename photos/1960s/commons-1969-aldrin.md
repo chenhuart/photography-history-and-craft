@@ -36,11 +36,11 @@ classification: provenance v1.0 补齐 rights
 license_snapshot:
   fetched_at: '2026-11-08T20:01:14'
   raw_license: pd
-  credit: https://images.nasa.gov/details/as11-40-5903 http://grin.hq.nasa.gov/ABSTRACTS/GPN-2001-000013.html on
-    the Wayback Machine at the Wayback Machine
-  description: 'Short description : Astronaut Buzz Aldrin on the Moon Full description : Astronaut Buzz Aldrin ,
-    Lunar Module pilot, walks on the surface of the Moon near the leg of the Lunar Module (LM) "Eagle" during the
-    Apollo 11 extravehicular activity'
+  credit: https://images.nasa.gov/details/as11-40-5903 http://grin.hq.nasa.gov/ABSTRACTS/GPN-2001-000013.html on the Wayback
+    Machine at the Wayback Machine
+  description: 'Short description : Astronaut Buzz Aldrin on the Moon Full description : Astronaut Buzz Aldrin , Lunar Module
+    pilot, walks on the surface of the Moon near the leg of the Lunar Module (LM) "Eagle" during the Apollo 11 extravehicular
+    activity'
   date_original: '1969-07-20'
   source_ref: null
   file_or_record: File:Aldrin Apollo 11.jpg
@@ -80,6 +80,13 @@ note: '一帧 1969 年 7 月的航天影像：阿波罗 11 号登月期间，登
   补充：画面中镀金面罩反射出举相机的人影，月面灰土与登月舱支腿可见；帧出自维基共享资源档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《面罩里映着拍照的人》，作者或署名为Neil A. Armstrong，年代著录为1969-07-20。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 面罩里映着拍照的人 (Neil A. Armstrong, c. 1969) is a photographic print work from transregional contexts, placed within
+  regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and
+  the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1969-07-20，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, 面罩里映着拍照的人 (Neil A. Armstrong, 1969) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![面罩里映着拍照的人](https://photo20c.chenhua.net/photos/1960s/commons-1969-aldrin-ba21857c.jpg)
@@ -90,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧影像先找面罩里的倒影：宏大叙事拆开，都是这样一次具体的分工——一个人走，一个人拍。
 补充：画面中镀金面罩反射出举相机的人影，月面灰土与登月舱支腿可见；帧出自维基共享资源档案影像。
+
+## English
+
+面罩里映着拍照的人 (Neil A. Armstrong, c. 1969) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, 面罩里映着拍照的人 (Neil A. Armstrong, 1969) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

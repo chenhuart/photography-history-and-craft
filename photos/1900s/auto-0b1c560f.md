@@ -37,9 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T10:07:18'
   raw_license: Public domain
   credit: Arnold Genthe
-  description: After the Earthquake, San Francisco | Photograph; Photographs | This file was donated to Wikimedia
-    Commons as part of a project by the Metropolitan Museum of Art . See the Image and Data Resources Open Access
-    Policy | 1906 date QS:P571,+1906-00-00T00:00:00Z/9
+  description: After the Earthquake, San Francisco | Photograph; Photographs | This file was donated to Wikimedia Commons
+    as part of a project by the Metropolitan Museum of Art . See the Image and Data Resources Open Access Policy | 1906 date
+    QS:P571,+1906-00-00T00:00:00Z/9
   date_original: '1906'
   source_ref: File:After the Earthquake, San Francisco MET DT1636.jpg
   file_or_record: File:After the Earthquake, San Francisco MET DT1636.jpg
@@ -79,6 +79,13 @@ note: '一张 1906 年的纪实照片：「After the Earthquake, San Francisco�
   看这张照片先注意废墟的层次：倒下的墙、烟熏的梁与幸存的结构——灾难照片的看点在「对比」：什么塌了，什么还站着；一张照片里，一座城市的两个时刻并存。 灾难照片的看点在「对比」：什么塌了，什么还站着；一张照片里，一座城市的两个时刻并存——废墟与记忆同框。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《After the Earthquake, San Francisco ME》，作者或署名为Arnold Genthe，年代著录为1906。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'After the Earthquake, San Francisco ME by Arnold Genthe (c. 1906) is a photographic print work in the regional
+  visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed,
+  how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1906，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, After the Earthquake, San Francisco ME (Arnold Genthe, 1906) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![After the Earthquake, San Francisco ME](https://photo20c.chenhua.net/photos/1900s/auto-0b1c560f-b2ae1ee0.jpg)
@@ -88,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 根特是旧金山的摄影师，以记录唐人街与城市生活著称；1906 年 4 月 18 日的地震与随后大火摧毁了这座城市，他在灾后持续拍摄，留下旧金山重建前最后的日子。这类影像属于灾难纪实：废墟、临时营地与撤离的人群，构成一座城市断裂时刻的图像档案——照片既是新闻，也是证词。
 
 看这张照片先注意废墟的层次：倒下的墙、烟熏的梁与幸存的结构——灾难照片的看点在「对比」：什么塌了，什么还站着；一张照片里，一座城市的两个时刻并存。 灾难照片的看点在「对比」：什么塌了，什么还站着；一张照片里，一座城市的两个时刻并存——废墟与记忆同框。
+
+## English
+
+After the Earthquake, San Francisco ME by Arnold Genthe (c. 1906) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the North America sequence, After the Earthquake, San Francisco ME (Arnold Genthe, 1906) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

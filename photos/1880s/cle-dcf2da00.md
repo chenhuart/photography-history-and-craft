@@ -73,6 +73,16 @@ note: '一张约 1882 至 1887 年间的多帧拼页相片：一纸多帧的拼�
   这册页把三种不同的建筑与场景拼在一页上：行政官邸、牧师住宅与一帧无题影像——官方、宗教与日常在一张纸上同框，是 1880 年代驻地城镇的浓缩切片。Deen Dayal 的拼页生产方式让一张相纸承载多份记忆，也让后世得以按页重构当时的空间秩序；一页拼页就是一份驻地社会的地图。看这张照片先数页上各帧的位置与内容：建筑影像的拼贴不是随意组合——它本身就是驻地社会的地图；认出每帧属于谁，就读懂了那年的城镇。按页重构那年的空间秩序，是老照片留给观看者的作业。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Commissioner's house, Jhansi (recto); Reverend Holcomb's Bungalow (verso, top); 》，作者或署名为Raja
+  Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1882 and attributed to Raja Deen Dayal, Commissioner's house, Jhansi (recto); Reverend Holcomb's
+  Bungalow (verso, top); Untitled ( uses photographic print to address selected themes imagery in the visual culture of South
+  Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same
+  region and period.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Commissioner's house, Jhansi (recto); Reverend Holcomb's Bungalow (verso, top);  (Raja
+  Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![Commissioner's house, Jhansi (recto); Reverend Holcomb's Bungalow (verso, top); Untitled (verso, bottom)](https://photo19c.chenhua.net/photos/1880s/cle-dcf2da00-c270bd9e.jpg)
@@ -80,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张约 1882 至 1887 年间的多帧拼页相片：一纸多帧的拼页——正面为占西（Jhansi）专员公署（Commissioner’s house），背面顶部为霍姆库姆牧师（Reverend Holcomb）的居所，背面底部另载一帧无题影像。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.10），CC0 开放。
 
 这册页把三种不同的建筑与场景拼在一页上：行政官邸、牧师住宅与一帧无题影像——官方、宗教与日常在一张纸上同框，是 1880 年代驻地城镇的浓缩切片。Deen Dayal 的拼页生产方式让一张相纸承载多份记忆，也让后世得以按页重构当时的空间秩序；一页拼页就是一份驻地社会的地图。看这张照片先数页上各帧的位置与内容：建筑影像的拼贴不是随意组合——它本身就是驻地社会的地图；认出每帧属于谁，就读懂了那年的城镇。按页重构那年的空间秩序，是老照片留给观看者的作业。
+
+## English
+
+Dated around 1882 and attributed to Raja Deen Dayal, Commissioner's house, Jhansi (recto); Reverend Holcomb's Bungalow (verso, top); Untitled ( uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the South Asia sequence, Commissioner's house, Jhansi (recto); Reverend Holcomb's Bungalow (verso, top);  (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

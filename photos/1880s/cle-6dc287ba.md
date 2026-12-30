@@ -71,6 +71,14 @@ note: '一张 1887 年的纪实照片「Lord Dufferin and the Supreme Council of
   达夫林伯爵 1884 至 1888 年任印度副总督，这张合影记录的正是他任内与评议会成员的官方场合，与同年西姆拉随行影像构成同一政治脉络的档案。Deen Dayal 承接这类高层官方记录，说明其工作室已进入殖民权力的影像核心——能拍总督与评议会，本身就是一种资格认证。看这张照片先找位次：合影里的座位与站序是殖民地权力结构的直译——谁挨着副总督，谁就靠近决策中心；位次表比任何公文都更直观。位次表比任何公文都更直观——权力结构在合影里一目了然。能拍总督与评议会，本身就是摄影师工作室的资格认证。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Lord Dufferin and the Supreme Council of Government of India》，作者或署名为Raja Deen Dayal，年代著录为1887。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1887 by Raja Deen Dayal, Lord Dufferin and the Supreme Council of Government of India belongs
+  to the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected themes image within
+  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1887，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Lord Dufferin and the Supreme Council of Government of India (Raja Deen Dayal, 1887)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Lord Dufferin and the Supreme Council of Government of India](https://photo19c.chenhua.net/photos/1880s/cle-6dc287ba-d182afae.jpg)
@@ -78,3 +86,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张 1887 年的纪实照片「Lord Dufferin and the Supreme Council of Government of India」：达夫林伯爵（Lord Dufferin）与印度政府最高评议会（Supreme Council of Government of India）的合影。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2016.266.3），CC0 开放。
 
 达夫林伯爵 1884 至 1888 年任印度副总督，这张合影记录的正是他任内与评议会成员的官方场合，与同年西姆拉随行影像构成同一政治脉络的档案。Deen Dayal 承接这类高层官方记录，说明其工作室已进入殖民权力的影像核心——能拍总督与评议会，本身就是一种资格认证。看这张照片先找位次：合影里的座位与站序是殖民地权力结构的直译——谁挨着副总督，谁就靠近决策中心；位次表比任何公文都更直观。位次表比任何公文都更直观——权力结构在合影里一目了然。能拍总督与评议会，本身就是摄影师工作室的资格认证。
+
+## English
+
+Created around 1887 by Raja Deen Dayal, Lord Dufferin and the Supreme Council of Government of India belongs to the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the South Asia sequence, Lord Dufferin and the Supreme Council of Government of India (Raja Deen Dayal, 1887) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

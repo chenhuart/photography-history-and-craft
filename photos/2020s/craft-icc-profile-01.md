@@ -69,6 +69,13 @@ note: '一张 2026 年 7 月 3 日上午拍摄的照片：35 毫米 IT8 校准�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 9b010fb4b59283c9c4cd2145b8bd581602c259f1440505478dd134f68088e707
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《IT8 校准目标》，作者或署名为DYVER，年代著录为2026-07-03 08:52:28。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2026 by DYVER, 35mm IT8 Calibration Target LaserSoft.jpg belongs to the visual tradition of
+  transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2026-07-03 08:52:28，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, 35mm IT8 Calibration Target LaserSoft.jpg (DYVER, 2026) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -81,3 +88,9 @@ image_sha256: 9b010fb4b59283c9c4cd2145b8bd581602c259f1440505478dd134f68088e707
 看这张目标片先找色块阵列：每一格都是已标定的色值——扫描它、比对实测值，就是链路的一次体检；色块对了，剖面才可信。
 
 目标片上的色块按网格排列，从暖到冷、从深到浅铺开——每一格都是实验室标定过的色值，胶片形态的校准目标也因此便于随身携带与批量比对。
+
+## English
+
+Created around 2026 by DYVER, 35mm IT8 Calibration Target LaserSoft.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, 35mm IT8 Calibration Target LaserSoft.jpg (DYVER, 2026) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -75,6 +75,13 @@ note: '一张 1878–80 年间的蛋白印相照片：「Lalpura from the Ferry�
   看这张照片先找渡口的痕迹：船、绳索或浅滩如何点出「ferry」的位置——这类影像的看点是视角：站在河这头的距离感；再看村落在对岸的高度，那交代了它依山的格局。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Lalpura from the Ferry》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Lalpura from the Ferry by John Burke (c. 1878) is a albumen print work in the regional visual tradition tradition
+  of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and
+  colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1878–80，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Lalpura from the Ferry (John Burke, 1878) serves as a albumen print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Lalpura from the Ferry](https://photo19c.chenhua.net/photos/1870s/cle-72f08fc2-4703e9c9.jpg)
@@ -84,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这批照片多为 1878–80 年间英属印度军队在西北 frontier 的行军记录：拉尔普拉是开伯尔一带的村落与要塞，ferry（渡口）说明拍摄点在对岸的水边——渡口是这类 frontier 影像的常见机位：过河之前回望来村，村落、河面与远山构成一幅「抵达前的画面」；水在行军记录里从来不只是风景，它标记着路线与补给的节点。蛋白印相是当时照片复制的主流工艺，画面呈温润的银褐色调。Burke 的署名说明这批照片多与随军摄影团队相关，具体拍摄者身份以馆藏著录为准。
 
 看这张照片先找渡口的痕迹：船、绳索或浅滩如何点出「ferry」的位置——这类影像的看点是视角：站在河这头的距离感；再看村落在对岸的高度，那交代了它依山的格局。
+
+## English
+
+Lalpura from the Ferry by John Burke (c. 1878) is a albumen print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Lalpura from the Ferry (John Burke, 1878) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

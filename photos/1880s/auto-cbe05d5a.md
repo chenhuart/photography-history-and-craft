@@ -84,6 +84,14 @@ note: '一张 1888 年的摄影影像：埃菲尔铁塔施工工地上的 Decauv
   看这张照片先找轻便铁路的轨道与机车位置，再看它与塔身钢架的关系——工地的「血管」，就藏在这些细轨里。工地的「血管」，就藏在这些细轨里，它们是工程史的另一半。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Decauville railway on the construction site of the Eiffel Tower》，作者或署名为作者不详（源站未著录），年代著录为1888。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1888 and attributed to the attributed maker, Decauville railway on the construction site of the
+  Eiffel Tower uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part
+  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1888，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Decauville railway on the construction site of the Eiffel Tower (the attributed maker,
+  1888) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Decauville railway on the construction site of the Eiffel Tower](https://photo19c.chenhua.net/photos/1880s/auto-cbe05d5a-9bca85e0.jpg)
@@ -97,3 +105,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这类照片的价值在于：工程史不只有塔，还有为塔服务的临时基础设施。
 
 看这张照片先找轻便铁路的轨道与机车位置，再看它与塔身钢架的关系——工地的「血管」，就藏在这些细轨里。工地的「血管」，就藏在这些细轨里，它们是工程史的另一半。
+
+## English
+
+Dated around 1888 and attributed to the attributed maker, Decauville railway on the construction site of the Eiffel Tower uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, Decauville railway on the construction site of the Eiffel Tower (the attributed maker, 1888) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

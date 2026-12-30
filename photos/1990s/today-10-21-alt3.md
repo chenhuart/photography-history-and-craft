@@ -32,8 +32,8 @@ evidence:
   file_page: https://commons.wikimedia.org/wiki/File:Claude_Monet._The_Palazzo_Ducale,_Seen_from_San_Giorgio_Maggiore_(Le_Palais_Ducal_vu_de_Saint-Georges_Majeur),_1908_(48813686101).jpg
 audit:
   checked: '2026-11-16'
-note: '这是 1994 年 10 月 21 日「所羅門·古根漢美術館」主题的相关历史影像。图像本身并非美术馆建筑或馆内场景，而是一张绘画影像：从文件名推断，它是克劳德·莫奈 1908 年的《威尼斯总督宫，从圣乔治马焦雷看》（The
-  Palazzo Ducale, Seen from San Giorgio Maggiore）——莫奈晚年系列「威尼斯宫殿」中的一幅。记录署名 Claude Monet，来源维基共享资源，公有领域。
+note: '这是 1994 年 10 月 21 日「所羅門·古根漢美術館」主题的相关历史影像。图像本身并非美术馆建筑或馆内场景，而是一张绘画影像：从文件名推断，它是克劳德·莫奈 1908 年的《威尼斯总督宫，从圣乔治马焦雷看》（The Palazzo
+  Ducale, Seen from San Giorgio Maggiore）——莫奈晚年系列「威尼斯宫殿」中的一幅。记录署名 Claude Monet，来源维基共享资源，公有领域。
 
 
   莫奈 1908 年访问威尼斯，以总督宫为题连作多幅——同一建筑在不同光线与季节下的变奏，是印象派「系列绘画」的代表实践；这幅从圣乔治马焦雷岛望出去的总督宫，正是系列中的一件。图像与主题的关系在「藏品」这一层：所罗门·古根汉美术馆收藏有印象派重要作品，莫奈的威尼斯系列与它同属一条收藏脉络；主题锚记录
@@ -48,6 +48,13 @@ event_group_topic: 所羅門·古根漢美術館
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: 6abf32f7a65cc3eac0d61ae3510645a57a137676943a6667be6271e333c5244a
+description_zh: 本页是一件收录于世界图像序列的摄影文献《所羅門·古根漢美術館 · 影像 3》，作者或署名为Claude Monet，年代著录为1994-10-21。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: '所羅門·古根漢美術館 · 影像 3 by Claude Monet (c. 1994) is a photography work in the regional visual tradition tradition
+  of the world. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are
+  organised, and how the source record documents the object.'
+why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为1994-10-21，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the the world sequence, 所羅門·古根漢美術館 · 影像 3 (Claude Monet, 1994) serves as a photography example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 与「所羅門·古根漢美術館」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -63,3 +70,9 @@ image_sha256: 6abf32f7a65cc3eac0d61ae3510645a57a137676943a6667be6271e333c5244a
 莫奈 1908 年访问威尼斯，以总督宫为题连作多幅——同一建筑在不同光线与季节下的变奏，是印象派「系列绘画」的代表实践；这幅从圣乔治马焦雷岛望出去的总督宫，正是系列中的一件。图像与主题的关系在「藏品」这一层：所罗门·古根汉美术馆收藏有印象派重要作品，莫奈的威尼斯系列与它同属一条收藏脉络；主题锚记录 1994-10-21 当日事件，图像是更早年代的画作记录。
 
 看这幅图先找水的反光：莫奈用色块代替轮廓，总督宫的倒影在水里被拆成紫与绿的碎笔触——这就是印象派的看城方式。
+
+## English
+
+所羅門·古根漢美術館 · 影像 3 by Claude Monet (c. 1994) is a photography work in the regional visual tradition tradition of the world. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the the world sequence, 所羅門·古根漢美術館 · 影像 3 (Claude Monet, 1994) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

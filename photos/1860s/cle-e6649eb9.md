@@ -73,6 +73,13 @@ note: '一张约 1860 年的中国纪实照片：万里长城的全景。作者�
   看这张照片先找墙与山脊的关系：长城的走向如何被地形决定；再看有没有人——1860 年代的长城上，行人往往是最能说明「墙还在用」的细节。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Great Wall of China Panorama》，作者或署名为作者不详（源站未著录），年代著录为c. 1860。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Great Wall of China Panorama (the attributed maker, c. 1860) is a photographic print work from China, placed
+  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
+  and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为c. 1860，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the China sequence, Great Wall of China Panorama (the attributed maker, 1860) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Great Wall of China Panorama](https://photo19c.chenhua.net/photos/1860s/cle-e6649eb9-eb915d31.jpg)
@@ -82,3 +89,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代正是长城影像开始成批出现的年代：第二次鸦片战争前后，外国旅行者与摄影师随使团、军队进入中国北方，长城作为「帝国的边界」成为镜头最受欢迎的题材之一；本土摄影也在此时起步，城墙与山峦第一次被成规模地留在感光材料上。源站著录未详画面角度，但「全景」意味着长城沿山脊延伸的走向被完整收进画面——这是长城照片最经典的构图：墙是人造的，山是天然的，墙顺着山走，山托着墙。
 
 看这张照片先找墙与山脊的关系：长城的走向如何被地形决定；再看有没有人——1860 年代的长城上，行人往往是最能说明「墙还在用」的细节。
+
+## English
+
+Great Wall of China Panorama (the attributed maker, c. 1860) is a photographic print work from China, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the China sequence, Great Wall of China Panorama (the attributed maker, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

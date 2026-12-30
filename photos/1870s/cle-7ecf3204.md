@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 423e008733c256a454e8a2c15642b78d5e1c0b2cc788a776e2407d81e7f5db5d
 image_processing: long-edge-1600-q82
-note: '一张 1878–80 年间的蛋白印相照片：「River Gorge Above Lalpura」——拉尔普拉上游的峡谷。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号
-  2024.6.cc，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
+note: '一张 1878–80 年间的蛋白印相照片：「River Gorge Above Lalpura」——拉尔普拉上游的峡谷。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号 2024.6.cc，CC0
+  1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 
 
   这批照片多为 1878–80 年间英属印度军队在西北 frontier 的行军记录：拉尔普拉一带的河流在山地切出深峡，峡谷是行军路线上最难通过的节点——崖壁的陡缓、水流的走向与可绕行处，都被当作路线评估的对象拍摄下来；这类「地貌特写」在测绘影像里承担的是路书的职能。蛋白印相是当时照片复制的主流工艺：以蛋清与盐调感光纸分版接触印相，适合成批流通，画面呈温润的银褐色调，岩壁的纹理靠影调的细部呈现。Burke
@@ -75,6 +75,13 @@ note: '一张 1878–80 年间的蛋白印相照片：「River Gorge Above Lalpu
   看这张照片先读水的轨迹：河道在峡谷里如何转折——峡谷影像的看点是「时间的形状」：水切出的曲线就是地形的日记；再看崖壁的植被线，它交代了高度与水分，也就交代了行的难度。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《River Gorge Above Lalpura》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'River Gorge Above Lalpura by John Burke (c. 1878) is a albumen print work in the regional visual tradition
+  tradition of transregional contexts. The image opens a landscape theme: consider how the main subject is framed, how space
+  and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1878–80，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, River Gorge Above Lalpura (John Burke, 1878) serves as a albumen print
+  example of landscape imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![River Gorge Above Lalpura](https://photo19c.chenhua.net/photos/1870s/cle-7ecf3204-423e0087.jpg)
@@ -84,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这批照片多为 1878–80 年间英属印度军队在西北 frontier 的行军记录：拉尔普拉一带的河流在山地切出深峡，峡谷是行军路线上最难通过的节点——崖壁的陡缓、水流的走向与可绕行处，都被当作路线评估的对象拍摄下来；这类「地貌特写」在测绘影像里承担的是路书的职能。蛋白印相是当时照片复制的主流工艺：以蛋清与盐调感光纸分版接触印相，适合成批流通，画面呈温润的银褐色调，岩壁的纹理靠影调的细部呈现。Burke 的署名说明这批照片多与随军摄影团队相关，具体拍摄者身份以馆藏著录为准。
 
 看这张照片先读水的轨迹：河道在峡谷里如何转折——峡谷影像的看点是「时间的形状」：水切出的曲线就是地形的日记；再看崖壁的植被线，它交代了高度与水分，也就交代了行的难度。
+
+## English
+
+River Gorge Above Lalpura by John Burke (c. 1878) is a albumen print work in the regional visual tradition tradition of transregional contexts. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, River Gorge Above Lalpura (John Burke, 1878) serves as a albumen print example of landscape imagery and a point of comparison with related works from the same region and across regions.

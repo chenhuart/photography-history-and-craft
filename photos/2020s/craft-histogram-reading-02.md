@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-10T21:55:10'
   raw_license: CC BY 2.0
   credit: Own work
-  description: A close-up of a camera flash trigger being held, showcasing the control settings on the display screen.
-    The setting choices include ISO and aperture values, important for photography.
+  description: A close-up of a camera flash trigger being held, showcasing the control settings on the display screen. The
+    setting choices include ISO and aperture values, important for photography.
   date_original: '2020-05-05 16:51:18'
   source_ref: File:Detailed view of a camera flash trigger held in hand with settings displayed on screen.jpg
   file_or_record: File:Detailed view of a camera flash trigger held in hand with settings displayed on screen.jpg
@@ -70,6 +70,15 @@ note: '一张 2020 年 5 月 5 日下午拍摄的照片：手持引闪器的设�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 98b429485b5276cce72b31b49105b1b48c326747120f1475922b4456bd831393
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《手持引闪器设置屏》，作者或署名为Shixart1985，年代著录为2020-05-05 16:51:18。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Detailed view of a camera flash trigger held in hand with settings displayed on screen.jpg (Shixart1985, c.
+  2020) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the
+  theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the
+  source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2020-05-05 16:51:18，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Detailed view of a camera flash trigger held in hand with settings displayed
+  on  (Shixart1985, 2020) serves as a photographic print example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 
@@ -82,3 +91,9 @@ image_sha256: 98b429485b5276cce72b31b49105b1b48c326747120f1475922b4456bd831393
 看这块参数屏先找读数：输出档位、通道、组别都在屏上——参数屏与直方图同理，把感觉换成读数，判断才有依据。
 
 引闪器屏幕上的设置项在画面里占据中心位置——输出档位、通道与组别以数字形式排列，正是「把感觉换成读数」这句话在器材身上的具象化。
+
+## English
+
+Detailed view of a camera flash trigger held in hand with settings displayed on screen.jpg (Shixart1985, c. 2020) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Detailed view of a camera flash trigger held in hand with settings displayed on  (Shixart1985, 2020) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

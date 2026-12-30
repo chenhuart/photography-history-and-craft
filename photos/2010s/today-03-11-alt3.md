@@ -49,6 +49,13 @@ event_group_topic: 2011年日本東北地方太平洋近海地震
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: 877d7947bd8a4ff1f29862163b24ab3dce359db2c7dee4633789e43bc20346de
+description_zh: 本页是一件收录于世界图像序列的摄影文献《2011年日本東北地方太平洋近海地震 · 影像 3》，作者或署名为作者不详（源站未著录），年代著录为2010-03-11。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2010 by the attributed maker, 2011年日本東北地方太平洋近海地震 · 影像 3 belongs to the visual tradition of
+  the world and is rendered in photography. It can be read as a selected themes image within regional visual tradition: begin
+  with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为2010-03-11，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the the world sequence, 2011年日本東北地方太平洋近海地震 · 影像 3 (the attributed maker, 2010) serves as a photography example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 与「2011年日本東北地方太平洋近海地震」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -92,3 +99,9 @@ image_sha256: 877d7947bd8a4ff1f29862163b24ab3dce359db2c7dee4633789e43bc20346de
 主题锚 2010-03-11 是记录归属日，图像属 2011 年灾害记录，作为基础设施影响的补充收录。
 
 看这张图先找图表或影像里的数据：灾难的「能源」维度常被忽视——停电、断水与核事故，是地震海啸之后更长久的阴影：数据记录的价值，在于它把「后果」变成可量化的清单。
+
+## English
+
+Created around 2010 by the attributed maker, 2011年日本東北地方太平洋近海地震 · 影像 3 belongs to the visual tradition of the world and is rendered in photography. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the the world sequence, 2011年日本東北地方太平洋近海地震 · 影像 3 (the attributed maker, 2010) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

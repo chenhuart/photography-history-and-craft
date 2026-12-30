@@ -75,6 +75,15 @@ note: '一张 1887 年的照片：题名「辛迪亚王公、贵族与高级官�
   看这张照片先找队列的中心：王公的位置、坐具与华盖是权力坐标；再看服饰的等级差异——头巾形制、佩剑与项链的规制，是土邦宫廷身份的无声语言。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Maharaja Scindia, Nobles, and High Officials, Gwalior》，作者或署名为Raja Deen Dayal，年代著录为1887。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Maharaja Scindia, Nobles, and High Officials, Gwalior (Raja Deen Dayal, c. 1887) is a photographic print work
+  from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1887，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Maharaja Scindia, Nobles, and High Officials, Gwalior (Raja Deen Dayal,
+  1887) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Maharaja Scindia, Nobles, and High Officials, Gwalior](https://photo19c.chenhua.net/photos/1880s/cle-ff484ab9-6af60827.jpg)
@@ -84,3 +93,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 辛迪亚（Scindia）是马拉塔帝国最强悍的王公家族，瓜廖尔为其首府；王公在 1857 年兵变后选择效忠英廷，地位得以保全，宫廷仪式与肖像摄影随之繁盛。达亚尔是辛迪亚宫廷的常客，为王公与贵族留影是他的重要工作——团体肖像里，王公居中、贵族与官员分列两侧，队列本身就是一种政治地图：谁靠近权力，一目了然。1887 年正值孟买建省与英印帝国礼仪的鼎盛期，这类宫廷合影即其图像见证。
 
 看这张照片先找队列的中心：王公的位置、坐具与华盖是权力坐标；再看服饰的等级差异——头巾形制、佩剑与项链的规制，是土邦宫廷身份的无声语言。
+
+## English
+
+Maharaja Scindia, Nobles, and High Officials, Gwalior (Raja Deen Dayal, c. 1887) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Maharaja Scindia, Nobles, and High Officials, Gwalior (Raja Deen Dayal, 1887) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -64,8 +64,7 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: a696be6cb5feea617d13850a9ba906ac7e577cd1612a549fc4ad945931038e10
 image_processing: long-edge-1600-q82
-note: '一张约 1860 年的照片：《特拉华与哈得孙运河公司 F 号斜面升船机》。记录署名美国摄影师托马斯·H·约翰逊（Thomas H. Johnson，约 1821 年生），藏克利夫兰艺术博物馆（编号 2002.42），CC0
-  开放。源站未附著录描述，画面以题名为准。
+note: '一张约 1860 年的照片：《特拉华与哈得孙运河公司 F 号斜面升船机》。记录署名美国摄影师托马斯·H·约翰逊（Thomas H. Johnson，约 1821 年生），藏克利夫兰艺术博物馆（编号 2002.42），CC0 开放。源站未附著录描述，画面以题名为准。
 
   斜面升船机（inclined plane）是运河时代的工程装置：煤船在斜坡铁轨上被绞车提升或下放，以翻越分水岭高地；特拉华与哈得孙公司是 19 世纪纽约州的主要运煤商。这类照片把工业设备当作景观拍摄，是「工程纪念摄影」的早期形态——机器值得被拍，因为机器改变了国土。
 
@@ -74,6 +73,14 @@ note: '一张约 1860 年的照片：《特拉华与哈得孙运河公司 F 号�
   补充：画面为斜面升船机，机械与运河构成主体；观看时先找升船机的结构，再看运河的走向。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Inclined Plane F, Delaware and Hudson Canal Co.》，作者或署名为Thomas H. Johnson，年代著录为c. 1860。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Inclined Plane F, Delaware and Hudson Canal Co. by Thomas H. Johnson (c. 1860) is a photographic print work
+  in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main
+  subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为c. 1860，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Inclined Plane F, Delaware and Hudson Canal Co. (Thomas H. Johnson, 1860) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Inclined Plane F, Delaware and Hudson Canal Co.](https://photo19c.chenhua.net/photos/1860s/cle-33f824bd-a696be6c.jpg)
@@ -84,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这张照片先找轨道坡度与船体位置：升船机照片的核心是「高度」与「重量」的对抗，影像里的绞车、铁轨与运河水面共同说明一段地理如何被工程折平。
 补充：画面为斜面升船机，机械与运河构成主体；观看时先找升船机的结构，再看运河的走向。
+
+## English
+
+Inclined Plane F, Delaware and Hudson Canal Co. by Thomas H. Johnson (c. 1860) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the North America sequence, Inclined Plane F, Delaware and Hudson Canal Co. (Thomas H. Johnson, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

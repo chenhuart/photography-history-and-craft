@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T12:09:56'
   raw_license: Public domain
   credit: Orientalist
-  description: Wells - Mosque of Kairouan - Postcard 1900 | Water wells in the Courtyard of the Great Mosque of
-    Kairouan , Tunisia. Postcard from 1900. | Old Postcard | 1900
+  description: Wells - Mosque of Kairouan - Postcard 1900 | Water wells in the Courtyard of the Great Mosque of Kairouan ,
+    Tunisia. Postcard from 1900. | Old Postcard | 1900
   date_original: '1900'
   source_ref: File:Wells - Mosque of Kairouan - Postcard 1900.jpg
   file_or_record: File:Wells - Mosque of Kairouan - Postcard 1900.jpg
@@ -77,6 +77,14 @@ note: '一张 1900 年的明信片：突尼斯凯鲁万大清真寺庭院里的�
   源站著录很简短：凯鲁万大清真寺庭院中的水井，1900 年的明信片。凯鲁万是北非最古老的城镇之一，其大清真寺始建于 9 世纪，庭院里的水井数百年来服务于礼拜前的净礼——这是伊斯兰建筑的公认配置。明信片在世纪之交是标准化的旅游纪念品：印好的景观加几句题字，把远方的宗教空间压缩成可以寄走的尺寸。看这张卡先找庭院与井的相对位置，再想净礼的场景——水在画面里既是设施，也是仪式的一部分。世纪之交的突尼斯是法国保护领，明信片工业恰在鼎盛期：欧洲游客把北非的清真寺、市场与水井打包寄回国内。这类影像记录了圣地景观的商品化过程，也留下了宗教空间在旅游目光下的样子。看这张卡先找井口与庭院铺地的关系——水在伊斯兰建筑里从来不只是工程。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的明信片文献《Wells - Mosque of Kairouan - Postcard 1900》，作者或署名为Orientalist，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1900 and attributed to Orientalist, Wells - Mosque of Kairouan - Postcard 1900 uses photographic
+  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件明信片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Wells - Mosque of Kairouan - Postcard 1900 (Orientalist, 1900) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Wells - Mosque of Kairouan - Postcard 1900](https://photo20c.chenhua.net/photos/1900s/auto-a1c56b08-ebd8ae41.jpg)
@@ -84,3 +92,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张 1900 年的明信片：突尼斯凯鲁万大清真寺庭院里的水井。记录署名 Orientalist（东方主义题材明信片的惯常署名方式），来源维基共享资源，公有领域。
 
 源站著录很简短：凯鲁万大清真寺庭院中的水井，1900 年的明信片。凯鲁万是北非最古老的城镇之一，其大清真寺始建于 9 世纪，庭院里的水井数百年来服务于礼拜前的净礼——这是伊斯兰建筑的公认配置。明信片在世纪之交是标准化的旅游纪念品：印好的景观加几句题字，把远方的宗教空间压缩成可以寄走的尺寸。看这张卡先找庭院与井的相对位置，再想净礼的场景——水在画面里既是设施，也是仪式的一部分。世纪之交的突尼斯是法国保护领，明信片工业恰在鼎盛期：欧洲游客把北非的清真寺、市场与水井打包寄回国内。这类影像记录了圣地景观的商品化过程，也留下了宗教空间在旅游目光下的样子。看这张卡先找井口与庭院铺地的关系——水在伊斯兰建筑里从来不只是工程。
+
+## English
+
+Dated around 1900 and attributed to Orientalist, Wells - Mosque of Kairouan - Postcard 1900 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Wells - Mosque of Kairouan - Postcard 1900 (Orientalist, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

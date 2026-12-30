@@ -71,6 +71,14 @@ note: '一张 2015 年 3 月 8 日拍摄的桌面静物照片：各种物件摆�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: bfcf4f4e7a1a134d5fb43dc7bf81ac3805ec358a64c15687d5bbb6bfcf85a910
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《桌面静物》，作者或署名为Ruth Hartnup from Vancouver, Canada，年代著录为2015-03-08 10:34。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 2015 and attributed to Ruth Hartnup from Vancouver, Canada, Still life - various objects on table.jpg
+  uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part
+  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2015-03-08 10:34，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Still life - various objects on table.jpg (Ruth Hartnup from Vancouver,
+  Canada, 2015) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 
@@ -85,3 +93,9 @@ image_sha256: bfcf4f4e7a1a134d5fb43dc7bf81ac3805ec358a64c15687d5bbb6bfcf85a910
 静物是练习布光的理想题材：物件不会动、可以反复摆位，每一次调整都能立刻在取景器里看到结果——主件最亮、陪衬次之、留白透气。
 
 看这张静物先分主次：找出最亮的那一件，再看它的亮度是否明显高于陪衬——三档亮度排布就是这类照片的骨架。
+
+## English
+
+Dated around 2015 and attributed to Ruth Hartnup from Vancouver, Canada, Still life - various objects on table.jpg uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Still life - various objects on table.jpg (Ruth Hartnup from Vancouver, Canada, 2015) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

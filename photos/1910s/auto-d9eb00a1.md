@@ -39,11 +39,11 @@ license_snapshot:
   fetched_at: '2026-11-09T11:43:31'
   raw_license: Public domain
   credit: Henry Bowers (1883 - 1912)
-  description: 'Terra Nova expedition at the South Pole - LOC 3a11311u | Members of the Terra Nova expedition at
-    the South Pole: Robert F. Scott, Lawrence Oates, Henry R. Bowers, Edward A. Wilson, and Edgar Evans. | This
-    image is available from the United States Library of Congress ''s Prints and Photographs division under the
-    digital ID cph.3a11311 . This tag does not indicate the copyright status of the attached work. A normal copyright
-    tag is still required. See Commons:Licensing . | Taken on 18 January 1912'
+  description: 'Terra Nova expedition at the South Pole - LOC 3a11311u | Members of the Terra Nova expedition at the South
+    Pole: Robert F. Scott, Lawrence Oates, Henry R. Bowers, Edward A. Wilson, and Edgar Evans. | This image is available from
+    the United States Library of Congress ''s Prints and Photographs division under the digital ID cph.3a11311 . This tag
+    does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing
+    . | Taken on 18 January 1912'
   date_original: '1912'
   source_ref: File:Terra Nova expedition at the South Pole - LOC 3a11311u.jpg
   file_or_record: File:Terra Nova expedition at the South Pole - LOC 3a11311u.jpg
@@ -84,6 +84,14 @@ note: '一张约 1912 年的纪实照片：新西兰『新发现号』（Terra N
   来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先注意构图与同系列版本的差异：站位与角度的细微变化说明拍摄是系列作业——一张五人照的多个版本，本身就是一段被反复确认的历史；注意雪原上没有参照物的空旷，那是极地的真实尺度，也是五个人最后的舞台。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于极地图像序列的纪实照片文献《Terra Nova expedition at the South Pole》，作者或署名为Henry Bowers，年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Terra Nova expedition at the South Pole by Henry Bowers (c. 1912) is a photographic print work in the regional
+  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
+  is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为极地序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Terra Nova expedition at the South Pole (Henry Bowers, 1912) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Terra Nova expedition at the South Pol](https://photo20c.chenhua.net/photos/1910s/auto-d9eb00a1-6b969b8e.jpg)
@@ -93,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Scott 探险队 1912 年 1 月抵达南极点后返程遇难；队员 Bowers 拍摄的五人集体照有多个版本存世，分别刊行于著作与档案。这批照片是南极探险影像最著名的构图之一：五人在白色荒原上并立，既是记录，也是探险队自我形象的塑造——在极限环境中，合影是一种宣告：我们到过这里。
 
 来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先注意构图与同系列版本的差异：站位与角度的细微变化说明拍摄是系列作业——一张五人照的多个版本，本身就是一段被反复确认的历史；注意雪原上没有参照物的空旷，那是极地的真实尺度，也是五个人最后的舞台。
+
+## English
+
+Terra Nova expedition at the South Pole by Henry Bowers (c. 1912) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Terra Nova expedition at the South Pole (Henry Bowers, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

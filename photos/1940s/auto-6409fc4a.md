@@ -39,21 +39,18 @@ license_snapshot:
   fetched_at: '2026-11-09T11:35:38'
   raw_license: Public domain
   credit: 'Contributor(s): Queensland Newspapers Pty Ltd'
-  description: StateLibQld 1 203576 Shop girls applauding RAAF recruits marching along Queen Street, Brisbane, 1940
-    | Shop girls applauding RAAF recruits marching along Queen Street, Brisbane, 1940. Spectators are leaning out
-    the windows of a building, throwing tickertape and cheering the recruits. A group of men are seated on the shop
-    awning which has a sign Drysdale & Ridgway Pty. Ltd., 64 Bowen Bridge Road, Brisbane written on it. | Item is
-    held by John Oxley Library, State Library of Queensland. | 1940-08-08
+  description: StateLibQld 1 203576 Shop girls applauding RAAF recruits marching along Queen Street, Brisbane, 1940 | Shop
+    girls applauding RAAF recruits marching along Queen Street, Brisbane, 1940. Spectators are leaning out the windows of
+    a building, throwing tickertape and cheering the recruits. A group of men are seated on the shop awning which has a sign
+    Drysdale & Ridgway Pty. Ltd., 64 Bowen Bridge Road, Brisbane written on it. | Item is held by John Oxley Library, State
+    Library of Queensland. | 1940-08-08
   date_original: '1940'
-  source_ref: File:StateLibQld 1 203576 Shop girls applauding RAAF recruits marching along Queen Street, Brisbane,
-    1940.jpg
-  file_or_record: File:StateLibQld 1 203576 Shop girls applauding RAAF recruits marching along Queen Street, Brisbane,
-    1940.jpg
+  source_ref: File:StateLibQld 1 203576 Shop girls applauding RAAF recruits marching along Queen Street, Brisbane, 1940.jpg
+  file_or_record: File:StateLibQld 1 203576 Shop girls applauding RAAF recruits marching along Queen Street, Brisbane, 1940.jpg
 evidence:
   claim: 1940 《StateLibQld 1 203576 Shop girls applau》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:StateLibQld 1 203576 Shop girls applauding RAAF recruits marching along Queen Street, Brisbane,
-    1940.jpg
+  catalog_id: File:StateLibQld 1 203576 Shop girls applauding RAAF recruits marching along Queen Street, Brisbane, 1940.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:StateLibQld_1_203576_Shop_girls_applauding_RAAF_recruits_marching_along_Queen_Street,_Brisbane,_1940.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -87,6 +84,15 @@ note: '一张 1940 年的布里斯班纪实照片：昆士兰州女王街（Quee
   看这张照片先看欢呼的位置：窗口里的人、篷顶上的人、街上的人——一条街的欢迎，就是一场全民动员的侧写。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《StateLibQld 1 203576 Shop girls applauding RAAF recruits marching along Queen St》，作者或署名为作者不详（源站未著录），年代著录为1940。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: StateLibQld 1 203576 Shop girls applauding RAAF recruits marching along Queen Street, Bris (the attributed
+  maker, c. 1940) is a photographic print work from Oceania, placed within regional visual tradition and centred on the theme
+  of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source
+  page for title, medium and collection details.
+why_here_zh: 该条目为大洋洲序列补充一件纪实照片样本，年代著录为1940，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Oceania sequence, StateLibQld 1 203576 Shop girls applauding RAAF recruits marching along Queen St (the
+  attributed maker, 1940) serves as a photographic print example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 ![StateLibQld 1 203576 Shop girls applau](https://photo20c.chenhua.net/photos/1940s/auto-6409fc4a-0f29244f.jpg)
@@ -96,3 +102,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1940 年二战正酣，澳大利亚各地以游行与欢迎仪式支持参军者；布里斯班的女王街是城市商业主轴，新兵队伍经过时，商店店员与学生成为最热情的观众；欢迎仪式既是鼓舞士气，也是向社区宣告参军的责任。这类照片多为报社摄影记者拍摄，属于战时动员的公共仪式记录，底片后来入藏州立图书馆。
 
 看这张照片先看欢呼的位置：窗口里的人、篷顶上的人、街上的人——一条街的欢迎，就是一场全民动员的侧写。
+
+## English
+
+StateLibQld 1 203576 Shop girls applauding RAAF recruits marching along Queen Street, Bris (the attributed maker, c. 1940) is a photographic print work from Oceania, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Oceania sequence, StateLibQld 1 203576 Shop girls applauding RAAF recruits marching along Queen St (the attributed maker, 1940) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

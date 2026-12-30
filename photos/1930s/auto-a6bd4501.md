@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T10:07:26'
   raw_license: Public domain
   credit: Gus Pasquerella
-  description: Hindenburg burning | The Zeppelin LZ 129 Hindenburg catching fire on May 6 , 1937 at Lakehurst Naval
-    Air Station in New Jersey . | http://www.lakehurst.navy.mil/nlweb/images/1213d.gif | 1937-05-06
+  description: Hindenburg burning | The Zeppelin LZ 129 Hindenburg catching fire on May 6 , 1937 at Lakehurst Naval Air Station
+    in New Jersey . | http://www.lakehurst.navy.mil/nlweb/images/1213d.gif | 1937-05-06
   date_original: '1937'
   source_ref: File:Hindenburg burning.jpg
   file_or_record: File:Hindenburg burning.jpg
@@ -81,6 +81,13 @@ note: '一张 1937 年 5 月 6 日的新闻照片：兴登堡号燃烧。摄影�
   Pasquarella 的兴登堡照片以现场视角著称，这张记录的是起火阶段的艇身状态；美国海军莱克赫斯特基地的档案收藏说明军方对灾难记录的参与，系列照片互为版本参照。看这张照片先找火焰与艇身的关系——起火阶段的结构状态；一张照片里的火，是飞艇时代终点的视觉证词。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Hindenburg burning》，作者或署名为Gus Pasquerella，年代著录为1937。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Hindenburg burning by Gus Pasquerella (c. 1937) is a photographic print work in the regional visual tradition
+  tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how
+  space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1937，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Hindenburg burning (Gus Pasquerella, 1937) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Hindenburg burning](https://photo20c.chenhua.net/photos/1930s/auto-a6bd4501-ae0ff0f5.jpg)
@@ -92,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 兴登堡号灾难发生于 1937 年 5 月 6 日；美国海军莱克赫斯特基地的档案收藏说明军方对灾难记录的参与；Pasquarella 的系列照片是兴登堡影像档案的核心组成，与同批其他版本互为参照。
 
 Pasquarella 的兴登堡照片以现场视角著称，这张记录的是起火阶段的艇身状态；美国海军莱克赫斯特基地的档案收藏说明军方对灾难记录的参与，系列照片互为版本参照。看这张照片先找火焰与艇身的关系——起火阶段的结构状态；一张照片里的火，是飞艇时代终点的视觉证词。
+
+## English
+
+Hindenburg burning by Gus Pasquerella (c. 1937) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Hindenburg burning (Gus Pasquerella, 1937) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -37,11 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-08T22:14:43'
   raw_license: Public domain
   credit: Toni Frissell
-  description: 'London V2 Frissell2 | Battersea incident, England, January 1945--girl among the ruins, British flag
-    overhead. Corresponds to V2 rocket bombing of Battersea, in London, of 27 January 1945: 17 people killed, 20
-    houses destroyed, dozens more houses damaged. | This image is available from the United States Library of Congress
-    ''s Prints and Photographs division under the digital ID cph.3g04327 . This tag does not indicate the copyright
-    status of the attached work. A normal copyright tag is still required. See Commons:Licensing . | [1945 January]'
+  description: 'London V2 Frissell2 | Battersea incident, England, January 1945--girl among the ruins, British flag overhead.
+    Corresponds to V2 rocket bombing of Battersea, in London, of 27 January 1945: 17 people killed, 20 houses destroyed, dozens
+    more houses damaged. | This image is available from the United States Library of Congress ''s Prints and Photographs division
+    under the digital ID cph.3g04327 . This tag does not indicate the copyright status of the attached work. A normal copyright
+    tag is still required. See Commons:Licensing . | [1945 January]'
   date_original: '1945'
   source_ref: File:London V2 Frissell2.jpg
   file_or_record: File:London V2 Frissell2.jpg
@@ -72,8 +72,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: aba69c95c81bfe7dbcbb1c142cc1ea78409664281acb39844e6885d6569ae73d
 image_processing: long-edge-1600-q82
-note: '一张 1945 年 1 月的伦敦纪实照片：巴特西（Battersea）V-2 火箭袭击现场，一名女孩站在废墟之间，头顶飘着英国国旗。源站著录写明，这对应 1945 年 1 月 27 日伦敦巴特西的 V-2 火箭轰炸：17
-  人丧生，20 栋房屋被毁，数十栋受损。记录署名托尼·弗里塞尔（Toni Frissell），影像由美国国会图书馆版画与摄影部藏（数字编号 cph.3g04327），经维基共享资源开放，公有领域。
+note: '一张 1945 年 1 月的伦敦纪实照片：巴特西（Battersea）V-2 火箭袭击现场，一名女孩站在废墟之间，头顶飘着英国国旗。源站著录写明，这对应 1945 年 1 月 27 日伦敦巴特西的 V-2 火箭轰炸：17 人丧生，20
+  栋房屋被毁，数十栋受损。记录署名托尼·弗里塞尔（Toni Frissell），影像由美国国会图书馆版画与摄影部藏（数字编号 cph.3g04327），经维基共享资源开放，公有领域。
 
 
   V-2 火箭是世界上第一种实用化的弹道导弹，1944 年 9 月起从低地国家射向伦敦，无法预警、无法拦截；伦敦市民在持续轰炸中坚持生活。弗里塞尔是战时驻欧的美国摄影记者，她的镜头记录了 V-2 灾后的现场——女孩与国旗的并置，是灾难影像里少见的象征构图——旗帜与瓦砾同框，恐惧与坚持同帧。
@@ -82,6 +82,13 @@ note: '一张 1945 年 1 月的伦敦纪实照片：巴特西（Battersea）V-2 
   看这张照片先看人物与旗帜：女孩在废墟中的位置、国旗的朝向——一张照片把恐惧与坚持同时拍了下来。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《London V2 Frissell2》，作者或署名为Toni Frissell，年代著录为1945。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'London V2 Frissell2 by Toni Frissell (c. 1945) is a photographic print work in the regional visual tradition
+  tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour
+  are organised, and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1945，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, London V2 Frissell2 (Toni Frissell, 1945) serves as a photographic print example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![London V2 Frissell2](https://photo20c.chenhua.net/photos/1940s/auto-8d9da4fa-aba69c95.jpg)
@@ -91,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 V-2 火箭是世界上第一种实用化的弹道导弹，1944 年 9 月起从低地国家射向伦敦，无法预警、无法拦截；伦敦市民在持续轰炸中坚持生活。弗里塞尔是战时驻欧的美国摄影记者，她的镜头记录了 V-2 灾后的现场——女孩与国旗的并置，是灾难影像里少见的象征构图——旗帜与瓦砾同框，恐惧与坚持同帧。
 
 看这张照片先看人物与旗帜：女孩在废墟中的位置、国旗的朝向——一张照片把恐惧与坚持同时拍了下来。
+
+## English
+
+London V2 Frissell2 by Toni Frissell (c. 1945) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, London V2 Frissell2 (Toni Frissell, 1945) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T09:42:33'
   raw_license: Public domain
   credit: Frances Benjamin Johnston
-  description: Alice Roosevelt Longworth wedding gown | Alice Roosevelt Longworth 's wedding gown. | This image
-    is available from the United States Library of Congress 's Prints and Photographs division under the digital
-    ID cph.3b29772 . This tag does not indicate the copyright status of the attached work. A normal copyright tag
-    is still required. See Commons:Licensing . | 1906
+  description: Alice Roosevelt Longworth wedding gown | Alice Roosevelt Longworth 's wedding gown. | This image is available
+    from the United States Library of Congress 's Prints and Photographs division under the digital ID cph.3b29772 . This
+    tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing
+    . | 1906
   date_original: '1906'
   source_ref: File:Alice Roosevelt Longworth wedding gown.jpg
   file_or_record: File:Alice Roosevelt Longworth wedding gown.jpg
@@ -75,13 +75,20 @@ note: '一张 1906 年的黑白纪实照片：爱丽丝·罗斯福·朗沃思（
   cph.3b29772，公有领域。源站著录写明：这是爱丽丝·罗斯福·朗沃思的婚纱。
 
 
-  爱丽丝·罗斯福是总统西奥多·罗斯福之女，1906 年与国会职员 Nicholas Longworth 的婚礼是美国历史上第一场由国会无线电台转播的白宫事件，「华盛顿的婚礼」成为全国话题；Frances Benjamin
-  Johnston 是华盛顿特区最重要的肖像与纪实摄影师之一，曾为白宫与政要拍摄影像。这张照片记录的不是婚礼本身，而是那件礼服——服装作为历史证物的档案类型：礼服是公众事件的物质残留。照片经维基共享资源开放，公有领域。
+  爱丽丝·罗斯福是总统西奥多·罗斯福之女，1906 年与国会职员 Nicholas Longworth 的婚礼是美国历史上第一场由国会无线电台转播的白宫事件，「华盛顿的婚礼」成为全国话题；Frances Benjamin Johnston 是华盛顿特区最重要的肖像与纪实摄影师之一，曾为白宫与政要拍摄影像。这张照片记录的不是婚礼本身，而是那件礼服——服装作为历史证物的档案类型：礼服是公众事件的物质残留。照片经维基共享资源开放，公有领域。
 
 
   看这张照片先找礼服的廓形与细节：1906 年的婚纱廓形——S 形裙身、蕾丝与拖尾——就是一个爱德华时代上流婚礼的全部语法。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Alice Roosevelt Longworth wedding gown》，作者或署名为Frances Benjamin Johnston，年代著录为1906。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1906 by Frances Benjamin Johnston, Alice Roosevelt Longworth wedding gown belongs to the visual
+  tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within
+  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1906，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Alice Roosevelt Longworth wedding gown (Frances Benjamin Johnston, 1906)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Alice Roosevelt Longworth wedding gown](https://photo20c.chenhua.net/photos/1900s/auto-6ce3fabe-0656387d.jpg)
@@ -91,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 爱丽丝·罗斯福是总统西奥多·罗斯福之女，1906 年与国会职员 Nicholas Longworth 的婚礼是美国历史上第一场由国会无线电台转播的白宫事件，「华盛顿的婚礼」成为全国话题；Frances Benjamin Johnston 是华盛顿特区最重要的肖像与纪实摄影师之一，曾为白宫与政要拍摄影像。这张照片记录的不是婚礼本身，而是那件礼服——服装作为历史证物的档案类型：礼服是公众事件的物质残留。照片经维基共享资源开放，公有领域。
 
 看这张照片先找礼服的廓形与细节：1906 年的婚纱廓形——S 形裙身、蕾丝与拖尾——就是一个爱德华时代上流婚礼的全部语法。
+
+## English
+
+Created around 1906 by Frances Benjamin Johnston, Alice Roosevelt Longworth wedding gown belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Alice Roosevelt Longworth wedding gown (Frances Benjamin Johnston, 1906) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -68,8 +68,22 @@ note: 一张约 1900 年代拍摄的纪实照片：印度东南部海岸的马�
   1900 年代的照片多为干版拍摄、蛋白或明胶银盐印相，画面影调偏平、细节集中于中景，当时多以明信片或旅行相册的形式流通，把传奇岩石与周边海岸一起记录进影像。克利夫兰艺术博物馆以 CC0 开放这张照片，意味着它可以被随意复制、修改与商业使用。看这张照片先找巨岩与地平线的比例关系——体量感就是这块自然奇观的全部叙事，再看岩石底部的植被与地面，那是它被镜头记录时的日常环境。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Krishna's Butter Ball, Mahabalipuram》，作者或署名为Unidentified，年代著录为c. 1900s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Krishna's Butter Ball, Mahabalipuram (Unidentified, c. 1900) is a photographic print work from transregional
+  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1900s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Krishna's Butter Ball, Mahabalipuram (Unidentified, 1900) serves as a
+  photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Krishna's Butter Ball, Mahabalipuram](https://photo20c.chenhua.net/photos/1900s/cle-b2ba9876-333e7427.jpg)
 
 一张约 1900 年代拍摄的纪实照片：印度东南部海岸的马哈巴利普拉姆，那块著名的巨岩「克里希纳的奶油球」静卧在花岗岩坡地上。记录署名不详，来源为克利夫兰艺术博物馆，馆藏编号 2019.68，以 CC0 开放。马哈巴利普拉姆位于今泰米尔纳德邦海岸，是一处聚集了帕拉瓦时代岩石雕刻与神庙遗址的海岸地点；这块巨岩因形似克里希纳神而得名，在当地口述传统与旅行记录中早已出名。这类约 1900 年代的照片多为干版拍摄、蛋白或明胶银盐印相，画面影调偏平、细节集中于中景，当时多以明信片或旅行相册的形式流通，把传奇岩石与周边海岸一起记录进影像。克利夫兰艺术博物馆以 CC0 开放这张照片，意味着它可以被随意复制、修改与商业使用。看这张照片先找巨岩与地平线的比例关系——体量感就是这块自然奇观的全部叙事，再看岩石底部的植被与地面，那是它被镜头记录时的日常环境。
+
+## English
+
+Krishna's Butter Ball, Mahabalipuram (Unidentified, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Krishna's Butter Ball, Mahabalipuram (Unidentified, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

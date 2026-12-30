@@ -4,12 +4,12 @@ collection: photos
 content_type: photograph
 type_evidence: Wikimedia Commons 文件页与许可元数据（Public domain）；2026-12-29核对文件页、作者、年代与来源
 review_status: clean
-title: 《Migratory boy in squatter camp. Has come to Yakima Valley for the third year to pick hops. Mother "You'd
-  be surprised what that boy can pick." Washing》
-title_en: Migratory boy in squatter camp. Has come to Yakima Valley for the third year to pick hops. Mother "You'd
-  be surprised what that boy can pick." Washing
-title_original: Migratory boy in squatter camp. Has come to Yakima Valley for the third year to pick hops. Mother
-  "You'd be surprised what that boy can pick." Washing
+title: 《Migratory boy in squatter camp. Has come to Yakima Valley for the third year to pick hops. Mother "You'd be surprised
+  what that boy can pick." Washing》
+title_en: Migratory boy in squatter camp. Has come to Yakima Valley for the third year to pick hops. Mother "You'd be surprised
+  what that boy can pick." Washing
+title_original: Migratory boy in squatter camp. Has come to Yakima Valley for the third year to pick hops. Mother "You'd be
+  surprised what that boy can pick." Washing
 title_note: 中文题名为编者译名；英文题名依维基共享资源文件页。
 year: 1939
 date_label: '1939'
@@ -58,41 +58,31 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 58bb563bdbc0a4b2df7954c1f4fce9ad851787ca75c42e3fdc7759bf50455d51
 image_processing: long-edge-1600-q82
-image_alt_zh: 《Migratory boy in squatter camp. Has come to Yakima Valley for the third year to pick hops. Mother
-  "You'd be surprised what that boy can pick." Washing》（Dorothea Lange，1939）
-image_alt_en: Migratory boy in squatter camp. Has come to Yakima Valley for the third year to pick hops. Mother
-  "You'd be surprised what that boy can pick." Washing (Dorothea Lange, 1939)
+image_alt_zh: 《Migratory boy in squatter camp. Has come to Yakima Valley for the third year to pick hops. Mother "You'd be
+  surprised what that boy can pick." Washing》（Dorothea Lange，1939）
+image_alt_en: Migratory boy in squatter camp. Has come to Yakima Valley for the third year to pick hops. Mother "You'd be
+  surprised what that boy can pick." Washing (Dorothea Lange, 1939)
 image_credit: 维基共享资源，Public domain；原作：Dorothea Lange；文件页核对 2026-12-29
 image_credit_en: 'Wikimedia Commons, Public domain; maker: Dorothea Lange; file page checked 2026-12-29'
 year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
-provenance_note: 维基共享资源文件页：File:Migratory boy in squatter camp. Has come to Yakima Valley for the third year to
-  pick hops. Mother "You'd be surprised what that boy can pick." Washington, Yakima Valley.jpg；Public domain；数字复制件。
-description_zh: 《Migratory boy in squatter camp. Has come to Yakima Valley for the third year to pick hops. Mother
-  "You'd be surprised what that boy can pick." Washing》是美洲的一件纪实摄影作品，来源页著录创作年代约为1939年，作者为Dorothea Lange。本条目依据维基共享资源文件页及其许可元数据整理，作为美洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: 'TMS ID: 24779 TMS Object Number: 020345-E Universal Unique Identifier (UUID): 4237c770-9760-0136-61ba-025706d15eb4'
-note: '《Migratory boy in squatter camp. Has come to Yakima Valley for the third year to pick hops. Mother "You''d
-  be surprised what that boy can pick." Washing》是美洲的一件纪实摄影作品，来源页著录创作年代约为1939年，作者为Dorothea Lange。本条目依据维基共享资源文件页及其许可元数据整理，作为美洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  美洲的图像历史跨越多种媒介、语言与政治共同体。纪实摄影作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  美洲图像史横跨原住民、欧洲殖民、非洲移民与独立后的多民族社会：从殖民时期宗教画、种姓图与风景画，到19世纪以来的历史画、现代主义与摄影。阅读时需关注殖民权力、奴隶制与土地掠夺如何进入图像，同时辨认本地画家与社群自身的观看方式。
-
-
-  本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入美洲的纪实摄影样本，用于完成区域配额并扩展该地区在1939年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先看取景、人物姿态、服饰与环境细节，再核对来源页所记摄影者、年代、工艺与收藏信息，并注意摄影者与被摄者之间的观看关系。'
-purpose_zh: 补入美洲的纪实摄影样本，用于完成区域配额并扩展该地区在1939年前后图像脉络中的覆盖。
-purpose_en: Adds a documentary photograph sample from The Americas to complete the regional quota and broaden coverage
-  around 1939.
-why_here_zh: 《Migratory boy in squatter camp. Has come to Yakima Valley for the third year to pick hops. Mother
-  "You'd be surprised what that boy can pick." Washing》（Dorothea Lange，约1939年）补入美洲序列，以纪实摄影题材扩展该区域在1939年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: Migratory boy in squatter camp. Has come to Yakima Valley for the third year to pick hops. Mother "You'd
-  be surprised what that boy can pick." Washing (Dorothea Lange, c. 1939) joins the The Americas sequence as a documentary
-  photograph, broadening the region's coverage around 1939 and providing a verifiable visual record for comparison
-  with neighbouring and cross-regional entries.
+provenance_note: 维基共享资源文件页：File:Migratory boy in squatter camp. Has come to Yakima Valley for the third year to pick hops.
+  Mother "You'd be surprised what that boy can pick." Washington, Yakima Valley.jpg；Public domain；数字复制件。
+description_zh: 《Migratory boy in squatter camp. Has come to Yakima Valley for the third year to pick hops.》（Dorothea Lange，约1939年）以纪实摄影创作，属于美洲的日常题材。它可作为理解美洲历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+description_en: Dated around 1939 and attributed to Dorothea Lange, Migratory boy in squatter camp. Has come to Yakima Valley
+  for the third year to pick hops. uses Documentary photograph to address everyday life imagery in the visual culture of the
+  Americas. Read it as part of Historical photography of The Americas, comparing its composition and surface with related
+  works from the same region and period.
+note: 《Migratory boy in squatter camp. Has come to Yakima Valley for the third year to pick hops.》（Dorothea Lange，约1939年）以纪实摄影创作，属于美洲的日常题材。它可作为理解美洲历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+purpose_zh: 为美洲序列补充一件纪实摄影样本，扩展该地区在1939年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Documentary photograph sample to the the Americas sequence, broadening the region's visual record around
+  1939 and supporting comparison with related works.
+why_here_zh: 《Migratory boy in squatter camp. Has come to Yakima Valley fo》（Dorothea Lange，约1939年）纳入美洲图像序列，作为纪实摄影与日常题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察美洲历史摄影在不同年代与媒介条件下的延续与变化。
+why_here_en: In the the Americas sequence, Migratory boy in squatter camp. Has come to Yakima Valley for the third year to  (Dorothea
+  Lange, 1939) serves as a Documentary photograph example of everyday life imagery and a point of comparison with related
+  works from the same region and across regions.
 story_routes:
 - landscape-empire-survey
 - social-documentary
@@ -139,17 +129,17 @@ license_snapshot:
     tag  is still required.   See  Commons:Licensing .
   description: 'TMS ID: 24779 TMS Object Number: 020345-E Universal Unique Identifier (UUID): 4237c770-9760-0136-61ba-025706d15eb4'
   date_original: '1939'
-  source_ref: File:Migratory boy in squatter camp. Has come to Yakima Valley for the third year to pick hops. Mother
-    "You'd be surprised what that boy can pick." Washington, Yakima Valley.jpg
-  file_or_record: File:Migratory boy in squatter camp. Has come to Yakima Valley for the third year to pick hops.
-    Mother "You'd be surprised what that boy can pick." Washington, Yakima Valley.jpg
+  source_ref: File:Migratory boy in squatter camp. Has come to Yakima Valley for the third year to pick hops. Mother "You'd
+    be surprised what that boy can pick." Washington, Yakima Valley.jpg
+  file_or_record: File:Migratory boy in squatter camp. Has come to Yakima Valley for the third year to pick hops. Mother "You'd
+    be surprised what that boy can pick." Washington, Yakima Valley.jpg
 evidence:
-  claim: 'Migratory boy in squatter camp. Has come to Yakima Valley for the third year to pick hops. Mother "You''d
-    be surprised what that boy can pick." Washing (1939), Dorothea Lange; Source collection (see Wikimedia Commons
-    file page); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Migratory boy in squatter camp. Has come to Yakima Valley for the third year to pick hops. Mother "You''d be surprised
+    what that boy can pick." Washing (1939), Dorothea Lange; Source collection (see Wikimedia Commons file page); source:
+    Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
-  catalog_id: File:Migratory boy in squatter camp. Has come to Yakima Valley for the third year to pick hops. Mother
-    "You'd be surprised what that boy can pick." Washington, Yakima Valley.jpg
+  catalog_id: File:Migratory boy in squatter camp. Has come to Yakima Valley for the third year to pick hops. Mother "You'd
+    be surprised what that boy can pick." Washington, Yakima Valley.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Migratory_boy_in_squatter_camp._Has_come_to_Yakima_Valley_for_the_third_year_to_pick_hops._Mother_%22You%27d_be_surprised_what_that_boy_can_pick.%22_Washington,_Yakima_Valley.jpg
   checked_at: '2026-12-29'
   status: 已核对源站著录
@@ -169,19 +159,19 @@ audit:
 
 ![《Migratory boy in squatter camp. Has come to Yakima Valley for the third year to pick hops. Mother "You'd be surprised what that boy can pick." Washing》](https://photo20c.chenhua.net/photos/1930s/curated-ame-1939-migratory-boy-in-squatter-camp-h-97d6ad-cd5564a4.jpg)
 
-《Migratory boy in squatter camp. Has come to Yakima Valley for the third year to pick hops. Mother "You'd be surprised what that boy can pick." Washing》是美洲的一件纪实摄影作品，来源页著录创作年代约为1939年，作者为Dorothea Lange。本条目依据维基共享资源文件页及其许可元数据整理，作为美洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+《Migratory boy in squatter camp. Has come to Yakima Valley for the third year to pick hops.》（Dorothea Lange，约1939年）以纪实摄影创作，属于美洲的日常题材。它可作为理解美洲历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
 
 美洲的图像历史跨越多种媒介、语言与政治共同体。纪实摄影作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 美洲图像史横跨原住民、欧洲殖民、非洲移民与独立后的多民族社会：从殖民时期宗教画、种姓图与风景画，到19世纪以来的历史画、现代主义与摄影。阅读时需关注殖民权力、奴隶制与土地掠夺如何进入图像，同时辨认本地画家与社群自身的观看方式。
 
-本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入美洲的纪实摄影样本，用于完成区域配额并扩展该地区在1939年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先看取景、人物姿态、服饰与环境细节，再核对来源页所记摄影者、年代、工艺与收藏信息，并注意摄影者与被摄者之间的观看关系。
+本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入美洲的纪实摄影样本，用于扩展该地区在1939年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先看取景、人物姿态、服饰与环境细节，再核对来源页所记摄影者、年代、工艺与收藏信息，并注意摄影者与被摄者之间的观看关系。
 
 ## English
 
 ![Migratory boy in squatter camp. Has come to Yakima Valley for the third year to pick hops. Mother "You'd be surprised what that boy can pick." Washing](https://photo20c.chenhua.net/photos/1930s/curated-ame-1939-migratory-boy-in-squatter-camp-h-97d6ad-cd5564a4.jpg)
 
-TMS ID: 24779 TMS Object Number: 020345-E Universal Unique Identifier (UUID): 4237c770-9760-0136-61ba-025706d15eb4
+Dated around 1939 and attributed to Dorothea Lange, Migratory boy in squatter camp. Has come to Yakima Valley for the third year to pick hops. uses Documentary photograph to address everyday life imagery in the visual culture of the Americas. Read it as part of Historical photography of The Americas, comparing its composition and surface with related works from the same region and period.
 
 The visual history of The Americas spans many media, languages and political communities. Documentary photograph works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

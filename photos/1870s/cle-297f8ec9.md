@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: e585593f9e1731895e9c41be242bfa9c1c9b269604480a0b4114146c9598f686
 image_processing: long-edge-1600-q82
-note: '一张 1878–80 年间的蛋白印相照片：「Jellalabad, Pipers Hill」——杰洛拉巴德的派珀斯山。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号
-  2024.6.kk，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
+note: '一张 1878–80 年间的蛋白印相照片：「Jellalabad, Pipers Hill」——杰洛拉巴德的派珀斯山。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号 2024.6.kk，CC0
+  1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 
 
   这批照片多为 1878–80 年间英属印度军队在西北 frontier 的行军记录：杰洛拉巴德（即贾拉拉巴德）是阿富汗东部重镇，1842 年第一次英阿战争中英军败退后经此地翻越开伯尔山口，「派珀斯山」之名来自该地驻军乐队的传统——地形影像里常带这类军事记忆的地名。蛋白印相是当时照片复制的主流工艺：以蛋清与盐调感光纸分版接触印相，适合成批流通，画面呈温润的银褐色调。Burke
@@ -75,6 +75,13 @@ note: '一张 1878–80 年间的蛋白印相照片：「Jellalabad, Pipers Hill
   看这张照片先读地形：山体的坡向、山脚城镇的分布如何交代杰洛拉巴德的格局——地名只是入口，地形才是这类影像真正记录的东西；再看光的方向，它决定了山脊的明暗边界。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Jellalabad, Pipers Hill》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Jellalabad, Pipers Hill (John Burke, c. 1878) is a albumen print work from transregional contexts, placed
+  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
+  and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1878–80，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Jellalabad, Pipers Hill (John Burke, 1878) serves as a albumen print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Jellalabad, Pipers Hill](https://photo19c.chenhua.net/photos/1870s/cle-297f8ec9-e585593f.jpg)
@@ -84,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这批照片多为 1878–80 年间英属印度军队在西北 frontier 的行军记录：杰洛拉巴德（即贾拉拉巴德）是阿富汗东部重镇，1842 年第一次英阿战争中英军败退后经此地翻越开伯尔山口，「派珀斯山」之名来自该地驻军乐队的传统——地形影像里常带这类军事记忆的地名。蛋白印相是当时照片复制的主流工艺：以蛋清与盐调感光纸分版接触印相，适合成批流通，画面呈温润的银褐色调。Burke 的署名说明这批照片多与随军摄影团队相关，具体拍摄者身份以馆藏著录为准。
 
 看这张照片先读地形：山体的坡向、山脚城镇的分布如何交代杰洛拉巴德的格局——地名只是入口，地形才是这类影像真正记录的东西；再看光的方向，它决定了山脊的明暗边界。
+
+## English
+
+Jellalabad, Pipers Hill (John Burke, c. 1878) is a albumen print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Jellalabad, Pipers Hill (John Burke, 1878) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

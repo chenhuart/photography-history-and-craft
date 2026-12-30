@@ -37,15 +37,13 @@ license_snapshot:
   fetched_at: '2026-11-08T22:18:25'
   raw_license: Public domain
   credit: Matson Collection
-  description: 'Egyptian views; The pyramids of Gizeh. Second pyramid from the summit of Great Pyramid LOC matpc.01500
-    | Title: Egyptian views; The pyramids of Gizeh. Second pyramid from the summit of Great Pyramid Abstract/medium:
-    G. Eric and Edith Matson Photograph Collection Physical description: 1 negative : | Library of Congress Catalog:
-    https://www.loc.gov/pictures/collection/matpc/item/mpc2004001592/PP Original url: http://hdl.loc.gov/loc.pnp/matpc.01500
-    | 1900'
+  description: 'Egyptian views; The pyramids of Gizeh. Second pyramid from the summit of Great Pyramid LOC matpc.01500 | Title:
+    Egyptian views; The pyramids of Gizeh. Second pyramid from the summit of Great Pyramid Abstract/medium: G. Eric and Edith
+    Matson Photograph Collection Physical description: 1 negative : | Library of Congress Catalog: https://www.loc.gov/pictures/collection/matpc/item/mpc2004001592/PP
+    Original url: http://hdl.loc.gov/loc.pnp/matpc.01500 | 1900'
   date_original: '1900'
   source_ref: File:Egyptian views; The pyramids of Gizeh. Second pyramid from the summit of Great Pyramid LOC matpc.01500.jpg
-  file_or_record: File:Egyptian views; The pyramids of Gizeh. Second pyramid from the summit of Great Pyramid LOC
-    matpc.01500.jpg
+  file_or_record: File:Egyptian views; The pyramids of Gizeh. Second pyramid from the summit of Great Pyramid LOC matpc.01500.jpg
 evidence:
   claim: 1900 《Egyptian views; The pyramids of Gizeh.》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
@@ -73,14 +71,21 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 7ebfa93b0fa212372de22128ca761e56705063cf5b9d2911f6705ac18a4e902c
 image_processing: long-edge-1600-q82
-note: '一张 1900 年的纪实照片：从大金字塔顶端望去的第二座金字塔。记录出自 Matson 摄影集（G. Eric and Edith Matson Photograph Collection），美国国会图书馆藏，编号
-  matpc.01500，公有领域。
+note: '一张 1900 年的纪实照片：从大金字塔顶端望去的第二座金字塔。记录出自 Matson 摄影集（G. Eric and Edith Matson Photograph Collection），美国国会图书馆藏，编号 matpc.01500，公有领域。
 
 
   源站著录点明了视角：这是「从大金字塔顶上看到的第二座金字塔」——拍摄者站在胡夫金字塔的顶点往下拍，画面里吉萨金字塔群的体量关系一目了然。Matson  collection 是世纪之交埃及影像的重要收藏，拍摄者多为职业摄影师与游客，金字塔既是考古对象也是旅游景观。看这张照片先找三座金字塔的位置关系，再注意画面边缘有没有游客或沙丘——景观化视角与考古视角的差别，就藏在这些细节里。Matson
   兄弟自 1890 年代起在埃及经营照相馆与摄影业务，其收藏经国会图书馆数字化后成为埃及影像的核心档案。从大金字塔顶端拍摄的视角在当年是冒险者的专利，如今读来倒有一种测绘感——三座金字塔的排列在俯瞰中第一次显出设计的秩序。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Egyptian views; The pyramids of Gizeh.》，作者或署名为Matson Collection，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1900 and attributed to Matson Collection, Egyptian views; The pyramids of Gizeh. uses photographic
+  print to address selected themes imagery in the visual culture of West Asia and North Africa. Read it as part of regional
+  visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the West Asia and North Africa sequence, Egyptian views; The pyramids of Gizeh. (Matson Collection, 1900)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Egyptian views; The pyramids of Gizeh.](https://photo20c.chenhua.net/photos/1900s/auto-a3cbffb2-7ebfa93b.jpg)
@@ -88,3 +93,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张 1900 年的纪实照片：从大金字塔顶端望去的第二座金字塔。记录出自 Matson 摄影集（G. Eric and Edith Matson Photograph Collection），美国国会图书馆藏，编号 matpc.01500，公有领域。
 
 源站著录点明了视角：这是「从大金字塔顶上看到的第二座金字塔」——拍摄者站在胡夫金字塔的顶点往下拍，画面里吉萨金字塔群的体量关系一目了然。Matson  collection 是世纪之交埃及影像的重要收藏，拍摄者多为职业摄影师与游客，金字塔既是考古对象也是旅游景观。看这张照片先找三座金字塔的位置关系，再注意画面边缘有没有游客或沙丘——景观化视角与考古视角的差别，就藏在这些细节里。Matson 兄弟自 1890 年代起在埃及经营照相馆与摄影业务，其收藏经国会图书馆数字化后成为埃及影像的核心档案。从大金字塔顶端拍摄的视角在当年是冒险者的专利，如今读来倒有一种测绘感——三座金字塔的排列在俯瞰中第一次显出设计的秩序。
+
+## English
+
+Dated around 1900 and attributed to Matson Collection, Egyptian views; The pyramids of Gizeh. uses photographic print to address selected themes imagery in the visual culture of West Asia and North Africa. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the West Asia and North Africa sequence, Egyptian views; The pyramids of Gizeh. (Matson Collection, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

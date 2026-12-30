@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T09:28:46'
   raw_license: Public domain
   credit: Ray Olson
-  description: Tokyo street stal 1945 SLNSW FL9537650 | Street Stall, Tokyo, 21 November 1945, by Ray Olson, vintage
-    film negative, State Library of New South Wales, [ https://collection.sl.nsw.gov.au/record/nmQZwXPn/K2aPM6zvqRKAa
-    ON 388/Box 017/Item 031 | State Library of New South Wales, [ https://collection.sl.nsw.gov.au/record/nmQZwXPn/K2aPM6zvqRKAa
-    ON 388/Box 017/Item 031 | 21 November 1945
+  description: Tokyo street stal 1945 SLNSW FL9537650 | Street Stall, Tokyo, 21 November 1945, by Ray Olson, vintage film
+    negative, State Library of New South Wales, [ https://collection.sl.nsw.gov.au/record/nmQZwXPn/K2aPM6zvqRKAa ON 388/Box
+    017/Item 031 | State Library of New South Wales, [ https://collection.sl.nsw.gov.au/record/nmQZwXPn/K2aPM6zvqRKAa ON 388/Box
+    017/Item 031 | 21 November 1945
   date_original: '1945'
   source_ref: File:Tokyo street stal 1945 SLNSW FL9537650.jpg
   file_or_record: File:Tokyo street stal 1945 SLNSW FL9537650.jpg
@@ -80,6 +80,13 @@ note: '一张 1945 年 11 月 21 日的东京纪实照片：战后的东京街�
   看这张照片先看摊位与背景：摊子的简陋与街景的残破如何同框——一座被炸平的城市，先从路边摊重新活起——生计比废墟恢复得快——生计比废墟先恢复。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Tokyo street stal 1945 SLNSW FL9537650》，作者或署名为Ray Olson，年代著录为1945。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1945 and attributed to Ray Olson, Tokyo street stal 1945 SLNSW FL9537650 uses photographic print
+  to address selected themes imagery in the visual culture of East Asia. Read it as part of regional visual tradition, comparing
+  its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为东亚序列补充一件纪实照片样本，年代著录为1945，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the East Asia sequence, Tokyo street stal 1945 SLNSW FL9537650 (Ray Olson, 1945) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Tokyo street stal 1945 SLNSW FL9537650](https://photo20c.chenhua.net/photos/1940s/auto-45437cda-872193bf.jpg)
@@ -89,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 正规供给体系尚未恢复，街头生意维持着城市的日常运转。1945 年底的东京，黑市与路边摊是战败初期城市经济的真实形态。奥尔森的这批东京照片收录于澳大利亚的图书馆系统，属于战后同盟国占领期的影像记录之一，奥尔森以负片存档：镜头对准的不只是废墟，还有废墟边上重新开张的生活——恢复从街边开始，烟火气是最先回来的东西。
 
 看这张照片先看摊位与背景：摊子的简陋与街景的残破如何同框——一座被炸平的城市，先从路边摊重新活起——生计比废墟恢复得快——生计比废墟先恢复。
+
+## English
+
+Dated around 1945 and attributed to Ray Olson, Tokyo street stal 1945 SLNSW FL9537650 uses photographic print to address selected themes imagery in the visual culture of East Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the East Asia sequence, Tokyo street stal 1945 SLNSW FL9537650 (Ray Olson, 1945) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

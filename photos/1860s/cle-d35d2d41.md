@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 0d342646c1f30b1393732b5c2abc50a5d474e82b8c4efc7ce58985c33918fed3
 image_processing: long-edge-1600-q82
-note: '一张 1863 至 1870 年间拍摄的南亚纪实照片：西姆拉（Shimla）Jakko 山以北的景观。记录署名英国摄影家 Samuel Bourne（1834–1912），现藏克利夫兰艺术博物馆（编号 2024.5.12），以
-  CC0 开放。
+note: '一张 1863 至 1870 年间拍摄的南亚纪实照片：西姆拉（Shimla）Jakko 山以北的景观。记录署名英国摄影家 Samuel Bourne（1834–1912），现藏克利夫兰艺术博物馆（编号 2024.5.12），以 CC0
+  开放。
 
 
   Bourne 是 1860 年代印度旅行摄影的代表人物：与同伴携带整套器材徒步进入喜马拉雅，把山景、城镇与人物拍成可销售的图集。西姆拉是英国殖民官员的避暑地，山景照片既是地理记录，也是殖民社会的自我呈现——这类影像多面向英国本土市场发行，是那个年代「纸上旅行」的主要产品。西姆拉在
@@ -75,6 +75,13 @@ note: '一张 1863 至 1870 年间拍摄的南亚纪实照片：西姆拉（Shim
   看这张照片先找山脊线与云的关系：喜马拉雅的景深靠空气透视拉开，远山淡、近山深；再看画面里有没有人—— Bourne 的山景照片里，人往往是最能说明时代的细节。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Shimla. View North of Mount Jakko》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Shimla. View North of Mount Jakko (Samuel Bourne, c. 1863) is a photographic print work from South Asia, placed
+  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
+  and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Shimla. View North of Mount Jakko (Samuel Bourne, 1863) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Shimla. View North of Mount Jakko](https://photo19c.chenhua.net/photos/1860s/cle-d35d2d41-0d342646.jpg)
@@ -84,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Bourne 是 1860 年代印度旅行摄影的代表人物：与同伴携带整套器材徒步进入喜马拉雅，把山景、城镇与人物拍成可销售的图集。西姆拉是英国殖民官员的避暑地，山景照片既是地理记录，也是殖民社会的自我呈现——这类影像多面向英国本土市场发行，是那个年代「纸上旅行」的主要产品。西姆拉在 1860 年代刚建成不久，山景照片因此记录了这座山城最年轻的样子。
 
 看这张照片先找山脊线与云的关系：喜马拉雅的景深靠空气透视拉开，远山淡、近山深；再看画面里有没有人—— Bourne 的山景照片里，人往往是最能说明时代的细节。
+
+## English
+
+Shimla. View North of Mount Jakko (Samuel Bourne, c. 1863) is a photographic print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the South Asia sequence, Shimla. View North of Mount Jakko (Samuel Bourne, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

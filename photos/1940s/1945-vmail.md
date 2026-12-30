@@ -68,8 +68,7 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 785d7dd6fb8a75cb9de6931baad3b8e4fddff96c9a1802e57616dc84e955a3ee
 image_processing: long-edge-1600-q82
-note: '一件 1945 年 2 月 13 日的纸品实物：一封 V-Mail 航空信纸。影像出自史密森尼国家邮政博物馆（National Postal Museum），以 CC0 开放；记录未署名作者。V-Mail（Victory
-  Mail）是二战期间的军邮缩微系统：家书被拍摄成胶卷，经飞机运往前线或后方，到岸再放大印信。
+note: '一件 1945 年 2 月 13 日的纸品实物：一封 V-Mail 航空信纸。影像出自史密森尼国家邮政博物馆（National Postal Museum），以 CC0 开放；记录未署名作者。V-Mail（Victory Mail）是二战期间的军邮缩微系统：家书被拍摄成胶卷，经飞机运往前线或后方，到岸再放大印信。
 
 
   这件实物以纸品形态保存：信纸的版式、文字与 V-Mail 特有的缩微标记构成主体；原注写道：为了省运力，家书被缩微拍成胶卷，飞过大洋，到岸再放大印出来。这张薄纸两头都沾着——前线的等待与后线的回信。
@@ -81,6 +80,13 @@ note: '一件 1945 年 2 月 13 日的纸品实物：一封 V-Mail 航空信纸�
   看这件实物先找 V-Mail 的版式特征——缩微标记与印刷体；一张纸片，是战争通讯技术的终点，也是无数家庭通信的起点。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纸品实物文献《一封 V-Mail 航空信纸》，作者或署名为作者不详（源站未著录），年代著录为1945-02-13。它来自史密森尼 国家邮政博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 一封 V-Mail 航空信纸 (the attributed maker, c. 1945) is a photographic print work from transregional contexts, placed
+  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
+  and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纸品实物样本，年代著录为1945-02-13，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, 一封 V-Mail 航空信纸 (the attributed maker, 1945) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![一封 V-Mail 航空信纸](https://photo20c.chenhua.net/photos/1940s/1945-vmail-785d7dd6.jpg)
@@ -92,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1945 年 2 月，二战进入最后阶段，V-Mail 系统大规模运转，把千万封家书压缩成胶卷运输；这张信纸因此是战争通讯史的实物档案——战争的一半是前线，另一半是等回信的人；我们收的是信，不是战役。
 
 看这件实物先找 V-Mail 的版式特征——缩微标记与印刷体；一张纸片，是战争通讯技术的终点，也是无数家庭通信的起点。
+
+## English
+
+一封 V-Mail 航空信纸 (the attributed maker, c. 1945) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, 一封 V-Mail 航空信纸 (the attributed maker, 1945) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

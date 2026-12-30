@@ -4,8 +4,7 @@ collection: photos
 content_type: photograph
 type_evidence: 开放馆藏采集，来源页明确标注许可
 review_status: clean
-title: Before-and-after image of extensive photo retouche on picture of a DEC PDP-10 (DECsystem 10) mainframe computer
-  system.jpg
+title: Before-and-after image of extensive photo retouche on picture of a DEC PDP-10 (DECsystem 10) mainframe computer system.jpg
 title_zh: 修图前后对照
 year: 2014
 date_label: '2014-04-03'
@@ -37,18 +36,18 @@ license_snapshot:
   fetched_at: '2026-12-11T21:40:14'
   raw_license: CC BY-SA 3.0
   credit: Photo by Joe Mabel
-  description: Digital Equipment Corporation (DEC) PDP-10 (DECsystem 10) computer, Living Computer Museum , Seattle,
-    Washington, USA.
+  description: Digital Equipment Corporation (DEC) PDP-10 (DECsystem 10) computer, Living Computer Museum , Seattle, Washington,
+    USA.
   date_original: '2014-04-03'
-  source_ref: File:Before-and-after image of extensive photo retouche on picture of a DEC PDP-10 (DECsystem 10)
-    mainframe computer system.jpg
-  file_or_record: File:Before-and-after image of extensive photo retouche on picture of a DEC PDP-10 (DECsystem
-    10) mainframe computer system.jpg
+  source_ref: File:Before-and-after image of extensive photo retouche on picture of a DEC PDP-10 (DECsystem 10) mainframe
+    computer system.jpg
+  file_or_record: File:Before-and-after image of extensive photo retouche on picture of a DEC PDP-10 (DECsystem 10) mainframe
+    computer system.jpg
 evidence:
   claim: 2014 修图前后对照
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Before-and-after image of extensive photo retouche on picture of a DEC PDP-10 (DECsystem 10)
-    mainframe computer system.jpg
+  catalog_id: File:Before-and-after image of extensive photo retouche on picture of a DEC PDP-10 (DECsystem 10) mainframe
+    computer system.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Before-and-after_image_of_extensive_photo_retouche_on_picture_of_a_DEC_PDP-10_(DECsystem_10)_mainframe_computer_system.jpg
   checked_at: '2026-12-11'
   status: 已核对源站著录
@@ -74,6 +73,15 @@ note: '一张 2014 年 4 月 3 日拍摄的修图前后对照照片，Joe Mabel 
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 3c2f7475c959706885764c2a63d52c0cae1eeb192b60444b296779fd3de4ad34
+description_zh: 本页是一件收录于北美图像序列的彩色照片文献《修图前后对照》，作者或署名为Joe Mabel，年代著录为2014-04-03。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2014 by Joe Mabel, Before-and-after image of extensive photo retouche on picture of a DEC
+  PDP-10 (DECsystem 1 belongs to the visual tradition of North America and is rendered in photographic print. It can be read
+  as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source
+  page for cataloguing and rights.'
+why_here_zh: 该条目为北美序列补充一件彩色照片样本，年代著录为2014-04-03，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Before-and-after image of extensive photo retouche on picture of a DEC PDP-10
+  (D (Joe Mabel, 2014) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![修图前后对照](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Before-and-after_image_of_extensive_photo_retouche_on_picture_of_a_DEC_PDP-10_%28DECsystem_10%29_mainframe_computer_system.jpg/1920px-Before-and-after_image_of_extensive_photo_retouche_on_picture_of_a_DEC_PDP-10_%28DECsystem_10%29_mainframe_computer_system.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
@@ -85,3 +93,9 @@ image_sha256: 3c2f7475c959706885764c2a63d52c0cae1eeb192b60444b296779fd3de4ad34
 看这张对照先找差异清单：哪些区域动了、哪些区域刻意没动——看清差异，才谈得上判断修版是否过度。
 
 同一台机器的两个版本并置，差异区域一眼可辨——前后对照的形式本身就是清单的第一步，修版记录的价值在于差异可见。
+
+## English
+
+Created around 2014 by Joe Mabel, Before-and-after image of extensive photo retouche on picture of a DEC PDP-10 (DECsystem 1 belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the North America sequence, Before-and-after image of extensive photo retouche on picture of a DEC PDP-10 (D (Joe Mabel, 2014) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

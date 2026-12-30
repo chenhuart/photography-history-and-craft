@@ -37,12 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-09T12:11:30'
   raw_license: Public domain
   credit: Ann Rosener
-  description: 'Mrs. Arlene Corbin, time checker in a Richmond, California shipyard 8b09929v | Title: War workers''
-    nursery. Mrs. Arlene Corbin, time checker in a Richmond, California shipyard brings two-and-a-half-year-old
-    Arlene to a nursery school every morning before going home to sleep. Mrs. Corbin works on the midnight to 7:30
-    a.m. shift and relies upon the school to keep her daughter busy and happy during the day | This image is available
-    from the United States Library of Congress ''s Prints and Photographs division under the digital ID fsa.8b09929
-    . This tag does not indicate the copyright status of the'
+  description: 'Mrs. Arlene Corbin, time checker in a Richmond, California shipyard 8b09929v | Title: War workers'' nursery.
+    Mrs. Arlene Corbin, time checker in a Richmond, California shipyard brings two-and-a-half-year-old Arlene to a nursery
+    school every morning before going home to sleep. Mrs. Corbin works on the midnight to 7:30 a.m. shift and relies upon
+    the school to keep her daughter busy and happy during the day | This image is available from the United States Library
+    of Congress ''s Prints and Photographs division under the digital ID fsa.8b09929 . This tag does not indicate the copyright
+    status of the'
   date_original: '1943'
   source_ref: File:Mrs. Arlene Corbin, time checker in a Richmond, California shipyard 8b09929v.jpg
   file_or_record: File:Mrs. Arlene Corbin, time checker in a Richmond, California shipyard 8b09929v.jpg
@@ -75,8 +75,8 @@ image_original_sha256: 8af51cf1ff4e94f9f0263fcebd4fa9ed4d40a4b019c02cc29477fffd9
 image_processing: long-edge-1600-q82
 title_original: 'Mrs. Arlene Corbin, time checker in a '
 title_note: 按源站描述补全题名
-note: '一张 1943 年的美国战时纪实照片：加州里士满船坞的考勤员阿琳·科宾太太（Mrs Arlene Corbin），每天早晨把两岁半的女儿阿琳送进托儿所，然后回家睡觉——她做的是午夜到清晨七点半的夜班。记录署名安·罗森纳（Ann
-  Rosener），属美国农场安全管理局（FSA）战时纪实项目，影像由美国国会图书馆藏（数字编号 fsa.8b09929），经维基共享资源开放，公有领域。
+note: '一张 1943 年的美国战时纪实照片：加州里士满船坞的考勤员阿琳·科宾太太（Mrs Arlene Corbin），每天早晨把两岁半的女儿阿琳送进托儿所，然后回家睡觉——她做的是午夜到清晨七点半的夜班。记录署名安·罗森纳（Ann Rosener），属美国农场安全管理局（FSA）战时纪实项目，影像由美国国会图书馆藏（数字编号
+  fsa.8b09929），经维基共享资源开放，公有领域。
 
 
   1943 年的里士满船坞是二战船舶制造的枢纽，昼夜三班、全天候开工，女工大量顶替男性岗位；夜班母亲的难题随之而来：孩子醒着的时候她要睡，她醒着的时候孩子已经睡了。托儿所因此成为战时劳动力基础设施的一部分——罗森纳的这批照片，记录的正是战争如何重新安排睡眠、
@@ -86,6 +86,16 @@ note: '一张 1943 年的美国战时纪实照片：加州里士满船坞的考�
   看这张照片先看这对母女的时间：早晨送托、母亲回家补眠——一天的作息表被船坞的汽笛改写，这是战时后方最真实的分工。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Mrs. Arlene Corbin, time checker in a Richmond, California shipyard 8b09929v》，作者或署名为Ann
+  Rosener，年代著录为1943。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Mrs. Arlene Corbin, time checker in a Richmond, California shipyard 8b09929v (Ann Rosener, c. 1943) is a photographic
+  print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look
+  first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
+  and collection details.
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1943，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Mrs. Arlene Corbin, time checker in a Richmond, California shipyard 8b09929v (Ann
+  Rosener, 1943) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![Mrs. Arlene Corbin, time checker in a Richmond, California shipyard 8b09929v](https://photo20c.chenhua.net/photos/1940s/auto-1627fbef-8af51cf1.jpg)
@@ -95,3 +105,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1943 年的里士满船坞是二战船舶制造的枢纽，昼夜三班、全天候开工，女工大量顶替男性岗位；夜班母亲的难题随之而来：孩子醒着的时候她要睡，她醒着的时候孩子已经睡了。托儿所因此成为战时劳动力基础设施的一部分——罗森纳的这批照片，记录的正是战争如何重新安排睡眠、 childcare 与母职。
 
 看这张照片先看这对母女的时间：早晨送托、母亲回家补眠——一天的作息表被船坞的汽笛改写，这是战时后方最真实的分工。
+
+## English
+
+Mrs. Arlene Corbin, time checker in a Richmond, California shipyard 8b09929v (Ann Rosener, c. 1943) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the North America sequence, Mrs. Arlene Corbin, time checker in a Richmond, California shipyard 8b09929v (Ann Rosener, 1943) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

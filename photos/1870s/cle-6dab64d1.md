@@ -64,8 +64,7 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 213e2bd5c2662d0e5df791539ecd3cf7065c480cd59c4fb697a785176c51d70a
 image_processing: long-edge-1600-q82
-note: '一张 1873 年的纪实照片：「Yuen Fu Monastery」——圆福寺。记录署名 John Thomson（苏格兰，1837–1921），来源克利夫兰艺术博物馆，馆藏编号 2026.63，CC0 1.0
-  开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
+note: '一张 1873 年的纪实照片：「Yuen Fu Monastery」——圆福寺。记录署名 John Thomson（苏格兰，1837–1921），来源克利夫兰艺术博物馆，馆藏编号 2026.63，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
 
 
   Thomson 是苏格兰摄影先驱，1871–77 年间受托系统拍摄中国、海峡殖民地与日本，1873 年正值他在中国行程之中；寺院是他东亚影像的重要品类——殿宇、山门、塔与僧侣的日常被一并采集，照片既是宗教建筑的档案，也参与塑造了西方视野里的中国形象。1870
@@ -75,6 +74,13 @@ note: '一张 1873 年的纪实照片：「Yuen Fu Monastery」——圆福寺�
   看这张照片先读建筑的序列：山门、殿宇与院落如何层层递进——中国寺院影像的看点是「进深」：空间沿中轴线展开的节奏；再看殿前有没有人与器物，那让建筑有了尺度与生机。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Yuen Fu Monastery》，作者或署名为John Thomson，年代著录为1873。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1873 by John Thomson, Yuen Fu Monastery belongs to the visual tradition of transregional contexts
+  and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin
+  with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1873，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Yuen Fu Monastery (John Thomson, 1873) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Yuen Fu Monastery](https://photo19c.chenhua.net/photos/1870s/cle-6dab64d1-213e2bd5.jpg)
@@ -84,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Thomson 是苏格兰摄影先驱，1871–77 年间受托系统拍摄中国、海峡殖民地与日本，1873 年正值他在中国行程之中；寺院是他东亚影像的重要品类——殿宇、山门、塔与僧侣的日常被一并采集，照片既是宗教建筑的档案，也参与塑造了西方视野里的中国形象。1870 年代的中国经历战乱后的重建，寺院的影像因此兼有记录与存证的意义。当时的照片多为蛋白印相：银褐色调里，木构的柱列与屋檐的曲线靠影调分层交代。
 
 看这张照片先读建筑的序列：山门、殿宇与院落如何层层递进——中国寺院影像的看点是「进深」：空间沿中轴线展开的节奏；再看殿前有没有人与器物，那让建筑有了尺度与生机。
+
+## English
+
+Created around 1873 by John Thomson, Yuen Fu Monastery belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Yuen Fu Monastery (John Thomson, 1873) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

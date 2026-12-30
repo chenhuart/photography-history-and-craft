@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-11T21:40:14'
   raw_license: CC BY-SA 4.0
   credit: Own work
-  description: 'Photographic printing of a medium format images taken with a Mamiya 645 and a Mamiya Sekor 55mm
-    F2.8 lens and ilfordfilm hp5 plus film. Copyright information: I am the creator and author of the depict'
+  description: 'Photographic printing of a medium format images taken with a Mamiya 645 and a Mamiya Sekor 55mm F2.8 lens
+    and ilfordfilm hp5 plus film. Copyright information: I am the creator and author of the depict'
   date_original: '2025-10-02'
   source_ref: File:Photographic printing BW 645.jpg
   file_or_record: File:Photographic printing BW 645.jpg
@@ -70,6 +70,13 @@ note: '一张 2025 年 10 月 2 日拍摄的照片：中画幅黑白试印——
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: ed92471ac15b3bae0309655d3f21a2c7419957cbba0d04d256508cc220956f78
+description_zh: 本页是一件收录于跨地域图像序列的摄影文献《中画幅黑白试印》，作者或署名为ArildV，年代著录为2025-10-02。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 2025 and attributed to ArildV, Photographic printing BW 645.jpg uses photography to address selected
+  themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
+  its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件摄影样本，年代著录为2025-10-02，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Photographic printing BW 645.jpg (ArildV, 2025) serves as a photography
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -82,3 +89,9 @@ image_sha256: ed92471ac15b3bae0309655d3f21a2c7419957cbba0d04d256508cc220956f78
 看试条先数格数：一格一格试出曝光与显影时间——不试印就放大等于赌博，试条是暗房的保险单，网格就是它的证据。
 
 试印的网格一格一格排开，每格影调逐级递变——暗房纪律的物证形态被直接记录，试条作为保险单的证据属性一目了然。
+
+## English
+
+Dated around 2025 and attributed to ArildV, Photographic printing BW 645.jpg uses photography to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Photographic printing BW 645.jpg (ArildV, 2025) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -37,10 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T12:08:08'
   raw_license: Public domain
   credit: Bain News Service, publisher
-  description: 'Fiji natives drinking LCCN2014703184 | Title: Fiji natives drinking Abstract/medium: 1 negative
-    : glass ; 5 x 7 in. or smaller. | Library of Congress Catalog: https://lccn.loc.gov/2014703184 Image download:
-    https://cdn.loc.gov/service/pnp/ggbain/23200/23234v.jpg Original url: https://www.loc.gov/pictures/item/2014703184/
-    | 1900'
+  description: 'Fiji natives drinking LCCN2014703184 | Title: Fiji natives drinking Abstract/medium: 1 negative : glass ;
+    5 x 7 in. or smaller. | Library of Congress Catalog: https://lccn.loc.gov/2014703184 Image download: https://cdn.loc.gov/service/pnp/ggbain/23200/23234v.jpg
+    Original url: https://www.loc.gov/pictures/item/2014703184/ | 1900'
   date_original: '1900'
   source_ref: File:Fiji natives drinking LCCN2014703184.jpg
   file_or_record: File:Fiji natives drinking LCCN2014703184.jpg
@@ -71,8 +70,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: ddcd2832b75647b763a57ae646cdc9a491f0f3d21e53efc7691b0b1fa4f077c1
 image_processing: long-edge-1600-q82
-note: '一张约 1900 年的纪实照片：斐济人饮酒（Fiji natives drinking）。记录署名 Bain News Service（贝因新闻社），来源维基共享资源，公有领域；源站著录注明这是一张玻璃底片，尺寸不超过
-  5×7 英寸，编号 LCCN2014703184。
+note: '一张约 1900 年的纪实照片：斐济人饮酒（Fiji natives drinking）。记录署名 Bain News Service（贝因新闻社），来源维基共享资源，公有领域；源站著录注明这是一张玻璃底片，尺寸不超过 5×7 英寸，编号
+  LCCN2014703184。
 
 
   Bain News Service 是世纪之交向报刊供应新闻照片的公司，这张玻璃底片属于其发行的世界新闻影像；标题「Fiji natives drinking」呈现了殖民语境下的命名方式——把斐济人的饮酒场景作为一个猎奇题材记录发行。看这张照片先找画面里的人物与器物：容器、姿势与场景；再想出版视角：这类照片的标题往往带有殖民时代的偏见，观看时需要意识到命名背后的位置。
@@ -84,6 +83,14 @@ note: '一张约 1900 年的纪实照片：斐济人饮酒（Fiji natives drinki
   看这张照片先找器物与姿势：饮酒场景的具体细节；再看标题与画面的关系——一个殖民者视角的命名如何框定画面。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《Fiji natives drinking LCCN2014703184》，作者或署名为Bain News Service, publisher，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Fiji natives drinking LCCN2014703184 (Bain News Service, publisher, c. 1900) is a photographic print work
+  from Oceania, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为大洋洲序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Oceania sequence, Fiji natives drinking LCCN2014703184 (Bain News Service, publisher, 1900) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Fiji natives drinking LCCN2014703184](https://photo20c.chenhua.net/photos/1900s/auto-f3e107cf-ddcd2832.jpg)
@@ -95,3 +102,9 @@ Bain News Service 是世纪之交向报刊供应新闻照片的公司，这张�
 1900 年前后的斐济已是英国保护地，甘蔗种植与贸易正在改变岛屿社会；这批经 Bain 流通的世界新闻照片记录了colonial 时期的太平洋岛民生活。这张照片公有领域开放。
 
 看这张照片先找器物与姿势：饮酒场景的具体细节；再看标题与画面的关系——一个殖民者视角的命名如何框定画面。
+
+## English
+
+Fiji natives drinking LCCN2014703184 (Bain News Service, publisher, c. 1900) is a photographic print work from Oceania, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Oceania sequence, Fiji natives drinking LCCN2014703184 (Bain News Service, publisher, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

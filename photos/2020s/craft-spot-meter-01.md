@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-10T20:35:41'
   raw_license: CC BY-SA 4.0
   credit: Own work
-  description: Gossen Sixtar light meter (1960s) On the large transparent dial, film speed is preset in ASA or DIN
-    units. For light metering, the large knurled wheel is turned to move the round pointer over the gal…
+  description: Gossen Sixtar light meter (1960s) On the large transparent dial, film speed is preset in ASA or DIN units.
+    For light metering, the large knurled wheel is turned to move the round pointer over the gal…
   date_original: 2020-01-23
   source_ref: File:Gossen Sixtar-7593.jpg
   file_or_record: File:Gossen Sixtar-7593.jpg
@@ -70,6 +70,13 @@ note: '一张 2020 年 1 月 23 日拍摄的测光表照片：高森（Gossen）
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: b49888dd615b3e10ff71e5d3085c8067a9a55bf6d37da72b7fc27d6b4d36b95c
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《Gossen Sixtar 入射式测光表》，作者或署名为Raimond Spekking，年代著录为2020-01-23。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 2020 and attributed to Raimond Spekking, Gossen Sixtar-7593.jpg uses photographic print to address
+  selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
+  its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2020-01-23，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Gossen Sixtar-7593.jpg (Raimond Spekking, 2020) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -82,3 +89,9 @@ image_sha256: b49888dd615b3e10ff71e5d3085c8067a9a55bf6d37da72b7fc27d6b4d36b95c
 看点测先想读哪块：1% 点测对人脸、5% 点测对场景——点测的精度来自你把光圈得多小，入射罩与反射窗并存就是它的全能之处：白色球罩读入射、窗读反射，一块表覆盖两种读法——Sixtar 作为 1960 年代的经典型号，正是这种全能形态的代表。
 
 表身的入射罩与反射窗在画面里并存可辨——一块表覆盖两种读法的全能形态，从器材照上就能直接确认。
+
+## English
+
+Dated around 2020 and attributed to Raimond Spekking, Gossen Sixtar-7593.jpg uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Gossen Sixtar-7593.jpg (Raimond Spekking, 2020) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

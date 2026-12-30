@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-11T21:40:14'
   raw_license: Public domain
   credit: This file was contributed to Wikimedia Commons by Science History Institute as part of a cooperation
-  description: General view of senior photo technician Ford Bowers printing photographs in the Dow Chemical Company's
-    Photographic Laboratory. Established in the 1930's, the Photo Lab took pictures for employee publ
+  description: General view of senior photo technician Ford Bowers printing photographs in the Dow Chemical Company's Photographic
+    Laboratory. Established in the 1930's, the Photo Lab took pictures for employee publ
   date_original: 1947-Jan-13
   source_ref: File:Ford Bowers printing photographs in Dow Photographic Laboratory - DPLA - e3bd18f48093cf13c394dda1fd42c2b6.jpg
   file_or_record: File:Ford Bowers printing photographs in Dow Photographic Laboratory - DPLA - e3bd18f48093cf13c394dda1fd42c2b6.jpg
@@ -67,6 +67,15 @@ note: '一张 1947 年 1 月 13 日福特·鲍尔斯在陶氏化学摄影实验�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 9aba0441e1b61ad9dc5107776cb907f4e0a68e96356aa461059b0315d52a2be0
+description_zh: 本页是一件收录于北美图像序列的摄影文献《工业实验室的印相师》，作者或署名为Dow Chemical Company，年代著录为1947-Jan-13。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Ford Bowers printing photographs in Dow Photographic Laboratory - DPLA - e3bd18f48093cf13c (Dow Chemical Company,
+  c. 1947) is a photography work from North America, placed within regional visual tradition and centred on the theme of selected
+  themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for
+  title, medium and collection details.
+why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为1947-Jan-13，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Ford Bowers printing photographs in Dow Photographic Laboratory - DPLA - e3bd18f
+  (Dow Chemical Company, 1947) serves as a photography example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![工业实验室的印相师](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Ford_Bowers_printing_photographs_in_Dow_Photographic_Laboratory_-_DPLA_-_e3bd18f48093cf13c394dda1fd42c2b6.jpg/1920px-Ford_Bowers_printing_photographs_in_Dow_Photographic_Laboratory_-_DPLA_-_e3bd18f48093cf13c394dda1fd42c2b6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
@@ -74,3 +83,9 @@ image_sha256: 9aba0441e1b61ad9dc5107776cb907f4e0a68e96356aa461059b0315d52a2be0
 一张 1947 年 1 月 13 日福特·鲍尔斯在陶氏化学摄影实验室印相的照片：记录署名陶氏化学公司（Dow Chemical Company），经数字公共图书馆（DPLA）收入维基共享资源，公有领域。画面呈现工业实验室的印相间——鲍尔斯在放大机前操作，试条就放在手边；量产照片的年代，试印是流水线的第一道工序：先用小条试出曝光与显影时间，再上正式相纸，工业纪律把暗房的「手感」变成了可复制的流程。放大曝光从试条开始是暗房的铁律——同一张底片，不同相纸、不同药液、不同光源都要重新试；工业实验室的纪律让这种「试错成本最低化」成为标准流程：试条几便士，整版相纸贵几十倍，先试后印是算术不是仪式。
 
 这张照片先找试条：放大机旁的小纸条——试印的位置就是经验的入口；再看放大机与相纸的排列——实验室的印相流程一目了然。
+
+## English
+
+Ford Bowers printing photographs in Dow Photographic Laboratory - DPLA - e3bd18f48093cf13c (Dow Chemical Company, c. 1947) is a photography work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the North America sequence, Ford Bowers printing photographs in Dow Photographic Laboratory - DPLA - e3bd18f (Dow Chemical Company, 1947) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

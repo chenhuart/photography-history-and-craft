@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: dac29f3eacee936dc2526e394ef8d894dcdc1ff5942e50257293d51bffa8bacc
 image_processing: long-edge-1600-q82
-note: '一张 1868 年的北美纪实照片：犹他州东洪堡山脉的风景。记录署名美国摄影家蒂莫西·奥 Sullivan（Timothy H. O Sullivan，1840–1882），现藏克利夫兰艺术博物馆（编号 1992.238），以
-  CC0 开放。
+note: '一张 1868 年的北美纪实照片：犹他州东洪堡山脉的风景。记录署名美国摄影家蒂莫西·奥 Sullivan（Timothy H. O Sullivan，1840–1882），现藏克利夫兰艺术博物馆（编号 1992.238），以 CC0
+  开放。
 
 
   奥 Sullivan 是西部地质考察团的首席摄影师：1867 至 1874 年间，他随金莱等考察队进入西部领地，用大底版相机拍摄山脉、峡谷与地貌，为政府报告留下第一批系统影像。1868 年的犹他是领地时期，摄影是勘察的一部分——照片既为记录，也为说服：让东部读者看见西部的体量。湿版火棉胶工艺要求现场制板、现场曝光，山地拍摄的技术难度远高于棚内——药片与底片都要防冷冻，拍一张照片的代价远大于今天。
@@ -74,6 +74,13 @@ note: '一张 1868 年的北美纪实照片：犹他州东洪堡山脉的风景�
   看这张照片先看山体的层次：近景岩石、中景山脊、远景雾霭——地质照片的价值正在于把「深」拍成「远」；再看画面里有没有人，人的比例就是地貌的尺度尺。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《East Humboldt Mountains, Utah》，作者或署名为Timothy H. O'Sullivan，年代著录为1868。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: East Humboldt Mountains, Utah (Timothy H. O'Sullivan, c. 1868) is a photographic print work from North America,
+  placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture
+  and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1868，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, East Humboldt Mountains, Utah (Timothy H. O'Sullivan, 1868) serves as a photographic
+  print example of landscape imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![East Humboldt Mountains, Utah](https://photo19c.chenhua.net/photos/1860s/cle-e045b1b9-dac29f3e.jpg)
@@ -83,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 奥 Sullivan 是西部地质考察团的首席摄影师：1867 至 1874 年间，他随金莱等考察队进入西部领地，用大底版相机拍摄山脉、峡谷与地貌，为政府报告留下第一批系统影像。1868 年的犹他是领地时期，摄影是勘察的一部分——照片既为记录，也为说服：让东部读者看见西部的体量。湿版火棉胶工艺要求现场制板、现场曝光，山地拍摄的技术难度远高于棚内——药片与底片都要防冷冻，拍一张照片的代价远大于今天。
 
 看这张照片先看山体的层次：近景岩石、中景山脊、远景雾霭——地质照片的价值正在于把「深」拍成「远」；再看画面里有没有人，人的比例就是地貌的尺度尺。
+
+## English
+
+East Humboldt Mountains, Utah (Timothy H. O'Sullivan, c. 1868) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the North America sequence, East Humboldt Mountains, Utah (Timothy H. O'Sullivan, 1868) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

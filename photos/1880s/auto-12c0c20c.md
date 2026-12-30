@@ -71,8 +71,7 @@ image_processing: long-edge-1600-q82
 note: '一张 1888 年 4 月 10 日拍摄的摄影影像：埃菲尔铁塔，记录者署名泰奥菲尔·费奥（Théophile Féau），地点巴黎；来源维基共享资源，公有领域。
 
 
-  源站著录极简——只有题名与日期，可确认的信息来自摄影师与年代：费奥是巴黎职业摄影师，1880 年代为铁塔工地留下了带日期的系列照片，属于铁塔影像档案中日期最完整的一组。1888 年 4 月，塔身已接近上部结构，1889
-  年 3 月底即将完工——费奥的记录恰好覆盖了施工后半程，把一座桥塔如何长向天空变成了可逐日查阅的图像。
+  源站著录极简——只有题名与日期，可确认的信息来自摄影师与年代：费奥是巴黎职业摄影师，1880 年代为铁塔工地留下了带日期的系列照片，属于铁塔影像档案中日期最完整的一组。1888 年 4 月，塔身已接近上部结构，1889 年 3 月底即将完工——费奥的记录恰好覆盖了施工后半程，把一座桥塔如何长向天空变成了可逐日查阅的图像。
 
 
   这类带日期的工地照片价值在于时间序列：同一机位、不同日期，工程进度的对比一目了然。
@@ -81,6 +80,13 @@ note: '一张 1888 年 4 月 10 日拍摄的摄影影像：埃菲尔铁塔，记
   看这张照片先看塔身已达的高度与顶部结构的进度，再对照施工早期照片——同一座塔在几个月里的生长，是工业时代最有说服力的画面叙事。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Eiffel Tower 1888-04-10》，作者或署名为Théophile Féau，年代著录为1888-04-10。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1888 by Théophile Féau, Eiffel Tower 1888-04-10 belongs to the visual tradition of Europe
+  and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin
+  with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1888-04-10，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Eiffel Tower 1888-04-10 (Théophile Féau, 1888) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Eiffel Tower 1888-04-10](https://photo19c.chenhua.net/photos/1880s/auto-12c0c20c-46f61753.jpg)
@@ -92,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这类带日期的工地照片价值在于时间序列：同一机位、不同日期，工程进度的对比一目了然。
 
 看这张照片先看塔身已达的高度与顶部结构的进度，再对照施工早期照片——同一座塔在几个月里的生长，是工业时代最有说服力的画面叙事。
+
+## English
+
+Created around 1888 by Théophile Féau, Eiffel Tower 1888-04-10 belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, Eiffel Tower 1888-04-10 (Théophile Féau, 1888) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

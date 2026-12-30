@@ -37,8 +37,7 @@ license_snapshot:
   fetched_at: '2026-11-09T10:13:00'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Taiwan, China Railway Steam Locomotive Class B6 | Taiwan, China Railway Steam Locomotive Class B6
-    | https://web.archive.org/web/20191031161207if_/http://kraken.cocolog-nifty.com/photos/uncategorized/2013/12/10/91l.jpg
+  description: Taiwan, China Railway Steam Locomotive Class B6 | Taiwan, China Railway Steam Locomotive Class B6 | https://web.archive.org/web/20191031161207if_/http://kraken.cocolog-nifty.com/photos/uncategorized/2013/12/10/91l.jpg
     | 1900s date QS:P,+1900-00-00T00:00:00Z/8
   date_original: '1900'
   source_ref: File:Taiwan, China Railway Steam Locomotive Class B6.jpg
@@ -79,6 +78,14 @@ note: '一张 1900 年代的纪实照片：中国铁路 B6 型蒸汽机车。记
   型机车是世纪之交铁路机车的主流车型之一，其影像在各国铁路档案中都有存档。看这类照片可以顺着一个技术史问题看：从木框到钢锅炉，机车形态的每一次改变都对应着铁路运量的跃升。B6 型机车在 1900 年代的中国铁路网上承担干线与支线运输，机车影像是铁路技术史的物证。看这类照片可以把锅炉、轮组、烟囱与排障器逐一辨认——每一处都是技术选择的结果。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Taiwan, China Railway Steam Locomotive Class B6》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Taiwan, China Railway Steam Locomotive Class B6 (the attributed maker, c. 1900) is a photographic print work
+  from China, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the China sequence, Taiwan, China Railway Steam Locomotive Class B6 (the attributed maker, 1900) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 
@@ -89,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张 1900 年代的纪实照片：中国铁路 B6 型蒸汽机车。记录署名作者不详，经维基共享资源开放，公有领域。
 
 源站著录很简短：B6 型蒸汽机车，1900 年代。世纪之交中国铁路正处于外资与清政府自建并行的阶段，机车是铁路系统最核心的技术装备——B6 型是当时主流的窄轨或标准轨机车车型之一。看这张照片先找机车的细部：锅炉、烟囱、轮组与排障器，蒸汽机车的形制特征全在画面里；再想机车与铁轨、车站的关系，那是中国早期铁路史的技术注脚。B6 型机车是世纪之交铁路机车的主流车型之一，其影像在各国铁路档案中都有存档。看这类照片可以顺着一个技术史问题看：从木框到钢锅炉，机车形态的每一次改变都对应着铁路运量的跃升。B6 型机车在 1900 年代的中国铁路网上承担干线与支线运输，机车影像是铁路技术史的物证。看这类照片可以把锅炉、轮组、烟囱与排障器逐一辨认——每一处都是技术选择的结果。
+
+## English
+
+Taiwan, China Railway Steam Locomotive Class B6 (the attributed maker, c. 1900) is a photographic print work from China, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the China sequence, Taiwan, China Railway Steam Locomotive Class B6 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

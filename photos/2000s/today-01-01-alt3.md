@@ -55,6 +55,13 @@ event_group_topic: 亞當航空574號班機空難
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: bb8d7dd6b4bf7a6c601d33c97ca0b50e030bb838e30f43d3c37aa1b7545eea48
+description_zh: 本页是一件收录于世界图像序列的摄影文献《亞當航空574號班機空難 · 影像 3》，作者或署名为Indon，年代著录为2007-01-01。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2007 by Indon, 亞當航空574號班機空難 · 影像 3 belongs to the visual tradition of the world and is rendered
+  in photography. It can be read as a selected themes image within regional visual tradition: begin with composition, light
+  and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为2007-01-01，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the the world sequence, 亞當航空574號班機空難 · 影像 3 (Indon, 2007) serves as a photography example of selected themes
+  imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 与「亞當航空574號班機空難」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -70,3 +77,9 @@ image_sha256: bb8d7dd6b4bf7a6c601d33c97ca0b50e030bb838e30f43d3c37aa1b7545eea48
 这张照片与主题直接同名：Flight 574 的影像记录；按记录字段收敛为「与班机同名的飞机影像」，具体画面细节以照片为准，不虚构。图像与主题的关系在「同一班机」：主题锚记录 2007-01-01 的班机空难主题，图像是班机本身的记录——事件与涉事飞机的直接关联。
 
 看这张图先找飞机注册号：PK-KKW 等机身标识；再看机型——波音 737-400 的构型。
+
+## English
+
+Created around 2007 by Indon, 亞當航空574號班機空難 · 影像 3 belongs to the visual tradition of the world and is rendered in photography. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the the world sequence, 亞當航空574號班機空難 · 影像 3 (Indon, 2007) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-12-10T21:55:10'
   raw_license: CC BY 4.0
   credit: http://www.eso.org/public/images/potw1613a/
-  description: Deep in the Chilean Desert, astronomers staying at ESO’s La Residencia, the VLT Observatory's hotel,
-    witness a skyscape like few others on Earth. Designed by the German architects Auer+Weber+Assoziier
+  description: Deep in the Chilean Desert, astronomers staying at ESO’s La Residencia, the VLT Observatory's hotel, witness
+    a skyscape like few others on Earth. Designed by the German architects Auer+Weber+Assoziier
   date_original: '2016-03-28 06:00:00'
   source_ref: File:Beneath the Milky Way.jpg
   file_or_record: File:Beneath the Milky Way.jpg
@@ -73,6 +73,13 @@ note: '一张 2016 年 3 月 28 日清晨拍摄的银河照片：ESO 天文台�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 0b3dfca0f380d1dbf32b4b65030ab36aa45ab96a49eac48a4cb504adba1553cf
+description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《ESO 银河之下》，作者或署名为ESO/Luis Calçada/Herbert Zodet，年代著录为2016-03-28 06:00:00。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Beneath the Milky Way.jpg (ESO/Luis Calçada/Herbert Zodet, c. 2016) is a photographic print work from Europe,
+  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
+  picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2016-03-28 06:00:00，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Beneath the Milky Way.jpg (ESO/Luis Calçada/Herbert Zodet, 2016) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -87,3 +94,9 @@ image_sha256: 0b3dfca0f380d1dbf32b4b65030ab36aa45ab96a49eac48a4cb504adba1553cf
 看这张银河先找地平线上的银心：暗空之下星点密度肉眼可见——天文台的暗空，就是摄影师与天文学家的共同资源。
 
 地平线附近的银心明亮，星点密度自下而上递减——ESO 所在的干旱高原让这条银河带呈现出教科书级的形态，暗空资源的实物示范。
+
+## English
+
+Beneath the Milky Way.jpg (ESO/Luis Calçada/Herbert Zodet, c. 2016) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Beneath the Milky Way.jpg (ESO/Luis Calçada/Herbert Zodet, 2016) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

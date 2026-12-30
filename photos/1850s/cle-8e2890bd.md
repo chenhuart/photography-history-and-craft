@@ -74,6 +74,14 @@ note: '一张约 1853 至 1854 年的照片：题名「圣安东尼瀑布，隔�
   看这张照片先找水面上的建筑与雾汽：瀑布如何被当作「风景」与「资源」同时拍摄——两个身份的叠影，正是 1853 年美国的写真实录。佚名摄影师的记录，日后成了明尼阿波利斯城市史的第一层底土。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《St. Anthony Falls from Across the River》，作者或署名为作者不详（源站未著录），年代著录为c. 1853–54。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'St. Anthony Falls from Across the River by the attributed maker (c. 1853) is a photographic print work in
+  the regional visual tradition tradition of transregional contexts. The image opens a landscape theme: consider how the main
+  subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1853–54，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, St. Anthony Falls from Across the River (the attributed maker, 1853)
+  serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![St. Anthony Falls from Across the River](https://photo19c.chenhua.net/photos/1850s/cle-8e2890bd-a5b722b0.jpg)
@@ -83,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 圣安东尼瀑布是密西西比河上游唯一的天然大瀑布，位于今明尼阿波利斯，19 世纪中叶正成为面粉工业与水电的引擎——瀑布即能源，影像即产业档案。1850 年代美国西进与河运开发并行，「大瀑布」对东岸读者而言是边疆的奇观：水力磨坊、锯木厂与瀑布雾汽构成工业时代最早的景观照。这类照片多为佚名，但题材本身说明摄影已开始为新兴城镇「立传」。
 
 看这张照片先找水面上的建筑与雾汽：瀑布如何被当作「风景」与「资源」同时拍摄——两个身份的叠影，正是 1853 年美国的写真实录。佚名摄影师的记录，日后成了明尼阿波利斯城市史的第一层底土。
+
+## English
+
+St. Anthony Falls from Across the River by the attributed maker (c. 1853) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, St. Anthony Falls from Across the River (the attributed maker, 1853) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

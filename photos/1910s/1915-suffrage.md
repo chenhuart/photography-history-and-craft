@@ -68,13 +68,25 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: a1c43070190d31a63e48f51b4e1b9c7def089c42334fe108985fde021fc07194
 image_processing: long-edge-1600-q82
-note: 一张 1915 年的明信片：妇女选举权运动的宣传图像，作者不详，来源为史密森尼美国国家历史博物馆，以 CC0 开放。1915 年是美国妇女选举权运动的关键年份之一：怀俄明与犹他等州已赋予女性投票权，全国妇女党等在
-  1910 年代中期开始更公开的街头宣传与请愿，这张明信片正是运动图像传播的实物。明信片是那个年代的「即时通讯」：印好的图像加手写的几行字，从小镇寄往大城市，运动的主张也借着这种廉价纸品渗入日常——它会被寄出去、被贴在桌角、被塞进抽屉，比议会辩论更早抵达普通家庭。这类明信片多为照相石印或影印工艺印制，印刷精度不如今日照片，但正因廉价才能大量发行、广泛流通。史密森尼美国国家历史博物馆以
+note: 一张 1915 年的明信片：妇女选举权运动的宣传图像，作者不详，来源为史密森尼美国国家历史博物馆，以 CC0 开放。1915 年是美国妇女选举权运动的关键年份之一：怀俄明与犹他等州已赋予女性投票权，全国妇女党等在 1910 年代中期开始更公开的街头宣传与请愿，这张明信片正是运动图像传播的实物。明信片是那个年代的「即时通讯」：印好的图像加手写的几行字，从小镇寄往大城市，运动的主张也借着这种廉价纸品渗入日常——它会被寄出去、被贴在桌角、被塞进抽屉，比议会辩论更早抵达普通家庭。这类明信片多为照相石印或影印工艺印制，印刷精度不如今日照片，但正因廉价才能大量发行、广泛流通。史密森尼美国国家历史博物馆以
   CC0 开放这张明信片，意味着它可以被随意复制、修改与商业使用。看这张明信片先看正面的图像内容，再看背面的印制信息——出版商、系列名与印制地点往往能追溯它的来源。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的明信片文献《一张妇女选举权明信片》，作者或署名为作者不详（源站未著录），年代著录为1915。它来自史密森尼 美国国家历史博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: '一张妇女选举权明信片 by the attributed maker (c. 1915) is a photographic print work in the regional visual tradition
+  tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space
+  and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为北美序列补充一件明信片样本，年代著录为1915，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, 一张妇女选举权明信片 (the attributed maker, 1915) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![一张妇女选举权明信片](https://photo20c.chenhua.net/photos/1910s/1915-suffrage-a1c43070.jpg)
 
 一张 1915 年的明信片：妇女选举权运动的宣传图像，作者不详，来源为史密森尼美国国家历史博物馆，以 CC0 开放。1915 年是美国妇女选举权运动的关键年份之一：怀俄明与犹他等州已赋予女性投票权，全国妇女党等在 1910 年代中期开始更公开的街头宣传与请愿，这张明信片正是运动图像传播的实物。明信片是那个年代的「即时通讯」：印好的图像加手写的几行字，从小镇寄往大城市，运动的主张也借着这种廉价纸品渗入日常——它会被寄出去、被贴在桌角、被塞进抽屉，比议会辩论更早抵达普通家庭。这类明信片多为照相石印或影印工艺印制，印刷精度不如今日照片，但正因廉价才能大量发行、广泛流通。史密森尼美国国家历史博物馆以 CC0 开放这张明信片，意味着它可以被随意复制、修改与商业使用。看这张明信片先看正面的图像内容，再看背面的印制信息——出版商、系列名与印制地点往往能追溯它的来源。
+
+## English
+
+一张妇女选举权明信片 by the attributed maker (c. 1915) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the North America sequence, 一张妇女选举权明信片 (the attributed maker, 1915) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

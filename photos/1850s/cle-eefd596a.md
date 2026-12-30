@@ -74,6 +74,13 @@ note: '一张约 1850 年代的照片：题名「音乐教师」（The Music Tea
   看这张照片先找衣饰与乐器：教师如何借衣服与道具定义自己的职业身份——一张照片就是一份小型的职业档案。照片佚名，教师本人已不可考，但「音乐教师」这个题名让一个无名者以职业的身份进入了档案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《The Music Teacher》，作者或署名为作者不详（源站未著录），年代著录为c. 1850s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1850 and attributed to the attributed maker, The Music Teacher uses photographic print to address
+  selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
+  its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1850s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, The Music Teacher (the attributed maker, 1850) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![The Music Teacher](https://photo19c.chenhua.net/photos/1850s/cle-eefd596a-b9b59211.jpg)
@@ -83,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 职业题名是 19 世纪档案对「体面市民」的标准记法：音乐教师在当时是中产家庭的文化配置，教师与妻子同框的组合提示这是一次有计划的合影，而非街头抓拍。1850 年代摄影进入家庭，这类影像多经蛋白印相，是家庭影集最常见的内容。
 
 看这张照片先找衣饰与乐器：教师如何借衣服与道具定义自己的职业身份——一张照片就是一份小型的职业档案。照片佚名，教师本人已不可考，但「音乐教师」这个题名让一个无名者以职业的身份进入了档案。
+
+## English
+
+Dated around 1850 and attributed to the attributed maker, The Music Teacher uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, The Music Teacher (the attributed maker, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

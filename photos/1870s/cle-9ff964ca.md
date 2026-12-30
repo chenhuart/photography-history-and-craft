@@ -64,17 +64,24 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 67f482044fd60a9a024c3668c786abd88eb24d98354fb4bee1e1005221cd5e91
 image_processing: long-edge-1600-q82
-note: '一张 1878–80 年间的蛋白印相照片：「Upper Bala Hissar, from West」——自上城自西望巴拉希尔。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号
-  2024.6.xx，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
+note: '一张 1878–80 年间的蛋白印相照片：「Upper Bala Hissar, from West」——自上城自西望巴拉希尔。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号 2024.6.xx，CC0
+  1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 
 
-  这批照片多为 1878–80 年间英属印度军队在西北 frontier 的行军记录：Bala Hissar（上城）是喀布尔的古城堡，居高临城；这张照片自西侧取景，把城堡的侧面与山势的关系收进画面——同一座城堡在 Burke
-  系列里从不同方向被拍，说明它被当作这一带的地标锚点反复记录：西面的坡道、城墙的走向与城下的聚落，各是一帧的题旨。蛋白印相是当时照片复制的主流工艺，画面呈温润的银褐色调。Burke 的署名说明这批照片多与随军摄影团队相关，具体拍摄者身份以馆藏著录为准。
+  这批照片多为 1878–80 年间英属印度军队在西北 frontier 的行军记录：Bala Hissar（上城）是喀布尔的古城堡，居高临城；这张照片自西侧取景，把城堡的侧面与山势的关系收进画面——同一座城堡在 Burke 系列里从不同方向被拍，说明它被当作这一带的地标锚点反复记录：西面的坡道、城墙的走向与城下的聚落，各是一帧的题旨。蛋白印相是当时照片复制的主流工艺，画面呈温润的银褐色调。Burke
+  的署名说明这批照片多与随军摄影团队相关，具体拍摄者身份以馆藏著录为准。
 
 
   看这张照片先读侧面：西面的城墙如何沿山势起伏、坡道开在哪里——侧视影像的看点是「防御的剖面」：墙的高度与坡的坡度共同决定攻守的难易；再看城下建筑，它们与城墙的距离是缓冲的刻度。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Upper Bala Hissar, from West》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1878 by John Burke, Upper Bala Hissar, from West belongs to the visual tradition of transregional
+  contexts and is rendered in albumen print. It can be read as a selected themes image within regional visual tradition: begin
+  with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1878–80，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Upper Bala Hissar, from West (John Burke, 1878) serves as a albumen print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Upper Bala Hissar, from West](https://photo19c.chenhua.net/photos/1870s/cle-9ff964ca-67f48204.jpg)
@@ -84,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这批照片多为 1878–80 年间英属印度军队在西北 frontier 的行军记录：Bala Hissar（上城）是喀布尔的古城堡，居高临城；这张照片自西侧取景，把城堡的侧面与山势的关系收进画面——同一座城堡在 Burke 系列里从不同方向被拍，说明它被当作这一带的地标锚点反复记录：西面的坡道、城墙的走向与城下的聚落，各是一帧的题旨。蛋白印相是当时照片复制的主流工艺，画面呈温润的银褐色调。Burke 的署名说明这批照片多与随军摄影团队相关，具体拍摄者身份以馆藏著录为准。
 
 看这张照片先读侧面：西面的城墙如何沿山势起伏、坡道开在哪里——侧视影像的看点是「防御的剖面」：墙的高度与坡的坡度共同决定攻守的难易；再看城下建筑，它们与城墙的距离是缓冲的刻度。
+
+## English
+
+Created around 1878 by John Burke, Upper Bala Hissar, from West belongs to the visual tradition of transregional contexts and is rendered in albumen print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Upper Bala Hissar, from West (John Burke, 1878) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

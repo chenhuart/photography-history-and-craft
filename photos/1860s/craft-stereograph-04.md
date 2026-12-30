@@ -69,6 +69,13 @@ note: '一张约 1860 年南印度泰米尔纳德邦寺门（gopura）的玻璃�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 379f447cc757980d9aaf09a1140d766ca80ac7489b747cef6c4cf9eb2328c93c
+description_zh: 本页是一件收录于南亚图像序列的蛋白印相文献《泰米尔 Nadu 寺门立体照片》，作者或署名为Unknown author，年代著录为c. 1860。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1860 by Unknown author, Tamil Gateway (Gopura), Tamil Nadu belongs to the visual tradition
+  of South Asia and is rendered in albumen print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为南亚序列补充一件蛋白印相样本，年代著录为c. 1860，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Tamil Gateway (Gopura), Tamil Nadu (Unknown author, 1860) serves as a albumen print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -77,3 +84,9 @@ image_sha256: 379f447cc757980d9aaf09a1140d766ca80ac7489b747cef6c4cf9eb2328c93c
 一张约 1860 年南印度泰米尔纳德邦寺门（gopura）的玻璃负片立体蛋白照片：记录署名作者不详，克利夫兰艺术博物馆藏（编号 2019.71），CC0。gopura 是南印度神庙的入口门塔，通常比主殿还高，塔身层层叠满雕刻，是 19 世纪到访南印度的摄影者绕不开的题材；对当时的欧洲观众，这类照片是「异教建筑」的异域证据，也是殖民时代知识采集的一部分。立体照片从略微不同的角度拍摄两张，经立体镜观看融合成有深度的影像——玻璃负片立体蛋白印相正是那个年代立体照片的商业标准配置，对当时的观看者而言，这是足不出户「参观」远方神庙的方式。
 
 这张照片先想立体镜：两张略不同的照片经双镜融合，门塔的层层雕刻获得纵深——立体照片对建筑题材的优势，恰恰在于让「高」与「深」同时可见。
+
+## English
+
+Created around 1860 by Unknown author, Tamil Gateway (Gopura), Tamil Nadu belongs to the visual tradition of South Asia and is rendered in albumen print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the South Asia sequence, Tamil Gateway (Gopura), Tamil Nadu (Unknown author, 1860) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

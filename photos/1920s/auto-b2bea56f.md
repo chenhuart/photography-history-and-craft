@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T12:02:47'
   raw_license: Public domain
   credit: Agence Rol. Agence photographique (commanditaire)
-  description: 'Mosquée de Paris, le café, au fond le fourneau : [photographie de presse] / [Agence Rol] | Sujet
-    : Cafés -- Paris (France) Paris (France) -- Mosquée de Paris Paris (France) -- Arrondissement (05e) Référence
-    bibliographique : Rol, 118080 Appartient à l’ensemble documentaire : Pho20Rol Image de presse Couverture : ..
-    avril 1927 Langue : français | Bibliothèque nationale de France | 1927 date QS:P571,+1927-00-00T00:00:00Z/9'
+  description: 'Mosquée de Paris, le café, au fond le fourneau : [photographie de presse] / [Agence Rol] | Sujet : Cafés --
+    Paris (France) Paris (France) -- Mosquée de Paris Paris (France) -- Arrondissement (05e) Référence bibliographique : Rol,
+    118080 Appartient à l’ensemble documentaire : Pho20Rol Image de presse Couverture : .. avril 1927 Langue : français |
+    Bibliothèque nationale de France | 1927 date QS:P571,+1927-00-00T00:00:00Z/9'
   date_original: '1927'
   source_ref: File:Mosquée de Paris, le café, au fond le fourneau - btv1b53177293w.jpg
   file_or_record: File:Mosquée de Paris, le café, au fond le fourneau - btv1b53177293w.jpg
@@ -73,8 +73,8 @@ image_original_sha256: fa645af19fff65ef077360c65c20525ba4640e74a4d3c7c776371aca4
 image_processing: long-edge-1600-q82
 title_original: 'Mosquée de Paris, le café, au fond le '
 title_note: 按源站描述补全题名
-note: '一张 1927 年 4 月的新闻照片：巴黎大清真寺内的咖啡馆场景，画面深处可见炉灶（fourneau）。影像由法国 Rol 通讯社（Agence Rol）拍摄，属法国国家图书馆新闻照片档案（编号 Rol 118080，属
-  Pho20Rol 文档集），经维基共享资源开放，公有领域。
+note: '一张 1927 年 4 月的新闻照片：巴黎大清真寺内的咖啡馆场景，画面深处可见炉灶（fourneau）。影像由法国 Rol 通讯社（Agence Rol）拍摄，属法国国家图书馆新闻照片档案（编号 Rol 118080，属 Pho20Rol
+  文档集），经维基共享资源开放，公有领域。
 
 
   画面以纵深见长：前景咖啡座、背景炉灶，两个功能区域在同一镜头里登记；这组三张的 Rol 通讯社照片（咖啡馆、炉灶、市集）共同完成对巴黎大清真寺商业空间的影像普查。
@@ -86,6 +86,16 @@ note: '一张 1927 年 4 月的新闻照片：巴黎大清真寺内的咖啡馆�
   看这张照片先看前景咖啡座与背景炉灶构成的层次——新闻摄影记「空间」的方式，就是让读者看见一个地方如何被使用；炉灶在背景里，是这张照片最诚实的细节。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: '本页是一件收录于欧洲图像序列的纪实照片文献《Mosquée de Paris, le café, au fond le fourneau : [photographie de presse] / [Age》，作者或署名为Agence
+  Rol. Agence photographique，年代著录为1927。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。'
+description_en: 'Mosquée de Paris, le café, au fond le fourneau : [photographie de presse] / [Agence Rol] by Agence Rol. Agence
+  photographique (c. 1927) is a photographic print work in the regional visual tradition tradition of Europe. The image opens
+  a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source
+  record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1927，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: 'In the Europe sequence, Mosquée de Paris, le café, au fond le fourneau : [photographie de presse] / [Age (Agence
+  Rol. Agence photographique, 1927) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.'
 ---
 
 ![Mosquée de Paris, le café, au fond le fourneau : \[photographie de presse\] / \[Agence Rol\]](https://photo20c.chenhua.net/photos/1920s/auto-b2bea56f-fa645af1.jpg)
@@ -97,3 +107,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 二十年代的巴黎媒体以东方风情题材配图，清真寺内的商业空间被镜头当作奇观记录；照片的「客观」记录与「奇观」消费在此重叠，一张照片服务两种目光。
 
 看这张照片先看前景咖啡座与背景炉灶构成的层次——新闻摄影记「空间」的方式，就是让读者看见一个地方如何被使用；炉灶在背景里，是这张照片最诚实的细节。
+
+## English
+
+Mosquée de Paris, le café, au fond le fourneau : [photographie de presse] / [Agence Rol] by Agence Rol. Agence photographique (c. 1927) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, Mosquée de Paris, le café, au fond le fourneau : [photographie de presse] / [Age (Agence Rol. Agence photographique, 1927) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

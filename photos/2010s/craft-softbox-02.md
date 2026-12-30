@@ -71,6 +71,14 @@ note: '一张 2013 年 3 月 26 日拍摄的器材照片：相机热靴上的外
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: cde5ee5af280befe820b1674115729fee69c38028ec64270be5b646dbf7d5394
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《机顶闪外接柔光箱》，作者或署名为Dmitry Makeev，年代著录为2013-03-26 17:22:53。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Digital studio flash, Mount softbox.jpg (Dmitry Makeev, c. 2013) is a photographic print work from transregional
+  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2013-03-26 17:22:53，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Digital studio flash, Mount softbox.jpg (Dmitry Makeev, 2013) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 
@@ -85,3 +93,9 @@ image_sha256: cde5ee5af280befe820b1674115729fee69c38028ec64270be5b646dbf7d5394
 看这张器材照先找出光面与热靴的连接：小型柔光箱如何卡住机顶闪——便携接法的关键，是让柔光箱跟着闪光走。
 
 小型柔光箱卡在热靴闪光灯上，连接方式与箱体体积一目了然——便携接法的关键细节被直接记录，最轻量影室的形态可见。
+
+## English
+
+Digital studio flash, Mount softbox.jpg (Dmitry Makeev, c. 2013) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Digital studio flash, Mount softbox.jpg (Dmitry Makeev, 2013) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

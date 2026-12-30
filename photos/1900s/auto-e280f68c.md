@@ -39,8 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T07:23:24'
   raw_license: Public domain
   credit: La Moderna Poesia, Havana
-  description: 'Cuba - View of Havana from Cabañas Fort | Photomechanical print (postcard) : collotype, panoramic
-    Undivided back No. 1 | Digital scan of postcard | circa 1900'
+  description: 'Cuba - View of Havana from Cabañas Fort | Photomechanical print (postcard) : collotype, panoramic Undivided
+    back No. 1 | Digital scan of postcard | circa 1900'
   date_original: '1900'
   source_ref: File:Cuba - View of Havana from Cabañas Fort.jpg
   file_or_record: File:Cuba - View of Havana from Cabañas Fort.jpg
@@ -85,6 +85,15 @@ note: '一张约 1900 年的明信片：从卡瓦尼亚斯堡（Cabañas Fort）
   看这张明信片先找港湾与城市的交界：港口城市的画面总是水与建筑各占一半；再看全景的透视——长幅画面如何把距离压进一张卡。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中南美图像序列的明信片文献《Cuba - View of Havana from Cabañas Fort》，作者或署名为La Moderna Poesia, Havana，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Cuba - View of Havana from Cabañas Fort (La Moderna Poesia, Havana, c. 1900) is a photographic print work
+  from transregional contexts, placed within regional visual tradition and centred on the theme of landscape. Look first at
+  the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为中南美序列补充一件明信片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Cuba - View of Havana from Cabañas Fort (La Moderna Poesia, Havana, 1900)
+  serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Cuba - View of Havana from Cabañas For](https://photo20c.chenhua.net/photos/1900s/auto-e280f68c-4aff36f4.jpg)
@@ -96,3 +105,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 La Moderna Poesia 是哈瓦那的出版机构，这批明信片属于记录古巴风光的图像商品；机械制版（collotype）让摄影影像以精细的层次复制。这张明信片公有领域开放。
 
 看这张明信片先找港湾与城市的交界：港口城市的画面总是水与建筑各占一半；再看全景的透视——长幅画面如何把距离压进一张卡。
+
+## English
+
+Cuba - View of Havana from Cabañas Fort (La Moderna Poesia, Havana, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Cuba - View of Havana from Cabañas Fort (La Moderna Poesia, Havana, 1900) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

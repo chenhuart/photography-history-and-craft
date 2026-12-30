@@ -39,10 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T09:58:21'
   raw_license: Public domain
   credit: Department of State. Agency for International Development. 1961-10/1/1979
-  description: 'Life of a Marshall plan Secretary in Paris | This file was contributed to Wikimedia Commons by National
-    Archives and Records Administration as part of a cooperation project. The donation was facilitated by the Digital
-    Public Library of America , via its partner Digital Public Library of America . Record in source catalog DPLA
-    identifier: 0de4f3a0dd93d603dec0af9a45176a5d National Archives Identifier: 19995589 | 1948-01-01/1967-12-31'
+  description: 'Life of a Marshall plan Secretary in Paris | This file was contributed to Wikimedia Commons by National Archives
+    and Records Administration as part of a cooperation project. The donation was facilitated by the Digital Public Library
+    of America , via its partner Digital Public Library of America . Record in source catalog DPLA identifier: 0de4f3a0dd93d603dec0af9a45176a5d
+    National Archives Identifier: 19995589 | 1948-01-01/1967-12-31'
   date_original: '1948'
   source_ref: File:Life of a Marshall plan Secretary in Paris - DPLA - 0de4f3a0dd93d603dec0af9a45176a5d.jpg
   file_or_record: File:Life of a Marshall plan Secretary in Paris - DPLA - 0de4f3a0dd93d603dec0af9a45176a5d.jpg
@@ -82,6 +82,16 @@ note: '一张 1948 年的纪实照片：巴黎一位马歇尔计划秘书的日�
   看这张照片先找办公与生活的细节：桌面、文件、窗外的巴黎——一场经济计划，最终落在秘书的案头。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的航天影像文献《Life of a Marshall plan Secretary in Paris - DPLA - 0de4f3a0dd93d603dec0af9a4517》，作者或署名为U.S.
+  Department of State，年代著录为1948。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Life of a Marshall plan Secretary in Paris - DPLA - 0de4f3a0dd93d603dec0af9a45176a5d (U.S. Department of State,
+  c. 1948) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected
+  themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for
+  title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件航天影像样本，年代著录为1948，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Life of a Marshall plan Secretary in Paris - DPLA - 0de4f3a0dd93d603dec0af9a4517 (U.S.
+  Department of State, 1948) serves as a photographic print example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 ![Life of a Marshall plan Secretary in P](https://photo20c.chenhua.net/photos/1940s/auto-87aad6ae-d0748000.jpg)
@@ -91,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1948 年的巴黎是马歇尔计划在西欧的运作中心之一：美国国务院与相关机构在巴黎设办事处，协调对法援助的分配，「秘书」是这套援助机器里的文职人员。这批照片属于国务院的公共影像档案，拍摄对象是援助体系里的普通人——办公室、通勤、巴黎生活，把宏大的经济计划落回具体的日常——办公室、街角与案头，是援助计划最日常的剖面，文书工作也是战线——巴黎办事处的每一页纸都在分配援助。
 
 看这张照片先找办公与生活的细节：桌面、文件、窗外的巴黎——一场经济计划，最终落在秘书的案头。
+
+## English
+
+Life of a Marshall plan Secretary in Paris - DPLA - 0de4f3a0dd93d603dec0af9a45176a5d (U.S. Department of State, c. 1948) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Life of a Marshall plan Secretary in Paris - DPLA - 0de4f3a0dd93d603dec0af9a4517 (U.S. Department of State, 1948) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

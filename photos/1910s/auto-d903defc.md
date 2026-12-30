@@ -75,10 +75,16 @@ note: '一张 1912 年 4 月 10 日的纪实照片：南安普敦的泰坦尼克
   泰坦尼克号在 1912 年 4 月 10 日离开南安普敦开始处女航；这艘船在航运史上以『永不沉没』的宣传著称，其沉没成为现代海运安全改革的分水岭。这批港口照片经邮轮史网站整理收藏，使船只影像进入了专门的技术史档案序列——邮轮史研究者把每艘名船都当作技术标本。
 
 
-  来源为维基共享资源，公有领域。看这张照片先注意船体线条与烟囱比例：泰坦尼克号的三脚桅与四烟囱是白星顶级邮轮的标志——照片里的每一处结构都是那个时代船舶工程自信的显影；注意船体的吃水线，那是乘客与船员都看不见的 technical
-  细节。'
+  来源为维基共享资源，公有领域。看这张照片先注意船体线条与烟囱比例：泰坦尼克号的三脚桅与四烟囱是白星顶级邮轮的标志——照片里的每一处结构都是那个时代船舶工程自信的显影；注意船体的吃水线，那是乘客与船员都看不见的 technical 细节。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《RMS Titanic in Southampton》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1912 and attributed to the attributed maker, RMS Titanic in Southampton uses photographic print
+  to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing
+  its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, RMS Titanic in Southampton (the attributed maker, 1912) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![RMS Titanic in Southampton](https://photo20c.chenhua.net/photos/1910s/auto-d903defc-9c9d558b.png)
@@ -88,3 +94,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 泰坦尼克号在 1912 年 4 月 10 日离开南安普敦开始处女航；这艘船在航运史上以『永不沉没』的宣传著称，其沉没成为现代海运安全改革的分水岭。这批港口照片经邮轮史网站整理收藏，使船只影像进入了专门的技术史档案序列——邮轮史研究者把每艘名船都当作技术标本。
 
 来源为维基共享资源，公有领域。看这张照片先注意船体线条与烟囱比例：泰坦尼克号的三脚桅与四烟囱是白星顶级邮轮的标志——照片里的每一处结构都是那个时代船舶工程自信的显影；注意船体的吃水线，那是乘客与船员都看不见的 technical 细节。
+
+## English
+
+Dated around 1912 and attributed to the attributed maker, RMS Titanic in Southampton uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, RMS Titanic in Southampton (the attributed maker, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

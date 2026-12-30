@@ -68,11 +68,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: e3161d84ab0d37350c82e69ceeb5665c51845e9e185e5e80b308969fadf320c4
 image_processing: long-edge-1600-q82
-note: "一张 1965 年 6 月 1 日的航天影像：双子星 4 号乘组肖像——左为驾驶员爱德华·H·怀特二世（Edward H. White II），右为指令长詹姆斯·A·麦克迪维特（James A. McDivitt）。记录署名\
-  \ NASA，影像经维基共享资源开放，公有领域。\n\n双子星 4 号乘组的官方肖像是任务档案的标准形式：宇航员着装、排布、面向镜头。麦克迪维特与怀特在两天后发射，执行四天轨道飞行与首次美国太空行走；这张肖像是任务档案的起点，两人后来的命运各属航天史，肖像停在出发前，两人后来各奔命运，肖像因此有了预感，双子星乘组照成为任务档案的标准一页。这张肖像属于任务前记录，是乘组的「出发脸」。\
+note: "一张 1965 年 6 月 1 日的航天影像：双子星 4 号乘组肖像——左为驾驶员爱德华·H·怀特二世（Edward H. White II），右为指令长詹姆斯·A·麦克迪维特（James A. McDivitt）。记录署名 NASA，影像经维基共享资源开放，公有领域。\n\
+  \n双子星 4 号乘组的官方肖像是任务档案的标准形式：宇航员着装、排布、面向镜头。麦克迪维特与怀特在两天后发射，执行四天轨道飞行与首次美国太空行走；这张肖像是任务档案的起点，两人后来的命运各属航天史，肖像停在出发前，两人后来各奔命运，肖像因此有了预感，双子星乘组照成为任务档案的标准一页。这张肖像属于任务前记录，是乘组的「出发脸」。\
   \ \n\n看这张影像先看两人的排布：舱内服、姓名与站位——一张标准乘组照，就是双子星任务的门面；拍摄于发射前两天，是任务的官方形象记录；双子星乘组照是标准档案格式。"
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Gemini 4 crew portrait》，作者或署名为NASA，年代著录为1965-06-01。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Gemini 4 crew portrait (NASA, c. 1965) is a photographic print work from transregional contexts, placed within
+  regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and
+  the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1965-06-01，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Gemini 4 crew portrait (NASA, 1965) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Gemini 4 crew portrait](https://photo20c.chenhua.net/photos/1960s/auto-d99f3f9e-e3161d84.jpg)
@@ -82,3 +89,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 双子星 4 号乘组的官方肖像是任务档案的标准形式：宇航员着装、排布、面向镜头。麦克迪维特与怀特在两天后发射，执行四天轨道飞行与首次美国太空行走；这张肖像是任务档案的起点，两人后来的命运各属航天史，肖像停在出发前，两人后来各奔命运，肖像因此有了预感，双子星乘组照成为任务档案的标准一页。这张肖像属于任务前记录，是乘组的「出发脸」。 
 
 看这张影像先看两人的排布：舱内服、姓名与站位——一张标准乘组照，就是双子星任务的门面；拍摄于发射前两天，是任务的官方形象记录；双子星乘组照是标准档案格式。
+
+## English
+
+Gemini 4 crew portrait (NASA, c. 1965) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Gemini 4 crew portrait (NASA, 1965) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

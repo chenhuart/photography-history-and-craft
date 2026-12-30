@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-08T22:23:28'
   raw_license: Public domain
   credit: Bain News Service
-  description: Lerwick fishing boat early 1900s | People on boat, pier, and levee, Lerwick, Scotland. | This image
-    is available from the United States Library of Congress 's Prints and Photographs division under the digital
-    ID cph.3c25901 . This tag does not indicate the copyright status of the attached work. A normal copyright tag
-    is still required. See Commons:Licensing . | between 1900 and 1920 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1900-00-00T00:00:00Z/9,P1326,+1920-00-00T00:00:00Z/9
+  description: Lerwick fishing boat early 1900s | People on boat, pier, and levee, Lerwick, Scotland. | This image is available
+    from the United States Library of Congress 's Prints and Photographs division under the digital ID cph.3c25901 . This
+    tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing
+    . | between 1900 and 1920 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1900-00-00T00:00:00Z/9,P1326,+1920-00-00T00:00:00Z/9
   date_original: '1900'
   source_ref: File:Lerwick fishing boat early 1900s.jpg
   file_or_record: File:Lerwick fishing boat early 1900s.jpg
@@ -81,6 +81,14 @@ note: '一张约 1900 至 1920 年代的黑白纪实照片：苏格兰设得兰�
   看这张照片先分辨三处人的位置——船上、码头与堤岸：渔业港口的劳动分工，就写在这三处站位里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Lerwick fishing boat early 1900s》，作者或署名为Bain News Service，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1900 by Bain News Service, Lerwick fishing boat early 1900s belongs to the visual tradition
+  of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Lerwick fishing boat early 1900s (Bain News Service, 1900) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Lerwick fishing boat early 1900s](https://photo20c.chenhua.net/photos/1900s/auto-463db23d-0d38a384.jpg)
@@ -90,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 勒威克是英国最北的港口，也是设得兰群岛渔业时代的重镇：北海鳕鱼与鲱鱼渔季里，这座港口聚集渔船、码头工人与制鱼业，是苏格兰北部重要的渔业基地。源站著录写得很具体：船、码头与堤岸上都有人——渔船日常作业的场景被一并收进画面。这类新闻社照片多为新闻编辑室存档所用，构图随意、信息密度高，恰是港口日常最真实的切片。影像经维基共享资源开放，公有领域。
 
 看这张照片先分辨三处人的位置——船上、码头与堤岸：渔业港口的劳动分工，就写在这三处站位里。
+
+## English
+
+Created around 1900 by Bain News Service, Lerwick fishing boat early 1900s belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Lerwick fishing boat early 1900s (Bain News Service, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

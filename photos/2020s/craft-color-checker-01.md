@@ -70,6 +70,14 @@ note: '一张 2024 年 11 月 8 日傍晚拍摄的色卡照片：2024 款 X-Rite
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 60a3bd2ac215f7a71352c836005650a2d28f15010205ae74b6ce1e2b9ab74ff9
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《ColorChecker Passport 2 色卡》，作者或署名为Jacek Halicki，年代著录为2024-11-08 17:08:25。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: '2024 X-Rite ColorChecker Passport Photo 2 (1).jpg by Jacek Halicki (c. 2024) is a photographic print work
+  in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider
+  how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2024-11-08 17:08:25，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, 2024 X-Rite ColorChecker Passport Photo 2 (1).jpg (Jacek Halicki, 2024)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 
@@ -82,3 +90,9 @@ image_sha256: 60a3bd2ac215f7a71352c836005650a2d28f15010205ae74b6ce1e2b9ab74ff9
 Passport 2 的便携折页设计让摄影师可以把它带进每一个现场，在自然光或人造光下各拍一张参考，后期就能精确还原现场色彩。
 
 看这张色卡先找灰阶：从白到黑的中性过渡是基准中的基准——标准色块定肤色，灰阶定中性，两者合起来才是完整的校准参照；Passport 2 的便携折页设计，正是为了让摄影师把它带进每一个现场。
+
+## English
+
+2024 X-Rite ColorChecker Passport Photo 2 (1).jpg by Jacek Halicki (c. 2024) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, 2024 X-Rite ColorChecker Passport Photo 2 (1).jpg (Jacek Halicki, 2024) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

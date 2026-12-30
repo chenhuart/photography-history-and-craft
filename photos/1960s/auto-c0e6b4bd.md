@@ -37,12 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-08T22:15:50'
   raw_license: Public domain
   credit: Neil Armstrong
-  description: Buzz Aldrin by Neil Armstrong | Other versions of this famous photo have the edges cropped. Astronaut
-    Buzz Aldrin , Lunar Module pilot , stands on the surface of the Moon near the leg of the Lunar Module Eagle
-    ,during the Apollo 11 moonwalk . Astronaut Neil Armstrong , mission commander , took this photograph with a
-    70mm lunar surface camera. While Armstrong and Aldrin descended in the Lunar Module to explore the Sea of Tranquility
-    , astronaut Michael Collins , command module pilot , remained in lunar orbit with the Command and Service Module
-    , Columbia . This is the actual photograph as expos
+  description: Buzz Aldrin by Neil Armstrong | Other versions of this famous photo have the edges cropped. Astronaut Buzz
+    Aldrin , Lunar Module pilot , stands on the surface of the Moon near the leg of the Lunar Module Eagle ,during the Apollo
+    11 moonwalk . Astronaut Neil Armstrong , mission commander , took this photograph with a 70mm lunar surface camera. While
+    Armstrong and Aldrin descended in the Lunar Module to explore the Sea of Tranquility , astronaut Michael Collins , command
+    module pilot , remained in lunar orbit with the Command and Service Module , Columbia . This is the actual photograph
+    as expos
   date_original: '1969'
   source_ref: File:Buzz Aldrin by Neil Armstrong.jpg
   file_or_record: File:Buzz Aldrin by Neil Armstrong.jpg
@@ -84,6 +84,13 @@ note: '一张 1969 年的航天影像：阿波罗 11 号登月舱「鹰」支架
   看这张影像先看舱腿与奥尔德林：支架的比例、月面的颗粒——第一次登月的完整版画面，比流传的裁切版多出整个月平线；完整版保留了更多原始构图信息，梯子与月面都在其中。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Buzz Aldrin by Neil Armstrong》，作者或署名为Neil Armstrong，年代著录为1969。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1969 by Neil Armstrong, Buzz Aldrin by Neil Armstrong belongs to the visual tradition of transregional
+  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1969，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Buzz Aldrin by Neil Armstrong (Neil Armstrong, 1969) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Buzz Aldrin by Neil Armstrong](https://photo20c.chenhua.net/photos/1960s/auto-c0e6b4bd-29459050.jpg)
@@ -93,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 阿姆斯特朗与奥尔德林乘「鹰」着陆静海基地后，在月面活动约两小时；舱腿旁的这张影像是登月史最著名的画面之一，由指令长在月面亲手拍摄。完整版与裁切版的差别，正是图像传播研究的材料：被裁掉的边缘，是照片被反复使用的痕迹。
 
 看这张影像先看舱腿与奥尔德林：支架的比例、月面的颗粒——第一次登月的完整版画面，比流传的裁切版多出整个月平线；完整版保留了更多原始构图信息，梯子与月面都在其中。
+
+## English
+
+Created around 1969 by Neil Armstrong, Buzz Aldrin by Neil Armstrong belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Buzz Aldrin by Neil Armstrong (Neil Armstrong, 1969) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

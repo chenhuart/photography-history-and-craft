@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: a560deb7f5866f8953b2a2f84ebf4e77c3beaec64dfe3b7269cdc16a7517c33c
 image_processing: long-edge-1600-q82
-note: '一帧摄于 1864 年的贵族聚会照片：奥尔良府邸（Orléans House）的郊游宴饮上，奥尔良家族成员的聚会场景。记录署名卡米耶·西尔维（Camille Silvy，1834–1910，法国人）——1860
-  年代伦敦最成功的商业肖像摄影师之一，同时以户外构图实验著称。现藏克利夫兰艺术博物馆，馆藏编号 2024.9，以 CC0 开放。
+note: '一帧摄于 1864 年的贵族聚会照片：奥尔良府邸（Orléans House）的郊游宴饮上，奥尔良家族成员的聚会场景。记录署名卡米耶·西尔维（Camille Silvy，1834–1910，法国人）——1860 年代伦敦最成功的商业肖像摄影师之一，同时以户外构图实验著称。现藏克利夫兰艺术博物馆，馆藏编号
+  2024.9，以 CC0 开放。
 
 
   源站未另附画面著录；从题名可知画面是一场户外社交场景：家族成员在府邸花园或园林中聚集，衣着华贵、姿态自然——这是西尔维擅长的「上流社会快照」。就年代推断，这张多为蛋白印相。西尔维的客户名单横跨英法两国的宫廷与名流，这类聚会影像是他生意的另一面。
@@ -77,6 +77,14 @@ note: '一帧摄于 1864 年的贵族聚会照片：奥尔良府邸（Orléans H
   看这张照片先找人物的站位与视线关系：谁在中心、谁在边缘——户外合影的秩序往往就是家族权力的地图；再看光线与背景的虚化，那是摄影师在户外捕捉自然光的手笔。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《The d’Orléans Family during a Fête Champêtre at Orléans House》，作者或署名为Camille Silvy，年代著录为1864。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'The d’Orléans Family during a Fête Champêtre at Orléans House by Camille Silvy (c. 1864) is a photographic
+  print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme:
+  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1864，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, The d’Orléans Family during a Fête Champêtre at Orléans House (Camille
+  Silvy, 1864) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 ![The d’Orléans Family during a Fête Champêtre at Orléans House](https://photo19c.chenhua.net/photos/1860s/cle-6dbb6e2b-a560deb7.jpg)
@@ -88,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代摄影肖像从影楼摆拍走向现场记录：相机逐渐能跟上真实的生活场面，家族合影成为身份展示的新形式。CC0 意味着这张照片可自由下载与再利用。
 
 看这张照片先找人物的站位与视线关系：谁在中心、谁在边缘——户外合影的秩序往往就是家族权力的地图；再看光线与背景的虚化，那是摄影师在户外捕捉自然光的手笔。
+
+## English
+
+The d’Orléans Family during a Fête Champêtre at Orléans House by Camille Silvy (c. 1864) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, The d’Orléans Family during a Fête Champêtre at Orléans House (Camille Silvy, 1864) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -36,8 +36,7 @@ license_snapshot:
   fetched_at: '2026-12-11T21:40:14'
   raw_license: CC BY-SA 4.0
   credit: Own work
-  description: Se trata de la elaboración a mano de un storyboard con el fin educativo de mostrar como se realizaría
-    uno.
+  description: Se trata de la elaboración a mano de un storyboard con el fin educativo de mostrar como se realizaría uno.
   date_original: '2021-12-10'
   source_ref: File:Storyboard - Iván López Fuente.jpg
   file_or_record: File:Storyboard - Iván López Fuente.jpg
@@ -62,8 +61,7 @@ image: https://upload.wikimedia.org/wikipedia/commons/a/a6/Storyboard_-_Iv%C3%A1
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/a6/Storyboard_-_Iv%C3%A1n_L%C3%B3pez_Fuente.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2021 年 12 月 10 日拍摄的手绘故事板照片，Iván López Fuente 摄，CC BY-SA 4.0 授权；源站题名即「故事板——Iván López Fuente」。
 
-  原注的读法是「拍摄清单的视觉版」：一格一格把镜头预先画出来——现场按优先级执行。拍摄清单是画面的优先级表：手绘故事板一格一格把镜头预先画出来，现场按优先级执行；清单不是限制创意，是把创意提前排好序——现场 improvisation
-  的空间留给真正的意外。
+  原注的读法是「拍摄清单的视觉版」：一格一格把镜头预先画出来——现场按优先级执行。拍摄清单是画面的优先级表：手绘故事板一格一格把镜头预先画出来，现场按优先级执行；清单不是限制创意，是把创意提前排好序——现场 improvisation 的空间留给真正的意外。
 
   看这张故事板先排优先级：哪一格必拍、哪一格可弃——一格一格画出来的，就是现场执行的顺序表；清单把创意排好序，意外才有空间；手绘故事板的每一格都是现场执行的脚本，优先级排好之后，摄影师才有余地把注意力留给真正的现场。
 
@@ -71,6 +69,13 @@ note: '一张 2021 年 12 月 10 日拍摄的手绘故事板照片，Iván Lópe
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: c8592b01b2f9be62a687a71107e7ae95b8d59c2ca3752605e97b79954d026c91
+description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《手绘故事板》，作者或署名为Iván López Fuente，年代著录为2021-12-10。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2021 by Iván López Fuente, Storyboard - Iván López Fuente.jpg belongs to the visual tradition
+  of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2021-12-10，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Storyboard - Iván López Fuente.jpg (Iván López Fuente, 2021) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -83,3 +88,9 @@ image_sha256: c8592b01b2f9be62a687a71107e7ae95b8d59c2ca3752605e97b79954d026c91
 看这张故事板先排优先级：哪一格必拍、哪一格可弃——一格一格画出来的，就是现场执行的顺序表；清单把创意排好序，意外才有空间；手绘故事板的每一格都是现场执行的脚本，优先级排好之后，摄影师才有余地把注意力留给真正的现场。
 
 故事板一格一格排开，手绘线条与构图框线并存——视觉化的优先级表被直接记录，现场执行的脚本形态一目了然。
+
+## English
+
+Created around 2021 by Iván López Fuente, Storyboard - Iván López Fuente.jpg belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, Storyboard - Iván López Fuente.jpg (Iván López Fuente, 2021) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

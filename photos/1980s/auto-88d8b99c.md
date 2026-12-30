@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T10:20:28'
   raw_license: Public domain
   credit: NASA
-  description: 'Space Shuttle Columbia launching edit | Launch of the Space Shuttle Columbia , STS-1 on April 12,
-    1981. | This is a retouched picture , which means that it has been digitally altered from its original version.
-    Modifications: noise reduction . The original can be viewed here: Space Shuttle Columbia launching.jpg : . Modifications
-    made by Fir0002 . | 1981-04-12'
+  description: 'Space Shuttle Columbia launching edit | Launch of the Space Shuttle Columbia , STS-1 on April 12, 1981. |
+    This is a retouched picture , which means that it has been digitally altered from its original version. Modifications:
+    noise reduction . The original can be viewed here: Space Shuttle Columbia launching.jpg : . Modifications made by Fir0002
+    . | 1981-04-12'
   date_original: '1981'
   source_ref: File:Space Shuttle Columbia launching edit.jpg
   file_or_record: File:Space Shuttle Columbia launching edit.jpg
@@ -73,14 +73,20 @@ image_original_sha256: 8ebcccc7e1b903cd1fc057f04ce1525f56f7b4a4c65d18fbb9cab777f
 image_processing: long-edge-1600-q82
 note: '一帧 1981 年 4 月 12 日的航天影像：「哥伦比亚号」STS-1 发射升空的后期处理版，源站著录写明这是对原始影像的数字修改，仅做了降噪处理，修改者为维基共享资源用户 Fir0002，原始影像另有存档，NASA，公有领域。
 
-  这帧影像的价值在「档案链」：机构原始底片、社区扫描版、志愿者降噪版——一张 1981 年的发射照片，在数字时代被一层层接力整理。降噪不是篡改，前提是修改公开、原始可查，这正是共享资源平台的规则：每个版本都标 coming
-  from where。
+  这帧影像的价值在「档案链」：机构原始底片、社区扫描版、志愿者降噪版——一张 1981 年的发射照片，在数字时代被一层层接力整理。降噪不是篡改，前提是修改公开、原始可查，这正是共享资源平台的规则：每个版本都标 coming from where。
 
   看这帧影像先想它身后的一串版本：同一瞬间，从胶片到像素，被几代人反复修图——老照片的第二生命，往往从「降噪」开始。
 
   补充：画面中发射瞬间烟焰清晰，为原始影像的降噪版本，原始版另存于 NASA 档案，两个版本可对照查看，修改公开透明。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Space Shuttle Columbia launching edit》，作者或署名为NASA，年代著录为1981。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1981 by NASA, Space Shuttle Columbia launching edit belongs to the visual tradition of transregional
+  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1981，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Space Shuttle Columbia launching edit (NASA, 1981) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Space Shuttle Columbia launching edit](https://photo20c.chenhua.net/photos/1980s/auto-88d8b99c-8ebcccc7.jpg)
@@ -91,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧影像先想它身后的一串版本：同一瞬间，从胶片到像素，被几代人反复修图——老照片的第二生命，往往从「降噪」开始。
 补充：画面中发射瞬间烟焰清晰，为原始影像的降噪版本，原始版另存于 NASA 档案，两个版本可对照查看，修改公开透明。
+
+## English
+
+Created around 1981 by NASA, Space Shuttle Columbia launching edit belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Space Shuttle Columbia launching edit (NASA, 1981) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

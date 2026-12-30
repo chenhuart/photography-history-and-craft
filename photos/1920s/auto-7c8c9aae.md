@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-08T21:49:08'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Jardine Matheson Building The Bund Old Pic | ​民国时期的外滩怡和洋行大楼 | http://www.virtualshanghai.net | between
-    1920 and 1945 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1920-00-00T00:00:00Z/9,P1326,+1945-00-00T00:00:00Z/9
+  description: Jardine Matheson Building The Bund Old Pic | ​民国时期的外滩怡和洋行大楼 | http://www.virtualshanghai.net | between 1920
+    and 1945 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1920-00-00T00:00:00Z/9,P1326,+1945-00-00T00:00:00Z/9
   date_original: '1920'
   source_ref: File:Jardine Matheson Building The Bund Old Pic.jpg
   file_or_record: File:Jardine Matheson Building The Bund Old Pic.jpg
@@ -75,10 +75,16 @@ note: '一张约 1920 至 40 年代的照片：上海外滩怡和洋行大楼（
   怡和洋行是英资在华历史最悠久的贸易公司之一，其大楼是上海外滩天际线的早期成员；1920–30 年代的上海是远东最大的都会，外滩建筑群的影像记录了殖民商业资本的城市空间。这张照片属于民国时期上海影像的公共档案——一栋楼的历史，就是半座城市的经济史。
 
 
-  来源为维基共享资源，公有领域。看这张照片先注意建筑立面与街道尺度的关系：西洋古典主义立面与亚洲城市街道的并置，说明外滩作为租界空间的特殊性——照片拍下的是一栋楼，也是半殖民城市的历史地层；注意街道上的交通工具与行人，那是
-  1920 年代上海的日常。'
+  来源为维基共享资源，公有领域。看这张照片先注意建筑立面与街道尺度的关系：西洋古典主义立面与亚洲城市街道的并置，说明外滩作为租界空间的特殊性——照片拍下的是一栋楼，也是半殖民城市的历史地层；注意街道上的交通工具与行人，那是 1920 年代上海的日常。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Jardine Matheson Building The Bund Old》，作者或署名为作者不详（源站未著录），年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1920 and attributed to the attributed maker, Jardine Matheson Building The Bund Old uses photographic
+  print to address selected themes imagery in the visual culture of China. Read it as part of regional visual tradition, comparing
+  its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the China sequence, Jardine Matheson Building The Bund Old (the attributed maker, 1920) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Jardine Matheson Building The Bund Old](https://photo20c.chenhua.net/photos/1920s/auto-7c8c9aae-642231db.jpg)
@@ -88,3 +94,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 怡和洋行是英资在华历史最悠久的贸易公司之一，其大楼是上海外滩天际线的早期成员；1920–30 年代的上海是远东最大的都会，外滩建筑群的影像记录了殖民商业资本的城市空间。这张照片属于民国时期上海影像的公共档案——一栋楼的历史，就是半座城市的经济史。
 
 来源为维基共享资源，公有领域。看这张照片先注意建筑立面与街道尺度的关系：西洋古典主义立面与亚洲城市街道的并置，说明外滩作为租界空间的特殊性——照片拍下的是一栋楼，也是半殖民城市的历史地层；注意街道上的交通工具与行人，那是 1920 年代上海的日常。
+
+## English
+
+Dated around 1920 and attributed to the attributed maker, Jardine Matheson Building The Bund Old uses photographic print to address selected themes imagery in the visual culture of China. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the China sequence, Jardine Matheson Building The Bund Old (the attributed maker, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

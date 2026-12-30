@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 7eba4c2fa2dee5b03c2264006cedee085fc24b64255d32c353c1bc7c40830771
 image_processing: long-edge-1600-q82
-note: '一帧摄于 1863 至 1870 年间的喜马拉雅风景照片：曼加谷（Manga Valley）的一处场景。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号
-  2024.5.16，以 CC0 开放。
+note: '一帧摄于 1863 至 1870 年间的喜马拉雅风景照片：曼加谷（Manga Valley）的一处场景。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.16，以
+  CC0 开放。
 
 
   源站未另附画面著录；从题名可知画面与同系列的另一帧同题，仍是山谷景观：曼加谷是伯恩喜马拉雅行程里的常用驻地标址，画面多为谷地、村落与山脊的组合。就年代推断，这张多为蛋白印相。伯恩的影集里，同一地名往往从不同角度拍成数张，构成一组「地理肖像」。
@@ -77,6 +77,15 @@ note: '一帧摄于 1863 至 1870 年间的喜马拉雅风景照片：曼加谷�
   看这张照片先找谷地的开口方向：山脊在哪里断开、视线从哪里延伸；再与同系列其他帧对照——两帧之间的差异，就是摄影师选机位的证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Scene in the Upper Himmalayahs. View in the Manga Valley》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Scene in the Upper Himmalayahs. View in the Manga Valley (Samuel Bourne, c. 1863) is a photographic print
+  work from transregional contexts, placed within regional visual tradition and centred on the theme of landscape. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Scene in the Upper Himmalayahs. View in the Manga Valley (Samuel Bourne,
+  1863) serves as a photographic print example of landscape imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Scene in the Upper Himmalayahs. View in the Manga Valley](https://photo19c.chenhua.net/photos/1860s/cle-717b1d1d-7eba4c2f.jpg)
@@ -88,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代喜马拉雅旅行摄影的价值在于「抵达」：在地图仍留白的区域，照片是最早的精确记录。CC0 意味着这张照片可自由下载与再利用。
 
 看这张照片先找谷地的开口方向：山脊在哪里断开、视线从哪里延伸；再与同系列其他帧对照——两帧之间的差异，就是摄影师选机位的证据。
+
+## English
+
+Scene in the Upper Himmalayahs. View in the Manga Valley (Samuel Bourne, c. 1863) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Scene in the Upper Himmalayahs. View in the Manga Valley (Samuel Bourne, 1863) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

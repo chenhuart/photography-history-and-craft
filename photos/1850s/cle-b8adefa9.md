@@ -74,6 +74,15 @@ note: '一张 1859 年的照片：题名「叙利亚阿德拉利特城堡，海�
   看这张照片先找海岸线与城堡残余的关系：海水如何围住石墙——十字军港口的兴废叙事，一帧海景就说尽了。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Kaalat el Athlit, Syria, View from the Seaside》，作者或署名为Louis de Clercq，年代著录为1859。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Kaalat el Athlit, Syria, View from the Seaside (Louis de Clercq, c. 1859) is a photographic print work from
+  West Asia and North Africa, placed within regional visual tradition and centred on the theme of landscape. Look first at
+  the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1859，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the West Asia and North Africa sequence, Kaalat el Athlit, Syria, View from the Seaside (Louis de Clercq,
+  1859) serves as a photographic print example of landscape imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Kaalat el Athlit, Syria, View from the Seaside](https://photo19c.chenhua.net/photos/1850s/cle-b8adefa9-55c57144.jpg)
@@ -83,3 +92,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 阿德拉利特是中世纪十字军时代的港口城堡，今存遗址属十字军时期遗存。1850 年代的地中海东岸是法国「东方学」视觉生产的重心：十字军史迹、海湾与古港构成旅行摄影的黄金货架，摄影师们——多为法国官方或准官方考察队成员——按学术与猎奇的双重脚本取景。德·克莱尔克当时年仅二十三岁，作品多与其间的黎凡特考察相关。此类影像兼有考古记录与风景画的双重性格。
 
 看这张照片先找海岸线与城堡残余的关系：海水如何围住石墙——十字军港口的兴废叙事，一帧海景就说尽了。
+
+## English
+
+Kaalat el Athlit, Syria, View from the Seaside (Louis de Clercq, c. 1859) is a photographic print work from West Asia and North Africa, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the West Asia and North Africa sequence, Kaalat el Athlit, Syria, View from the Seaside (Louis de Clercq, 1859) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

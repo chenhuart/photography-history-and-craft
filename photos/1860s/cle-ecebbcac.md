@@ -64,8 +64,7 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: ada046b98aeda81ba42cb7db1ff964528a9b1567244731fa108834f532b96421
 image_processing: long-edge-1600-q82
-note: '一张 1864 年的南亚纪实照片：克什米尔纳维舍拉（Naveshera）的寺庙。记录署名英国摄影家 Samuel Bourne（1834–1912），现藏克利夫兰艺术博物馆（编号 1994.186），以 CC0
-  开放。
+note: '一张 1864 年的南亚纪实照片：克什米尔纳维舍拉（Naveshera）的寺庙。记录署名英国摄影家 Samuel Bourne（1834–1912），现藏克利夫兰艺术博物馆（编号 1994.186），以 CC0 开放。
 
 
   Bourne 是 1860 年代印度旅行摄影的代表：他在克什米尔的拍摄多围绕寺庙与城镇展开，这批影像后来收入旅行图集，是欧洲读者认识克什米尔的重要窗口；克什米尔的寺庙照片，在那个年代属于稀缺品类。纳维舍拉的寺庙属于克什米尔本地建筑传统——木构、层叠的屋顶与雕刻，与印度教的石构神庙不同；源站著录未详细节，但
@@ -75,6 +74,13 @@ note: '一张 1864 年的南亚纪实照片：克什米尔纳维舍拉（Naveshe
   看这张照片先看屋顶的层数与材质：克什米尔寺庙的木屋檐是读其形制的钥匙；再看周边地形——寺庙往往依山而建，环境即格局。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Temple at Naveshera, Kashmir, India》，作者或署名为Samuel Bourne，年代著录为1864。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1864 and attributed to Samuel Bourne, Temple at Naveshera, Kashmir, India uses photographic print
+  to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing
+  its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1864，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Temple at Naveshera, Kashmir, India (Samuel Bourne, 1864) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Temple at Naveshera, Kashmir, India](https://photo19c.chenhua.net/photos/1860s/cle-ecebbcac-ada046b9.jpg)
@@ -84,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Bourne 是 1860 年代印度旅行摄影的代表：他在克什米尔的拍摄多围绕寺庙与城镇展开，这批影像后来收入旅行图集，是欧洲读者认识克什米尔的重要窗口；克什米尔的寺庙照片，在那个年代属于稀缺品类。纳维舍拉的寺庙属于克什米尔本地建筑传统——木构、层叠的屋顶与雕刻，与印度教的石构神庙不同；源站著录未详细节，但 1864 年的寺庙照片本身就是一份建筑档案：很多木构寺庙在后来的地震与战火中消失，照片成了唯一的记录。
 
 看这张照片先看屋顶的层数与材质：克什米尔寺庙的木屋檐是读其形制的钥匙；再看周边地形——寺庙往往依山而建，环境即格局。
+
+## English
+
+Dated around 1864 and attributed to Samuel Bourne, Temple at Naveshera, Kashmir, India uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the South Asia sequence, Temple at Naveshera, Kashmir, India (Samuel Bourne, 1864) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

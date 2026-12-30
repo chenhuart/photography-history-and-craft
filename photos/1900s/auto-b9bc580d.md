@@ -37,9 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T11:30:38'
   raw_license: Public domain
   credit: Matson Collection
-  description: 'Egyptian views; The pyramids of Gizeh. Tourists ascending the Great Pyramid LOC matpc.01498 | Title:
-    Egyptian views; The pyramids of Gizeh. Tourists ascending the Great Pyramid Abstract/medium: G. Eric and Edith
-    Matson Photograph Collection Physical description: 1 negative : | Library of Congress Catalog: https://www.loc.gov/pictures/collection/matpc/item/mpc2004001590/PP
+  description: 'Egyptian views; The pyramids of Gizeh. Tourists ascending the Great Pyramid LOC matpc.01498 | Title: Egyptian
+    views; The pyramids of Gizeh. Tourists ascending the Great Pyramid Abstract/medium: G. Eric and Edith Matson Photograph
+    Collection Physical description: 1 negative : | Library of Congress Catalog: https://www.loc.gov/pictures/collection/matpc/item/mpc2004001590/PP
     Original url: http://hdl.loc.gov/loc.pnp/matpc.01498 | 1900'
   date_original: '1900'
   source_ref: File:Egyptian views; The pyramids of Gizeh. Tourists ascending the Great Pyramid LOC matpc.01498.jpg
@@ -78,6 +78,15 @@ note: '一张 1900 年的纪实照片：游客正在攀登大金字塔。记录�
   收藏里的这类照片记录了景观的消费方式，也记录了金字塔作为冒险对象的现代形象。游客攀登金字塔的照片在 Matson 收藏里数量可观，因为这是当时最受欢迎的旅游项目之一。照片里的攀登路线与今天的保护性封闭形成对照，景观利用方式的变化就在这几帧里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Egyptian views; The pyramids of Gizeh.》，作者或署名为Matson Collection，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Egyptian views; The pyramids of Gizeh. (Matson Collection, c. 1900) is a photographic print work from West
+  Asia and North Africa, placed within regional visual tradition and centred on the theme of selected themes. Look first at
+  the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the West Asia and North Africa sequence, Egyptian views; The pyramids of Gizeh. (Matson Collection, 1900)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Egyptian views; The pyramids of Gizeh.](https://photo20c.chenhua.net/photos/1900s/auto-b9bc580d-4b8f5a65.jpg)
@@ -85,3 +94,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张 1900 年的纪实照片：游客正在攀登大金字塔。记录出自 Matson 摄影集（G. Eric and Edith Matson Photograph Collection），美国国会图书馆藏，编号 matpc.01498，公有领域。
 
 源站著录很简短：埃及景观，吉萨金字塔，游客攀登大金字塔。世纪之交的吉萨是欧洲游客的朝圣地之一——攀登金字塔是当时流行的旅游项目，危险与刺激并存。Matson collection 里的这类照片记录了景观的「可消费」一面：考古遗址同时是冒险景点。看这张照片先找游客在金字塔上的位置与姿态，再注意金字塔台阶的形制——攀登路线就是影像的叙事线。攀登金字塔在世纪之交是导游服务的一部分：游客由背夫协助沿台阶登顶。Matson 收藏里的这类照片记录了景观的消费方式，也记录了金字塔作为冒险对象的现代形象。游客攀登金字塔的照片在 Matson 收藏里数量可观，因为这是当时最受欢迎的旅游项目之一。照片里的攀登路线与今天的保护性封闭形成对照，景观利用方式的变化就在这几帧里。
+
+## English
+
+Egyptian views; The pyramids of Gizeh. (Matson Collection, c. 1900) is a photographic print work from West Asia and North Africa, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the West Asia and North Africa sequence, Egyptian views; The pyramids of Gizeh. (Matson Collection, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

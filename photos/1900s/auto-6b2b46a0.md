@@ -37,11 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-09T07:27:00'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Mare Island Naval Shipyard around 1900 | View of the U.S. Navy Mare Island Naval Shipyard, East of
-    Nave Drive, Vallejo, Solano County, California (USA). Visible in the center is the former ship of the line USS
-    Independence which served as a receiving ship at Mare Island from 1857 to 1914. | U.S. Historic American Buildings
-    Survey/Historic American Engineering Record/Historic American Landscapes Survey , U.S. Library of Congress Prints
-    and Photographs HABS CAL,48-MARI,1--2 | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Mare Island Naval Shipyard around 1900 | View of the U.S. Navy Mare Island Naval Shipyard, East of Nave Drive,
+    Vallejo, Solano County, California (USA). Visible in the center is the former ship of the line USS Independence which
+    served as a receiving ship at Mare Island from 1857 to 1914. | U.S. Historic American Buildings Survey/Historic American
+    Engineering Record/Historic American Landscapes Survey , U.S. Library of Congress Prints and Photographs HABS CAL,48-MARI,1--2
+    | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1900'
   source_ref: File:Mare Island Naval Shipyard around 1900.jpg
   file_or_record: File:Mare Island Naval Shipyard around 1900.jpg
@@ -76,13 +76,20 @@ note: '一张约 1900 年的黑白纪实照片：美国海军马雷岛造船厂�
   USS Independence，该舰 1857 至 1914 年间在马雷岛作为接收舰（receiving ship）使用。
 
 
-  马雷岛造船厂是西海岸历史最悠久的海军船厂，1854 年建立；世纪之交正值帆船向蒸汽铁甲舰过渡的末期，独立号（USS Independence）作为接收舰的角色本身就是海军人事制度的活档案——水兵在此登记、报到、等候分配。HAER
-  档案以测绘式记录美国工程遗产著称。照片经维基共享资源开放，公有领域。
+  马雷岛造船厂是西海岸历史最悠久的海军船厂，1854 年建立；世纪之交正值帆船向蒸汽铁甲舰过渡的末期，独立号（USS Independence）作为接收舰的角色本身就是海军人事制度的活档案——水兵在此登记、报到、等候分配。HAER 档案以测绘式记录美国工程遗产著称。照片经维基共享资源开放，公有领域。
 
 
   看这张照片先找中央的独立号：一艘退役风帆战列舰在海军船厂里停了几十年——它的存在本身就是海军史的一个层位。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Mare Island Naval Shipyard around 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1900 by the attributed maker, Mare Island Naval Shipyard around 1900 belongs to the visual
+  tradition of transregional contexts and is rendered in photographic print. It can be read as a landscape image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Mare Island Naval Shipyard around 1900 (the attributed maker, 1900) serves
+  as a photographic print example of landscape imagery and a point of comparison with related works from the same region and
+  across regions.
 ---
 
 ![Mare Island Naval Shipyard around 1900](https://photo20c.chenhua.net/photos/1900s/auto-6b2b46a0-436571e8.jpg)
@@ -92,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 马雷岛造船厂是西海岸历史最悠久的海军船厂，1854 年建立；世纪之交正值帆船向蒸汽铁甲舰过渡的末期，独立号（USS Independence）作为接收舰的角色本身就是海军人事制度的活档案——水兵在此登记、报到、等候分配。HAER 档案以测绘式记录美国工程遗产著称。照片经维基共享资源开放，公有领域。
 
 看这张照片先找中央的独立号：一艘退役风帆战列舰在海军船厂里停了几十年——它的存在本身就是海军史的一个层位。
+
+## English
+
+Created around 1900 by the attributed maker, Mare Island Naval Shipyard around 1900 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a landscape image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Mare Island Naval Shipyard around 1900 (the attributed maker, 1900) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

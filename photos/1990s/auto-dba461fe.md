@@ -37,12 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-08T21:59:44'
   raw_license: Public domain
   credit: NASA Hubble Space Telescope
-  description: Hubble Space Telescope Deployment from Shuttle Discovery (27512135784) | The Hubble Space Telescope,
-    still in the grasp of Discovery's Remote Manipulator System (RMS), is backdropped over Earth, which is 332 nautical
-    miles below. In this scene, Hubble has deployed one of its solar array panels but is yet to have extended the
-    second. The photo was captured with a 35-mm camera aimed through an overhead window on aft the flight deck on
-    April 25, 1990. | Hubble Space Telescope Deployment from Shuttle Discovery NASA Image and Video Library | Taken
-    on 25 April 1990
+  description: Hubble Space Telescope Deployment from Shuttle Discovery (27512135784) | The Hubble Space Telescope, still
+    in the grasp of Discovery's Remote Manipulator System (RMS), is backdropped over Earth, which is 332 nautical miles below.
+    In this scene, Hubble has deployed one of its solar array panels but is yet to have extended the second. The photo was
+    captured with a 35-mm camera aimed through an overhead window on aft the flight deck on April 25, 1990. | Hubble Space
+    Telescope Deployment from Shuttle Discovery NASA Image and Video Library | Taken on 25 April 1990
   date_original: '1990'
   source_ref: File:Hubble Space Telescope Deployment from Shuttle Discovery (27512135784).jpg
   file_or_record: File:Hubble Space Telescope Deployment from Shuttle Discovery (27512135784).jpg
@@ -84,6 +83,14 @@ note: '一帧 1990 年的航天影像：哈勃空间望远镜仍被「发现号�
   补充：画面中机械臂抓持望远镜，背景为下方地球，一块太阳翼已展开；帧出自 NASA 档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Hubble Space Telescope Deployment from Shuttle Discovery (27512135784)》，作者或署名为NASA，年代著录为1990。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Hubble Space Telescope Deployment from Shuttle Discovery (27512135784) by NASA (c. 1990) is a photographic
+  print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme:
+  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1990，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Hubble Space Telescope Deployment from Shuttle Discovery (27512135784)
+  (NASA, 1990) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 ![Hubble Space Telescope Deployment from Shuttle Discovery (27512135784)](https://photo20c.chenhua.net/photos/1990s/auto-dba461fe-7b5b5302.jpg)
@@ -94,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧影像先找已展开与未展开的太阳翼：一开一合之间，望远镜的「生命状态」被拍得清清楚楚。
 补充：画面中机械臂抓持望远镜，背景为下方地球，一块太阳翼已展开；帧出自 NASA 档案影像。
+
+## English
+
+Hubble Space Telescope Deployment from Shuttle Discovery (27512135784) by NASA (c. 1990) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Hubble Space Telescope Deployment from Shuttle Discovery (27512135784) (NASA, 1990) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -64,27 +64,19 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Comb, Samarkand, Uzbekistan - Etnografiska museet - Stockholm, Sweden - DSC00926.JPG；CC0；数字复制件。
-description_zh: 《Comb, Samarkand, Uzbekistan - Etnografiska museet - Stockholm, Sweden - DSC00926》是中亚/伊朗高原—中亚文化圈的一件彩色摄影作品，来源页著录创作年代约为2014年，作者为Daderot。本条目依据维基共享资源文件页及其许可元数据整理，作为中亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: Exhibit in the Etnografiska museet, Stockholm, Sweden. This work is old enough so that it is in
-  the public domain. Photography was permitted in the museum without restriction.
-note: '《Comb, Samarkand, Uzbekistan - Etnografiska museet - Stockholm, Sweden - DSC00926》是中亚/伊朗高原—中亚文化圈的一件彩色摄影作品，来源页著录创作年代约为2014年，作者为Daderot。本条目依据维基共享资源文件页及其许可元数据整理，作为中亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  中亚的图像历史跨越多种媒介、语言与政治共同体。彩色摄影作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  中亚图像史交织着帖木儿、布哈拉与希瓦的波斯—突厥手稿传统、绿洲城市建筑、伊斯兰书法与19世纪俄国帝国扩张。从细密画到普罗库金-戈尔斯基的早期彩色摄影，同一地域在不同媒介中呈现不同权力关系；本条目把作品放回撒马尔罕、布哈拉等城市的历史脉络中理解。
-
-
-  本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入中亚的彩色摄影样本，用于完成区域配额并扩展该地区在2014年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先看取景、人物姿态、服饰与环境细节，再核对来源页所记摄影者、年代、工艺与收藏信息，并注意摄影者与被摄者之间的观看关系。'
-purpose_zh: 补入中亚的彩色摄影样本，用于完成区域配额并扩展该地区在2014年前后图像脉络中的覆盖。
-purpose_en: Adds a colour photography sample from Central Asia and the Irano-Central Asian sphere to complete the
-  regional quota and broaden coverage around 2014.
-why_here_zh: 《Comb, Samarkand, Uzbekistan - Etnografiska museet - Stockholm, Sweden - DSC00926》（Daderot，约2014年）补入中亚序列，以彩色摄影题材扩展该区域在2014年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: Comb, Samarkand, Uzbekistan - Etnografiska museet - Stockholm, Sweden - DSC00926 (Daderot, c. 2014)
-  joins the Central Asia and the Irano-Central Asian sphere sequence as a colour photography, broadening the region's
-  coverage around 2014 and providing a verifiable visual record for comparison with neighbouring and cross-regional
-  entries.
+description_zh: 《Comb, Samarkand, Uzbekistan - Etnografiska museet - Stockholm, Sweden - DSC00926》（Daderot，约2014年）以彩色摄影创作，属于中亚的日常题材。它可作为理解中亚历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+description_en: 'Created around 2014 by Daderot, Comb, Samarkand, Uzbekistan - Etnografiska museet - Stockholm, Sweden - DSC00926
+  belongs to the visual tradition of Central Asia and is rendered in Colour photography. It can be read as a everyday life
+  image within Historical photography of Central Asia and the Irano-Central: begin with composition, light and surface, then
+  check the source page for cataloguing and rights.'
+note: 《Comb, Samarkand, Uzbekistan - Etnografiska museet - Stockholm, Sweden - DSC00926》（Daderot，约2014年）以彩色摄影创作，属于中亚的日常题材。它可作为理解中亚历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+purpose_zh: 为中亚序列补充一件彩色摄影样本，扩展该地区在2014年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Colour photography sample to the Central Asia sequence, broadening the region's visual record around 2014
+  and supporting comparison with related works.
+why_here_zh: 《Comb, Samarkand, Uzbekistan - Etnografiska museet - Stockhol》（Daderot，约2014年）纳入中亚图像序列，作为彩色摄影与日常题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察中亚历史摄影在不同年代与媒介条件下的延续与变化。
+why_here_en: In the Central Asia sequence, Comb, Samarkand, Uzbekistan - Etnografiska museet - Stockholm, Sweden - DSC00926
+  (Daderot, 2014) serves as a Colour photography example of everyday life imagery and a point of comparison with related works
+  from the same region and across regions.
 story_routes:
 - landscape-empire-survey
 - social-documentary
@@ -127,14 +119,14 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: CC0
   credit: Own work
-  description: Exhibit in the Etnografiska museet, Stockholm, Sweden. This work is old enough so that it is in the
-    public domain. Photography was permitted in the museum without restriction.
+  description: Exhibit in the Etnografiska museet, Stockholm, Sweden. This work is old enough so that it is in the public
+    domain. Photography was permitted in the museum without restriction.
   date_original: '2014'
   source_ref: File:Comb, Samarkand, Uzbekistan - Etnografiska museet - Stockholm, Sweden - DSC00926.JPG
   file_or_record: File:Comb, Samarkand, Uzbekistan - Etnografiska museet - Stockholm, Sweden - DSC00926.JPG
 evidence:
-  claim: 'Comb, Samarkand, Uzbekistan - Etnografiska museet - Stockholm, Sweden - DSC00926 (2014), Daderot; Source
-    collection (see Wikimedia Commons file page); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Comb, Samarkand, Uzbekistan - Etnografiska museet - Stockholm, Sweden - DSC00926 (2014), Daderot; Source collection
+    (see Wikimedia Commons file page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Comb, Samarkand, Uzbekistan - Etnografiska museet - Stockholm, Sweden - DSC00926.JPG
   reference_url: https://commons.wikimedia.org/wiki/File:Comb,_Samarkand,_Uzbekistan_-_Etnografiska_museet_-_Stockholm,_Sweden_-_DSC00926.JPG
@@ -156,19 +148,19 @@ audit:
 
 ![《Comb, Samarkand, Uzbekistan - Etnografiska museet - Stockholm, Sweden - DSC00926》](https://photo21c.chenhua.net/photos/2010s/curated-ca-2014-comb-samarkand-uzbekistan-etnogr-7164a4-125ba8ac.jpg)
 
-《Comb, Samarkand, Uzbekistan - Etnografiska museet - Stockholm, Sweden - DSC00926》是中亚/伊朗高原—中亚文化圈的一件彩色摄影作品，来源页著录创作年代约为2014年，作者为Daderot。本条目依据维基共享资源文件页及其许可元数据整理，作为中亚区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+《Comb, Samarkand, Uzbekistan - Etnografiska museet - Stockholm, Sweden - DSC00926》（Daderot，约2014年）以彩色摄影创作，属于中亚的日常题材。它可作为理解中亚历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
 
 中亚的图像历史跨越多种媒介、语言与政治共同体。彩色摄影作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 中亚图像史交织着帖木儿、布哈拉与希瓦的波斯—突厥手稿传统、绿洲城市建筑、伊斯兰书法与19世纪俄国帝国扩张。从细密画到普罗库金-戈尔斯基的早期彩色摄影，同一地域在不同媒介中呈现不同权力关系；本条目把作品放回撒马尔罕、布哈拉等城市的历史脉络中理解。
 
-本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入中亚的彩色摄影样本，用于完成区域配额并扩展该地区在2014年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先看取景、人物姿态、服饰与环境细节，再核对来源页所记摄影者、年代、工艺与收藏信息，并注意摄影者与被摄者之间的观看关系。
+本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入中亚的彩色摄影样本，用于扩展该地区在2014年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先看取景、人物姿态、服饰与环境细节，再核对来源页所记摄影者、年代、工艺与收藏信息，并注意摄影者与被摄者之间的观看关系。
 
 ## English
 
 ![Comb, Samarkand, Uzbekistan - Etnografiska museet - Stockholm, Sweden - DSC00926](https://photo21c.chenhua.net/photos/2010s/curated-ca-2014-comb-samarkand-uzbekistan-etnogr-7164a4-125ba8ac.jpg)
 
-Exhibit in the Etnografiska museet, Stockholm, Sweden. This work is old enough so that it is in the public domain. Photography was permitted in the museum without restriction.
+Created around 2014 by Daderot, Comb, Samarkand, Uzbekistan - Etnografiska museet - Stockholm, Sweden - DSC00926 belongs to the visual tradition of Central Asia and is rendered in Colour photography. It can be read as a everyday life image within Historical photography of Central Asia and the Irano-Central: begin with composition, light and surface, then check the source page for cataloguing and rights.
 
 The visual history of Central Asia and the Irano-Central Asian sphere spans many media, languages and political communities. Colour photography works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

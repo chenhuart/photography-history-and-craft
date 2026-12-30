@@ -66,17 +66,26 @@ image_original_sha256: e302712ebe63c8dc1c4cd1c068c2cbd4130b330b66dee209486eb8ca3
 image_processing: long-edge-1600-q82
 title_original: Sphinxes with a Human Head and with a Ram Head at Point Y. Karnak (The…
 title_note: 按 Cleveland 对象页补全
-note: '一张 1851–52 年的照片，源站题名「Sphinxes with a Human Head and with a Ram Head at Point Y. Karnak (Thebes)」——卡尔纳克（底比斯）Y
-  点的人首与羊首斯芬克斯。记录署名 Félix Teynard（法国，1817–1892），现藏克利夫兰艺术博物馆（编号 1992.331），CC0 开放。
+note: '一张 1851–52 年的照片，源站题名「Sphinxes with a Human Head and with a Ram Head at Point Y. Karnak (Thebes)」——卡尔纳克（底比斯）Y 点的人首与羊首斯芬克斯。记录署名
+  Félix Teynard（法国，1817–1892），现藏克利夫兰艺术博物馆（编号 1992.331），CC0 开放。
 
 
-  Teynard 在 1851–52 年完成埃及与努比亚的旅行拍摄，留下数百张盐纸照片，是早期「考古摄影」的代表：他不是猎奇，而是为文献与博物馆记录古迹。卡尔纳克的斯芬克斯大道（人首狮身与羊首狮身两种）是底比斯最重要的遗存之一，1850
-  年代尚埋在沙土与废墟中，能入镜本身就是记录成就。照片为纪实照片类别，具体印相工艺源站未著录。
+  Teynard 在 1851–52 年完成埃及与努比亚的旅行拍摄，留下数百张盐纸照片，是早期「考古摄影」的代表：他不是猎奇，而是为文献与博物馆记录古迹。卡尔纳克的斯芬克斯大道（人首狮身与羊首狮身两种）是底比斯最重要的遗存之一，1850 年代尚埋在沙土与废墟中，能入镜本身就是记录成就。照片为纪实照片类别，具体印相工艺源站未著录。
 
 
   看这张照片先看两种斯芬克斯的排列：成排的石兽在沙漠之光里延伸——一张照片同时记录了考古现场与摄影术的精确，这是「为记录而拍」的早期范本——斯芬克斯在沙土里等了千年，等来第一批为它们拍照的人。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Sphinxes with a Human Head and with a Ram Head at Point Y. Karnak (Thebes)》，作者或署名为Félix
+  Teynard，年代著录为1851–52。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1851 by Félix Teynard, Sphinxes with a Human Head and with a Ram Head at Point Y. Karnak (Thebes)
+  belongs to the visual tradition of West Asia and North Africa and is rendered in photographic print. It can be read as a
+  selected themes image within regional visual tradition: begin with composition, light and surface, then check the source
+  page for cataloguing and rights.'
+why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1851–52，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the West Asia and North Africa sequence, Sphinxes with a Human Head and with a Ram Head at Point Y. Karnak
+  (Thebes) (Félix Teynard, 1851) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![Sphinxes with a Human Head and with a Ram Head at Point Y. Karnak (Thebes)](https://photo19c.chenhua.net/photos/1850s/cle-06a426ad-e302712e.jpg)
@@ -86,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Teynard 在 1851–52 年完成埃及与努比亚的旅行拍摄，留下数百张盐纸照片，是早期「考古摄影」的代表：他不是猎奇，而是为文献与博物馆记录古迹。卡尔纳克的斯芬克斯大道（人首狮身与羊首狮身两种）是底比斯最重要的遗存之一，1850 年代尚埋在沙土与废墟中，能入镜本身就是记录成就。照片为纪实照片类别，具体印相工艺源站未著录。
 
 看这张照片先看两种斯芬克斯的排列：成排的石兽在沙漠之光里延伸——一张照片同时记录了考古现场与摄影术的精确，这是「为记录而拍」的早期范本——斯芬克斯在沙土里等了千年，等来第一批为它们拍照的人。
+
+## English
+
+Created around 1851 by Félix Teynard, Sphinxes with a Human Head and with a Ram Head at Point Y. Karnak (Thebes) belongs to the visual tradition of West Asia and North Africa and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the West Asia and North Africa sequence, Sphinxes with a Human Head and with a Ram Head at Point Y. Karnak (Thebes) (Félix Teynard, 1851) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

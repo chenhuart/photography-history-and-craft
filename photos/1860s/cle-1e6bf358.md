@@ -64,17 +64,22 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 81ea9e957852382635e52ed3501cba88a9f71964decda3b5c44f9bff9d9a21ac
 image_processing: long-edge-1600-q82
-note: '一张 1866–73 年间的照片：《无题（河流，中国香港的河流）》。记录署名英国摄影师弗洛伊德（William Pryor Floyd，1834–约 1900），藏克利夫兰艺术博物馆（编号 2020.235），CC0
-  开放。源站未附著录描述，画面以题名为准。
+note: '一张 1866–73 年间的照片：《无题（河流，中国香港的河流）》。记录署名英国摄影师弗洛伊德（William Pryor Floyd，1834–约 1900），藏克利夫兰艺术博物馆（编号 2020.235），CC0 开放。源站未附著录描述，画面以题名为准。
 
-  弗洛伊德是 1860–70 年代香港的执业摄影师，其作品覆盖港岛街景、海湾与海岸线；这张「河流」影像属其风景系列，题名中的「或澳门」说明藏馆也无法完全确定具体水域——殖民港口的水道与丘陵正是这类影像的常见题材。1866–73
-  年间，香港的摄影正从旅行记录转向商业影楼经营。
+  弗洛伊德是 1860–70 年代香港的执业摄影师，其作品覆盖港岛街景、海湾与海岸线；这张「河流」影像属其风景系列，题名中的「或澳门」说明藏馆也无法完全确定具体水域——殖民港口的水道与丘陵正是这类影像的常见题材。1866–73 年间，香港的摄影正从旅行记录转向商业影楼经营。
 
   看这张照片先找水面的交通工具与岸线聚落：河流是港口经济的血管，影像里的船、渡头与沿岸屋舍构成一幅没有文字的水路经济图。
 
   补充：画面为香港的河流，水面与岸线构成主体；观看时先找河流的走向，再看岸线的排布。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Untitled (River, Hong Kong or Macau, China)》，作者或署名为William Pryor Floyd，年代著录为1866–73。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1866 and attributed to William Pryor Floyd, Untitled (River, Hong Kong or Macau, China) uses
+  photographic print to address landscape imagery in the visual culture of China. Read it as part of regional visual tradition,
+  comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为1866–73，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the China sequence, Untitled (River, Hong Kong or Macau, China) (William Pryor Floyd, 1866) serves as a photographic
+  print example of landscape imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Untitled (River, Hong Kong or Macau, China)](https://photo19c.chenhua.net/photos/1860s/cle-1e6bf358-81ea9e95.jpg)
@@ -85,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这张照片先找水面的交通工具与岸线聚落：河流是港口经济的血管，影像里的船、渡头与沿岸屋舍构成一幅没有文字的水路经济图。
 补充：画面为香港的河流，水面与岸线构成主体；观看时先找河流的走向，再看岸线的排布。
+
+## English
+
+Dated around 1866 and attributed to William Pryor Floyd, Untitled (River, Hong Kong or Macau, China) uses photographic print to address landscape imagery in the visual culture of China. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the China sequence, Untitled (River, Hong Kong or Macau, China) (William Pryor Floyd, 1866) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

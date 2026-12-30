@@ -38,8 +38,8 @@ license_snapshot:
   fetched_at: '2026-12-10T20:35:41'
   raw_license: Public domain
   credit: http://digital.denverlibrary.org/cdm/ref/collection/p15330coll22/id/36540
-  description: Standing studio portrait vignette of a Native American San Carlos Apache woman posed in profile carrying
-    a pitch covered basket jar with a head strap and wearing patterned blouse and skirt; props inc…
+  description: Standing studio portrait vignette of a Native American San Carlos Apache woman posed in profile carrying a
+    pitch covered basket jar with a head strap and wearing patterned blouse and skirt; props inc…
   date_original: between 1883 and 1888 date QS:P,+1883-00-00T00:00:00Z/8,P131
   source_ref: File:San Carlos Apache woman (F24259 DPLW).jpg
   file_or_record: File:San Carlos Apache woman (F24259 DPLW).jpg
@@ -71,6 +71,15 @@ note: '一张圣卡洛斯（San Carlos）Apache 女性的工作室肖像，约 1
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: ad56cafd79bb75048321faaa277f1f38ad45c03c26754043ae978f85ca89d18a
+description_zh: 本页是一件收录于北美图像序列的摄影文献《圣卡洛斯 Apache 女性柔边肖像》，作者或署名为Randall, A. Frank. (but see [1] )，年代著录为between 1883 and 1888
+  date QS:P,+1883-00。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'San Carlos Apache woman (F24259 DPLW).jpg by Randall, A. Frank. (but see [1] ) (c. 1883) is a photography
+  work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how
+  the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为between 1883 and 1888 date QS:P,+1883-00，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, San Carlos Apache woman (F24259 DPLW).jpg (Randall, A. Frank. (but see [1] ),
+  1883) serves as a photography example of selected themes imagery and a point of comparison with related works from the same
+  region and across regions.
 ---
 
 
@@ -79,3 +88,9 @@ image_sha256: ad56cafd79bb75048321faaa277f1f38ad45c03c26754043ae978f85ca89d18a
 一张圣卡洛斯（San Carlos）Apache 女性的工作室肖像，约 1883 至 1888 年间拍摄：记录署名 A. Frank Randall，来源维基共享资源，公有领域，原图说明明确标注为晕影（vignette）肖像。画面中女性身着传统与殖民时期混合的服饰，面对镜头——这类工作室肖像是 19 世纪末美国西部对原住民的「记录」，既有民族志意图也有肖像生意；被摄者坐在临时搭起的工作室里，照片既是档案也是商品。晕影是画面边缘的自然变暗：19 世纪肖像的柔边晕影既是当时镜头与工艺的特性，也是审美选择——把视线引向中心，柔边让面孔成为唯一清晰的存在；圣卡洛斯 Apache 女性与林肯的 CDV 肖像都受此风尚影响，边缘的柔退晕让所有阶层的人共享同一种「肖像尊严」。
 
 这张照片先看边缘：面孔到边缘的柔退晕如何把背景让位给主体；再看眼神——工作室肖像里最难得的是被摄者与镜头的对视。
+
+## English
+
+San Carlos Apache woman (F24259 DPLW).jpg by Randall, A. Frank. (but see [1] ) (c. 1883) is a photography work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the North America sequence, San Carlos Apache woman (F24259 DPLW).jpg (Randall, A. Frank. (but see [1] ), 1883) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

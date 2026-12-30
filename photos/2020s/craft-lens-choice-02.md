@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-11T13:53:22'
   raw_license: CC BY-SA 4.0
   credit: Own work
-  description: 'A rear-view portrait of wildlife photographer Volha taking a picture of an owl hidden in the trees.
-    She is wearing a pink baseball cap and aiming a Nikon D850 DSLR camera with a Nikkor Nikkor 200-400 '
+  description: 'A rear-view portrait of wildlife photographer Volha taking a picture of an owl hidden in the trees. She is
+    wearing a pink baseball cap and aiming a Nikon D850 DSLR camera with a Nikkor Nikkor 200-400 '
   date_original: '2026-05-19 19:34:36'
   source_ref: File:Owl Photographer Volha Nikon D850 Nikkor 200-400 Łazienki Królewskie Warsaw May 2026.jpg
   file_or_record: File:Owl Photographer Volha Nikon D850 Nikkor 200-400 Łazienki Królewskie Warsaw May 2026.jpg
@@ -60,8 +60,7 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Owl_Photographer_Volha_Nikon_D850_Nikkor_200-400_%C5%81azienki_Kr%C3%B3lewskie_Warsaw_May_2026.jpg/1920px-Owl_Photographer_Volha_Nikon_D850_Nikkor_200-400_%C5%81azienki_Kr%C3%B3lewskie_Warsaw_May_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/8a/Owl_Photographer_Volha_Nikon_D850_Nikkor_200-400_%C5%81azienki_Kr%C3%B3lewskie_Warsaw_May_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: '一张 2026 年 5 月 19 日傍晚拍摄的照片：华沙皇家浴场公园拍鸮的摄影师与 200-400 长焦，Siarhei V 摄，CC BY-SA 4.0 授权；源站题名完整著录了器材（尼康 D850 与尼科尔
-  200-400）与地点。
+note: '一张 2026 年 5 月 19 日傍晚拍摄的照片：华沙皇家浴场公园拍鸮的摄影师与 200-400 长焦，Siarhei V 摄，CC BY-SA 4.0 授权；源站题名完整著录了器材（尼康 D850 与尼科尔 200-400）与地点。
 
   原注的读法是「生态摄影的焦距焦虑」：距离越远，焦段越长——200-400 的超远摄变焦，正是为「拍不到」的距离而生的。每支镜头是一种看世界的方式：长焦压缩空间、广角夸张透视、标准镜头接近肉眼；选型先想清楚要什么空间感，再谈焦段与光圈。
 
@@ -71,6 +70,15 @@ note: '一张 2026 年 5 月 19 日傍晚拍摄的照片：华沙皇家浴场公
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 28caab44a1e0123b03af255a7da86149911b76d28dcbbd879cb7fd277d7cd6da
+description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《华沙公园的长焦拍鸮者》，作者或署名为Siarhei V，年代著录为2026-05-19 19:34:36。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Owl Photographer Volha Nikon D850 Nikkor 200-400 Łazienki Królewskie Warsaw May 2026.jpg by Siarhei V (c.
+  2026) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes
+  theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
+  the object.'
+why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2026-05-19 19:34:36，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Owl Photographer Volha Nikon D850 Nikkor 200-400 Łazienki Królewskie Warsaw May  (Siarhei
+  V, 2026) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 
@@ -83,3 +91,9 @@ image_sha256: 28caab44a1e0123b03af255a7da86149911b76d28dcbbd879cb7fd277d7cd6da
 看这张照片先找长焦的存在：200-400 的镜身长度与距离感——生态摄影的焦距焦虑，就是「距离越远、焦段越长」的循环；拍鸮者守着公园里的鸮类，距离不可缩短，焦段就只能加长——生态摄影的器材选择，几乎全被这个循环决定。
 
 画面里摄影师倚着粗大的长焦蹲守，镜身长度几乎与人等高——200-400 的存在感被直接拍进画面，器材的分量与拍摄的距离感同时可见。
+
+## English
+
+Owl Photographer Volha Nikon D850 Nikkor 200-400 Łazienki Królewskie Warsaw May 2026.jpg by Siarhei V (c. 2026) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, Owl Photographer Volha Nikon D850 Nikkor 200-400 Łazienki Królewskie Warsaw May  (Siarhei V, 2026) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

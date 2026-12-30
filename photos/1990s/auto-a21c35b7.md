@@ -37,12 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-16T19:16:41'
   raw_license: Public domain
   credit: NASA Image and Video Library JSC Gateway to Astronaut Photography of Earth
-  description: STS031-76-023 - During STS-31, the Hubble Space Telescope (HST) grappled by the remote manipulator
-    system (RMS) end effector is held in appendage deploy position above Discovery, Orbiter Vehicle (OV) 103. The
-    solar array (SA) bistem cassette has been released from its latch fittings. The bistem spreader bars begin to
-    unfurl the SA wing. The secondary deployment mechanism (SDM) handle is visible at the SA end. Stowed against
-    either side of the HST System Support Module (SSM) forward shell are the high-gain antennae (HGA). Puerto Rico
-    and the Dominican Republic are recognizable at the left of the frame.
+  description: STS031-76-023 - During STS-31, the Hubble Space Telescope (HST) grappled by the remote manipulator system (RMS)
+    end effector is held in appendage deploy position above Discovery, Orbiter Vehicle (OV) 103. The solar array (SA) bistem
+    cassette has been released from its latch fittings. The bistem spreader bars begin to unfurl the SA wing. The secondary
+    deployment mechanism (SDM) handle is visible at the SA end. Stowed against either side of the HST System Support Module
+    (SSM) forward shell are the high-gain antennae (HGA). Puerto Rico and the Dominican Republic are recognizable at the left
+    of the frame.
   date_original: '1990-04-25'
   source_ref: File:STS-31 Hubble Space Telescope (HST) pre-deployment procedures aboard Discovery.jpg
   file_or_record: File:STS-31 Hubble Space Telescope (HST) pre-deployment procedures aboard Discovery.jpg
@@ -83,6 +83,15 @@ note: '一帧 1990 年 4 月 25 日的航天影像：STS-31 任务中哈勃空�
   补充：画面中展开杆与把手细节清晰，太阳翼半展，机械臂稳持镜体；帧编号 STS031-76-023，出自 NASA 档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《STS-31 Hubble Space Telescope (HST) pre-deployment procedures aboard Discovery》，作者或署名为NASA，年代著录为1990-04-25。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1990 by NASA, STS-31 Hubble Space Telescope (HST) pre-deployment procedures aboard Discovery
+  belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected
+  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
+  cataloguing and rights.'
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1990-04-25，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, STS-31 Hubble Space Telescope (HST) pre-deployment procedures aboard
+  Discovery (NASA, 1990) serves as a photographic print example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 ![STS-31 Hubble Space Telescope (HST) pre-deployment procedures aboard Discovery](https://photo20c.chenhua.net/photos/1990s/auto-a21c35b7-a89380cf.jpg)
@@ -93,3 +102,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧影像先找那个把手：一个小小的机械件，决定两台太阳翼能不能打开——复杂系统的成败，常常系在最不起眼的零件上。
 补充：画面中展开杆与把手细节清晰，太阳翼半展，机械臂稳持镜体；帧编号 STS031-76-023，出自 NASA 档案影像。
+
+## English
+
+Created around 1990 by NASA, STS-31 Hubble Space Telescope (HST) pre-deployment procedures aboard Discovery belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, STS-31 Hubble Space Telescope (HST) pre-deployment procedures aboard Discovery (NASA, 1990) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

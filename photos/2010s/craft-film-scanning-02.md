@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-11T13:53:22'
   raw_license: CC BY-SA 4.0
   credit: Self-photographed
-  description: 'Analog films on a Hama lightbox . Black-and-white negative 35mm film, Instamatic colour negative
-    film and framed 35mm slides . Photosensitive materials: Photographic film Title Photographic film Insta'
+  description: 'Analog films on a Hama lightbox . Black-and-white negative 35mm film, Instamatic colour negative film and
+    framed 35mm slides . Photosensitive materials: Photographic film Title Photographic film Insta'
   date_original: Taken on 8 April 2015, 08:31:46
   source_ref: File:2015 04 08 009 Analogfilme.jpg
   file_or_record: File:2015 04 08 009 Analogfilme.jpg
@@ -72,6 +72,13 @@ note: '一张 2015 年 4 月 8 日早晨拍摄的胶片照片，Friedrich Haag �
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: bb045a08a7f9beb3e4c763c25ba2b337f61e93e6aca7b739d36bed804b8e83b6
+description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《胶片（Analogfilme）》，作者或署名为Friedrich Haag，年代著录为Taken on 8 April 2015, 08:31:46。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 2015 04 08 009 Analogfilme.jpg (Friedrich Haag, c. 2015) is a photographic print work from Europe, placed
+  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
+  and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为Taken on 8 April 2015, 08:31:46，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 2015 04 08 009 Analogfilme.jpg (Friedrich Haag, 2015) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -86,3 +93,9 @@ image_sha256: bb045a08a7f9beb3e4c763c25ba2b337f61e93e6aca7b739d36bed804b8e83b6
 135 胶卷是常见的 36×24 毫米幅面，120 胶卷幅面更大，即时成像相纸又是另一种介质——扫描前要先分清幅面与类型，分错类参数就全错。
 
 看这张照片先数幅面：哪几条是 135、哪几条是 120、哪几张是即时成像——分错类，扫描参数就全错。
+
+## English
+
+2015 04 08 009 Analogfilme.jpg (Friedrich Haag, c. 2015) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, 2015 04 08 009 Analogfilme.jpg (Friedrich Haag, 2015) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -4,12 +4,10 @@ collection: photos
 content_type: photograph
 type_evidence: Wikimedia Commons 文件页与许可元数据（Public domain）；2026-12-29核对文件页、作者、年代与来源
 review_status: clean
-title: 《April. The city of San Francisco, California. Seen from the first street ramp of the San Francisco Oakland
-  Bay Bridge》
-title_en: April. The city of San Francisco, California. Seen from the first street ramp of the San Francisco Oakland
+title: 《April. The city of San Francisco, California. Seen from the first street ramp of the San Francisco Oakland Bay Bridge》
+title_en: April. The city of San Francisco, California. Seen from the first street ramp of the San Francisco Oakland Bay Bridge
+title_original: April. The city of San Francisco, California. Seen from the first street ramp of the San Francisco Oakland
   Bay Bridge
-title_original: April. The city of San Francisco, California. Seen from the first street ramp of the San Francisco
-  Oakland Bay Bridge
 title_note: 中文题名为编者译名；英文题名依维基共享资源文件页。
 year: 1939
 date_label: '1939'
@@ -58,42 +56,31 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 90f9f6458632fd891c5b747cdd216ddde7467b13298603bbbb1de4aa11c7fa09
 image_processing: long-edge-1600-q82
-image_alt_zh: 《April. The city of San Francisco, California. Seen from the first street ramp of the San Francisco
-  Oakland Bay Bridge》（Dorothea Lange，1939）
-image_alt_en: April. The city of San Francisco, California. Seen from the first street ramp of the San Francisco
-  Oakland Bay Bridge (Dorothea Lange, 1939)
+image_alt_zh: 《April. The city of San Francisco, California. Seen from the first street ramp of the San Francisco Oakland
+  Bay Bridge》（Dorothea Lange，1939）
+image_alt_en: April. The city of San Francisco, California. Seen from the first street ramp of the San Francisco Oakland Bay
+  Bridge (Dorothea Lange, 1939)
 image_credit: 维基共享资源，Public domain；原作：Dorothea Lange；文件页核对 2026-12-29
 image_credit_en: 'Wikimedia Commons, Public domain; maker: Dorothea Lange; file page checked 2026-12-29'
 year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
-provenance_note: 维基共享资源文件页：File:April. The city of San Francisco, California. Seen from the first street ramp of
-  the San Francisco Oakland Bay Bridge.jpg；Public domain；数字复制件。
-description_zh: 《April. The city of San Francisco, California. Seen from the first street ramp of the San Francisco
-  Oakland Bay Bridge》是美洲的一件纪实摄影作品，来源页著录创作年代约为1939年，作者为Dorothea Lange。本条目依据维基共享资源文件页及其许可元数据整理，作为美洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: 'San Francisco in 1939. Photograph by Dorothea Lange. TMS ID: 24468 TMS Object Number: 019267-E
-  Universal Unique Identifier (UUID): 4d098b70-9413-0136-5e12-1f9e1d918319'
-note: '《April. The city of San Francisco, California. Seen from the first street ramp of the San Francisco Oakland
-  Bay Bridge》是美洲的一件纪实摄影作品，来源页著录创作年代约为1939年，作者为Dorothea Lange。本条目依据维基共享资源文件页及其许可元数据整理，作为美洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  美洲的图像历史跨越多种媒介、语言与政治共同体。纪实摄影作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  美洲图像史横跨原住民、欧洲殖民、非洲移民与独立后的多民族社会：从殖民时期宗教画、种姓图与风景画，到19世纪以来的历史画、现代主义与摄影。阅读时需关注殖民权力、奴隶制与土地掠夺如何进入图像，同时辨认本地画家与社群自身的观看方式。
-
-
-  本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入美洲的纪实摄影样本，用于完成区域配额并扩展该地区在1939年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先看取景、人物姿态、服饰与环境细节，再核对来源页所记摄影者、年代、工艺与收藏信息，并注意摄影者与被摄者之间的观看关系。'
-purpose_zh: 补入美洲的纪实摄影样本，用于完成区域配额并扩展该地区在1939年前后图像脉络中的覆盖。
-purpose_en: Adds a documentary photograph sample from The Americas to complete the regional quota and broaden coverage
-  around 1939.
-why_here_zh: 《April. The city of San Francisco, California. Seen from the first street ramp of the San Francisco
-  Oakland Bay Bridge》（Dorothea Lange，约1939年）补入美洲序列，以纪实摄影题材扩展该区域在1939年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: April. The city of San Francisco, California. Seen from the first street ramp of the San Francisco
-  Oakland Bay Bridge (Dorothea Lange, c. 1939) joins the The Americas sequence as a documentary photograph, broadening
-  the region's coverage around 1939 and providing a verifiable visual record for comparison with neighbouring and
-  cross-regional entries.
+provenance_note: 维基共享资源文件页：File:April. The city of San Francisco, California. Seen from the first street ramp of the San Francisco
+  Oakland Bay Bridge.jpg；Public domain；数字复制件。
+description_zh: 《April. The city of San Francisco, California. Seen from the first street ramp of the San F》（Dorothea Lange，约1939年）以纪实摄影创作，属于美洲的日常题材。它可作为理解美洲历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+description_en: Dated around 1939 and attributed to Dorothea Lange, April. The city of San Francisco, California. Seen from
+  the first street ramp of the San F uses Documentary photograph to address everyday life imagery in the visual culture of
+  the Americas. Read it as part of Historical photography of The Americas, comparing its composition and surface with related
+  works from the same region and period.
+note: 《April. The city of San Francisco, California. Seen from the first street ramp of the San F》（Dorothea Lange，约1939年）以纪实摄影创作，属于美洲的日常题材。它可作为理解美洲历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+purpose_zh: 为美洲序列补充一件纪实摄影样本，扩展该地区在1939年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Documentary photograph sample to the the Americas sequence, broadening the region's visual record around
+  1939 and supporting comparison with related works.
+why_here_zh: 《April. The city of San Francisco, California. Seen from the 》（Dorothea Lange，约1939年）纳入美洲图像序列，作为纪实摄影与日常题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察美洲历史摄影在不同年代与媒介条件下的延续与变化。
+why_here_en: In the the Americas sequence, April. The city of San Francisco, California. Seen from the first street ramp of
+  (Dorothea Lange, 1939) serves as a Documentary photograph example of everyday life imagery and a point of comparison with
+  related works from the same region and across regions.
 story_routes:
 - landscape-empire-survey
 - social-documentary
@@ -138,20 +125,20 @@ license_snapshot:
   credit: This image  is available from the United States  Library of Congress 's  Prints and Photographs division   under
     the digital ID  fsa.8b33301 .  This tag does not indicate the copyright status of the attached work.  A normal  copyright
     tag  is still required.   See  Commons:Licensing .
-  description: 'San Francisco in 1939. Photograph by Dorothea Lange. TMS ID: 24468 TMS Object Number: 019267-E Universal
-    Unique Identifier (UUID): 4d098b70-9413-0136-5e12-1f9e1d918319'
+  description: 'San Francisco in 1939. Photograph by Dorothea Lange. TMS ID: 24468 TMS Object Number: 019267-E Universal Unique
+    Identifier (UUID): 4d098b70-9413-0136-5e12-1f9e1d918319'
   date_original: '1939'
-  source_ref: File:April. The city of San Francisco, California. Seen from the first street ramp of the San Francisco
+  source_ref: File:April. The city of San Francisco, California. Seen from the first street ramp of the San Francisco Oakland
+    Bay Bridge.jpg
+  file_or_record: File:April. The city of San Francisco, California. Seen from the first street ramp of the San Francisco
     Oakland Bay Bridge.jpg
-  file_or_record: File:April. The city of San Francisco, California. Seen from the first street ramp of the San
-    Francisco Oakland Bay Bridge.jpg
 evidence:
-  claim: 'April. The city of San Francisco, California. Seen from the first street ramp of the San Francisco Oakland
-    Bay Bridge (1939), Dorothea Lange; Source collection (see Wikimedia Commons file page); source: Wikimedia Commons
-    file page and license metadata.'
+  claim: 'April. The city of San Francisco, California. Seen from the first street ramp of the San Francisco Oakland Bay Bridge
+    (1939), Dorothea Lange; Source collection (see Wikimedia Commons file page); source: Wikimedia Commons file page and license
+    metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
-  catalog_id: File:April. The city of San Francisco, California. Seen from the first street ramp of the San Francisco
-    Oakland Bay Bridge.jpg
+  catalog_id: File:April. The city of San Francisco, California. Seen from the first street ramp of the San Francisco Oakland
+    Bay Bridge.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:April._The_city_of_San_Francisco,_California._Seen_from_the_first_street_ramp_of_the_San_Francisco_Oakland_Bay_Bridge.jpg
   checked_at: '2026-12-29'
   status: 已核对源站著录
@@ -171,19 +158,19 @@ audit:
 
 ![《April. The city of San Francisco, California. Seen from the first street ramp of the San Francisco Oakland Bay Bridge》](https://photo20c.chenhua.net/photos/1930s/curated-ame-1939-april-the-city-of-san-francisco--51dfb0-c6cff5c1.jpg)
 
-《April. The city of San Francisco, California. Seen from the first street ramp of the San Francisco Oakland Bay Bridge》是美洲的一件纪实摄影作品，来源页著录创作年代约为1939年，作者为Dorothea Lange。本条目依据维基共享资源文件页及其许可元数据整理，作为美洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+《April. The city of San Francisco, California. Seen from the first street ramp of the San F》（Dorothea Lange，约1939年）以纪实摄影创作，属于美洲的日常题材。它可作为理解美洲历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
 
 美洲的图像历史跨越多种媒介、语言与政治共同体。纪实摄影作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 美洲图像史横跨原住民、欧洲殖民、非洲移民与独立后的多民族社会：从殖民时期宗教画、种姓图与风景画，到19世纪以来的历史画、现代主义与摄影。阅读时需关注殖民权力、奴隶制与土地掠夺如何进入图像，同时辨认本地画家与社群自身的观看方式。
 
-本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入美洲的纪实摄影样本，用于完成区域配额并扩展该地区在1939年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先看取景、人物姿态、服饰与环境细节，再核对来源页所记摄影者、年代、工艺与收藏信息，并注意摄影者与被摄者之间的观看关系。
+本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入美洲的纪实摄影样本，用于扩展该地区在1939年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先看取景、人物姿态、服饰与环境细节，再核对来源页所记摄影者、年代、工艺与收藏信息，并注意摄影者与被摄者之间的观看关系。
 
 ## English
 
 ![April. The city of San Francisco, California. Seen from the first street ramp of the San Francisco Oakland Bay Bridge](https://photo20c.chenhua.net/photos/1930s/curated-ame-1939-april-the-city-of-san-francisco--51dfb0-c6cff5c1.jpg)
 
-San Francisco in 1939. Photograph by Dorothea Lange. TMS ID: 24468 TMS Object Number: 019267-E Universal Unique Identifier (UUID): 4d098b70-9413-0136-5e12-1f9e1d918319
+Dated around 1939 and attributed to Dorothea Lange, April. The city of San Francisco, California. Seen from the first street ramp of the San F uses Documentary photograph to address everyday life imagery in the visual culture of the Americas. Read it as part of Historical photography of The Americas, comparing its composition and surface with related works from the same region and period.
 
 The visual history of The Americas spans many media, languages and political communities. Documentary photograph works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

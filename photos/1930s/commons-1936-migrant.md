@@ -36,11 +36,11 @@ classification: provenance v1.0 补齐 rights
 license_snapshot:
   fetched_at: '2026-11-08T20:01:14'
   raw_license: pd
-  credit: This image is available from the United States Library of Congress 's Prints and Photographs division
-    under the digital ID fsa.8b29516 . This tag does not indic
-  description: 'Portrait shows Florence Thompson with several of her children in a photograph known as "Migrant
-    Mother". The Library of Congress caption reads: "Destitute pea pickers in California. Mother of seven children.
-    Age thirty-two. Nipomo, Californ'
+  credit: This image is available from the United States Library of Congress 's Prints and Photographs division under the
+    digital ID fsa.8b29516 . This tag does not indic
+  description: 'Portrait shows Florence Thompson with several of her children in a photograph known as "Migrant Mother". The
+    Library of Congress caption reads: "Destitute pea pickers in California. Mother of seven children. Age thirty-two. Nipomo,
+    Californ'
   date_original: 6 March 1936
   source_ref: null
   file_or_record: File:Lange-MigrantMother02.jpg
@@ -71,8 +71,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 95b09023d7478eee8d245a3d8fe55bc2a88cf1f8bb680057230feccfca8738c5
 image_processing: long-edge-1600-q82
-note: '一张 1936 年 3 月 6 日的纪实照片：《移民母亲》（Migrant Mother）。摄影出自 Dorothea Lange，属农业安全局（FSA）项目；源站著录：画面显示 Florence Thompson
-  与她的几个孩子，国会图书馆的说明是「加州贫困的豌豆采摘工。七个月孩子的母亲。三十二岁。加州 Nipomo」。记录出自维基共享资源，公有领域。
+note: '一张 1936 年 3 月 6 日的纪实照片：《移民母亲》（Migrant Mother）。摄影出自 Dorothea Lange，属农业安全局（FSA）项目；源站著录：画面显示 Florence Thompson 与她的几个孩子，国会图书馆的说明是「加州贫困的豌豆采摘工。七个月孩子的母亲。三十二岁。加州
+  Nipomo」。记录出自维基共享资源，公有领域。
 
 
   画面以母亲与孩子为主体：Florence Thompson 与孩子们的肖像，母亲把脸别开，孩子依偎；Lange 的这张照片以特写与人物关系构成大萧条最著名的肖像——大萧条的宏观数字，在这里变成一张脸和几个把脸别开的孩子。
@@ -84,6 +84,13 @@ note: '一张 1936 年 3 月 6 日的纪实照片：《移民母亲》（Migrant
   看这张照片先看母亲别开的脸——拒绝被看与被迫被看的张力；一张照片里的母亲，是那个年代沉默的大多数，也是摄影史上最著名的无名者。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《移民母亲》，作者或署名为Dorothea Lange，年代著录为1936-03-06。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: '移民母亲 by Dorothea Lange (c. 1936) is a photographic print work in the regional visual tradition tradition
+  of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour
+  are organised, and how the source record documents the object.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1936-03-06，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, 移民母亲 (Dorothea Lange, 1936) serves as a photographic print example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![移民母亲](https://photo20c.chenhua.net/photos/1930s/commons-1936-migrant-95b09023.jpg)
@@ -95,3 +102,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1936 年 3 月，Lange 在加州一个豌豆采摘营地按下快门；后来它成了整整一个时代的封面——可按快门那天，谁也不知道；原注的诚实表述值得保留：照片的著名是后来的事，拍摄当时只是又一次记录。
 
 看这张照片先看母亲别开的脸——拒绝被看与被迫被看的张力；一张照片里的母亲，是那个年代沉默的大多数，也是摄影史上最著名的无名者。
+
+## English
+
+移民母亲 by Dorothea Lange (c. 1936) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the North America sequence, 移民母亲 (Dorothea Lange, 1936) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

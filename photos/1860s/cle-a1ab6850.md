@@ -77,6 +77,13 @@ note: '一帧约 1860 年的英国风土照片：北威尔士科尔文的 Rhagat
   看这张照片先找人物的衣着差异：仆役的制服与宅邸主人的服饰如何区分；再看站位与姿态——合影的秩序里，藏着维多利亚社会的等级。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Servants at Rhagatt, Corwen, North Wales》，作者或署名为John Lloyd，年代著录为c. 1860。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Servants at Rhagatt, Corwen, North Wales by John Lloyd (c. 1860) is a photographic print work in the regional
+  visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed,
+  how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为c. 1860，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Servants at Rhagatt, Corwen, North Wales (John Lloyd, 1860) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Servants at Rhagatt, Corwen, North Wales](https://photo19c.chenhua.net/photos/1860s/cle-a1ab6850-8838b5fc.jpg)
@@ -88,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代的英国，摄影开始进入乡村社会：宅邸照片既是家族档案，也是阶层结构的视觉记录。仆役题材在今天尤其珍贵——他们很少以自己的名义留影。CC0 许可下，这张照片可自由使用。
 
 看这张照片先找人物的衣着差异：仆役的制服与宅邸主人的服饰如何区分；再看站位与姿态——合影的秩序里，藏着维多利亚社会的等级。
+
+## English
+
+Servants at Rhagatt, Corwen, North Wales by John Lloyd (c. 1860) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, Servants at Rhagatt, Corwen, North Wales (John Lloyd, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

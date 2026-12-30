@@ -37,11 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-08T21:58:16'
   raw_license: Public domain
   credit: Cecil Beaton
-  description: The London Blitz, 1940 MH26395 2 | The London Blitz, 1940 1940s vintage exhibition print of Cecil
-    Beaton photograph MH 26395. Eileen Dunne, aged three, sits in bed with her doll at Great Ormond Street Hospital
-    for Sick Children, after being injured during an air raid on London in September 1940. | http://media.iwm.org.uk/iwm/mediaLib//41/media-41994/large.jpg
-    This photograph MH 26395_2 comes from the collections of the Imperial War Museums . | September 1940 (Second
-    World War)
+  description: The London Blitz, 1940 MH26395 2 | The London Blitz, 1940 1940s vintage exhibition print of Cecil Beaton photograph
+    MH 26395. Eileen Dunne, aged three, sits in bed with her doll at Great Ormond Street Hospital for Sick Children, after
+    being injured during an air raid on London in September 1940. | http://media.iwm.org.uk/iwm/mediaLib//41/media-41994/large.jpg
+    This photograph MH 26395_2 comes from the collections of the Imperial War Museums . | September 1940 (Second World War)
   date_original: '1940'
   source_ref: File:The London Blitz, 1940 MH26395 2.jpg
   file_or_record: File:The London Blitz, 1940 MH26395 2.jpg
@@ -83,6 +82,13 @@ note: '一张 1940 年的伦敦纪实照片：塞西尔·比顿（Cecil Beaton�
   看这张照片先看病床与洋娃娃：孩子的神情、怀里的娃娃——一张儿童病床，就是大轰炸最直接的控诉，病床边的洋娃娃比战报更锋利——病床边的洋娃娃，比战报更锋利。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《The London Blitz, 1940 MH26395 2》，作者或署名为Cecil Beaton，年代著录为1940。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: The London Blitz, 1940 MH26395 2 (Cecil Beaton, c. 1940) is a photographic print work from Europe, placed
+  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
+  and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1940，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, The London Blitz, 1940 MH26395 2 (Cecil Beaton, 1940) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![The London Blitz, 1940 MH26395 2](https://photo20c.chenhua.net/photos/1940s/auto-7f45ffe9-3c5ad11c.jpg)
@@ -92,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1940 年 9 月起伦敦遭持续轰炸，平民受伤儿童被送进医院，大奥尔蒙德街医院是其中的儿科中心，收治了大量空袭伤员；比顿受官方委托拍摄战争中的儿童，让大轰炸有了具体的面孔——病床、洋娃娃与绷带，是这场轰炸最令人心碎的证据。这类照片在战时被广泛发表，用于唤起对平民的保护共识。
 
 看这张照片先看病床与洋娃娃：孩子的神情、怀里的娃娃——一张儿童病床，就是大轰炸最直接的控诉，病床边的洋娃娃比战报更锋利——病床边的洋娃娃，比战报更锋利。
+
+## English
+
+The London Blitz, 1940 MH26395 2 (Cecil Beaton, c. 1940) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, The London Blitz, 1940 MH26395 2 (Cecil Beaton, 1940) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

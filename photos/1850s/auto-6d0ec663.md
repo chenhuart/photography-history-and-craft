@@ -39,9 +39,9 @@ license_snapshot:
   fetched_at: '2026-11-09T09:33:32'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Robert Louis Stevenson daguerreotype portrait as a child | Daguerreotype portrait of Scottish novelist
-    and poet Robert Louis Stevenson as a child. Unknown photographer. Courtesy of the Beinecke Rare Book & Manuscript
-    Library, Yale University. [1] | Beinecke Rare Book & Manuscript Library, Yale University [2] | undated (post-1850)
+  description: Robert Louis Stevenson daguerreotype portrait as a child | Daguerreotype portrait of Scottish novelist and
+    poet Robert Louis Stevenson as a child. Unknown photographer. Courtesy of the Beinecke Rare Book & Manuscript Library,
+    Yale University. [1] | Beinecke Rare Book & Manuscript Library, Yale University [2] | undated (post-1850)
   date_original: '1850'
   source_ref: File:Robert Louis Stevenson daguerreotype portrait as a child.jpg
   file_or_record: File:Robert Louis Stevenson daguerreotype portrait as a child.jpg
@@ -81,6 +81,15 @@ note: '一张约 1850 年的银版肖像，源站题名「Robert Louis Stevenson
   看这张照片先对比童年与后来的著名肖像：同一张脸在不同年代的样子——这张约 1850 年的银版里，未来的作家还是个婴儿，而镜头已经替他记下了第一份「出生证明」的影像版。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的银版文献《Robert Louis Stevenson daguerreotype portrait as a child》，作者或署名为作者不详（源站未著录），年代著录为1850。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Robert Louis Stevenson daguerreotype portrait as a child (the attributed maker, c. 1850) is a photographic
+  print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes.
+  Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
+  and collection details.
+why_here_zh: 该条目为跨地域序列补充一件银版样本，年代著录为1850，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Robert Louis Stevenson daguerreotype portrait as a child (the attributed
+  maker, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 ![Robert Louis Stevenson daguerreotype p](https://photo19c.chenhua.net/photos/1850s/auto-6d0ec663-84868a22.jpg)
@@ -90,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 史蒂文森生于爱丁堡，日后以《金银岛》《化身博士》等作品闻名；这张银版拍于他出生同年——摄影术诞生十一年后，一个尚未出生的作家已在镜头前留下了最早的影像。银版是一块铜版上的孤品正像，曝光数十秒，童年肖像的「静止感」正是工艺要求的产物。贝内克图书馆收藏大量文人手稿与早期影像，这张银版是其中与文学史直接相连的一帧。
 
 看这张照片先对比童年与后来的著名肖像：同一张脸在不同年代的样子——这张约 1850 年的银版里，未来的作家还是个婴儿，而镜头已经替他记下了第一份「出生证明」的影像版。
+
+## English
+
+Robert Louis Stevenson daguerreotype portrait as a child (the attributed maker, c. 1850) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Robert Louis Stevenson daguerreotype portrait as a child (the attributed maker, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

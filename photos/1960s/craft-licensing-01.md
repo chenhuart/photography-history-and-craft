@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-11T21:40:14'
   raw_license: Public domain
   credit: https://usace.contentdm.oclc.org/digital/collection/p15141coll5/id/15675
-  description: Hochtief reps signing contract for Khamis Mushayt [Saudi Arabia Mobility Program (SAMP) project].
-    [Col. Cameron on far right].
+  description: Hochtief reps signing contract for Khamis Mushayt [Saudi Arabia Mobility Program (SAMP) project]. [Col. Cameron
+    on far right].
   date_original: January 1968 date QS:P571,+1968-01-00T00:00:00Z/10
   source_ref: File:541 Cameron reviewing contract documents - USACE-p15141coll5-15675.jpeg
   file_or_record: File:541 Cameron reviewing contract documents - USACE-p15141coll5-15675.jpeg
@@ -67,6 +67,15 @@ note: '一张 1968 年 1 月美国陆军工兵队审阅合同文件的照片：�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: f375322cdf0695ce2d683cb12fc6d302f79240117c74895415b58e5be90a6239
+description_zh: 本页是一件收录于亚洲图像序列的彩色照片文献《审阅合同文件》，作者或署名为Cameron, Harry F.，年代著录为January 1968 date QS:P571,+1968-01-00T00。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: '541 Cameron reviewing contract documents - USACE-p15141coll5-15675.jpeg by Cameron, Harry F. (c. 1968) is
+  a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected
+  themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
+  the object.'
+why_here_zh: 该条目为亚洲序列补充一件彩色照片样本，年代著录为January 1968 date QS:P571,+1968-01-00T00，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, 541 Cameron reviewing contract documents - USACE-p15141coll5-15675.jpeg
+  (Cameron, Harry F., 1968) serves as a photographic print example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 
@@ -75,3 +84,9 @@ image_sha256: f375322cdf0695ce2d683cb12fc6d302f79240117c74895415b58e5be90a6239
 一张 1968 年 1 月美国陆军工兵队审阅合同文件的照片：记录署名 Cameron, Harry F.，藏于美国陆军工兵队影像档案（编号 USACE-p15141coll5-15675），来源维基共享资源，公有领域。画面呈现项目代表审阅合同文件的场景——签字前的最后一页，报价与授权落在纸面才作数；摄影授权与版税写在合同与书页之间：署名、用途、期限、地域，四个维度决定一张照片能怎么用。没有授权条款的作品，流通全靠信任——口头承诺在商业世界里等于零，白纸黑字才是图像的「通行证」。看授权先问四个问题：署名给谁、用在哪、用多久、在哪些地区——四个答案决定一张照片的商业生命；这四个问题同样适用于你自己发出的每一张授权。
 
 这张照片先看文件的摆放与签字区——授权文书的「最后一米」；再看审阅者的手势——合同审查的日常姿势。
+
+## English
+
+541 Cameron reviewing contract documents - USACE-p15141coll5-15675.jpeg by Cameron, Harry F. (c. 1968) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, 541 Cameron reviewing contract documents - USACE-p15141coll5-15675.jpeg (Cameron, Harry F., 1968) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

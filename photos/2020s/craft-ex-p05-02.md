@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-11T22:42:16'
   raw_license: CC BY-SA 4.0
   credit: Self-photographed
-  description: Light painting “Light flowers” (ShellBoy, 2024) in Bunker 26 at the Dülmen-Visbeck special munitions
-    camp, Dernekamp hamlet, Kirchspiel, Dülmen , North Rhine-Westphalia , Germany The Bundeswehr Ammuni
+  description: Light painting “Light flowers” (ShellBoy, 2024) in Bunker 26 at the Dülmen-Visbeck special munitions camp,
+    Dernekamp hamlet, Kirchspiel, Dülmen , North Rhine-Westphalia , Germany The Bundeswehr Ammuni
   date_original: Taken on 14 October 2024, 19:02
   source_ref: File:Dülmen, Kirchspiel, Sondermunitionslager Dülmen-Visbeck, Light painting -- 2024 -- 5913.jpg
   file_or_record: File:Dülmen, Kirchspiel, Sondermunitionslager Dülmen-Visbeck, Light painting -- 2024 -- 5913.jpg
@@ -71,6 +71,15 @@ note: '一张 2024 年 10 月 14 日傍晚拍摄的照片：杜尔门旧弹药�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 134a17cee80c34250a052726b30ac16cf86dd73f5e40e0d5d20811a2f75db4e3
+description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《旧弹药库的光绘》，作者或署名为Dietmar Rabich，年代著录为Taken on 14 October 2024, 19:02。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Dülmen, Kirchspiel, Sondermunitionslager Dülmen-Visbeck, Light painting -- 2024 -- 5913.jp by Dietmar Rabich
+  (c. 2024) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected
+  themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
+  the object.'
+why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为Taken on 14 October 2024, 19:02，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Dülmen, Kirchspiel, Sondermunitionslager Dülmen-Visbeck, Light painting -- 2024  (Dietmar
+  Rabich, 2024) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 
@@ -83,3 +92,9 @@ image_sha256: 134a17cee80c34250a052726b30ac16cf86dd73f5e40e0d5d20811a2f75db4e3
 旧弹药库的砖墙做底，光轨叠上去，就是一张夜景长曝的实验答卷——光源就是画笔，长时间曝光就是画布，曝光时长决定这笔有多长。
 
 看这张光绘先找光轨的走向：光源移动的轨迹就是画笔的路径——建筑是画布，光是笔，曝光时长决定这笔有多长；旧弹药库的砖墙做底，光轨叠上去，就是一张夜景长曝的实验答卷。
+
+## English
+
+Dülmen, Kirchspiel, Sondermunitionslager Dülmen-Visbeck, Light painting -- 2024 -- 5913.jp by Dietmar Rabich (c. 2024) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, Dülmen, Kirchspiel, Sondermunitionslager Dülmen-Visbeck, Light painting -- 2024  (Dietmar Rabich, 2024) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

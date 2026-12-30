@@ -37,9 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T07:27:01'
   raw_license: Public domain
   credit: Karl Bulla
-  description: Baltic shipyard launch | Launch of the battleship Pobeda in the Baltic shipyard | Источник Журнал
-    Нива, № 21, 20 мая 1900, страница общей сквозной нумерации 424а; свой скан бумажной версии 2007 года original
-    uploader russian user Vizu | 11 (24) may 1900
+  description: Baltic shipyard launch | Launch of the battleship Pobeda in the Baltic shipyard | Источник Журнал Нива, № 21,
+    20 мая 1900, страница общей сквозной нумерации 424а; свой скан бумажной версии 2007 года original uploader russian user
+    Vizu | 11 (24) may 1900
   date_original: '1900'
   source_ref: File:Baltic shipyard launch.jpg
   file_or_record: File:Baltic shipyard launch.jpg
@@ -70,8 +70,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: e2ac2db6e55d22f21562a444828f2a8eb0d03eee9ba5b892b50a2cfb316b6365
 image_processing: long-edge-1600-q82
-note: '一张 1900 年 5 月的纪实照片：波罗的海沿岸船厂的下水仪式——战列舰「Pobeda」（胜利号）下水。记录署名 Karl Bulla，来源维基共享资源，公有领域；源站著录注明影像出自俄国《Niva》杂志 1900
-  年 5 月 20 日第 21 期第 424a 页，2007 年由纸质版扫描数字化。
+note: '一张 1900 年 5 月的纪实照片：波罗的海沿岸船厂的下水仪式——战列舰「Pobeda」（胜利号）下水。记录署名 Karl Bulla，来源维基共享资源，公有领域；源站著录注明影像出自俄国《Niva》杂志 1900 年 5 月
+  20 日第 21 期第 424a 页，2007 年由纸质版扫描数字化。
 
 
   Karl Bulla 是世纪之交在俄国活动的德国摄影家，以拍摄俄国社会与工业场景著称，这张船厂下水照片即其代表作之一。战列舰下水是当时最重要的工业仪式：船体滑入水中的瞬间被摄影与版画同时记录。1900 年正值俄国海军扩建期，「Pobeda」号的下水属于这一波造舰浪潮。看这张照片先找船体与下水架的角度——船头朝下、尚未完全入水的姿态正是「下水时刻」的定格；再看船厂的天车、脚手架与围观人群。
@@ -83,6 +83,13 @@ note: '一张 1900 年 5 月的纪实照片：波罗的海沿岸船厂的下水�
   看这张照片先找船名与下水架：战列舰的体量要靠船厂的吊车来衬托；再看人群的位置——下水仪式的观众席就是工业时代的看台。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Baltic shipyard launch》，作者或署名为Karl Bulla，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1900 by Karl Bulla, Baltic shipyard launch belongs to the visual tradition of Europe and is
+  rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition,
+  light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Baltic shipyard launch (Karl Bulla, 1900) serves as a photographic print example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Baltic shipyard launch](https://photo20c.chenhua.net/photos/1900s/auto-d41faf64-e2ac2db6.jpg)
@@ -94,3 +101,9 @@ Karl Bulla 是世纪之交在俄国活动的德国摄影家，以拍摄俄国社
 《Niva》杂志的页码与扫描来源让这张照片有了双重档案：既是一帧影像，也是印刷史的实物。
 
 看这张照片先找船名与下水架：战列舰的体量要靠船厂的吊车来衬托；再看人群的位置——下水仪式的观众席就是工业时代的看台。
+
+## English
+
+Created around 1900 by Karl Bulla, Baltic shipyard launch belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, Baltic shipyard launch (Karl Bulla, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

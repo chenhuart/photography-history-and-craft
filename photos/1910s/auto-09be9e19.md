@@ -72,8 +72,21 @@ image_processing: long-edge-1600-q82
 note: 一张 1912 年 4 月 10 日拍摄的纪实照片：「泰坦尼克号」停靠在南安普敦码头，记录这艘豪华邮轮首航前的最后时刻。作者不详，来源为维基共享资源，公有领域。这张照片与同批次的「离开南安普敦」系列照片拍摄于同一天，属于码头边记录的银盐印相。四天之后，这艘船在首航途中撞上冰山沉没，船上两千二百余人只有约七百人获救，因此这批照片成为她离开英国前最后的影像之一。泰坦尼克系列的码头照片多由岸上拍摄者、送行人群或邻近船只记录，画面里常有缆绳、跳板与聚集的人群——那是远洋客轮时代港口的标准场景，也是这场海难被反复回望时的起点。看这张照片先找船体与码头的连接处——缆绳与跳板的位置暗示着船的状态；再看烟囱冒烟的方向，那往往也暗示着船的行动状态。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Titanic in Southampton》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1912 by the attributed maker, Titanic in Southampton belongs to the visual tradition of Europe
+  and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin
+  with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Titanic in Southampton (the attributed maker, 1912) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Titanic in Southampton](https://photo20c.chenhua.net/photos/1910s/auto-09be9e19-bdee9a1f.jpg)
 
 一张 1912 年 4 月 10 日拍摄的纪实照片：「泰坦尼克号」停靠在南安普敦码头，记录这艘豪华邮轮首航前的最后时刻。作者不详，来源为维基共享资源，公有领域。这张照片与同批次的「离开南安普敦」系列照片拍摄于同一天，属于码头边记录的银盐印相。四天之后，这艘船在首航途中撞上冰山沉没，船上两千二百余人只有约七百人获救，因此这批照片成为她离开英国前最后的影像之一。泰坦尼克系列的码头照片多由岸上拍摄者、送行人群或邻近船只记录，画面里常有缆绳、跳板与聚集的人群——那是远洋客轮时代港口的标准场景，也是这场海难被反复回望时的起点。看这张照片先找船体与码头的连接处——缆绳与跳板的位置暗示着船的状态；再看烟囱冒烟的方向，那往往也暗示着船的行动状态。
+
+## English
+
+Created around 1912 by the attributed maker, Titanic in Southampton belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, Titanic in Southampton (the attributed maker, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

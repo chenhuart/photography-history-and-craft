@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-10T21:55:10'
   raw_license: CC BY-SA 4.0
   credit: Own work
-  description: Sony Alpha 7R IV - rear view from elevated position, display extended. This focus stack is a composition
-    of 8 individual images.
+  description: Sony Alpha 7R IV - rear view from elevated position, display extended. This focus stack is a composition of
+    8 individual images.
   date_original: '2021-02-19 15:23:40'
   source_ref: File:Sony Alpha 7R IV rear view from elevated position, display extended.jpg
   file_or_record: File:Sony Alpha 7R IV rear view from elevated position, display extended.jpg
@@ -70,6 +70,15 @@ note: '一张 2021 年 2 月 19 日下午拍摄的照片：索尼 A7R IV 背面�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 1262f9cbe133735ebc4799a106fbecb07e7d7ca520a754bf0184f87c67edc5c4
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《索尼 A7R IV 背面视图》，作者或署名为Franz van Duns，年代著录为2021-02-19 15:23:40。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2021 by Franz van Duns, Sony Alpha 7R IV rear view from elevated position, display extended.jpg
+  belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected
+  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
+  cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2021-02-19 15:23:40，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Sony Alpha 7R IV rear view from elevated position, display extended.jpg
+  (Franz van Duns, 2021) serves as a photographic print example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 
@@ -82,3 +91,9 @@ image_sha256: 1262f9cbe133735ebc4799a106fbecb07e7d7ca520a754bf0184f87c67edc5c4
 看这张背面照先找屏幕上的直方图：山峰靠右还是靠左——屏幕亮度会骗人，直方图不会，这是曝光判断的客观依据；翻转屏展开的形态，正是机位高于视线时回放核对的标准姿势——屏可以转，读数不会骗人。
 
 照片本身记录的就是「核对曝光」这个动作现场：机身背面、翻开的屏幕与握持的手同时入镜——器材记录里，这种自指的构图恰好说明了直方图回放在日常拍摄中的位置。
+
+## English
+
+Created around 2021 by Franz van Duns, Sony Alpha 7R IV rear view from elevated position, display extended.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Sony Alpha 7R IV rear view from elevated position, display extended.jpg (Franz van Duns, 2021) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

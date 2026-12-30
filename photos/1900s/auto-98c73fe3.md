@@ -39,10 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T07:24:33'
   raw_license: Public domain
   credit: 'Photographer unknown. Printed on verso: W.T.P.'
-  description: Aboriginal Australian women and children, Maloga, N.S.W | Postcard showing a group of women in bush
-    setting, two standing beside bark shelter, two more seated at entrance of shelter, three of them holding babies.
-    All the women are wearing European dress, woman on left also wrapped in animal fur. The image is captioned "Lubras
-    Camp, Maloga". "Lubra" is an offensive 19th-century term, used in Australia for Aboriginal women. | http://handle.slv.vic.gov.au/10381/149895
+  description: Aboriginal Australian women and children, Maloga, N.S.W | Postcard showing a group of women in bush setting,
+    two standing beside bark shelter, two more seated at entrance of shelter, three of them holding babies. All the women
+    are wearing European dress, woman on left also wrapped in animal fur. The image is captioned "Lubras Camp, Maloga". "Lubra"
+    is an offensive 19th-century term, used in Australia for Aboriginal women. | http://handle.slv.vic.gov.au/10381/149895
     | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1900'
   source_ref: File:Aboriginal Australian women and children, Maloga, N.S.W.jpg
@@ -84,6 +84,14 @@ note: '一张明信片：澳大利亚新南威尔士州 Maloga 的澳大利亚�
   公有领域意味着可自由引用，观看时应保留著录的警示。看这张照片先看服饰与棚屋的细节，再读图注的措辞变化——一张明信片上的语言，比图像更能说明时代。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于大洋洲图像序列的明信片文献《Aboriginal Australian women and children, Maloga, N.S.W》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1900 and attributed to the attributed maker, Aboriginal Australian women and children, Maloga,
+  N.S.W uses photographic print to address selected themes imagery in the visual culture of Oceania. Read it as part of regional
+  visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为大洋洲序列补充一件明信片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Oceania sequence, Aboriginal Australian women and children, Maloga, N.S.W (the attributed maker, 1900)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Aboriginal Australian women and childr](https://photo20c.chenhua.net/photos/1900s/auto-98c73fe3-ed9af2eb.jpg)
@@ -93,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Maloga 是新南威尔士州默里河（Murray River）畔的原住民传教站与居留地，1870 年代至 1900 年代是原住民社区的历史家园之一。这张明信片的观看需要双重意识：一方面它记录了原住民妇女与儿童的日常生活场景，另一方面图注中的词汇本身即是殖民语言暴力的残留——源站著录明确标示这一点，是数字档案整理中的负责任做法。明信片载体说明这类影像曾作为「风情」图像流通。
 
 公有领域意味着可自由引用，观看时应保留著录的警示。看这张照片先看服饰与棚屋的细节，再读图注的措辞变化——一张明信片上的语言，比图像更能说明时代。
+
+## English
+
+Dated around 1900 and attributed to the attributed maker, Aboriginal Australian women and children, Maloga, N.S.W uses photographic print to address selected themes imagery in the visual culture of Oceania. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Oceania sequence, Aboriginal Australian women and children, Maloga, N.S.W (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

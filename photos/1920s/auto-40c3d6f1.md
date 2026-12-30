@@ -44,15 +44,12 @@ license_snapshot:
     1 photographic print. | Library of Congress Catalog: https://lccn.loc.gov/2004677152 Image download: https://cdn.loc.gov/service/pnp/cph/3b00000/3b02000/3b02400/3b02482r.jpg
     Original url: https://www.loc.gov/pictures/item/2004677152/ | 1920'
   date_original: '1920'
-  source_ref: File:Mrs. Phoebe Apperson Hearst's home, Pleasanton, Cal.- dining room with table setting for four
-    LCCN2004677152.jpg
-  file_or_record: File:Mrs. Phoebe Apperson Hearst's home, Pleasanton, Cal.- dining room with table setting for
-    four LCCN2004677152.jpg
+  source_ref: File:Mrs. Phoebe Apperson Hearst's home, Pleasanton, Cal.- dining room with table setting for four LCCN2004677152.jpg
+  file_or_record: File:Mrs. Phoebe Apperson Hearst's home, Pleasanton, Cal.- dining room with table setting for four LCCN2004677152.jpg
 evidence:
   claim: 1920 《Mrs. Phoebe Apperson Hearst's home, Pl》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Mrs. Phoebe Apperson Hearst's home, Pleasanton, Cal.- dining room with table setting for four
-    LCCN2004677152.jpg
+  catalog_id: File:Mrs. Phoebe Apperson Hearst's home, Pleasanton, Cal.- dining room with table setting for four LCCN2004677152.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Mrs._Phoebe_Apperson_Hearst%27s_home,_Pleasanton,_Cal.-_dining_room_with_table_setting_for_four_LCCN2004677152.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -86,6 +83,16 @@ note: '一张约 1920 年的照片：加州普莱森顿 Phoebe Apperson Hearst �
   来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先注意餐桌布置与室内装饰：餐具的规整、织物的质感与窗外的光线，说明照片的记录目的是呈现宅邸的体面——一张餐厅照，就是一份生活方式的说明书；注意家具的风格混搭，那是加州牧场贵族的趣味。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Mrs. Phoebe Apperson Hearst's home, Pleasanton, Cal.- dining room with table set》，作者或署名为Johnston,
+  Frances Benjamin, 1864-1952，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1920 and attributed to Johnston, Frances Benjamin, 1864-1952, Mrs. Phoebe Apperson Hearst's home,
+  Pleasanton, Cal.- dining room with table setting for f uses photographic print to address selected themes imagery in the
+  visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface
+  with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Mrs. Phoebe Apperson Hearst's home, Pleasanton, Cal.- dining room with
+  table set (Johnston, Frances Benjamin, 1864-1952, 1920) serves as a photographic print example of selected themes imagery
+  and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Mrs. Phoebe Apperson Hearst's home, Pl](https://photo20c.chenhua.net/photos/1920s/auto-40c3d6f1-6b153d02.jpg)
@@ -95,3 +102,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Johnston 是美国早期最重要的职业女摄影师之一，记录了从南方重建到好莱坞的各个层面；Phoebe Hearst 是出版巨头与慈善家，其普莱森顿牧场宅邸是加州社交生活的中心。这张餐厅照片是 Johnston 宅邸建筑摄影系列中的一帧，记录了镀金时代晚期的室内生活——空间即阶层宣言。
 
 来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先注意餐桌布置与室内装饰：餐具的规整、织物的质感与窗外的光线，说明照片的记录目的是呈现宅邸的体面——一张餐厅照，就是一份生活方式的说明书；注意家具的风格混搭，那是加州牧场贵族的趣味。
+
+## English
+
+Dated around 1920 and attributed to Johnston, Frances Benjamin, 1864-1952, Mrs. Phoebe Apperson Hearst's home, Pleasanton, Cal.- dining room with table setting for f uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Mrs. Phoebe Apperson Hearst's home, Pleasanton, Cal.- dining room with table set (Johnston, Frances Benjamin, 1864-1952, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

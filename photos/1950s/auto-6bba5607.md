@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T10:04:39'
   raw_license: Public domain
   credit: Hotel "Gran America", Havana (publisher)
-  description: Havana - Gran America Hotel | Photomechanical print (postcard) Divided back Industria, esq. Barcelona
-    street. | Digital scan of postcard | circa 1950 date QS:P,+1950-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Havana - Gran America Hotel | Photomechanical print (postcard) Divided back Industria, esq. Barcelona street.
+    | Digital scan of postcard | circa 1950 date QS:P,+1950-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1950'
   source_ref: File:Havana - Gran America Hotel.jpg
   file_or_record: File:Havana - Gran America Hotel.jpg
@@ -82,6 +82,14 @@ note: '一张约 1950 年的哈瓦那明信片：格兰美洲酒店（Hotel Gran
   看这张明信片先看正面图：酒店立面的印刷风格、街角的位置标注——一张酒店明信片，就是 1950 年哈瓦那接待业的门面——街角的方位在图上一目了然。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中南美图像序列的明信片文献《Havana - Gran America Hotel》，作者或署名为Hotel "Gran America", Havana，年代著录为1950。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1950 and attributed to Hotel "Gran America", Havana, Havana - Gran America Hotel uses photographic
+  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为中南美序列补充一件明信片样本，年代著录为1950，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Havana - Gran America Hotel (Hotel "Gran America", Havana, 1950) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Havana - Gran America Hotel](https://photo20c.chenhua.net/photos/1950s/auto-6bba5607-6bac8279.jpg)
@@ -93,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1950 年的哈瓦那酒店业繁荣，格兰美洲酒店位于工业街与巴塞罗那街交界——哈瓦那的街道命名常以西班牙城市或职业命名，「Industria」街名本身就是城市规划的痕迹，哈瓦那的街名常以职业与方位命名。酒店自印明信片是自售的宣传方式，正面印酒店外观，背面供游客书写，是接待业的门面。酒店自印明信片是自售的宣传方式，正面印酒店外观，背面供游客书写。
 
 看这张明信片先看正面图：酒店立面的印刷风格、街角的位置标注——一张酒店明信片，就是 1950 年哈瓦那接待业的门面——街角的方位在图上一目了然。
+
+## English
+
+Dated around 1950 and attributed to Hotel "Gran America", Havana, Havana - Gran America Hotel uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Havana - Gran America Hotel (Hotel "Gran America", Havana, 1950) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

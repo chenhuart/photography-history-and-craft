@@ -37,9 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T10:06:50'
   raw_license: Public domain
   credit: Miscellaneous Items in High Demand, PPOC, Library of Congress
-  description: 'Children gathering firewood in street, Panama (City) LCCN2002697849 | Title: Children gathering
-    firewood in street, Panama [City] Abstract/medium: 1 photomechanical print on stereo card : halftone color stereograph.
-    | Library of Congress Catalog: https://lccn.loc.gov/2002697849 Image download: https://cdn.loc.gov/service/pnp/cph/3b20000/3b22000/3b22900/3b22930r.jpg
+  description: 'Children gathering firewood in street, Panama (City) LCCN2002697849 | Title: Children gathering firewood in
+    street, Panama [City] Abstract/medium: 1 photomechanical print on stereo card : halftone color stereograph. | Library
+    of Congress Catalog: https://lccn.loc.gov/2002697849 Image download: https://cdn.loc.gov/service/pnp/cph/3b20000/3b22000/3b22900/3b22930r.jpg
     Original url: https://www.loc.gov/pictures/item/2002697849/ | 1900'
   date_original: '1900'
   source_ref: File:Children gathering firewood in street, Panama (City) LCCN2002697849.jpg
@@ -81,6 +81,16 @@ note: '一张约 1900 年的印刷品：彩色立体照片卡（halftone color s
   3D 体验在世纪之交的美国家庭极为流行，运河区建设影像因此拥有了最广泛的受众。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中南美图像序列的印刷品文献《Children gathering firewood in street, Panama (City) LCCN2002697849》，作者或署名为Library of
+  Congress，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Children gathering firewood in street, Panama (City) LCCN2002697849 by Library of Congress (c. 1900) is a
+  photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected
+  themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
+  the object.'
+why_here_zh: 该条目为中南美序列补充一件印刷品样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Children gathering firewood in street, Panama (City) LCCN2002697849 (Library
+  of Congress, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![Children gathering firewood in street, Panama (City) LCCN2002697849](https://photo20c.chenhua.net/photos/1900s/auto-b6a06caa-e986c648.jpg)
@@ -88,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张约 1900 年的印刷品：彩色立体照片卡（halftone color stereograph）上的画面——巴拿马城街头捡柴的孩子。记录出自美国国会图书馆，编号 LCCN2002697849，公有领域。
 
 源站著录交代了形制：一张 photomechanical print on stereo card，即立体照片卡上的机械印刷品。立体照片（stereograph）是世纪之交美国最流行的居家观图媒介：左右两张照片经立体镜观看，合成有深度的影像。巴拿马城在 1900 年代正是运河区建设的核心地带。看这张卡先注意印刷的网点与色彩——彩色立体印刷是当时的商业技术；再想画面里孩子的劳作，那是运河建设年代巴拿马城市的日常一角。彩色立体照片卡是世纪之交美国中产家庭的客厅娱乐：一对照片、一台立体镜、一册图卡，就可以「亲临」巴拿马。运河区建设年代的影像因此带着一种乐观的建设叙事。彩色立体照片卡的观看需要一台立体镜：左右两张略偏角度的照片经透镜融合，画面浮出深度。这种居家 3D 体验在世纪之交的美国家庭极为流行，运河区建设影像因此拥有了最广泛的受众。
+
+## English
+
+Children gathering firewood in street, Panama (City) LCCN2002697849 by Library of Congress (c. 1900) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Children gathering firewood in street, Panama (City) LCCN2002697849 (Library of Congress, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

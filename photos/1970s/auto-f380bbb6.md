@@ -4,8 +4,8 @@ collection: photos
 content_type: photograph
 type_evidence: 原分类为摄影影像
 review_status: clean
-title: AST-31-2611 - Apollo Soyuz Test Project - Apollo Soyuz Test Project, Soyuz Apollo Shadow, Artificial Solar
-  Eclipse (MA-148) - NARA - 16634529
+title: AST-31-2611 - Apollo Soyuz Test Project - Apollo Soyuz Test Project, Soyuz Apollo Shadow, Artificial Solar Eclipse
+  (MA-148) - NARA - 16634529
 year: 1975
 date_label: 1975-07
 era: 20世纪
@@ -38,24 +38,23 @@ license_snapshot:
   fetched_at: '2026-11-16T19:56:40'
   raw_license: Public domain
   credit: U.S. National Archives and Records Administration
-  description: 'Scope and content: The original database describes this as: Description: Apollo Soyuz Test Project
-    (ASTP),Soyuz Apollo Shadow,Artificial Solar Eclipse (MA-148). Image taken on Revolution 57. Greenwich Mean Time
-    (GMT) of Photo 200:12:05,Ground Elapsed Time (GET) 88:15. Original Film Magazine: CS-03,Laboratory Roll 31;
-    Camera Data: Nikon,35-mm,Single Lens Reflex,NASA Modified; Film Data: 35-mm Ektachrome,EFB,Type QX-806, ASA
-    = 60 (Labratory Adjusted), Lens 35mm. Subject Terms: Apollo Soyuz Test Project, Spaceborne Experiments Categories:
-    Experiment (Non-medical) Date: 7/19/1975 Original: Film - 35MM CN Interior_Exterior: Exterior Ground_Orbit:
-    On-orbit'
+  description: 'Scope and content: The original database describes this as: Description: Apollo Soyuz Test Project (ASTP),Soyuz
+    Apollo Shadow,Artificial Solar Eclipse (MA-148). Image taken on Revolution 57. Greenwich Mean Time (GMT) of Photo 200:12:05,Ground
+    Elapsed Time (GET) 88:15. Original Film Magazine: CS-03,Laboratory Roll 31; Camera Data: Nikon,35-mm,Single Lens Reflex,NASA
+    Modified; Film Data: 35-mm Ektachrome,EFB,Type QX-806, ASA = 60 (Labratory Adjusted), Lens 35mm. Subject Terms: Apollo
+    Soyuz Test Project, Spaceborne Experiments Categories: Experiment (Non-medical) Date: 7/19/1975 Original: Film - 35MM
+    CN Interior_Exterior: Exterior Ground_Orbit: On-orbit'
   date_original: between 15 July 1975 and 24 July 1975 date QS:P571,+1975-07-00T00:00:00Z/10,P1319,+1975-07-15T00:00:00Z/11,P1326,+1975-07-24T00:00:00Z/11
-  source_ref: File:AST-31-2611 - Apollo Soyuz Test Project - Apollo Soyuz Test Project, Soyuz Apollo Shadow, Artificial
+  source_ref: File:AST-31-2611 - Apollo Soyuz Test Project - Apollo Soyuz Test Project, Soyuz Apollo Shadow, Artificial Solar
+    Eclipse (MA-148) - NARA - 16634529.jpg
+  file_or_record: File:AST-31-2611 - Apollo Soyuz Test Project - Apollo Soyuz Test Project, Soyuz Apollo Shadow, Artificial
     Solar Eclipse (MA-148) - NARA - 16634529.jpg
-  file_or_record: File:AST-31-2611 - Apollo Soyuz Test Project - Apollo Soyuz Test Project, Soyuz Apollo Shadow,
-    Artificial Solar Eclipse (MA-148) - NARA - 16634529.jpg
 evidence:
-  claim: 1975-07 《AST-31-2611 - Apollo Soyuz Test Project - Apollo Soyuz Test Project, Soyuz Apollo Shadow, Artificial
-    Solar Eclipse (MA-148) - NARA - 16634529》，维基共享资源文件页著录
+  claim: 1975-07 《AST-31-2611 - Apollo Soyuz Test Project - Apollo Soyuz Test Project, Soyuz Apollo Shadow, Artificial Solar
+    Eclipse (MA-148) - NARA - 16634529》，维基共享资源文件页著录
   basis: Wikimedia Commons 文件页著录（题名、日期、许可逐项核对）
-  catalog_id: File:AST-31-2611 - Apollo Soyuz Test Project - Apollo Soyuz Test Project, Soyuz Apollo Shadow, Artificial
-    Solar Eclipse (MA-148) - NARA - 16634529.jpg
+  catalog_id: File:AST-31-2611 - Apollo Soyuz Test Project - Apollo Soyuz Test Project, Soyuz Apollo Shadow, Artificial Solar
+    Eclipse (MA-148) - NARA - 16634529.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:AST-31-2611_-_Apollo_Soyuz_Test_Project_-_Apollo_Soyuz_Test_Project%2C_Soyuz_Apollo_Shadow%2C_Artificial_Solar_Eclipse_%28MA-148%29_-_NARA_-_16634529.jpg
   checked_at: '2026-11-16'
   status: 已核对源站著录
@@ -89,6 +88,15 @@ note: '一张 1975 年 7 月的航天影像档案：阿波罗-联盟测试计划
   补充：画面为档案记录，技术参数表完整，相机改装痕迹可见；帧编号 AST-31-2611，出自 NARA 档案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《AST-31-2611 - Apollo Soyuz Test Project - Apollo Soyuz Test Project, Soyuz Apoll》，作者或署名为作者不详（源站未著录），年代著录为1975-07。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: AST-31-2611 - Apollo Soyuz Test Project - Apollo Soyuz Test Project, Soyuz Apollo Shadow,  (the attributed
+  maker, c. 1975) is a photographic print work from transregional contexts, placed within regional visual tradition and centred
+  on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return
+  to the source page for title, medium and collection details.
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1975-07，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, AST-31-2611 - Apollo Soyuz Test Project - Apollo Soyuz Test Project,
+  Soyuz Apoll (the attributed maker, 1975) serves as a photographic print example of selected themes imagery and a point of
+  comparison with related works from the same region and across regions.
 ---
 
 ![AST-31-2611 - Apollo Soyuz Test Project - Apollo Soyuz Test Project, Soyuz Apollo Shadow, Artificial Solar Eclipse (MA-148) - NARA - 16634529](https://photo20c.chenhua.net/photos/1970s/auto-f380bbb6-abac6615.jpg)
@@ -99,3 +107,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧记录先读参数表：相机的改装痕迹，说明 NASA 为这次联合任务专门调整了设备。
 补充：画面为档案记录，技术参数表完整，相机改装痕迹可见；帧编号 AST-31-2611，出自 NARA 档案。
+
+## English
+
+AST-31-2611 - Apollo Soyuz Test Project - Apollo Soyuz Test Project, Soyuz Apollo Shadow,  (the attributed maker, c. 1975) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, AST-31-2611 - Apollo Soyuz Test Project - Apollo Soyuz Test Project, Soyuz Apoll (the attributed maker, 1975) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

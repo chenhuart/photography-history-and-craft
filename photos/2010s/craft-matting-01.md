@@ -71,6 +71,13 @@ note: '一张 2013 年 4 月 21 日拍摄的卡纸装裱作品照片，Kjetil Re
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 4f626473c5af4e92c6b359f07ab8c4795439c1d50c72d36479a038bdaa4c8a06
+description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《卡纸装裱作品》，作者或署名为Kjetil Ree，年代著录为2013-04-21。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2013 by Kjetil Ree, Passe-Partout - 2013-04-21 at 15-52-17.jpg belongs to the visual tradition
+  of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2013-04-21，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Passe-Partout - 2013-04-21 at 15-52-17.jpg (Kjetil Ree, 2013) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -85,3 +92,9 @@ image_sha256: 4f626473c5af4e92c6b359f07ab8c4795439c1d50c72d36479a038bdaa4c8a06
 看这幅装裱先读卡纸：窗口的宽度与卡纸的颜色是否在替作品说话——卡纸选对了，作品的气人才出得来。
 
 卡纸与作品的叠层关系在画面里清晰可辨——窗口边缘、纸面质感与留白比例同时入镜，装裱作为「第一层对话」的物态呈现无遗。
+
+## English
+
+Created around 2013 by Kjetil Ree, Passe-Partout - 2013-04-21 at 15-52-17.jpg belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, Passe-Partout - 2013-04-21 at 15-52-17.jpg (Kjetil Ree, 2013) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

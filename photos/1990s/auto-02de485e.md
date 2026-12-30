@@ -37,11 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-16T19:16:54'
   raw_license: Public domain
   credit: NASA Image and Video Library
-  description: STS031-S-136 - STS-31 Discovery, Orbiter Vehicle (OV) 103, rolls along concrete runway 22 at Edwards
-    Air Force Base (EAFB), California, after nose landing gear (NLG) and main landing gear (MLG) touchdown. This
-    view looks down OV-103's port side from the space shuttle main engines (SSMEs) to the nose section. The SSMEs
-    are gimbaled to their descent position and the rudder/speedbrake is deployed on the vertical stabilizer. Wheel
-    stop occurred at 6:51 am (Pacific Daylight Time (PDT)). In the distance EAFB facilities are visible.
+  description: STS031-S-136 - STS-31 Discovery, Orbiter Vehicle (OV) 103, rolls along concrete runway 22 at Edwards Air Force
+    Base (EAFB), California, after nose landing gear (NLG) and main landing gear (MLG) touchdown. This view looks down OV-103's
+    port side from the space shuttle main engines (SSMEs) to the nose section. The SSMEs are gimbaled to their descent position
+    and the rudder/speedbrake is deployed on the vertical stabilizer. Wheel stop occurred at 6:51 am (Pacific Daylight Time
+    (PDT)). In the distance EAFB facilities are visible.
   date_original: Taken on 29 April 1990
   source_ref: File:STS-31 Discovery, lands on EAFB concrete runway 22.jpg
   file_or_record: File:STS-31 Discovery, lands on EAFB concrete runway 22.jpg
@@ -82,6 +82,14 @@ note: '一帧 1990 年 4 月的航天影像：「发现号」轨道器（OV-103�
   补充：画面近处可见机身前段的发动机舱与机头座舱盖，跑道混凝土在前景延伸；帧出自 NASA STS-31 档案，是接地瞬间的侧机位记录。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《STS-31 Discovery, lands on EAFB concrete runway 22》，作者或署名为NASA，年代著录为1990-04-29。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1990 and attributed to NASA, STS-31 Discovery, lands on EAFB concrete runway 22 uses photographic
+  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1990-04-29，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, STS-31 Discovery, lands on EAFB concrete runway 22 (NASA, 1990) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![STS-31 Discovery, lands on EAFB concrete runway 22](https://photo20c.chenhua.net/photos/1990s/auto-02de485e-5c99ba1c.jpg)
@@ -92,3 +100,9 @@ STS-31 的任务是把哈勃空间望远镜送入轨道；降落在跑道而非�
 
 看这帧影像先找放下的减速板：航天飞机的「刹车」，是一开始设计好的姿态。
 补充：画面近处可见机身前段的发动机舱与机头座舱盖，跑道混凝土在前景延伸；帧出自 NASA STS-31 档案，是接地瞬间的侧机位记录。
+
+## English
+
+Dated around 1990 and attributed to NASA, STS-31 Discovery, lands on EAFB concrete runway 22 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, STS-31 Discovery, lands on EAFB concrete runway 22 (NASA, 1990) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

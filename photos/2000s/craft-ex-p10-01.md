@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-12-11T22:42:16'
   raw_license: Public domain
   credit: Own work
-  description: Wide angle view of Selby Campground and Selby Rocks from road above in the Caliente Range . Located
-    in Carrizo Plain National Monument — eastern San Luis Obispo County , central California . Californi
+  description: Wide angle view of Selby Campground and Selby Rocks from road above in the Caliente Range . Located in Carrizo
+    Plain National Monument — eastern San Luis Obispo County , central California . Californi
   date_original: '2008-10-21'
   source_ref: File:Selby Campground, Selby Rocks from Caliente Range.jpg
   file_or_record: File:Selby Campground, Selby Rocks from Caliente Range.jpg
@@ -69,6 +69,14 @@ note: '一张 2008 年 10 月 21 日由 ManoSeca 拍摄的喀仑丁山脉（Cali
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: c3e79880487e6c05ada60b10b0ce33e26588773a9a91bd68a71da474a587f5ba
+description_zh: 本页是一件收录于北美图像序列的彩色照片文献《喀仑丁山脉的岩群》，作者或署名为ManoSeca，年代著录为2008-10-21。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Selby Campground, Selby Rocks from Caliente Range.jpg by ManoSeca (c. 2008) is a photographic print work
+  in the regional visual tradition tradition of North America. The image opens a landscape theme: consider how the main subject
+  is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为北美序列补充一件彩色照片样本，年代著录为2008-10-21，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Selby Campground, Selby Rocks from Caliente Range.jpg (ManoSeca, 2008) serves
+  as a photographic print example of landscape imagery and a point of comparison with related works from the same region and
+  across regions.
 ---
 
 
@@ -77,3 +85,9 @@ image_sha256: c3e79880487e6c05ada60b10b0ce33e26588773a9a91bd68a71da474a587f5ba
 一张 2008 年 10 月 21 日由 ManoSeca 拍摄的喀仑丁山脉（Caliente Range）岩群照片：记录题为「从喀仑丁山脉望向塞尔比营地」，来源维基共享资源，公有领域。画面呈现近处岩群与远处山脊——从塞尔比营地（Selby Campground）望向喀仑丁山脉：近处岩群是入口，远处山脊是目的地，前景替画面开门；低机位、近前景、远海天，三层纵深在一块石头里排好，前景是风光片里最容易被忽略的「开场白」。风光前景练习：近处岩群是入口，远处山脊是目的；前景决定画面的纵深，没有前景的风光只有一半——画面从近到远的距离感，全靠前景与远景的对比撑出来。
 
 风光前景先数纵深：近景岩石、中景营地、远景山脊，三层都在框里——前景塌了，纵深就没了；再看岩群的纹理——前景的质感就是画面的开场白。喀仑丁山脉的岩群在低角度光线下纹理尽出，前景的粗糙质感与远山的柔和轮廓形成对比，纵深就靠这种「质感差」拉开。
+
+## English
+
+Selby Campground, Selby Rocks from Caliente Range.jpg by ManoSeca (c. 2008) is a photographic print work in the regional visual tradition tradition of North America. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the North America sequence, Selby Campground, Selby Rocks from Caliente Range.jpg (ManoSeca, 2008) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

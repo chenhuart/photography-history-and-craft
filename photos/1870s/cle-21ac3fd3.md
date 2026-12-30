@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 1f9a369cdedb010cca66bda7218b111adb88f5e168fe8c137a87b7d42857750d
 image_processing: long-edge-1600-q82
-note: '一张 1876 年的纪实照片：「囚犯的栖身之所」（英文原题含所有格撇号，从略不录）——囚犯的栖身之所。记录署名 John Thomson（苏格兰，1837–1921），来源克利夫兰艺术博物馆，馆藏编号 1974.48，CC0
-  1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
+note: '一张 1876 年的纪实照片：「囚犯的栖身之所」（英文原题含所有格撇号，从略不录）——囚犯的栖身之所。记录署名 John Thomson（苏格兰，1837–1921），来源克利夫兰艺术博物馆，馆藏编号 1974.48，CC0 1.0
+  开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
 
 
   Thomson 是苏格兰摄影先驱，1870 年代曾周游东亚，也在伦敦拍摄街头底层——挑夫、卖花女、劳工与流浪者。「囚犯的家」这一题名把镜头对准了司法系统的另一端：牢舍、放逐者的栖身处或服刑者的起居，都是维多利亚时代城市贫困叙事的组成部分；照片的价值不在猎奇，而在把「制度之下的人」记录成可核对的档案。当时的照片多为蛋白印相：银褐色调、昏暗的室内光，这类题材尤其依赖影调的层次。
@@ -74,6 +74,13 @@ note: '一张 1876 年的纪实照片：「囚犯的栖身之所」（英文原�
   看这张照片先看空间：人物的栖身处如何被交代——床铺、杂物与墙面的关系；再看光线从哪里来——纪实影像的诚实，往往就在这一束光里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《A Convict's Home》，作者或署名为John Thomson，年代著录为1876。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1876 and attributed to John Thomson, A Convict's Home uses photographic print to address selected
+  themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
+  its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1876，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, A Convict's Home (John Thomson, 1876) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![A Convict's Home](https://photo19c.chenhua.net/photos/1870s/cle-21ac3fd3-1f9a369c.jpg)
@@ -83,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Thomson 是苏格兰摄影先驱，1870 年代曾周游东亚，也在伦敦拍摄街头底层——挑夫、卖花女、劳工与流浪者。「囚犯的家」这一题名把镜头对准了司法系统的另一端：牢舍、放逐者的栖身处或服刑者的起居，都是维多利亚时代城市贫困叙事的组成部分；照片的价值不在猎奇，而在把「制度之下的人」记录成可核对的档案。当时的照片多为蛋白印相：银褐色调、昏暗的室内光，这类题材尤其依赖影调的层次。
 
 看这张照片先看空间：人物的栖身处如何被交代——床铺、杂物与墙面的关系；再看光线从哪里来——纪实影像的诚实，往往就在这一束光里。
+
+## English
+
+Dated around 1876 and attributed to John Thomson, A Convict's Home uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, A Convict's Home (John Thomson, 1876) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

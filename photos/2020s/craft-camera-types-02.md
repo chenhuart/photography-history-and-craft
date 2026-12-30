@@ -61,8 +61,7 @@ image: https://upload.wikimedia.org/wikipedia/commons/1/14/Leica_M6_%22Classic%2
 source_image: https://upload.wikimedia.org/wikipedia/commons/1/14/Leica_M6_%22Classic%22_black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2020 年 12 月 27 日拍摄的旁轴相机照片：徕卡 M6 Classic 黑色版，Drican26 摄，CC BY-SA 4.0 授权；源站题名即「徕卡 M6 Classic 黑」。
 
-  原注的读法是「旁轴的取景逻辑」：旁轴取景不反光照镜，黄场对焦与单反无反的视野逻辑完全不同。单反、无反、旁轴、中画幅的形态差异先于参数：反光镜箱决定取景方式，法兰距决定镜头设计自由度，幅面决定画质与体积的取舍。M6 是 1984
-  年问世的经典机械旁轴，黄场对焦框的视野与镜头实际视野存在视差，这是旁轴独有的取景方式。
+  原注的读法是「旁轴的取景逻辑」：旁轴取景不反光照镜，黄场对焦与单反无反的视野逻辑完全不同。单反、无反、旁轴、中画幅的形态差异先于参数：反光镜箱决定取景方式，法兰距决定镜头设计自由度，幅面决定画质与体积的取舍。M6 是 1984 年问世的经典机械旁轴，黄场对焦框的视野与镜头实际视野存在视差，这是旁轴独有的取景方式。
 
   M6 的机械快门与黄场对焦在数码时代已不常见，但它代表的旁轴取景逻辑——取景与成像光路分离、视野存在视差——仍是理解相机形态差异的经典案例。
 
@@ -70,6 +69,13 @@ note: '一张 2020 年 12 月 27 日拍摄的旁轴相机照片：徕卡 M6 Clas
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 6551569d9ba978e4d9cb2c86660e2ce4dc275df9a361cafe06db68cf960e16c1
+description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《徕卡 M6 旁轴》，作者或署名为Drican26，年代著录为2020-12-27 16:36:30。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Leica M6 "Classic" black.jpg by Drican26 (c. 2020) is a photographic print work in the regional visual tradition
+  tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour
+  are organised, and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2020-12-27 16:36:30，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Leica M6 "Classic" black.jpg (Drican26, 2020) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -82,3 +88,9 @@ image_sha256: 6551569d9ba978e4d9cb2c86660e2ce4dc275df9a361cafe06db68cf960e16c1
 M6 的机械快门与黄场对焦在数码时代已不常见，但它代表的旁轴取景逻辑——取景与成像光路分离、视野存在视差——仍是理解相机形态差异的经典案例。
 
 看这台 M6 先找取景窗与黄场框：旁轴取景没有反光镜箱，取景与成像光路分离——形态的差异，就写在取景窗的位置上。
+
+## English
+
+Leica M6 "Classic" black.jpg by Drican26 (c. 2020) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, Leica M6 "Classic" black.jpg (Drican26, 2020) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

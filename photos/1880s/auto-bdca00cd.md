@@ -37,9 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T11:43:41'
   raw_license: Public domain
   credit: Gösta Florman
-  description: Sven Hedin on 31 May 1889 (cropped) | Swedish explorer. He crossed the Pamir and the Taklamakan Desert
-    in Central Asia, and later travelled in the Himalayan plateau, crossing Asia from west to east, 1893-97. | National
-    Library of Norway | between 1880 and 1890 date QS:P,+1850-00-00T00:00:00Z/7,P1319,+1880-00-00T00:00:00Z/9,P1326,+1890-00-00T00:00:00Z/9
+  description: Sven Hedin on 31 May 1889 (cropped) | Swedish explorer. He crossed the Pamir and the Taklamakan Desert in Central
+    Asia, and later travelled in the Himalayan plateau, crossing Asia from west to east, 1893-97. | National Library of Norway
+    | between 1880 and 1890 date QS:P,+1850-00-00T00:00:00Z/7,P1319,+1880-00-00T00:00:00Z/9,P1326,+1890-00-00T00:00:00Z/9
   date_original: '1880'
   source_ref: File:Sven Hedin on 31 May 1889 (cropped).jpg
   file_or_record: File:Sven Hedin on 31 May 1889 (cropped).jpg
@@ -82,6 +82,13 @@ note: '一张 1889 年 5 月 31 日拍摄的摄影影像（裁切版）：瑞典
   看这张照片先看裁切后的构图：主体被放大，背景信息减少——裁切改变了观看的焦点，这是图像在流传中被再编辑的例子。裁切版是档案流通中的再编辑，改变了原作的观看焦点。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中亚图像序列的纪实照片文献《Sven Hedin on 31 May 1889 (cropped)》，作者或署名为Gösta Florman，年代著录为1880。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1880 and attributed to Gösta Florman, Sven Hedin on 31 May 1889 (cropped) uses photographic print
+  to address selected themes imagery in the visual culture of Central Asia. Read it as part of regional visual tradition,
+  comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为中亚序列补充一件纪实照片样本，年代著录为1880，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Central Asia sequence, Sven Hedin on 31 May 1889 (cropped) (Gösta Florman, 1880) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Sven Hedin on 31 May 1889 (cropped)](https://photo19c.chenhua.net/photos/1880s/auto-bdca00cd-ca43bc79.jpg)
@@ -93,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1880 年代末赫定刚完成首次亚洲内陆考察，这类影像是科学探险档案的组成部分。
 
 看这张照片先看裁切后的构图：主体被放大，背景信息减少——裁切改变了观看的焦点，这是图像在流传中被再编辑的例子。裁切版是档案流通中的再编辑，改变了原作的观看焦点。
+
+## English
+
+Dated around 1880 and attributed to Gösta Florman, Sven Hedin on 31 May 1889 (cropped) uses photographic print to address selected themes imagery in the visual culture of Central Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Central Asia sequence, Sven Hedin on 31 May 1889 (cropped) (Gösta Florman, 1880) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

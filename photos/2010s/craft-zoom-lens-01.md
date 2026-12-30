@@ -69,6 +69,15 @@ note: '一张 2015 年 3 月 5 日拍摄的镜头器材照片：Canon EF 70-200m
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 2901efa3254d250034cbfc5f39c7f4805ed7b1768ba550a65d087e874669ea40
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《Canon EF 70-200mm f/2.8L》，作者或署名为CEphoto, Uwe Aranas，年代著录为2015-03-05。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Canon Zoom-Lens EF 70-200 F2.8L IS II USM-01a.jpg (CEphoto, Uwe Aranas, c. 2015) is a photographic print work
+  from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2015-03-05，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Canon Zoom-Lens EF 70-200 F2.8L IS II USM-01a.jpg (CEphoto, Uwe Aranas,
+  2015) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 
@@ -81,3 +90,9 @@ image_sha256: 2901efa3254d250034cbfc5f39c7f4805ed7b1768ba550a65d087e874669ea40
 看这支镜头先认型号刻度：70 到 200 的变焦环行程，就是「一支顶三支」的物理体现——大光圈的恒定 f/2.8 是它的价值所在；IS 防抖与 USM 马达的著录，则对应手持与对焦的实际需求——一支镜头的配置清单，就是它的工作说明书。
 
 镜身的变焦环行程与型号铭文清晰可辨——一支覆盖多焦段的物理体现被直接记录，恒定光圈的配置清单一目了然。
+
+## English
+
+Canon Zoom-Lens EF 70-200 F2.8L IS II USM-01a.jpg (CEphoto, Uwe Aranas, c. 2015) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Canon Zoom-Lens EF 70-200 F2.8L IS II USM-01a.jpg (CEphoto, Uwe Aranas, 2015) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

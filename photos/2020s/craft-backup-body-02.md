@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-11T13:53:22'
   raw_license: CC BY-SA 4.0
   credit: Own work
-  description: Sony Alpha 7R IV - elevated front view of camera body displaying top dials, gold-plated lens contacts,
-    and exposed sensor. This focus stack is a composition of 9 individual images.
+  description: Sony Alpha 7R IV - elevated front view of camera body displaying top dials, gold-plated lens contacts, and
+    exposed sensor. This focus stack is a composition of 9 individual images.
   date_original: '2021-02-19 14:50:19'
   source_ref: File:Sony Alpha 7R IV elevated front view of camera body with exposed sensor.jpg
   file_or_record: File:Sony Alpha 7R IV elevated front view of camera body with exposed sensor.jpg
@@ -70,6 +70,15 @@ note: '一张 2021 年 2 月 19 日拍摄的机身照片：索尼 A7R IV 机身�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: fb2bddd1a6c8831e234372f6016bc5af2ed24351faea3ae6462ee2038b97b7a7
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《索尼 A7R IV 机身》，作者或署名为Franz van Duns，年代著录为2021-02-19 14:50:19。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2021 by Franz van Duns, Sony Alpha 7R IV elevated front view of camera body with exposed sensor.jpg
+  belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected
+  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
+  cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2021-02-19 14:50:19，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Sony Alpha 7R IV elevated front view of camera body with exposed sensor.jpg
+  (Franz van Duns, 2021) serves as a photographic print example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 
@@ -82,3 +91,9 @@ image_sha256: fb2bddd1a6c8831e234372f6016bc5af2ed24351faea3ae6462ee2038b97b7a7
 备份机身的「备份」不在参数更高，而在完全一致——同卡口、同按键布局、同菜单逻辑，故障时换上不用重新学；体育记者常备双机就是这个道理。
 
 看这张机身先找传感器：裸露的感光面就是清洁与卡口保护的对象——备份的逻辑不在贵贱，在「换上去不用重新学」。
+
+## English
+
+Created around 2021 by Franz van Duns, Sony Alpha 7R IV elevated front view of camera body with exposed sensor.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Sony Alpha 7R IV elevated front view of camera body with exposed sensor.jpg (Franz van Duns, 2021) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

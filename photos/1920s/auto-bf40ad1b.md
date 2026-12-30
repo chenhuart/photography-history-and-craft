@@ -37,9 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T11:31:47'
   raw_license: Public domain
   credit: Adolfo Tommasi
-  description: 'Italian: La raccolta delle patate The potato harvest title QS:P1476,it:"La raccolta delle patate"
-    label QS:Lit,"La raccolta delle patate" label QS:Len,"The potato harvest" | The potato harvest (unknown date),
-    by Adolfo Tommasi | enricogallerie.com | by 1923 date QS:P571,+1923-00-00T00:00:00Z/7,P1326,+1923-00-00T00:00:00Z/9'
+  description: 'Italian: La raccolta delle patate The potato harvest title QS:P1476,it:"La raccolta delle patate" label QS:Lit,"La
+    raccolta delle patate" label QS:Len,"The potato harvest" | The potato harvest (unknown date), by Adolfo Tommasi | enricogallerie.com
+    | by 1923 date QS:P571,+1923-00-00T00:00:00Z/7,P1326,+1923-00-00T00:00:00Z/9'
   date_original: '1923'
   source_ref: File:The potato harvest (unknown date), by Adolfo Tommasi.jpg
   file_or_record: File:The potato harvest (unknown date), by Adolfo Tommasi.jpg
@@ -84,6 +84,14 @@ note: '一张约 1923 年（不晚于 1923 年）的影像：意大利画家 Ado
   看这张「照片」先分清画与摄影的层次——劳动场景在画框里被定格，又在复制品里第二次流通；题名的意大利文与英文并置，也是档案双语化的痕迹。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《The potato harvest (unknown date), by》，作者或署名为Adolfo Tommasi，年代著录为1923。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1923 and attributed to Adolfo Tommasi, The potato harvest (unknown date), by uses photographic
+  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1923，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, The potato harvest (unknown date), by (Adolfo Tommasi, 1923) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![The potato harvest (unknown date), by](https://photo20c.chenhua.net/photos/1920s/auto-bf40ad1b-8332fea2.jpg)
@@ -95,3 +103,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Tommasi（1851–1934）以托斯卡纳风景与风俗画著称，描绘乡村劳动是其常见题材；照片复制画作的方式，在世纪二十年代已是成熟的文化流通手段——名作的「分身」由此遍布报刊与家庭。
 
 看这张「照片」先分清画与摄影的层次——劳动场景在画框里被定格，又在复制品里第二次流通；题名的意大利文与英文并置，也是档案双语化的痕迹。
+
+## English
+
+Dated around 1923 and attributed to Adolfo Tommasi, The potato harvest (unknown date), by uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, The potato harvest (unknown date), by (Adolfo Tommasi, 1923) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

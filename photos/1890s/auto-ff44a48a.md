@@ -39,12 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-08T22:24:18'
   raw_license: Public domain
   credit: Clendenen
-  description: 'Cowboys on horseback at a northern California cattle ranch, ca.1897-1900 (CHS-2019) | Cowboys on
-    horseback at a northern California cattle ranch, ca.1897-1900 Photograph of a group of 11 cowboys on horseback
-    (all but 2) at a northern California cattle ranch, ca.1897-1900. Behind them are ranch buildings. A large deciduos
-    tree is directly behind two men on one horse. Call number : CHS-2019 Photographer : Clendenen Filename : CHS-2019
-    Coverage date : circa 1897/1900 Part of collection : California Historical Society Collection, 1860-1960 Type
-    : images Part of subcollection : Title Insurance and '
+  description: 'Cowboys on horseback at a northern California cattle ranch, ca.1897-1900 (CHS-2019) | Cowboys on horseback
+    at a northern California cattle ranch, ca.1897-1900 Photograph of a group of 11 cowboys on horseback (all but 2) at a
+    northern California cattle ranch, ca.1897-1900. Behind them are ranch buildings. A large deciduos tree is directly behind
+    two men on one horse. Call number : CHS-2019 Photographer : Clendenen Filename : CHS-2019 Coverage date : circa 1897/1900
+    Part of collection : California Historical Society Collection, 1860-1960 Type : images Part of subcollection : Title Insurance
+    and '
   date_original: '1897'
   source_ref: File:Cowboys on horseback at a northern California cattle ranch, ca.1897-1900 (CHS-2019).jpg
   file_or_record: File:Cowboys on horseback at a northern California cattle ranch, ca.1897-1900 (CHS-2019).jpg
@@ -85,6 +85,15 @@ note: '一张约 1897 至 1900 年的纪实照片：「Cowboys on horseback at a
   看这张照片先数人与马：十一名骑手如何分组、树在哪、房在哪——合影的站位里，有牧场组织的秩序；这张照片就是那份秩序的图像名册。 ——合影里没有文字说明，但画面本身已经交代了人数、马匹与场地：这就是牧场班组照的全部信息量。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Cowboys on horseback at a northern California cattle ranch, ca.1897-1900 (CHS-20》，作者或署名为Clendenen，年代著录为1897。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1897 by Clendenen, Cowboys on horseback at a northern California cattle ranch, ca.1897-1900
+  (CHS-2019) belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected
+  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
+  cataloguing and rights.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1897，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Cowboys on horseback at a northern California cattle ranch, ca.1897-1900 (CHS-20
+  (Clendenen, 1897) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![Cowboys on horseback at a northern Cal](https://photo19c.chenhua.net/photos/1890s/auto-ff44a48a-72d7d87f.jpg)
@@ -94,3 +103,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 十九世纪末的加州牧场兼营牛群与羊群，牛仔的日常是放牧、驱赶与查验；集体合影是牧场影像的常见样式——人员与马匹同框，既是记录也是班组照。这类照片多出自地方摄影师或牧场自有照相机，进入地方历史收藏（CHS 编号即地方史志档案）。
 
 看这张照片先数人与马：十一名骑手如何分组、树在哪、房在哪——合影的站位里，有牧场组织的秩序；这张照片就是那份秩序的图像名册。 ——合影里没有文字说明，但画面本身已经交代了人数、马匹与场地：这就是牧场班组照的全部信息量。
+
+## English
+
+Created around 1897 by Clendenen, Cowboys on horseback at a northern California cattle ranch, ca.1897-1900 (CHS-2019) belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the North America sequence, Cowboys on horseback at a northern California cattle ranch, ca.1897-1900 (CHS-20 (Clendenen, 1897) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

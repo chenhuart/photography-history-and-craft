@@ -37,9 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-08T21:58:43'
   raw_license: Public domain
   credit: Chief Photographer's Mate (CPHOM) Robert F. Sargent, U.S. Coast Guard
-  description: 1944 NormandyLST clean | A LCVP (Landing Craft, Vehicle, Personnel) from the U.S. Coast Guard -manned
-    USS Samuel Chase disembarks troops of the U.S. Army's First Division on the morning of June 6, 1944 ( D-Day
-    ) at Omaha Beach , France . | Public domain; official U.S. Coast Guard photograph | Taken on 6 June 1944
+  description: 1944 NormandyLST clean | A LCVP (Landing Craft, Vehicle, Personnel) from the U.S. Coast Guard -manned USS Samuel
+    Chase disembarks troops of the U.S. Army's First Division on the morning of June 6, 1944 ( D-Day ) at Omaha Beach , France
+    . | Public domain; official U.S. Coast Guard photograph | Taken on 6 June 1944
   date_original: '1944'
   source_ref: File:1944 NormandyLST clean.jpg
   file_or_record: File:1944 NormandyLST clean.jpg
@@ -80,6 +80,13 @@ note: '一张 1944 年 6 月 6 日的诺曼底纪实照片：美国海岸警卫�
   看这张照片先看登陆艇与滩头的距离：浪头多高、艇身多近——一次抢滩的几秒钟，决定了步兵上岸时的姿态；这段航程正是 D 日最危险的几百米；而这段航程，正是 D 日最危险的几百米。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《1944 NormandyLST clean》，作者或署名为Chief，年代著录为1944。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: '1944 NormandyLST clean by Chief (c. 1944) is a photographic print work in the regional visual tradition tradition
+  of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised,
+  and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1944，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 1944 NormandyLST clean (Chief, 1944) serves as a photographic print example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![1944 NormandyLST clean](https://photo20c.chenhua.net/photos/1940s/auto-43fd2eb9-bcae7786.jpg)
@@ -89,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 奥马哈海滩是 D 日最惨烈的一处：地形陡峭、德军火力居高临下，登陆艇在浪涌与火力中接近滩头。LCVP 由较大的登陆舰携带，靠近海滩后放下、直冲浅水，把步兵成批送上滩。登陆艇上的操作者多为海岸警卫队成员，陆军步兵由他们送上滩头。
 
 看这张照片先看登陆艇与滩头的距离：浪头多高、艇身多近——一次抢滩的几秒钟，决定了步兵上岸时的姿态；这段航程正是 D 日最危险的几百米；而这段航程，正是 D 日最危险的几百米。
+
+## English
+
+1944 NormandyLST clean by Chief (c. 1944) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, 1944 NormandyLST clean (Chief, 1944) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

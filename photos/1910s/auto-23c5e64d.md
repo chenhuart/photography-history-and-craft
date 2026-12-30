@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T09:36:48'
   raw_license: Public domain
   credit: Hilsdorf, Jacob
-  description: 'Hilsdorf, Jacob - Graf Zeppelin (Zeno Fotografie) | Hilsdorf, Jacob: Graf Zeppelin | Image Zeno.org
-    , ID number 20001876546 | circa 1910 date QS:P571,+1910-00-00T00:00:00Z/9,P1480,Q5727902'
+  description: 'Hilsdorf, Jacob - Graf Zeppelin (Zeno Fotografie) | Hilsdorf, Jacob: Graf Zeppelin | Image Zeno.org , ID number
+    20001876546 | circa 1910 date QS:P571,+1910-00-00T00:00:00Z/9,P1480,Q5727902'
   date_original: '1910'
   source_ref: File:Hilsdorf, Jacob - Graf Zeppelin (Zeno Fotografie).jpg
   file_or_record: File:Hilsdorf, Jacob - Graf Zeppelin (Zeno Fotografie).jpg
@@ -74,8 +74,23 @@ title_note: 按源站描述补全题名
 note: 一张约 1910 年的照片，题为「齐伯林伯爵」，出自齐诺数字图书馆的图像收藏，作者为雅各布·希尔多夫。来源为维基共享资源，公有领域。斐迪南·冯·齐伯林是德国飞艇事业的创办人，硬式飞艇在二十世纪初被视为未来的客运与军事工具，他的名字与这项新交通方式绑在一起，肖像也随题材进入图像库——在飞艇仍被视为奇迹的年代，创办人本人就是这项技术最成功的广告。这类照片多为银盐印相，属于人物档案摄影的常见形态——被摄者正面或四分之三侧面面向镜头，服装与姿态体现身份。看这张照片先找人物的服装与姿态，再看背景的布置方式——早期名人肖像的布景往往是身份的一部分；齐伯林的飞艇事业正是这张肖像的时代背景。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Hilsdorf, Jacob - Graf Zeppelin (Zeno Fotografie)》，作者或署名为Hilsdorf, Jacob，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Hilsdorf, Jacob - Graf Zeppelin (Zeno Fotografie) (Hilsdorf, Jacob, c. 1910) is a photographic print work
+  from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Hilsdorf, Jacob - Graf Zeppelin (Zeno Fotografie) (Hilsdorf, Jacob, 1910)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Hilsdorf, Jacob - Graf Zeppelin (Zeno Fotografie)](https://photo20c.chenhua.net/photos/1910s/auto-23c5e64d-486a8ef4.jpg)
 
 一张约 1910 年的照片，题为「齐伯林伯爵」，出自齐诺数字图书馆的图像收藏，作者为雅各布·希尔多夫。来源为维基共享资源，公有领域。斐迪南·冯·齐伯林是德国飞艇事业的创办人，硬式飞艇在二十世纪初被视为未来的客运与军事工具，他的名字与这项新交通方式绑在一起，肖像也随题材进入图像库——在飞艇仍被视为奇迹的年代，创办人本人就是这项技术最成功的广告。这类照片多为银盐印相，属于人物档案摄影的常见形态——被摄者正面或四分之三侧面面向镜头，服装与姿态体现身份。看这张照片先找人物的服装与姿态，再看背景的布置方式——早期名人肖像的布景往往是身份的一部分；齐伯林的飞艇事业正是这张肖像的时代背景。
+
+## English
+
+Hilsdorf, Jacob - Graf Zeppelin (Zeno Fotografie) (Hilsdorf, Jacob, c. 1910) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Hilsdorf, Jacob - Graf Zeppelin (Zeno Fotografie) (Hilsdorf, Jacob, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

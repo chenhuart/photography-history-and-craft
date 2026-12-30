@@ -77,6 +77,16 @@ note: '一帧摄于 1865 至 1868 年间、并于 1869 至 1870 年出版的印�
   看这张照片先找石阶的层叠与水面的交界：河坛如何把信仰组织成空间；再看岸上的人物活动——沐浴、祭祀或等待，河坛照片的灵魂是人与河的仪式关系。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《The Ghat of Dasaswa Medh, Bénarès》，作者或署名为Louis-Théophile Marie Rousselet，年代著录为1865–68,
+  published 1869–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: The Ghat of Dasaswa Medh, Bénarès (Louis-Théophile Marie Rousselet, c. 1865) is a photographic print work
+  from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1865–68, published 1869–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, The Ghat of Dasaswa Medh, Bénarès (Louis-Théophile Marie Rousselet, 1865)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![The Ghat of Dasaswa Medh, Bénarès](https://photo19c.chenhua.net/photos/1860s/cle-abaabcd6-cc28c243.jpg)
@@ -88,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代，恒河河坛是英国旅行者最感兴趣的「东方信仰」现场：照片既记录宗教生活，也把圣地转化为可流通的影像。CC0 许可下，这张照片可自由使用。
 
 看这张照片先找石阶的层叠与水面的交界：河坛如何把信仰组织成空间；再看岸上的人物活动——沐浴、祭祀或等待，河坛照片的灵魂是人与河的仪式关系。
+
+## English
+
+The Ghat of Dasaswa Medh, Bénarès (Louis-Théophile Marie Rousselet, c. 1865) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, The Ghat of Dasaswa Medh, Bénarès (Louis-Théophile Marie Rousselet, 1865) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

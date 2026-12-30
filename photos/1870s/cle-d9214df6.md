@@ -79,6 +79,13 @@ note: '一张 1878 至 1880 年的蛋白印相照片，题名《Kuta Kushta》�
   看这张照片先找堡垒的轮廓与村舍的分布，再看地形——边境堡垒往往扼守要道，照片把「地利」看得见的呈现出来。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Kuta Kushta》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1878 by John Burke, Kuta Kushta belongs to the visual tradition of transregional contexts
+  and is rendered in albumen print. It can be read as a selected themes image within regional visual tradition: begin with
+  composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1878–80，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Kuta Kushta (John Burke, 1878) serves as a albumen print example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Kuta Kushta](https://photo19c.chenhua.net/photos/1870s/cle-d9214df6-10814fc5.jpg)
@@ -92,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这类影像的价值在于：战争之外的日常地理也被一并记录。
 
 看这张照片先找堡垒的轮廓与村舍的分布，再看地形——边境堡垒往往扼守要道，照片把「地利」看得见的呈现出来。
+
+## English
+
+Created around 1878 by John Burke, Kuta Kushta belongs to the visual tradition of transregional contexts and is rendered in albumen print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Kuta Kushta (John Burke, 1878) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -64,8 +64,7 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 3bca3f80129002a2612bf3149ae0d824dfe39a588b9f28e6231b34f18c8ce4b2
 image_processing: long-edge-1600-q82
-note: '一张 1876 至 1877 年间的纪实照片：街头广告（Street Advertising）。记录署名苏格兰摄影家 John Thomson（1837–1921），现藏克利夫兰艺术博物馆（编号 2022.78），以
-  CC0 开放。
+note: '一张 1876 至 1877 年间的纪实照片：街头广告（Street Advertising）。记录署名苏格兰摄影家 John Thomson（1837–1921），现藏克利夫兰艺术博物馆（编号 2022.78），以 CC0 开放。
 
 
   Thomson 是 19 世纪最重要的中国与东南亚纪实摄影家之一：1860 至 70 年代他在中国与海峡殖民地拍摄，作品收入《中国人物肖像》等图集，是研究晚期中国社会的图像基石。街头广告照片属于他的「城市日常」品类：招牌、幌子、告示与摊贩，构成城市商业的视觉层；广告不是现代发明，但把它拍成图像，是摄影术带来的新档案类型。源站著录未详细节，但
@@ -75,6 +74,13 @@ note: '一张 1876 至 1877 年间的纪实照片：街头广告（Street Advert
   看这张照片先找招牌与幌子的层次：文字、图形与位置的组合；再看人流与摊贩——广告的效力，最终要看它被谁看见。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Street Advertising》，作者或署名为John Thomson，年代著录为1876–77。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1876 by John Thomson, Street Advertising belongs to the visual tradition of transregional
+  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1876–77，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Street Advertising (John Thomson, 1876) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Street Advertising](https://photo19c.chenhua.net/photos/1870s/cle-06deaf23-3bca3f80.jpg)
@@ -84,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Thomson 是 19 世纪最重要的中国与东南亚纪实摄影家之一：1860 至 70 年代他在中国与海峡殖民地拍摄，作品收入《中国人物肖像》等图集，是研究晚期中国社会的图像基石。街头广告照片属于他的「城市日常」品类：招牌、幌子、告示与摊贩，构成城市商业的视觉层；广告不是现代发明，但把它拍成图像，是摄影术带来的新档案类型。源站著录未详细节，但 1870 年代的街头广告照片价值在「商业史」——文字与图像如何争夺注意力，是最早的广告史材料。
 
 看这张照片先找招牌与幌子的层次：文字、图形与位置的组合；再看人流与摊贩——广告的效力，最终要看它被谁看见。
+
+## English
+
+Created around 1876 by John Thomson, Street Advertising belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Street Advertising (John Thomson, 1876) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

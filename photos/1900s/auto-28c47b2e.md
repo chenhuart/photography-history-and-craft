@@ -37,11 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-09T12:04:14'
   raw_license: Public domain
   credit: Hine, Lewis Wickes; National Child Labor Committee Collection
-  description: 'One of the doffers Vivian Cotton Mills, Cherryville, N.C. Nov. 10, 1908. L. W. H. LOC cph.3a29762
-    | Title: One of the doffers Vivian Cotton Mills, Cherryville, N.C. Nov. 10, 1908. L. W. H. Abstract: Photographs
-    from the records of the National Child Labor Committee (U.S.) Physical description: 1 photographic print. Notes:
-    Boys.; Men.; Textile mill workers.; Textile machinery.; Cotton industry.; Mills. | Library of Congress Catalog:
-    https://www.loc.gov/pictures/item/ncl2004000854/PP Original url: http://hdl.loc.gov/loc.pnp/cph.3a29762 | 1908'
+  description: 'One of the doffers Vivian Cotton Mills, Cherryville, N.C. Nov. 10, 1908. L. W. H. LOC cph.3a29762 | Title:
+    One of the doffers Vivian Cotton Mills, Cherryville, N.C. Nov. 10, 1908. L. W. H. Abstract: Photographs from the records
+    of the National Child Labor Committee (U.S.) Physical description: 1 photographic print. Notes: Boys.; Men.; Textile mill
+    workers.; Textile machinery.; Cotton industry.; Mills. | Library of Congress Catalog: https://www.loc.gov/pictures/item/ncl2004000854/PP
+    Original url: http://hdl.loc.gov/loc.pnp/cph.3a29762 | 1908'
   date_original: '1908'
   source_ref: File:One of the doffers Vivian Cotton Mills, Cherryville, N.C. Nov. 10, 1908. L. W. H. LOC cph.3a29762.jpg
   file_or_record: File:One of the doffers Vivian Cotton Mills, Cherryville, N.C. Nov. 10, 1908. L. W. H. LOC cph.3a29762.jpg
@@ -72,8 +72,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 43085b40729dda052bd6628c56522a8f858d0c537448f06715a826f7fa7ef454
 image_processing: long-edge-1600-q82
-note: '一张 1908 年 11 月 10 日拍摄的纪实照片：北卡罗来纳州切里维尔维维安棉纺厂（Vivian Cotton Mills）的一名换梭工（doffer）。记录署名刘易斯·威克斯·海因（Lewis Wickes
-  Hine），照片属美国全国儿童劳动委员会（National Child Labor Committee）档案，藏于美国国会图书馆，编号 cph.3a29762，经维基共享资源开放，公有领域。
+note: '一张 1908 年 11 月 10 日拍摄的纪实照片：北卡罗来纳州切里维尔维维安棉纺厂（Vivian Cotton Mills）的一名换梭工（doffer）。记录署名刘易斯·威克斯·海因（Lewis Wickes Hine），照片属美国全国儿童劳动委员会（National
+  Child Labor Committee）档案，藏于美国国会图书馆，编号 cph.3a29762，经维基共享资源开放，公有领域。
 
 
   源站著录的主题词说明了画面对象：男孩、男人、纺织厂工人、纺织机械——「doffer」是纺织厂里负责更换纱管、搬运棉卷的低级工种，危险、费力、工资低，常由少年承担。海因为儿童劳动委员会拍摄了大量工厂童工照片，这些影像直接支撑了反对童工的立法论证；与纯美学不同，他的每张照片都带着明确的社会目的：让看不见的劳动被看见。
@@ -82,6 +82,14 @@ note: '一张 1908 年 11 月 10 日拍摄的纪实照片：北卡罗来纳州�
   看这张照片先找机器与人体的关系——换梭工要伸手进入怎样的空间；再看工位的拥挤与光线：1908 年南方棉纺厂里，少年的身体就是生产线上的一部分。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《One of the doffers Vivian Cotton Mills》，作者或署名为Hine, Lewis Wickes，年代著录为1908。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: One of the doffers Vivian Cotton Mills (Hine, Lewis Wickes, c. 1908) is a photographic print work from transregional
+  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1908，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, One of the doffers Vivian Cotton Mills (Hine, Lewis Wickes, 1908) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![One of the doffers Vivian Cotton Mills](https://photo20c.chenhua.net/photos/1900s/auto-28c47b2e-43085b40.jpg)
@@ -91,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录的主题词说明了画面对象：男孩、男人、纺织厂工人、纺织机械——「doffer」是纺织厂里负责更换纱管、搬运棉卷的低级工种，危险、费力、工资低，常由少年承担。海因为儿童劳动委员会拍摄了大量工厂童工照片，这些影像直接支撑了反对童工的立法论证；与纯美学不同，他的每张照片都带着明确的社会目的：让看不见的劳动被看见。
 
 看这张照片先找机器与人体的关系——换梭工要伸手进入怎样的空间；再看工位的拥挤与光线：1908 年南方棉纺厂里，少年的身体就是生产线上的一部分。
+
+## English
+
+One of the doffers Vivian Cotton Mills (Hine, Lewis Wickes, c. 1908) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, One of the doffers Vivian Cotton Mills (Hine, Lewis Wickes, 1908) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

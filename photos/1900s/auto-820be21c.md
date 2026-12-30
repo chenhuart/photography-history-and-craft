@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T11:33:16'
   raw_license: Public domain
   credit: Matson Collection
-  description: 'German Baghdad Railway, 190 . Railroad construction camp LOC matpc.04666 | Title: German Baghdad
-    Railway, 190_. Railroad construction camp Abstract/medium: G. Eric and Edith Matson Photograph Collection Physical
-    description: 1 negative : | Library of Congress Catalog: https://www.loc.gov/pictures/collection/matpc/item/mpc2004003601/PP
-    Original url: https://hdl.loc.gov/loc.pnp/matpc.04666 | between 1900 and 1910 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1900-00-00T00:00:00Z/9,P1326,+1910-00-00T00:00:00Z/9'
+  description: 'German Baghdad Railway, 190 . Railroad construction camp LOC matpc.04666 | Title: German Baghdad Railway,
+    190_. Railroad construction camp Abstract/medium: G. Eric and Edith Matson Photograph Collection Physical description:
+    1 negative : | Library of Congress Catalog: https://www.loc.gov/pictures/collection/matpc/item/mpc2004003601/PP Original
+    url: https://hdl.loc.gov/loc.pnp/matpc.04666 | between 1900 and 1910 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1900-00-00T00:00:00Z/9,P1326,+1910-00-00T00:00:00Z/9'
   date_original: '1900'
   source_ref: File:German Baghdad Railway, 190 . Railroad construction camp LOC matpc.04666.jpg
   file_or_record: File:German Baghdad Railway, 190 . Railroad construction camp LOC matpc.04666.jpg
@@ -84,6 +84,14 @@ note: '一张约 1900 年的纪实照片：德属巴格达铁路（German Baghda
   看这张照片先找营地帐篷与材料堆，再想地图上的那条线——一条铁路在纸上是计划，在照片里是成千上万人的劳动现场。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《German Baghdad Railway, 190 . Railroad》，作者或署名为Matson Collection，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'German Baghdad Railway, 190 . Railroad by Matson Collection (c. 1900) is a photographic print work in the
+  regional visual tradition tradition of West Asia and North Africa. The image opens a selected themes theme: consider how
+  the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the West Asia and North Africa sequence, German Baghdad Railway, 190 . Railroad (Matson Collection, 1900)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![German Baghdad Railway, 190 . Railroad](https://photo20c.chenhua.net/photos/1900s/auto-820be21c-35d1e0d6.jpg)
@@ -95,3 +103,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 玻璃底片是当时专业摄影的标准载体。公有领域意味着可自由研究引用。
 
 看这张照片先找营地帐篷与材料堆，再想地图上的那条线——一条铁路在纸上是计划，在照片里是成千上万人的劳动现场。
+
+## English
+
+German Baghdad Railway, 190 . Railroad by Matson Collection (c. 1900) is a photographic print work in the regional visual tradition tradition of West Asia and North Africa. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the West Asia and North Africa sequence, German Baghdad Railway, 190 . Railroad (Matson Collection, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -71,6 +71,13 @@ note: '一张 2014 年 9 月 25 日上传的星轨堆栈照片（starstax），A
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: b7ce7caf9e09f292f00cbc480d05d96195ae5ba816db79c476a6c44ffc2e16c5
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《星轨堆栈（starstax）》，作者或署名为A. Duro/ESO，年代著录为25 September 2014, 09:40:00 (upload date。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 2014 and attributed to A. Duro/ESO, Star trails (starstax).jpg uses photographic print to address
+  selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
+  its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为25 September 2014, 09:40:00 (upload date，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Star trails (starstax).jpg (A. Duro/ESO, 2014) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -83,3 +90,9 @@ image_sha256: b7ce7caf9e09f292f00cbc480d05d96195ae5ba816db79c476a6c44ffc2e16c5
 看这张星轨先查序列完整：弧线是否连续无断口——断一帧就是一道闪，间隔一致与序列完整，是延时的两条铁律。
 
 星轨弧线连续展开，圆心处的星点最为密集——多帧叠加的成果被直接记录，时间成快门的极端形态在这张画面里可见。
+
+## English
+
+Dated around 2014 and attributed to A. Duro/ESO, Star trails (starstax).jpg uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Star trails (starstax).jpg (A. Duro/ESO, 2014) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -37,12 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-09T10:00:41'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: 'Group of soldiers firing cannons over city of Zacateca, Mexico, ca.1900 (CHS-631) | Group of soldiers
-    firing cannons over city of Zacateca, Mexico, ca.1900 Photograph of a group of 12 soldiers firing cannons over
-    the city of Zacateca, Mexico, ca.1900. They are on top of a hill overlooking the town. White smoke from one
-    recently fired cannon obscures half of the view of the city. One of the soldiers is wearing a darker uniform
-    than the rest (the commanding officer?). Call number : CHS-631 Filename : CHS-631 Coverage date : circa 1900
-    Part of collection : California Historical Society Collection'
+  description: 'Group of soldiers firing cannons over city of Zacateca, Mexico, ca.1900 (CHS-631) | Group of soldiers firing
+    cannons over city of Zacateca, Mexico, ca.1900 Photograph of a group of 12 soldiers firing cannons over the city of Zacateca,
+    Mexico, ca.1900. They are on top of a hill overlooking the town. White smoke from one recently fired cannon obscures half
+    of the view of the city. One of the soldiers is wearing a darker uniform than the rest (the commanding officer?). Call
+    number : CHS-631 Filename : CHS-631 Coverage date : circa 1900 Part of collection : California Historical Society Collection'
   date_original: '1900'
   source_ref: File:Group of soldiers firing cannons over city of Zacateca, Mexico, ca.1900 (CHS-631).jpg
   file_or_record: File:Group of soldiers firing cannons over city of Zacateca, Mexico, ca.1900 (CHS-631).jpg
@@ -82,6 +81,15 @@ note: '一张约 1900 年的纪实照片：十二名士兵在俯瞰墨西哥萨�
   cannons 的分布——画面里的火药味是解读场景的关键。这类山顶炮阵的影像在世纪之交的拉美多与军事政变、起义或庆典相关，拍摄者往往是随军摄影师或本地报馆人员。白烟遮城的画面有一种偶然的美感，但照片背后的火药史值得追问。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Group of soldiers firing cannons over city of Zacateca, Mexico, ca.1900 (CHS-631》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1900 and attributed to the attributed maker, Group of soldiers firing cannons over city of Zacateca,
+  Mexico, ca.1900 (CHS-631) uses photographic print to address selected themes imagery in the visual culture of transregional
+  contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
+  same region and period.
+why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Group of soldiers firing cannons over city of Zacateca, Mexico, ca.1900
+  (CHS-631 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![Group of soldiers firing cannons over city of Zacateca, Mexico, ca.1900 (CHS-631)](https://photo20c.chenhua.net/photos/1900s/auto-aba5ec0b-419e5a99.jpg)
@@ -89,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张约 1900 年的纪实照片：十二名士兵在俯瞰墨西哥萨卡特卡斯（Zacateca）城的山头上向城市方向鸣放 cannons。记录署名作者不详，来源维基共享资源，公有领域，编号 CHS-631。
 
 源站著录交代了画面：士兵们站在可以俯瞰全城的山顶上，一门刚鸣放过的 cannons 冒出的白烟遮住了半座城的视野。这类影像多与军事行动或庆典有关——1900 年前后墨西哥正处于动荡期，士兵鸣炮的场景可能是军事行动的记录，也可能是仪式性的放礼炮。看这张照片先注意烟的方向与城市的相对位置，再数士兵与 cannons 的分布——画面里的火药味是解读场景的关键。这类山顶炮阵的影像在世纪之交的拉美多与军事政变、起义或庆典相关，拍摄者往往是随军摄影师或本地报馆人员。白烟遮城的画面有一种偶然的美感，但照片背后的火药史值得追问。
+
+## English
+
+Dated around 1900 and attributed to the attributed maker, Group of soldiers firing cannons over city of Zacateca, Mexico, ca.1900 (CHS-631) uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Group of soldiers firing cannons over city of Zacateca, Mexico, ca.1900 (CHS-631 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -77,6 +77,13 @@ note: '一帧 1998 年 12 月 6 日的航天影像：以黑暗太空为背景，
   补充：画面中舱体亮部与对接口朝向相机，背景为黑暗太空，无地面参照；帧出自 NASA 档案，摄于 1998 年 12 月 6 日交会阶段。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Zarya approach》，作者或署名为NASA，年代著录为1998-12-06。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Zarya approach (NASA, c. 1998) is a photographic print work from transregional contexts, placed within regional
+  visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling
+  of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1998-12-06，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Zarya approach (NASA, 1998) serves as a photographic print example of
+  selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Zarya approach](https://photo20c.chenhua.net/photos/1990s/auto-950dcd52-30fc4d2c.jpg)
@@ -87,3 +94,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧影像先找舱体的亮部与对接口：黑暗里的金属轮廓，是「物体」在太空里最诚实的样子——没有背景，没有参照，只剩形状。
 补充：画面中舱体亮部与对接口朝向相机，背景为黑暗太空，无地面参照；帧出自 NASA 档案，摄于 1998 年 12 月 6 日交会阶段。
+
+## English
+
+Zarya approach (NASA, c. 1998) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Zarya approach (NASA, 1998) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

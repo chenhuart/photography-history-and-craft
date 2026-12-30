@@ -79,6 +79,13 @@ note: '一张 1968 年 12 月 24 日的航天影像：阿波罗 8 号绕到月�
   看这帧图先找地球的位置：月球地平线之上、弧形的晨昏线，地球的蓝色与月面的灰白同框——一张照片改变了人类看自己的方式。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《第一次看见地出》，作者或署名为William Anders，年代著录为1968。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1968 by William Anders, 第一次看见地出 belongs to the visual tradition of transregional contexts
+  and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin
+  with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1968，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, 第一次看见地出 (William Anders, 1968) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![第一次看见地出](https://photo20c.chenhua.net/photos/1960s/1968-earthrise-first-93eb5406.jpg)
@@ -88,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 阿波罗 8 号是人类第一次载人绕月飞行：三名宇航员进入月球轨道，从月球背面出来后拍到地球升起的瞬间。此前人类拍过无数次地球，但从来没有从这个角度——家园不再是脚下的地面，而是可以看见升起与落下的球体——人类第一次从外部看自己的家。后来所有关于整体的说法，差不多都从这一帧开始。
 
 看这帧图先找地球的位置：月球地平线之上、弧形的晨昏线，地球的蓝色与月面的灰白同框——一张照片改变了人类看自己的方式。
+
+## English
+
+Created around 1968 by William Anders, 第一次看见地出 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, 第一次看见地出 (William Anders, 1968) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -39,9 +39,9 @@ license_snapshot:
   fetched_at: '2026-11-09T10:04:20'
   raw_license: Public domain
   credit: Archives of the Finnish Broadcasting Company Yle
-  description: Broadcasting records over the radio, 1940s | Radio announcer sitting at the controls, with records
-    on a turntable. Estimated date of the photograph is within a decade. | https://www.flickr.com/photos/124495553@N05/14295535382/
-    | 1 January 1940, 09:56:53
+  description: Broadcasting records over the radio, 1940s | Radio announcer sitting at the controls, with records on a turntable.
+    Estimated date of the photograph is within a decade. | https://www.flickr.com/photos/124495553@N05/14295535382/ | 1 January
+    1940, 09:56:53
   date_original: '1940'
   source_ref: File:Broadcasting records over the radio, 1940s.jpg
   file_or_record: File:Broadcasting records over the radio, 1940s.jpg
@@ -81,6 +81,16 @@ note: '一张 1940 年代的纪实照片：一位电台播音员坐在控制台�
   看这张照片先看控制台：转盘上的唱片、麦克风的位置——一个播音员的工位，就是 1940 年代电台的最小全景——声音的工业从这里起步——播音室是电台的最小现场——声音的工业，从这里开始。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Broadcasting records over the radio, 1940s》，作者或署名为Archives of the Finnish Broadcasting
+  Com，年代著录为1940。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Broadcasting records over the radio, 1940s (Archives of the Finnish Broadcasting Company Yle, c. 1940) is
+  a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme
+  of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source
+  page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1940，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Broadcasting records over the radio, 1940s (Archives of the Finnish Broadcasting
+  Com, 1940) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 ![Broadcasting records over the radio, 1](https://photo20c.chenhua.net/photos/1940s/auto-4aaa69bb-53e18756.jpg)
@@ -90,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1940 年代的广播黄金期，唱片播音、直播节目与战时新闻播报构成电台的日常，而播音与控制台的影像正是媒介史的实物证据——播音员坐在麦克风与转盘之间，声音从此进入千家万户。Yle 档案馆保存的这批照片记录的是北欧公共广播的早期形态：技术简单，仪式感却一点不少。
 
 看这张照片先看控制台：转盘上的唱片、麦克风的位置——一个播音员的工位，就是 1940 年代电台的最小全景——声音的工业从这里起步——播音室是电台的最小现场——声音的工业，从这里开始。
+
+## English
+
+Broadcasting records over the radio, 1940s (Archives of the Finnish Broadcasting Company Yle, c. 1940) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Broadcasting records over the radio, 1940s (Archives of the Finnish Broadcasting Com, 1940) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

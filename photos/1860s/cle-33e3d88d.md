@@ -74,6 +74,13 @@ note: '一张约 1865–69 年的照片：《阿里吉的巨石墓（Dolmen）�
   补充：画面为阿里吉的巨石墓，石块与地貌构成主体；观看时先找巨石墓的结构，再看周围地貌。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Dolmen, Cap del Puetch, Ariège, France》，作者或署名为Arthur A. Taylor，年代著录为c. 1865–69。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1865 and attributed to Arthur A. Taylor, Dolmen, Cap del Puetch, Ariège, France uses photographic
+  print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition,
+  comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为c. 1865–69，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Dolmen, Cap del Puetch, Ariège, France (Arthur A. Taylor, 1865) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Dolmen, Cap del Puetch, Ariège, France](https://photo19c.chenhua.net/photos/1860s/cle-33e3d88d-f2358689.jpg)
@@ -84,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这张照片先读石块的接缝与苔痕：巨石墓的照片一半是考古记录，一半是风景——石头如何被时间风化，正是 1860 年代「深时」意识的图像表达。
 补充：画面为阿里吉的巨石墓，石块与地貌构成主体；观看时先找巨石墓的结构，再看周围地貌。
+
+## English
+
+Dated around 1865 and attributed to Arthur A. Taylor, Dolmen, Cap del Puetch, Ariège, France uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, Dolmen, Cap del Puetch, Ariège, France (Arthur A. Taylor, 1865) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

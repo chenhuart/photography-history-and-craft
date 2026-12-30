@@ -75,6 +75,14 @@ note: '一张 1878–80 年间的蛋白印相照片：「Shergai Heights, Lookin
   看这张照片先辨方向：从高地望去，阿里清真寺在视野的哪个位置——瞰视影像的看点是「距离与高差」：画面里每一道山脊都是行军的界碑；再看前景的坡地，那是拍摄者立足的代价。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Shergai Heights, Looking Towards Ali Musjid》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Shergai Heights, Looking Towards Ali Musjid (John Burke, c. 1878) is a albumen print work from transregional
+  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1878–80，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Shergai Heights, Looking Towards Ali Musjid (John Burke, 1878) serves
+  as a albumen print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Shergai Heights, Looking Towards Ali Musjid](https://photo19c.chenhua.net/photos/1870s/cle-9339fba7-e6f2d9b3.jpg)
@@ -84,3 +92,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这批照片多为 1878–80 年间英属印度军队在西北 frontier 的行军记录：谢尔盖高地与阿里清真寺同处开伯尔一带，这张照片的机位在高处，视线朝要塞方向——高地影像的记录逻辑是「瞰视」：谁占据高地，谁就看到隘路的动向；山脊的走向、要塞的可见距离与射界的开阔度，都是这类取景的潜台词。蛋白印相是当时照片复制的主流工艺：以蛋清与盐调感光纸分版接触印相，适合成批流通。Burke 的署名说明这批照片多与随军摄影团队相关，具体拍摄者身份以馆藏著录为准。
 
 看这张照片先辨方向：从高地望去，阿里清真寺在视野的哪个位置——瞰视影像的看点是「距离与高差」：画面里每一道山脊都是行军的界碑；再看前景的坡地，那是拍摄者立足的代价。
+
+## English
+
+Shergai Heights, Looking Towards Ali Musjid (John Burke, c. 1878) is a albumen print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Shergai Heights, Looking Towards Ali Musjid (John Burke, 1878) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

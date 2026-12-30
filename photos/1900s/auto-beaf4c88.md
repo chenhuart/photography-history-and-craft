@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T11:29:26'
   raw_license: Public domain
   credit: Detroit Publishing Co., publisher.
-  description: New York, N.Y., yard of tenement | New York, N.Y., yard of tenement | This image is available from
-    the United States Library of Congress 's Prints and Photographs division under the digital ID det.4a18586 .
-    This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required.
-    See Commons:Licensing . | between 1900 and 1910 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1900-00-00T00:00:00Z/9,P1326,+1910-00-00T00:00:00Z/9
+  description: New York, N.Y., yard of tenement | New York, N.Y., yard of tenement | This image is available from the United
+    States Library of Congress 's Prints and Photographs division under the digital ID det.4a18586 . This tag does not indicate
+    the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing . | between
+    1900 and 1910 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1900-00-00T00:00:00Z/9,P1326,+1910-00-00T00:00:00Z/9
   date_original: '1900'
   source_ref: File:New York, N.Y., yard of tenement.png
   file_or_record: File:New York, N.Y., yard of tenement.png
@@ -78,6 +78,14 @@ note: '一张 1900 至 1910 年间的印刷影像：纽约贫民窟的院子（y
   Publishing 的照片卡与明信片把城市景观批量送进美国家庭，贫民窟院子是其中少见的「社会问题」题材。这类影像在进步时代常被用作改革 pamphlet 的插图，图像因此承担了论证功能。贫民窟院子的影像是进步时代社会改革的视觉弹药：照片里的拥挤、采光与通风问题，被改革者用来论证住房立法的必要性。图像在此处承担了论据的功能，这是它最被低估的用途。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《New York, N.Y., yard of tenement》，作者或署名为Detroit Publishing Co., publisher，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'New York, N.Y., yard of tenement by Detroit Publishing Co., publisher (c. 1900) is a photographic print work
+  in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main
+  subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, New York, N.Y., yard of tenement (Detroit Publishing Co., publisher, 1900) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![New York, N.Y., yard of tenement](https://photo20c.chenhua.net/photos/1900s/auto-beaf4c88-ad4a472a.png)
@@ -85,3 +93,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张 1900 至 1910 年间的印刷影像：纽约贫民窟的院子（yard of tenement）。记录署名 Detroit Publishing Co.（出版方），美国国会图书馆藏，编号 det.4a18586，公有领域。
 
 源站著录很简短：纽约，贫民窟的院子。Detroit Publishing Company 是世纪之交美国最大的摄影出版社之一，其明信片与照片卡把城市风景推向大众；纽约贫民窟（tenement）影像则是进步时代社会改革的视觉证据——雅各布·里斯的《另一半人怎样生活》让这类图像广为人知。看这张图先注意院子的拥挤程度与人物活动，再想出版发行的语境——贫民窟影像既是记录也是社会倡导。Detroit Publishing 的照片卡与明信片把城市景观批量送进美国家庭，贫民窟院子是其中少见的「社会问题」题材。这类影像在进步时代常被用作改革 pamphlet 的插图，图像因此承担了论证功能。贫民窟院子的影像是进步时代社会改革的视觉弹药：照片里的拥挤、采光与通风问题，被改革者用来论证住房立法的必要性。图像在此处承担了论据的功能，这是它最被低估的用途。
+
+## English
+
+New York, N.Y., yard of tenement by Detroit Publishing Co., publisher (c. 1900) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the North America sequence, New York, N.Y., yard of tenement (Detroit Publishing Co., publisher, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

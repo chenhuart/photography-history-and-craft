@@ -39,12 +39,11 @@ license_snapshot:
   fetched_at: '2026-11-09T11:46:07'
   raw_license: CC0
   credit: Société Industrielle de Photographie ou S.I.P., agence de photographe
-  description: '84. EXPON 1900. PALAIS DE L''ALGERIE, PH24625 | Auteur(s): Société Industrielle de Photographie
-    ou S.I.P., agence de photographe Autre titre: Exposition universelle de 1900. Le palais de l''Algérie, exposition
-    coloniale au Trocadéro, 16ème arrondissement (Titre factice) Date de production: En 1900 Type(s) d''objet(s):
-    Photographie, Arts graphiques Dénomination(s): Vue stéréoscopique Matériaux et techniques: Tirage au gélatino-bromure
-    d’argent Dimensions - Oeuvre: Hauteur : 7 cm Largeur : 7.1 cm Dimensions - Montage d''origine: Hauteur : 8.8
-    cm Largeur : 17.7 cm Description: Série de vues stéréosco'
+  description: '84. EXPON 1900. PALAIS DE L''ALGERIE, PH24625 | Auteur(s): Société Industrielle de Photographie ou S.I.P.,
+    agence de photographe Autre titre: Exposition universelle de 1900. Le palais de l''Algérie, exposition coloniale au Trocadéro,
+    16ème arrondissement (Titre factice) Date de production: En 1900 Type(s) d''objet(s): Photographie, Arts graphiques Dénomination(s):
+    Vue stéréoscopique Matériaux et techniques: Tirage au gélatino-bromure d’argent Dimensions - Oeuvre: Hauteur : 7 cm Largeur
+    : 7.1 cm Dimensions - Montage d''origine: Hauteur : 8.8 cm Largeur : 17.7 cm Description: Série de vues stéréosco'
   date_original: '1900'
   source_ref: File:84. EXPON 1900. PALAIS DE L'ALGERIE, PH24625.jpg
   file_or_record: File:84. EXPON 1900. PALAIS DE L'ALGERIE, PH24625.jpg
@@ -86,6 +85,14 @@ note: '一张 1900 年的立体照片：巴黎世界博览会上的阿尔及利�
   看这张立体照片先找殖民展馆的立面语言：穹顶、拱券与瓷砖纹样——一座殖民展馆的设计，就是把帝国的地理画成建筑。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《84. EXPON 1900. PALAIS DE L'ALGERIE, PH24625》，作者或署名为Société Industrielle de Photographie，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: '84. EXPON 1900. PALAIS DE L''ALGERIE, PH24625 by Société Industrielle de Photographie (c. 1900) is a photographic
+  print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme:
+  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, 84. EXPON 1900. PALAIS DE L'ALGERIE, PH24625 (Société Industrielle de
+  Photographie, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![84. EXPON 1900. PALAIS DE L'ALGERIE, P](https://photo20c.chenhua.net/photos/1900s/auto-589eb51c-1495f47d.jpg)
@@ -95,3 +102,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1900 年巴黎世博会的特罗卡德罗宫与夏乐宫区域是殖民展馆的集中地——法国把阿尔及利亚、突尼斯等殖民地搬进展场，以「殖民博览」向公众展示帝国的富裕与治理成果；这类展馆是帝国意识形态的空间化。世纪之交的立体照片是观图的家庭媒介：立体镜把远方搬进客厅，世博会的异国展馆因此成为最畅销的题材，法国家庭得以「参观」帝国的角落。照片由 S.I.P. 记录，经维基共享资源开放，CC0 许可。
 
 看这张立体照片先找殖民展馆的立面语言：穹顶、拱券与瓷砖纹样——一座殖民展馆的设计，就是把帝国的地理画成建筑。
+
+## English
+
+84. EXPON 1900. PALAIS DE L'ALGERIE, PH24625 by Société Industrielle de Photographie (c. 1900) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, 84. EXPON 1900. PALAIS DE L'ALGERIE, PH24625 (Société Industrielle de Photographie, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -39,11 +39,11 @@ license_snapshot:
   fetched_at: '2026-11-09T11:43:27'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: 'Amundsen''s expedition at the South Pole - LOC 3b17880u | [Discovery and explorations of the South
-    Pole by Capt. Roald Amundsen and crew, 1910-11]: Members of the expedition capturing seals. | This image is
-    available from the United States Library of Congress ''s Prints and Photographs division under the digital ID
-    cph.3b17880 . This tag does not indicate the copyright status of the attached work. A normal copyright tag is
-    still required. See Commons:Licensing . | 1912-05-23'
+  description: 'Amundsen''s expedition at the South Pole - LOC 3b17880u | [Discovery and explorations of the South Pole by
+    Capt. Roald Amundsen and crew, 1910-11]: Members of the expedition capturing seals. | This image is available from the
+    United States Library of Congress ''s Prints and Photographs division under the digital ID cph.3b17880 . This tag does
+    not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing
+    . | 1912-05-23'
   date_original: '1912'
   source_ref: File:Amundsen's expedition at the South Pole - LOC 3b17880u.jpg
   file_or_record: File:Amundsen's expedition at the South Pole - LOC 3b17880u.jpg
@@ -74,8 +74,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: cd1351346a47a8e9e86870d9643e2d203c0141536d921d7a2650247f8e5f2ec0
 image_processing: long-edge-1600-q82
-note: '一张约 1911 至 1912 年的纪实照片：阿蒙森南极探险队在极地捕猎海豹。记录未署作者，藏美国国会图书馆版画与照片部（数字号 cph.3b17880），公有领域；源站著录为罗尔德·阿蒙森captain及其队员
-  1910–1911 年南极考察影像之一。
+note: '一张约 1911 至 1912 年的纪实照片：阿蒙森南极探险队在极地捕猎海豹。记录未署作者，藏美国国会图书馆版画与照片部（数字号 cph.3b17880），公有领域；源站著录为罗尔德·阿蒙森captain及其队员 1910–1911
+  年南极考察影像之一。
 
 
   阿蒙森是首个抵达南极点的人（1911 年 12 月 14 日）；为维持漫长极地返程的补给，队员在鲸湾一带组织海豹猎捕，猎获物既提供食物也榨取油脂。这批国会图书馆藏照片正是随队记录的影像之一，记录了探险队与极地动物资源的日常接触——极地探险的浪漫叙事背后，是这样毫不浪漫的生存劳动。
@@ -84,6 +84,14 @@ note: '一张约 1911 至 1912 年的纪实照片：阿蒙森南极探险队在�
   来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先找雪原上的人群与倒伏的海豹：照片没有美化劳动，也没有渲染悲壮——这种冷静的现场记录，正是它的纪实价值；注意人物与猎获物的间距安排，那是长时间作业磨出来的效率感。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于极地图像序列的纪实照片文献《Amundsen's expedition at the South Pole》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1912 and attributed to the attributed maker, Amundsen's expedition at the South Pole uses photographic
+  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为极地序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Amundsen's expedition at the South Pole (the attributed maker, 1912)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Amundsen's expedition at the South Pol](https://photo20c.chenhua.net/photos/1910s/auto-7d232ee8-cd135134.jpg)
@@ -93,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 阿蒙森是首个抵达南极点的人（1911 年 12 月 14 日）；为维持漫长极地返程的补给，队员在鲸湾一带组织海豹猎捕，猎获物既提供食物也榨取油脂。这批国会图书馆藏照片正是随队记录的影像之一，记录了探险队与极地动物资源的日常接触——极地探险的浪漫叙事背后，是这样毫不浪漫的生存劳动。
 
 来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先找雪原上的人群与倒伏的海豹：照片没有美化劳动，也没有渲染悲壮——这种冷静的现场记录，正是它的纪实价值；注意人物与猎获物的间距安排，那是长时间作业磨出来的效率感。
+
+## English
+
+Dated around 1912 and attributed to the attributed maker, Amundsen's expedition at the South Pole uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Amundsen's expedition at the South Pole (the attributed maker, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

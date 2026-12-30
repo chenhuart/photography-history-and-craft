@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-08T21:58:10'
   raw_license: Public domain
   credit: Cofod, Arthur Jr
-  description: Hindenburg disaster (2) | Left side view of German airship Zeppelin LZ 129 'Hindenburg' burning at
-    Lakehurst, New Jersey, 6 May 1937; the disaster occured while the airship was landing. In this photo, three-quarters
-    of the airship, which is level, appears to be on fire. | http://airandspace.si.edu/collections/artifact.cfm?object=siris_arc_364850
-    | Taken on 6 May 1937
+  description: Hindenburg disaster (2) | Left side view of German airship Zeppelin LZ 129 'Hindenburg' burning at Lakehurst,
+    New Jersey, 6 May 1937; the disaster occured while the airship was landing. In this photo, three-quarters of the airship,
+    which is level, appears to be on fire. | http://airandspace.si.edu/collections/artifact.cfm?object=siris_arc_364850 |
+    Taken on 6 May 1937
   date_original: '1937'
   source_ref: File:Hindenburg disaster (2).jpg
   file_or_record: File:Hindenburg disaster (2).jpg
@@ -83,6 +83,13 @@ note: '一张 1937 年 5 月 6 日的新闻照片：兴登堡号飞艇燃烧场�
   看这张照片先比较两张同系列照片的姿态差异——上仰与水平的两张，把灾难的时间轴显影出来；单张照片是新闻，序列才是历史。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Hindenburg disaster (2)》，作者或署名为Cofod, Arthur Jr，年代著录为1937。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Hindenburg disaster (2) by Cofod, Arthur Jr (c. 1937) is a photographic print work in the regional visual
+  tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is
+  framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1937，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Hindenburg disaster (2) (Cofod, Arthur Jr, 1937) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Hindenburg disaster (2)](https://photo20c.chenhua.net/photos/1930s/auto-1e01cc77-3f6c8abe.jpg)
@@ -94,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 兴登堡号灾难发生于 1937 年 5 月 6 日，是商业航空史的转折点；Cofod 的同系列照片以不同瞬间构成完整记录，这张的水平姿态说明燃烧尚处于早期阶段——序列照片的价值，在于它们拼出了时间。
 
 看这张照片先比较两张同系列照片的姿态差异——上仰与水平的两张，把灾难的时间轴显影出来；单张照片是新闻，序列才是历史。
+
+## English
+
+Hindenburg disaster (2) by Cofod, Arthur Jr (c. 1937) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Hindenburg disaster (2) (Cofod, Arthur Jr, 1937) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

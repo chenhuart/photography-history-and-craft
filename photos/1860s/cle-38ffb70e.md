@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 0c2d6e79fab189e4338af900fbab67f543d8d7fbd617b270c1aed4855d84f793
 image_processing: long-edge-1600-q82
-note: '一张 1865–66 年的照片：《约塞米蒂：新娘面纱瀑布》（Bridal Veil）。记录署名美国摄影师卡尔顿·E·沃特金斯（Carleton E. Watkins，1829–1916），藏克利夫兰艺术博物馆（编号
-  1992.12），CC0 开放。源站未附著录描述，画面以题名为准。
+note: '一张 1865–66 年的照片：《约塞米蒂：新娘面纱瀑布》（Bridal Veil）。记录署名美国摄影师卡尔顿·E·沃特金斯（Carleton E. Watkins，1829–1916），藏克利夫兰艺术博物馆（编号 1992.12），CC0
+  开放。源站未附著录描述，画面以题名为准。
 
   沃特金斯是约塞米蒂摄影的先驱：1861 年他即携大幅湿版玻璃底片进入谷地，此后十余年反复拍摄，其作品促成 1864 年约塞米蒂谷移交联邦保护；新娘面纱瀑布（Bridal Veil Fall）是埃尔卡皮坦山侧的细瀑，与「下约塞米蒂瀑布」同框取景是经典机位。1865–66
   年属他的创作盛期。
@@ -75,6 +75,13 @@ note: '一张 1865–66 年的照片：《约塞米蒂：新娘面纱瀑布》�
   补充：画面为约塞米蒂新娘面纱瀑布，瀑布与岩壁构成主体；观看时先找瀑布的走向，再看岩壁的形态。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Bridal Veil, Yosemite》，作者或署名为Carleton E. Watkins，年代著录为1865–66。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1865 by Carleton E. Watkins, Bridal Veil, Yosemite belongs to the visual tradition of North
+  America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1865–66，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Bridal Veil, Yosemite (Carleton E. Watkins, 1865) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Bridal Veil, Yosemite](https://photo19c.chenhua.net/photos/1860s/cle-38ffb70e-0c2d6e79.jpg)
@@ -85,3 +92,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这张照片先找水线与岩壁的对比：细瀑如纱、巨岩如壁，沃特金斯的画面把「柔」与「硬」并置——他的瀑布照片既是风景，也是 1860 年代美国山水观的自我画像。
 补充：画面为约塞米蒂新娘面纱瀑布，瀑布与岩壁构成主体；观看时先找瀑布的走向，再看岩壁的形态。
+
+## English
+
+Created around 1865 by Carleton E. Watkins, Bridal Veil, Yosemite belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the North America sequence, Bridal Veil, Yosemite (Carleton E. Watkins, 1865) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

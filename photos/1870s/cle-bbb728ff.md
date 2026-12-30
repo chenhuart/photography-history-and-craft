@@ -80,6 +80,13 @@ note: '一张约 1875 年的摄影影像，题名《Opéra (Rostral Column)》�
   看这张照片先看柱身与周边街景的关系，再想照片背后的双重时间——柱立起来，城正在被改造，照片同时属于两个巴黎。这类纪念柱既是街景装饰，也是王朝叙事的公共符号。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Opéra (Rostral Column)》，作者或署名为Charles Marville，年代著录为c. 1875。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1875 and attributed to Charles Marville, Opéra (Rostral Column) uses photographic print to address
+  selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
+  its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1875，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Opéra (Rostral Column) (Charles Marville, 1875) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Opéra (Rostral Column)](https://photo19c.chenhua.net/photos/1870s/cle-bbb728ff-c68c93fe.jpg)
@@ -93,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这张照片因此既是街道记录，也是城市档案。
 
 看这张照片先看柱身与周边街景的关系，再想照片背后的双重时间——柱立起来，城正在被改造，照片同时属于两个巴黎。这类纪念柱既是街景装饰，也是王朝叙事的公共符号。
+
+## English
+
+Dated around 1875 and attributed to Charles Marville, Opéra (Rostral Column) uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Opéra (Rostral Column) (Charles Marville, 1875) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: a87c7444f63a8e068e99b2873abd0c82b5fc9aa50579067b3c4be3c0104fe95e
 image_processing: long-edge-1600-q82
-note: '一张 1851 年的照片，源站题名「Portico of the Château d’Anet, now at the 美术学院, Paris」——现已移至巴黎美术学院的阿内府邸门廊。记录署名 Charles
-  Marville（法国，1813–1879），现藏克利夫兰艺术博物馆（编号 1989.393），CC0 开放。
+note: '一张 1851 年的照片，源站题名「Portico of the Château d’Anet, now at the 美术学院, Paris」——现已移至巴黎美术学院的阿内府邸门廊。记录署名 Charles Marville（法国，1813–1879），现藏克利夫兰艺术博物馆（编号
+  1989.393），CC0 开放。
 
 
   阿内府邸是 16 世纪为亨利二世的宠臣戴阿内·皮热建造的建筑，其门廊在 19 世纪被拆移重组，最终归于巴黎美术学院（美术学院）收藏。Marville 是巴黎城市档案摄影师，1850–70 年代为巴黎的拆改与古迹做影像记录；这张照片属于「建筑构件档案」类型：建筑本体可能已不存，但它的门廊被照片留住。照片为纪实照片类别，具体印相工艺源站未著录。
@@ -74,6 +74,15 @@ note: '一张 1851 年的照片，源站题名「Portico of the Château d’Ane
   看这张照片先看门廊的柱式与雕饰：一件被移动过的建筑遗物，照片让它在新位置继续被观看——Marville 的工作正是给巴黎的「拆与建」留下底稿；门廊换了地方，照片让它以影像的形式留在原地。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Portico of the Château d'Anet, now at the École des Beaux-Arts, Paris》，作者或署名为Charles
+  Marville，年代著录为1851。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1851 and attributed to Charles Marville, Portico of the Château d'Anet, now at the École des
+  Beaux-Arts, Paris uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as
+  part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1851，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Portico of the Château d'Anet, now at the École des Beaux-Arts, Paris (Charles Marville,
+  1851) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Portico of the Château d'Anet, now at the École des Beaux-Arts, Paris](https://photo19c.chenhua.net/photos/1850s/cle-0b1725cd-a87c7444.jpg)
@@ -83,3 +92,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 阿内府邸是 16 世纪为亨利二世的宠臣戴阿内·皮热建造的建筑，其门廊在 19 世纪被拆移重组，最终归于巴黎美术学院（美术学院）收藏。Marville 是巴黎城市档案摄影师，1850–70 年代为巴黎的拆改与古迹做影像记录；这张照片属于「建筑构件档案」类型：建筑本体可能已不存，但它的门廊被照片留住。照片为纪实照片类别，具体印相工艺源站未著录。
 
 看这张照片先看门廊的柱式与雕饰：一件被移动过的建筑遗物，照片让它在新位置继续被观看——Marville 的工作正是给巴黎的「拆与建」留下底稿；门廊换了地方，照片让它以影像的形式留在原地。
+
+## English
+
+Dated around 1851 and attributed to Charles Marville, Portico of the Château d'Anet, now at the École des Beaux-Arts, Paris uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, Portico of the Château d'Anet, now at the École des Beaux-Arts, Paris (Charles Marville, 1851) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

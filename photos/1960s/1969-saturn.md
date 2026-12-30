@@ -78,6 +78,13 @@ note: '一张 1969 年的官方档案照片：土星五号（Saturn V）运载�
   看这张照片先看火箭的体量：多级箭体的比例、发动机喷口的数量——一台机器的尺度，就是一个时代的野心。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的官方档案文献《土星五号》，作者或署名为NASA，年代著录为1969-07-01。它来自NASA，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1969 and attributed to NASA, 土星五号 uses photographic print to address selected themes imagery
+  in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface
+  with related works from the same region and period.
+why_here_zh: 该条目为北美序列补充一件官方档案样本，年代著录为1969-07-01，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, 土星五号 (NASA, 1969) serves as a photographic print example of selected themes imagery
+  and a point of comparison with related works from the same region and across regions.
 ---
 
 ![土星五号](https://photo20c.chenhua.net/photos/1960s/1969-saturn-71cd375a.jpg)
@@ -87,3 +94,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 土星五号是阿波罗计划的重型运载火箭，高约一百一十米，是人类第一种把载人飞船送出地球引力井的运载器；1969 年 7 月，阿波罗 11 号由它送往月球。历史事件常需要一件物来作证：一纸文件、一件器物、一张照片都算——这一帧里没有人的脸，只有一台被造出来的机器，它大概是那个年代最诚实的自画像：人类决定去月球，靠的就是这样的钢铁——每一级火箭的推力，都要靠数十台发动机叠出来——第一级五台 F-1 发动机同时点火的样子，是航天史上最响的沉默。
 
 看这张照片先看火箭的体量：多级箭体的比例、发动机喷口的数量——一台机器的尺度，就是一个时代的野心。
+
+## English
+
+Dated around 1969 and attributed to NASA, 土星五号 uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the North America sequence, 土星五号 (NASA, 1969) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

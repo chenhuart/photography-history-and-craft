@@ -37,10 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T09:30:43'
   raw_license: Public domain
   credit: Gordon Burt (photographer)
-  description: O027261 Untitled fashion model Te Papa 592853 82902 | Woman posing in studio setting, leaning back
-    to left, with raised arms and hands near her shoulders. In background a low bench with two cushions resting
-    on it at left. A table lamp in centre and to right of woman. | https://collections.tepapa.govt.nz/object/592853
-    | 1930-01-01
+  description: O027261 Untitled fashion model Te Papa 592853 82902 | Woman posing in studio setting, leaning back to left,
+    with raised arms and hands near her shoulders. In background a low bench with two cushions resting on it at left. A table
+    lamp in centre and to right of woman. | https://collections.tepapa.govt.nz/object/592853 | 1930-01-01
   date_original: '1930'
   source_ref: File:O027261 Untitled fashion model Te Papa 592853 82902.jpg
   file_or_record: File:O027261 Untitled fashion model Te Papa 592853 82902.jpg
@@ -83,6 +82,14 @@ note: '一张约 1930 年的时尚摄影照片：无题时尚模特。摄影出�
   看这张照片先找道具与姿态的关系——靠垫、台灯如何服务时尚叙事；一张照片里的影室，是时尚摄影的布景学。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《O027261 Untitled fashion model Te Papa》，作者或署名为Gordon Burt (，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1930 by Gordon Burt (, O027261 Untitled fashion model Te Papa belongs to the visual tradition
+  of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1930，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, O027261 Untitled fashion model Te Papa (Gordon Burt (, 1930) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![O027261 Untitled fashion model Te Papa](https://photo20c.chenhua.net/photos/1930s/auto-a4ac4680-eb04a18d.jpg)
@@ -94,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 约 1930 年的时尚摄影以影室摆拍为主，道具（靠垫、台灯）与姿态设计是标准配置；蒂帕帕的收藏使这张照片成为新西兰时尚史与摄影史的档案，Gordon Burt 是当地摄影从业者。
 
 看这张照片先找道具与姿态的关系——靠垫、台灯如何服务时尚叙事；一张照片里的影室，是时尚摄影的布景学。
+
+## English
+
+Created around 1930 by Gordon Burt (, O027261 Untitled fashion model Te Papa belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, O027261 Untitled fashion model Te Papa (Gordon Burt (, 1930) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

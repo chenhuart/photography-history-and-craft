@@ -74,6 +74,13 @@ note: '一张约 1853 年的照片，题名「自画像（负片）」（Self-Po
   看这张负片先做一件事：把明暗在脑中翻转回来。负片的黑白是倒的，读它需要一点技术史的知识，这正是它作为文献的价值。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Self-Portrait (negative)》，作者或署名为Louis-Rémy Robert，年代著录为c. 1853。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1853 by Louis-Rémy Robert, Self-Portrait (negative) belongs to the visual tradition of transregional
+  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1853，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Self-Portrait (negative) (Louis-Rémy Robert, 1853) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Self-Portrait (negative)](https://photo19c.chenhua.net/photos/1850s/cle-6bf78a4c-fd5f6a81.jpg)
@@ -83,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1850 年代，摄影在法国仍被当作绘画的附庸与科学的新玩具，罗贝尔一类摄影师多为画家出身或与之往来。「自画像」在摄影术问世前是绘画的专属题材，摄影师把镜头对准自己，等于承认这门手艺配得上画家的自我审视；而负片存藏则提示这更像工作室的样片——负片用于校光与存档，正片才给客人。湿版时代一张负片即母版，印相可源源不绝。
 
 看这张负片先做一件事：把明暗在脑中翻转回来。负片的黑白是倒的，读它需要一点技术史的知识，这正是它作为文献的价值。
+
+## English
+
+Created around 1853 by Louis-Rémy Robert, Self-Portrait (negative) belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Self-Portrait (negative) (Louis-Rémy Robert, 1853) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

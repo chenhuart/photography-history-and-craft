@@ -36,18 +36,15 @@ license_snapshot:
   fetched_at: '2026-12-11T22:42:16'
   raw_license: CC BY 2.0
   credit: Own work
-  description: A planner is open to a new week with blank pages on a wooden desk. Nearby are colored pencils, glasses,
-    and ink, suggesting an organized workspace for creative tasks.
+  description: A planner is open to a new week with blank pages on a wooden desk. Nearby are colored pencils, glasses, and
+    ink, suggesting an organized workspace for creative tasks.
   date_original: '2019-09-13 09:54:20'
-  source_ref: File:Working on a planning session with stationery items, notebook, and colorful pencils on a wooden
-    desk.jpg
-  file_or_record: File:Working on a planning session with stationery items, notebook, and colorful pencils on a
-    wooden desk.jpg
+  source_ref: File:Working on a planning session with stationery items, notebook, and colorful pencils on a wooden desk.jpg
+  file_or_record: File:Working on a planning session with stationery items, notebook, and colorful pencils on a wooden desk.jpg
 evidence:
   claim: 2019 计划会桌面
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Working on a planning session with stationery items, notebook, and colorful pencils on a wooden
-    desk.jpg
+  catalog_id: File:Working on a planning session with stationery items, notebook, and colorful pencils on a wooden desk.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Working_on_a_planning_session_with_stationery_items,_notebook,_and_colorful_pencils_on_a_wooden_desk.jpg
   checked_at: '2026-12-11'
   status: 已核对源站著录
@@ -75,6 +72,15 @@ note: '一张 2019 年 9 月 13 日拍摄的桌面照片：木桌上摊着文具
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 0bd4aee6d46b43573df762848ac5fcd630a3ae40045ffd4060af209513890154
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《计划会桌面》，作者或署名为Shixart1985，年代著录为2019-09-13 09:54:20。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Working on a planning session with stationery items, notebook, and colorful pencils on a w by Shixart1985
+  (c. 2019) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens
+  a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source
+  record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2019-09-13 09:54:20，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Working on a planning session with stationery items, notebook, and colorful
+  penc (Shixart1985, 2019) serves as a photographic print example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 
@@ -89,3 +95,9 @@ image_sha256: 0bd4aee6d46b43573df762848ac5fcd630a3ae40045ffd4060af209513890154
 拍摄计划写在这一页纸上，也能交给别人执行——笔记本、便签与彩笔是所有创意工作的最小配置；手绘故事板则是拍摄清单的视觉版。
 
 看这张桌面先找「计划的三要素」：要拍什么（主题）、怎么拍（方式）、按什么顺序（优先级）——桌上的笔记本与彩笔，就是这三样东西的物理形态。
+
+## English
+
+Working on a planning session with stationery items, notebook, and colorful pencils on a w by Shixart1985 (c. 2019) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Working on a planning session with stationery items, notebook, and colorful penc (Shixart1985, 2019) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

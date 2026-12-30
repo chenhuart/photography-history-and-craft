@@ -77,6 +77,14 @@ note: '一帧 1973 年 8 月的影像：阿波罗-联盟测试计划的艺术家
   补充：画面为概念图，两艘飞船在轨道上接近，对接点居中，背景为深空；帧出自维基共享资源档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Apollo-Soyuz-Test-Program-artist-rendering》，作者或署名为R. Bruneau，年代著录为1973-08。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Apollo-Soyuz-Test-Program-artist-rendering (R. Bruneau, c. 1973) is a photographic print work from transregional
+  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1973-08，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Apollo-Soyuz-Test-Program-artist-rendering (R. Bruneau, 1973) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Apollo-Soyuz-Test-Program-artist-rendering](https://photo20c.chenhua.net/photos/1970s/auto-e4d0d688-77da6714.jpg)
@@ -87,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧概念图先找两艘飞船的对接点：纸面上的接缝，后来真的在轨道上合上了。
 补充：画面为概念图，两艘飞船在轨道上接近，对接点居中，背景为深空；帧出自维基共享资源档案影像。
+
+## English
+
+Apollo-Soyuz-Test-Program-artist-rendering (R. Bruneau, c. 1973) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Apollo-Soyuz-Test-Program-artist-rendering (R. Bruneau, 1973) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

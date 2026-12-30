@@ -74,6 +74,13 @@ note: '一张约 1857 年的照片：题名「着运动装的青年」（Young M
   看这张照片先看衣褶与姿态：服装的剪裁如何被镜头记录，以及摄影师如何用一个姿势定义「运动的人」——姿势本身就是时代观念。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Young Man in Athletic Outfit》，作者或署名为Oliver H. Willard，年代著录为c.1857。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Young Man in Athletic Outfit (Oliver H. Willard, c. 1857) is a photographic print work from transregional
+  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c.1857，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Young Man in Athletic Outfit (Oliver H. Willard, 1857) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Young Man in Athletic Outfit](https://photo19c.chenhua.net/photos/1850s/cle-6cd2a886-b03d309a.jpg)
@@ -83,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1850 年代的美国，「运动装」本身是新事物：体操、步行与球类运动在维多利亚时代中期被重新发明为中产阶级的健身方式，专用服装随之出现。肖像摄影恰好为这种新身份提供了存档——一套衣服进入照片，等于宣告穿它的人属于哪种生活。威拉德的影室在纽约营业多年，客户覆盖市民阶层。此类照片多为湿版底片经蛋白印相，衣料的织物纹理在侧光下依稀可辨。
 
 看这张照片先看衣褶与姿态：服装的剪裁如何被镜头记录，以及摄影师如何用一个姿势定义「运动的人」——姿势本身就是时代观念。
+
+## English
+
+Young Man in Athletic Outfit (Oliver H. Willard, c. 1857) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Young Man in Athletic Outfit (Oliver H. Willard, 1857) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

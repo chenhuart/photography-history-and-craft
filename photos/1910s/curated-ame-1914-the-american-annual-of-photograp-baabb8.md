@@ -55,45 +55,33 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: fbbc13b81ea23f6d8d0475292a4656e074d3bccd6fc7b53a139a991fa76c3a57
 image_processing: long-edge-1600-q82
-image_alt_zh: 《The American annual of photography (1914) (14757766176)》（Charles E. Wanless of Scarborough (1875-1938)
-  (( Internet Archive Book Images ))，1914）
-image_alt_en: The American annual of photography (1914) (14757766176) (Charles E. Wanless of Scarborough (1875-1938)
-  (( Internet Archive Book Images )), 1914)
-image_credit: 维基共享资源，Public domain；原作：Charles E. Wanless of Scarborough (1875-1938) (( Internet Archive Book Images
-  ))；文件页核对 2026-12-29
-image_credit_en: 'Wikimedia Commons, Public domain; maker: Charles E. Wanless of Scarborough (1875-1938) (( Internet
-  Archive Book Images )); file page checked 2026-12-29'
+image_alt_zh: 《The American annual of photography (1914) (14757766176)》（Charles E. Wanless of Scarborough (1875-1938) (( Internet
+  Archive Book Images ))，1914）
+image_alt_en: The American annual of photography (1914) (14757766176) (Charles E. Wanless of Scarborough (1875-1938) (( Internet
+  Archive Book Images )), 1914)
+image_credit: 维基共享资源，Public domain；原作：Charles E. Wanless of Scarborough (1875-1938) (( Internet Archive Book Images ))；文件页核对
+  2026-12-29
+image_credit_en: 'Wikimedia Commons, Public domain; maker: Charles E. Wanless of Scarborough (1875-1938) (( Internet Archive
+  Book Images )); file page checked 2026-12-29'
 year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:The American annual of photography (1914) (14757766176).jpg；Public domain；数字复制件。
-description_zh: 《The American annual of photography (1914) (14757766176)》是美洲的一件直接摄影作品，来源页著录创作年代约为1914年，作者为Charles
-  E. Wanless of Scarborough (1875-1938) (( Internet Archive Book Images ))。本条目依据维基共享资源文件页及其许可元数据整理，作为美洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: 'Identifier : americanannualof28newy ( find matches ) Title : The American annual of photography
-  Year : 1914 ( 1910s ) Authors : Subjects : Photography Publisher : New York : Tennant and Ward Contributing Library
-  : Harold B. Lee Library Digitizing Sponsor : Brigham Young University View Book Page : Book Viewer About This
-  Book : Catalog Entry View All Images : All Images From Book Click here to view'
-note: '《The American annual of photography (1914) (14757766176)》是美洲的一件直接摄影作品，来源页著录创作年代约为1914年，作者为Charles E. Wanless
-  of Scarborough (1875-1938) (( Internet Archive Book Images ))。本条目依据维基共享资源文件页及其许可元数据整理，作为美洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  美洲的图像历史跨越多种媒介、语言与政治共同体。直接摄影作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  美洲图像史横跨前哥伦布时期的玛雅、特奥蒂瓦坎、莫切壁画与手抄本，殖民时期新西班牙、秘鲁/库斯科、基多和巴西的宗教画与种姓图，19世纪民族风景与历史画，以及美国现代主义、墨西哥壁画运动、拉美、加勒比和加拿大的现当代绘画。阅读时需要关注殖民权力、奴隶制、移民与土地问题如何进入图像。
-
-
-  本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入美洲的直接摄影样本，用于完成区域配额并扩展该地区在1914年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。'
-purpose_zh: 补入美洲的直接摄影样本，用于完成区域配额并扩展该地区在1914年前后图像脉络中的覆盖。
-purpose_en: Adds a direct photograph sample from The Americas to complete the regional quota and broaden coverage
-  around 1914.
-why_here_zh: 《The American annual of photography (1914) (14757766176)》（Charles E. Wanless of Scarborough (1875-1938)
-  (( Internet Archive Book Images ))，约1914年）补入美洲序列，以直接摄影题材扩展该区域在1914年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: The American annual of photography (1914) (14757766176) (Charles E. Wanless of Scarborough (1875-1938)
-  (( Internet Archive Book Images )), c. 1914) joins the The Americas sequence as a direct photograph, broadening
-  the region's coverage around 1914 and providing a verifiable visual record for comparison with neighbouring and
-  cross-regional entries.
+description_zh: 《The American annual of photography (1914) (14757766176)》（Charles E. Wanless of Scarborough (1875-1938) ((
+  I，约1914年）以直接摄影创作，属于美洲的日常题材。它可作为理解美洲历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+description_en: Dated around 1914 and attributed to Charles E. Wanless of Scarborough (1875-1938) (( I, The American annual
+  of photography (1914) (14757766176) uses Direct photograph to address everyday life imagery in the visual culture of the
+  Americas. Read it as part of Historical photography of The Americas, comparing its composition and surface with related
+  works from the same region and period.
+note: 《The American annual of photography (1914) (14757766176)》（Charles E. Wanless of Scarborough (1875-1938) (( I，约1914年）以直接摄影创作，属于美洲的日常题材。它可作为理解美洲历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+purpose_zh: 为美洲序列补充一件直接摄影样本，扩展该地区在1914年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Direct photograph sample to the the Americas sequence, broadening the region's visual record around 1914
+  and supporting comparison with related works.
+why_here_zh: 《The American annual of photography (1914) (14757766176)》（Charles E. Wanless of Scarboro，约1914年）纳入美洲图像序列，作为直接摄影与日常题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察美洲历史摄影在不同年代与媒介条件下的延续与变化。
+why_here_en: In the the Americas sequence, The American annual of photography (1914) (14757766176) (Charles E. Wanless of
+  Scarborough (1875-, 1914) serves as a Direct photograph example of everyday life imagery and a point of comparison with
+  related works from the same region and across regions.
 story_routes:
 - landscape-empire-survey
 - social-documentary
@@ -136,17 +124,17 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: "https://www.flickr.com/photos/internetarchivebookimages/14757766176/ \n \n  Source book page:  https://archive.org/stream/americanannualof28newy/americanannualof28newy#page/n386/mode/1up"
-  description: 'Identifier : americanannualof28newy ( find matches ) Title : The American annual of photography
-    Year : 1914 ( 1910s ) Authors : Subjects : Photography Publisher : New York : Tennant and Ward Contributing
-    Library : Harold B. Lee Library Digitizing Sponsor : Brigham Young University View Book Page : Book Viewer About
-    This Book : Catalog Entry View All Images : All Images From Book Click here to view'
+  description: 'Identifier : americanannualof28newy ( find matches ) Title : The American annual of photography Year : 1914
+    ( 1910s ) Authors : Subjects : Photography Publisher : New York : Tennant and Ward Contributing Library : Harold B. Lee
+    Library Digitizing Sponsor : Brigham Young University View Book Page : Book Viewer About This Book : Catalog Entry View
+    All Images : All Images From Book Click here to view'
   date_original: '1914'
   source_ref: File:The American annual of photography (1914) (14757766176).jpg
   file_or_record: File:The American annual of photography (1914) (14757766176).jpg
 evidence:
-  claim: 'The American annual of photography (1914) (14757766176) (1914), Charles E. Wanless of Scarborough (1875-1938)
-    (( Internet Archive Book Images )); Source collection (see Wikimedia Commons file page); source: Wikimedia Commons
-    file page and license metadata.'
+  claim: 'The American annual of photography (1914) (14757766176) (1914), Charles E. Wanless of Scarborough (1875-1938) ((
+    Internet Archive Book Images )); Source collection (see Wikimedia Commons file page); source: Wikimedia Commons file page
+    and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:The American annual of photography (1914) (14757766176).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:The_American_annual_of_photography_(1914)_(14757766176).jpg
@@ -168,19 +156,19 @@ audit:
 
 ![《The American annual of photography (1914) (14757766176)》](https://photo20c.chenhua.net/photos/1910s/curated-ame-1914-the-american-annual-of-photograp-baabb8-5abebf25.jpg)
 
-《The American annual of photography (1914) (14757766176)》是美洲的一件直接摄影作品，来源页著录创作年代约为1914年，作者为Charles E. Wanless of Scarborough (1875-1938) (( Internet Archive Book Images ))。本条目依据维基共享资源文件页及其许可元数据整理，作为美洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+《The American annual of photography (1914) (14757766176)》（Charles E. Wanless of Scarborough (1875-1938) (( I，约1914年）以直接摄影创作，属于美洲的日常题材。它可作为理解美洲历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
 
 美洲的图像历史跨越多种媒介、语言与政治共同体。直接摄影作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 美洲图像史横跨前哥伦布时期的玛雅、特奥蒂瓦坎、莫切壁画与手抄本，殖民时期新西班牙、秘鲁/库斯科、基多和巴西的宗教画与种姓图，19世纪民族风景与历史画，以及美国现代主义、墨西哥壁画运动、拉美、加勒比和加拿大的现当代绘画。阅读时需要关注殖民权力、奴隶制、移民与土地问题如何进入图像。
 
-本条目为尘画《全球绘画史深度扩充计划》与摄影配套计划（2026-12-29）新增记录，目的是补入美洲的直接摄影样本，用于完成区域配额并扩展该地区在1914年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入美洲的直接摄影样本，用于扩展该地区在1914年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
 
 ## English
 
 ![The American annual of photography (1914) (14757766176)](https://photo20c.chenhua.net/photos/1910s/curated-ame-1914-the-american-annual-of-photograp-baabb8-5abebf25.jpg)
 
-Identifier : americanannualof28newy ( find matches ) Title : The American annual of photography Year : 1914 ( 1910s ) Authors : Subjects : Photography Publisher : New York : Tennant and Ward Contributing Library : Harold B. Lee Library Digitizing Sponsor : Brigham Young University View Book Page : Book Viewer About This Book : Catalog Entry View All Images : All Images From Book Click here to view
+Dated around 1914 and attributed to Charles E. Wanless of Scarborough (1875-1938) (( I, The American annual of photography (1914) (14757766176) uses Direct photograph to address everyday life imagery in the visual culture of the Americas. Read it as part of Historical photography of The Americas, comparing its composition and surface with related works from the same region and period.
 
 The visual history of The Americas spans many media, languages and political communities. Direct photograph works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

@@ -64,28 +64,18 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Portret van Franz von Lenbach, RP-F-2001-7-1668-55.jpg；CC0；数字复制件。
-description_zh: 《Portret van Franz von Lenbach, RP-F-2001-7-1668-55》是美洲的一件画意摄影作品，来源页著录创作年代约为1900年，作者为Rijksmuseum。本条目依据维基共享资源文件页及其许可元数据整理，作为美洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: 'Identificatie Titel(s): Portret van Franz von Lenbach Objecttype: fotomechanische afdruk bladzijde
-  Objectnummer: RP-F-2001-7-1668-55 Opschriften / Merken: opschrift, recto, gedrukt: ‘US. XIX.’, opschrift, recto,
-  gedrukt: ‘Portrait of Franz von Lenbach by Eduard J. Steichen’ Vervaardiging Vervaardiger: fotograaf: Edward Steichen
-  (vermeld op object), clichémaker: anoniem Datering: ca. 1900 - in of v'
-note: '《Portret van Franz von Lenbach, RP-F-2001-7-1668-55》是美洲的一件画意摄影作品，来源页著录创作年代约为1900年，作者为Rijksmuseum。本条目依据维基共享资源文件页及其许可元数据整理，作为美洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  美洲的图像历史跨越多种媒介、语言与政治共同体。画意摄影作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  美洲图像史横跨原住民、欧洲殖民、非洲移民与独立后的多民族社会：从殖民时期宗教画、种姓图与风景画，到19世纪以来的历史画、现代主义与摄影。阅读时需关注殖民权力、奴隶制与土地掠夺如何进入图像，同时辨认本地画家与社群自身的观看方式。
-
-
-  本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入美洲的画意摄影样本，用于完成区域配额并扩展该地区在1900年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先看取景、人物姿态、服饰与环境细节，再核对来源页所记摄影者、年代、工艺与收藏信息，并注意摄影者与被摄者之间的观看关系。'
-purpose_zh: 补入美洲的画意摄影样本，用于完成区域配额并扩展该地区在1900年前后图像脉络中的覆盖。
-purpose_en: Adds a pictorialist photograph sample from The Americas to complete the regional quota and broaden coverage
-  around 1900.
-why_here_zh: 《Portret van Franz von Lenbach, RP-F-2001-7-1668-55》（Rijksmuseum，约1900年）补入美洲序列，以画意摄影题材扩展该区域在1900年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: Portret van Franz von Lenbach, RP-F-2001-7-1668-55 (Rijksmuseum, c. 1900) joins the The Americas sequence
-  as a pictorialist photograph, broadening the region's coverage around 1900 and providing a verifiable visual record
-  for comparison with neighbouring and cross-regional entries.
+description_zh: 《Portret van Franz von Lenbach, RP-F-2001-7-1668-55》（Rijksmuseum，约1900年）以画意摄影创作，属于美洲的日常题材。它可作为理解美洲历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+description_en: 'Created around 1900 by Rijksmuseum, Portret van Franz von Lenbach, RP-F-2001-7-1668-55 belongs to the visual
+  tradition of the Americas and is rendered in Pictorialist photograph. It can be read as a everyday life image within Historical
+  photography of The Americas: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+note: 《Portret van Franz von Lenbach, RP-F-2001-7-1668-55》（Rijksmuseum，约1900年）以画意摄影创作，属于美洲的日常题材。它可作为理解美洲历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+purpose_zh: 为美洲序列补充一件画意摄影样本，扩展该地区在1900年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Pictorialist photograph sample to the the Americas sequence, broadening the region's visual record around
+  1900 and supporting comparison with related works.
+why_here_zh: 《Portret van Franz von Lenbach, RP-F-2001-7-1668-55》（Rijksmuseum，约1900年）纳入美洲图像序列，作为画意摄影与日常题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察美洲历史摄影在不同年代与媒介条件下的延续与变化。
+why_here_en: In the the Americas sequence, Portret van Franz von Lenbach, RP-F-2001-7-1668-55 (Rijksmuseum, 1900) serves as
+  a Pictorialist photograph example of everyday life imagery and a point of comparison with related works from the same region
+  and across regions.
 story_routes:
 - landscape-empire-survey
 - social-documentary
@@ -128,16 +118,16 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: CC0
   credit: http://hdl.handle.net/10934/RM0001.COLLECT.718477
-  description: 'Identificatie Titel(s): Portret van Franz von Lenbach Objecttype: fotomechanische afdruk bladzijde
-    Objectnummer: RP-F-2001-7-1668-55 Opschriften / Merken: opschrift, recto, gedrukt: ‘US. XIX.’, opschrift, recto,
-    gedrukt: ‘Portrait of Franz von Lenbach by Eduard J. Steichen’ Vervaardiging Vervaardiger: fotograaf: Edward
-    Steichen (vermeld op object), clichémaker: anoniem Datering: ca. 1900 - in of v'
+  description: 'Identificatie Titel(s): Portret van Franz von Lenbach Objecttype: fotomechanische afdruk bladzijde Objectnummer:
+    RP-F-2001-7-1668-55 Opschriften / Merken: opschrift, recto, gedrukt: ‘US. XIX.’, opschrift, recto, gedrukt: ‘Portrait
+    of Franz von Lenbach by Eduard J. Steichen’ Vervaardiging Vervaardiger: fotograaf: Edward Steichen (vermeld op object),
+    clichémaker: anoniem Datering: ca. 1900 - in of v'
   date_original: '1900'
   source_ref: File:Portret van Franz von Lenbach, RP-F-2001-7-1668-55.jpg
   file_or_record: File:Portret van Franz von Lenbach, RP-F-2001-7-1668-55.jpg
 evidence:
-  claim: 'Portret van Franz von Lenbach, RP-F-2001-7-1668-55 (1900), Rijksmuseum; Source collection (see Wikimedia
-    Commons file page); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Portret van Franz von Lenbach, RP-F-2001-7-1668-55 (1900), Rijksmuseum; Source collection (see Wikimedia Commons
+    file page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Portret van Franz von Lenbach, RP-F-2001-7-1668-55.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Portret_van_Franz_von_Lenbach,_RP-F-2001-7-1668-55.jpg
@@ -159,19 +149,19 @@ audit:
 
 ![《Portret van Franz von Lenbach, RP-F-2001-7-1668-55》](https://photo20c.chenhua.net/photos/1900s/curated-ame-1900-portret-van-franz-von-lenbach-rp-1d5062-9023df52.jpg)
 
-《Portret van Franz von Lenbach, RP-F-2001-7-1668-55》是美洲的一件画意摄影作品，来源页著录创作年代约为1900年，作者为Rijksmuseum。本条目依据维基共享资源文件页及其许可元数据整理，作为美洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+《Portret van Franz von Lenbach, RP-F-2001-7-1668-55》（Rijksmuseum，约1900年）以画意摄影创作，属于美洲的日常题材。它可作为理解美洲历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
 
 美洲的图像历史跨越多种媒介、语言与政治共同体。画意摄影作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 美洲图像史横跨原住民、欧洲殖民、非洲移民与独立后的多民族社会：从殖民时期宗教画、种姓图与风景画，到19世纪以来的历史画、现代主义与摄影。阅读时需关注殖民权力、奴隶制与土地掠夺如何进入图像，同时辨认本地画家与社群自身的观看方式。
 
-本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入美洲的画意摄影样本，用于完成区域配额并扩展该地区在1900年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先看取景、人物姿态、服饰与环境细节，再核对来源页所记摄影者、年代、工艺与收藏信息，并注意摄影者与被摄者之间的观看关系。
+本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入美洲的画意摄影样本，用于扩展该地区在1900年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先看取景、人物姿态、服饰与环境细节，再核对来源页所记摄影者、年代、工艺与收藏信息，并注意摄影者与被摄者之间的观看关系。
 
 ## English
 
 ![Portret van Franz von Lenbach, RP-F-2001-7-1668-55](https://photo20c.chenhua.net/photos/1900s/curated-ame-1900-portret-van-franz-von-lenbach-rp-1d5062-9023df52.jpg)
 
-Identificatie Titel(s): Portret van Franz von Lenbach Objecttype: fotomechanische afdruk bladzijde Objectnummer: RP-F-2001-7-1668-55 Opschriften / Merken: opschrift, recto, gedrukt: ‘US. XIX.’, opschrift, recto, gedrukt: ‘Portrait of Franz von Lenbach by Eduard J. Steichen’ Vervaardiging Vervaardiger: fotograaf: Edward Steichen (vermeld op object), clichémaker: anoniem Datering: ca. 1900 - in of v
+Created around 1900 by Rijksmuseum, Portret van Franz von Lenbach, RP-F-2001-7-1668-55 belongs to the visual tradition of the Americas and is rendered in Pictorialist photograph. It can be read as a everyday life image within Historical photography of The Americas: begin with composition, light and surface, then check the source page for cataloguing and rights.
 
 The visual history of The Americas spans many media, languages and political communities. Pictorialist photograph works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

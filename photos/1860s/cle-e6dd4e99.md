@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 41dfe2a5ba548c6d981c3394159a47207213843ec47b442ca6e4ab1d79678fb4
 image_processing: long-edge-1600-q82
-note: '一张 1863 至 1870 年间拍摄的影像：上喜马拉雅（Upper Himalaya）的 Dodee Tal 湖。记录署名英国摄影家 Samuel Bourne（1834–1912），现藏克利夫兰艺术博物馆（编号
-  2024.5.25），以 CC0 开放。
+note: '一张 1863 至 1870 年间拍摄的影像：上喜马拉雅（Upper Himalaya）的 Dodee Tal 湖。记录署名英国摄影家 Samuel Bourne（1834–1912），现藏克利夫兰艺术博物馆（编号 2024.5.25），以
+  CC0 开放。
 
 
   Bourne 是 1860 年代喜马拉雅摄影的先驱之一：他多次携带笨重的器材翻越山隘，把高山湖泊与雪峰拍进图集。Dodee Tal 是高山湖泊的旧称拼写，这类影像属于「山地风景」品类——湖面、山脊、天空三层结构，是那个年代高山照片的标准构成，也是
@@ -75,6 +75,14 @@ note: '一张 1863 至 1870 年间拍摄的影像：上喜马拉雅（Upper Hima
   看这张照片先找湖面与山的关系：水的平静反衬山的体量；再看空气的透明度——高海拔的照片，远景往往清晰得惊人，那是这个品类最迷人的地方。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《The Upper Himmalayahs. The Dodee Tal in Lake》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1863 and attributed to Samuel Bourne, The Upper Himmalayahs. The Dodee Tal in Lake uses photographic
+  print to address landscape imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition,
+  comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, The Upper Himmalayahs. The Dodee Tal in Lake (Samuel Bourne, 1863) serves
+  as a photographic print example of landscape imagery and a point of comparison with related works from the same region and
+  across regions.
 ---
 
 ![The Upper Himmalayahs. The Dodee Tal in Lake](https://photo19c.chenhua.net/photos/1860s/cle-e6dd4e99-41dfe2a5.jpg)
@@ -84,3 +92,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Bourne 是 1860 年代喜马拉雅摄影的先驱之一：他多次携带笨重的器材翻越山隘，把高山湖泊与雪峰拍进图集。Dodee Tal 是高山湖泊的旧称拼写，这类影像属于「山地风景」品类——湖面、山脊、天空三层结构，是那个年代高山照片的标准构成，也是 Bourne 图集里最受欢迎的题材之一。源站著录未详细节，但 1860 年代的高山摄影本身即是一项工程：海拔高、气温低、药片与底片都要防冷冻，拍一张照片的代价远大于今天，因此每张都是工程。
 
 看这张照片先找湖面与山的关系：水的平静反衬山的体量；再看空气的透明度——高海拔的照片，远景往往清晰得惊人，那是这个品类最迷人的地方。
+
+## English
+
+Dated around 1863 and attributed to Samuel Bourne, The Upper Himmalayahs. The Dodee Tal in Lake uses photographic print to address landscape imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, The Upper Himmalayahs. The Dodee Tal in Lake (Samuel Bourne, 1863) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

@@ -74,6 +74,14 @@ note: '一张约 1853 年的照片，源站题名「Fountain of Notre-Dame at Sa
   看这张照片先找喷泉的雕塑与建筑背景：一座喷泉的影像等于一份「城镇公共生活」的记录——水、石头、雕像与路过的人，1853 年的布列塔尼小城就这样被一帧画面收进档案；喷泉是城市的心脏，照片替它把心跳留了下来。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Fountain of Notre-Dame at Saint-Brieuc, Brittany》，作者或署名为Louis-Rémy Robert，年代著录为c. 1853。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1853 by Louis-Rémy Robert, Fountain of Notre-Dame at Saint-Brieuc, Brittany belongs to the
+  visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为c. 1853，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Fountain of Notre-Dame at Saint-Brieuc, Brittany (Louis-Rémy Robert, 1853) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Fountain of Notre-Dame at Saint-Brieuc, Brittany](https://photo19c.chenhua.net/photos/1850s/cle-5221dbd5-2fca728d.jpg)
@@ -83,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 圣布里厄是布列塔尼的城市，圣母喷泉是当地的公共纪念物：喷泉既是市政设施也是信仰象征，19 世纪的摄影师常把这类「城镇公共空间」拍成档案。Robert 的摄影题材广泛，从艺术品到城市景观；这张布列塔尼喷泉照片属于「地方档案」类型——照片为小城留下公共生活的影像。照片为纪实照片类别，具体印相工艺源站未著录。
 
 看这张照片先找喷泉的雕塑与建筑背景：一座喷泉的影像等于一份「城镇公共生活」的记录——水、石头、雕像与路过的人，1853 年的布列塔尼小城就这样被一帧画面收进档案；喷泉是城市的心脏，照片替它把心跳留了下来。
+
+## English
+
+Created around 1853 by Louis-Rémy Robert, Fountain of Notre-Dame at Saint-Brieuc, Brittany belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, Fountain of Notre-Dame at Saint-Brieuc, Brittany (Louis-Rémy Robert, 1853) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

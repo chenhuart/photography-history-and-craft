@@ -37,9 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T10:13:06'
   raw_license: Public domain
   credit: George Grantham Bain Collection
-  description: 'Wellman airship - props of airship 1910? LCCN2002722165 | Title: Wellman airship - props of airship
-    1910? Abstract/medium: 1 photographic print. | Library of Congress Catalog: https://lccn.loc.gov/2002722165
-    Image download: https://cdn.loc.gov/service/pnp/cph/3a30000/3a35000/3a35500/3a35591r.jpg Original url: https://www.loc.gov/pictures/item/2002722165/
+  description: 'Wellman airship - props of airship 1910? LCCN2002722165 | Title: Wellman airship - props of airship 1910?
+    Abstract/medium: 1 photographic print. | Library of Congress Catalog: https://lccn.loc.gov/2002722165 Image download:
+    https://cdn.loc.gov/service/pnp/cph/3a30000/3a35000/3a35500/3a35591r.jpg Original url: https://www.loc.gov/pictures/item/2002722165/
     | 1910'
   date_original: '1910'
   source_ref: File:Wellman airship - props of airship 1910? LCCN2002722165.jpg
@@ -83,6 +83,16 @@ note: '一张约 1910 年的新闻照片：Wellman 飞艇的相关影像。记�
   来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先保持著录给出的不确定标记：题名带问号说明连国会图书馆也无法确证内容——这提醒我们，早期新闻照片的语境流失是普遍问题，图像需要文献来锚定；在问号面前，猜测应当止步。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Wellman airship - props of airship 1910? LCCN2002722165》，作者或署名为George Grantham Bain
+  Collection，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1910 by George Grantham Bain Collection, Wellman airship - props of airship 1910? LCCN2002722165
+  belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected
+  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
+  cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Wellman airship - props of airship 1910? LCCN2002722165 (George Grantham
+  Bain Collection, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 ![Wellman airship - props of airship 1910? LCCN2002722165](https://photo20c.chenhua.net/photos/1910s/auto-ac40d9e1-752292c8.jpg)
@@ -92,3 +102,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Walter Wellman 是 20 世纪初美国著名的气球探险家与极地点探险策划者，曾计划乘气球与飞艇飞越北极；其冒险事业屡经媒体渲染，成为『飞行热』的代表人物。这张照片的具体场景因著录存疑难以确证，但它属于贝因社为美国报纸供应的『飞行新闻』图像流，记录了那个年代公众对航空冒险的持续关注。
 
 来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先保持著录给出的不确定标记：题名带问号说明连国会图书馆也无法确证内容——这提醒我们，早期新闻照片的语境流失是普遍问题，图像需要文献来锚定；在问号面前，猜测应当止步。
+
+## English
+
+Created around 1910 by George Grantham Bain Collection, Wellman airship - props of airship 1910? LCCN2002722165 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Wellman airship - props of airship 1910? LCCN2002722165 (George Grantham Bain Collection, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -64,8 +64,7 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: a8b9c494ac73d11a9fb65bd06f1cb26db2b31368aaa95617595d4bfcdc928a96
 image_processing: long-edge-1600-q82
-note: '一张约 1897 年的照片：「Julia Hall McCune」——朱莉娅·霍尔·麦卡恩。记录署名克拉伦斯·H. 怀特（Clarence H. White），藏克利夫兰艺术博物馆，编号 1980.135，CC0
-  1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
+note: '一张约 1897 年的照片：「Julia Hall McCune」——朱莉娅·霍尔·麦卡恩。记录署名克拉伦斯·H. 怀特（Clarence H. White），藏克利夫兰艺术博物馆，编号 1980.135，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
 
 
   怀特是美国画意摄影的代表人物，其肖像作品多取室内柔光与克制的姿态，人物照片常以题名标出被摄者姓名，这批「人名肖像」正属于他的工作室传统。题名中的 Julia Hall McCune 应是被摄者姓名；怀特的肖像常见于亲友与赞助人圈子，照片既是人像，也是世纪末中上阶层社交网络的一张节点——肖像在当时是社交的通货。
@@ -74,6 +73,13 @@ note: '一张约 1897 年的照片：「Julia Hall McCune」——朱莉娅·霍
   看这张照片先注意人物的姿态与背景的处理：怀特的肖像是「室内光+简背景」的配方，人物靠光而不是靠布景被立起来——这张照片的看点，就是光如何把一位普通女士拍成画面中心。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Julia Hall McCune》，作者或署名为Clarence H. White，年代著录为c. 1897。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Julia Hall McCune by Clarence H. White (c. 1897) is a photographic print work in the regional visual tradition
+  tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how
+  space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1897，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Julia Hall McCune (Clarence H. White, 1897) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Julia Hall McCune](https://photo19c.chenhua.net/photos/1890s/cle-99d2a31a-a8b9c494.jpg)
@@ -83,3 +89,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 怀特是美国画意摄影的代表人物，其肖像作品多取室内柔光与克制的姿态，人物照片常以题名标出被摄者姓名，这批「人名肖像」正属于他的工作室传统。题名中的 Julia Hall McCune 应是被摄者姓名；怀特的肖像常见于亲友与赞助人圈子，照片既是人像，也是世纪末中上阶层社交网络的一张节点——肖像在当时是社交的通货。
 
 看这张照片先注意人物的姿态与背景的处理：怀特的肖像是「室内光+简背景」的配方，人物靠光而不是靠布景被立起来——这张照片的看点，就是光如何把一位普通女士拍成画面中心。
+
+## English
+
+Julia Hall McCune by Clarence H. White (c. 1897) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Julia Hall McCune (Clarence H. White, 1897) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

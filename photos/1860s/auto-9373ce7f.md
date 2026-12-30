@@ -37,9 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T10:18:29'
   raw_license: CC0
   credit: Timothy H. O'Sullivan / Mathew Benjamin Brady
-  description: Camp of Confederate Prisoners at Belle Plain, May 12, 1863 | Panorama; Photographs | This file was
-    donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art . See the Image and Data
-    Resources Open Access Policy | 1863 date QS:P571,+1863-00-00T00:00:00Z/9
+  description: Camp of Confederate Prisoners at Belle Plain, May 12, 1863 | Panorama; Photographs | This file was donated
+    to Wikimedia Commons as part of a project by the Metropolitan Museum of Art . See the Image and Data Resources Open Access
+    Policy | 1863 date QS:P571,+1863-00-00T00:00:00Z/9
   date_original: '1863'
   source_ref: File:Camp of Confederate Prisoners at Belle Plain, May 12, 1863 MET DP70599.jpg
   file_or_record: File:Camp of Confederate Prisoners at Belle Plain, May 12, 1863 MET DP70599.jpg
@@ -79,6 +79,15 @@ note: '一张 1863 年的全景照片：《贝尔普莱恩的邦联战俘营》�
   补充：画面为贝尔普莱恩邦联战俘营全景，营房与人物构成场景；观看时先找营房的排布，再看人物的活动。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Camp of Confederate Prisoners at Belle》，作者或署名为Timothy H. O'Sullivan / Mathew Benjamin
+  ，年代著录为1863。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1863 and attributed to Timothy H. O'Sullivan / Mathew Benjamin Brady, Camp of Confederate Prisoners
+  at Belle uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part
+  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1863，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Camp of Confederate Prisoners at Belle (Timothy H. O'Sullivan / Mathew Benjamin
+  , 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Camp of Confederate Prisoners at Belle](https://photo19c.chenhua.net/photos/1860s/auto-9373ce7f-ddcd796c.jpg)
@@ -89,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这张照片先找帐篷队列与人员分布：全景的意义在于把「营地」当作一个系统来拍——住所、队列、看守位置都在一帧之内，战俘制度由此获得空间形态。
 补充：画面为贝尔普莱恩邦联战俘营全景，营房与人物构成场景；观看时先找营房的排布，再看人物的活动。
+
+## English
+
+Dated around 1863 and attributed to Timothy H. O'Sullivan / Mathew Benjamin Brady, Camp of Confederate Prisoners at Belle uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the North America sequence, Camp of Confederate Prisoners at Belle (Timothy H. O'Sullivan / Mathew Benjamin , 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

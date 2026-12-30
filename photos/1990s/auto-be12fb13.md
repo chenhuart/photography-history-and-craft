@@ -37,10 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-16T19:57:52'
   raw_license: Public domain
   credit: Great Images in NASA Description
-  description: Backdropped against a blanket of heavy cloud cover, the Russian-built FGB, also called Zarya, nears
-    the Space Shuttle Endeavour and the U.S.-built Node 1, also called Unity (foreground). Inside Endeavour's cabin,
-    the STS-88 crew readies the Remote Manipulator System (RMS) for Zarya capture as they await the carefully choreographed
-    dance of the rendezvous.
+  description: Backdropped against a blanket of heavy cloud cover, the Russian-built FGB, also called Zarya, nears the Space
+    Shuttle Endeavour and the U.S.-built Node 1, also called Unity (foreground). Inside Endeavour's cabin, the STS-88 crew
+    readies the Remote Manipulator System (RMS) for Zarya capture as they await the carefully choreographed dance of the rendezvous.
   date_original: '1998-12-06'
   source_ref: File:Rendezvous with Zarya - GPN-2000-001043.jpg
   file_or_record: File:Rendezvous with Zarya - GPN-2000-001043.jpg
@@ -71,8 +70,7 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 54e355f62f1cc59089ef4888e630cfc000cee112a6fb8bb2ea829f33d8e594f8
 image_processing: long-edge-1600-q82
-note: '一帧 1998 年 12 月的航天影像：以厚重云层为背景，俄罗斯制造的 FGB（曙光号）正接近「奋进号」航天飞机与前景中的美国节点一号「统一号」，STS-88 任务，编号 GPN-2000-001043，记录署名
-  NASA，公有领域。源站著录写明：奋进号舱内乘组正为抓取曙光号准备机械臂，等待精心编排的交会「舞蹈」。
+note: '一帧 1998 年 12 月的航天影像：以厚重云层为背景，俄罗斯制造的 FGB（曙光号）正接近「奋进号」航天飞机与前景中的美国节点一号「统一号」，STS-88 任务，编号 GPN-2000-001043，记录署名 NASA，公有领域。源站著录写明：奋进号舱内乘组正为抓取曙光号准备机械臂，等待精心编排的交会「舞蹈」。
 
   云被当作了背景板：交会发生在白天轨道上，云海成了航天器唯一的参照物。这帧影像拍的是「会合前」——两个舱段与轨道器在同一片天上，但还没成为同一个结构。太空装配的每一步都被当作「编舞」：位置、速度、姿态，全要预先算好。
 
@@ -81,6 +79,13 @@ note: '一帧 1998 年 12 月的航天影像：以厚重云层为背景，俄罗
   补充：画面中云海铺底，曙光号与统一号一前一后，轨道器在前景；帧编号 GPN-2000-001043，出自 NASA 档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Rendezvous with Zarya - GPN-2000-001043》，作者或署名为NASA，年代著录为1998-12。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Rendezvous with Zarya - GPN-2000-001043 by NASA (c. 1998) is a photographic print work in the regional visual
+  tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is
+  framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1998-12，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Rendezvous with Zarya - GPN-2000-001043 (NASA, 1998) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Rendezvous with Zarya - GPN-2000-001043](https://photo20c.chenhua.net/photos/1990s/auto-be12fb13-54e355f6.jpg)
@@ -91,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧影像先找云与舱体的层次：前景是统一号，远处是曙光号——一张照片里排着两次航天的接力。
 补充：画面中云海铺底，曙光号与统一号一前一后，轨道器在前景；帧编号 GPN-2000-001043，出自 NASA 档案影像。
+
+## English
+
+Rendezvous with Zarya - GPN-2000-001043 by NASA (c. 1998) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Rendezvous with Zarya - GPN-2000-001043 (NASA, 1998) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

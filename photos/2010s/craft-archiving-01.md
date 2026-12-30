@@ -66,6 +66,14 @@ note: '一张 2011 年 3 月 5 日由 Maggie Jones 拍摄的伦敦博物馆库�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 019627519a08cc9f07841c36fce7c11be8eebefea818dbc89acc4d6d66b9c4a4
+description_zh: 本页是一件收录于欧洲图像序列的摄影文献《伦敦博物馆库房》，作者或署名为Maggie Jones，年代著录为2011-03-05 11:55:32。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2011 by Maggie Jones, General view of the box storage area, London Museum Stores.jpg belongs
+  to the visual tradition of Europe and is rendered in photography. It can be read as a selected themes image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件摄影样本，年代著录为2011-03-05 11:55:32，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, General view of the box storage area, London Museum Stores.jpg (Maggie Jones, 2011) serves
+  as a photography example of selected themes imagery and a point of comparison with related works from the same region and
+  across regions.
 ---
 
 
@@ -74,3 +82,9 @@ image_sha256: 019627519a08cc9f07841c36fce7c11be8eebefea818dbc89acc4d6d66b9c4a4
 一张 2011 年 3 月 5 日由 Maggie Jones 拍摄的伦敦博物馆库房（London Museum Stores）盒藏区照片：记录来源维基共享资源，公有领域。画面呈现成排的档案盒在受控环境里存放——伦敦博物馆的藏品库房：纸质载体与照片的长期保存正是靠这样的空间与制度；档案盒按架位排列，每一盒都有编号与标签，调阅靠检索系统而非记忆，库房是博物馆的「幕后前台」。档案保存的核心是环境与制度：温度湿度受控的库房、避光防尘的盒柜、可检索的编号体系，三者缺一都会让载体慢慢坏掉；照片等银盐载体还怕酸与残留硫，现代档案多用无酸盒与聚酯套——库房不是仓库，是时间的暂停键。
 
 库房照片先找成排的盒与标签——秩序本身就是保存的一部分；再看架位与通道——库房的动线设计就是效率设计。
+
+## English
+
+Created around 2011 by Maggie Jones, General view of the box storage area, London Museum Stores.jpg belongs to the visual tradition of Europe and is rendered in photography. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, General view of the box storage area, London Museum Stores.jpg (Maggie Jones, 2011) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

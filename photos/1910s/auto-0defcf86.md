@@ -39,12 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-09T11:44:34'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Elmer Cooke in a Curtiss biplane at the Dominguez Hills Air Meet 1912 CHS-11707 | Photograph of Elmer
-    Cooke at the controls of a Curtiss biplane at the Dominguez Hills Air Meet, 1912. Cooke is at center and is
-    facing the right. He is holding a control wheel in front of him and his other hand is reaching for another control.
-    He is wearing a heavy jacket and gloves, as well as a hat with ear covers and goggles. His plane is a biplane
-    with canvas-covered wings and the engine is mounted directly behind the pilot. There are two men holding a long
-    rod attached to the plane at left, and another bipla
+  description: Elmer Cooke in a Curtiss biplane at the Dominguez Hills Air Meet 1912 CHS-11707 | Photograph of Elmer Cooke
+    at the controls of a Curtiss biplane at the Dominguez Hills Air Meet, 1912. Cooke is at center and is facing the right.
+    He is holding a control wheel in front of him and his other hand is reaching for another control. He is wearing a heavy
+    jacket and gloves, as well as a hat with ear covers and goggles. His plane is a biplane with canvas-covered wings and
+    the engine is mounted directly behind the pilot. There are two men holding a long rod attached to the plane at left, and
+    another bipla
   date_original: '1912'
   source_ref: File:Elmer Cooke in a Curtiss biplane at the Dominguez Hills Air Meet 1912 CHS-11707.jpg
   file_or_record: File:Elmer Cooke in a Curtiss biplane at the Dominguez Hills Air Meet 1912 CHS-11707.jpg
@@ -79,8 +79,23 @@ note: 一张 1912 年拍摄的纪实照片：埃尔默·库克在多米格斯山
   年的航空表演是新兴运动的大众展示：柯蒂斯是美国航空先驱之一，与莱特兄弟的专利纠纷同期进行，这类飞行表演既是竞赛也是广告。照片属于当时常见的新闻或档案摄影，多为银盐印相。看这张照片先看飞行员的装备——夹克、手套、护耳帽，那是没有座舱保暖与防护年代的标准配置；再看操纵杆的形态，那是早期飞机操纵系统的实物形态。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Elmer Cooke in a Curtiss biplane at the Dominguez Hills Air Meet 1912 CHS-11707》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1912 and attributed to the attributed maker, Elmer Cooke in a Curtiss biplane at the Dominguez
+  Hills Air Meet 1912 CHS-11707 uses photographic print to address selected themes imagery in the visual culture of transregional
+  contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
+  same region and period.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Elmer Cooke in a Curtiss biplane at the Dominguez Hills Air Meet 1912
+  CHS-11707 (the attributed maker, 1912) serves as a photographic print example of selected themes imagery and a point of
+  comparison with related works from the same region and across regions.
 ---
 
 ![Elmer Cooke in a Curtiss biplane at th](https://photo20c.chenhua.net/photos/1910s/auto-0defcf86-37e1f3a1.jpg)
 
 一张 1912 年拍摄的纪实照片：埃尔默·库克在多米格斯山飞行场驾驶一架柯蒂斯双翼机，记录 1912 年飞行表演的一幕。库克位于画面中央、面向右侧，手握操纵杆，另一只手伸向另一控制器，穿着厚重夹克与手套，头戴带护耳的帽子。作者不详，来源为南加州历史学会收藏，经维基共享资源开放，公有领域。1912 年的航空表演是新兴运动的大众展示：柯蒂斯是美国航空先驱之一，与莱特兄弟的专利纠纷同期进行，这类飞行表演既是竞赛也是广告。照片属于当时常见的新闻或档案摄影，多为银盐印相。看这张照片先看飞行员的装备——夹克、手套、护耳帽，那是没有座舱保暖与防护年代的标准配置；再看操纵杆的形态，那是早期飞机操纵系统的实物形态。
+
+## English
+
+Dated around 1912 and attributed to the attributed maker, Elmer Cooke in a Curtiss biplane at the Dominguez Hills Air Meet 1912 CHS-11707 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Elmer Cooke in a Curtiss biplane at the Dominguez Hills Air Meet 1912 CHS-11707 (the attributed maker, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

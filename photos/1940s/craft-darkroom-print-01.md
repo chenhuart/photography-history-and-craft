@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-11T21:40:14'
   raw_license: Public domain
   credit: eBay item 267452398247 – View/save archived versions on archive.org and megalodon.jp
-  description: Ida Wyman bought her first camera to take pictures at the New York World's Fair. Later she became
-    a member of the photographic staff of her high school paper. Coming to work as a "squeegee" girl at AC
+  description: Ida Wyman bought her first camera to take pictures at the New York World's Fair. Later she became a member
+    of the photographic staff of her high school paper. Coming to work as a "squeegee" girl at AC
   date_original: '1943-06-25'
   source_ref: File:Ida Wyman in the ACME Darkroom (1943 ACME press photo).jpg
   file_or_record: File:Ida Wyman in the ACME Darkroom (1943 ACME press photo).jpg
@@ -67,6 +67,15 @@ note: '一张 1943 年 6 月 25 日由 ACME 新闻图片社拍摄的艾达·怀�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 767e983bd76d9233aed9e0ad0cc9d6b4b87a0c4777b1443054ca603f9082166e
+description_zh: 本页是一件收录于北美图像序列的摄影文献《艾达·怀曼在暗房》，作者或署名为ACME Newspictures，年代著录为1943-06-25。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Ida Wyman in the ACME Darkroom (1943 ACME press photo).jpg (ACME Newspictures, c. 1943) is a photography work
+  from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the
+  organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为1943-06-25，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Ida Wyman in the ACME Darkroom (1943 ACME press photo).jpg (ACME Newspictures,
+  1943) serves as a photography example of selected themes imagery and a point of comparison with related works from the same
+  region and across regions.
 ---
 
 
@@ -75,3 +84,9 @@ image_sha256: 767e983bd76d9233aed9e0ad0cc9d6b4b87a0c4777b1443054ca603f9082166e
 一张 1943 年 6 月 25 日由 ACME 新闻图片社拍摄的艾达·怀曼在暗房工作的照片：记录来源维基共享资源，公有领域。画面呈现怀曼在暗房里操作——她后来成为《时尚》（Vogue）的传奇摄影师，早年从世界博览会买来第一台相机，从助理做到摄影团队的一员；暗房是那个年代照片的出生地：每一张报纸与杂志照片都经显影、停显、定影、水洗的流程，温度与时间决定影调。暗房是摄影的另一半：显影、停显、定影、水洗，每一步的温度与时间决定影调；从报纸照片到个人暗房，暗房既是技术也是仪式——照片在药水里慢慢浮现的过程，是数字时代稀缺的「等待」。
 
 这张照片先看暗房的设备：放大机、显影盘与安全灯——暗房的标准配置；再看怀曼的手与药水盘——照片在她手里慢慢浮现的瞬间。
+
+## English
+
+Ida Wyman in the ACME Darkroom (1943 ACME press photo).jpg (ACME Newspictures, c. 1943) is a photography work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the North America sequence, Ida Wyman in the ACME Darkroom (1943 ACME press photo).jpg (ACME Newspictures, 1943) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

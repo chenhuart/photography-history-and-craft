@@ -4,8 +4,7 @@ collection: photos
 content_type: photograph
 type_evidence: 开放馆藏采集，来源页明确标注许可
 review_status: clean
-title: Design for beatitude window in presentation portfolio for Arlington Street Church, Boston, Massachusetts
-  MET 17l.jpg
+title: Design for beatitude window in presentation portfolio for Arlington Street Church, Boston, Massachusetts MET 17l.jpg
 title_zh: 赠阅组合里的设计稿
 year: 1905
 date_label: circa 1905 date QS:P571,+1905-00-00T00:00:00Z/9,P1480,Q57279
@@ -41,8 +40,8 @@ license_snapshot:
   date_original: circa 1905 date QS:P571,+1905-00-00T00:00:00Z/9,P1480,Q57279
   source_ref: File:Design for beatitude window in presentation portfolio for Arlington Street Church, Boston, Massachusetts
     MET 17l.jpg
-  file_or_record: File:Design for beatitude window in presentation portfolio for Arlington Street Church, Boston,
-    Massachusetts MET 17l.jpg
+  file_or_record: File:Design for beatitude window in presentation portfolio for Arlington Street Church, Boston, Massachusetts
+    MET 17l.jpg
 evidence:
   claim: 1905 赠阅组合里的设计稿
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
@@ -63,14 +62,23 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/b/b1/Design_for_beatitude_window_in_presentation_portfolio_for_Arlington_Street_Church%2C_Boston%2C_Massachusetts_MET_17l.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/b/b1/Design_for_beatitude_window_in_presentation_portfolio_for_Arlington_Street_Church%2C_Boston%2C_Massachusetts_MET_17l.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: '一张约 1905 年的赠阅组合设计稿照片：为波士顿阿灵顿街教堂（Arlington Street Church）设计的「真福品」彩窗图稿，收录于设计组合册中，出自蒂芙尼工作室（Louis Comfort Tiffany
-  / Frederick Wilson），藏于大都会艺术博物馆（编号 17l），CC0。画面呈现彩窗的设计图样——蒂芙尼工作室在世纪末为教堂设计大量彩窗，「赠阅组合册」是工作室把作品编册送客户与同行的做法：作品集的祖形，今天的设计提案册正是它的后代；一册在手，工作室的风格与产能一目了然。把作品编成册子送人，既是宣传也是存档：每一格图稿都是教堂窗的最终蓝本，从纸面玻璃的拼排到实际安装，中间隔着无数次修改。
+note: '一张约 1905 年的赠阅组合设计稿照片：为波士顿阿灵顿街教堂（Arlington Street Church）设计的「真福品」彩窗图稿，收录于设计组合册中，出自蒂芙尼工作室（Louis Comfort Tiffany / Frederick
+  Wilson），藏于大都会艺术博物馆（编号 17l），CC0。画面呈现彩窗的设计图样——蒂芙尼工作室在世纪末为教堂设计大量彩窗，「赠阅组合册」是工作室把作品编册送客户与同行的做法：作品集的祖形，今天的设计提案册正是它的后代；一册在手，工作室的风格与产能一目了然。把作品编成册子送人，既是宣传也是存档：每一格图稿都是教堂窗的最终蓝本，从纸面玻璃的拼排到实际安装，中间隔着无数次修改。
 
 
   这张设计稿先看色块排布：图稿如何用色纸拼出最终彩窗的构图；再看签名与注记——设计稿上的每一行字都是制作指令。赠阅组合册的收信人会收到全套图稿的副本，工作室的名字与风格随册子传遍同行与客户圈。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 03de961dbf437c845a00800cc7e203186fbb22b6c6d6118e2707a2d84b2d9e51
+description_zh: 本页是一件收录于北美图像序列的彩色照片文献《赠阅组合里的设计稿》，作者或署名为Frederick Wilson / Tiffany Studios / Lou，年代著录为circa 1905 date QS:P571,+1905-00-00T00:0。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1905 by Frederick Wilson / Tiffany Studios / Louis Comfort, Design for beatitude window in
+  presentation portfolio for Arlington Street Church, Boston, belongs to the visual tradition of North America and is rendered
+  in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition,
+  light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为北美序列补充一件彩色照片样本，年代著录为circa 1905 date QS:P571,+1905-00-00T00:0，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Design for beatitude window in presentation portfolio for Arlington Street Churc
+  (Frederick Wilson / Tiffany Studios / Lou, 1905) serves as a photographic print example of selected themes imagery and a
+  point of comparison with related works from the same region and across regions.
 ---
 
 ![赠阅组合里的设计稿](https://upload.wikimedia.org/wikipedia/commons/b/b1/Design_for_beatitude_window_in_presentation_portfolio_for_Arlington_Street_Church%2C_Boston%2C_Massachusetts_MET_17l.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
@@ -78,3 +86,9 @@ image_sha256: 03de961dbf437c845a00800cc7e203186fbb22b6c6d6118e2707a2d84b2d9e51
 一张约 1905 年的赠阅组合设计稿照片：为波士顿阿灵顿街教堂（Arlington Street Church）设计的「真福品」彩窗图稿，收录于设计组合册中，出自蒂芙尼工作室（Louis Comfort Tiffany / Frederick Wilson），藏于大都会艺术博物馆（编号 17l），CC0。画面呈现彩窗的设计图样——蒂芙尼工作室在世纪末为教堂设计大量彩窗，「赠阅组合册」是工作室把作品编册送客户与同行的做法：作品集的祖形，今天的设计提案册正是它的后代；一册在手，工作室的风格与产能一目了然。把作品编成册子送人，既是宣传也是存档：每一格图稿都是教堂窗的最终蓝本，从纸面玻璃的拼排到实际安装，中间隔着无数次修改。
 
 这张设计稿先看色块排布：图稿如何用色纸拼出最终彩窗的构图；再看签名与注记——设计稿上的每一行字都是制作指令。赠阅组合册的收信人会收到全套图稿的副本，工作室的名字与风格随册子传遍同行与客户圈。
+
+## English
+
+Created around 1905 by Frederick Wilson / Tiffany Studios / Louis Comfort, Design for beatitude window in presentation portfolio for Arlington Street Church, Boston, belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the North America sequence, Design for beatitude window in presentation portfolio for Arlington Street Churc (Frederick Wilson / Tiffany Studios / Lou, 1905) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -71,6 +71,13 @@ note: '一张 2017 年 7 月 11 日拍摄的素描本照片：大都会艺术博
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 3e46d887ed26681dd2b17fc0c88a8b2542cb44aae48ce602d9caa8202bef543a
+description_zh: 本页是一件收录于欧洲图像序列的摄影文献《素描与笔记本》，作者或署名为Félicien Rops，年代著录为2017-07-11 17:34:29。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2017 by Félicien Rops, Notebook with sketches and notes MET DP802756.jpg belongs to the visual
+  tradition of Europe and is rendered in photography. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件摄影样本，年代著录为2017-07-11 17:34:29，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Notebook with sketches and notes MET DP802756.jpg (Félicien Rops, 2017) serves as a photography
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -85,3 +92,9 @@ image_sha256: 3e46d887ed26681dd2b17fc0c88a8b2542cb44aae48ce602d9caa8202bef543a
 看这本笔记先找涂改与批注的叠层：哪一页画了又改、哪一行写了又划——复盘的价值就在这些不修边幅的痕迹里。
 
 页面上的涂改与批注层层叠叠，草图与文字并存——素描本作为工作过程物证的形态被完整记录，不修边幅正是它的价值。
+
+## English
+
+Created around 2017 by Félicien Rops, Notebook with sketches and notes MET DP802756.jpg belongs to the visual tradition of Europe and is rendered in photography. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, Notebook with sketches and notes MET DP802756.jpg (Félicien Rops, 2017) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -39,12 +39,11 @@ license_snapshot:
   fetched_at: '2026-11-09T11:38:22'
   raw_license: Public domain
   credit: Uncredited photographer.
-  description: Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 07 | A photograph showcasing the society
-    of the French protectorate of Tonkin during the 1900's. | Những bức ảnh độc về Hà Nội năm 1900. - Quán bar của
-    người Pháp, Nhà máy rượu đầu tiên của Hà Nội, chân dung một ông quan... là những hình ảnh đặc sắc về Hà Nội
-    trong ấn phẩm "Bắc Kỳ năm 1900" xuất bản ở Pháp hơn một thế kỷ trước. , www.pinterest.com ( Ecosia search /
-    Source image ). Le Tonkin vers 1900. - tháng 11 17, 2013 , Kiến Trúc Việt-Vietnam Architecture ( Ecosia search
-    / Source image ). | 1900s date QS:P,+1900-00-00T00:00:00Z/8
+  description: Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 07 | A photograph showcasing the society of the French
+    protectorate of Tonkin during the 1900's. | Những bức ảnh độc về Hà Nội năm 1900. - Quán bar của người Pháp, Nhà máy rượu
+    đầu tiên của Hà Nội, chân dung một ông quan... là những hình ảnh đặc sắc về Hà Nội trong ấn phẩm "Bắc Kỳ năm 1900" xuất
+    bản ở Pháp hơn một thế kỷ trước. , www.pinterest.com ( Ecosia search / Source image ). Le Tonkin vers 1900. - tháng 11
+    17, 2013 , Kiến Trúc Việt-Vietnam Architecture ( Ecosia search / Source image ). | 1900s date QS:P,+1900-00-00T00:00:00Z/8
   date_original: '1900'
   source_ref: File:Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 07.jpg
   file_or_record: File:Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 07.jpg
@@ -82,6 +81,15 @@ note: '一张约 1900 年的纪实照片：法属保护领东京（Tonkin，即�
   Kỳ năm 1900》是法国人拍摄的北圻影集，20 世纪末被越南学者重新发掘整理。这批照片的价值在于它同时记录了殖民统治的表象与本地城市生活的实感。河内的酿酒厂影像在殖民城市史里很典型：欧洲移民的消费品需求催生了本地工业，照片记录的是这种需求的物质痕迹。酒吧与酒厂的同批出现，说明这是一组关于殖民生活方式的记录。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 07》，作者或署名为Uncredited，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 07 (Uncredited, c. 1900) is a photographic print
+  work from Southeast Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为东南亚序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Southeast Asia sequence, Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 07 (Uncredited, 1900)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Le Tonkin vers 1900 - Kiến Trúc Việt-V](https://photo20c.chenhua.net/photos/1900s/auto-b53f5eb6-2ed4e0c2.jpg)
@@ -89,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张约 1900 年的纪实照片：法属保护领东京（Tonkin，即越南北部）的社会场景。记录署名作者不详，经维基共享资源开放，公有领域；出自出版物《Bắc Kỳ năm 1900》（《1900 年的北圻》），一个多世纪前在法国出版。
 
 源站著录交代了背景：这批照片记录了法国保护领时期东京的社会——法国人的酒吧、河内第一家酿酒厂、一位官员的肖像等。河内在 1900 年是法属印度支那行政中心，欧式建筑与本土城市生活并存。看这张照片先找建筑形制与人物服饰的混合——殖民城市的视觉证据；再想这批照片的出版语境，那是法国人对殖民地的自我记录。《Bắc Kỳ năm 1900》是法国人拍摄的北圻影集，20 世纪末被越南学者重新发掘整理。这批照片的价值在于它同时记录了殖民统治的表象与本地城市生活的实感。河内的酿酒厂影像在殖民城市史里很典型：欧洲移民的消费品需求催生了本地工业，照片记录的是这种需求的物质痕迹。酒吧与酒厂的同批出现，说明这是一组关于殖民生活方式的记录。
+
+## English
+
+Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 07 (Uncredited, c. 1900) is a photographic print work from Southeast Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Southeast Asia sequence, Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 07 (Uncredited, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

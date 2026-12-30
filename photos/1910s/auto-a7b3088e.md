@@ -37,9 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T12:20:34'
   raw_license: Public domain
   credit: original photographer is unknown, scanned and uploaded by Tam0031
-  description: Koube Electric Railway 1910 | The opening day of the first line of Kobe Electric Railway on April
-    5, 1910. Later the railway was acquired by Kobe city and became Kobe city transportation bureau. | Scanned from
-    page 11 of "ひょうご懐かしの鉄道" | 1910-04-05
+  description: Koube Electric Railway 1910 | The opening day of the first line of Kobe Electric Railway on April 5, 1910.
+    Later the railway was acquired by Kobe city and became Kobe city transportation bureau. | Scanned from page 11 of "ひょうご懐かしの鉄道"
+    | 1910-04-05
   date_original: '1910'
   source_ref: File:Koube Electric Railway 1910.jpg
   file_or_record: File:Koube Electric Railway 1910.jpg
@@ -70,8 +70,7 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 38f66672be7927c7d1a31dce3248192fbb835f14b0e3fddeb3d7e197149b2770
 image_processing: long-edge-1600-q82
-note: '一张 1910 年 4 月 5 日的纪实照片：日本神户电铁第一条线路开通日的场景。记录未署作者，经维基共享资源开放，公有领域；源站著录：该线路后来由神户市接手，成为神营交通局；影像扫描自《ひょうご懐かしの鉄道》第
-  11 页。
+note: '一张 1910 年 4 月 5 日的纪实照片：日本神户电铁第一条线路开通日的场景。记录未署作者，经维基共享资源开放，公有领域；源站著录：该线路后来由神户市接手，成为神营交通局；影像扫描自《ひょうご懐かしの鉄道》第 11 页。
 
 
   1910 年代日本各地私铁与地方铁路密集通车，神户电铁的开通是关西都市圈轨道交通化的一个节点。开通日的摄影记录了新线路的仪式性时刻：列车、站台与观礼人群——这类照片既是地方交通史的档案，也是『近代化』叙事的图像证据。
@@ -80,6 +79,13 @@ note: '一张 1910 年 4 月 5 日的纪实照片：日本神户电铁第一条�
   来源为维基共享资源，公有领域。看这张照片先找列车与站台的形制：20 世纪初的电气铁道车辆仍带着蒸汽时代的轮廓，但供电弓与轨道已宣告了新的动力时代——一张开通照，拍下的正是两种交通世代的交界。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Koube Electric Railway 1910》，作者或署名为作者不详（源站未著录），年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Koube Electric Railway 1910 (the attributed maker, c. 1910) is a photographic print work from East Asia, placed
+  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
+  and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为东亚序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the East Asia sequence, Koube Electric Railway 1910 (the attributed maker, 1910) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Koube Electric Railway 1910](https://photo20c.chenhua.net/photos/1910s/auto-a7b3088e-38f66672.jpg)
@@ -89,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1910 年代日本各地私铁与地方铁路密集通车，神户电铁的开通是关西都市圈轨道交通化的一个节点。开通日的摄影记录了新线路的仪式性时刻：列车、站台与观礼人群——这类照片既是地方交通史的档案，也是『近代化』叙事的图像证据。
 
 来源为维基共享资源，公有领域。看这张照片先找列车与站台的形制：20 世纪初的电气铁道车辆仍带着蒸汽时代的轮廓，但供电弓与轨道已宣告了新的动力时代——一张开通照，拍下的正是两种交通世代的交界。
+
+## English
+
+Koube Electric Railway 1910 (the attributed maker, c. 1910) is a photographic print work from East Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the East Asia sequence, Koube Electric Railway 1910 (the attributed maker, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -39,9 +39,9 @@ license_snapshot:
   fetched_at: '2026-11-09T11:34:24'
   raw_license: Public domain
   credit: Charlemont and Co.
-  description: John Sulman on a horse in military uniform | John Sulman on a horse in military uniform, ca.1900,
-    photographer unknown, from vintage print, State Library of New South Wales PXD 963 | State Library of New South
-    Wales PXD 963 | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
+  description: John Sulman on a horse in military uniform | John Sulman on a horse in military uniform, ca.1900, photographer
+    unknown, from vintage print, State Library of New South Wales PXD 963 | State Library of New South Wales PXD 963 | circa
+    1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1900'
   source_ref: File:John Sulman on a horse in military uniform.jpg
   file_or_record: File:John Sulman on a horse in military uniform.jpg
@@ -72,17 +72,25 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: dd267d9e09d2785c83fbb9eccd896c69266307dd576227ff6ec0d6ce48b04469
 image_processing: long-edge-1600-q82
-note: '一张约 1900 年的纪实照片：约翰·萨尔蒙（John Sulman）身着军装骑在马上。记录出自 Charlemont and Co 照相馆，属 vintage print，藏于新南威尔士州立图书馆（State
-  Library of New South Wales），编号 PXD 963，经维基共享资源开放，公有领域。
+note: '一张约 1900 年的纪实照片：约翰·萨尔蒙（John Sulman）身着军装骑在马上。记录出自 Charlemont and Co 照相馆，属 vintage print，藏于新南威尔士州立图书馆（State Library of
+  New South Wales），编号 PXD 963，经维基共享资源开放，公有领域。
 
 
-  源站著录给出两处信息：骑马者署名约翰·萨尔蒙；影像为 vintage print（后期翻印照片），原始底片的拍摄者不详。骑马肖像在世纪之交是身份影像的经典格式——马匹、军装与姿态共同宣告某种地位或荣誉。Charlemont
-  and Co 是悉尼的商业照相馆，其档案留存大量澳洲政要与名人影像。萨尔蒙的身份在画面里没有更多说明，影像的功能是纪念性的：为一次(public)场合或一种社会角色留下标准像。
+  源站著录给出两处信息：骑马者署名约翰·萨尔蒙；影像为 vintage print（后期翻印照片），原始底片的拍摄者不详。骑马肖像在世纪之交是身份影像的经典格式——马匹、军装与姿态共同宣告某种地位或荣誉。Charlemont and Co 是悉尼的商业照相馆，其档案留存大量澳洲政要与名人影像。萨尔蒙的身份在画面里没有更多说明，影像的功能是纪念性的：为一次(public)场合或一种社会角色留下标准像。
 
 
   看这张照片先读军装的细节：帽徽、肩章与佩剑——制服的等级语言；再看马的姿态与人的坐姿：骑术与镜头的配合，一张肖像的「体面」如何摆出来。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《John Sulman on a horse in military uniform》，作者或署名为Charlemont and Co，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: John Sulman on a horse in military uniform (Charlemont and Co, c. 1900) is a photographic print work from
+  transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, John Sulman on a horse in military uniform (Charlemont and Co, 1900)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![John Sulman on a horse in military uni](https://photo20c.chenhua.net/photos/1900s/auto-3e0d07d8-dd267d9e.jpg)
@@ -92,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录给出两处信息：骑马者署名约翰·萨尔蒙；影像为 vintage print（后期翻印照片），原始底片的拍摄者不详。骑马肖像在世纪之交是身份影像的经典格式——马匹、军装与姿态共同宣告某种地位或荣誉。Charlemont and Co 是悉尼的商业照相馆，其档案留存大量澳洲政要与名人影像。萨尔蒙的身份在画面里没有更多说明，影像的功能是纪念性的：为一次(public)场合或一种社会角色留下标准像。
 
 看这张照片先读军装的细节：帽徽、肩章与佩剑——制服的等级语言；再看马的姿态与人的坐姿：骑术与镜头的配合，一张肖像的「体面」如何摆出来。
+
+## English
+
+John Sulman on a horse in military uniform (Charlemont and Co, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, John Sulman on a horse in military uniform (Charlemont and Co, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

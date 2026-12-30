@@ -39,8 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T12:10:30'
   raw_license: Public domain
   credit: McLeod
-  description: Bad-Kreuznach-Stadthaus-Postamt-postcard-1900 | Bad Kreuznach town administration building and main
-    post. Picture postcard, 1900. | Wolfgang Mohr Postcard Collection | 1900
+  description: Bad-Kreuznach-Stadthaus-Postamt-postcard-1900 | Bad Kreuznach town administration building and main post. Picture
+    postcard, 1900. | Wolfgang Mohr Postcard Collection | 1900
   date_original: '1900'
   source_ref: File:Bad-Kreuznach-Stadthaus-Postamt-postcard-1900.jpg
   file_or_record: File:Bad-Kreuznach-Stadthaus-Postamt-postcard-1900.jpg
@@ -84,6 +84,14 @@ note: '一张 1900 年的明信片：德国巴特克罗伊茨纳赫（Bad Kreuzn
   看这张明信片先看票面与画面：建筑占了多大版面、手写区域留了多少——一张卡的排版就是它的用途说明；再对照市政厅与邮政局的位置关系：行政与通信在小镇生活中的分量。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的明信片文献《Bad-Kreuznach-Stadthaus-Postamt-postcard-1900》，作者或署名为McLeod，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1900 and attributed to McLeod, Bad-Kreuznach-Stadthaus-Postamt-postcard-1900 uses photographic
+  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件明信片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Bad-Kreuznach-Stadthaus-Postamt-postcard-1900 (McLeod, 1900) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Bad-Kreuznach-Stadthaus-Postamt-postca](https://photo20c.chenhua.net/photos/1900s/auto-d3214e8d-c8354850.jpg)
@@ -95,3 +103,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 明信片在 1900 年前后进入全盛期，欧洲小镇与风景的影像被批量印制发行；这张卡经 Wolfgang Mohr 明信片合集留存，公有领域开放。
 
 看这张明信片先看票面与画面：建筑占了多大版面、手写区域留了多少——一张卡的排版就是它的用途说明；再对照市政厅与邮政局的位置关系：行政与通信在小镇生活中的分量。
+
+## English
+
+Dated around 1900 and attributed to McLeod, Bad-Kreuznach-Stadthaus-Postamt-postcard-1900 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Bad-Kreuznach-Stadthaus-Postamt-postcard-1900 (McLeod, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

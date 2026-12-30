@@ -37,8 +37,7 @@ license_snapshot:
   fetched_at: '2026-11-09T12:11:08'
   raw_license: Public domain
   credit: PSB
-  description: Berlin, — Schloß | Berliner Schloss (alter Königliches Schloss) u. Spree | Collection personnelle
-    | Cica 1925
+  description: Berlin, — Schloß | Berliner Schloss (alter Königliches Schloss) u. Spree | Collection personnelle | Cica 1925
   date_original: '1925'
   source_ref: File:Berlin, — Schloß.jpg
   file_or_record: File:Berlin, — Schloß.jpg
@@ -81,6 +80,13 @@ note: '一张约 1925 年的柏林城市照片：柏林城市宫（Berliner Schl
   看这张照片先看河岸与宫殿的比例关系——拆掉之前再看，柏林的天际线缺了最重的一笔；城市照片的残酷，在于它总在为消失作证。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Berlin, — Schloß》，作者或署名为PSB，年代著录为1925。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Berlin, — Schloß (PSB, c. 1925) is a photographic print work from Europe, placed within regional visual tradition
+  and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials,
+  then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1925，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Berlin, — Schloß (PSB, 1925) serves as a photographic print example of selected themes
+  imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Berlin, — Schloß](https://photo20c.chenhua.net/photos/1920s/auto-da7bee83-cb92650f.jpg)
@@ -92,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 二十年代中期的柏林是魏玛共和国的首都，城市宫与施普雷河的组合是城市名片式景观；这座宫殿于 1950 年被东德拆除，故此照更具档案价值——它记录的建筑已不在，照片成为城市记忆的底片，观看即凭吊。
 
 看这张照片先看河岸与宫殿的比例关系——拆掉之前再看，柏林的天际线缺了最重的一笔；城市照片的残酷，在于它总在为消失作证。
+
+## English
+
+Berlin, — Schloß (PSB, c. 1925) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, Berlin, — Schloß (PSB, 1925) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

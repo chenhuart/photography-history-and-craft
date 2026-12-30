@@ -74,6 +74,13 @@ note: '一张 1855 年的盐纸照片：题名「大仲马（1802–1870）」�
   看这张照片先找面部与姿态的「表演性」：给小说家拍照，本质上是一次文学形象的定稿——纳达尔的镜头与大仲马的笔都在经营同一个「作者神话」。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的盐纸文献《Alexandre Dumas père (1802–1870)》，作者或署名为Nadar，年代著录为1855。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Alexandre Dumas père (1802–1870) (Nadar, c. 1855) is a photographic print work from transregional contexts,
+  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
+  picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件盐纸样本，年代著录为1855，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Alexandre Dumas père (1802–1870) (Nadar, 1855) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Alexandre Dumas père (1802–1870)](https://photo19c.chenhua.net/photos/1850s/cle-efdf1086-1b23ba51.jpg)
@@ -83,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 纳达尔的肖像库是第二帝国巴黎文化史的核心档案：雨果、巴尔扎克、鲍德莱尔、大仲马逐一入镜。给小说家拍照在 1850 年代是文学生产的一环——报刊与插画需要作家的脸，摄影提供了可复制的「文豪像」。大仲马彼时已是欧洲最畅销的法语作家，其形象（卷发、络腮胡）在后世无数插画中被复制，纳达尔这张提供了最接近「本尊」的基准。盐纸工艺影调柔和，适合报刊制版。
 
 看这张照片先找面部与姿态的「表演性」：给小说家拍照，本质上是一次文学形象的定稿——纳达尔的镜头与大仲马的笔都在经营同一个「作者神话」。
+
+## English
+
+Alexandre Dumas père (1802–1870) (Nadar, c. 1855) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Alexandre Dumas père (1802–1870) (Nadar, 1855) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

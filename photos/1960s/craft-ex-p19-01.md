@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-12-11T22:42:16'
   raw_license: Public domain
   credit: eBay
-  description: Vintage press photo of Oscar-winning film actor, Melvyn Douglas . (Won for Hud (1963) & Being There
-    (1979); also nominated for I Never Sang for My Father (1970). He is also known for Ninotchka (1939),
+  description: Vintage press photo of Oscar-winning film actor, Melvyn Douglas . (Won for Hud (1963) & Being There (1979);
+    also nominated for I Never Sang for My Father (1970). He is also known for Ninotchka (1939),
   date_original: c.1940s
   source_ref: File:Melvyn Douglas vintage 1940s studio portrait.jpg
   file_or_record: File:Melvyn Douglas vintage 1940s studio portrait.jpg
@@ -69,6 +69,14 @@ note: '一张 1940 年代演员梅尔文·道格拉斯的影棚肖像照片：�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: ee84db4dad6a10344175d3c5328316b6aef3d3e565a761323701de9a5d987b75
+description_zh: 本页是一件收录于北美图像序列的摄影文献《四十年代的影棚肖像》，作者或署名为Columbia Pictures Corp.，年代著录为c.1940s。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1963 and attributed to Columbia Pictures Corp., Melvyn Douglas vintage 1940s studio portrait.jpg
+  uses photography to address selected themes imagery in the visual culture of North America. Read it as part of regional
+  visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为c.1940s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Melvyn Douglas vintage 1940s studio portrait.jpg (Columbia Pictures Corp., 1963)
+  serves as a photography example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 
@@ -77,3 +85,9 @@ image_sha256: ee84db4dad6a10344175d3c5328316b6aef3d3e565a761323701de9a5d987b75
 一张 1940 年代演员梅尔文·道格拉斯的影棚肖像照片：记录署名哥伦比亚影片公司（Columbia Pictures Corp.），藏于维基共享资源（记录年份标注约 1963），来源维基共享资源，公有领域。画面呈现影棚布光下的道格拉斯：银盐印相的暖褐基调——那个年代的调色就是药液配方：金调、铬调让照片偏棕，影调既显年代感又利于档案保存；好莱坞的明星照有完整的工业流程：影棚布光、选底、调色、发行，肖像就是明星的「官方脸」。调色对照练习：1940 年代影棚肖像的棕调与中性灰对照，说明调色是情绪选择——同一张底片，棕调显年代、灰调显当代，对照让你看清调色的作用。
 
 这张肖像先看色调：暖褐的浓度——药液配方的指纹；再看布光：好莱坞影棚的伦勃朗式布光如何塑造面孔——那个年代的明星形象工程。
+
+## English
+
+Dated around 1963 and attributed to Columbia Pictures Corp., Melvyn Douglas vintage 1940s studio portrait.jpg uses photography to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the North America sequence, Melvyn Douglas vintage 1940s studio portrait.jpg (Columbia Pictures Corp., 1963) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

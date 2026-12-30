@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 757e2039ef5d8fd0a5f422ab6c5994f93c76aa60c3e44a7968d26bb9f2e560d7
 image_processing: long-edge-1600-q82
-note: '一张 1879 年的纪实照片：「Untitled (Portrait of a Woman)」——一幅未题名的女性肖像。记录署名 Etienne Carjat（法国，1828–1906），来源克利夫兰艺术博物馆，馆藏编号
-  2017.8.2，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
+note: '一张 1879 年的纪实照片：「Untitled (Portrait of a Woman)」——一幅未题名的女性肖像。记录署名 Etienne Carjat（法国，1828–1906），来源克利夫兰艺术博物馆，馆藏编号 2017.8.2，CC0
+  1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
 
 
   Carjat 是巴黎著名的肖像摄影师与漫画家，工作室长期经营名人肖像，客户包括诗人、演员与政要，他的肖像被制成版画在杂志上大量流通，是十九世纪巴黎「媒体图像」的先驱之一。1870 年代末的法国照片多为蛋白印相或蛋白纸基印相：工作室布光、素色背景、胸部以上的半身构图是标准形制——照片的价值不在记录长相，而在经营一种「被观看的姿态」。
@@ -74,6 +74,13 @@ note: '一张 1879 年的纪实照片：「Untitled (Portrait of a Woman)」—�
   看这张照片先看光与背景：面部哪一侧受光、背景如何把人物「切」出来——Carjat 一脉的肖像传统，是把一张脸当舞台来打光；再留意人物的手或饰物，那往往是摄影师留给性格的线索。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Untitled (Portrait of a Woman)》，作者或署名为Etienne Carjat，年代著录为1879。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1879 by Etienne Carjat, Untitled (Portrait of a Woman) belongs to the visual tradition of
+  transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1879，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Untitled (Portrait of a Woman) (Etienne Carjat, 1879) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Untitled (Portrait of a Woman)](https://photo19c.chenhua.net/photos/1870s/cle-12b15de1-757e2039.jpg)
@@ -83,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Carjat 是巴黎著名的肖像摄影师与漫画家，工作室长期经营名人肖像，客户包括诗人、演员与政要，他的肖像被制成版画在杂志上大量流通，是十九世纪巴黎「媒体图像」的先驱之一。1870 年代末的法国照片多为蛋白印相或蛋白纸基印相：工作室布光、素色背景、胸部以上的半身构图是标准形制——照片的价值不在记录长相，而在经营一种「被观看的姿态」。
 
 看这张照片先看光与背景：面部哪一侧受光、背景如何把人物「切」出来——Carjat 一脉的肖像传统，是把一张脸当舞台来打光；再留意人物的手或饰物，那往往是摄影师留给性格的线索。
+
+## English
+
+Created around 1879 by Etienne Carjat, Untitled (Portrait of a Woman) belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Untitled (Portrait of a Woman) (Etienne Carjat, 1879) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

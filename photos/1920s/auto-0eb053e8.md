@@ -37,12 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-09T11:31:28'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Photograph of the Lachiber Tree Golden Temple, circa 1920-30's | Photograph of the Lachiber Tree
-    [Lachhi Ber], Golden Temple, circa 1920-30's. Likely taken by a British traveler. "Rare pics of Parikarma of
-    Golden Temple -Sri Darbar Sahib, Amritsar. In picture we can see Sikh Sangat in parikarma and some bungas besides
-    it. A sikh tying his turban without any help of mirror. Everyone is wearing their traditional dresses and turbans.
-    The most attractive part is Lachiber Sahib which is present in parikarma since Guru Arjan Dev ji, The 5th Sikh
-    Guru Used to sit here under this tree and supervise th
+  description: Photograph of the Lachiber Tree Golden Temple, circa 1920-30's | Photograph of the Lachiber Tree [Lachhi Ber],
+    Golden Temple, circa 1920-30's. Likely taken by a British traveler. "Rare pics of Parikarma of Golden Temple -Sri Darbar
+    Sahib, Amritsar. In picture we can see Sikh Sangat in parikarma and some bungas besides it. A sikh tying his turban without
+    any help of mirror. Everyone is wearing their traditional dresses and turbans. The most attractive part is Lachiber Sahib
+    which is present in parikarma since Guru Arjan Dev ji, The 5th Sikh Guru Used to sit here under this tree and supervise
+    th
   date_original: '1920'
   source_ref: File:Photograph of the Lachiber Tree Golden Temple, circa 1920-30's.jpg
   file_or_record: File:Photograph of the Lachiber Tree Golden Temple, circa 1920-30's.jpg
@@ -83,6 +83,14 @@ note: '一张约 1920 至 30 年代的照片：阿姆利则金庙的 Lachhibar�
   来源为维基共享资源，公有领域。看这张照片先注意绕行的人群与树的并置：宗教实践发生在日常空间里，照片没有把金庙隔离成『景点』，而是拍下了它与社区生活的连续关系——这是它区别于宣传照的地方；注意系头巾的姿态，那是日常宗教生活的细节。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Photograph of the Lachiber Tree Golden》，作者或署名为作者不详（源站未著录），年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Photograph of the Lachiber Tree Golden (the attributed maker, c. 1920) is a photographic print work from transregional
+  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Photograph of the Lachiber Tree Golden (the attributed maker, 1920) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Photograph of the Lachiber Tree Golden](https://photo20c.chenhua.net/photos/1920s/auto-0eb053e8-2caf7e51.jpg)
@@ -92,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 金庙（哈曼迪尔·萨希卜）是锡克教最圣地，位于印度阿姆利则；信众绕寺行走（parikarma）是日常宗教实践，Bunga 则是锡克教学校或社区建筑。这张照片记录了 20 世纪初金庙周边的宗教生活场景，由外国旅行者的视角留存——旅行者的镜头既记录信仰，也记录观看。
 
 来源为维基共享资源，公有领域。看这张照片先注意绕行的人群与树的并置：宗教实践发生在日常空间里，照片没有把金庙隔离成『景点』，而是拍下了它与社区生活的连续关系——这是它区别于宣传照的地方；注意系头巾的姿态，那是日常宗教生活的细节。
+
+## English
+
+Photograph of the Lachiber Tree Golden (the attributed maker, c. 1920) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Photograph of the Lachiber Tree Golden (the attributed maker, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

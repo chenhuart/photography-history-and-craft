@@ -39,8 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T12:04:11'
   raw_license: Public domain
   credit: Lewis Hine
-  description: Boy at warping machine in Newton Cotton Mill. Been there 2 years. Newton, N.C. | U.S. National Archives
-    and Records Administration | 21 December 1908 date QS:P571,+1908-12-21T00:00:00Z/11
+  description: Boy at warping machine in Newton Cotton Mill. Been there 2 years. Newton, N.C. | U.S. National Archives and
+    Records Administration | 21 December 1908 date QS:P571,+1908-12-21T00:00:00Z/11
   date_original: '1908'
   source_ref: File:Boy at warping machine in Newton Cotton Mill. Been there 2 years. Newton, N.C. - NARA - 523143.jpg
   file_or_record: File:Boy at warping machine in Newton Cotton Mill. Been there 2 years. Newton, N.C. - NARA - 523143.jpg
@@ -84,6 +84,16 @@ note: '一张 1908 年 12 月 21 日的纪实照片：北卡罗来纳州牛顿�
   看这张照片先数纱线：整经机上的经线排列就是劳动的对象；再看男孩的姿态——两年的经验刻在身体的习惯里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Boy at warping machine in Newton Cotton Mill. Been there 2 years. Newton, N.C. -》，作者或署名为Lewis
+  Hine，年代著录为1908。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Boy at warping machine in Newton Cotton Mill. Been there 2 years. Newton, N.C. - NARA - 52 by Lewis Hine
+  (c. 1908) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens
+  a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source
+  record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1908，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Boy at warping machine in Newton Cotton Mill. Been there 2 years. Newton,
+  N.C. - (Lewis Hine, 1908) serves as a photographic print example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 ![Boy at warping machine in Newton Cotto](https://photo20c.chenhua.net/photos/1900s/auto-e9e6f688-d5269f9a.jpg)
@@ -95,3 +105,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1908 年正值进步时代童工议题升温；这张照片公有领域开放，标题里那句「两年」比任何控诉都准确。
 
 看这张照片先数纱线：整经机上的经线排列就是劳动的对象；再看男孩的姿态——两年的经验刻在身体的习惯里。
+
+## English
+
+Boy at warping machine in Newton Cotton Mill. Been there 2 years. Newton, N.C. - NARA - 52 by Lewis Hine (c. 1908) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Boy at warping machine in Newton Cotton Mill. Been there 2 years. Newton, N.C. - (Lewis Hine, 1908) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

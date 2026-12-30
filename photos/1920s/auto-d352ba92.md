@@ -37,9 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T11:41:34'
   raw_license: Public domain
   credit: Unknown photographer
-  description: 'Sikh children in Nairobi, Kenya, 1929 | Sikh children in Nairobi, Kenya, Africa, 1929 | Work titled
-    ''On to Global Sikhism: The Early Phase (1900-1950)'' by Gurinder Singh Mann & Amarjit Singh Chandan, available
-    at: [1] | 1929'
+  description: 'Sikh children in Nairobi, Kenya, 1929 | Sikh children in Nairobi, Kenya, Africa, 1929 | Work titled ''On to
+    Global Sikhism: The Early Phase (1900-1950)'' by Gurinder Singh Mann & Amarjit Singh Chandan, available at: [1] | 1929'
   date_original: '1929'
   source_ref: File:Sikh children in Nairobi, Kenya, 1929.jpg
   file_or_record: File:Sikh children in Nairobi, Kenya, 1929.jpg
@@ -83,6 +82,14 @@ note: '一张 1929 年的纪实照片：肯尼亚内罗毕的锡克教儿童。�
   看这张照片先看儿童的服饰细节——头巾与衣料如何在东非气候里保留原乡形制，那是移民身份最可见的部分；研究著作的引用，让无名照片有了学术生命。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于撒哈拉以南非洲图像序列的纪实照片文献《Sikh children in Nairobi, Kenya, 1929》，作者或署名为作者不详（源站未著录），年代著录为1929。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Sikh children in Nairobi, Kenya, 1929 (the attributed maker, c. 1929) is a photographic print work from Sub-Saharan
+  Africa, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为撒哈拉以南非洲序列补充一件纪实照片样本，年代著录为1929，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Sub-Saharan Africa sequence, Sikh children in Nairobi, Kenya, 1929 (the attributed maker, 1929) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Sikh children in Nairobi, Kenya, 1929](https://photo20c.chenhua.net/photos/1920s/auto-d352ba92-23bf12f7.jpg)
@@ -94,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 世纪二十年代末，旁遮普移民已在东非铁路沿线与城镇立足，内罗毕的锡克社群逐步建起庙宇与市集；这类照片是南亚离散史（diaspora）影像档案的组成部分，记录移民社群在非洲的早期存在——照片里的孩子，是社群的第二代。
 
 看这张照片先看儿童的服饰细节——头巾与衣料如何在东非气候里保留原乡形制，那是移民身份最可见的部分；研究著作的引用，让无名照片有了学术生命。
+
+## English
+
+Sikh children in Nairobi, Kenya, 1929 (the attributed maker, c. 1929) is a photographic print work from Sub-Saharan Africa, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Sub-Saharan Africa sequence, Sikh children in Nairobi, Kenya, 1929 (the attributed maker, 1929) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

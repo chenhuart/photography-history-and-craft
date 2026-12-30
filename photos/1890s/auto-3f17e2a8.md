@@ -39,12 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-09T10:06:38'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: 'DeLongpre residence on Hollywood Boulevard, ca.1890-1900 (CHS-2742) | DeLongpre residence on Hollywood
-    Boulevard, ca.1890-1900 Photograph of Marguerites which border a pathway at the Paul de Longpré residence and
-    garden — at Hollywood Boulevard and Cahuenga Avenue , in Hollywood., ca.1890-1900. Looking west from Cahuenga
-    Avenue on Hollywood Boulevard. Trees grow along a tall wall at left. Part of a large house is visible at right.
-    Note attached to photoprint reads: "House in corner is home to Daieda Wilcox Beveridge -- founder of HWD". Call
-    number : CHS-2742 Legacy record ID : chs-m3384; USC-1'
+  description: 'DeLongpre residence on Hollywood Boulevard, ca.1890-1900 (CHS-2742) | DeLongpre residence on Hollywood Boulevard,
+    ca.1890-1900 Photograph of Marguerites which border a pathway at the Paul de Longpré residence and garden — at Hollywood
+    Boulevard and Cahuenga Avenue , in Hollywood., ca.1890-1900. Looking west from Cahuenga Avenue on Hollywood Boulevard.
+    Trees grow along a tall wall at left. Part of a large house is visible at right. Note attached to photoprint reads: "House
+    in corner is home to Daieda Wilcox Beveridge -- founder of HWD". Call number : CHS-2742 Legacy record ID : chs-m3384;
+    USC-1'
   date_original: '1890'
   source_ref: File:DeLongpre residence on Hollywood Boulevard, ca.1890-1900 (CHS-2742).jpg
   file_or_record: File:DeLongpre residence on Hollywood Boulevard, ca.1890-1900 (CHS-2742).jpg
@@ -75,9 +75,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 41f70ab4b53afa3874ced964d86bd7274c19fd2fac4b0b5072841ab4d5491bbc
 image_processing: long-edge-1600-q82
-note: '一张约 1890 至 1900 年的照片：洛杉矶好莱坞大道（Hollywood Boulevard）上的德隆普雷宅（DeLongpre residence）。记录作者不详（源站未著录），经维基共享资源开放，公有领域；编号
-  CHS-2742，出自加州历史学会（California Historical Society）藏系。源站著录描述：保罗·德·隆普雷（Paul de Longpré）宅邸与花园边缘的小径旁种满雏菊状花卉（marguerites），机位在卡温登大道（Cahuenga
-  Avenue）口向西望，左侧高墙边长着一排树。
+note: '一张约 1890 至 1900 年的照片：洛杉矶好莱坞大道（Hollywood Boulevard）上的德隆普雷宅（DeLongpre residence）。记录作者不详（源站未著录），经维基共享资源开放，公有领域；编号 CHS-2742，出自加州历史学会（California
+  Historical Society）藏系。源站著录描述：保罗·德·隆普雷（Paul de Longpré）宅邸与花园边缘的小径旁种满雏菊状花卉（marguerites），机位在卡温登大道（Cahuenga Avenue）口向西望，左侧高墙边长着一排树。
 
 
   保罗·德·隆普雷是法国出身的花卉画家，1890 年代移居洛杉矶，在好莱坞大道与卡温登大道路口建宅园艺——这里离「好莱坞land」的命名尚早，宅邸与花园已是乡间别墅气象。此帧因此是早期好莱坞的「宅前留影」：一条大道、一座花园、一位画家，预示了二十年后电影工业选中这片山谷的逻辑——阳光、土地与远离尘嚣。
@@ -86,6 +85,15 @@ note: '一张约 1890 至 1900 年的照片：洛杉矶好莱坞大道（Hollywo
   看这张照片先找花卉的排列：小径两侧的花带是园艺的秩序，也是画家审美的延伸；再看高墙与树的剪影——墙内是私宅，墙外是大道，一帧图里藏着城市扩张的方向。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《DeLongpre residence on Hollywood Boulevard, ca.1890-1900 (CHS-2742)》，作者或署名为作者不详（源站未著录），年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'DeLongpre residence on Hollywood Boulevard, ca.1890-1900 (CHS-2742) by the attributed maker (c. 1890) is
+  a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes
+  theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
+  the object.'
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, DeLongpre residence on Hollywood Boulevard, ca.1890-1900 (CHS-2742) (the attributed
+  maker, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 ![DeLongpre residence on Hollywood Boule](https://photo19c.chenhua.net/photos/1890s/auto-3f17e2a8-41f70ab4.jpg)
@@ -95,3 +103,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 保罗·德·隆普雷是法国出身的花卉画家，1890 年代移居洛杉矶，在好莱坞大道与卡温登大道路口建宅园艺——这里离「好莱坞land」的命名尚早，宅邸与花园已是乡间别墅气象。此帧因此是早期好莱坞的「宅前留影」：一条大道、一座花园、一位画家，预示了二十年后电影工业选中这片山谷的逻辑——阳光、土地与远离尘嚣。
 
 看这张照片先找花卉的排列：小径两侧的花带是园艺的秩序，也是画家审美的延伸；再看高墙与树的剪影——墙内是私宅，墙外是大道，一帧图里藏着城市扩张的方向。
+
+## English
+
+DeLongpre residence on Hollywood Boulevard, ca.1890-1900 (CHS-2742) by the attributed maker (c. 1890) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the North America sequence, DeLongpre residence on Hollywood Boulevard, ca.1890-1900 (CHS-2742) (the attributed maker, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

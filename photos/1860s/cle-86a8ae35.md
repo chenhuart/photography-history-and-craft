@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: ed632fb100fb1d1fcdc11aebe7e988a52b366876bd6901d0485c9b4315511c65
 image_processing: long-edge-1600-q82
-note: '一帧摄于 1863 至 1870 年间的阿格拉照片：《阿格拉。泰姬陵与主要城市中心》（Agra. The Taj, the Central of Principal City）。记录署名塞缪尔·伯恩（Samuel
-  Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.38，以 CC0 开放。
+note: '一帧摄于 1863 至 1870 年间的阿格拉照片：《阿格拉。泰姬陵与主要城市中心》（Agra. The Taj, the Central of Principal City）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号
+  2024.5.38，以 CC0 开放。
 
 
   源站未另附画面著录；从题名可知画面把泰姬陵与阿格拉城市并置：陵墓建筑与城市景观同框，提示泰姬陵不只在荒野，而是城市生活的一部分。就年代推断，这张多为蛋白印相。伯恩的阿格拉系列多次从不同方向拍摄泰姬陵，构成一组完整的城市与陵墓档案。
@@ -77,6 +77,13 @@ note: '一帧摄于 1863 至 1870 年间的阿格拉照片：《阿格拉。泰�
   看这张照片先找泰姬陵与城市建筑的边界：白色大理石与红砂岩城市的对比；再看画面中的河流或道路——城市与陵墓的连接方式，就是 1860 年代阿格拉的空间逻辑。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Agra. The Taj, the Central of Principal City》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1863 and attributed to Samuel Bourne, Agra. The Taj, the Central of Principal City uses photographic
+  print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition,
+  comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Agra. The Taj, the Central of Principal City (Samuel Bourne, 1863) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Agra. The Taj, the Central of Principal City](https://photo19c.chenhua.net/photos/1860s/cle-86a8ae35-ed632fb1.jpg)
@@ -88,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代的阿格拉是莫卧儿旧都与殖民城市并存的地方：泰姬陵既是陵墓也是旅游地标，照片记录了它如何被纳入「必看清单」。CC0 意味着这张照片可自由下载与再利用。
 
 看这张照片先找泰姬陵与城市建筑的边界：白色大理石与红砂岩城市的对比；再看画面中的河流或道路——城市与陵墓的连接方式，就是 1860 年代阿格拉的空间逻辑。
+
+## English
+
+Dated around 1863 and attributed to Samuel Bourne, Agra. The Taj, the Central of Principal City uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the South Asia sequence, Agra. The Taj, the Central of Principal City (Samuel Bourne, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

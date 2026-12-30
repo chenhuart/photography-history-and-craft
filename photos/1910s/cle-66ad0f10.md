@@ -73,6 +73,14 @@ note: '一张约 1910 年的照片：带狗的风景（Landscape with Dog）。�
   来源为克利夫兰艺术博物馆开放数据，CC0 1.0，可自由复制与修改。看这张照片先找狗与人的位置关系：狗在画面中的角色——是主角、伴侣还是背景元素，决定了照片的叙事重心；再注意风景的构图与光线，那是拍摄者审美选择的痕迹；无名不等于无意义，这类照片是摄影社会史的底片。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Untitled (Landscape with Dog)》，作者或署名为作者不详（源站未著录），年代著录为c. 1910。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Untitled (Landscape with Dog) (the attributed maker, c. 1910) is a photographic print work from transregional
+  contexts, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Untitled (Landscape with Dog) (the attributed maker, 1910) serves as
+  a photographic print example of landscape imagery and a point of comparison with related works from the same region and
+  across regions.
 ---
 
 ![Untitled (Landscape with Dog)](https://photo20c.chenhua.net/photos/1910s/cle-66ad0f10-786102e4.jpg)
@@ -82,3 +90,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 带狗风景是世纪之交摄影的常见题材：狗作为人类最忠实的同伴，常出现在郊游、庄园与日常场景的照片中；这类图像在当时的相册与印刷品中大量流传，是摄影进入家庭生活的明证。具体拍摄地点与人物身份源站未著录，存待考——无名照片的价值恰在于它保存了某个无名时刻的日常温度。
 
 来源为克利夫兰艺术博物馆开放数据，CC0 1.0，可自由复制与修改。看这张照片先找狗与人的位置关系：狗在画面中的角色——是主角、伴侣还是背景元素，决定了照片的叙事重心；再注意风景的构图与光线，那是拍摄者审美选择的痕迹；无名不等于无意义，这类照片是摄影社会史的底片。
+
+## English
+
+Untitled (Landscape with Dog) (the attributed maker, c. 1910) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Untitled (Landscape with Dog) (the attributed maker, 1910) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

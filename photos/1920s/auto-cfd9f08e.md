@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T12:33:46'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Dobbs Ferry station 1920 postcard | Early divided back postcard of Dobbs Ferry station, postmarked
-    1920 | Scanned postcard from eBay auction | circa 1920 date QS:P,+1920-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Dobbs Ferry station 1920 postcard | Early divided back postcard of Dobbs Ferry station, postmarked 1920 | Scanned
+    postcard from eBay auction | circa 1920 date QS:P,+1920-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1920'
   source_ref: File:Dobbs Ferry station 1920 postcard.jpg
   file_or_record: File:Dobbs Ferry station 1920 postcard.jpg
@@ -69,8 +69,7 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: f4cd4202052b041b185e8d921af463d037c90a94b0bd570135d931e16a33f5d0
 image_processing: long-edge-1600-q82
-note: '一张约 1920 年的明信片：多布斯费里（Dobbs Ferry）火车站，背面邮戳为 1920 年。原件为「前分式背面」（divided back）早期明信片，影像经扫描自 eBay 拍卖而进入流通，记录未署名，约
-  1920 年，经维基共享资源开放，公有领域。
+note: '一张约 1920 年的明信片：多布斯费里（Dobbs Ferry）火车站，背面邮戳为 1920 年。原件为「前分式背面」（divided back）早期明信片，影像经扫描自 eBay 拍卖而进入流通，记录未署名，约 1920 年，经维基共享资源开放，公有领域。
 
 
   画面是车站场景：站房、站台与可能的列车构成主体；明信片版式（图像、题字与留白的排布）与邮戳共同构成完整的日用品档案——它曾被人寄出、阅读、保留，如今又经拍卖与扫描二次流通。
@@ -82,6 +81,14 @@ note: '一张约 1920 年的明信片：多布斯费里（Dobbs Ferry）火车�
   看这张明信片先看版式：图像、题字与留白的排布，是二十年代社交通信的日用品设计；一张小卡片，承载的是地方的自我形象工程。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的明信片文献《Dobbs Ferry station 1920 postcard》，作者或署名为作者不详（源站未著录），年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1920 by the attributed maker, Dobbs Ferry station 1920 postcard belongs to the visual tradition
+  of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件明信片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Dobbs Ferry station 1920 postcard (the attributed maker, 1920) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Dobbs Ferry station 1920 postcard](https://photo20c.chenhua.net/photos/1920s/auto-cfd9f08e-f4cd4202.jpg)
@@ -93,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 「前分式背面」是明信片史的断代标记——1907 年后美国才允许明信片背面分区书写与贴票；哈得孙河畔的多布斯费里是通勤小镇，车站明信片属地方纪念物，流通于亲友之间，是小镇形象的自我包装。
 
 看这张明信片先看版式：图像、题字与留白的排布，是二十年代社交通信的日用品设计；一张小卡片，承载的是地方的自我形象工程。
+
+## English
+
+Created around 1920 by the attributed maker, Dobbs Ferry station 1920 postcard belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Dobbs Ferry station 1920 postcard (the attributed maker, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -39,10 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-08T21:59:43'
   raw_license: Public domain
   credit: NASA Hubble Space Telescope
-  description: Deployment of the Hubble Space Telescope (28248653761) | This photograph shows the Hubble Space Telescope
-    being deployed on April 25, 1990. The photograph was taken by the IMAX Cargo Bay Camera (ICBC) mounted in a
-    container on the port side of the Space Shuttle Discovery on the STS-31 mission. | Deployment of the Hubble
-    Space Telescope , NASA Image and Video Library | 1990-04-25
+  description: Deployment of the Hubble Space Telescope (28248653761) | This photograph shows the Hubble Space Telescope being
+    deployed on April 25, 1990. The photograph was taken by the IMAX Cargo Bay Camera (ICBC) mounted in a container on the
+    port side of the Space Shuttle Discovery on the STS-31 mission. | Deployment of the Hubble Space Telescope , NASA Image
+    and Video Library | 1990-04-25
   date_original: '1990'
   source_ref: File:Deployment of the Hubble Space Telescope (28248653761).jpg
   file_or_record: File:Deployment of the Hubble Space Telescope (28248653761).jpg
@@ -83,6 +83,13 @@ note: '一帧 1990 年 4 月 25 日的航天影像：哈勃空间望远镜的部
   补充：画面中货舱边缘与望远镜距离极近，望远镜主体清晰，背景为舱内结构；帧出自 NASA 档案，由 IMAX 货舱相机拍摄，摄于部署当日。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Deployment of the Hubble Space Telescope》，作者或署名为NASA，年代著录为1990。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1990 by NASA, Deployment of the Hubble Space Telescope belongs to the visual tradition of
+  transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1990，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Deployment of the Hubble Space Telescope (NASA, 1990) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Deployment of the Hubble Space Telesco](https://photo20c.chenhua.net/photos/1990s/auto-9faed094-99d496c1.jpg)
@@ -93,3 +100,9 @@ IMAX 货舱相机是航天飞机的「官方宣传机」：大画幅、高分辨
 
 看这帧影像先找货舱边缘与望远镜的距离：相机离目标只有几米——「现场感」是设备位置给的。
 补充：画面中货舱边缘与望远镜距离极近，望远镜主体清晰，背景为舱内结构；帧出自 NASA 档案，由 IMAX 货舱相机拍摄，摄于部署当日。
+
+## English
+
+Created around 1990 by NASA, Deployment of the Hubble Space Telescope belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Deployment of the Hubble Space Telescope (NASA, 1990) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

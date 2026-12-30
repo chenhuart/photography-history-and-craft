@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 135125a5c1ffd5619915e75bb496501e7f8962ffba1090d6b770e6efc700cde4
 image_processing: long-edge-1600-q82
-note: '一张约 1856 年的照片，源站题名「An Effect of the Sun, Normandy」——诺曼底的阳光效果。记录署名 Gustave Le Gray（法国，1820–1884），现藏克利夫兰艺术博物馆（编号
-  1987.54），CC0 开放。
+note: '一张约 1856 年的照片，源站题名「An Effect of the Sun, Normandy」——诺曼底的阳光效果。记录署名 Gustave Le Gray（法国，1820–1884），现藏克利夫兰艺术博物馆（编号 1987.54），CC0
+  开放。
 
 
   Le Gray 是 1850 年代法国画意摄影的代表，1851 年推广火棉胶湿版工艺，此前以银版与蜡纸负片工作，后来更以「海上日出」与天空处理闻名。诺曼底是他的取景地之一；「An Effect of the Sun」这个题名本身就是画意摄影的宣言——不拍具体的物，拍「光的效应」。天空与水面在早期摄影里最难曝光平衡，Le
@@ -76,6 +76,13 @@ note: '一张约 1856 年的照片，源站题名「An Effect of the Sun, Norman
   1856 年的「阳光效果」照片，看的是曝光技术与构图眼光的合力——光在 19 世纪中叶的摄影师眼里，就是主角；Le Gray 的海景与天空实验，让这张诺曼底的照片成了他的另一面。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《An Effect of the Sun, Normandy》，作者或署名为Gustave Le Gray，年代著录为c. 1856。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: An Effect of the Sun, Normandy (Gustave Le Gray, c. 1856) is a photographic print work from Europe, placed
+  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
+  and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为c. 1856，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, An Effect of the Sun, Normandy (Gustave Le Gray, 1856) serves as a photographic print
+  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![An Effect of the Sun, Normandy](https://photo19c.chenhua.net/photos/1850s/cle-052cb0c2-135125a5.jpg)
@@ -85,3 +92,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Le Gray 是 1850 年代法国画意摄影的代表，1851 年推广火棉胶湿版工艺，此前以银版与蜡纸负片工作，后来更以「海上日出」与天空处理闻名。诺曼底是他的取景地之一；「An Effect of the Sun」这个题名本身就是画意摄影的宣言——不拍具体的物，拍「光的效应」。天空与水面在早期摄影里最难曝光平衡，Le Gray 的实验正集中于此。
 
 看这张照片先找光的方向与天空的层次：一张 1856 年的「阳光效果」照片，看的是曝光技术与构图眼光的合力——光在 19 世纪中叶的摄影师眼里，就是主角；Le Gray 的海景与天空实验，让这张诺曼底的照片成了他的另一面。看这张照片先找光的方向与天空的层次：一张 1856 年的「阳光效果」照片，看的是曝光技术与构图眼光的合力——光在 19 世纪中叶的摄影师眼里，就是主角；Le Gray 的海景与天空实验，让这张诺曼底的照片成了他的另一面。
+
+## English
+
+An Effect of the Sun, Normandy (Gustave Le Gray, c. 1856) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Europe sequence, An Effect of the Sun, Normandy (Gustave Le Gray, 1856) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

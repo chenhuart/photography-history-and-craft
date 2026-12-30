@@ -71,6 +71,13 @@ note: '一张 2018 年 9 月 23 日拍摄的彩色负片条照片，LoMit 摄，
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 2c9e5a24b22cac9c86951055d03b2eeec0655d9e6a8745a2f62ad1a425a13e21
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《彩色负片条》，作者或署名为LoMit，年代著录为2018-09-23 12:50:24。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Color print film strip 01 - negative.jpg (LoMit, c. 2018) is a photographic print work from transregional
+  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2018-09-23 12:50:24，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Color print film strip 01 - negative.jpg (LoMit, 2018) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -85,3 +92,9 @@ image_sha256: 2c9e5a24b22cac9c86951055d03b2eeec0655d9e6a8745a2f62ad1a425a13e21
 负片与正片对照，能让人直观理解扫描软件反转色彩的逻辑——橙色蒙版是彩色负片的身份标记，扫描反转之后才会还原真色。
 
 看这条负片先认橙色片基，再看银影的互补色走向——橙色蒙版是彩色负片的身份标记，扫描反转之后才会还原真色，负像读正像是扫描的第一课。
+
+## English
+
+Color print film strip 01 - negative.jpg (LoMit, c. 2018) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Color print film strip 01 - negative.jpg (LoMit, 2018) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

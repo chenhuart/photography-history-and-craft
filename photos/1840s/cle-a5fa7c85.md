@@ -75,6 +75,14 @@ note: '一张 1846 年的照片：源站题名「St. Andrews Castle, from the So
   看这张照片先找残塔与海岸线的关系：墙体断口的轮廓在天空里勾出形状——废墟被拍成「风景」而不是「事故现场」，这种眼光本身就是 19 世纪的产物——废墟不是被摧毁的对象，而是被观看的对象，这是照片为它做的第一次「正名」。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《St. Andrews Castle, from the Southeast》，作者或署名为David Octavius Hill，年代著录为1846。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'St. Andrews Castle, from the Southeast by David Octavius Hill (c. 1846) is a photographic print work in the
+  regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the
+  main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1846，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, St. Andrews Castle, from the Southeast (David Octavius Hill, 1846) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![St. Andrews Castle, from the Southeast](https://photo19c.chenhua.net/photos/1840s/cle-a5fa7c85-aae63cc8.jpg)
@@ -84,3 +92,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 圣安德鲁斯城堡位于苏格兰东海岸，中世纪曾是大主教宫殿，宗教改革后渐成废墟；1840 年代正是它作为「浪漫废墟」被画家与摄影师寻访的年代——浪漫主义把残垣断壁变成了审美的对象，相机跟进，把这种眼光固定成影像。Hill 与巴盖特常年在爱丁堡周边取景，这张城堡影像与他们的风景系列同属一路：摄影术诞生第七年，废墟已成为独立的拍摄题材，与 portrait 平分秋色。
 
 看这张照片先找残塔与海岸线的关系：墙体断口的轮廓在天空里勾出形状——废墟被拍成「风景」而不是「事故现场」，这种眼光本身就是 19 世纪的产物——废墟不是被摧毁的对象，而是被观看的对象，这是照片为它做的第一次「正名」。
+
+## English
+
+St. Andrews Castle, from the Southeast by David Octavius Hill (c. 1846) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, St. Andrews Castle, from the Southeast (David Octavius Hill, 1846) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

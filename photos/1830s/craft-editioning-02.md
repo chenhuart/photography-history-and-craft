@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-11T21:40:14'
   raw_license: Public domain
   credit: 'Library of Congress Catalog: https://lccn.loc.gov/2015650311 Image download: https://cdn.loc.gov/ser'
-  description: 'Title: Pennsylvania Academy of the Fine Arts / engd. by C.G. Childs. Abstract/medium: 1 print :
-    etching ; plate 19.7 x 25.3 cm, sheet 22.3 x 29.3 cm.'
+  description: 'Title: Pennsylvania Academy of the Fine Arts / engd. by C.G. Childs. Abstract/medium: 1 print : etching ;
+    plate 19.7 x 25.3 cm, sheet 22.3 x 29.3 cm.'
   date_original: '1831'
   source_ref: File:Pennsylvania Academy of the Fine Arts - engd. by C.G. Childs. LCCN2015650311.jpg
   file_or_record: File:Pennsylvania Academy of the Fine Arts - engd. by C.G. Childs. LCCN2015650311.jpg
@@ -68,6 +68,15 @@ note: '一张 1831 年的铜版画照片：宾夕法尼亚美术学院建筑，�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 1feeecbc51acdfea96fc1156cf9c17b5962a6aa8937b9051d295f1f1215bdaa5
+description_zh: 本页是一件收录于北美图像序列的摄影文献《美术学院铜版画》，作者或署名为Childs, Cephas Grier, 1793-1871, engrave，年代著录为1831。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1831 and attributed to Childs, Cephas Grier, 1793-1871, engraver, Pennsylvania Academy of the
+  Fine Arts - engd. by C.G. Childs. LCCN2015650311.jpg uses photography to address selected themes imagery in the visual culture
+  of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works
+  from the same region and period.
+why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为1831，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Pennsylvania Academy of the Fine Arts - engd. by C.G. Childs. LCCN2015650311.jpg
+  (Childs, Cephas Grier, 1793-1871, engrave, 1831) serves as a photography example of selected themes imagery and a point
+  of comparison with related works from the same region and across regions.
 ---
 
 ![美术学院铜版画](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Pennsylvania_Academy_of_the_Fine_Arts_-_engd._by_C.G._Childs._LCCN2015650311.jpg/1920px-Pennsylvania_Academy_of_the_Fine_Arts_-_engd._by_C.G._Childs._LCCN2015650311.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
@@ -75,3 +84,9 @@ image_sha256: 1feeecbc51acdfea96fc1156cf9c17b5962a6aa8937b9051d295f1f1215bdaa5
 一张 1831 年的铜版画照片：宾夕法尼亚美术学院建筑，由美国雕刻师西法斯·格里尔·蔡尔德斯（1793–1871）刻制，源自美国国会图书馆藏（编号 LCCN2015650311），公有领域。铜版画是用刻刀在铜版上刻出图像再施墨印刷的工艺；版画时代靠刻版限量与签名控制印数——版随印刷磨损，印次越晚线条越淡，「越早越好」是内生的市场规则，藏家追早印本正如后世追初版书。今天的限量编号（如 12/50 的铅笔编号版）是它的直接后代：都以稀缺性与可溯性保障图像价值。蔡尔德斯是 19 世纪前期美国重要的雕刻师，他的建筑铜版既是记录也是机构的宣传品：学院把建筑刻成版画，等于把「我们有像样的校舍」印给全国看。
 
 这幅版画先看线条：排线与交叉线如何被刻刀构造出体积与明暗；再看版面下方的题刻区——署名、年代与版次信息就是版画的「合同」。
+
+## English
+
+Dated around 1831 and attributed to Childs, Cephas Grier, 1793-1871, engraver, Pennsylvania Academy of the Fine Arts - engd. by C.G. Childs. LCCN2015650311.jpg uses photography to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the North America sequence, Pennsylvania Academy of the Fine Arts - engd. by C.G. Childs. LCCN2015650311.jpg (Childs, Cephas Grier, 1793-1871, engrave, 1831) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

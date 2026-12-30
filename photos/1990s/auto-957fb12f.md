@@ -78,6 +78,13 @@ note: '一帧 1997 年的航天影像：火星探路者任务中的旅居者号�
   补充：画面中漫游车停在岩石旁，六轮与机械臂可见，地面散布碎石；帧出自 JPL 档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Yogi Rock2》，作者或署名为NASA，年代著录为1997。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1997 by NASA, Yogi Rock2 belongs to the visual tradition of transregional contexts and is
+  rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition,
+  light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1997，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Yogi Rock2 (NASA, 1997) serves as a photographic print example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Yogi Rock2](https://photo20c.chenhua.net/photos/1990s/auto-957fb12f-389155f2.jpg)
@@ -88,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧影像先找石头与车轮的相对位置：一次「拜访」的构图——车在石旁，像地质学家蹲在标本边。
 补充：画面中漫游车停在岩石旁，六轮与机械臂可见，地面散布碎石；帧出自 JPL 档案影像。
+
+## English
+
+Created around 1997 by NASA, Yogi Rock2 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Yogi Rock2 (NASA, 1997) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

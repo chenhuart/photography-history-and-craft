@@ -37,9 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T11:33:22'
   raw_license: Public domain
   credit: Matson Collection
-  description: 'German Baghdad Railway, 190 . Building temporary bridge over the Euphrates LOC matpc.04663 | Title:
-    German Baghdad Railway, 190_. Building temporary bridge over the Euphrates Abstract/medium: G. Eric and Edith
-    Matson Photograph Collection Physical description: 1 negative : | Library of Congress Catalog: https://www.loc.gov/pictures/collection/matpc/item/mpc2004003598/PP
+  description: 'German Baghdad Railway, 190 . Building temporary bridge over the Euphrates LOC matpc.04663 | Title: German
+    Baghdad Railway, 190_. Building temporary bridge over the Euphrates Abstract/medium: G. Eric and Edith Matson Photograph
+    Collection Physical description: 1 negative : | Library of Congress Catalog: https://www.loc.gov/pictures/collection/matpc/item/mpc2004003598/PP
     Original url: http://hdl.loc.gov/loc.pnp/matpc.04663 | between 1900 and 1910 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1900-00-00T00:00:00Z/9,P1326,+1910-00-00T00:00:00Z/9'
   date_original: '1900'
   source_ref: File:German Baghdad Railway, 190 . Building temporary bridge over the Euphrates LOC matpc.04663.jpg
@@ -79,6 +79,14 @@ note: '一张 1900 年代的纪实照片：德国巴格达铁路工程，在幼�
   1899 年获 concession 开始勘察，1900 年代进入密集施工期。跨幼发拉底河的临时桥是工程史上的关键节点，这类照片记录了欧洲列强在近东的基础设施竞赛。幼发拉底河上的临时桥是工程技术的考验：水流、泥沙与施工窗口都不确定，桥梁的形制必须随时调整。这类照片记录了大型基建与自然环境的直接对话，是工程史研究的现场材料。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《German Baghdad Railway, 190 . Building》，作者或署名为Matson Collection，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1900 by Matson Collection, German Baghdad Railway, 190 . Building belongs to the visual tradition
+  of West Asia and North Africa and is rendered in photographic print. It can be read as a selected themes image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the West Asia and North Africa sequence, German Baghdad Railway, 190 . Building (Matson Collection, 1900)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![German Baghdad Railway, 190 . Building](https://photo20c.chenhua.net/photos/1900s/auto-b66d880b-ed38ff65.jpg)
@@ -86,3 +94,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张 1900 年代的纪实照片：德国巴格达铁路工程，在幼发拉底河上建造临时桥。记录出自 Matson 摄影集（G. Eric and Edith Matson Photograph Collection），美国国会图书馆藏，编号 matpc.04663，公有领域。
 
 源站著录交代了主题：巴格达铁路（German Baghdad Railway）施工期间在幼发拉底河上建造临时桥。巴格达铁路是德意志帝国Near East 扩张的核心工程，1900 年代正在穿越 today 的叙利亚与伊拉克境内施工。看这张照片先找临时桥的结构与河面的关系，再注意施工材料与人员分布——大型基建的现场记录往往比成品更能说明工程难度。巴格达铁路从 1899 年获 concession 开始勘察，1900 年代进入密集施工期。跨幼发拉底河的临时桥是工程史上的关键节点，这类照片记录了欧洲列强在近东的基础设施竞赛。幼发拉底河上的临时桥是工程技术的考验：水流、泥沙与施工窗口都不确定，桥梁的形制必须随时调整。这类照片记录了大型基建与自然环境的直接对话，是工程史研究的现场材料。
+
+## English
+
+Created around 1900 by Matson Collection, German Baghdad Railway, 190 . Building belongs to the visual tradition of West Asia and North Africa and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the West Asia and North Africa sequence, German Baghdad Railway, 190 . Building (Matson Collection, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

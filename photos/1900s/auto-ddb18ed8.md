@@ -39,8 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T07:23:36'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: Buenos Aires Paseo de Julio c. 1900-1905 | View of Buenos Aires' Paseo de Julio — now Avenida Leandro
-    N. Alem — at the turn of the 20th century. Postcard posted in 1908. | eBay.com | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
+  description: Buenos Aires Paseo de Julio c. 1900-1905 | View of Buenos Aires' Paseo de Julio — now Avenida Leandro N. Alem
+    — at the turn of the 20th century. Postcard posted in 1908. | eBay.com | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902
     –1905
   date_original: '1900'
   source_ref: File:Buenos Aires Paseo de Julio c. 1900-1905.jpg
@@ -85,6 +85,15 @@ note: '一张约 1900 至 1905 年的明信片：阿根廷布宜诺斯艾利斯�
   看这张明信片先找大道的消失部分：七月大道在后来的改造中消失于地图，照片成为它唯一的证词之一；再看滨海的视线——这条大道的价值就在向水的一面。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中南美图像序列的明信片文献《Buenos Aires Paseo de Julio c. 1900-1905》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Buenos Aires Paseo de Julio c. 1900-1905 (the attributed maker, c. 1900) is a photographic print work from
+  transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为中南美序列补充一件明信片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Buenos Aires Paseo de Julio c. 1900-1905 (the attributed maker, 1900)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Buenos Aires Paseo de Julio c. 1900-19](https://photo20c.chenhua.net/photos/1900s/auto-ddb18ed8-db604eab.jpg)
@@ -96,3 +105,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 明信片是那个年代的即时通讯：印好的城市风景加手写几行字；这张卡 1908 年寄出，画面停在它被寄出的那一天。看这张明信片先读票面与邮戳——一张卡的流通史比风景本身更动人。
 
 看这张明信片先找大道的消失部分：七月大道在后来的改造中消失于地图，照片成为它唯一的证词之一；再看滨海的视线——这条大道的价值就在向水的一面。
+
+## English
+
+Buenos Aires Paseo de Julio c. 1900-1905 (the attributed maker, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Buenos Aires Paseo de Julio c. 1900-1905 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

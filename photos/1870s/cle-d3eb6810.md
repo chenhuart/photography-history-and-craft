@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 270f57e91ef801c95c19563e24ca7bdb02531b31e46d47b137a482d4df7fe2c2
 image_processing: long-edge-1600-q82
-note: '一张约 1870 年的摄影影像，题名《Chioggia, Under the Marina》（基奥贾，码头下），作者为意大利摄影家卡洛·纳亚（Carlo Naya，1816–1882）；来源为克利夫兰艺术博物馆（馆藏编号
-  1986.169），CC0 1.0 开放。
+note: '一张约 1870 年的摄影影像，题名《Chioggia, Under the Marina》（基奥贾，码头下），作者为意大利摄影家卡洛·纳亚（Carlo Naya，1816–1882）；来源为克利夫兰艺术博物馆（馆藏编号 1986.169），CC0
+  1.0 开放。
 
 
   源站未提供画面著录，可确认的信息来自题名与作者：纳亚是威尼斯著名的摄影世家创始人，1850 年代末即在圣马可广场开设影室，是意大利统一前后最重要的风景摄影师之一，作品大量流通于旅行纪念市场。基奥贾是威尼斯潟湖南端的海滨小镇，以渔业与造船著称，19
@@ -81,6 +81,13 @@ note: '一张约 1870 年的摄影影像，题名《Chioggia, Under the Marina�
   看这张照片先找水面、船只与码头的结构，再看画面有没有船夫与渔具——潟湖小镇的日常都在这类记录里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Chioggia, Under the Marina》，作者或署名为Carlo Naya，年代著录为c. 1870。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Chioggia, Under the Marina (Carlo Naya, c. 1870) is a photographic print work from transregional contexts,
+  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
+  picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1870，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Chioggia, Under the Marina (Carlo Naya, 1870) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Chioggia, Under the Marina](https://photo19c.chenhua.net/photos/1870s/cle-d3eb6810-270f57e9.jpg)
@@ -94,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这张照片因此属于意大利风景摄影的早期大宗。
 
 看这张照片先找水面、船只与码头的结构，再看画面有没有船夫与渔具——潟湖小镇的日常都在这类记录里。
+
+## English
+
+Chioggia, Under the Marina (Carlo Naya, c. 1870) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Chioggia, Under the Marina (Carlo Naya, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

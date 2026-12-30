@@ -75,6 +75,13 @@ note: '一张 1857 年的照片：题名「北威尔士卢格维河上的矿工�
   看这张照片先找桥的跨度与水面的关系：芬顿的镜头把「工程」拍进「自然」——桥是人的尺度，峡谷是时间的尺度，一帧里两个尺度对话。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《The Miners' Bridge, on the Llugwy, North Wales》，作者或署名为Roger Fenton，年代著录为1857。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'The Miners'' Bridge, on the Llugwy, North Wales by Roger Fenton (c. 1857) is a photographic print work in
+  the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject
+  is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1857，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, The Miners' Bridge, on the Llugwy, North Wales (Roger Fenton, 1857) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![The Miners' Bridge, on the Llugwy, North Wales](https://photo19c.chenhua.net/photos/1850s/cle-e38612bb-061af3bd.jpg)
@@ -84,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 芬顿的名字因克里米亚战争影像（1855 年，公认最早的战地摄影项目）而家喻户晓，但他在战争之前与之余的题材极广：威尔士、苏格兰与英格兰北部的风景、古迹与工业现场均在其镜头下。卢格维河位于卡马登郡山区，「矿工桥」的题名提示当地曾有矿业活动——桥梁影像因此兼有风景与工业考古的双重心境。1857 年的芬顿已是英国摄影界的招牌，其风景照片注重构图的完整与影调的层次。
 
 看这张照片先找桥的跨度与水面的关系：芬顿的镜头把「工程」拍进「自然」——桥是人的尺度，峡谷是时间的尺度，一帧里两个尺度对话。
+
+## English
+
+The Miners' Bridge, on the Llugwy, North Wales by Roger Fenton (c. 1857) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, The Miners' Bridge, on the Llugwy, North Wales (Roger Fenton, 1857) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

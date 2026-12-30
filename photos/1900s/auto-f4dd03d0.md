@@ -38,9 +38,9 @@ license_snapshot:
   raw_license: Public domain
   credit: National Photo Company Collection
   description: 'Mexico. Street market, Mexico City LCCN2016826961 | Title: Mexico. Street market, Mexico City Abstract/medium:
-    1 negative : glass ; 5 x 7 in. or smaller | Library of Congress Catalog: https://lccn.loc.gov/2016826961 Image
-    download: https://cdn.loc.gov/service/pnp/npcc/20100/20109v.jpg Original url: https://www.loc.gov/pictures/item/2016826961/
-    | between 1909 and 1920 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1909-00-00T00:00:00Z/9,P1326,+1920-00-00T00:00:00Z/9'
+    1 negative : glass ; 5 x 7 in. or smaller | Library of Congress Catalog: https://lccn.loc.gov/2016826961 Image download:
+    https://cdn.loc.gov/service/pnp/npcc/20100/20109v.jpg Original url: https://www.loc.gov/pictures/item/2016826961/ | between
+    1909 and 1920 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1909-00-00T00:00:00Z/9,P1326,+1920-00-00T00:00:00Z/9'
   date_original: '1909'
   source_ref: File:Mexico. Street market, Mexico City LCCN2016826961.jpg
   file_or_record: File:Mexico. Street market, Mexico City LCCN2016826961.jpg
@@ -84,6 +84,14 @@ note: '一张 1909 至 1920 年间的玻璃底片：墨西哥城街头市场（S
   看这张照片先找市场摊位：货物与遮阳棚的排布；再看人群——街头市场的活力就是画面的重心。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Mexico. Street market, Mexico City LCC》，作者或署名为National Photo Company Collection，年代著录为1909。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Mexico. Street market, Mexico City LCC by National Photo Company Collection (c. 1909) is a photographic print
+  work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider
+  how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1909，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Mexico. Street market, Mexico City LCC (National Photo Company Collection,
+  1909) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Mexico. Street market, Mexico City LCC](https://photo20c.chenhua.net/photos/1900s/auto-f4dd03d0-fe87baff.jpg)
@@ -95,3 +103,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1909 至 1920 年正值墨西哥革命（1910–1920）期间；这张照片记录了革命年代首都的市场日常。玻璃底片经国会图书馆编目，公有领域开放。
 
 看这张照片先找市场摊位：货物与遮阳棚的排布；再看人群——街头市场的活力就是画面的重心。
+
+## English
+
+Mexico. Street market, Mexico City LCC by National Photo Company Collection (c. 1909) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Mexico. Street market, Mexico City LCC (National Photo Company Collection, 1909) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

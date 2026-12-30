@@ -77,6 +77,13 @@ note: '一张约 1900 年的橱柜卡片照：两位没有留下姓名的女子�
   「未识别」不是缺陷，它就是绝大多数人留在历史里的方式：被看见过，没被记住。看这张照片先看两人的衣着与坐姿——那种郑重，是给镜头的，也是给后人的；照片里没有名字，但有一整个时代的气息。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纸品实物文献《两位没有留下姓名的女子》，作者或署名为作者不详（源站未著录），年代著录为约 1900。它来自史密森尼 非裔美国人历史文化馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 两位没有留下姓名的女子 (the attributed maker, c. 1900) is a photographic print work from North America, placed within
+  regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and
+  the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为北美序列补充一件纸品实物样本，年代著录为约 1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, 两位没有留下姓名的女子 (the attributed maker, 1900) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![两位没有留下姓名的女子](https://photo20c.chenhua.net/photos/1900s/1900-women-91e3cdf6.jpg)
@@ -86,3 +93,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 橱柜卡片照（carte de visite）是 1860 至 90 年代的大众肖像格式，世纪末虽渐被更大的照片取代，仍见于民间影集；这张照片入藏非裔美国人历史文化馆，使两位女子的影像成为非裔美国人影像史的一部分——她们是谁已不可考，但「被看见过」本身就是记录，何况是被郑重准备过的记录。
 
 「未识别」不是缺陷，它就是绝大多数人留在历史里的方式：被看见过，没被记住。看这张照片先看两人的衣着与坐姿——那种郑重，是给镜头的，也是给后人的；照片里没有名字，但有一整个时代的气息。
+
+## English
+
+两位没有留下姓名的女子 (the attributed maker, c. 1900) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the North America sequence, 两位没有留下姓名的女子 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

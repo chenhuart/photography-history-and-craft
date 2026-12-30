@@ -70,13 +70,22 @@ note: '一张约 1882 至 87 年拍于南亚的照片：希姆拉（Shimla）主
   存藏。记录署名拉贾·丁·达亚尔（Raja Deen Dayal，1844–1905），现藏克利夫兰艺术博物馆，以 CC0 开放；源站未附著录，画面内容以题名为据。
 
 
-  主教科顿学校是北印度最悠久的寄宿中学之一，1859 年以「主教」之名创办于希姆拉，校址在喜马拉雅山麓的夏都——英印社群把子女教育放在凉爽山地，是那个时代殖民社会的常规安排。团体肖像照（group portrait）在 1880
-  年代的摄影术已很成熟：数人至数十人排成数列，曝光数秒即可定格，师生们的坐姿、制服与书本都是「学校形象」的道具。达亚尔把这帧收进册页，等于为英属印度的教育机构留了一份影像名册。
+  主教科顿学校是北印度最悠久的寄宿中学之一，1859 年以「主教」之名创办于希姆拉，校址在喜马拉雅山麓的夏都——英印社群把子女教育放在凉爽山地，是那个时代殖民社会的常规安排。团体肖像照（group portrait）在 1880 年代的摄影术已很成熟：数人至数十人排成数列，曝光数秒即可定格，师生们的坐姿、制服与书本都是「学校形象」的道具。达亚尔把这帧收进册页，等于为英属印度的教育机构留了一份影像名册。
 
 
   看这张照片先数列与排班：前排坐者多为教师、后排立者为学生，这种队形是团体照的语法；再看制服与领饰——校服形制是判断学校身份最直接的证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《High Class Students and Teachers at Bishop Cotton School, Shimla (verso)》，作者或署名为Raja
+  Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1882 by Raja Deen Dayal, High Class Students and Teachers at Bishop Cotton School, Shimla
+  (verso) belongs to the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected
+  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
+  cataloguing and rights.'
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, High Class Students and Teachers at Bishop Cotton School, Shimla (verso) (Raja Deen
+  Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 ![High Class Students and Teachers at Bishop Cotton School, Shimla (verso)](https://photo19c.chenhua.net/photos/1880s/cle-fbd9e0a8-99157de7.jpg)
@@ -86,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 主教科顿学校是北印度最悠久的寄宿中学之一，1859 年以「主教」之名创办于希姆拉，校址在喜马拉雅山麓的夏都——英印社群把子女教育放在凉爽山地，是那个时代殖民社会的常规安排。团体肖像照（group portrait）在 1880 年代的摄影术已很成熟：数人至数十人排成数列，曝光数秒即可定格，师生们的坐姿、制服与书本都是「学校形象」的道具。达亚尔把这帧收进册页，等于为英属印度的教育机构留了一份影像名册。
 
 看这张照片先数列与排班：前排坐者多为教师、后排立者为学生，这种队形是团体照的语法；再看制服与领饰——校服形制是判断学校身份最直接的证据。
+
+## English
+
+Created around 1882 by Raja Deen Dayal, High Class Students and Teachers at Bishop Cotton School, Shimla (verso) belongs to the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the South Asia sequence, High Class Students and Teachers at Bishop Cotton School, Shimla (verso) (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -37,9 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-16T20:06:00'
   raw_license: Public domain
   credit: Official U.S. Navy photo 80-G-418203 from the U.S. Navy Naval History and Heritage Command
-  description: U.S. Navy Consolidated PBY-1 Catalina s from Patrol Sqiadron 9 (VP-9) fly in formation over the southern
-    end of the Golden Gate Bridge, San Francisco, California (USA), in May 1937. Two other three-plane sections
-    are in the distance. Note lack of traffic on bridge.
+  description: U.S. Navy Consolidated PBY-1 Catalina s from Patrol Sqiadron 9 (VP-9) fly in formation over the southern end
+    of the Golden Gate Bridge, San Francisco, California (USA), in May 1937. Two other three-plane sections are in the distance.
+    Note lack of traffic on bridge.
   date_original: Taken in May 1937
   source_ref: File:PBY-1 Catalinas of VP-9 over the Golden Gate Bridge in May 1937.jpg
   file_or_record: File:PBY-1 Catalinas of VP-9 over the Golden Gate Bridge in May 1937.jpg
@@ -82,6 +82,14 @@ note: '一张 1937 年 5 月的美国海军纪实照片：第 9 巡逻中队（V
   看这张照片先找飞机编队与桥体的构图——飞越地标的仪式感；一张照片里的编队，是海军航空的力量展示，也是大桥开通的庆典注脚。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《PBY-1 Catalinas of VP-9 over the Golden Gate Bridge in May 1937》，作者或署名为U.S. Navy，年代著录为1937-05。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1937 and attributed to U.S. Navy, PBY-1 Catalinas of VP-9 over the Golden Gate Bridge in May
+  1937 uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part
+  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1937-05，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, PBY-1 Catalinas of VP-9 over the Golden Gate Bridge in May 1937 (U.S. Navy, 1937)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![PBY-1 Catalinas of VP-9 over the Golden Gate Bridge in May 1937](https://photo20c.chenhua.net/photos/1930s/auto-b060d10c-a0419630.jpg)
@@ -93,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1937 年 5 月金门大桥刚开通，海军巡逻中队的飞越可能是庆典或例行展示；PBY Catalina 是世纪三十年代著名的水上飞机，这张照片因此是海军航空史与大桥史的交叉档案。
 
 看这张照片先找飞机编队与桥体的构图——飞越地标的仪式感；一张照片里的编队，是海军航空的力量展示，也是大桥开通的庆典注脚。
+
+## English
+
+Dated around 1937 and attributed to U.S. Navy, PBY-1 Catalinas of VP-9 over the Golden Gate Bridge in May 1937 uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the North America sequence, PBY-1 Catalinas of VP-9 over the Golden Gate Bridge in May 1937 (U.S. Navy, 1937) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -37,9 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T09:35:06'
   raw_license: Public domain
   credit: Unknown author Unknown author
-  description: First Transcontinental Rail | The train pictured is the 'Jupiter', which carried Leland Stanford,
-    one of the "big four" owners of the Central Pacific, and other railway officials to the Golden Spike Ceremony.
-    Indians, who watch from atop the hill, overlook the train. | Here | circa 1869 date QS:P,+1869-00-00T00:00:00Z/9,P1480,Q5727902
+  description: First Transcontinental Rail | The train pictured is the 'Jupiter', which carried Leland Stanford, one of the
+    "big four" owners of the Central Pacific, and other railway officials to the Golden Spike Ceremony. Indians, who watch
+    from atop the hill, overlook the train. | Here | circa 1869 date QS:P,+1869-00-00T00:00:00Z/9,P1480,Q5727902
   date_original: '1869'
   source_ref: File:First Transcontinental Rail.jpg
   file_or_record: File:First Transcontinental Rail.jpg
@@ -79,6 +79,13 @@ note: '一帧约 1869 年的纪实影像：《第一条横贯大陆铁路》。�
   补充：画面为朱庇特号列车载要员前往金钉典礼；观看时先找列车的位置，再看山丘上的人群。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《First Transcontinental Rail》，作者或署名为作者不详（源站未著录），年代著录为1869。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: First Transcontinental Rail (the attributed maker, c. 1869) is a photographic print work from North America,
+  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
+  picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1869，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, First Transcontinental Rail (the attributed maker, 1869) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![First Transcontinental Rail](https://photo19c.chenhua.net/photos/1860s/auto-d1c6b22e-34e60b28.jpg)
@@ -89,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这张照片先找两列火车与会师点的位置，再注意到山坡上的观望者：一条铁路的「完成」镜头，从来同时是庆祝与见证。
 补充：画面为朱庇特号列车载要员前往金钉典礼；观看时先找列车的位置，再看山丘上的人群。
+
+## English
+
+First Transcontinental Rail (the attributed maker, c. 1869) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the North America sequence, First Transcontinental Rail (the attributed maker, 1869) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

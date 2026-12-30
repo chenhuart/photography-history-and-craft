@@ -64,14 +64,21 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: fc078a783a3f9c93a17c7f6c2bc3be692a4d78a47c4c0a6bb2fcc27270ba76e1
 image_processing: long-edge-1600-q82
-note: '一张 1886 年的纪实照片「Maharaja of Rewa in Prayer」：雷瓦（Rewa）土邦王公祈祷时的姿态。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号
-  2016.266.21），CC0 开放。
+note: '一张 1886 年的纪实照片「Maharaja of Rewa in Prayer」：雷瓦（Rewa）土邦王公祈祷时的姿态。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2016.266.21），CC0
+  开放。
 
 
   雷瓦是今中央邦中部的大型土邦；Deen Dayal 在 1880 年代多次为雷瓦王公拍摄肖像与礼仪影像，1886 年更有一组王公影像成册——单像、祈祷像、与首领合影、与同学合影并存，这类照片既是写实记录，也是供王公与英国官方双方留档的「信证」。祈祷题材在
   19 世纪的印度影像里属少见品类——多数宫廷照选择正装仪态，一张祈祷中的王公提供了权力形象之外的另一面。看这张照片先看身体姿态：朝向、手势与低头的角度，祈祷影像的全部信息都在这副身体语言上，而非背景。祈祷中的王公远离了仪式排场——身体语言成了权力影像之外的另一份档案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Maharaja of Rewa in Prayer》，作者或署名为Raja Deen Dayal，年代著录为1886。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Maharaja of Rewa in Prayer by Raja Deen Dayal (c. 1886) is a photographic print work in the regional visual
+  tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is
+  framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1886，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Maharaja of Rewa in Prayer (Raja Deen Dayal, 1886) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Maharaja of Rewa in Prayer](https://photo19c.chenhua.net/photos/1880s/cle-134b9d7e-fc078a78.jpg)
@@ -79,3 +86,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张 1886 年的纪实照片「Maharaja of Rewa in Prayer」：雷瓦（Rewa）土邦王公祈祷时的姿态。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2016.266.21），CC0 开放。
 
 雷瓦是今中央邦中部的大型土邦；Deen Dayal 在 1880 年代多次为雷瓦王公拍摄肖像与礼仪影像，1886 年更有一组王公影像成册——单像、祈祷像、与首领合影、与同学合影并存，这类照片既是写实记录，也是供王公与英国官方双方留档的「信证」。祈祷题材在 19 世纪的印度影像里属少见品类——多数宫廷照选择正装仪态，一张祈祷中的王公提供了权力形象之外的另一面。看这张照片先看身体姿态：朝向、手势与低头的角度，祈祷影像的全部信息都在这副身体语言上，而非背景。祈祷中的王公远离了仪式排场——身体语言成了权力影像之外的另一份档案。
+
+## English
+
+Maharaja of Rewa in Prayer by Raja Deen Dayal (c. 1886) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Maharaja of Rewa in Prayer (Raja Deen Dayal, 1886) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

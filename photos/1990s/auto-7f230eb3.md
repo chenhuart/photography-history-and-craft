@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-16T19:16:34'
   raw_license: Public domain
   credit: NASA Image and Video Library
-  description: STS031-S-064 - A horizontal view of the launch of the STS-31 mission. Onboard Space Shuttle Discovery
-    are the crew of five veteran astronauts and the Hubble Space Telescope (HST). Official launch time was 8:33:51.0492
-    a.m. (EDT). Headed for approximately five days in space are astronauts Loren J. Shriver, Charles F. Bolden,
-    Jr., Bruce McCandless, II, Kathryn D. Sullivan, and Steven A. Hawley.
+  description: STS031-S-064 - A horizontal view of the launch of the STS-31 mission. Onboard Space Shuttle Discovery are the
+    crew of five veteran astronauts and the Hubble Space Telescope (HST). Official launch time was 8:33:51.0492 a.m. (EDT).
+    Headed for approximately five days in space are astronauts Loren J. Shriver, Charles F. Bolden, Jr., Bruce McCandless,
+    II, Kathryn D. Sullivan, and Steven A. Hawley.
   date_original: Taken on 24 April 1990, 08:33
   source_ref: File:STS-31 Discovery, Orbiter Vehicle (OV) 103, lifts off from KSC LC Pad 39B.jpg
   file_or_record: File:STS-31 Discovery, Orbiter Vehicle (OV) 103, lifts off from KSC LC Pad 39B.jpg
@@ -71,8 +71,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 31b1a2e1e9c7e8004fd1d7271153dc20bb75fceab229a49ff0d7c9aa7773f812
 image_processing: long-edge-1600-q82
-note: '一帧 1990 年 4 月 24 日的航天影像：「发现号」轨道器（OV-103）从肯尼迪航天中心 39B 发射台升空，STS-31 任务，编号 STS031-S-064。源站著录写明正式发射时间 8 时 33
-  分 51.0492 秒（东部夏令时间），乘组五名资深宇航员：施赖弗、小博尔登、麦克坎德雷斯、沙利文与霍利，机上携带哈勃空间望远镜，记录署名 NASA，公有领域。
+note: '一帧 1990 年 4 月 24 日的航天影像：「发现号」轨道器（OV-103）从肯尼迪航天中心 39B 发射台升空，STS-31 任务，编号 STS031-S-064。源站著录写明正式发射时间 8 时 33 分 51.0492
+  秒（东部夏令时间），乘组五名资深宇航员：施赖弗、小博尔登、麦克坎德雷斯、沙利文与霍利，机上携带哈勃空间望远镜，记录署名 NASA，公有领域。
 
   水平视角的发射影像是轨道器机载相机或地面机位的标准记录：离台、抛助推器、入轨，每一秒都有编号。这帧影像的精确到小数点后四位的发射时间，就是航天档案的性格——时间本身也被当作一种被拍摄的参数。
 
@@ -81,6 +81,15 @@ note: '一帧 1990 年 4 月 24 日的航天影像：「发现号」轨道器（
   补充：画面中发射台塔架清晰，烟柱浓密，机身稳离台；帧编号 STS031-S-064，出自 NASA 档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《STS-31 Discovery, Orbiter Vehicle (OV) 103, lifts off from KSC LC Pad 39B》，作者或署名为NASA，年代著录为1990-04-24。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1990 and attributed to NASA, STS-31 Discovery, Orbiter Vehicle (OV) 103, lifts off from KSC LC
+  Pad 39B uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read
+  it as part of regional visual tradition, comparing its composition and surface with related works from the same region and
+  period.
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1990-04-24，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, STS-31 Discovery, Orbiter Vehicle (OV) 103, lifts off from KSC LC Pad
+  39B (NASA, 1990) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![STS-31 Discovery, Orbiter Vehicle (OV) 103, lifts off from KSC LC Pad 39B](https://photo20c.chenhua.net/photos/1990s/auto-7f230eb3-31b1a2e1.jpg)
@@ -91,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧影像先找发射台的塔架与烟：离台瞬间的静止感——几千吨的推力，画面里却稳得像被钉住。
 补充：画面中发射台塔架清晰，烟柱浓密，机身稳离台；帧编号 STS031-S-064，出自 NASA 档案影像。
+
+## English
+
+Dated around 1990 and attributed to NASA, STS-31 Discovery, Orbiter Vehicle (OV) 103, lifts off from KSC LC Pad 39B uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, STS-31 Discovery, Orbiter Vehicle (OV) 103, lifts off from KSC LC Pad 39B (NASA, 1990) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -36,8 +36,7 @@ license_snapshot:
   fetched_at: '2026-12-11T13:53:22'
   raw_license: CC BY-SA 2.5
   credit: Own work
-  description: A simple lens cleaning kit, consisting of a detergent, microfiber cloth, and an anti-dust airbrush
-    .
+  description: A simple lens cleaning kit, consisting of a detergent, microfiber cloth, and an anti-dust airbrush .
   date_original: '2008-02-29'
   source_ref: File:Lens Cleaning Kit.jpg
   file_or_record: File:Lens Cleaning Kit.jpg
@@ -67,6 +66,13 @@ note: '一张 2008 年 2 月 29 日由 CMBJ 拍摄的镜头清洁套装照片：
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 5bb2f2634d1306907eabfe780c17a58d788e5d17cd483ae75425274ad83ee19f
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《镜头清洁套装》，作者或署名为CMBJ，年代著录为2008-02-29。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 2008 and attributed to CMBJ, Lens Cleaning Kit.jpg uses photographic print to address selected
+  themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
+  its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2008-02-29，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Lens Cleaning Kit.jpg (CMBJ, 2008) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -75,3 +81,9 @@ image_sha256: 5bb2f2634d1306907eabfe780c17a58d788e5d17cd483ae75425274ad83ee19f
 一张 2008 年 2 月 29 日由 CMBJ 拍摄的镜头清洁套装照片：记录来源维基共享资源，授权 CC BY-SA 2.5。画面呈现气吹、清洁液、镜头纸与签子——镜头清洁套装的各件工具各司其职：气吹吹走颗粒，清洁液加镜头纸处理指纹油污，棉签清理边缘与缝隙；套装的意义在于「齐全」，缺任何一件都会让人用手或衣角凑合，而那是镀膜的头号杀手。镜头清洁的铁律是先吹后擦：气吹带走颗粒，镜头纸加少量清洁液处理指纹油污；干擦等于用颗粒打磨镀膜——镀膜比玻璃软，一次粗心就是一道细纹。传感器清洁同理，火箭气吹是入门第一件；买清洁套装先看齐全度：气吹、清洁液、镜头纸、棉签四件缺一不可，缺哪件都会逼你用手或衣角凑合——那正是镀膜杀手。
 
 这套工具先数齐不齐：四件套是底线；再看气吹的出气口——先吹后擦的第一步。
+
+## English
+
+Dated around 2008 and attributed to CMBJ, Lens Cleaning Kit.jpg uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Lens Cleaning Kit.jpg (CMBJ, 2008) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

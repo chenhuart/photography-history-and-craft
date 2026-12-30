@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-10T21:55:10'
   raw_license: CC BY 2.0
   credit: War Eagle, 1 / 4 Uploaded by SchuminWeb
-  description: I decided to do a series on the War Eagle bridge and mill. On this one I like the strong contrast
-    between the background colors and the bridge. The War Eagle bridge is located very near to the Hobbs S
+  description: I decided to do a series on the War Eagle bridge and mill. On this one I like the strong contrast between the
+    background colors and the bridge. The War Eagle bridge is located very near to the Hobbs S
   date_original: 2007-04-21 20:34
   source_ref: File:War Eagle Bridge in silhouette.jpg
   file_or_record: File:War Eagle Bridge in silhouette.jpg
@@ -67,6 +67,15 @@ note: '一张 2007 年 4 月 21 日由 Alejandro Forero Cuervo from Zurich 拍�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: b5c12fcb71c3a73b85b261e02c55d3ad17fb6be55ef382eadd74376fbdd2fa24
+description_zh: 本页是一件收录于北美图像序列的彩色照片文献《War Eagle 桥剪影》，作者或署名为Alejandro Forero Cuervo from Zurich, Swi，年代著录为2007-04-21 20:34。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 2007 and attributed to Alejandro Forero Cuervo from Zurich, Switzerland, War Eagle Bridge in
+  silhouette.jpg uses photographic print to address selected themes imagery in the visual culture of North America. Read it
+  as part of regional visual tradition, comparing its composition and surface with related works from the same region and
+  period.
+why_here_zh: 该条目为北美序列补充一件彩色照片样本，年代著录为2007-04-21 20:34，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, War Eagle Bridge in silhouette.jpg (Alejandro Forero Cuervo from Zurich, Swi,
+  2007) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 
@@ -75,3 +84,9 @@ image_sha256: b5c12fcb71c3a73b85b261e02c55d3ad17fb6be55ef382eadd74376fbdd2fa24
 一张 2007 年 4 月 21 日由 Alejandro Forero Cuervo from Zurich 拍摄的 War Eagle 桥剪影照片：记录来源维基共享资源，授权 CC BY 2.0。画面呈现晨雾中的桥梁剪影——强逆光把人物与建筑压成纯黑轮廓，测光对亮部还是暗部，决定剪影还是细节：对亮部测光则暗部全黑（剪影），对暗部测光则亮部过曝（细节）；高反差场景的曝光决策从这里开始，没有「全要」的选项，只有「要什么」的取舍。剪影是极端的影调简化：去掉细节，只留形状；晨雾中的桥梁剪影同理——雾是天然柔光罩，黑白把层次让给轮廓；形状是剪影的全部语言。
 
 这张照片先找轮廓：桥的轮廓线是否完整——剪影全靠形状说话；再看雾的层次——晨雾的灰阶让剪影不至于死黑；最后想测光决策——同样的场景，测光点不同就是两种结果。剪影摄影的成败在轮廓的「可读性」：形状太复杂就成一团黑，太简单又失去信息——好剪影是形状的平衡。
+
+## English
+
+Dated around 2007 and attributed to Alejandro Forero Cuervo from Zurich, Switzerland, War Eagle Bridge in silhouette.jpg uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the North America sequence, War Eagle Bridge in silhouette.jpg (Alejandro Forero Cuervo from Zurich, Swi, 2007) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

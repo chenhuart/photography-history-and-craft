@@ -37,9 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-08T21:47:16'
   raw_license: Public domain
   credit: Enrique Lorichón (1798? - 1861)
-  description: 'Lorichon Daguerreotype ca. 1850 | Daguerreotype photograph by Enrique Lorichon, born as Henri Lorichon
-    Jompy | López Mondéjar, Publio. 150 años de fotografía en España. Lunwerg Editores: Barcelona y Madrid, 1999,
-    p. 25 | 1850'
+  description: 'Lorichon Daguerreotype ca. 1850 | Daguerreotype photograph by Enrique Lorichon, born as Henri Lorichon Jompy
+    | López Mondéjar, Publio. 150 años de fotografía en España. Lunwerg Editores: Barcelona y Madrid, 1999, p. 25 | 1850'
   date_original: '1850'
   source_ref: File:Lorichon Daguerreotype ca. 1850.jpg
   file_or_record: File:Lorichon Daguerreotype ca. 1850.jpg
@@ -70,17 +69,25 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 019d814151194bc9376ea851d686744825616c9d6fdfedd920ca51027ef174ba
 image_processing: long-edge-1600-q82
-note: '一张约 1850 年的银版肖像，源站题名「Lorichon Daguerreotype ca. 1850」：作者不详，画面主体未知；记录署名摄影师 Enrique Lorichón（本名 Henri Lorichon
-  Jompy，约 1798–1861）。源站著录并引 Publio López Mondéjar《西班牙摄影 150 年》（1999 年，第 25 页）；影像经维基共享资源开放，公有领域。
+note: '一张约 1850 年的银版肖像，源站题名「Lorichon Daguerreotype ca. 1850」：作者不详，画面主体未知；记录署名摄影师 Enrique Lorichón（本名 Henri Lorichon Jompy，约
+  1798–1861）。源站著录并引 Publio López Mondéjar《西班牙摄影 150 年》（1999 年，第 25 页）；影像经维基共享资源开放，公有领域。
 
 
   Lorichón 是 19 世纪西班牙早期摄影界的名字之一：摄影术 1839 年传入西班牙后，马德里与巴塞罗那很快出现第一批摄影工作室，Lorichón 即其中实践者。这张约 1850 年的银版因此属于西班牙摄影史最早的一批实物——银版是当时唯一的商业化工艺，一块铜版一张孤品，画面随角度反转。
 
 
-  看这张照片先找银版的时代特征：铜版、玻璃覆盖、外壳——一张约 1850 年的银版在西班牙，本身已是「摄影史第一梯队」的文物；画面里的人是谁已不可考，但版上的光是真的，工作室的光也是真的；照片里的人或许平凡，但能坐进银版镜头的人，在
-  1850 年的西班牙已不算寻常。'
+  看这张照片先找银版的时代特征：铜版、玻璃覆盖、外壳——一张约 1850 年的银版在西班牙，本身已是「摄影史第一梯队」的文物；画面里的人是谁已不可考，但版上的光是真的，工作室的光也是真的；照片里的人或许平凡，但能坐进银版镜头的人，在 1850
+  年的西班牙已不算寻常。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的银版文献《Lorichon Daguerreotype ca. 1850》，作者或署名为Enrique Lorichón，年代著录为1850。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1850 and attributed to Enrique Lorichón, Lorichon Daguerreotype ca. 1850 uses photographic print
+  to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition,
+  comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件银版样本，年代著录为1850，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Lorichon Daguerreotype ca. 1850 (Enrique Lorichón, 1850) serves as a
+  photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Lorichon Daguerreotype ca. 1850](https://photo19c.chenhua.net/photos/1850s/auto-b6af4fb2-019d8141.jpg)
@@ -90,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Lorichón 是 19 世纪西班牙早期摄影界的名字之一：摄影术 1839 年传入西班牙后，马德里与巴塞罗那很快出现第一批摄影工作室，Lorichón 即其中实践者。这张约 1850 年的银版因此属于西班牙摄影史最早的一批实物——银版是当时唯一的商业化工艺，一块铜版一张孤品，画面随角度反转。
 
 看这张照片先找银版的时代特征：铜版、玻璃覆盖、外壳——一张约 1850 年的银版在西班牙，本身已是「摄影史第一梯队」的文物；画面里的人是谁已不可考，但版上的光是真的，工作室的光也是真的；照片里的人或许平凡，但能坐进银版镜头的人，在 1850 年的西班牙已不算寻常。
+
+## English
+
+Dated around 1850 and attributed to Enrique Lorichón, Lorichon Daguerreotype ca. 1850 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Lorichon Daguerreotype ca. 1850 (Enrique Lorichón, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -68,13 +68,21 @@ note: '一张约 1855 年的照片：题名「比利牛斯山温泉峡谷」（G
   1995.27，CC0 开放。
 
 
-  温泉镇（Eaux-Chaudes）一带的峡谷在 19 世纪中叶是疗养旅行路线的一部分，山路与桥梁随游客增多而修建。比利牛斯山在摄影术诞生初期即被纳入「风景」货架：山与峡谷代表「崇高」，是浪漫主义视觉传统的延续。 Heilmann
-  的生命短暂（年仅三十七岁），作品多与 1850 年代法国南部的旅行考察相关。湿版时代户外曝光以秒计，峡谷水面的处理尤其考验技术；Heilmann 存世作品不多，这张山景因此更显稀缺。
+  温泉镇（Eaux-Chaudes）一带的峡谷在 19 世纪中叶是疗养旅行路线的一部分，山路与桥梁随游客增多而修建。比利牛斯山在摄影术诞生初期即被纳入「风景」货架：山与峡谷代表「崇高」，是浪漫主义视觉传统的延续。 Heilmann 的生命短暂（年仅三十七岁），作品多与
+  1850 年代法国南部的旅行考察相关。湿版时代户外曝光以秒计，峡谷水面的处理尤其考验技术；Heilmann 存世作品不多，这张山景因此更显稀缺。
 
 
   看这张照片先找峡谷的纵深与光线方向：岩壁的明暗交界在哪里——山地摄影的看点永远是光如何切开空间；这张峡谷记录也提醒我们，比利牛斯的疗养路线在 1850 年代已被镜头系统走过一遍。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Gorge at Eaux Chaudes, Pyrenees》，作者或署名为Jean-Jacques Heilmann，年代著录为c. 1855。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Gorge at Eaux Chaudes, Pyrenees by Jean-Jacques Heilmann (c. 1855) is a photographic print work in the regional
+  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
+  is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1855，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Gorge at Eaux Chaudes, Pyrenees (Jean-Jacques Heilmann, 1855) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Gorge at Eaux Chaudes, Pyrenees](https://photo19c.chenhua.net/photos/1850s/cle-ea3586ca-b1f27d22.jpg)
@@ -84,3 +92,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 温泉镇（Eaux-Chaudes）一带的峡谷在 19 世纪中叶是疗养旅行路线的一部分，山路与桥梁随游客增多而修建。比利牛斯山在摄影术诞生初期即被纳入「风景」货架：山与峡谷代表「崇高」，是浪漫主义视觉传统的延续。 Heilmann 的生命短暂（年仅三十七岁），作品多与 1850 年代法国南部的旅行考察相关。湿版时代户外曝光以秒计，峡谷水面的处理尤其考验技术；Heilmann 存世作品不多，这张山景因此更显稀缺。
 
 看这张照片先找峡谷的纵深与光线方向：岩壁的明暗交界在哪里——山地摄影的看点永远是光如何切开空间；这张峡谷记录也提醒我们，比利牛斯的疗养路线在 1850 年代已被镜头系统走过一遍。
+
+## English
+
+Gorge at Eaux Chaudes, Pyrenees by Jean-Jacques Heilmann (c. 1855) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Gorge at Eaux Chaudes, Pyrenees (Jean-Jacques Heilmann, 1855) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

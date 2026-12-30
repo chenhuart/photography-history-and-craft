@@ -68,13 +68,21 @@ note: '一张 1849–50 年的盐纸照片：源站法文题名「Vue générale
   Maxime Du Camp（法国，1822–1894），他是 1849–50 年随东方旅行写下的埃及—努比亚影像记录的作家，现藏克利夫兰艺术博物馆（编号 2022.19），CC0 开放。
 
 
-  盐纸法是纸基印相工艺里最早商业化的路线之一：把纸浸盐后涂敏曝光，影像直接长在纸基上，成本低廉但印出的照片只能存几年就开始退化。1840 年代末的尼罗河旅行正是这类照片的黄金场景——旅行者为文献与猎奇而拍，照片成为游记的插图。Du
-  Camp 的旅行影像集与文字一同出版，是早期「摄影图文书」的代表。
+  盐纸法是纸基印相工艺里最早商业化的路线之一：把纸浸盐后涂敏曝光，影像直接长在纸基上，成本低廉但印出的照片只能存几年就开始退化。1840 年代末的尼罗河旅行正是这类照片的黄金场景——旅行者为文献与猎奇而拍，照片成为游记的插图。Du Camp
+  的旅行影像集与文字一同出版，是早期「摄影图文书」的代表。
 
 
   看这张照片先找神庙建筑的轮廓与尼罗河的光线：菲莱的伊西斯神庙在 19 世纪中期尚未整体迁往阿布辛贝对岸（那是 20 世纪 60–70 年代大坝工程带来的迁移），这帧西南角的全景因此是它更早的样子。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的盐纸文献《Vue générale prise à l'angle sud-ouest, Philoe》，作者或署名为Maxime Du Camp，年代著录为1849–50。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1849 by Maxime Du Camp, Vue générale prise à l''angle sud-ouest, Philoe belongs to the visual
+  tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within
+  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件盐纸样本，年代著录为1849–50，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Vue générale prise à l'angle sud-ouest, Philoe (Maxime Du Camp, 1849)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Vue générale prise à l'angle sud-ouest, Philoe](https://photo19c.chenhua.net/photos/1840s/cle-042f04df-9366b969.jpg)
@@ -84,3 +92,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 盐纸法是纸基印相工艺里最早商业化的路线之一：把纸浸盐后涂敏曝光，影像直接长在纸基上，成本低廉但印出的照片只能存几年就开始退化。1840 年代末的尼罗河旅行正是这类照片的黄金场景——旅行者为文献与猎奇而拍，照片成为游记的插图。Du Camp 的旅行影像集与文字一同出版，是早期「摄影图文书」的代表。
 
 看这张照片先找神庙建筑的轮廓与尼罗河的光线：菲莱的伊西斯神庙在 19 世纪中期尚未整体迁往阿布辛贝对岸（那是 20 世纪 60–70 年代大坝工程带来的迁移），这帧西南角的全景因此是它更早的样子。
+
+## English
+
+Created around 1849 by Maxime Du Camp, Vue générale prise à l'angle sud-ouest, Philoe belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Vue générale prise à l'angle sud-ouest, Philoe (Maxime Du Camp, 1849) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

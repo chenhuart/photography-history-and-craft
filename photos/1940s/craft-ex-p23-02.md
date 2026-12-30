@@ -67,6 +67,14 @@ note: '一张 1946 年 4 月 5 日魁北克图书馆印书专题的照片：记�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 1d6581b397016109c61f39316188870735471dba640b3b6cc14ebd08c36beee6
+description_zh: 本页是一件收录于北美图像序列的摄影文献《1946年的印书现场》，作者或署名为Conrad Poirier，年代著录为5 April 1946 date QS:P571,+1946-04-05T00。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Feature. Printing a Book BAnQ P48S1P13332.jpg (Conrad Poirier, c. 1946) is a photography work from North America,
+  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
+  picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为5 April 1946 date QS:P571,+1946-04-05T00，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Feature. Printing a Book BAnQ P48S1P13332.jpg (Conrad Poirier, 1946) serves as
+  a photography example of selected themes imagery and a point of comparison with related works from the same region and across
+  regions.
 ---
 
 
@@ -75,3 +83,9 @@ image_sha256: 1d6581b397016109c61f39316188870735471dba640b3b6cc14ebd08c36beee6
 一张 1946 年 4 月 5 日魁北克图书馆印书专题的照片：记录署名康拉德·普瓦里耶（Conrad Poirier），藏于魁北克图书馆与档案馆（编号 BAnQ P48S1P13332），来源维基共享资源，公有领域。画面呈现印刷现场的印书工序——从页面到成册：排版、上机、印刷、装订，图片书的最后一百米是把一页页纸变成一本可阅读的书；魁北克图书馆的这组专题照片记录了战后印刷业的现场，是「照片成书」工艺链的一手档案，机器的节拍与工人的配合都在画面里。把照片编进册子的最早形态——排序与编号从那时就是书的语言；1861 年瑞典要塞相册与 1946 年的印书现场，都是「照片成书」的工艺现场：从册页到印刷机，载体在变，「排序」这个动作没变。
 
 这张照片先找印刷机与纸张流——印速与精度的节拍；再看装订与裁切——最后一道工序决定成书的手感。
+
+## English
+
+Feature. Printing a Book BAnQ P48S1P13332.jpg (Conrad Poirier, c. 1946) is a photography work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the North America sequence, Feature. Printing a Book BAnQ P48S1P13332.jpg (Conrad Poirier, 1946) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

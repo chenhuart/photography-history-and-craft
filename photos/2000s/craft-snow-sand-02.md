@@ -68,6 +68,13 @@ note: '一张 2009 年 6 月 30 日由 Lauren 拍摄的英国福比海滩（Form
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 45b26fcd745a7a4bfa1b15cbe6f747ea7fc1f015619c71e924e068691f30f3d1
+description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《福比海滩沙丘》，作者或署名为Lauren，年代著录为2009-06-30。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 2009 and attributed to Lauren, Formby Beach sand dunes - geograph.org.uk - 7042888.jpg uses photographic
+  print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition,
+  comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2009-06-30，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Formby Beach sand dunes - geograph.org.uk - 7042888.jpg (Lauren, 2009) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -76,3 +83,9 @@ image_sha256: 45b26fcd745a7a4bfa1b15cbe6f747ea7fc1f015619c71e924e068691f30f3d1
 一张 2009 年 6 月 30 日由 Lauren 拍摄的英国福比海滩（Formby Beach）沙丘照片：记录来自 geograph.org.uk，来源维基共享资源，授权 CC BY-SA 2.0。画面呈现浅色沙面与沙丘——福比海滩位于英国默西塞德郡，以大面积沙丘著称；浅色沙面同样推高反射率：沙滩摄影的曝光补偿逻辑与雪地一致——大面积反光会把测光表骗向「中灰」，机身测光会欠曝，白成一片的场景在测光表眼里都是「太亮」。雪地拍摄必须加曝光补偿（+1 到 +2 档），或者用入射式测光——白色不等于错误曝光；沙滩同理：浅色的沙在测光表眼里是「太亮」，自动曝光会把画面拍灰，加补偿才能把白还回来。
 
 这张照片先想测光陷阱：沙面的高反射率会让机身以为场景太亮而自动减光；再看沙丘的层次——阴影与亮部的过渡就是曝光补偿的试金石。沙丘的浅色表面在正午光线下反射极强，测光补偿与雪地同理：白色场景的曝光要「反着来」，机身会自动骗你。
+
+## English
+
+Dated around 2009 and attributed to Lauren, Formby Beach sand dunes - geograph.org.uk - 7042888.jpg uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, Formby Beach sand dunes - geograph.org.uk - 7042888.jpg (Lauren, 2009) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

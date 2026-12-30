@@ -39,11 +39,11 @@ license_snapshot:
   fetched_at: '2026-11-09T12:09:09'
   raw_license: Public domain
   credit: Agence Rol. Agence photographique (commanditaire)
-  description: 'Maison éventrée par une bombe de zeppelin, place Cormeille à Levallois [21-3-15] : [photographie
-    de presse] / [Agence Rol] | Sujet : Bombardement aérien Levallois-Perret (Hauts-de-Seine, France) Guerre mondiale
-    (1914-1918) -- Destruction et pillage -- France -- Levallois-Perret Dommages de guerre -- France -- Levallois-Perret
-    Photographie de presse -- 1900-1945 Référence bibliographique : Rol, 44257 Appartient à l’ensemble documentaire
-    : Pho20Rol Couverture : 21 mars 1915 Langue : français | Bibliothèque nationale de France | 1915 date QS:P571,+1915-00-00T00:00:00Z/9'
+  description: 'Maison éventrée par une bombe de zeppelin, place Cormeille à Levallois [21-3-15] : [photographie de presse]
+    / [Agence Rol] | Sujet : Bombardement aérien Levallois-Perret (Hauts-de-Seine, France) Guerre mondiale (1914-1918) --
+    Destruction et pillage -- France -- Levallois-Perret Dommages de guerre -- France -- Levallois-Perret Photographie de
+    presse -- 1900-1945 Référence bibliographique : Rol, 44257 Appartient à l’ensemble documentaire : Pho20Rol Couverture
+    : 21 mars 1915 Langue : français | Bibliothèque nationale de France | 1915 date QS:P571,+1915-00-00T00:00:00Z/9'
   date_original: '1915'
   source_ref: File:Maison éventrée par une bombe de zeppelin, place Cormeille à Levallois (21-3-15) - btv1b6933634g.jpg
   file_or_record: File:Maison éventrée par une bombe de zeppelin, place Cormeille à Levallois (21-3-15) - btv1b6933634g.jpg
@@ -83,6 +83,16 @@ note: '一张 1915 年 3 月 21 日的新闻照片：勒瓦卢瓦-佩雷 Cormeil
   来源为法国国家图书馆 Rol 影像档案（编号 Rol, 44200 系列），公有领域。看这张照片先对比残骸的分布范围：炸弹落点周围的碎砖与坍塌程度，能大致反推爆炸当量——这类现场照片在 1915 年兼具新闻与信息功能，让报纸读者第一次『看见』空袭的破坏方式，恐惧被换算成了可见的砖石。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Maison éventrée par une bombe de zeppelin, place Cormeille à Levallois (21-3-15)》，作者或署名为Agence
+  Rol. Agence photographique，年代著录为1915。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1915 by Agence Rol. Agence photographique, Maison éventrée par une bombe de zeppelin, place
+  Cormeille à Levallois (21-3-15) - btv1b69 belongs to the visual tradition of transregional contexts and is rendered in photographic
+  print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface,
+  then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1915，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Maison éventrée par une bombe de zeppelin, place Cormeille à Levallois
+  (21-3-15) (Agence Rol. Agence photographique, 1915) serves as a photographic print example of selected themes imagery and
+  a point of comparison with related works from the same region and across regions.
 ---
 
 ![Maison éventrée par une bombe de zeppe](https://photo20c.chenhua.net/photos/1910s/auto-8ff7cc8a-f66fdd7a.jpg)
@@ -92,3 +102,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 与同场景另一编号为同一事件的连拍或异角度记录：1915 年 3 月，德国飞艇对巴黎近郊的勒瓦卢瓦实施轰炸，民房被炸开。ROL 图片社为报纸供应这类损毁现场照片，构成一战城市空袭最早的图像档案之一——多角度的记录说明摄影社把空袭当作了可重复采买的新闻题材。
 
 来源为法国国家图书馆 Rol 影像档案（编号 Rol, 44200 系列），公有领域。看这张照片先对比残骸的分布范围：炸弹落点周围的碎砖与坍塌程度，能大致反推爆炸当量——这类现场照片在 1915 年兼具新闻与信息功能，让报纸读者第一次『看见』空袭的破坏方式，恐惧被换算成了可见的砖石。
+
+## English
+
+Created around 1915 by Agence Rol. Agence photographique, Maison éventrée par une bombe de zeppelin, place Cormeille à Levallois (21-3-15) - btv1b69 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Maison éventrée par une bombe de zeppelin, place Cormeille à Levallois (21-3-15) (Agence Rol. Agence photographique, 1915) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

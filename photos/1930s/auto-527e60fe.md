@@ -80,6 +80,13 @@ note: '一张 1930 年的东京街景照片：霞关（Kasumigaseki）左侧街�
   霞关一带的官署建筑在世纪三十年代初已具规模，街道比商业区更规整；写真帖的编辑意识是把各区登记为城市档案，霞关照片与银座、神保町等照片互为对照，构成东京分区图谱。看这张照片先看建筑立面与街道尺度——官署区的街道比商业区更规整；一张照片里的霞关，是东京权力地理的起点。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Kasumigaseki》，作者或署名为大東京写真帖，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Kasumigaseki (the attributed maker, c. 1930) is a photographic print work from East Asia, placed within regional
+  visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling
+  of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为东亚序列补充一件纪实照片样本，年代著录为1930，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the East Asia sequence, Kasumigaseki (the attributed maker, 1930) serves as a photographic print example of
+  selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Kasumigaseki](https://photo20c.chenhua.net/photos/1930s/auto-527e60fe-674c3479.jpg)
@@ -91,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1930 年东京的霞关地区是中央官署集中地；《大東京写真帖》系统登记城市各区，霞关照片因此是行政空间的城市档案，与银座、神保町等商业文化区照片互为对照。
 
 霞关一带的官署建筑在世纪三十年代初已具规模，街道比商业区更规整；写真帖的编辑意识是把各区登记为城市档案，霞关照片与银座、神保町等照片互为对照，构成东京分区图谱。看这张照片先看建筑立面与街道尺度——官署区的街道比商业区更规整；一张照片里的霞关，是东京权力地理的起点。
+
+## English
+
+Kasumigaseki (the attributed maker, c. 1930) is a photographic print work from East Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the East Asia sequence, Kasumigaseki (the attributed maker, 1930) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

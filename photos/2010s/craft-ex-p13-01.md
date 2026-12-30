@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-11T22:42:16'
   raw_license: CC BY-SA 4.0
   credit: Own work
-  description: The photo was taken by mounting a 28mm inverted on a 70-300mm zoom lens to achieve a high magnification,
-    I like being able to see the details of insects, these are beautiful animals. Thanks to the mac
+  description: The photo was taken by mounting a 28mm inverted on a 70-300mm zoom lens to achieve a high magnification, I
+    like being able to see the details of insects, these are beautiful animals. Thanks to the mac
   date_original: '2015-05-15 11:43:53'
   source_ref: File:Wasp eye.jpg
   file_or_record: File:Wasp eye.jpg
@@ -72,6 +72,13 @@ note: '一张 2015 年 5 月 15 日拍摄的黄蜂复眼微距照片，Nunzio Sa
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 351a7f8d6ee84a5ccfc01a1d7f647918a210de460f92d3b460c25f10315ca951
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《黄蜂复眼》，作者或署名为Nunzio Santisi，年代著录为2015-05-15 11:43:53。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Wasp eye.jpg by Nunzio Santisi (c. 2015) is a photographic print work in the regional visual tradition tradition
+  of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and
+  colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2015-05-15 11:43:53，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Wasp eye.jpg (Nunzio Santisi, 2015) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -86,3 +93,9 @@ image_sha256: 351a7f8d6ee84a5ccfc01a1d7f647918a210de460f92d3b460c25f10315ca951
 倒接环加变焦是高倍放大的入门方案：让镜头反接当显微镜用，成本远低于专用微距镜头——黄蜂看世界靠的是马赛克式阵列。
 
 看这张照片先找焦平面上的结构：复眼的小格是否每一只都清晰——微距的锐度考题不是拍得到，是拍得清结构。
+
+## English
+
+Wasp eye.jpg by Nunzio Santisi (c. 2015) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Wasp eye.jpg (Nunzio Santisi, 2015) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

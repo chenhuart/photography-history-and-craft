@@ -68,13 +68,21 @@ note: '一张 1857 年的蛋白印相照片，源站题名「Fallen Statue at th
   1992.236），CC0 开放。
 
 
-  拉美斯anium（Ramesseum）是底比斯西岸拉美西斯二世的葬祭庙，庙前那尊倒伏的巨像（「 Memnon 崩裂之头」）在 19 世纪是浪漫主义时代的名景——雪莱曾为之写诗。Frith 的埃及摄影以商业出版为目的，照片印成
-  album 与明信片 sold 到全欧洲；这张倒伏雕像正是「废墟浪漫」的影像版。蛋白印相是当时商业印相的主流。
+  拉美斯anium（Ramesseum）是底比斯西岸拉美西斯二世的葬祭庙，庙前那尊倒伏的巨像（「 Memnon 崩裂之头」）在 19 世纪是浪漫主义时代的名景——雪莱曾为之写诗。Frith 的埃及摄影以商业出版为目的，照片印成 album 与明信片
+  sold 到全欧洲；这张倒伏雕像正是「废墟浪漫」的影像版。蛋白印相是当时商业印相的主流。
 
 
   看这张照片先找倒伏巨像的体量与人物的比例：一尊神像躺在沙里，被拍成「风景」——1857 年的照片里，古埃及既是考古对象，也是欧洲想象的一部分；Frith 的商业成功正建立在这种双重观看上，而这张倒伏雕像，是「废墟浪漫」最标准的影像样本。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于西亚·北非图像序列的蛋白印相文献《Fallen Statue at the Ramesseum, Thebes》，作者或署名为Francis Frith，年代著录为1857。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1857 by Francis Frith, Fallen Statue at the Ramesseum, Thebes belongs to the visual tradition
+  of West Asia and North Africa and is rendered in albumen print. It can be read as a selected themes image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为西亚·北非序列补充一件蛋白印相样本，年代著录为1857，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the West Asia and North Africa sequence, Fallen Statue at the Ramesseum, Thebes (Francis Frith, 1857) serves
+  as a albumen print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Fallen Statue at the Ramesseum, Thebes](https://photo19c.chenhua.net/photos/1850s/cle-3aefe8fa-a7fa52ab.jpg)
@@ -84,3 +92,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 拉美斯anium（Ramesseum）是底比斯西岸拉美西斯二世的葬祭庙，庙前那尊倒伏的巨像（「 Memnon 崩裂之头」）在 19 世纪是浪漫主义时代的名景——雪莱曾为之写诗。Frith 的埃及摄影以商业出版为目的，照片印成 album 与明信片 sold 到全欧洲；这张倒伏雕像正是「废墟浪漫」的影像版。蛋白印相是当时商业印相的主流。
 
 看这张照片先找倒伏巨像的体量与人物的比例：一尊神像躺在沙里，被拍成「风景」——1857 年的照片里，古埃及既是考古对象，也是欧洲想象的一部分；Frith 的商业成功正建立在这种双重观看上，而这张倒伏雕像，是「废墟浪漫」最标准的影像样本。
+
+## English
+
+Created around 1857 by Francis Frith, Fallen Statue at the Ramesseum, Thebes belongs to the visual tradition of West Asia and North Africa and is rendered in albumen print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the West Asia and North Africa sequence, Fallen Statue at the Ramesseum, Thebes (Francis Frith, 1857) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

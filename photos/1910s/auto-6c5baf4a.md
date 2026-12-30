@@ -39,12 +39,11 @@ license_snapshot:
   fetched_at: '2026-11-09T11:44:30'
   raw_license: Public domain
   credit: Unknown
-  description: Wright biplane on the runway at the Dominguez Hills Air Meet 1912 CHS-14212 | Photograph of a Wright
-    biplane on the runway at the Dominguez Hills Air Meet, 1912. The aircraft is at center and is a frail, wood-and-canvas
-    contraption with two propellers connected to an engine via bicycle chains. Five men are running to the plane.
-    The runway is dirt and is marked by broad chalk lines. A large scoreboard is visible in the distance at center.
-    The shadows of several people are on the edge of the photograph at left. | https://digitallibrary.usc.edu/CS.aspx?VP3=CMS3&VF=Home
-    | 1912
+  description: Wright biplane on the runway at the Dominguez Hills Air Meet 1912 CHS-14212 | Photograph of a Wright biplane
+    on the runway at the Dominguez Hills Air Meet, 1912. The aircraft is at center and is a frail, wood-and-canvas contraption
+    with two propellers connected to an engine via bicycle chains. Five men are running to the plane. The runway is dirt and
+    is marked by broad chalk lines. A large scoreboard is visible in the distance at center. The shadows of several people
+    are on the edge of the photograph at left. | https://digitallibrary.usc.edu/CS.aspx?VP3=CMS3&VF=Home | 1912
   date_original: '1912'
   source_ref: File:Wright biplane on the runway at the Dominguez Hills Air Meet 1912 CHS-14212.jpg
   file_or_record: File:Wright biplane on the runway at the Dominguez Hills Air Meet 1912 CHS-14212.jpg
@@ -79,8 +78,23 @@ note: 一张 1912 年拍摄的纪实照片：一架莱特双翼机停在多米�
   年的多米格斯山飞行场是加州早期航空活动的重要场地，这类飞行表演既是竞赛也是广告；莱特兄弟的飞机以链条传动与前置升降舵为特征，这张照片记录的正是这种机械配置的实物形态。看这张照片先找飞机双翼与链条传动的结构细节，再看五名男子跑向飞机的方式——那是地勤人员推动与稳定飞机的标准动作，也是早期航空运动现场感的来源。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Wright biplane on the runway at the Dominguez Hills Air Meet 1912 CHS-14212》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1912 by the attributed maker, Wright biplane on the runway at the Dominguez Hills Air Meet
+  1912 CHS-14212 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be
+  read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check
+  the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Wright biplane on the runway at the Dominguez Hills Air Meet 1912 CHS-14212
+  (the attributed maker, 1912) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![Wright biplane on the runway at the Do](https://photo20c.chenhua.net/photos/1910s/auto-6c5baf4a-7bf25534.jpg)
 
 一张 1912 年拍摄的纪实照片：一架莱特双翼机停在多米格斯山飞行场的跑道上，飞机位于画面中央，是一具脆弱的木结构与帆布装置，两台螺旋桨通过自行车链条与发动机相连。五名男子正跑向飞机，跑道为土质、以宽粉笔线标记，背景有一块大型记分牌。作者不详，来源为南加州历史学会收藏，经维基共享资源开放，公有领域。1912 年的多米格斯山飞行场是加州早期航空活动的重要场地，这类飞行表演既是竞赛也是广告；莱特兄弟的飞机以链条传动与前置升降舵为特征，这张照片记录的正是这种机械配置的实物形态。看这张照片先找飞机双翼与链条传动的结构细节，再看五名男子跑向飞机的方式——那是地勤人员推动与稳定飞机的标准动作，也是早期航空运动现场感的来源。
+
+## English
+
+Created around 1912 by the attributed maker, Wright biplane on the runway at the Dominguez Hills Air Meet 1912 CHS-14212 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Wright biplane on the runway at the Dominguez Hills Air Meet 1912 CHS-14212 (the attributed maker, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

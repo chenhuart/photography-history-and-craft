@@ -77,6 +77,13 @@ note: '一帧 1860 年代初的无题风景照片：馆藏题名只作 Untitled 
   看这帧照片先找前景与远景的分界——19 世纪风景照惯用清晰的近景压住画面，再把视线交给远处的天空；再看影像的暖灰色调，那是蛋白印相的年龄留下的痕迹。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Untitled (Landscape)》，作者或署名为作者不详（源站未著录），年代著录为early 1860s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1860 by the attributed maker, Untitled (Landscape) belongs to the visual tradition of transregional
+  contexts and is rendered in photographic print. It can be read as a landscape image within regional visual tradition: begin
+  with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为early 1860s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Untitled (Landscape) (the attributed maker, 1860) serves as a photographic
+  print example of landscape imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Untitled (Landscape)](https://photo19c.chenhua.net/photos/1860s/cle-58f53e6a-6993f2be.jpg)
@@ -88,3 +95,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 作者不详并不减损它的价值：19 世纪大量照片来自流水线式的工作室与游历者，许多从未留下姓名，却经博物馆入藏而得以保存。克利夫兰艺术博物馆的摄影收藏覆盖整个 19 世纪，这类无题作品提醒我们：照片首先是一种观看习惯，其次才是某人的作品。CC0 许可下，这张无名风景可被任何人自由使用。
 
 看这帧照片先找前景与远景的分界——19 世纪风景照惯用清晰的近景压住画面，再把视线交给远处的天空；再看影像的暖灰色调，那是蛋白印相的年龄留下的痕迹。
+
+## English
+
+Created around 1860 by the attributed maker, Untitled (Landscape) belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a landscape image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Untitled (Landscape) (the attributed maker, 1860) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

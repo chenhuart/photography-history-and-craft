@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T11:28:34'
   raw_license: Public domain
   credit: NASA images by Reto Stöckli, based on data from NASA and NOAA
-  description: 'Blue Marble Eastern Hemisphere | Composite rendering of the Eastern Hemisphere of Earth, based on
-    data from the Terra and Aqua satellites'' MODIS instruments, the Defense Meteorological Satellite Program ,
-    Space Shuttle Endeavour , and the Radarsat Antarctic Mapping Project , combined by scientists and artists. |
-    Earth Observatory: Twin Blue Marbles | 2007-10-02'
+  description: 'Blue Marble Eastern Hemisphere | Composite rendering of the Eastern Hemisphere of Earth, based on data from
+    the Terra and Aqua satellites'' MODIS instruments, the Defense Meteorological Satellite Program , Space Shuttle Endeavour
+    , and the Radarsat Antarctic Mapping Project , combined by scientists and artists. | Earth Observatory: Twin Blue Marbles
+    | 2007-10-02'
   date_original: '2007'
   source_ref: File:Blue Marble Eastern Hemisphere.jpg
   file_or_record: File:Blue Marble Eastern Hemisphere.jpg
@@ -81,6 +81,13 @@ note: '一帧 2007 年的影像：「蓝色弹珠」东半球版，源站著录�
   看这帧影像先找印度洋与澳洲的边界：海洋在合成图里是「均质」的，陆地才是有纹理的——数据图像的第一印象。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Blue Marble Eastern Hemisphere》，作者或署名为NASA，年代著录为2007。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Blue Marble Eastern Hemisphere (NASA, c. 2007) is a photographic print work from transregional contexts, placed
+  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
+  and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2007，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Blue Marble Eastern Hemisphere (NASA, 2007) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Blue Marble Eastern Hemisphere](https://photo21c.chenhua.net/photos/2000s/auto-6bea2f0e-592ccc18.jpg)
@@ -92,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 蓝色弹珠系列图像的价值在于它把「全球」这个概念从地图投影中解放出来——没有变形的球面视图，是地球作为一颗行星最直观的形象。
 
 看这帧影像先找印度洋与澳洲的边界：海洋在合成图里是「均质」的，陆地才是有纹理的——数据图像的第一印象。
+
+## English
+
+Blue Marble Eastern Hemisphere (NASA, c. 2007) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Blue Marble Eastern Hemisphere (NASA, 2007) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

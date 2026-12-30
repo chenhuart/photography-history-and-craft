@@ -39,11 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T10:06:54'
   raw_license: Public domain
   credit: Edvard Munch
-  description: Children Playing in the Street in Åsgårdstrand title QS:P1476,en:"Children Playing in the Street
-    in Åsgårdstrand " label QS:Len,"Children Playing in the Street in Åsgårdstrand " label QS:Lfr,"Enfants jouant
-    dans le rue à Åsgårdstrand" label QS:Lde,"Spielende Kinder auf der Strasse in Åsgårdstrand" label QS:Lnb,"Lekende
-    barn på gaten i Åsgårdstrand" | W29332 491 | https://www.pubhist.com/person/3776/edvard-munch | from 1901 until
-    1903 date QS:P,+1901-00-00T00:00:00Z/8,P580,+1901-00-00T00:00:00Z/9,P582,+1903-00-00T00:00:00Z/9
+  description: Children Playing in the Street in Åsgårdstrand title QS:P1476,en:"Children Playing in the Street in Åsgårdstrand
+    " label QS:Len,"Children Playing in the Street in Åsgårdstrand " label QS:Lfr,"Enfants jouant dans le rue à Åsgårdstrand"
+    label QS:Lde,"Spielende Kinder auf der Strasse in Åsgårdstrand" label QS:Lnb,"Lekende barn på gaten i Åsgårdstrand" |
+    W29332 491 | https://www.pubhist.com/person/3776/edvard-munch | from 1901 until 1903 date QS:P,+1901-00-00T00:00:00Z/8,P580,+1901-00-00T00:00:00Z/9,P582,+1903-00-00T00:00:00Z/9
   date_original: '1901'
   source_ref: File:Children Playing in the Street in Åsgårdstrand.jpg
   file_or_record: File:Children Playing in the Street in Åsgårdstrand.jpg
@@ -83,6 +82,14 @@ note: '一张 1901 年的纪实照片：挪威奥斯葛兰（Åsgårdstrand）�
   看这张照片先找孩子的游戏与街道的空间关系——街面、房屋与人的比例；再想蒙克的镜头：他用相机记录的世界，后来如何变成画布上的世界。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Children Playing in the Street in Åsgårdstrand》，作者或署名为Edvard Munch，年代著录为1901。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Children Playing in the Street in Åsgårdstrand by Edvard Munch (c. 1901) is a photographic print work in
+  the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how
+  the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1901，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Children Playing in the Street in Åsgårdstrand (Edvard Munch, 1901) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Children Playing in the Street in Åsgå](https://photo20c.chenhua.net/photos/1900s/auto-2d4cf70a-8d2969ba.jpg)
@@ -92,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 奥斯葛兰是蒙克每年夏天的常住地，他的许多名作（包括《呐喊》的原版构思）都从这个小镇获得灵感。蒙克从 1890 年代起用相机拍照，把摄影当作观察与备忘的工具：家人、朋友、风景与街头的日常都是他的素材。这帧儿童在街上游戏的照片属于他摄影档案的「生活侧影」——不是作品，而是画家私人视野里的一秒：木刻房屋、土路、跑动的孩子。世纪之交的小镇摄影大多出自职业照相馆，蒙克这样以画家身份留下的私人影像反而少见。
 
 看这张照片先找孩子的游戏与街道的空间关系——街面、房屋与人的比例；再想蒙克的镜头：他用相机记录的世界，后来如何变成画布上的世界。
+
+## English
+
+Children Playing in the Street in Åsgårdstrand by Edvard Munch (c. 1901) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Children Playing in the Street in Åsgårdstrand (Edvard Munch, 1901) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

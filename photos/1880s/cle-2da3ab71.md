@@ -71,6 +71,14 @@ note: '一张约 1880 年代末的美国风景照片「Hell’s Half Acre, Prism
   1880 年代黄石已被视为国家奇迹，Haynes 的摄影车与工作室在公园周边经营，向游客出售风景照；他后来更成为首个获得官方授权的公园摄影师，其影像定义了公众眼中的黄石。彩泉因藻类沉积出同心色环，「地狱半英亩」则是间歇泉泥沼区——两者都是当时旅游手册上的必看点。看这张照片先找地面的色环与泉口：天然景观被镜头「认证」的那一刻，美国国家公园的图像史才真正开始——风景照片塑造了人们对自然的想象。风景照片塑造了公众对自然的想象——黄石的色环与泥沼，从此有了图像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Hell's Half Acre, Prismatic Springs》，作者或署名为Frank Jay Haynes，年代著录为c. late 1880s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Hell''s Half Acre, Prismatic Springs by Frank Jay Haynes (c. 1880) is a photographic print work in the regional
+  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
+  is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. late 1880s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Hell's Half Acre, Prismatic Springs (Frank Jay Haynes, 1880) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Hell's Half Acre, Prismatic Springs](https://photo19c.chenhua.net/photos/1880s/cle-2da3ab71-284344ac.jpg)
@@ -78,3 +86,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张约 1880 年代末的美国风景照片「Hell’s Half Acre, Prismatic Springs」：黄石地区「地狱半英亩」（Hell’s Half Acre）与彩泉（Prismatic Springs）的景观。记录署名 Frank Jay Haynes（1853–1921），美国最著名的国家公园摄影师之一，现藏克利夫兰艺术博物馆（编号 1992.242），CC0 开放。
 
 1880 年代黄石已被视为国家奇迹，Haynes 的摄影车与工作室在公园周边经营，向游客出售风景照；他后来更成为首个获得官方授权的公园摄影师，其影像定义了公众眼中的黄石。彩泉因藻类沉积出同心色环，「地狱半英亩」则是间歇泉泥沼区——两者都是当时旅游手册上的必看点。看这张照片先找地面的色环与泉口：天然景观被镜头「认证」的那一刻，美国国家公园的图像史才真正开始——风景照片塑造了人们对自然的想象。风景照片塑造了公众对自然的想象——黄石的色环与泥沼，从此有了图像。
+
+## English
+
+Hell's Half Acre, Prismatic Springs by Frank Jay Haynes (c. 1880) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Hell's Half Acre, Prismatic Springs (Frank Jay Haynes, 1880) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

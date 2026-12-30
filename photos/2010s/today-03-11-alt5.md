@@ -49,6 +49,13 @@ event_group_topic: 2011年日本東北地方太平洋近海地震
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: b1814624ceb7a23b020a97f688eb907127d8dbd98c23749ec6bf019e0f5c05c6
+description_zh: 本页是一件收录于世界图像序列的摄影文献《2011年日本東北地方太平洋近海地震 · 影像 5》，作者或署名为作者见 Wikimedia Commons，年代著录为2010-03-11。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: '2011年日本東北地方太平洋近海地震 · 影像 5 by the attributed maker (c. 2010) is a photography work in the regional visual
+  tradition tradition of the world. The image opens a selected themes theme: consider how the main subject is framed, how
+  space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为2010-03-11，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the the world sequence, 2011年日本東北地方太平洋近海地震 · 影像 5 (the attributed maker, 2010) serves as a photography example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 与「2011年日本東北地方太平洋近海地震」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -92,3 +99,9 @@ image_sha256: b1814624ceb7a23b020a97f688eb907127d8dbd98c23749ec6bf019e0f5c05c6
 主题锚 2010-03-11 是记录归属日，图像属地震科学记录，作为灾害分布的档案收录。
 
 看这张图先找颜色梯度：震中附近的红色区与远处的浅色区之间，隔着的不是距离，而是断层滑动的能量分配——烈度图的每一层颜色，都是地震波的脚印：科学图的价值，在于它把「震动」变成可读的空间。
+
+## English
+
+2011年日本東北地方太平洋近海地震 · 影像 5 by the attributed maker (c. 2010) is a photography work in the regional visual tradition tradition of the world. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the the world sequence, 2011年日本東北地方太平洋近海地震 · 影像 5 (the attributed maker, 2010) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.

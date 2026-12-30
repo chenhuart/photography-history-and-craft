@@ -77,6 +77,16 @@ note: '一帧摄于 1865 至 1868 年间、并于 1869 至 1870 年出版的印�
   看这张照片先找楼层的收分与开窗的节奏：上层如何比下层收窄；再看石作的接缝与装饰带——细部特写照片的价值，就在于让石材的岁月显形。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Upper Stories of Akber's Tomb, Secundra》，作者或署名为Louis-Théophile Marie Rousselet，年代著录为1865–68,
+  published 1869–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Upper Stories of Akber's Tomb, Secundra (Louis-Théophile Marie Rousselet, c. 1865) is a photographic print
+  work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look
+  first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
+  and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1865–68, published 1869–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Upper Stories of Akber's Tomb, Secundra (Louis-Théophile Marie Rousselet,
+  1865) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Upper Stories of Akber's Tomb, Secundra](https://photo19c.chenhua.net/photos/1860s/cle-aec75c7a-00ba0b8f.jpg)
@@ -88,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1860 年代的西克里影像常取全景与特写两种格式：全景记录陵墓的几何秩序，特写记录构造细节——卢梭的影集两者兼备，是当时最系统的莫卧儿建筑档案之一。CC0 许可下，这张照片可自由使用。
 
 看这张照片先找楼层的收分与开窗的节奏：上层如何比下层收窄；再看石作的接缝与装饰带——细部特写照片的价值，就在于让石材的岁月显形。
+
+## English
+
+Upper Stories of Akber's Tomb, Secundra (Louis-Théophile Marie Rousselet, c. 1865) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Upper Stories of Akber's Tomb, Secundra (Louis-Théophile Marie Rousselet, 1865) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

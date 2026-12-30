@@ -37,12 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-08T21:27:11'
   raw_license: Public domain
   credit: Louis-Emile Durandelle
-  description: 'The Eiffel Tower: State of the Construction | The Centennial Exposition of 1889 was organized by
-    the French government to commemorate the French Revolution. Bridge engineer Gustave Eiffel''s 984-foot (300-meter)
-    tower of open-lattice wrought iron was selected in a competition to erect a memorial at the exposition. Twice
-    as high as the dome of St. Peter''s in Rome or the Great Pyramid of Giza, nothing like it had ever been built
-    before. This view was made about four months short of the tower''s completion. Louis-Émile Durandelle photographed
-    the tower from a low vantage point to emphasize its monu'
+  description: 'The Eiffel Tower: State of the Construction | The Centennial Exposition of 1889 was organized by the French
+    government to commemorate the French Revolution. Bridge engineer Gustave Eiffel''s 984-foot (300-meter) tower of open-lattice
+    wrought iron was selected in a competition to erect a memorial at the exposition. Twice as high as the dome of St. Peter''s
+    in Rome or the Great Pyramid of Giza, nothing like it had ever been built before. This view was made about four months
+    short of the tower''s completion. Louis-Émile Durandelle photographed the tower from a low vantage point to emphasize
+    its monu'
   date_original: '1888'
   source_ref: File:Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888, grayscale.jpg
   file_or_record: File:Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888, grayscale.jpg
@@ -83,6 +83,13 @@ note: '一张 1888 年的官方档案照片：埃菲尔铁塔施工中的状态�
   看这张照片先找脚手架与塔身钢架的交错，再想施工照片的用途：它们是工程的日志，也是 1889 年博览会的预告。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的官方档案文献《铁塔长到一半的时候》，作者或署名为Louis-Emile Durandelle，年代著录为1888。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: '铁塔长到一半的时候 by Louis-Emile Durandelle (c. 1888) is a photographic print work in the regional visual tradition
+  tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour
+  are organised, and how the source record documents the object.'
+why_here_zh: 该条目为欧洲序列补充一件官方档案样本，年代著录为1888，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 铁塔长到一半的时候 (Louis-Emile Durandelle, 1888) serves as a photographic print example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![铁塔长到一半的时候](https://photo19c.chenhua.net/photos/1880s/1888-eiffel-construction-7bc167a0.jpg)
@@ -92,3 +99,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 迪朗代勒是巴黎的工程记录摄影师，受公司委托为铁塔工地留下了系列照片——这张正属于那一组：钢铁还只是一层层搭起来的骨架，塔身尚未成形，巴黎在它脚下照常过日子。源站著录交代了背景：1889 年万国博览会由法国政府筹办以纪念大革命百年，居斯塔夫·埃菲尔设计的镂空格构锻铁塔在竞赛中中选，作为博览会的纪念建筑；塔高约 300 米（984 英尺），比罗马圣彼得大教堂的穹顶或吉萨大金字塔还要高一倍——此前从未有过这样的建造。照片里它更像一个尚未完工的工地。
 
 看这张照片先找脚手架与塔身钢架的交错，再想施工照片的用途：它们是工程的日志，也是 1889 年博览会的预告。
+
+## English
+
+铁塔长到一半的时候 by Louis-Emile Durandelle (c. 1888) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the Europe sequence, 铁塔长到一半的时候 (Louis-Emile Durandelle, 1888) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

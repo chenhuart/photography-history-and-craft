@@ -80,6 +80,13 @@ note: '一张约 1900 年的纪实照片：朱利安阿尔卑斯山脉（Julijsk
   看这张照片先找山脊线的层叠：近山与远山之间的空气透视就是风景的深度；再看有没有人——若无，则风景纯粹是风景。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Julijske alpe 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1900 by the attributed maker, Julijske alpe 1900 belongs to the visual tradition of transregional
+  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Julijske alpe 1900 (the attributed maker, 1900) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Julijske alpe 1900](https://photo20c.chenhua.net/photos/1900s/auto-daf4bac5-a4358df9.jpg)
@@ -91,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录信息极少，画面内容以「约 1900 年的阿尔卑斯山景」为准，不虚构地点细节；这张照片经收藏机构数字化，公有领域开放。
 
 看这张照片先找山脊线的层叠：近山与远山之间的空气透视就是风景的深度；再看有没有人——若无，则风景纯粹是风景。
+
+## English
+
+Created around 1900 by the attributed maker, Julijske alpe 1900 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Julijske alpe 1900 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

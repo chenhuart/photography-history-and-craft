@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-16T19:58:00'
   raw_license: Public domain
   credit: http://spaceflight.nasa.gov/gallery/images/shuttle/sts-88/html/s88e5049.html
-  description: Just a few feet away from the camera lens onboard Endeavour, the Russian-built Zarya control module
-    and the U.S.-built Unity connecting module are mated in the shuttle's cargo bay
+  description: Just a few feet away from the camera lens onboard Endeavour, the Russian-built Zarya control module and the
+    U.S.-built Unity connecting module are mated in the shuttle's cargo bay
   date_original: '1998-12-07'
   source_ref: File:Zarya and Unity mated in Endeavour cargo bay.jpg
   file_or_record: File:Zarya and Unity mated in Endeavour cargo bay.jpg
@@ -78,6 +78,14 @@ note: '一帧 1998 年 12 月的航天影像：俄罗斯制造的曙光号控制
   补充：画面中两舱对接环咬合处近景，舱体表面工艺差异可见，背景为货舱内壁；帧出自 NASA 档案影像，摄于货舱内。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Zarya and Unity mated in Endeavour cargo bay》，作者或署名为NASA，年代著录为1998-12。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Zarya and Unity mated in Endeavour cargo bay by NASA (c. 1998) is a photographic print work in the regional
+  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
+  is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1998-12，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Zarya and Unity mated in Endeavour cargo bay (NASA, 1998) serves as a
+  photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Zarya and Unity mated in Endeavour cargo bay](https://photo20c.chenhua.net/photos/1990s/auto-edefab1b-e4d9c54f.jpg)
@@ -88,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧影像先找对接缝：两条不同的制造工艺，在同一条缝上对齐——缝的整齐，就是合作的整齐。
 补充：画面中两舱对接环咬合处近景，舱体表面工艺差异可见，背景为货舱内壁；帧出自 NASA 档案影像，摄于货舱内。
+
+## English
+
+Zarya and Unity mated in Endeavour cargo bay by NASA (c. 1998) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Zarya and Unity mated in Endeavour cargo bay (NASA, 1998) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

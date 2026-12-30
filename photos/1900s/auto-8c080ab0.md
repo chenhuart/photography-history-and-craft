@@ -37,9 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-08T22:17:25'
   raw_license: Public domain
   credit: U.S. Government
-  description: Manila La Loma Cemetery 1900 | La Loma Cemetery in Manila in 1900 (now Caloocan City). It was used
-    as a fort by the Filipinos, and was later shelled by Dewey during the Philippine-American War. | Philippine
-    Digital Archive | 1900
+  description: Manila La Loma Cemetery 1900 | La Loma Cemetery in Manila in 1900 (now Caloocan City). It was used as a fort
+    by the Filipinos, and was later shelled by Dewey during the Philippine-American War. | Philippine Digital Archive | 1900
   date_original: '1900'
   source_ref: File:Manila La Loma Cemetery 1900.jpg
   file_or_record: File:Manila La Loma Cemetery 1900.jpg
@@ -84,6 +83,13 @@ note: '一张 1900 年的纪实照片：马尼拉 La Loma 墓园，出自菲律�
   看这张照片先找墓园的建筑与植被，再想源站那句「曾被用作要塞」——一片安葬之地如何变成战场，又如何在照片里恢复为静地。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Manila La Loma Cemetery 1900》，作者或署名为U.S. Government，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Manila La Loma Cemetery 1900 (U.S. Government, c. 1900) is a photographic print work from Southeast Asia,
+  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
+  picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为东南亚序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Southeast Asia sequence, Manila La Loma Cemetery 1900 (U.S. Government, 1900) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Manila La Loma Cemetery 1900](https://photo20c.chenhua.net/photos/1900s/auto-8c080ab0-c7ceb11b.jpg)
@@ -95,3 +101,9 @@ La Loma 墓园是马尼拉北部的历史墓地，1896 年菲律宾革命初期�
 这类由政府机构收藏的影像多出自随军记录或行政档案。公有领域意味着可自由研究，观看时应注意其作为战胜方档案的视角属性。
 
 看这张照片先找墓园的建筑与植被，再想源站那句「曾被用作要塞」——一片安葬之地如何变成战场，又如何在照片里恢复为静地。
+
+## English
+
+Manila La Loma Cemetery 1900 (U.S. Government, c. 1900) is a photographic print work from Southeast Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the Southeast Asia sequence, Manila La Loma Cemetery 1900 (U.S. Government, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

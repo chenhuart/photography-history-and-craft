@@ -60,14 +60,22 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/8/8d/Example_portrait_with_three-point_lighting%2C_by_James_Jeffrey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/8d/Example_portrait_with_three-point_lighting%2C_by_James_Jeffrey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: '一张 2007 年 10 月 23 日由 James Jeffrey 拍摄的三点布光人像样张照片：记录来源维基共享资源，授权 CC BY 2.0。画面呈现三点布光的示例人像——原图说明记录了配置：300 瓦主光加
-  150 瓦轮廓光；主光定调、辅光补暗、轮廓光分离背景：主光与辅光的光比决定反差，轮廓光把主体从背景里拎出来，三盏灯各司其职，缺一盏画面就塌一角。这是人像布光的最小完整方案，从背面与正面两个视角看灯位关系一目了然——布光的学习方式就是「看灯位图、看样张」交替进行，灯是原因，影是结果。
+note: '一张 2007 年 10 月 23 日由 James Jeffrey 拍摄的三点布光人像样张照片：记录来源维基共享资源，授权 CC BY 2.0。画面呈现三点布光的示例人像——原图说明记录了配置：300 瓦主光加 150 瓦轮廓光；主光定调、辅光补暗、轮廓光分离背景：主光与辅光的光比决定反差，轮廓光把主体从背景里拎出来，三盏灯各司其职，缺一盏画面就塌一角。这是人像布光的最小完整方案，从背面与正面两个视角看灯位关系一目了然——布光的学习方式就是「看灯位图、看样张」交替进行，灯是原因，影是结果。
 
 
   三点布光先找三角：主光、辅光、轮廓光围着被摄体成三角——光比定反差，轮廓光定分离；再看样张的明暗：主光侧的脸是亮部，辅光侧的暗部保留细节——光比的控制就是情绪的控制。三点布光的瓦数配比（300:150）说明轮廓光不必太强：它的任务是「勾边」不是「照明」，抢了主光的风头就本末倒置。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 35d4e72ab5470feb4abe02c4c3fe4c552976d90990526f1007ef9a00b66204db
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《三点布光人像样张》，作者或署名为James Jeffrey，年代著录为2007-10-23 22:19:51。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2007 by James Jeffrey, Example portrait with three-point lighting, by James Jeffrey.jpg belongs
+  to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes
+  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
+  and rights.'
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2007-10-23 22:19:51，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Example portrait with three-point lighting, by James Jeffrey.jpg (James
+  Jeffrey, 2007) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 
@@ -76,3 +84,9 @@ image_sha256: 35d4e72ab5470feb4abe02c4c3fe4c552976d90990526f1007ef9a00b66204db
 一张 2007 年 10 月 23 日由 James Jeffrey 拍摄的三点布光人像样张照片：记录来源维基共享资源，授权 CC BY 2.0。画面呈现三点布光的示例人像——原图说明记录了配置：300 瓦主光加 150 瓦轮廓光；主光定调、辅光补暗、轮廓光分离背景：主光与辅光的光比决定反差，轮廓光把主体从背景里拎出来，三盏灯各司其职，缺一盏画面就塌一角。这是人像布光的最小完整方案，从背面与正面两个视角看灯位关系一目了然——布光的学习方式就是「看灯位图、看样张」交替进行，灯是原因，影是结果。
 
 三点布光先找三角：主光、辅光、轮廓光围着被摄体成三角——光比定反差，轮廓光定分离；再看样张的明暗：主光侧的脸是亮部，辅光侧的暗部保留细节——光比的控制就是情绪的控制。三点布光的瓦数配比（300:150）说明轮廓光不必太强：它的任务是「勾边」不是「照明」，抢了主光的风头就本末倒置。
+
+## English
+
+Created around 2007 by James Jeffrey, Example portrait with three-point lighting, by James Jeffrey.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Example portrait with three-point lighting, by James Jeffrey.jpg (James Jeffrey, 2007) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

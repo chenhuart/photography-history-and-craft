@@ -37,12 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-08T22:12:31'
   raw_license: No restrictions
   credit: National Library of Medicine
-  description: 'Northampton General Hospital, Grafton Ward, Men''s Surgical | Collection: Images from the History
-    of Medicine (IHM) Contributor(s): Zwerdling, Michael, former owner Publication: [England] : [publisher not identified],
-    [between 1900 and 1910?] Language(s): English Format: Still image Subject(s): Nurses, Patients'' Rooms, Patients,
-    Northampton General Hospital, (Northampton, England) Genre(s): Postcards Abstract: Black and white photograph
-    of the men''s surgical ward at Northampton General Hospital. There are multiple beds with male patients and
-    many doctors and nurses are standing among them. A nu'
+  description: 'Northampton General Hospital, Grafton Ward, Men''s Surgical | Collection: Images from the History of Medicine
+    (IHM) Contributor(s): Zwerdling, Michael, former owner Publication: [England] : [publisher not identified], [between 1900
+    and 1910?] Language(s): English Format: Still image Subject(s): Nurses, Patients'' Rooms, Patients, Northampton General
+    Hospital, (Northampton, England) Genre(s): Postcards Abstract: Black and white photograph of the men''s surgical ward
+    at Northampton General Hospital. There are multiple beds with male patients and many doctors and nurses are standing among
+    them. A nu'
   date_original: '1905'
   source_ref: File:Northampton General Hospital, Grafton Ward, Men's Surgical.jpg
   file_or_record: File:Northampton General Hospital, Grafton Ward, Men's Surgical.jpg
@@ -75,8 +75,8 @@ image_original_sha256: d41d8434f735693e0f8aee68bd91bdfd6bb666f1ce87cf2c52d7e4739
 image_processing: long-edge-1600-q82
 title_original: 'Northampton General Hospital, Grafton '
 title_note: 按源站描述补全题名
-note: '一张约 1900 至 1910 年的黑白纪实照片：北安普敦综合医院（Northampton General Hospital）的 Grafton 病房男外科病房，出自美国国家医学图书馆医学史影像集（IHM），收藏者
-  Michael Zwerdling，出版地英国，出版者不详，来源声明为「无已知复制限制」。
+note: '一张约 1900 至 1910 年的黑白纪实照片：北安普敦综合医院（Northampton General Hospital）的 Grafton 病房男外科病房，出自美国国家医学图书馆医学史影像集（IHM），收藏者 Michael
+  Zwerdling，出版地英国，出版者不详，来源声明为「无已知复制限制」。
 
 
   世纪之交的英国综合医院病房记录，属于医学社会史的一手材料：病房按性别与科室分区（这张即「男外科」），病床、护理站与窗户构成病房的标准配置；护士与病患的形象出现在画面中，病房的秩序即医疗秩序的可视化。IHM 收藏把这类照片归入「医院建筑、护士、病房」类目，是医学史研究的常用档案——病房摄影在
@@ -86,6 +86,16 @@ note: '一张约 1900 至 1910 年的黑白纪实照片：北安普敦综合医�
   看这张照片先找病床的间距与窗户：世纪之交病房的排列不是审美，是通风与照明的卫生观念——那年代的医学写在空间里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Northampton General Hospital, Grafton Ward, Men's Surgical》，作者或署名为National Library
+  of Medicine，年代著录为1905。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Northampton General Hospital, Grafton Ward, Men''s Surgical by National Library of Medicine (c. 1905) is
+  a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected
+  themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
+  the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1905，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Northampton General Hospital, Grafton Ward, Men's Surgical (National
+  Library of Medicine, 1905) serves as a photographic print example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 ![Northampton General Hospital, Grafton Ward, Men's Surgical](https://photo20c.chenhua.net/photos/1900s/auto-5e1cd991-d41d8434.jpg)
@@ -95,3 +105,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 世纪之交的英国综合医院病房记录，属于医学社会史的一手材料：病房按性别与科室分区（这张即「男外科」），病床、护理站与窗户构成病房的标准配置；护士与病患的形象出现在画面中，病房的秩序即医疗秩序的可视化。IHM 收藏把这类照片归入「医院建筑、护士、病房」类目，是医学史研究的常用档案——病房摄影在 19 世纪末随医院建筑改革而流行，记录的是「科学医学」的空间证据。照片经维基共享资源开放。
 
 看这张照片先找病床的间距与窗户：世纪之交病房的排列不是审美，是通风与照明的卫生观念——那年代的医学写在空间里。
+
+## English
+
+Northampton General Hospital, Grafton Ward, Men's Surgical by National Library of Medicine (c. 1905) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Northampton General Hospital, Grafton Ward, Men's Surgical (National Library of Medicine, 1905) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

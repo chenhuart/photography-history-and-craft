@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-12-10T21:55:10'
   raw_license: CC BY-SA 3.0
   credit: Own work
-  description: View from Felsenegg towards the upper Zürichsee and the alps shortly before the sunrise. This is
-    a tone-mapped HDR image from an exposure bracket.
+  description: View from Felsenegg towards the upper Zürichsee and the alps shortly before the sunrise. This is a tone-mapped
+    HDR image from an exposure bracket.
   date_original: Taken on 15 January 2020, 07:40:24
   source_ref: File:Felsenegg sunrise HDR 20200115.jpg
   file_or_record: File:Felsenegg sunrise HDR 20200115.jpg
@@ -61,8 +61,7 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Felsenegg_sunrise_HDR_20200115.jpg/1920px-Felsenegg_sunrise_HDR_20200115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/e5/Felsenegg_sunrise_HDR_20200115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-note: '一张 2020 年 1 月 15 日早晨 7 时 40 分拍摄的照片：瑞士 Felsenegg 日出 HDR，Daniel Kraft 摄，CC BY-SA 3.0 授权；源站题名即「Felsenegg 日出
-  HDR 20200115」。
+note: '一张 2020 年 1 月 15 日早晨 7 时 40 分拍摄的照片：瑞士 Felsenegg 日出 HDR，Daniel Kraft 摄，CC BY-SA 3.0 授权；源站题名即「Felsenegg 日出 HDR 20200115」。
 
   原注的读法是「单帧拍不全的光比」：用包围曝光序列合成后天空与地面细节兼得。高动态范围合成：单帧拍不全的光比，用包围曝光序列合成；天空与地面同时压住，高光与阴影都保留细节——城市题材与日出日落的常用做法，但要小心光晕与噪点放大。
 
@@ -72,6 +71,13 @@ note: '一张 2020 年 1 月 15 日早晨 7 时 40 分拍摄的照片：瑞士 F
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: fca3b215e8ac44ac63f0fdc88925afc50a53bd729aaac69439a9bc3fd692a2d6
+description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《Felsenegg 日出 HDR》，作者或署名为Daniel Kraft，年代著录为Taken on 15 January 2020, 07:40:24。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2020 by Daniel Kraft, Felsenegg sunrise HDR 20200115.jpg belongs to the visual tradition of
+  Europe and is rendered in photographic print. It can be read as a landscape image within regional visual tradition: begin
+  with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为Taken on 15 January 2020, 07:40:24，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Felsenegg sunrise HDR 20200115.jpg (Daniel Kraft, 2020) serves as a photographic print
+  example of landscape imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -84,3 +90,9 @@ image_sha256: fca3b215e8ac44ac63f0fdc88925afc50a53bd729aaac69439a9bc3fd692a2d6
 看这张 HDR 先查光晕：天空与地面交界处的亮边是合成的破绽——好的 HDR 让光比消失得无痕，日出时分的天空最考验这一点：太阳附近的高光与山脊的阴影光比极大，单帧必然顾此失彼，包围曝光序列才是正解。
 
 这张 HDR 记录的是日内瓦湖北岸山脊的日出：太阳尚未翻过山线，天空已呈橙蓝渐变，山体只余轮廓——高差与光比都摆在明面上，是检验 HDR 合成质量的天然考题。
+
+## English
+
+Created around 2020 by Daniel Kraft, Felsenegg sunrise HDR 20200115.jpg belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a landscape image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, Felsenegg sunrise HDR 20200115.jpg (Daniel Kraft, 2020) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

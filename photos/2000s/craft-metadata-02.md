@@ -67,6 +67,13 @@ note: '一张 2008 年 12 月 1 日（依据 Exif 数据）由 Edward Xuereb 拍
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: ac0e02ea01913301f24dcb51481528277617ae6a28dec6b79417f22ff23dd4b4
+description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《TFT 屏幕特写》，作者或署名为Edward Xuereb，年代著录为1 December 2008, 17:14:25 (according to 。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2008 by Edward Xuereb, LCD TFT Screen Closeup.jpg belongs to the visual tradition of transregional
+  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
+  begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为1 December 2008, 17:14:25 (according to ，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, LCD TFT Screen Closeup.jpg (Edward Xuereb, 2008) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 
@@ -75,3 +82,9 @@ image_sha256: ac0e02ea01913301f24dcb51481528277617ae6a28dec6b79417f22ff23dd4b4
 一张 2008 年 12 月 1 日（依据 Exif 数据）由 Edward Xuereb 拍摄的 TFT 屏幕特写照片：记录来源维基共享资源，公有领域。画面呈现 LCD TFT 屏幕的像素特写——像素点阵在近距离下现形；元数据住在文件头里，屏幕是读取它的第一现场：拍摄参数、时间、地点、版权信息都在文件头；没有元数据，照片的时间地点全靠猜，一张照片的「身份」全靠这层看不见的档案。文件重命名、EXIF 清洗都会让元数据丢失——元数据是照片的身份档案，丢了它照片就成了无名氏；社交平台的转发压缩也会洗掉一部分元数据，身份在传播中一层层掉。
 
 照片先查文件头：拍摄参数、时间、版权——元数据是照片的身份档案；再看屏幕的像素点阵——显示设备本身就是「读元数据」的窗口：屏幕上每一像素都由文件头里的数据驱动。元数据的完整性也影响照片的归档价值：机构收藏要求每张照片带完整的拍摄信息与版权状态，文件头就是「出生证明」。
+
+## English
+
+Created around 2008 by Edward Xuereb, LCD TFT Screen Closeup.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, LCD TFT Screen Closeup.jpg (Edward Xuereb, 2008) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

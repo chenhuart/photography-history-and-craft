@@ -37,12 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-08T22:12:26'
   raw_license: Public domain
   credit: Item is held by John Oxley Library, State Library of Queensland.
-  description: StateLibQld 1 112832 Interior view of a classroom, 1910-1920 | Interior view of a classroom, 1910-1920.
-    View of students being weighed and measured in a classroom, 1910-1920. A woman measures the height of one boy
-    who stands against the ruler next to the door. Another woman weighs a boy who stands on some scales in front
-    of the blackboard. The teacher? stands next to the windows on the right. A clock can be seen against the wall
-    on the left. An eye testing chart hangs from the door. Students with chalk boards sit at their desks. | Item
-    is held by John Oxley Library, State Library of Queensland
+  description: StateLibQld 1 112832 Interior view of a classroom, 1910-1920 | Interior view of a classroom, 1910-1920. View
+    of students being weighed and measured in a classroom, 1910-1920. A woman measures the height of one boy who stands against
+    the ruler next to the door. Another woman weighs a boy who stands on some scales in front of the blackboard. The teacher?
+    stands next to the windows on the right. A clock can be seen against the wall on the left. An eye testing chart hangs
+    from the door. Students with chalk boards sit at their desks. | Item is held by John Oxley Library, State Library of Queensland
   date_original: '1910'
   source_ref: File:StateLibQld 1 112832 Interior view of a classroom, 1910-1920.jpg
   file_or_record: File:StateLibQld 1 112832 Interior view of a classroom, 1910-1920.jpg
@@ -78,8 +77,24 @@ title_note: 按源站描述补全题名
 note: 一张约 1910 至 1920 年间拍摄的纪实照片：教室的内部，记录学生在教室内接受身高与体重测量的场景。藏于昆士兰州立图书馆约翰·奥克斯利图书馆，编号 StateLibQld 1 112832，来源为维基共享资源，公有领域。源站著录记载：一名妇女在为一名男孩测量身高，男孩站在门边的标尺旁；另一名妇女在给一名站在秤上的男孩称体重；教师站在右侧窗边；画面中还有一名儿童。这类照片属于学校卫生检查的记录——二十世纪初公共卫生运动推进，学校成为体检与记录的场所，身高体重测量是标准项目。这类照片多为银盐印相，画面记录性强、没有布置。看这张照片先找测量工具的布局——标尺与秤的位置暗示着检查的流程；再看教师与学生的位置关系，那是学校卫生检查的日常场景，也是那个年代教育记录的一部分。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《StateLibQld 1 112832 Interior view of a classroom, 1910-1920》，作者或署名为State Library of
+  Queensland，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1910 by State Library of Queensland, StateLibQld 1 112832 Interior view of a classroom, 1910-1920
+  belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected
+  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
+  cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, StateLibQld 1 112832 Interior view of a classroom, 1910-1920 (State Library
+  of Queensland, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![StateLibQld 1 112832 Interior view of a classroom, 1910-1920](https://photo20c.chenhua.net/photos/1910s/auto-3d396e8f-8b572ecf.jpg)
 
 一张约 1910 至 1920 年间拍摄的纪实照片：教室的内部，记录学生在教室内接受身高与体重测量的场景。藏于昆士兰州立图书馆约翰·奥克斯利图书馆，编号 StateLibQld 1 112832，来源为维基共享资源，公有领域。源站著录记载：一名妇女在为一名男孩测量身高，男孩站在门边的标尺旁；另一名妇女在给一名站在秤上的男孩称体重；教师站在右侧窗边；画面中还有一名儿童。这类照片属于学校卫生检查的记录——二十世纪初公共卫生运动推进，学校成为体检与记录的场所，身高体重测量是标准项目。这类照片多为银盐印相，画面记录性强、没有布置。看这张照片先找测量工具的布局——标尺与秤的位置暗示着检查的流程；再看教师与学生的位置关系，那是学校卫生检查的日常场景，也是那个年代教育记录的一部分。
+
+## English
+
+Created around 1910 by State Library of Queensland, StateLibQld 1 112832 Interior view of a classroom, 1910-1920 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, StateLibQld 1 112832 Interior view of a classroom, 1910-1920 (State Library of Queensland, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

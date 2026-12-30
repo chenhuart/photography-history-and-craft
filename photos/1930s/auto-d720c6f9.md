@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T10:15:26'
   raw_license: Public domain
   credit: Lewis Hine
-  description: Scott's Run, West Virginia. [Unemployed miner.] | U.S. National Archives and Records Administration
-    | 19 March 1937 date QS:P571,+1937-03-19T00:00:00Z/11
+  description: Scott's Run, West Virginia. [Unemployed miner.] | U.S. National Archives and Records Administration | 19 March
+    1937 date QS:P571,+1937-03-19T00:00:00Z/11
   date_original: '1937'
   source_ref: File:Scott's Run, West Virginia. (Unemployed miner.) - NARA - 518414.jpg
   file_or_record: File:Scott's Run, West Virginia. (Unemployed miner.) - NARA - 518414.jpg
@@ -84,6 +84,15 @@ note: '一张 1937 年 3 月 19 日的纪实照片：西弗吉尼亚州 斯科�
   的镜头始终对准劳动的尊严。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Scott's Run, West Virginia. (Unemployed miner.) - NARA - 518414》，作者或署名为Lewis Hine，年代著录为1937。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Scott's Run, West Virginia. (Unemployed miner.) - NARA - 518414 (Lewis Hine, c. 1937) is a photographic print
+  work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first
+  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1937，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Scott's Run, West Virginia. (Unemployed miner.) - NARA - 518414 (Lewis Hine, 1937)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Scott's Run, West Virginia. (Unemployed miner.) - NARA - 518414](https://photo20c.chenhua.net/photos/1930s/auto-d720c6f9-f43da6ef.jpg)
@@ -95,3 +104,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1937 年西弗吉尼亚州的采矿业受大萧条冲击严重，斯科茨朗（Scotts Run） 是矿区小镇；Hine 的劳工摄影（从童工委员会到Resettlement Administration）定义了美国社会纪实摄影；这张照片因此是劳工史与摄影史的双重档案。
 
 1937 年西弗吉尼亚州采矿业受大萧条冲击严重，斯科茨朗（Scotts Run） 是矿区小镇；Hine 的劳工摄影定义了美国社会纪实摄影，这张照片因此是劳工史与摄影史的双重档案，失业矿工的面容是微观证据。看这张照片先找矿工的面容与姿态——失业者的身体语言；一张照片里的矿工，是工业城镇萧条的肖像，Hine 的镜头始终对准劳动的尊严。
+
+## English
+
+Scott's Run, West Virginia. (Unemployed miner.) - NARA - 518414 (Lewis Hine, c. 1937) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the North America sequence, Scott's Run, West Virginia. (Unemployed miner.) - NARA - 518414 (Lewis Hine, 1937) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

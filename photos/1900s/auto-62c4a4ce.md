@@ -81,6 +81,14 @@ note: '一张约 1900 至 1927 年的明信片：澳大利亚新南威尔士州�
   看这张明信片先找砖窑与砖堆的布局：一座砖厂的空间，就是它的产量与运输路线的平面图。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的明信片文献《SLNSW 796562 Brickworks Lithgow》，作者或署名为Broadhurst, William Henry, 1855-1927，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1900 and attributed to Broadhurst, William Henry, 1855-1927, SLNSW 796562 Brickworks Lithgow
+  uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part
+  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为跨地域序列补充一件明信片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, SLNSW 796562 Brickworks Lithgow (Broadhurst, William Henry, 1855-1927,
+  1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![SLNSW 796562 Brickworks Lithgow](https://photo20c.chenhua.net/photos/1900s/auto-62c4a4ce-206c5864.jpg)
@@ -90,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 利思戈是新南威尔士中西部的工业城镇，因煤与黏土资源在 19 世纪后期兴起：铁路、砖厂与陶瓷厂是它的工业底色，砖窑为悉尼与蓝山的建筑业供砖。砖厂影像属于世纪之交澳大利亚「工业景观」照片的常见类型——窑炉、砖堆、独轮车与铁路侧线构成画面的主角，是「工业小镇」形象的自我展示。Broadhurst 明信片公司以本地风景与乡镇街景见长。照片经维基共享资源开放，公有领域。
 
 看这张明信片先找砖窑与砖堆的布局：一座砖厂的空间，就是它的产量与运输路线的平面图。
+
+## English
+
+Dated around 1900 and attributed to Broadhurst, William Henry, 1855-1927, SLNSW 796562 Brickworks Lithgow uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, SLNSW 796562 Brickworks Lithgow (Broadhurst, William Henry, 1855-1927, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

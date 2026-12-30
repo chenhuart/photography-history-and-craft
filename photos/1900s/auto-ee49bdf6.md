@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-08T22:19:20'
   raw_license: Public domain
   credit: José María Cao (1862-1918)
-  description: Bandera argentina cao 1900 | La Bandera Argentina , short poem published in Caras y Caretas magazine
-    | Caras y Caretas | 1900
+  description: Bandera argentina cao 1900 | La Bandera Argentina , short poem published in Caras y Caretas magazine | Caras
+    y Caretas | 1900
   date_original: '1900'
   source_ref: File:Bandera argentina cao 1900.jpg
   file_or_record: File:Bandera argentina cao 1900.jpg
@@ -69,12 +69,12 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: a21df3a7d141648a8740fa1e7a90f357144f5f632d1aa5f58b717267b5cc7515
 image_processing: long-edge-1600-q82
-note: '一张 1900 年的影像记录：题为「Bandera argentina」（阿根廷国旗）的照片，记录署名 José María Cao，来源维基共享资源，公有领域；源站著录注明：La Bandera Argentina
-  是发表在 Caras y Caretas 杂志上的一首短诗。
+note: '一张 1900 年的影像记录：题为「Bandera argentina」（阿根廷国旗）的照片，记录署名 José María Cao，来源维基共享资源，公有领域；源站著录注明：La Bandera Argentina 是发表在 Caras
+  y Caretas 杂志上的一首短诗。
 
 
-  Caras y Caretas 是阿根廷世纪之交最重要的通俗杂志之一，由何桑·冈萨雷斯（José González）等人创办，内容涵盖政治讽刺、文学与笑话；这张照片与杂志上那首题为《阿根廷国旗》的短诗相关，记录署名 Cao（José
-  María Cao，1862–1918）可能是插图作者或照片的拍摄者。看这张记录先注意图像与文字的关系：一首诗与一张照片的并置，说明这张照片可能源自杂志的插图页。源站著录信息有限，正文按标题与署名展开，不虚构画面细节。
+  Caras y Caretas 是阿根廷世纪之交最重要的通俗杂志之一，由何桑·冈萨雷斯（José González）等人创办，内容涵盖政治讽刺、文学与笑话；这张照片与杂志上那首题为《阿根廷国旗》的短诗相关，记录署名 Cao（José María
+  Cao，1862–1918）可能是插图作者或照片的拍摄者。看这张记录先注意图像与文字的关系：一首诗与一张照片的并置，说明这张照片可能源自杂志的插图页。源站著录信息有限，正文按标题与署名展开，不虚构画面细节。
 
 
   1900 年的阿根廷正经历现代化与移民浪潮；Caras y Caretas 的插图与照片是城市公共文化的日常一部分。这张照片公有领域开放。
@@ -83,6 +83,13 @@ note: '一张 1900 年的影像记录：题为「Bandera argentina」（阿根�
   看这张照片先找图像与诗的关系：画面是国旗、人群还是别的场景；再想杂志语境——一首国旗诗配一张照片，是爱国主题的图文合成品。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Bandera argentina cao 1900》，作者或署名为José María Cao，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Bandera argentina cao 1900 (José María Cao, c. 1900) is a photographic print work from transregional contexts,
+  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
+  picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Bandera argentina cao 1900 (José María Cao, 1900) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Bandera argentina cao 1900](https://photo20c.chenhua.net/photos/1900s/auto-ee49bdf6-a21df3a7.jpg)
@@ -94,3 +101,9 @@ Caras y Caretas 是阿根廷世纪之交最重要的通俗杂志之一，由何�
 1900 年的阿根廷正经历现代化与移民浪潮；Caras y Caretas 的插图与照片是城市公共文化的日常一部分。这张照片公有领域开放。
 
 看这张照片先找图像与诗的关系：画面是国旗、人群还是别的场景；再想杂志语境——一首国旗诗配一张照片，是爱国主题的图文合成品。
+
+## English
+
+Bandera argentina cao 1900 (José María Cao, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Bandera argentina cao 1900 (José María Cao, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

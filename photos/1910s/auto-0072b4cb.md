@@ -37,9 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T10:22:57'
   raw_license: Public domain
   credit: Hiram Bingham III
-  description: 'A view of the interior of the Temple of the Three Windows, looking north: Macchu Pichu | The monolith
-    is grooved at its top, evidently to support a wooden rafter | Yale University Manuscripts & Archives Digital
-    Images Database [1] | 24 July 1911 date QS:P571,+1911-07-24T00:00:00Z/11'
+  description: 'A view of the interior of the Temple of the Three Windows, looking north: Macchu Pichu | The monolith is grooved
+    at its top, evidently to support a wooden rafter | Yale University Manuscripts & Archives Digital Images Database [1]
+    | 24 July 1911 date QS:P571,+1911-07-24T00:00:00Z/11'
   date_original: '1911'
   source_ref: File:Agustín Lizárraga signature on Temple of Three Windows of Machu Picchu.jpg
   file_or_record: File:Agustín Lizárraga signature on Temple of Three Windows of Machu Picchu.jpg
@@ -76,8 +76,22 @@ note: 一张 1911 年 7 月 24 日拍摄的纪实照片：秘鲁马丘比丘的�
   1911 年春沿当地山间小径首次抵达这片遗址并把消息带回，同年七月带队重返，照片即拍于这次考察期间；1911 至 1915 年间的数次考察由耶鲁大学与国家地理学会资助，照片与文书一起构成马丘比丘面向世界的最早档案。三窗庙是三扇窗洞的石构建筑，凹槽石梁是印加石工与木构结合的做法——凹槽承托木梁，说明屋顶早已不存，留下的是石头的骨架。看这张照片先看三窗庙的内部结构：三扇窗洞、石墙的砌法，以及顶部凹槽石梁的构造细节，那是印加建筑工艺的实物证据。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Agustín Lizárraga signature on Temple》，作者或署名为Hiram Bingham III，年代著录为1911。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1911 by Hiram Bingham III, Agustín Lizárraga signature on Temple belongs to the visual tradition
+  of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1911，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Agustín Lizárraga signature on Temple (Hiram Bingham III, 1911) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Agustín Lizárraga signature on Temple](https://photo20c.chenhua.net/photos/1910s/auto-0072b4cb-bc0e1302.jpg)
 
 一张 1911 年 7 月 24 日拍摄的纪实照片：秘鲁马丘比丘的「三窗庙」内部，一块顶部刻有凹槽的石碑，凹槽显然用于承托木梁。作者为耶鲁大学探险队长海勒姆·宾厄姆，来源为维基共享资源，公有领域。文件名提到庙内石壁上有阿古斯丁·利萨拉加的刻名。宾厄姆在 1911 年春沿当地山间小径首次抵达这片遗址并把消息带回，同年七月带队重返，照片即拍于这次考察期间；1911 至 1915 年间的数次考察由耶鲁大学与国家地理学会资助，照片与文书一起构成马丘比丘面向世界的最早档案。三窗庙是三扇窗洞的石构建筑，凹槽石梁是印加石工与木构结合的做法——凹槽承托木梁，说明屋顶早已不存，留下的是石头的骨架。看这张照片先看三窗庙的内部结构：三扇窗洞、石墙的砌法，以及顶部凹槽石梁的构造细节，那是印加建筑工艺的实物证据。
+
+## English
+
+Created around 1911 by Hiram Bingham III, Agustín Lizárraga signature on Temple belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Agustín Lizárraga signature on Temple (Hiram Bingham III, 1911) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

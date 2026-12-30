@@ -37,10 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T11:42:03'
   raw_license: Public domain
   credit: Photochrom Print Collection
-  description: 'The Alps, Berne, Switzerland | Forms part of: Views of Switzerland in the Photochrom print collection.;
-    Title from the Detroit Publishing Co., Catalogue J-foreign section, Detroit, Mich. : Detroit Publishing Company,
-    1905.; Print no. "6663". | Library of Congress Catalog: http://lccn.loc.gov/2001701105 | between 1890 and 1900
-    date QS:P571,+1500-00-00T00:00:00Z/6,P1319,+1890-00-00T00:00:00Z/9,P1326,+1900-00-00T00:00:00Z/9'
+  description: 'The Alps, Berne, Switzerland | Forms part of: Views of Switzerland in the Photochrom print collection.; Title
+    from the Detroit Publishing Co., Catalogue J-foreign section, Detroit, Mich. : Detroit Publishing Company, 1905.; Print
+    no. "6663". | Library of Congress Catalog: http://lccn.loc.gov/2001701105 | between 1890 and 1900 date QS:P571,+1500-00-00T00:00:00Z/6,P1319,+1890-00-00T00:00:00Z/9,P1326,+1900-00-00T00:00:00Z/9'
   date_original: '1890'
   source_ref: File:The Alps, Berne, Switzerland-LCCN2001701105.jpg
   file_or_record: File:The Alps, Berne, Switzerland-LCCN2001701105.jpg
@@ -71,8 +70,7 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: c1a1f94a9ccbb1337dd42c732aa2882e1f6bfa3b0fe6ebc8bb9a31432663c739
 image_processing: long-edge-1600-q82
-note: '一幅约 1890 至 1900 年的 Photochrom（石印彩色）印刷品：瑞士伯尔尼州的阿尔卑斯山景。记录出自 Photochrom 印刷品集，编号 6663，属美国国会图书馆藏；由底特律出版公司于 1905
-  年编目，现经维基共享资源开放，公有领域。
+note: '一幅约 1890 至 1900 年的 Photochrom（石印彩色）印刷品：瑞士伯尔尼州的阿尔卑斯山景。记录出自 Photochrom 印刷品集，编号 6663，属美国国会图书馆藏；由底特律出版公司于 1905 年编目，现经维基共享资源开放，公有领域。
 
 
   伯尔尼高地（Bernese Oberland）是 19 世纪瑞士旅游的发动机：少女峰、图恩湖与因特拉肯自 1830 年代起就是「大旅行」的必到之地，铁路与登山向导业把雪山变成可抵达的风景。Photochrom 工艺出现后，这些山景被成批彩色复制——黑白底片分色套印，一张几分钱，比手绘水彩便宜百倍。此帧属「瑞士风景」系列，编号与底特律目录显示它经由美国出版系统再版，即一件瑞士山景进入美国家庭客厅的记录。
@@ -81,6 +79,14 @@ note: '一幅约 1890 至 1900 年的 Photochrom（石印彩色）印刷品：�
   看这幅印刷品先找山脊的雪线与云带：Photochrom 惯用蓝灰渐层画远山，用暖色画近坡；再看谷底有没有村落与道路——那会说明这不是纯粹的山，而是被人住过的山。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的彩色印刷文献《The Alps, Berne, Switzerland-LCCN20017》，作者或署名为Photochrom Print Collection，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1890 and attributed to Photochrom Print Collection, The Alps, Berne, Switzerland-LCCN20017 uses
+  photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件彩色印刷样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, The Alps, Berne, Switzerland-LCCN20017 (Photochrom Print Collection, 1890) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![The Alps, Berne, Switzerland-LCCN20017](https://photo19c.chenhua.net/photos/1890s/auto-13bd4cec-c1a1f94a.jpg)
@@ -90,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 伯尔尼高地（Bernese Oberland）是 19 世纪瑞士旅游的发动机：少女峰、图恩湖与因特拉肯自 1830 年代起就是「大旅行」的必到之地，铁路与登山向导业把雪山变成可抵达的风景。Photochrom 工艺出现后，这些山景被成批彩色复制——黑白底片分色套印，一张几分钱，比手绘水彩便宜百倍。此帧属「瑞士风景」系列，编号与底特律目录显示它经由美国出版系统再版，即一件瑞士山景进入美国家庭客厅的记录。
 
 看这幅印刷品先找山脊的雪线与云带：Photochrom 惯用蓝灰渐层画远山，用暖色画近坡；再看谷底有没有村落与道路——那会说明这不是纯粹的山，而是被人住过的山。
+
+## English
+
+Dated around 1890 and attributed to Photochrom Print Collection, The Alps, Berne, Switzerland-LCCN20017 uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, The Alps, Berne, Switzerland-LCCN20017 (Photochrom Print Collection, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

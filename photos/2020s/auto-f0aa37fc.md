@@ -37,12 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-09T11:30:22'
   raw_license: Public domain
   credit: NASA/Bob Hines
-  description: 'Astronaut Bob Hines took this picture of the waning crescent moon on May 8, 2022 (waning-crescent-moon)
-    | NASA astronaut Bob Hines took this picture of the waning crescent moon on May 8, 2022, as the International
-    Space Station flew into an orbital sunrise 260 miles above the Atlantic Ocean off the northwest coast of the
-    United States. Since the station became operational in November 2000, crew members have produced hundreds of
-    thousands of images of our Moon and Earth through Crew Earth Observations. Image credit: NASA/Bob Hines | Waning
-    Crescent Moon | 25 June 2025, 18:31:57 (upload date) - '
+  description: 'Astronaut Bob Hines took this picture of the waning crescent moon on May 8, 2022 (waning-crescent-moon) |
+    NASA astronaut Bob Hines took this picture of the waning crescent moon on May 8, 2022, as the International Space Station
+    flew into an orbital sunrise 260 miles above the Atlantic Ocean off the northwest coast of the United States. Since the
+    station became operational in November 2000, crew members have produced hundreds of thousands of images of our Moon and
+    Earth through Crew Earth Observations. Image credit: NASA/Bob Hines | Waning Crescent Moon | 25 June 2025, 18:31:57 (upload
+    date) - '
   date_original: '2025'
   source_ref: File:Astronaut Bob Hines took this picture of the waning crescent moon on May 8, 2022 (waning-crescent-moon).jpg
   file_or_record: File:Astronaut Bob Hines took this picture of the waning crescent moon on May 8, 2022 (waning-crescent-moon).jpg
@@ -75,8 +75,8 @@ image_original_sha256: 1f93f4b324880f10d5469628d76555b88c8752539b89a03debdf48250
 image_processing: long-edge-1600-q82
 title_original: 'Astronaut Bob Hines took this picture '
 title_note: 按源站描述补全题名
-note: '一帧 2022 年 5 月的航天影像：NASA 宇航员 Bob Hines 拍摄的残月，源站著录写明拍摄于 2022 年 5 月 8 日，国际空间站飞入轨道日出，地点在美国西北海岸外的大西洋上空 418 公里处；自
-  2000 年 11 月空间站运营以来，乘组持续拍摄地球与天空影像，记录署名 NASA/Bob Hines，公有领域。
+note: '一帧 2022 年 5 月的航天影像：NASA 宇航员 Bob Hines 拍摄的残月，源站著录写明拍摄于 2022 年 5 月 8 日，国际空间站飞入轨道日出，地点在美国西北海岸外的大西洋上空 418 公里处；自 2000 年
+  11 月空间站运营以来，乘组持续拍摄地球与天空影像，记录署名 NASA/Bob Hines，公有领域。
 
   「轨道日出」是空间站乘组每天经历 16 次的现象：从夜侧转入昼侧，太阳 quickly 跃出地平线。这帧影像拍的是日出前后的残月——月亮与太阳同框的机会窗口极短，拍到靠的是运气与坚持。宇航员摄影的传统由此延续：每天的地球、每次的日出，都是「日常」被记录成档案。
 
@@ -85,6 +85,15 @@ note: '一帧 2022 年 5 月的航天影像：NASA 宇航员 Bob Hines 拍摄的
   看这帧影像先找月亮与地平线的角度：残月的缺口朝哪边，就是太阳方位的提示——一帧照片里的天文课。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Astronaut Bob Hines took this picture of the waning crescent moon on May 8, 2022》，作者或署名为NASA，年代著录为2025。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Astronaut Bob Hines took this picture of the waning crescent moon on May 8, 2022 (waning-c by NASA (c. 2025)
+  is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected
+  themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
+  the object.'
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2025，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Astronaut Bob Hines took this picture of the waning crescent moon on
+  May 8, 2022 (NASA, 2025) serves as a photographic print example of selected themes imagery and a point of comparison with
+  related works from the same region and across regions.
 ---
 
 ![Astronaut Bob Hines took this picture of the waning crescent moon on May 8, 2022 (waning-crescent-moon)](https://photo21c.chenhua.net/photos/2020s/auto-f0aa37fc-1f93f4b3.jpg)
@@ -96,3 +105,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 空间站每天绕地球约十六圈，日出日落的交替频率远高于地面——宇航员对「轨道光线」的适应，是长期驻留任务中视觉环境管理的重要一环。
 
 看这帧影像先找月亮与地平线的角度：残月的缺口朝哪边，就是太阳方位的提示——一帧照片里的天文课。
+
+## English
+
+Astronaut Bob Hines took this picture of the waning crescent moon on May 8, 2022 (waning-c by NASA (c. 2025) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Astronaut Bob Hines took this picture of the waning crescent moon on May 8, 2022 (NASA, 2025) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

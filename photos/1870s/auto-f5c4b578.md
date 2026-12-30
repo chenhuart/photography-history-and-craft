@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-16T19:19:26'
   raw_license: Public domain
   credit: Newspaper photograph
-  description: 'The Brooklyn Bridge linked Brooklyn with Manhattan enabling Wall Street workers to have additional
-    options for commuting. Cables being strung in 1878. Source: [1] . Picture published before 1923.'
+  description: 'The Brooklyn Bridge linked Brooklyn with Manhattan enabling Wall Street workers to have additional options
+    for commuting. Cables being strung in 1878. Source: [1] . Picture published before 1923.'
   date_original: '1878-01-01'
   source_ref: File:Brooklyn Bridge Under Construction 1878.jpg
   file_or_record: File:Brooklyn Bridge Under Construction 1878.jpg
@@ -78,6 +78,13 @@ note: '一张 1878 年的北美纪实照片：布鲁克林大桥（Brooklyn Brid
   看这张照片先找缆索的方向：钢丝如何跨越水面、锚在哪里；再看桥塔与脚手架——施工的「现场感」，是这类照片区别于竣工照的地方。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Brooklyn Bridge Under Construction 1878》，作者或署名为佚名，年代著录为1878。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1878 and attributed to Anonymous, Brooklyn Bridge Under Construction 1878 uses photographic print
+  to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition,
+  comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1878，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Brooklyn Bridge Under Construction 1878 (Anonymous, 1878) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Brooklyn Bridge Under Construction 1878](https://photo19c.chenhua.net/photos/1870s/auto-f5c4b578-24c89773.jpg)
@@ -87,3 +94,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录写明：1878 年，大桥连接布鲁克林与曼哈顿，让华尔街的职员多了一种通勤选择；画面为缆索架设中。布鲁克林大桥是当时世界上最长的悬索桥，1883 年通车前经历了十余年施工；缆索架设是工程的关键阶段——钢丝从对岸牵引过来，每股缆索由数万根钢丝组成。这类照片的价值在「过程」：桥不是被「建成」的，是被一节一节「架」起来的，照片保存了这个过程，也保存了工人的位置——大桥的每一根钢丝背后，都有人与机器。
 
 看这张照片先找缆索的方向：钢丝如何跨越水面、锚在哪里；再看桥塔与脚手架——施工的「现场感」，是这类照片区别于竣工照的地方。
+
+## English
+
+Dated around 1878 and attributed to Anonymous, Brooklyn Bridge Under Construction 1878 uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the North America sequence, Brooklyn Bridge Under Construction 1878 (Anonymous, 1878) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

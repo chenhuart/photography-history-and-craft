@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T07:23:47'
   raw_license: Public domain
   credit: Ellwood C. Erdis (sub Director of the North American Scientific Expedition)
-  description: 'The director at rest: Machu Picchu Camp | The main tent in the camp at Machu Picchu and the Director
-    at the completion of the season''s work | In the wonderland of Peru: the work accomplished by the Peruvian expedition
-    of 1912, under the auspices of Yale University and the National Geographic Society / by Hiram Bingham, director
-    of the expedition | 1912 date QS:P571,+1912-00-00T00:00:00Z/9'
+  description: 'The director at rest: Machu Picchu Camp | The main tent in the camp at Machu Picchu and the Director at the
+    completion of the season''s work | In the wonderland of Peru: the work accomplished by the Peruvian expedition of 1912,
+    under the auspices of Yale University and the National Geographic Society / by Hiram Bingham, director of the expedition
+    | 1912 date QS:P571,+1912-00-00T00:00:00Z/9'
   date_original: '1912'
   source_ref: File:Hiram Bingham 1912 at Machu Picchu (cropped).jpg
   file_or_record: File:Hiram Bingham 1912 at Machu Picchu (cropped).jpg
@@ -73,12 +73,25 @@ image_original_sha256: 01f0188bff845a40a95667099aa34545078170ca003f743afc802efcb
 image_processing: long-edge-1600-q82
 title_original: Hiram Bingham 1912 at Machu Picchu (cr…
 title_note: 按 Commons 文件名补全
-note: 一张 1912 年拍摄的纪实照片：马丘比丘营地的主帐篷与探险队长海勒姆·宾厄姆在工作季节结束时的休息时刻。作者为埃尔伍德·C·厄迪斯，北美科学远征队的副队长，来源为维基共享资源，公有领域。这次探险是宾厄姆在 1912
-  年组织的耶鲁大学与国家地理学会联合考察，照片后来被收录进宾厄姆本人撰写的探险记述。马丘比丘营地是探险队在遗址上搭建的临时驻地，主帐篷是工作的中心。这类探险照片多为银盐印相，属于当时科学考察的标准记录方式——队员、营地、工作场景都被系统记录，成为后续研究与公众传播的图像基础。看这张照片先找主帐篷与营地布局，再看宾厄姆的位置与姿态——那是探险队长在工作季节结束时的记录方式，也是马丘比丘早期影像史的一部分。
+note: 一张 1912 年拍摄的纪实照片：马丘比丘营地的主帐篷与探险队长海勒姆·宾厄姆在工作季节结束时的休息时刻。作者为埃尔伍德·C·厄迪斯，北美科学远征队的副队长，来源为维基共享资源，公有领域。这次探险是宾厄姆在 1912 年组织的耶鲁大学与国家地理学会联合考察，照片后来被收录进宾厄姆本人撰写的探险记述。马丘比丘营地是探险队在遗址上搭建的临时驻地，主帐篷是工作的中心。这类探险照片多为银盐印相，属于当时科学考察的标准记录方式——队员、营地、工作场景都被系统记录，成为后续研究与公众传播的图像基础。看这张照片先找主帐篷与营地布局，再看宾厄姆的位置与姿态——那是探险队长在工作季节结束时的记录方式，也是马丘比丘早期影像史的一部分。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Hiram Bingham 1912 at Machu Picchu (cropped)》，作者或署名为Ellwood C. Erdis，年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Hiram Bingham 1912 at Machu Picchu (cropped) by Ellwood C. Erdis (c. 1912) is a photographic print work in
+  the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how
+  the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Hiram Bingham 1912 at Machu Picchu (cropped) (Ellwood C. Erdis, 1912)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Hiram Bingham 1912 at Machu Picchu (cropped)](https://photo20c.chenhua.net/photos/1910s/auto-0f79f06c-01f0188b.jpg)
 
 一张 1912 年拍摄的纪实照片：马丘比丘营地的主帐篷与探险队长海勒姆·宾厄姆在工作季节结束时的休息时刻。作者为埃尔伍德·C·厄迪斯，北美科学远征队的副队长，来源为维基共享资源，公有领域。这次探险是宾厄姆在 1912 年组织的耶鲁大学与国家地理学会联合考察，照片后来被收录进宾厄姆本人撰写的探险记述。马丘比丘营地是探险队在遗址上搭建的临时驻地，主帐篷是工作的中心。这类探险照片多为银盐印相，属于当时科学考察的标准记录方式——队员、营地、工作场景都被系统记录，成为后续研究与公众传播的图像基础。看这张照片先找主帐篷与营地布局，再看宾厄姆的位置与姿态——那是探险队长在工作季节结束时的记录方式，也是马丘比丘早期影像史的一部分。
+
+## English
+
+Hiram Bingham 1912 at Machu Picchu (cropped) by Ellwood C. Erdis (c. 1912) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Hiram Bingham 1912 at Machu Picchu (cropped) (Ellwood C. Erdis, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

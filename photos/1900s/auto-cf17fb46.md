@@ -37,12 +37,12 @@ license_snapshot:
   fetched_at: '2026-11-08T22:23:11'
   raw_license: Public domain
   credit: George Wharton James , 1858—1923
-  description: 'Flat boat moored in Needles Canyon, on the Colorado River, 1900-1950 (CHS-3443) | Flat boat moored
-    in Needles Canyon, on the Colorado River, 1900-1950 Photograph of a small flat boat moored in Needles Canyon,
-    on the Colorado River below Needles, California , 1900-1950. The boat, loaded with camping gear, is tied up
-    at one of the few sandy shores spilling out between the tall rocky outcroppings of the canyon wall. A camera
-    on a tripod sits near the boat on the sand. Call number : CHS-3443 Photographer : James, George Wharton Filename
-    : CHS-3443 Coverage date : 1900/1950 Part of collection : Cal'
+  description: 'Flat boat moored in Needles Canyon, on the Colorado River, 1900-1950 (CHS-3443) | Flat boat moored in Needles
+    Canyon, on the Colorado River, 1900-1950 Photograph of a small flat boat moored in Needles Canyon, on the Colorado River
+    below Needles, California , 1900-1950. The boat, loaded with camping gear, is tied up at one of the few sandy shores spilling
+    out between the tall rocky outcroppings of the canyon wall. A camera on a tripod sits near the boat on the sand. Call
+    number : CHS-3443 Photographer : James, George Wharton Filename : CHS-3443 Coverage date : 1900/1950 Part of collection
+    : Cal'
   date_original: '1900'
   source_ref: File:Flat boat moored in Needles Canyon, on the Colorado River, 1900-1950 (CHS-3443).jpg
   file_or_record: File:Flat boat moored in Needles Canyon, on the Colorado River, 1900-1950 (CHS-3443).jpg
@@ -80,6 +80,15 @@ note: '一张 1900 至 1950 年间的纪实照片：停泊在科罗拉多河 Nee
   的身份多重：作家、摄影家、博物学家与旅行讲师，他的影像多配合其著作出版。平底船与沙滩的组合记录了科罗拉多河走廊早期旅游的基础设施——一条河的旅游史就是这样起步的。平底船是科罗拉多河早期旅游的基础设施：吃水浅、载重大，适合在激流与浅滩间航行。这张照片里的露营装备说明船既是交通也是生活空间——一条河的旅游史就是这样起步的。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Flat boat moored in Needles Canyon, on》，作者或署名为George Wharton James , 1858—1923，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Flat boat moored in Needles Canyon, on (George Wharton James , 1858—1923, c. 1900) is a photographic print
+  work from North America, placed within regional visual tradition and centred on the theme of landscape. Look first at the
+  organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
+  details.
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Flat boat moored in Needles Canyon, on (George Wharton James , 1858—1923, 1900)
+  serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Flat boat moored in Needles Canyon, on](https://photo20c.chenhua.net/photos/1900s/auto-cf17fb46-71f0e8ab.jpg)
@@ -87,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张 1900 至 1950 年间的纪实照片：停泊在科罗拉多河 Needles 峡谷的平底船。记录署名 George Wharton James（1858–1923），来源维基共享资源，公有领域，编号 CHS-3443。
 
 源站著录交代了画面：一艘装满露营装备的小平底船停在加利福尼亚州 Needles 镇下游的科罗拉多河边，泊在岩石露头之间为数不多的沙滩上。James 是西南地区的作家、摄影家与博物学家，他的著作与影像记录了科罗拉多河走廊的早期旅游史。看这张照片先注意船与峡谷岩壁的关系，再找露营装备的细节——平底船与沙滩是这条河上最早的旅游基础设施。James 的身份多重：作家、摄影家、博物学家与旅行讲师，他的影像多配合其著作出版。平底船与沙滩的组合记录了科罗拉多河走廊早期旅游的基础设施——一条河的旅游史就是这样起步的。平底船是科罗拉多河早期旅游的基础设施：吃水浅、载重大，适合在激流与浅滩间航行。这张照片里的露营装备说明船既是交通也是生活空间——一条河的旅游史就是这样起步的。
+
+## English
+
+Flat boat moored in Needles Canyon, on (George Wharton James , 1858—1923, c. 1900) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the North America sequence, Flat boat moored in Needles Canyon, on (George Wharton James , 1858—1923, 1900) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.

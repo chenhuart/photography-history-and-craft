@@ -83,6 +83,14 @@ note: '一张 1923–1927 年间的挪威影像：《来自 Kongsvinger》（Fra
   看这张影像先看画面里的建筑与服饰——用画面元素自己断代，比相信标签更可靠；这正是档案影像阅读的基本功：标签会错，画面不会，建筑形制与衣着样式都会替照片说话。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《1910 Fra Kongsvinger - no-nb digifoto 20150803 00232 bldsa PK28445》，作者或署名为Ole Skarbø，年代著录为1923。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: '1910 Fra Kongsvinger - no-nb digifoto 20150803 00232 bldsa PK28445 by Ole Skarbø (c. 1923) is a photographic
+  print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme:
+  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1923，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, 1910 Fra Kongsvinger - no-nb digifoto 20150803 00232 bldsa PK28445 (Ole
+  Skarbø, 1923) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 ![1910 Fra Kongsvinger - no-nb digifoto 20150803 00232 bldsa PK28445](https://photo20c.chenhua.net/photos/1920s/auto-dd7b1aa1-eb8db551.jpg)
@@ -94,3 +102,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Kongsvinger 是挪威东部的边境城镇；国家图书馆的系统收藏让地方影像得以跨代检索，也让每张地方照片都同时服务地方史与媒体史两种阅读——它既是风景，也是资料。
 
 看这张影像先看画面里的建筑与服饰——用画面元素自己断代，比相信标签更可靠；这正是档案影像阅读的基本功：标签会错，画面不会，建筑形制与衣着样式都会替照片说话。
+
+## English
+
+1910 Fra Kongsvinger - no-nb digifoto 20150803 00232 bldsa PK28445 by Ole Skarbø (c. 1923) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, 1910 Fra Kongsvinger - no-nb digifoto 20150803 00232 bldsa PK28445 (Ole Skarbø, 1923) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

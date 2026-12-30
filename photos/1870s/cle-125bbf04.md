@@ -74,6 +74,14 @@ note: '一张约 1870 年的蛋白印相照片：「Female Peasant Carrying a Ba
   看这张照片先读负重：人物的姿态如何交代重量，再看篮筐与干草的质感——类型片的看点，正在于日常劳作被拍成「典型」的那一刻。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Female Peasant Carrying a Basket and Hay》，作者或署名为Auguste Giraudon，年代著录为c. 1870。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1870 by Auguste Giraudon, Female Peasant Carrying a Basket and Hay belongs to the visual tradition
+  of transregional contexts and is rendered in albumen print. It can be read as a selected themes image within regional visual
+  tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为c. 1870，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Female Peasant Carrying a Basket and Hay (Auguste Giraudon, 1870) serves
+  as a albumen print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Female Peasant Carrying a Basket and Hay](https://photo19c.chenhua.net/photos/1870s/cle-125bbf04-1cc7b370.jpg)
@@ -83,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Giraudon 是巴黎的摄影与版刻世家：Auguste Giraudon 及其同业以承接卢浮宫等机构的艺术品复制、风景与民俗影像著称，照片常被制成版画发行。这类农事题材的影像属于十九世纪后半的民俗类型片：农妇、篮筐、干草被当作「田园」的视觉符号采集，画面里的劳动既是真实的生计，也被镜头转译成供城市人赏玩的乡土图像。蛋白印相是当时照片复制的主流工艺：以蛋清与盐调感光纸分版接触印相，适合成批流通，画面呈温润的银褐色调。
 
 看这张照片先读负重：人物的姿态如何交代重量，再看篮筐与干草的质感——类型片的看点，正在于日常劳作被拍成「典型」的那一刻。
+
+## English
+
+Created around 1870 by Auguste Giraudon, Female Peasant Carrying a Basket and Hay belongs to the visual tradition of transregional contexts and is rendered in albumen print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Female Peasant Carrying a Basket and Hay (Auguste Giraudon, 1870) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

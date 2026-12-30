@@ -39,12 +39,11 @@ license_snapshot:
   fetched_at: '2026-11-09T09:27:50'
   raw_license: Public domain
   credit: U.S. Army; Logan, William L
-  description: 'Ernestine Anderson singing at Fort Lawton service club, February 14, 1950 | Transcribed from photo
-    inventory: "Miss Ernestine Anderson singing." Valentine''s 1949? U.S. Army Photograph. 9779-123-3/AM 50 14 February
-    1950. Miss Ernestine Anderson, singer at Service Club No. 2, Fort Lawton. Photographer: Sgt. William L. Logan.
-    6902 ASU. Fort Lawton, WA. Discovery Park Blvd, Seattle, WA 98199 Fort Lawton was established by the Secretary
-    of War in 1896. In 1973 the property was given to the City of Seattle and converted into Discovery Park. General
-    Discovery Park location provided. U.S. Army Looks l'
+  description: 'Ernestine Anderson singing at Fort Lawton service club, February 14, 1950 | Transcribed from photo inventory:
+    "Miss Ernestine Anderson singing." Valentine''s 1949? U.S. Army Photograph. 9779-123-3/AM 50 14 February 1950. Miss Ernestine
+    Anderson, singer at Service Club No. 2, Fort Lawton. Photographer: Sgt. William L. Logan. 6902 ASU. Fort Lawton, WA. Discovery
+    Park Blvd, Seattle, WA 98199 Fort Lawton was established by the Secretary of War in 1896. In 1973 the property was given
+    to the City of Seattle and converted into Discovery Park. General Discovery Park location provided. U.S. Army Looks l'
   date_original: '1950'
   source_ref: File:Ernestine Anderson singing at Fort Lawton service club, February 14, 1950 - DPLA - 0a87fdfd90ebb44edd835db26cefd2b5.jpg
   file_or_record: File:Ernestine Anderson singing at Fort Lawton service club, February 14, 1950 - DPLA - 0a87fdfd90ebb44edd835db26cefd2b5.jpg
@@ -85,6 +84,16 @@ note: '一张 1950 年 2 月 14 日的纪实照片：歌手欧内斯廷·安德�
   看这张照片先看舞台：歌手的位置、俱乐部的陈设——一场 1950 年的军营演出，就是战后美军娱乐生活的切片；劳特顿堡后来成为西雅图的公园，俱乐部早已不在；情人节日期由档案清单注明，演出属于陆军慰问体系，军营俱乐部是驻军的客厅。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Ernestine Anderson singing at Fort Lawton service club, February 14, 1950 - DPLA》，作者或署名为U.S.
+  Army，年代著录为1950。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Ernestine Anderson singing at Fort Lawton service club, February 14, 1950 - DPLA - 0a87fdf (U.S. Army, c.
+  1950) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the
+  theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the
+  source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1950，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Ernestine Anderson singing at Fort Lawton service club, February 14,
+  1950 - DPLA (U.S. Army, 1950) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![Ernestine Anderson singing at Fort Law](https://photo20c.chenhua.net/photos/1950s/auto-f43b787e-64dd2b90.jpg)
@@ -94,3 +103,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1950 年的劳特顿堡位于西雅图（今发现公园一带），士兵俱乐部为驻军提供娱乐；情人节的演出名单上写着「Miss Ernestine Anderson singing」——安德森是 1940 至 50 年代活跃的爵士歌手，这场演出属于美军慰问演出的体系。照片出自陆军摄影队，属于军营文化档案。
 
 看这张照片先看舞台：歌手的位置、俱乐部的陈设——一场 1950 年的军营演出，就是战后美军娱乐生活的切片；劳特顿堡后来成为西雅图的公园，俱乐部早已不在；情人节日期由档案清单注明，演出属于陆军慰问体系，军营俱乐部是驻军的客厅。
+
+## English
+
+Ernestine Anderson singing at Fort Lawton service club, February 14, 1950 - DPLA - 0a87fdf (U.S. Army, c. 1950) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Ernestine Anderson singing at Fort Lawton service club, February 14, 1950 - DPLA (U.S. Army, 1950) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

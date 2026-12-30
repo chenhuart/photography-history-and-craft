@@ -39,8 +39,8 @@ license_snapshot:
   fetched_at: '2026-11-09T12:06:41'
   raw_license: Public domain
   credit: Photographer not credited
-  description: Circus on Market at Powell San Francisco | Market Street, San Francisco, with parade by the Ringling
-    Brothers Circus, September 1900. | [1] | 1900-09
+  description: Circus on Market at Powell San Francisco | Market Street, San Francisco, with parade by the Ringling Brothers
+    Circus, September 1900. | [1] | 1900-09
   date_original: '1900'
   source_ref: File:Circus on Market at Powell San Francisco.jpg
   file_or_record: File:Circus on Market at Powell San Francisco.jpg
@@ -74,8 +74,7 @@ image_processing: long-edge-1600-q82
 note: '一张 1900 年 9 月的纪实照片：旧金山市场街（Market Street）上的林林兄弟马戏团（Ringling Brothers Circus）游行，拍摄于鲍威尔街（Powell）一带。记录署名摄影师不详，来源维基共享资源，公有领域。
 
 
-  马戏团游行是世纪之交美国城市节庆的一部分：马戏团进城前以游行列队穿过主要街道，鼓号、彩车与演员吸引全城围观——广告与娱乐合为一体。市场街是旧金山的主干道，1900 年的旧金山刚从 1906 年大地震的阴影中重建不久（地震发生在同年
-  4 月），城市生活正在恢复；林林兄弟马戏团作为当时最大的马戏团之一，其到访本身就是一城大事。看这张照片先看游行队伍的构成：帐篷、乐队与车辆沿街排开，街道两旁的建筑与人群夹道。
+  马戏团游行是世纪之交美国城市节庆的一部分：马戏团进城前以游行列队穿过主要街道，鼓号、彩车与演员吸引全城围观——广告与娱乐合为一体。市场街是旧金山的主干道，1900 年的旧金山刚从 1906 年大地震的阴影中重建不久（地震发生在同年 4 月），城市生活正在恢复；林林兄弟马戏团作为当时最大的马戏团之一，其到访本身就是一城大事。看这张照片先看游行队伍的构成：帐篷、乐队与车辆沿街排开，街道两旁的建筑与人群夹道。
 
 
   这张照片公有领域开放，是记录世纪之初旧金山城市生活的影像之一。
@@ -84,6 +83,14 @@ note: '一张 1900 年 9 月的纪实照片：旧金山市场街（Market Street
   看这张照片先找马戏团元素——帐篷尖顶或乐队彩车；再看街道两侧的建筑立面：1900 年的市场街是木构与砖石混建的城市景观；最后想时间差：9 月的游行距离 4 月的地震只隔数月。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Circus on Market at Powell San Francisco》，作者或署名为Photographer not credited，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1900 and attributed to Photographer not credited, Circus on Market at Powell San Francisco uses
+  photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional
+  visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Circus on Market at Powell San Francisco (Photographer not credited, 1900) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Circus on Market at Powell San Francis](https://photo20c.chenhua.net/photos/1900s/auto-d4a794e5-c425a18d.jpg)
@@ -95,3 +102,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这张照片公有领域开放，是记录世纪之初旧金山城市生活的影像之一。
 
 看这张照片先找马戏团元素——帐篷尖顶或乐队彩车；再看街道两侧的建筑立面：1900 年的市场街是木构与砖石混建的城市景观；最后想时间差：9 月的游行距离 4 月的地震只隔数月。
+
+## English
+
+Dated around 1900 and attributed to Photographer not credited, Circus on Market at Powell San Francisco uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the North America sequence, Circus on Market at Powell San Francisco (Photographer not credited, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

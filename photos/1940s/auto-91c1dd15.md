@@ -39,11 +39,10 @@ license_snapshot:
   fetched_at: '2026-11-09T09:58:29'
   raw_license: Public domain
   credit: Department of State. Agency for International Development. 1961-10/1/1979
-  description: 'U. S. Farmers in Europe] - [American Farmers Visit Marshall Plan Countries | This file was contributed
-    to Wikimedia Commons by National Archives at College Park - Still Pictures as part of a cooperation project.
-    The donation was facilitated by the Digital Public Library of America , via its partner Digital Public Library
-    of America . Record in source catalog DPLA identifier: f0fa78457e1dd580df0a08be0addd5cd National Archives Identifier:
-    19975571 | 1948-01-01/1967-12-31'
+  description: 'U. S. Farmers in Europe] - [American Farmers Visit Marshall Plan Countries | This file was contributed to
+    Wikimedia Commons by National Archives at College Park - Still Pictures as part of a cooperation project. The donation
+    was facilitated by the Digital Public Library of America , via its partner Digital Public Library of America . Record
+    in source catalog DPLA identifier: f0fa78457e1dd580df0a08be0addd5cd National Archives Identifier: 19975571 | 1948-01-01/1967-12-31'
   date_original: '1948'
   source_ref: File:U. S. Farmers in Europe) - (American Farmers Visit Marshall Plan Countries - DPLA - f0fa78457e1dd580df0a08be0addd5cd.jpg
   file_or_record: File:U. S. Farmers in Europe) - (American Farmers Visit Marshall Plan Countries - DPLA - f0fa78457e1dd580df0a08be0addd5cd.jpg
@@ -83,6 +82,16 @@ note: '一张 1948 年的纪实照片：美国农民访问马歇尔计划国家�
   看这张照片先看交流场景：美国农民与欧洲同行在田间或农场会面——一场经济计划，也需要面对面的示范——机器可以运，经验要人带，面对面的示范胜过千言。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的航天影像文献《U. S. Farmers in Europe) - (American Farmers Visit Marshall Plan Countries - DPL》，作者或署名为U.S.
+  Department of State，年代著录为1948。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: U. S. Farmers in Europe) - (American Farmers Visit Marshall Plan Countries - DPLA - f0fa78 (U.S. Department
+  of State, c. 1948) is a photographic print work from North America, placed within regional visual tradition and centred
+  on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return
+  to the source page for title, medium and collection details.
+why_here_zh: 该条目为北美序列补充一件航天影像样本，年代著录为1948，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, U. S. Farmers in Europe) - (American Farmers Visit Marshall Plan Countries - DPL
+  (U.S. Department of State, 1948) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 ![U. S. Farmers in Europe) - (American F](https://photo20c.chenhua.net/photos/1940s/auto-91c1dd15-a574e39f.jpg)
@@ -92,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 马歇尔计划不仅输出物资，也输出经验：美国组织欧洲农业者访美、美国农民赴欧交流，把美国的农业机械化管理与欧洲的复苏需求对接。这类访问活动是经济外交的一部分——农民既是生产者，也是外交信使。这批照片出自国务院公共影像档案，记录的是援助计划里「人与人的交流」层面。
 
 看这张照片先看交流场景：美国农民与欧洲同行在田间或农场会面——一场经济计划，也需要面对面的示范——机器可以运，经验要人带，面对面的示范胜过千言。
+
+## English
+
+U. S. Farmers in Europe) - (American Farmers Visit Marshall Plan Countries - DPLA - f0fa78 (U.S. Department of State, c. 1948) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the North America sequence, U. S. Farmers in Europe) - (American Farmers Visit Marshall Plan Countries - DPL (U.S. Department of State, 1948) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -66,14 +66,21 @@ image_original_sha256: bd6bdc9c55cd21450574c1db49f0fcdf91929228e7d3eee6e35738f45
 image_processing: long-edge-1600-q82
 note: '一张约 1860 年代的照片：《阿布辛贝：拉美西斯二世神庙》。记录署名英国摄影师安东尼奥·比托（Antonio Beato，约 1825–1903），藏克利夫兰艺术博物馆（编号 1992.307），CC0 开放。源站未附著录描述，画面以题名为准。
 
-  阿布辛贝神庙位于今埃及南部努比亚境内，1813 年代被欧洲重新「发现」，1830 年代起进入旅行者的影像清单；拉美西斯二世的四座巨像与岩凿殿宇是尼罗河上游旅行的核心一站。比托兄弟（费利切与安东尼奥）以中东与埃及影像行世，这张神庙照片属
-  1860 年代埃及旅行摄影的一部分。
+  阿布辛贝神庙位于今埃及南部努比亚境内，1813 年代被欧洲重新「发现」，1830 年代起进入旅行者的影像清单；拉美西斯二世的四座巨像与岩凿殿宇是尼罗河上游旅行的核心一站。比托兄弟（费利切与安东尼奥）以中东与埃及影像行世，这张神庙照片属 1860
+  年代埃及旅行摄影的一部分。
 
   看这张照片先读巨像的正面性与岩壁的包裹感：神庙是「山即墙」的建筑，照片的构图重点在巨像与开凿岩体的整体——1860 年代的埃及影像，拍的是「石山里凿出的神性」。
 
   补充：画面为阿布辛贝拉美西斯二世神庙，巨像与岩壁构成主体；观看时先找巨像的体量，再看岩壁的雕刻。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Temple of Ramesses II, Abu Simbel》，作者或署名为Antonio Beato，年代著录为c. 1860s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Temple of Ramesses II, Abu Simbel (Antonio Beato, c. 1860) is a photographic print work from transregional
+  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1860s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Temple of Ramesses II, Abu Simbel (Antonio Beato, 1860) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Temple of Ramesses II, Abu Simbel](https://photo19c.chenhua.net/photos/1860s/cle-35bbc577-bd6bdc9c.jpg)
@@ -84,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这张照片先读巨像的正面性与岩壁的包裹感：神庙是「山即墙」的建筑，照片的构图重点在巨像与开凿岩体的整体——1860 年代的埃及影像，拍的是「石山里凿出的神性」。
 补充：画面为阿布辛贝拉美西斯二世神庙，巨像与岩壁构成主体；观看时先找巨像的体量，再看岩壁的雕刻。
+
+## English
+
+Temple of Ramesses II, Abu Simbel (Antonio Beato, c. 1860) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Temple of Ramesses II, Abu Simbel (Antonio Beato, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

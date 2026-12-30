@@ -74,6 +74,16 @@ note: '一张约 1882 至 1887 年间的多帧拼页相片：正面顶部为信�
   1880 年代驻地影像市场的缩影——顾客要什么，页上就有什么。组织与个人、工程与骑术同页并置——一张拼页，就是驻地影像市场的全景图。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: '本页是一件收录于跨地域图像序列的纪实照片文献《Managing staff of Meprs. Glover & Co. at Sindh Bridge (recto, top); Untitled: Wo》，作者或署名为Raja
+  Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。'
+description_en: 'Managing staff of Meprs. Glover & Co. at Sindh Bridge (recto, top); Untitled: Woman on hor (Raja Deen Dayal,
+  c. 1882) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on
+  the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to
+  the source page for title, medium and collection details.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: 'In the transregional contexts sequence, Managing staff of Meprs. Glover & Co. at Sindh Bridge (recto, top);
+  Untitled: Wo (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.'
 ---
 
 ![Managing staff of Meprs. Glover & Co. at Sindh Bridge (recto, top); Un](https://photo19c.chenhua.net/photos/1880s/cle-17cdb015-8975e71a.jpg)
@@ -81,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 一张约 1882 至 1887 年间的多帧拼页相片：正面顶部为信德桥梁工程公司（Messrs. Glover & Co.）的管理职员合影，背面右侧另载一帧无题的骑马女性影像。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.16），CC0 开放。
 
 信德桥梁公司参与 19 世纪印度河桥梁与铁路工程建设，为工程公司拍摄全体职员，是摄影师面向企业的标准品类——团体照既是公司档案，也是工作室的样品；正背面各载不同题材，说明这册页被当作移动样片使用，一页之上并置组织与个人两条产品线。看这张照片先比较两帧：职员的队列合影与骑马女性的单人像，一为组织、一为个人，这种并置本身就是 1880 年代驻地影像市场的缩影——顾客要什么，页上就有什么。组织与个人、工程与骑术同页并置——一张拼页，就是驻地影像市场的全景图。
+
+## English
+
+Managing staff of Meprs. Glover & Co. at Sindh Bridge (recto, top); Untitled: Woman on hor (Raja Deen Dayal, c. 1882) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Managing staff of Meprs. Glover & Co. at Sindh Bridge (recto, top); Untitled: Wo (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

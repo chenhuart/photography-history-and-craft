@@ -80,6 +80,13 @@ note: '一张 1930 年的东京街景照片：昭和通り，望木挽町（Kish
   1930 年昭和通り是震灾后重建的主干道之一，木挽町一带是商业区；写真帖系统登记城市街道，这张照片记录了主干道的宽度与沿街形态，年号命名本身即是时代注脚。看这张照片先看街道宽度与建筑立面——主干道的规划尺度；一张照片里的昭和通り，是东京现代街道的起点，年号命名本身即是时代注脚。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Showadori》，作者或署名为大東京写真帖，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1930 by the attributed maker, Showadori belongs to the visual tradition of East Asia and is
+  rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition,
+  light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为东亚序列补充一件纪实照片样本，年代著录为1930，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the East Asia sequence, Showadori (the attributed maker, 1930) serves as a photographic print example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Showadori](https://photo20c.chenhua.net/photos/1930s/auto-de6f20c4-fbb49966.jpg)
@@ -91,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1930 年东京的昭和通り是震灾后重建的主干道之一，木挽町一带是商业区；《大東京写真帖》系统登记城市街道，这张照片记录了主干道的宽度与沿街形态，是城市空间史的常规材料。
 
 1930 年昭和通り是震灾后重建的主干道之一，木挽町一带是商业区；写真帖系统登记城市街道，这张照片记录了主干道的宽度与沿街形态，年号命名本身即是时代注脚。看这张照片先看街道宽度与建筑立面——主干道的规划尺度；一张照片里的昭和通り，是东京现代街道的起点，年号命名本身即是时代注脚。
+
+## English
+
+Created around 1930 by the attributed maker, Showadori belongs to the visual tradition of East Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the East Asia sequence, Showadori (the attributed maker, 1930) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -64,8 +64,8 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 869eff1217e6bbac0a678281d2e886ec3d87b85208f97f5281deb0f2ad43937e
 image_processing: long-edge-1600-q82
-note: '一张 1859 年的照片：题名「合众国第一银行，费城」（First Bank of the United States, Philadelphia），画面主体是费城的历史建筑。记录署名 Frederick DeBourg
-  Richards（1822–1903），美国摄影师，现藏克利夫兰艺术博物馆，编号 2002.41，CC0 开放。
+note: '一张 1859 年的照片：题名「合众国第一银行，费城」（First Bank of the United States, Philadelphia），画面主体是费城的历史建筑。记录署名 Frederick DeBourg Richards（1822–1903），美国摄影师，现藏克利夫兰艺术博物馆，编号
+  2002.41，CC0 开放。
 
 
   合众国第一银行大楼是费城金融史的地标：汉密尔顿财政体系的遗迹，也是美国最早的国家银行旧址之一。1850 年代的美国，城市历史建筑开始被当作「文物」对待——摄影在这里承担了双重功能：既是新闻与商业记录，也是公民记忆的建档。理查兹是费城活跃的摄影师，其城市影像为内战前后的美国都市留存了稀缺的底片。建筑照片的构图往往正面、对称，因为当时的观看习惯本就如此。
@@ -74,6 +74,14 @@ note: '一张 1859 年的照片：题名「合众国第一银行，费城」（F
   看这张照片先找立面与街道的关系：银行大楼如何统治街角——19 世纪美国城市的权力，总是先用石头说话，再用照片补一遍。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于北美图像序列的纪实照片文献《First Bank of the United States, Philadelphia》，作者或署名为Frederick DeBourg Richards，年代著录为1859。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1859 and attributed to Frederick DeBourg Richards, First Bank of the United States, Philadelphia
+  uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional
+  visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1859，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, First Bank of the United States, Philadelphia (Frederick DeBourg Richards, 1859)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![First Bank of the United States, Philadelphia](https://photo19c.chenhua.net/photos/1850s/cle-a2c10c34-869eff12.jpg)
@@ -83,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 合众国第一银行大楼是费城金融史的地标：汉密尔顿财政体系的遗迹，也是美国最早的国家银行旧址之一。1850 年代的美国，城市历史建筑开始被当作「文物」对待——摄影在这里承担了双重功能：既是新闻与商业记录，也是公民记忆的建档。理查兹是费城活跃的摄影师，其城市影像为内战前后的美国都市留存了稀缺的底片。建筑照片的构图往往正面、对称，因为当时的观看习惯本就如此。
 
 看这张照片先找立面与街道的关系：银行大楼如何统治街角——19 世纪美国城市的权力，总是先用石头说话，再用照片补一遍。
+
+## English
+
+Dated around 1859 and attributed to Frederick DeBourg Richards, First Bank of the United States, Philadelphia uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the North America sequence, First Bank of the United States, Philadelphia (Frederick DeBourg Richards, 1859) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

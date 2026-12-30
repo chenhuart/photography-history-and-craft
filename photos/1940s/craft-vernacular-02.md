@@ -38,8 +38,8 @@ license_snapshot:
   fetched_at: '2026-12-10T20:35:41'
   raw_license: Public domain
   credit: Håkan Skogsjö
-  description: 'Postcard postmarked in July 1947, showing Helsingborg. Text on the picture side: “Hälsingborg. Terrassen
-    och Kärnan.” Printed text on the back: “Killbergs Bokh., Hbg. Nr. 12595”, together with the em…'
+  description: 'Postcard postmarked in July 1947, showing Helsingborg. Text on the picture side: “Hälsingborg. Terrassen och
+    Kärnan.” Printed text on the back: “Killbergs Bokh., Hbg. Nr. 12595”, together with the em…'
   date_original: before July 1947 date QS:P,+1947-07-00T00:00:00Z/7,P1326,+19
   source_ref: File:1947-07-24a vykort Helsingborg Terrassen och Kärnan.jpg
   file_or_record: File:1947-07-24a vykort Helsingborg Terrassen och Kärnan.jpg
@@ -63,14 +63,22 @@ audit:
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/1947-07-24a_vykort_Helsingborg_Terrassen_och_K%C3%A4rnan.jpg/1920px-1947-07-24a_vykort_Helsingborg_Terrassen_och_K%C3%A4rnan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/eb/1947-07-24a_vykort_Helsingborg_Terrassen_och_K%C3%A4rnan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 1947 年 7 月邮戳的瑞典赫尔辛堡明信片照片：内容为 Terrassen 与 Kärnan 塔的街景，记录署名作者不详，来源维基共享资源，公有领域。画面呈现赫尔辛堡海滨景观——Kärnan 是中世纪塔楼，Terrassen
-  是海滨浴场与休闲区，明信片的正面印着城市风景，背面留给寄信人书写；明信片是 20 世纪前期最典型的民用影像载体：印好的风景加手写的几行字，从小镇寄往大城市，图与信各占一半，是最早的「大众图像通讯」。民间摄影（vernacular
-  photography）是非艺术意图的记录——服务站旁的红杉树、明信片里的海滨浴场：这些照片没有作者署名、没有参展意图，却是时代日常最诚实的证据；明信片上的风景就是被批量生产的「民间摄影」。
+  是海滨浴场与休闲区，明信片的正面印着城市风景，背面留给寄信人书写；明信片是 20 世纪前期最典型的民用影像载体：印好的风景加手写的几行字，从小镇寄往大城市，图与信各占一半，是最早的「大众图像通讯」。民间摄影（vernacular photography）是非艺术意图的记录——服务站旁的红杉树、明信片里的海滨浴场：这些照片没有作者署名、没有参展意图，却是时代日常最诚实的证据；明信片上的风景就是被批量生产的「民间摄影」。
 
 
   这张明信片先看票面：寄信人与收信人的字迹——邮戳与手写是明信片作为「通讯」的体温；再看街景——城市形象如何被批量印制。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: c0365ae53cb490aad60a320411159381c61153743bfada78d40f751470d3f7e4
+description_zh: 本页是一件收录于欧洲图像序列的明信片文献《1947 年赫尔辛堡明信片》，作者或署名为Unknown author Unknown author，年代著录为before July 1947 date QS:P,+1947-07-00T0。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1947 by Unknown author Unknown author, 1947-07-24a vykort Helsingborg Terrassen och Kärnan.jpg
+  belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image
+  within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
+  and rights.'
+why_here_zh: 该条目为欧洲序列补充一件明信片样本，年代著录为before July 1947 date QS:P,+1947-07-00T0，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, 1947-07-24a vykort Helsingborg Terrassen och Kärnan.jpg (Unknown author Unknown author,
+  1947) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 
@@ -79,3 +87,9 @@ image_sha256: c0365ae53cb490aad60a320411159381c61153743bfada78d40f751470d3f7e4
 一张 1947 年 7 月邮戳的瑞典赫尔辛堡明信片照片：内容为 Terrassen 与 Kärnan 塔的街景，记录署名作者不详，来源维基共享资源，公有领域。画面呈现赫尔辛堡海滨景观——Kärnan 是中世纪塔楼，Terrassen 是海滨浴场与休闲区，明信片的正面印着城市风景，背面留给寄信人书写；明信片是 20 世纪前期最典型的民用影像载体：印好的风景加手写的几行字，从小镇寄往大城市，图与信各占一半，是最早的「大众图像通讯」。民间摄影（vernacular photography）是非艺术意图的记录——服务站旁的红杉树、明信片里的海滨浴场：这些照片没有作者署名、没有参展意图，却是时代日常最诚实的证据；明信片上的风景就是被批量生产的「民间摄影」。
 
 这张明信片先看票面：寄信人与收信人的字迹——邮戳与手写是明信片作为「通讯」的体温；再看街景——城市形象如何被批量印制。
+
+## English
+
+Created around 1947 by Unknown author Unknown author, 1947-07-24a vykort Helsingborg Terrassen och Kärnan.jpg belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, 1947-07-24a vykort Helsingborg Terrassen och Kärnan.jpg (Unknown author Unknown author, 1947) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

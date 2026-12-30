@@ -37,10 +37,10 @@ license_snapshot:
   fetched_at: '2026-11-09T12:07:59'
   raw_license: Public domain
   credit: Horacio Coppola
-  description: 'Horacio Coppola - Buenos Aires 1936 - Rivadavia y Misiones | Bar en la esquina de Rivadavia y Misiones,
-    Once. | CÓPPOLA, H., PREBISCH, A. y ANZOÁTEGUI, I.: Buenos Aires 1936: visión fotográfica por Horacio Coppola
-    , Buenos Aires, Municipalidad de la Ciudad de Buenos Aires, 1936 (editado en ocasión del cuarto centenario de
-    la fundación de la Ciudad de Buenos Aires, 1536-1936). | 1936'
+  description: 'Horacio Coppola - Buenos Aires 1936 - Rivadavia y Misiones | Bar en la esquina de Rivadavia y Misiones, Once.
+    | CÓPPOLA, H., PREBISCH, A. y ANZOÁTEGUI, I.: Buenos Aires 1936: visión fotográfica por Horacio Coppola , Buenos Aires,
+    Municipalidad de la Ciudad de Buenos Aires, 1936 (editado en ocasión del cuarto centenario de la fundación de la Ciudad
+    de Buenos Aires, 1536-1936). | 1936'
   date_original: '1936'
   source_ref: File:Horacio Coppola - Buenos Aires 1936 - Rivadavia y Misiones.jpg
   file_or_record: File:Horacio Coppola - Buenos Aires 1936 - Rivadavia y Misiones.jpg
@@ -73,8 +73,8 @@ image_original_sha256: 3d07d7a3a4834e72850ce1b451b4673b42a808f71c204d177fbf89001
 image_processing: long-edge-1600-q82
 title_original: 'Horacio Coppola - Buenos Aires 1936 - '
 title_note: 按源站描述补全题名
-note: '一张 1936 年的布宜诺斯艾利斯街景照片：Rivadavia 与 Misiones 街角的酒吧（Bar en la esquina）。摄影出自 Horacio Coppola；影像出自《Buenos Aires
-  1936: visión fotográfica por Horacio Coppola》（布宜诺斯艾利斯市政府出版，1936 年，为纪念建城四百年编辑）。经维基共享资源开放，公有领域。
+note: '一张 1936 年的布宜诺斯艾利斯街景照片：Rivadavia 与 Misiones 街角的酒吧（Bar en la esquina）。摄影出自 Horacio Coppola；影像出自《Buenos Aires 1936: visión
+  fotográfica por Horacio Coppola》（布宜诺斯艾利斯市政府出版，1936 年，为纪念建城四百年编辑）。经维基共享资源开放，公有领域。
 
 
   画面以街角酒吧为主体：Rivadavia 与 Misiones 街口的酒吧、行人与车辆构成场景；Coppola 的这部摄影集是布宜诺斯艾利斯城市影像的里程碑——为建城四百年制作的视觉记录，这张照片是其中关于 Once 街区的一帧。
@@ -86,6 +86,15 @@ note: '一张 1936 年的布宜诺斯艾利斯街景照片：Rivadavia 与 Misio
   1936 年布宜诺斯艾利斯的街角酒吧（boliche）是社区生活的核心；Coppola（1906–2012）是阿根廷现代摄影先驱，这部为建城四百年编辑的摄影集以新视角记录城市，这张照片是其中一帧。看这张照片先找街角的空间形态——路口酒吧的社会角色；一张照片里的街角，是南美城市生活的舞台。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Horacio Coppola - Buenos Aires 1936 - Rivadavia y Misiones》，作者或署名为Horacio Coppola，年代著录为1936。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1936 by Horacio Coppola, Horacio Coppola - Buenos Aires 1936 - Rivadavia y Misiones belongs
+  to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes
+  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
+  and rights.'
+why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1936，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Horacio Coppola - Buenos Aires 1936 - Rivadavia y Misiones (Horacio Coppola,
+  1936) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Horacio Coppola - Buenos Aires 1936 - Rivadavia y Misiones](https://photo20c.chenhua.net/photos/1930s/auto-c0dce706-3d07d7a3.jpg)
@@ -97,3 +106,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1936 年布宜诺斯艾利斯的街角酒吧（boliche）是社区生活的核心；Coppola（1906–2012）是阿根廷现代摄影先驱，这部摄影集以新视角记录城市，这张照片因此是城市史与摄影史的双重档案。
 
 1936 年布宜诺斯艾利斯的街角酒吧（boliche）是社区生活的核心；Coppola（1906–2012）是阿根廷现代摄影先驱，这部为建城四百年编辑的摄影集以新视角记录城市，这张照片是其中一帧。看这张照片先找街角的空间形态——路口酒吧的社会角色；一张照片里的街角，是南美城市生活的舞台。
+
+## English
+
+Created around 1936 by Horacio Coppola, Horacio Coppola - Buenos Aires 1936 - Rivadavia y Misiones belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Horacio Coppola - Buenos Aires 1936 - Rivadavia y Misiones (Horacio Coppola, 1936) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

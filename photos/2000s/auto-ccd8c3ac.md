@@ -38,14 +38,14 @@ classification: heuristic（按检索词与题名推断，可校正）
 license_snapshot:
   fetched_at: '2026-11-09T09:36:07'
   raw_license: Public domain
-  credit: Image ISS003-E-6816 was provided by the Earth Sciences and Image Analysis Laboratory, Johnson Space Center.
-    Additional i
-  description: Red Aurora as Seen from the Space Station (1990) | Red colors of the aurora are dominant in this
-    image captured by a digital still camera in September 2001. Auroras are caused when high-energy electrons pour
-    down from the Earth’s magnetosphere and collide with atoms. Red aurora occurs from 200 km to as high as 500
-    km altitude and is caused by the emission of 6300 Angstrom wavelength light from oxygen atoms. The light is
-    emitted when the atoms return to their original unexcited state. The white spot in the image is from a light
-    on the inside of the Station that is reflected off the inside of th
+  credit: Image ISS003-E-6816 was provided by the Earth Sciences and Image Analysis Laboratory, Johnson Space Center. Additional
+    i
+  description: Red Aurora as Seen from the Space Station (1990) | Red colors of the aurora are dominant in this image captured
+    by a digital still camera in September 2001. Auroras are caused when high-energy electrons pour down from the Earth’s
+    magnetosphere and collide with atoms. Red aurora occurs from 200 km to as high as 500 km altitude and is caused by the
+    emission of 6300 Angstrom wavelength light from oxygen atoms. The light is emitted when the atoms return to their original
+    unexcited state. The white spot in the image is from a light on the inside of the Station that is reflected off the inside
+    of th
   date_original: '2001'
   source_ref: File:Red Aurora as Seen from the Space Station (1990).jpg
   file_or_record: File:Red Aurora as Seen from the Space Station (1990).jpg
@@ -86,6 +86,14 @@ note: '一帧 2001 年 9 月的航天影像：从空间站拍摄的红色极光�
   看这帧影像先找红与绿的分界：一条光带里的两种颜色，就是两层大气的对话。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Red Aurora as Seen from the Space Station》，作者或署名为作者不详（源站未著录），年代著录为2001。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 2001 and attributed to the attributed maker, Red Aurora as Seen from the Space Station uses photographic
+  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
+  tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2001，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Red Aurora as Seen from the Space Station (the attributed maker, 2001)
+  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
+  same region and across regions.
 ---
 
 ![Red Aurora as Seen from the Space Stat](https://photo21c.chenhua.net/photos/2000s/auto-ccd8c3ac-7df64a13.jpg)
@@ -97,3 +105,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 红色极光的 6300 埃波长是氧原子受激后发出的特征谱线，这种辐射在低层大气中因碰撞猝灭而难以发光，只有在 200 公里以上的高空才能存活——轨道视角因此成为必要条件。
 
 看这帧影像先找红与绿的分界：一条光带里的两种颜色，就是两层大气的对话。
+
+## English
+
+Dated around 2001 and attributed to the attributed maker, Red Aurora as Seen from the Space Station uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Red Aurora as Seen from the Space Station (the attributed maker, 2001) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

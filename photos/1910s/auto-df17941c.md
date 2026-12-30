@@ -37,9 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T11:31:13'
   raw_license: Public domain
   credit: Edward Ratcliffe Garth Russell Evans; Huxley, Leonard; Ponting, Herbert George; Scott, Robert Falcon
-  description: To the South Pole. Captain Scott's own story told from his journals (Page 134) BHL48505322 | To the
-    South Pole. Captain Scott's own story told from his journals / | https://www.biodiversitylibrary.org/pageimage/48505322
-    | 1913
+  description: To the South Pole. Captain Scott's own story told from his journals (Page 134) BHL48505322 | To the South Pole.
+    Captain Scott's own story told from his journals / | https://www.biodiversitylibrary.org/pageimage/48505322 | 1913
   date_original: '1913'
   source_ref: File:To the South Pole. Captain Scott's own story told from his journals (Page 134) BHL48505322.jpg
   file_or_record: File:To the South Pole. Captain Scott's own story told from his journals (Page 134) BHL48505322.jpg
@@ -70,8 +69,8 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: d43dc0a9b5c04858beb8a51702f6993052bc0f3cb701a8b8287285682f42162f
 image_processing: long-edge-1600-q82
-note: '一张约 1913 年的照片：刊于《To the South Pole》书中的第 134 页插图。记录关联 Edward Evans、整理者 Leonard Huxley、摄影师 Herbert Ponting
-  与 Robert Falcon Scott 船长，藏 Biodiversity Heritage Library 扫描（编号 BHL48505322），公有领域。
+note: '一张约 1913 年的照片：刊于《To the South Pole》书中的第 134 页插图。记录关联 Edward Evans、整理者 Leonard Huxley、摄影师 Herbert Ponting 与 Robert Falcon
+  Scott 船长，藏 Biodiversity Heritage Library 扫描（编号 BHL48505322），公有领域。
 
 
   这本以 Scott 船长日记为底本的著作记录了 1910–1913 年英国南极探险队的经历；Ponting 的影像与 Huxley 的文字共同构建了公众对南极的英雄叙事。探险队全员遇难的结局使书中每一页插图都带有追认性质——书是纪念碑，照片是碑文；阅读这本书就是阅读一份讣告的插图版，每一帧都在确认一段已完成的牺牲，也在完成一次公共的哀悼。
@@ -80,6 +79,15 @@ note: '一张约 1913 年的照片：刊于《To the South Pole》书中的第 1
   来源为 Biodiversity Heritage Library 图书页扫描，公有领域。看这张照片先注意插图在书页中的叙事位置：第 134 页对应日记的哪一段行程，图像与文字互相索引——图书插图的观看必须回到书的整体；单看图像会丢失它的叙事功能，图文的互文结构才是这本书的核心，也是它的出版策略。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于极地图像序列的纪实照片文献《To the South Pole. Captain Scott's own》，作者或署名为Edward Ratcliffe Garth Russell Evans，年代著录为1913。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1913 and attributed to Edward Ratcliffe Garth Russell Evans, To the South Pole. Captain Scott's
+  own uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it
+  as part of regional visual tradition, comparing its composition and surface with related works from the same region and
+  period.
+why_here_zh: 该条目为极地序列补充一件纪实照片样本，年代著录为1913，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, To the South Pole. Captain Scott's own (Edward Ratcliffe Garth Russell
+  Evans, 1913) serves as a photographic print example of selected themes imagery and a point of comparison with related works
+  from the same region and across regions.
 ---
 
 ![To the South Pole. Captain Scott's own](https://photo20c.chenhua.net/photos/1910s/auto-df17941c-d43dc0a9.jpg)
@@ -89,3 +97,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这本以 Scott 船长日记为底本的著作记录了 1910–1913 年英国南极探险队的经历；Ponting 的影像与 Huxley 的文字共同构建了公众对南极的英雄叙事。探险队全员遇难的结局使书中每一页插图都带有追认性质——书是纪念碑，照片是碑文；阅读这本书就是阅读一份讣告的插图版，每一帧都在确认一段已完成的牺牲，也在完成一次公共的哀悼。
 
 来源为 Biodiversity Heritage Library 图书页扫描，公有领域。看这张照片先注意插图在书页中的叙事位置：第 134 页对应日记的哪一段行程，图像与文字互相索引——图书插图的观看必须回到书的整体；单看图像会丢失它的叙事功能，图文的互文结构才是这本书的核心，也是它的出版策略。
+
+## English
+
+Dated around 1913 and attributed to Edward Ratcliffe Garth Russell Evans, To the South Pole. Captain Scott's own uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, To the South Pole. Captain Scott's own (Edward Ratcliffe Garth Russell Evans, 1913) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

@@ -36,8 +36,8 @@ license_snapshot:
   fetched_at: '2026-12-10T21:55:10'
   raw_license: Public domain
   credit: 'This image was released by the United States Army with the ID 230926-A-BL169-1005 (next) . This tag '
-  description: 'U.S. Army Reserve Spc. Cameron Hershberger, Germany Squad 343rd Mobile Public Affairs Detachment
-    (MPAD) with the 63rd Readiness Division, plays ping pong during flash photography training at Vilseck, '
+  description: 'U.S. Army Reserve Spc. Cameron Hershberger, Germany Squad 343rd Mobile Public Affairs Detachment (MPAD) with
+    the 63rd Readiness Division, plays ping pong during flash photography training at Vilseck, '
   date_original: Taken on 26 September 2023
   source_ref: File:Germany Squad 343rd MPAD practices Flash Photography (8053054).jpg
   file_or_record: File:Germany Squad 343rd MPAD practices Flash Photography (8053054).jpg
@@ -70,6 +70,16 @@ note: '一张 2023 年 9 月 26 日拍摄的照片：德国陆军预备役摄影
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 229d4b37f1b2d07e5daa873c0c3fa5bc72d9c4396dac8b8d9a98fb319c9daecf
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《外场闪光摄影训练》，作者或署名为U.S. Army Reserve photo by Spc. William ，年代著录为Taken on 26 September
+  2023。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 2023 by U.S. Army Reserve photo by Spc. William Kuang, Germany Squad 343rd MPAD practices
+  Flash Photography (8053054).jpg belongs to the visual tradition of Europe and is rendered in photographic print. It can
+  be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check
+  the source page for cataloguing and rights.'
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为Taken on 26 September 2023，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Germany Squad 343rd MPAD practices Flash Photography (8053054).jpg (U.S. Army Reserve
+  photo by Spc. William , 2023) serves as a photographic print example of selected themes imagery and a point of comparison
+  with related works from the same region and across regions.
 ---
 
 
@@ -82,3 +92,9 @@ image_sha256: 229d4b37f1b2d07e5daa873c0c3fa5bc72d9c4396dac8b8d9a98fb319c9daecf
 外场训练与影室布光的核心都是同一件事——让光量可控、可复现；灯头、引闪与被摄体的相对位置决定闪光曝光的成败，快门只控制环境光。
 
 看这张训练照先找位置关系：灯头、被摄体、相机三者的相对位置——闪光曝光的成败，就写在位置与测量的配合里。
+
+## English
+
+Created around 2023 by U.S. Army Reserve photo by Spc. William Kuang, Germany Squad 343rd MPAD practices Flash Photography (8053054).jpg belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the Europe sequence, Germany Squad 343rd MPAD practices Flash Photography (8053054).jpg (U.S. Army Reserve photo by Spc. William , 2023) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

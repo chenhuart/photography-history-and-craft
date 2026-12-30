@@ -77,6 +77,13 @@ note: '一帧 1998 年 12 月的航天影像：机械臂抓起「统一号」的
   看这帧影像先找机械臂与舱体的连接点：一个抓持销，承担整段历史的重量——历史的重量，物理上就是一个连接件。历史的重量物理上就是一个连接件，这帧影像拍了它的特写。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Unity lifted by RMS》，作者或署名为NASA，年代著录为1998-12。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1998 and attributed to NASA, Unity lifted by RMS uses photographic print to address selected
+  themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
+  its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1998-12，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Unity lifted by RMS (NASA, 1998) serves as a photographic print example
+  of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Unity lifted by RMS](https://photo20c.chenhua.net/photos/1990s/auto-ddf62e9a-8c306ac6.jpg)
@@ -86,3 +93,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 把几吨重的舱段从货舱里吊出来、转到对接位置，是机械臂最重的活儿之一。这帧影像拍的是「起吊」的最初几秒：舱体离舱、姿态微调，每一步都由后飞行甲板的宇航员与地面控制联合把关；操作者的手在地球上，被操作的物体在轨道上，中间隔着一条无线电波。国际空间站的组装史，就是由无数次这样的「起吊」堆出来的。
 
 看这帧影像先找机械臂与舱体的连接点：一个抓持销，承担整段历史的重量——历史的重量，物理上就是一个连接件。历史的重量物理上就是一个连接件，这帧影像拍了它的特写。
+
+## English
+
+Dated around 1998 and attributed to NASA, Unity lifted by RMS uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Unity lifted by RMS (NASA, 1998) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

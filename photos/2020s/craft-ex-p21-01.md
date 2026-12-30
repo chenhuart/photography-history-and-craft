@@ -69,6 +69,15 @@ note: '一张 2021 年 3 月 13 日晚间发布的档案照片：国家档案馆
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 0361096eb4a42af8517cd870027cbae39a413ef2f300446ed33a6915fc9ccc8e
+description_zh: 本页是一件收录于北美图像序列的彩色照片文献《国家档案馆的密集架》，作者或署名为General Services Administration. Nationa，年代著录为2021-03-13 21:18:24。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Photograph of Storage Boxes, Used in National Archives Stack Area - DPLA - b2200ed66f97530 by General Services
+  Administration. National Archives (c. 2021) is a photographic print work in the regional visual tradition tradition of North
+  America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised,
+  and how the source record documents the object.'
+why_here_zh: 该条目为北美序列补充一件彩色照片样本，年代著录为2021-03-13 21:18:24，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the North America sequence, Photograph of Storage Boxes, Used in National Archives Stack Area - DPLA - b2200
+  (General Services Administration. Nationa, 2021) serves as a photographic print example of selected themes imagery and a
+  point of comparison with related works from the same region and across regions.
 ---
 
 ![国家档案馆的密集架](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Photograph_of_Storage_Boxes%2C_Used_in_National_Archives_Stack_Area_-_DPLA_-_b2200ed66f97530c2610fe2621cadad4.jpg/1920px-Photograph_of_Storage_Boxes%2C_Used_in_National_Archives_Stack_Area_-_DPLA_-_b2200ed66f97530c2610fe2621cadad4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
@@ -80,3 +89,9 @@ image_sha256: 0361096eb4a42af8517cd870027cbae39a413ef2f300446ed33a6915fc9ccc8e
 密集架把档案盒按排架紧凑存放，每一个位置都有对应编号，取还都有记录——这套编号与位置表的纪律，正是档案保存「找得到」的物理基础。
 
 看这排档案盒先找编号与位置表：每一盒的编号对应排架的哪一格——档案的秩序，就写在编号与排架的对应关系里。
+
+## English
+
+Photograph of Storage Boxes, Used in National Archives Stack Area - DPLA - b2200ed66f97530 by General Services Administration. National Archives (c. 2021) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the North America sequence, Photograph of Storage Boxes, Used in National Archives Stack Area - DPLA - b2200 (General Services Administration. Nationa, 2021) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

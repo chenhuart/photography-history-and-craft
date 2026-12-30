@@ -64,8 +64,7 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 383a1400ec87ca22d004ea8fb177888f385995245963890edf08c1d5548f1783
 image_processing: long-edge-1600-q82
-note: '一张约 1907 至 1920 年的照片：雅典卫城的帕特农神庙（The Parthenon）。记录署名 Frédéric Boissonnas（瑞士，1858–1944），来源克利夫兰艺术博物馆，CC0 1.0
-  开放，馆藏编号 2021.56；源站著录未附画面描述。
+note: '一张约 1907 至 1920 年的照片：雅典卫城的帕特农神庙（The Parthenon）。记录署名 Frédéric Boissonnas（瑞士，1858–1944），来源克利夫兰艺术博物馆，CC0 1.0 开放，馆藏编号 2021.56；源站著录未附画面描述。
 
 
   Frédéric Boissonnas 是世纪之交最负盛名的摄影旅行家之一：他背着大型相机周游世界，以精细的风景与古迹照片出版相册，是「大旅行」时代影像商业的代表人物。帕特农神庙是雅典卫城的核心建筑：多立克柱式、山花雕刻与伊瑞克提翁式的柱廊构成古典建筑的典范；20
@@ -78,6 +77,13 @@ note: '一张约 1907 至 1920 年的照片：雅典卫城的帕特农神庙（T
   看这张照片先数柱子：帕特农的多立克柱列间距与残损；再看山花雕刻的痕迹——古典建筑的细节在 1900 年代的照片里仍可辨。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《The Parthenon》，作者或署名为Frédéric Boissonnas，年代著录为c. 1907–20。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1907 and attributed to Frédéric Boissonnas, The Parthenon uses photographic print to address
+  selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition
+  and surface with related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为c. 1907–20，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, The Parthenon (Frédéric Boissonnas, 1907) serves as a photographic print example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![The Parthenon](https://photo20c.chenhua.net/photos/1900s/cle-3b5971ba-383a1400.jpg)
@@ -89,3 +95,9 @@ Frédéric Boissonnas 是世纪之交最负盛名的摄影旅行家之一：他�
 1907 至 1920 年正值卫城修复工程（1975 年前的大型修复计划的早期阶段）前后；Boissonnas 的照片经克利夫兰艺术博物馆以 CC0 开放，可自由使用。
 
 看这张照片先数柱子：帕特农的多立克柱列间距与残损；再看山花雕刻的痕迹——古典建筑的细节在 1900 年代的照片里仍可辨。
+
+## English
+
+Dated around 1907 and attributed to Frédéric Boissonnas, The Parthenon uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, The Parthenon (Frédéric Boissonnas, 1907) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

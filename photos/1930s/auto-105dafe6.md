@@ -37,9 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T10:07:34'
   raw_license: Public domain
   credit: Wide World Photos
-  description: Burning Hindenburg wreckage 1937 | Photo of the burning wreckage of the airship Hindenburg at Lakehurst,
-    New Jersey. A man who appears to be a ship's officer lies on the ground in the foreground of the photo. | ebay
-    front back | 1937-05-06
+  description: Burning Hindenburg wreckage 1937 | Photo of the burning wreckage of the airship Hindenburg at Lakehurst, New
+    Jersey. A man who appears to be a ship's officer lies on the ground in the foreground of the photo. | ebay front back
+    | 1937-05-06
   date_original: '1937'
   source_ref: File:Burning Hindenburg wreckage 1937.jpg
   file_or_record: File:Burning Hindenburg wreckage 1937.jpg
@@ -82,6 +82,14 @@ note: '一张 1937 年 5 月 6 日的新闻照片：兴登堡号燃烧残骸。�
   看这张照片先找前景的军官——燃烧的飞艇与倒地的人，一远一近构成灾难的完整叙事；一张照片里的两个主体，是宏大与个体的并置。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Burning Hindenburg wreckage 1937》，作者或署名为Wide World Photos，年代著录为1937。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Burning Hindenburg wreckage 1937 (Wide World Photos, c. 1937) is a photographic print work from transregional
+  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
+  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1937，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Burning Hindenburg wreckage 1937 (Wide World Photos, 1937) serves as
+  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Burning Hindenburg wreckage 1937](https://photo20c.chenhua.net/photos/1930s/auto-105dafe6-cc3271eb.jpg)
@@ -93,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 兴登堡号灾难发生于 1937 年 5 月 6 日；Wide World Photos 的图片社体系使这类照片进入全球报刊，前景人物的特写是新闻摄影的经典构图：灾难的尺度由人身体现。
 
 看这张照片先找前景的军官——燃烧的飞艇与倒地的人，一远一近构成灾难的完整叙事；一张照片里的两个主体，是宏大与个体的并置。
+
+## English
+
+Burning Hindenburg wreckage 1937 (Wide World Photos, c. 1937) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+
+In the transregional contexts sequence, Burning Hindenburg wreckage 1937 (Wide World Photos, 1937) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

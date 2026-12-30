@@ -39,9 +39,9 @@ license_snapshot:
   fetched_at: '2026-11-09T09:34:10'
   raw_license: Public domain
   credit: Unknown photographer
-  description: Avro Tudor at Wunstorf - The Berlin Airlift 1948 - 1949 HU98416 | The Berlin Airlift 1948 - 1949
-    A civil registered Avro Tudor C5, G-AKBZ 'Star Falcon', of British South American Airways at Wunstorf aerodrome
-    during the Berlin Airlift, 1948. This aircraft was used as a fuel freighter during the Airlift. | http://media.iwm.org.uk/iwm/mediaLib//11/media-11823/large.jpg
+  description: Avro Tudor at Wunstorf - The Berlin Airlift 1948 - 1949 HU98416 | The Berlin Airlift 1948 - 1949 A civil registered
+    Avro Tudor C5, G-AKBZ 'Star Falcon', of British South American Airways at Wunstorf aerodrome during the Berlin Airlift,
+    1948. This aircraft was used as a fuel freighter during the Airlift. | http://media.iwm.org.uk/iwm/mediaLib//11/media-11823/large.jpg
     This photograph HU 98416 comes from the collections of the Imperial War Museums . | Taken in 1948
   date_original: '1948'
   source_ref: File:Avro Tudor at Wunstorf - The Berlin Airlift 1948 - 1949 HU98416.jpg
@@ -83,6 +83,14 @@ note: '一张 1948 年的柏林空运纪实照片：一架民航注册的 Avro T
   看这张照片先看注册号与机型：G-AKBZ 的民航标识、图多尔的机身——一家航空公司的明星客机，在空运里的角色是送油——燃料进了肚，柏林才有明天的口粮——油就是空运的血液。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Avro Tudor at Wunstorf - The Berlin Airlift 1948 - 1949 HU98416》，作者或署名为作者不详（源站未著录），年代著录为1948。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1948 and attributed to the attributed maker, Avro Tudor at Wunstorf - The Berlin Airlift 1948
+  - 1949 HU98416 uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part
+  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1948，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Avro Tudor at Wunstorf - The Berlin Airlift 1948 - 1949 HU98416 (the attributed maker,
+  1948) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Avro Tudor at Wunstorf - The Berlin Ai](https://photo20c.chenhua.net/photos/1940s/auto-ba8e4bb0-40a6030f.jpg)
@@ -92,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 柏林空运期间，英国南美航空公司的图多尔客机与同批民航机一样，被征调参与燃料运输——私营航空公司的机队成为空运网络的一部分。温斯多夫机场是德北的中转站，照片拍下滑行或停场的瞬间，机身仍保留民航注册号，与军用运输机形成对照。
 
 看这张照片先看注册号与机型：G-AKBZ 的民航标识、图多尔的机身——一家航空公司的明星客机，在空运里的角色是送油——燃料进了肚，柏林才有明天的口粮——油就是空运的血液。
+
+## English
+
+Dated around 1948 and attributed to the attributed maker, Avro Tudor at Wunstorf - The Berlin Airlift 1948 - 1949 HU98416 uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, Avro Tudor at Wunstorf - The Berlin Airlift 1948 - 1949 HU98416 (the attributed maker, 1948) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

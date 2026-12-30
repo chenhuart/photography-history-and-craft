@@ -38,11 +38,11 @@ classification: heuristic（按检索词与题名推断，可校正）；region 
 license_snapshot:
   fetched_at: '2026-11-08T22:18:35'
   raw_license: Public domain
-  credit: 'Cohen, Jean-Louis and Monique Eleb. Casablanca: Colonial Myths and Architectural Ventures. ISBN 1-58093-087-5
-    . (Monacel'
-  description: 'Remains of the Portuguese prison c. 1900 | Remains of the Portuguese prison in Casablanca c. 1900
-    | Cohen, Jean-Louis and Monique Eleb. Casablanca: Colonial Myths and Architectural Ventures. ISBN 1-58093-087-5
-    . (Monacelli Press, 2002) | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902'
+  credit: 'Cohen, Jean-Louis and Monique Eleb. Casablanca: Colonial Myths and Architectural Ventures. ISBN 1-58093-087-5 .
+    (Monacel'
+  description: 'Remains of the Portuguese prison c. 1900 | Remains of the Portuguese prison in Casablanca c. 1900 | Cohen,
+    Jean-Louis and Monique Eleb. Casablanca: Colonial Myths and Architectural Ventures. ISBN 1-58093-087-5 . (Monacelli Press,
+    2002) | circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902'
   date_original: '1900'
   source_ref: File:Remains of the Portuguese prison c. 1900.jpg
   file_or_record: File:Remains of the Portuguese prison c. 1900.jpg
@@ -86,6 +86,13 @@ note: '一张约 1900 年的纪实照片：摩洛哥卡萨布兰卡（Casablanca
   看这张照片先看残存墙体的砌法与残损程度，再想「殖民神话」这个书名——遗迹既是被记录的对象，也是城市叙事的一部分。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Remains of the Portuguese prison c. 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1900 and attributed to the attributed maker, Remains of the Portuguese prison c. 1900 uses photographic
+  print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition,
+  comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the Europe sequence, Remains of the Portuguese prison c. 1900 (the attributed maker, 1900) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Remains of the Portuguese prison c. 19](https://photo20c.chenhua.net/photos/1900s/auto-7498ab8d-52797b19.jpg)
@@ -97,3 +104,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这类影像的价值在建筑史与殖民史研究：城市的面貌不是凭空出现的，这张照片恰好拍在层累的中间环节。公有领域意味着可自由引用。
 
 看这张照片先看残存墙体的砌法与残损程度，再想「殖民神话」这个书名——遗迹既是被记录的对象，也是城市叙事的一部分。
+
+## English
+
+Dated around 1900 and attributed to the attributed maker, Remains of the Portuguese prison c. 1900 uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the Europe sequence, Remains of the Portuguese prison c. 1900 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

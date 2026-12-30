@@ -37,13 +37,13 @@ license_snapshot:
   fetched_at: '2026-11-16T19:56:36'
   raw_license: Public domain
   credit: '[1] Description'
-  description: Apollo Commander, Astronaut Thomas P. Stafford (in foreground) and Soyuz Commander, Cosmonaut Alexei
-    A. Leonov make their historic handshake in space during the joint Russian / American docking mission known as
-    the ASTP, or Apollo Soyuz Test Project. The handshake took place after the hatch to the Universal Docking Adapter
-    (UDA) was opened. Stafford is inside the UDA and Leonov is inside the Soyuz. The UDA was a specially designed
-    docking module that was built by the United States that enabled the two spacecraft to link-up. It was attached
-    to the Apollo Command Module during rendezvous and docking maneuvers. Once docking was complete, the module
-    was pressurized. This grainy image was made from a frame of 16 millimeter motion picture film.
+  description: Apollo Commander, Astronaut Thomas P. Stafford (in foreground) and Soyuz Commander, Cosmonaut Alexei A. Leonov
+    make their historic handshake in space during the joint Russian / American docking mission known as the ASTP, or Apollo
+    Soyuz Test Project. The handshake took place after the hatch to the Universal Docking Adapter (UDA) was opened. Stafford
+    is inside the UDA and Leonov is inside the Soyuz. The UDA was a specially designed docking module that was built by the
+    United States that enabled the two spacecraft to link-up. It was attached to the Apollo Command Module during rendezvous
+    and docking maneuvers. Once docking was complete, the module was pressurized. This grainy image was made from a frame
+    of 16 millimeter motion picture film.
   date_original: '1975-07-17'
   source_ref: File:Historic Handshake - GPN-2000-001052.jpg
   file_or_record: File:Historic Handshake - GPN-2000-001052.jpg
@@ -84,6 +84,13 @@ note: '一帧 1975 年 7 月 17 日的航天影像：太空握手的原始记录
   补充：画面中两舱口打开，两人隔着适配器舱口握手，舱内设备可见；帧编号 GPN-2000-001052，出自 NASA 档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Historic Handshake - GPN-2000-001052》，作者或署名为NASA，年代著录为1975-07-17。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1975 and attributed to NASA, Historic Handshake - GPN-2000-001052 uses photographic print to
+  address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition,
+  comparing its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1975-07-17，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Historic Handshake - GPN-2000-001052 (NASA, 1975) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Historic Handshake - GPN-2000-001052](https://photo20c.chenhua.net/photos/1970s/auto-e2652ba3-c308ea90.jpg)
@@ -94,3 +101,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧影像先找两只手的位置：握手发生在两个舱口的夹缝里——和平的物理尺寸，就是这么窄。
 补充：画面中两舱口打开，两人隔着适配器舱口握手，舱内设备可见；帧编号 GPN-2000-001052，出自 NASA 档案影像。
+
+## English
+
+Dated around 1975 and attributed to NASA, Historic Handshake - GPN-2000-001052 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, Historic Handshake - GPN-2000-001052 (NASA, 1975) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

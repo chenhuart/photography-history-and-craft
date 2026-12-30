@@ -39,22 +39,22 @@ license_snapshot:
   fetched_at: '2026-11-09T10:00:26'
   raw_license: CC0
   credit: Rijksmuseum
-  description: 'Bewerkte marmeren kamerscherm in de Taj Mahal Agra-Marble screen round tombs in Taj-Mahal (titel
-    op object), RP-F-F02438 | Identificatie Titel(s): Bewerkte marmeren kamerscherm in de Taj Mahal. Agra-Marble
-    screen round tombs in Taj-Mahal (titel op object) Objecttype: foto Objectnummer: RP-F-F02438 Vervaardiging Vervaardiger:
-    fotograaf: anoniem Plaats vervaardiging: onbekend Datering: 1850 - 1900 Fysieke kenmerken: albuminedruk Materiaal:
-    papier karton Techniek: albuminedruk Afmetingen: foto: h 221 mm × b 284 mm, blad: h 237 mm × b 318 mm Onderwerp
-    Waar: Taj Mahal Verwerving en rechten Verwervi'
+  description: 'Bewerkte marmeren kamerscherm in de Taj Mahal Agra-Marble screen round tombs in Taj-Mahal (titel op object),
+    RP-F-F02438 | Identificatie Titel(s): Bewerkte marmeren kamerscherm in de Taj Mahal. Agra-Marble screen round tombs in
+    Taj-Mahal (titel op object) Objecttype: foto Objectnummer: RP-F-F02438 Vervaardiging Vervaardiger: fotograaf: anoniem
+    Plaats vervaardiging: onbekend Datering: 1850 - 1900 Fysieke kenmerken: albuminedruk Materiaal: papier karton Techniek:
+    albuminedruk Afmetingen: foto: h 221 mm × b 284 mm, blad: h 237 mm × b 318 mm Onderwerp Waar: Taj Mahal Verwerving en
+    rechten Verwervi'
   date_original: '1850'
-  source_ref: File:Bewerkte marmeren kamerscherm in de Taj Mahal Agra-Marble screen round tombs in Taj-Mahal (titel
-    op object), RP-F-F02438.jpg
-  file_or_record: File:Bewerkte marmeren kamerscherm in de Taj Mahal Agra-Marble screen round tombs in Taj-Mahal
-    (titel op object), RP-F-F02438.jpg
+  source_ref: File:Bewerkte marmeren kamerscherm in de Taj Mahal Agra-Marble screen round tombs in Taj-Mahal (titel op object),
+    RP-F-F02438.jpg
+  file_or_record: File:Bewerkte marmeren kamerscherm in de Taj Mahal Agra-Marble screen round tombs in Taj-Mahal (titel op
+    object), RP-F-F02438.jpg
 evidence:
   claim: 1850 《Bewerkte marmeren kamerscherm in de Ta》，维基共享资源 文件页著录
   basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
-  catalog_id: File:Bewerkte marmeren kamerscherm in de Taj Mahal Agra-Marble screen round tombs in Taj-Mahal (titel
-    op object), RP-F-F02438.jpg
+  catalog_id: File:Bewerkte marmeren kamerscherm in de Taj Mahal Agra-Marble screen round tombs in Taj-Mahal (titel op object),
+    RP-F-F02438.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Bewerkte_marmeren_kamerscherm_in_de_Taj_Mahal_Agra-Marble_screen_round_tombs_in_Taj-Mahal_(titel_op_object),_RP-F-F02438.jpg
   checked_at: '2026-11-08'
   status: 已核对源站著录
@@ -88,6 +88,15 @@ note: '一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名
   看这张照片先看屏风透雕的光影：石头的镂空让光成为图案的一部分，这张照片因此不只是拍物体，也是拍「光穿过物体」——这与摄影本身的机制恰好同构。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Bewerkte marmeren kamerscherm in de Taj Mahal Agra-Marble screen round tombs in 》，作者或署名为Rijksmuseum，年代著录为1850。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1850 and attributed to Rijksmuseum, Bewerkte marmeren kamerscherm in de Taj Mahal Agra-Marble
+  screen round tombs in Taj-Mahal uses photographic print to address selected themes imagery in the visual culture of South
+  Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same
+  region and period.
+why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1850，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the South Asia sequence, Bewerkte marmeren kamerscherm in de Taj Mahal Agra-Marble screen round tombs in  (Rijksmuseum,
+  1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Bewerkte marmeren kamerscherm in de Ta](https://photo19c.chenhua.net/photos/1850s/auto-a7fceace-b6e47548.jpg)
@@ -97,3 +106,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 19 世纪中后期，泰姬陵内部的大理石镂空屏风（jali）是游客最感兴趣的细节之一：石雕的透空图案在光线下投出花纹，本身就像一件「照片里的照片」。荷兰国家博物馆的这批印度影像多为英属印度时期的产物，作者佚名——它们既是建筑记录，也是殖民时代「观看印度」的档案。
 
 看这张照片先看屏风透雕的光影：石头的镂空让光成为图案的一部分，这张照片因此不只是拍物体，也是拍「光穿过物体」——这与摄影本身的机制恰好同构。
+
+## English
+
+Dated around 1850 and attributed to Rijksmuseum, Bewerkte marmeren kamerscherm in de Taj Mahal Agra-Marble screen round tombs in Taj-Mahal uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the South Asia sequence, Bewerkte marmeren kamerscherm in de Taj Mahal Agra-Marble screen round tombs in  (Rijksmuseum, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

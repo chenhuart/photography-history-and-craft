@@ -39,12 +39,12 @@ license_snapshot:
   fetched_at: '2026-11-08T22:16:26'
   raw_license: Public domain
   credit: NASA
-  description: Curiosity Self-Portrait at 'Big Sky' Drilling Site | This self-portrait of NASA's Curiosity Mars
-    rover shows the vehicle at the "Big Sky" site, where its drill collected the mission's fifth taste of Mount
-    Sharp. The scene combines dozens of images taken during the 1,126th Martian day, or sol, of Curiosity's work
-    during Mars (Oct. 6, 2015, PDT), by the Mars Hand Lens Imager (MAHLI) camera at the end of the rover's robotic
-    arm. The rock drilled at this site is sandstone in the Stimson geological unit inside Gale Crater. The view
-    is centered toward the west-northwest. It does not include the rove
+  description: Curiosity Self-Portrait at 'Big Sky' Drilling Site | This self-portrait of NASA's Curiosity Mars rover shows
+    the vehicle at the "Big Sky" site, where its drill collected the mission's fifth taste of Mount Sharp. The scene combines
+    dozens of images taken during the 1,126th Martian day, or sol, of Curiosity's work during Mars (Oct. 6, 2015, PDT), by
+    the Mars Hand Lens Imager (MAHLI) camera at the end of the rover's robotic arm. The rock drilled at this site is sandstone
+    in the Stimson geological unit inside Gale Crater. The view is centered toward the west-northwest. It does not include
+    the rove
   date_original: '2015'
   source_ref: File:Curiosity Self-Portrait at 'Big Sky' Drilling Site.jpg
   file_or_record: File:Curiosity Self-Portrait at 'Big Sky' Drilling Site.jpg
@@ -85,6 +85,14 @@ note: '一帧 2015 年 10 月的影像：好奇号火星车在「Big Sky」钻�
   看这帧自拍先找钻探痕迹：地面上的孔与旁边松散的尾料——一台机器在另一颗行星上留下的「施工现场」。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《Curiosity Self-Portrait at 'Big Sky' Drilling Site》，作者或署名为NASA，年代著录为2015。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Curiosity Self-Portrait at ''Big Sky'' Drilling Site by NASA (c. 2015) is a photographic print work in the
+  regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the
+  main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2015，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Curiosity Self-Portrait at 'Big Sky' Drilling Site (NASA, 2015) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Curiosity Self-Portrait at 'Big Sky' D](https://photo21c.chenhua.net/photos/2010s/auto-abb31fcf-c90e61e6.jpg)
@@ -96,3 +104,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 Big Sky 钻探点是夏普山上较高海拔的采样点之一，好奇号在此钻取的岩芯帮助 scientists 确认盖尔撞击坑岩层中水分含量的变化趋势。
 
 看这帧自拍先找钻探痕迹：地面上的孔与旁边松散的尾料——一台机器在另一颗行星上留下的「施工现场」。
+
+## English
+
+Curiosity Self-Portrait at 'Big Sky' Drilling Site by NASA (c. 2015) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Curiosity Self-Portrait at 'Big Sky' Drilling Site (NASA, 2015) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

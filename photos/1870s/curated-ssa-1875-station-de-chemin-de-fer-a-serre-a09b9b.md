@@ -4,12 +4,12 @@ collection: photos
 content_type: photograph
 type_evidence: Wikimedia Commons 文件页与许可元数据（Public domain）；2026-12-29核对文件页、作者、年代与来源
 review_status: clean
-title: 《Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine photo) - 2-4-0 steam locomotive
-  and a passenger train in 1875》
-title_en: Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine photo) - 2-4-0 steam locomotive
-  and a passenger train in 1875
-title_original: Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine photo) - 2-4-0 steam locomotive
-  and a passenger train in 1875
+title: 《Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine photo) - 2-4-0 steam locomotive and a passenger
+  train in 1875》
+title_en: Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine photo) - 2-4-0 steam locomotive and a passenger
+  train in 1875
+title_original: Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine photo) - 2-4-0 steam locomotive and
+  a passenger train in 1875
 title_note: 中文题名为编者译名；英文题名依维基共享资源文件页。
 year: 1875
 date_label: '1875'
@@ -58,51 +58,35 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 3803d89503bebbaa60fe7afd9773699dcdbbf4215251a790898ccc5d853517b7
 image_processing: long-edge-1600-q82
-image_alt_zh: 《Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine photo) - 2-4-0 steam locomotive
-  and a passenger train in 1875》（Adelphoi Zangaki (the Zangaki Brothers, George Zangaki and Constantine Zangaki,
-  ，1875）
-image_alt_en: Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine photo) - 2-4-0 steam locomotive
-  and a passenger train in 1875 (Adelphoi Zangaki (the Zangaki Brothers, George Zangaki and Constantine Zangaki,
-  , 1875)
-image_credit: 维基共享资源，Public domain；原作：Adelphoi Zangaki (the Zangaki Brothers, George Zangaki and Constantine Zangaki,
-  ；文件页核对 2026-12-29
-image_credit_en: 'Wikimedia Commons, Public domain; maker: Adelphoi Zangaki (the Zangaki Brothers, George Zangaki
-  and Constantine Zangaki, ; file page checked 2026-12-29'
+image_alt_zh: 《Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine photo) - 2-4-0 steam locomotive and
+  a passenger train in 1875》（Adelphoi Zangaki (the Zangaki Brothers, George Zangaki and Constantine Zangaki, ，1875）
+image_alt_en: Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine photo) - 2-4-0 steam locomotive and
+  a passenger train in 1875 (Adelphoi Zangaki (the Zangaki Brothers, George Zangaki and Constantine Zangaki, , 1875)
+image_credit: 维基共享资源，Public domain；原作：Adelphoi Zangaki (the Zangaki Brothers, George Zangaki and Constantine Zangaki, ；文件页核对
+  2026-12-29
+image_credit_en: 'Wikimedia Commons, Public domain; maker: Adelphoi Zangaki (the Zangaki Brothers, George Zangaki and Constantine
+  Zangaki, ; file page checked 2026-12-29'
 year_basis: public_record
 object_year: null
 attribution_status: confirmed
 version_status: original
-provenance_note: 维基共享资源文件页：File:Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine photo)
-  - 2-4-0 steam locomotive and a passenger train in 1875.jpg；Public domain；数字复制件。
-description_zh: 《Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine photo) - 2-4-0 steam locomotive
-  and a passenger train in 1875》是撒哈拉以南非洲的一件蛋白印相作品，来源页著录创作年代约为1875年，作者为Adelphoi Zangaki (the Zangaki Brothers, George
-  Zangaki and Constantine Zangaki, 。本条目依据维基共享资源文件页及其许可元数据整理，作为撒哈拉以南非洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-description_en: Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine photo) - 2-4-0 steam locomotive
-  and a passenger train in 1875. An 1875 view of an Egyptian passenger train in Suez, with a 2-4-0 steam locomotive,
-  a livestock van and three third class wooden passenger cars. Adelphoi Zangaki (the Zangaki Brothers) (active 1870s–1890s)
-  were two Greek photographers who specialized in popular an
-note: '《Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine photo) - 2-4-0 steam locomotive
-  and a passenger train in 1875》是撒哈拉以南非洲的一件蛋白印相作品，来源页著录创作年代约为1875年，作者为Adelphoi Zangaki (the Zangaki Brothers, George
-  Zangaki and Constantine Zangaki, 。本条目依据维基共享资源文件页及其许可元数据整理，作为撒哈拉以南非洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
-
-
-  撒哈拉以南非洲的图像历史跨越多种媒介、语言与政治共同体。蛋白印相作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
-
-
-  撒哈拉以南非洲跨越高原、草原、森林与海港，图像传统包括岩画、埃塞俄比亚基督教手抄本与木板圣像、南非殖民风景以及大量近现代摄影。观看时既要避免把非洲当作单一整体，也要追问外来收藏、殖民记录与本地创作者之间的权力关系。
-
-
-  本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入撒哈拉以南非洲的蛋白印相样本，用于完成区域配额并扩展该地区在1875年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先看取景、人物姿态、服饰与环境细节，再核对来源页所记摄影者、年代、工艺与收藏信息，并注意摄影者与被摄者之间的观看关系。'
-purpose_zh: 补入撒哈拉以南非洲的蛋白印相样本，用于完成区域配额并扩展该地区在1875年前后图像脉络中的覆盖。
-purpose_en: Adds a albumen print sample from Sub-Saharan Africa to complete the regional quota and broaden coverage
-  around 1875.
-why_here_zh: 《Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine photo) - 2-4-0 steam locomotive
-  and a passenger train in 1875》（Adelphoi Zangaki (the Zangaki Brothers, George Zangaki and Constantine Zangaki,
-  ，约1875年）补入撒哈拉以南非洲序列，以蛋白印相题材扩展该区域在1875年前后的覆盖，可与同地区及跨地区条目对读，补足区域配额的图像与叙事层次。
-why_here_en: Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine photo) - 2-4-0 steam locomotive
-  and a passenger train in 1875 (Adelphoi Zangaki (the Zangaki Brothers, George Zangaki and Constantine Zangaki,
-  , c. 1875) joins the Sub-Saharan Africa sequence as a albumen print, broadening the region's coverage around 1875
-  and providing a verifiable visual record for comparison with neighbouring and cross-regional entries.
+provenance_note: 维基共享资源文件页：File:Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine photo) - 2-4-0 steam
+  locomotive and a passenger train in 1875.jpg；Public domain；数字复制件。
+description_zh: 《Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine photo) - 2-4-0 st》（Adelphoi Zangaki
+  (the Zangaki Brothers, George Zan，约1875年）以蛋白印相创作，属于撒哈拉以南非洲的日常题材。它可作为理解撒哈拉以南非洲历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+description_en: Dated around 1875 and attributed to Adelphoi Zangaki (the Zangaki Brothers, George Zan, Station de Chemin
+  de Fer a Serrephaum (vintage Zangaki Brothers albumine photo) - 2-4-0 st uses Albumen print to address everyday life imagery
+  in the visual culture of Sub-Saharan Africa. Read it as part of Historical photography of Sub-Saharan Africa, comparing
+  its composition and surface with related works from the same region and period.
+note: 《Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine photo) - 2-4-0 st》（Adelphoi Zangaki (the Zangaki
+  Brothers, George Zan，约1875年）以蛋白印相创作，属于撒哈拉以南非洲的日常题材。它可作为理解撒哈拉以南非洲历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+purpose_zh: 为撒哈拉以南非洲序列补充一件蛋白印相样本，扩展该地区在1875年前后的图像脉络，并与相关作品形成对读。
+purpose_en: Adds a Albumen print sample to the Sub-Saharan Africa sequence, broadening the region's visual record around 1875
+  and supporting comparison with related works.
+why_here_zh: 《Station de Chemin de Fer a Serrephaum (vintage Zangaki Broth》（Adelphoi Zangaki (the Zangaki ，约1875年）纳入撒哈拉以南非洲图像序列，作为蛋白印相与日常题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察撒哈拉以南非洲历史摄影在不同年代与媒介条件下的延续与变化。
+why_here_en: In the Sub-Saharan Africa sequence, Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine
+  photo)  (Adelphoi Zangaki (the Zangaki Brothers, , 1875) serves as a Albumen print example of everyday life imagery and
+  a point of comparison with related works from the same region and across regions.
 story_routes:
 - landscape-empire-survey
 - social-documentary
@@ -145,23 +129,22 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: Public domain
   credit: Historical Railway Images on Flickr
-  description: Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine photo) - 2-4-0 steam locomotive
-    and a passenger train in 1875. An 1875 view of an Egyptian passenger train in Suez, with a 2-4-0 steam locomotive,
-    a livestock van and three third class wooden passenger cars. Adelphoi Zangaki (the Zangaki Brothers) (active
-    1870s–1890s) were two Greek photographers who specialized in popular an
+  description: Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine photo) - 2-4-0 steam locomotive and
+    a passenger train in 1875. An 1875 view of an Egyptian passenger train in Suez, with a 2-4-0 steam locomotive, a livestock
+    van and three third class wooden passenger cars. Adelphoi Zangaki (the Zangaki Brothers) (active 1870s–1890s) were two
+    Greek photographers who specialized in popular an
   date_original: '1875'
-  source_ref: File:Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine photo) - 2-4-0 steam
-    locomotive and a passenger train in 1875.jpg
-  file_or_record: File:Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine photo) - 2-4-0 steam
-    locomotive and a passenger train in 1875.jpg
+  source_ref: File:Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine photo) - 2-4-0 steam locomotive
+    and a passenger train in 1875.jpg
+  file_or_record: File:Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine photo) - 2-4-0 steam locomotive
+    and a passenger train in 1875.jpg
 evidence:
-  claim: 'Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine photo) - 2-4-0 steam locomotive
-    and a passenger train in 1875 (1875), Adelphoi Zangaki (the Zangaki Brothers, George Zangaki and Constantine
-    Zangaki, ; Source collection (see Wikimedia Commons file page); source: Wikimedia Commons file page and license
-    metadata.'
+  claim: 'Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine photo) - 2-4-0 steam locomotive and a passenger
+    train in 1875 (1875), Adelphoi Zangaki (the Zangaki Brothers, George Zangaki and Constantine Zangaki, ; Source collection
+    (see Wikimedia Commons file page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
-  catalog_id: File:Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine photo) - 2-4-0 steam
-    locomotive and a passenger train in 1875.jpg
+  catalog_id: File:Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine photo) - 2-4-0 steam locomotive
+    and a passenger train in 1875.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Station_de_Chemin_de_Fer_a_Serrephaum_(vintage_Zangaki_Brothers_albumine_photo)_-_2-4-0_steam_locomotive_and_a_passenger_train_in_1875.jpg
   checked_at: '2026-12-29'
   status: 已核对源站著录
@@ -181,19 +164,19 @@ audit:
 
 ![《Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine photo) - 2-4-0 steam locomotive and a passenger train in 1875》](https://photo19c.chenhua.net/photos/1870s/curated-ssa-1875-station-de-chemin-de-fer-a-serre-a09b9b-0de663c2.jpg)
 
-《Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine photo) - 2-4-0 steam locomotive and a passenger train in 1875》是撒哈拉以南非洲的一件蛋白印相作品，来源页著录创作年代约为1875年，作者为Adelphoi Zangaki (the Zangaki Brothers, George Zangaki and Constantine Zangaki, 。本条目依据维基共享资源文件页及其许可元数据整理，作为撒哈拉以南非洲区域配额补强批次的一部分收录。观看时可先辨认画面主体、背景与色彩结构，再对照来源页核对题名、作者、年代、材质与收藏信息，并将它放回该地区的图像传统与历史语境中理解。
+《Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine photo) - 2-4-0 st》（Adelphoi Zangaki (the Zangaki Brothers, George Zan，约1875年）以蛋白印相创作，属于撒哈拉以南非洲的日常题材。它可作为理解撒哈拉以南非洲历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
 
 撒哈拉以南非洲的图像历史跨越多种媒介、语言与政治共同体。蛋白印相作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 撒哈拉以南非洲跨越高原、草原、森林与海港，图像传统包括岩画、埃塞俄比亚基督教手抄本与木板圣像、南非殖民风景以及大量近现代摄影。观看时既要避免把非洲当作单一整体，也要追问外来收藏、殖民记录与本地创作者之间的权力关系。
 
-本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入撒哈拉以南非洲的蛋白印相样本，用于完成区域配额并扩展该地区在1875年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先看取景、人物姿态、服饰与环境细节，再核对来源页所记摄影者、年代、工艺与收藏信息，并注意摄影者与被摄者之间的观看关系。
+本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入撒哈拉以南非洲的蛋白印相样本，用于扩展该地区在1875年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先看取景、人物姿态、服饰与环境细节，再核对来源页所记摄影者、年代、工艺与收藏信息，并注意摄影者与被摄者之间的观看关系。
 
 ## English
 
 ![Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine photo) - 2-4-0 steam locomotive and a passenger train in 1875](https://photo19c.chenhua.net/photos/1870s/curated-ssa-1875-station-de-chemin-de-fer-a-serre-a09b9b-0de663c2.jpg)
 
-Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine photo) - 2-4-0 steam locomotive and a passenger train in 1875. An 1875 view of an Egyptian passenger train in Suez, with a 2-4-0 steam locomotive, a livestock van and three third class wooden passenger cars. Adelphoi Zangaki (the Zangaki Brothers) (active 1870s–1890s) were two Greek photographers who specialized in popular an
+Dated around 1875 and attributed to Adelphoi Zangaki (the Zangaki Brothers, George Zan, Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine photo) - 2-4-0 st uses Albumen print to address everyday life imagery in the visual culture of Sub-Saharan Africa. Read it as part of Historical photography of Sub-Saharan Africa, comparing its composition and surface with related works from the same region and period.
 
 The visual history of Sub-Saharan Africa spans many media, languages and political communities. Albumen print works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-08T22:17:09'
   raw_license: Public domain
   credit: Kimbei Kusakabe
-  description: Ginza in 1880s | Ginza in 1880s | Japanese book "Bakumatsu and Meiji era through Photographs" published
-    by Sekai Bunka Publishing Inc. | 1880s date QS:P,+1880-00-00T00:00:00Z/8
+  description: Ginza in 1880s | Ginza in 1880s | Japanese book "Bakumatsu and Meiji era through Photographs" published by
+    Sekai Bunka Publishing Inc. | 1880s date QS:P,+1880-00-00T00:00:00Z/8
   date_original: '1880'
   source_ref: File:Ginza in 1880s.JPG
   file_or_record: File:Ginza in 1880s.JPG
@@ -82,6 +82,13 @@ note: '一张 1880 年代（约 1880 年）的摄影影像：东京银座街景�
   看这张照片先找砖造建筑与街面铺装的轮廓，再看店招与行人衣着——新旧并存，是明治银座街景的关键特征。这类收入画册的影像，多经制版后流通，是明治城市图像的标准载体。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Ginza in 1880s》，作者或署名为Kimbei Kusakabe，年代著录为1880。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Ginza in 1880s by Kimbei Kusakabe (c. 1880) is a photographic print work in the regional visual tradition
+  tradition of East Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and
+  colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为东亚序列补充一件纪实照片样本，年代著录为1880，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the East Asia sequence, Ginza in 1880s (Kimbei Kusakabe, 1880) serves as a photographic print example of selected
+  themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Ginza in 1880s](https://photo19c.chenhua.net/photos/1880s/auto-14b0f8a3-69b2cea5.jpg)
@@ -93,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 这类影像的价值在于：银座是明治日本「近代街景」的样板，照片既是城市记录，也是时代情绪。
 
 看这张照片先找砖造建筑与街面铺装的轮廓，再看店招与行人衣着——新旧并存，是明治银座街景的关键特征。这类收入画册的影像，多经制版后流通，是明治城市图像的标准载体。
+
+## English
+
+Ginza in 1880s by Kimbei Kusakabe (c. 1880) is a photographic print work in the regional visual tradition tradition of East Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the East Asia sequence, Ginza in 1880s (Kimbei Kusakabe, 1880) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

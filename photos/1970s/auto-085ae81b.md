@@ -37,12 +37,11 @@ license_snapshot:
   fetched_at: '2026-11-08T22:15:51'
   raw_license: Public domain
   credit: NASA / Harrison H. Schmitt
-  description: NASA Apollo 17 Lunar Roving Vehicle | Apollo 17 mission, 12 December 1972. Astronaut Eugene A. Cernan
-    , commander, makes a short checkout of the Lunar Roving Vehicle (LRV) during the early part of the first Apollo
-    17 Extravehicular Activity (EVA-1) at the Taurus-Littrow landing site. This view of the "stripped down" LRV
-    is prior to loading up. Equipment later loaded onto the LRV included the ground-controlled television assembly,
-    the lunar communications relay unit, hi-gain antenna, low-gain antenna, aft tool pallet, lunar tools and scientific
-    gear. This photograph was taken by scientist-astro
+  description: NASA Apollo 17 Lunar Roving Vehicle | Apollo 17 mission, 12 December 1972. Astronaut Eugene A. Cernan , commander,
+    makes a short checkout of the Lunar Roving Vehicle (LRV) during the early part of the first Apollo 17 Extravehicular Activity
+    (EVA-1) at the Taurus-Littrow landing site. This view of the "stripped down" LRV is prior to loading up. Equipment later
+    loaded onto the LRV included the ground-controlled television assembly, the lunar communications relay unit, hi-gain antenna,
+    low-gain antenna, aft tool pallet, lunar tools and scientific gear. This photograph was taken by scientist-astro
   date_original: '1972'
   source_ref: File:NASA Apollo 17 Lunar Roving Vehicle.jpg
   file_or_record: File:NASA Apollo 17 Lunar Roving Vehicle.jpg
@@ -82,6 +81,13 @@ note: '一帧 1972 年的航天影像：阿波罗 17 号任务中，指令长尤
   补充：塞尔南站于车侧，车身网眼座椅与金属车轮细节清晰，月面灰土无反射阴影；帧出自 NASA 档案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于太空图像序列的航天影像文献《NASA Apollo 17 Lunar Roving Vehicle》，作者或署名为NASA，年代著录为1972。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: Dated around 1972 and attributed to NASA, NASA Apollo 17 Lunar Roving Vehicle uses photographic print to address
+  selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
+  its composition and surface with related works from the same region and period.
+why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1972，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, NASA Apollo 17 Lunar Roving Vehicle (NASA, 1972) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![NASA Apollo 17 Lunar Roving Vehicle](https://photo20c.chenhua.net/photos/1970s/auto-085ae81b-450ad0f3.jpg)
@@ -92,3 +98,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 
 看这帧影像先找车身上的网眼座椅与金属车轮：没有橡胶，没有空气，轮子必须是金属织网——环境决定材料，材料决定形状。
 补充：塞尔南站于车侧，车身网眼座椅与金属车轮细节清晰，月面灰土无反射阴影；帧出自 NASA 档案。
+
+## English
+
+Dated around 1972 and attributed to NASA, NASA Apollo 17 Lunar Roving Vehicle uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+
+In the transregional contexts sequence, NASA Apollo 17 Lunar Roving Vehicle (NASA, 1972) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

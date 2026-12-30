@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-08T21:48:33'
   raw_license: Public domain
   credit: Mainichi Shimbun
-  description: Soba-Noodles-Deliveryman-Tokyo-1935 | Soba noodles deliveryman in Tokyo, 1935. Piles of soba bowls
-    were packed on the shoulders of bicycle couriers. | The Lavenberg Collection of Japanese Prints https://www.myjapanesehanga.com/home/artists/wada-sanzo-1883-1967/soba-deliveryman-from-the-series--bd41e46c9d2c1e5f.html
+  description: Soba-Noodles-Deliveryman-Tokyo-1935 | Soba noodles deliveryman in Tokyo, 1935. Piles of soba bowls were packed
+    on the shoulders of bicycle couriers. | The Lavenberg Collection of Japanese Prints https://www.myjapanesehanga.com/home/artists/wada-sanzo-1883-1967/soba-deliveryman-from-the-series--bd41e46c9d2c1e5f.html
     | Taken in 1935
   date_original: '1935'
   source_ref: File:Soba-Noodles-Deliveryman-Tokyo-1935.png
@@ -70,8 +70,7 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: def8af4bc5fe603d3f039d3e2a6a2eca1fcce2c222dff29e744661de93833411
 image_processing: long-edge-1600-q82
-note: '一张 1935 年的东京纪实照片：荞麦面送货员。摄影出自《每日新闻》（Mainichi Shimbun）；源站著录：自行车送货员的肩上堆满荞麦面碗。影像出自 Lavenberg 日本版画收藏网站流通，1935
-  年拍摄。经维基共享资源开放，公有领域。
+note: '一张 1935 年的东京纪实照片：荞麦面送货员。摄影出自《每日新闻》（Mainichi Shimbun）；源站著录：自行车送货员的肩上堆满荞麦面碗。影像出自 Lavenberg 日本版画收藏网站流通，1935 年拍摄。经维基共享资源开放，公有领域。
 
 
   画面以送货员为主体：自行车、肩上堆叠的荞麦面碗构成场景；「肩上堆碗」的细节是这张照片的视觉记忆点——送货员的负荷与技巧，在照片里一目了然。
@@ -83,6 +82,13 @@ note: '一张 1935 年的东京纪实照片：荞麦面送货员。摄影出自�
   看这张照片先找肩上堆叠的碗数——送货员的职业技巧与负荷；一张照片里的职业姿态，是都市服务业的早期形态。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Soba-Noodles-Deliveryman-Tokyo-1935》，作者或署名为Mainichi Shimbun，年代著录为1935。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Soba-Noodles-Deliveryman-Tokyo-1935 by Mainichi Shimbun (c. 1935) is a photographic print work in the regional
+  visual tradition tradition of East Asia. The image opens a selected themes theme: consider how the main subject is framed,
+  how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为东亚序列补充一件纪实照片样本，年代著录为1935，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the East Asia sequence, Soba-Noodles-Deliveryman-Tokyo-1935 (Mainichi Shimbun, 1935) serves as a photographic
+  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
 ---
 
 ![Soba-Noodles-Deliveryman-Tokyo-1935](https://photo20c.chenhua.net/photos/1930s/auto-5c9dcb88-def8af4b.png)
@@ -94,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1935 年东京的荞麦面外卖以自行车送货为常态，肩扛碗叠是送货员的职业标志；这张照片出自大报社的影像档案，日报摄影在世纪三十年代已系统记录都市职业群像，是城市生活史的标准材料。
 
 看这张照片先找肩上堆叠的碗数——送货员的职业技巧与负荷；一张照片里的职业姿态，是都市服务业的早期形态。
+
+## English
+
+Soba-Noodles-Deliveryman-Tokyo-1935 by Mainichi Shimbun (c. 1935) is a photographic print work in the regional visual tradition tradition of East Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the East Asia sequence, Soba-Noodles-Deliveryman-Tokyo-1935 (Mainichi Shimbun, 1935) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

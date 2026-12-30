@@ -37,8 +37,8 @@ license_snapshot:
   fetched_at: '2026-11-09T10:03:02'
   raw_license: Public domain
   credit: Charles Reutlinger
-  description: Avezac de Castera Macaya, Marie-Armand-Pascal d', par Ch.Reutlinger, BNF Gallica | Marie-Armand de
-    Castera-Macaya d'Avezac (1798-1875), french archivist and geograph. | Bibliothèque nationale de France | 1875
+  description: Avezac de Castera Macaya, Marie-Armand-Pascal d', par Ch.Reutlinger, BNF Gallica | Marie-Armand de Castera-Macaya
+    d'Avezac (1798-1875), french archivist and geograph. | Bibliothèque nationale de France | 1875
   date_original: '1875'
   source_ref: File:Avezac de Castera Macaya, Marie-Armand-Pascal d', par Ch.Reutlinger, BNF Gallica.jpg
   file_or_record: File:Avezac de Castera Macaya, Marie-Armand-Pascal d', par Ch.Reutlinger, BNF Gallica.jpg
@@ -79,6 +79,14 @@ note: '一张 1875 年的肖像照片：法国档案学家与地理学家 Avezac
   看这张照片先看姿态与布光：Reutlinger 的肖像是那个年代的「标准像」语法；再看背景——学者肖像常见的书架或幕布，是身份布置的一部分。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Avezac de Castera Macaya, Marie-Armand》，作者或署名为Charles Reutlinger，年代著录为1875。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Created around 1875 by Charles Reutlinger, Avezac de Castera Macaya, Marie-Armand belongs to the visual tradition
+  of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
+  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1875，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Avezac de Castera Macaya, Marie-Armand (Charles Reutlinger, 1875) serves
+  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
+  and across regions.
 ---
 
 ![Avezac de Castera Macaya, Marie-Armand](https://photo19c.chenhua.net/photos/1870s/auto-2fd0a80e-3057308c.jpg)
@@ -88,3 +96,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 源站著录写明：这是 Avezac de Castera Macaya 的肖像，由 Reutlinger 工作室拍摄，属法国国家图书馆的影像库。Reutlinger 是 19 世纪巴黎最成功的摄影世家之一：工作室以高质量肖像闻名，客户包括学者、政治家与艺术家，肖像因此是那个年代知识界的「标准像」。1875 年正值这位档案学家去世之年，这张照片可能是其晚年留影——照片因此具有纪念意义；肖像照片在 1870 年代已是知识界的标准配置，学者的脸通过工作室的布光与姿态进入公共档案，成为民族记忆的一部分。
 
 看这张照片先看姿态与布光：Reutlinger 的肖像是那个年代的「标准像」语法；再看背景——学者肖像常见的书架或幕布，是身份布置的一部分。
+
+## English
+
+Created around 1875 by Charles Reutlinger, Avezac de Castera Macaya, Marie-Armand belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+
+In the transregional contexts sequence, Avezac de Castera Macaya, Marie-Armand (Charles Reutlinger, 1875) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

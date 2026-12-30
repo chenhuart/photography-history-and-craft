@@ -39,9 +39,9 @@ license_snapshot:
   fetched_at: '2026-11-08T22:13:23'
   raw_license: Public domain
   credit: William Henry Fox Talbot
-  description: Great Exhibition, Vacuum Sugar Apparatus, HF Talbot, 1851 | Mounted Calotype depicting a scene from
-    the Great Exhibition of 1851. From Henry Fox Talbot's presentation report, Spicer Brothers, Wholesale Stationers,
-    W. Clowes & Sons, Printers, 1852. | Bonhams | 1851
+  description: Great Exhibition, Vacuum Sugar Apparatus, HF Talbot, 1851 | Mounted Calotype depicting a scene from the Great
+    Exhibition of 1851. From Henry Fox Talbot's presentation report, Spicer Brothers, Wholesale Stationers, W. Clowes & Sons,
+    Printers, 1852. | Bonhams | 1851
   date_original: '1851'
   source_ref: File:Great Exhibition, Vacuum Sugar Apparatus, HF Talbot, 1851.jpg
   file_or_record: File:Great Exhibition, Vacuum Sugar Apparatus, HF Talbot, 1851.jpg
@@ -82,6 +82,15 @@ note: '一张 1851 年的卡otype照片（卡洛法），源站题名「Great Ex
   看这张照片先找设备与围观人群的关系：机器是主角，人是背景的尺度——1851 年的「工业美学」就这样被一张纸负片定格，比任何说明书都直观；真空制糖设备在当年是「科学走进工厂」的展品，这张照片是它最早的影像档案之一。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Great Exhibition, Vacuum Sugar Apparatus, HF Talbot, 1851》，作者或署名为William Henry Fox
+  Talbot，年代著录为1851。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Great Exhibition, Vacuum Sugar Apparatus, HF Talbot, 1851 by William Henry Fox Talbot (c. 1851) is a photographic
+  print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme:
+  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1851，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Great Exhibition, Vacuum Sugar Apparatus, HF Talbot, 1851 (William Henry
+  Fox Talbot, 1851) serves as a photographic print example of selected themes imagery and a point of comparison with related
+  works from the same region and across regions.
 ---
 
 ![Great Exhibition, Vacuum Sugar Apparat](https://photo19c.chenhua.net/photos/1850s/auto-4eb1f6bf-1421dca4.jpg)
@@ -91,3 +100,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 1851 年万国博览会在水晶宫举行，是工业时代的第一次全球展览；Talbot 作为摄影术的发明人之一，用相机为博览会的展品建档——照片与报告一起，成为这场展览最早的影像记录之一。卡洛法是纸负片工艺，影像可反复印相，这使「摄影记录展会」在技术上第一次可行：银版做不到批量，纸基可以。
 
 看这张照片先找设备与围观人群的关系：机器是主角，人是背景的尺度——1851 年的「工业美学」就这样被一张纸负片定格，比任何说明书都直观；真空制糖设备在当年是「科学走进工厂」的展品，这张照片是它最早的影像档案之一。
+
+## English
+
+Great Exhibition, Vacuum Sugar Apparatus, HF Talbot, 1851 by William Henry Fox Talbot (c. 1851) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Great Exhibition, Vacuum Sugar Apparatus, HF Talbot, 1851 (William Henry Fox Talbot, 1851) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.

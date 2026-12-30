@@ -68,13 +68,20 @@ note: '一张 1858 年的蛋白印相照片：题名「马杜赖米纳克希·�
   Linnaeus Tripe 上尉（Captain Linnaeus Tripe，1822–1902），现藏克利夫兰艺术博物馆，编号 2020.212，CC0 开放。
 
 
-  米纳克希·孙德什瓦拉寺供奉湿婆之妻米纳克希，是马杜赖的城市中心，寺庙建筑群历朝扩建，门楼（gopuram）高耸如塔。Tripe 的印度建筑记录以「一寺多帧」为标准：入口、庭院、塔墙逐一入镜，题名精确如图纸。蛋白印相自 1850
-  年代成为主流，影调细腻、适合成册——他的图志正是这样流通于官方与收藏市场。门楼在镜头里既是建筑也是符号：寺庙的「脸面」，也是城市身份的宣言。
+  米纳克希·孙德什瓦拉寺供奉湿婆之妻米纳克希，是马杜赖的城市中心，寺庙建筑群历朝扩建，门楼（gopuram）高耸如塔。Tripe 的印度建筑记录以「一寺多帧」为标准：入口、庭院、塔墙逐一入镜，题名精确如图纸。蛋白印相自 1850 年代成为主流，影调细腻、适合成册——他的图志正是这样流通于官方与收藏市场。门楼在镜头里既是建筑也是符号：寺庙的「脸面」，也是城市身份的宣言。
 
 
   看这张照片先找门楼的垂直层次：底座、塔身、顶饰的收分——印度教门楼的「向上」是宇宙观的翻译，Tripe 把它拍成了立面的语法。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
+description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Entrance to the Minakshi Sundareshvara Temple, Madurai》，作者或署名为Captain Linnaeus Tripe，年代著录为1858。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
+description_en: 'Entrance to the Minakshi Sundareshvara Temple, Madurai by Captain Linnaeus Tripe (c. 1858) is a albumen print
+  work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider
+  how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
+why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1858，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
+why_here_en: In the transregional contexts sequence, Entrance to the Minakshi Sundareshvara Temple, Madurai (Captain Linnaeus
+  Tripe, 1858) serves as a albumen print example of selected themes imagery and a point of comparison with related works from
+  the same region and across regions.
 ---
 
 ![Entrance to the Minakshi Sundareshvara Temple, Madurai](https://photo19c.chenhua.net/photos/1850s/cle-d37e61b1-de79e7dd.jpg)
@@ -84,3 +91,9 @@ record_class_basis: default curated photograph (not in event-group audit)
 米纳克希·孙德什瓦拉寺供奉湿婆之妻米纳克希，是马杜赖的城市中心，寺庙建筑群历朝扩建，门楼（gopuram）高耸如塔。Tripe 的印度建筑记录以「一寺多帧」为标准：入口、庭院、塔墙逐一入镜，题名精确如图纸。蛋白印相自 1850 年代成为主流，影调细腻、适合成册——他的图志正是这样流通于官方与收藏市场。门楼在镜头里既是建筑也是符号：寺庙的「脸面」，也是城市身份的宣言。
 
 看这张照片先找门楼的垂直层次：底座、塔身、顶饰的收分——印度教门楼的「向上」是宇宙观的翻译，Tripe 把它拍成了立面的语法。
+
+## English
+
+Entrance to the Minakshi Sundareshvara Temple, Madurai by Captain Linnaeus Tripe (c. 1858) is a albumen print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+
+In the transregional contexts sequence, Entrance to the Minakshi Sundareshvara Temple, Madurai (Captain Linnaeus Tripe, 1858) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
